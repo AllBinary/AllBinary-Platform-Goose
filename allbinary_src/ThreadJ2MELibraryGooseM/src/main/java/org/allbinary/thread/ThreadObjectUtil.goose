@@ -36,26 +36,26 @@ recursive fn ThreadObjectUtil__s_getInstance_0() -> i64 {
         return ThreadObjectUtil__sget_instance();
     return 0;
 }
-recursive fn ThreadObjectUtil__m_notifyObject_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn ThreadObjectUtil__m_notifyObject_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         jm_notify_0(l_anyType);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ThreadObjectUtil__m_waitObject_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn ThreadObjectUtil__m_waitObject_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         jm_wait_0(l_anyType);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ThreadObjectUtil__m_waitObjectFor_2(this: i64, p_anyType: i64, p_delay: i64) -> i64 {
+recursive fn ThreadObjectUtil__m_waitObjectFor_2__pOL(this: i64, p_anyType: i64, p_delay: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
     var l_delay: i64 = p_delay;
-        jm_waitFor_2(TsUtil__s_getInstance_0(), l_anyType, l_delay);
+        jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), l_anyType, l_delay);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ThreadObjectUtil__m_processThread_1(this: i64, p_runnable: i64) -> i64 {
+recursive fn ThreadObjectUtil__m_processThread_1__pO(this: i64, p_runnable: i64) -> i64 {
     var l_runnable: i64 = p_runnable;
         var l_thread: i64 = Thread__new_1(l_runnable);
         if jexc != 0 { return 0; }

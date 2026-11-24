@@ -39,7 +39,7 @@ recursive fn NoCacheableFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NoCacheableFactory__m_getInstance_1(this: i64, p_key: i64) -> i64 {
+recursive fn NoCacheableFactory__m_getInstance_1__pO(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
         jthrow(Exception__new_1(jr_str("This Factory Does Not")));
         if jexc != 0 { return 0; }

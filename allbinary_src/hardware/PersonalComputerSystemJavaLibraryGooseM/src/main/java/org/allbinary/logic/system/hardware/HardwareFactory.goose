@@ -48,15 +48,15 @@ recursive fn HardwareFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HardwareFactory__s_getInstance_1(p_os: i64) -> i64 {
+recursive fn HardwareFactory__s_getInstance_1__pO(p_os: i64) -> i64 {
     HardwareFactory__clinit();
     var l_os: i64 = p_os;
         loop {
             var l_operatingSystems: i64 = OperatingSystems__s_getInstance_0();
             if jexc != 0 { break; }
-            if jt(jb(jm_compareTo_1(jm_getName_0(l_os), jgetf_LINUX(l_operatingSystems)) == 0)) {
+            if jt(jb(jm_compareTo_1__hS(jm_getName_0(l_os), jgetf_LINUX(l_operatingSystems)) == 0)) {
                 return LinuxHardware__new_0();
-            } else if jt(jb(jm_indexOf_1(jm_getName_0(l_os), jgetf_WINDOWS(l_operatingSystems)) >= 0)) {
+            } else if jt(jb(jm_indexOf_1__hS(jm_getName_0(l_os), jgetf_WINDOWS(l_operatingSystems)) >= 0)) {
                 return WindowsHardware__new_0();
             }
             jthrow(Exception__new_1(jr_concat(jr_str("No Hardware Imp for: "), jm_getName_0(l_os))));

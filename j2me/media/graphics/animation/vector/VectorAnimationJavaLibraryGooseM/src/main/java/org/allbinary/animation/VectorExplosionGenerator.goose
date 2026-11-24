@@ -57,7 +57,7 @@ recursive fn VectorExplosionGenerator__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn VectorExplosionGenerator__m_createList_3(this: i64, p_list: i64, p_howMuch: i64, p_type: i64) -> i64 {
+recursive fn VectorExplosionGenerator__m_createList_3__pOIO(this: i64, p_list: i64, p_howMuch: i64, p_type: i64) -> i64 {
     var l_list: i64 = p_list;
     var l_howMuch: i64 = p_howMuch;
     var l_type: i64 = p_type;
@@ -68,12 +68,12 @@ recursive fn VectorExplosionGenerator__m_createList_3(this: i64, p_list: i64, p_
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66962 = true;
+            var jfirst_N66975 = true;
             loop {
-                if !jfirst_N66962 {
+                if !jfirst_N66975 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66962 = false;
+                jfirst_N66975 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_point = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -84,23 +84,23 @@ recursive fn VectorExplosionGenerator__m_createList_3(this: i64, p_list: i64, p_
             }
         }
         if jexc != 0 { return 0; }
-        return jm_createListFromPoints_4(this, l_list, l_points, l_howMuch, l_type);
+        return jm_createListFromPoints_4__hOAIO(this, l_list, l_points, l_howMuch, l_type);
     return 0;
 }
-recursive fn VectorExplosionGenerator__m_getInstance_3(this: i64, p_points: i64, p_howMuch: i64, p_type: i64) -> i64 {
+recursive fn VectorExplosionGenerator__m_getInstance_3__pAIO(this: i64, p_points: i64, p_howMuch: i64, p_type: i64) -> i64 {
     var l_points: i64 = p_points;
     var l_howMuch: i64 = p_howMuch;
     var l_type: i64 = p_type;
-        var l_pointsBasicArrayList: i64 = jm_getInstanceStartFrame_4(this, l_points, l_howMuch, l_type, 1);
+        var l_pointsBasicArrayList: i64 = jm_getInstanceStartFrame_4__hAIOZ(this, l_points, l_howMuch, l_type, 1);
         if jexc != 0 { return 0; }
         var l_tempBasicArrayList: i64 = jr_aget(jgetf_objectArray(l_pointsBasicArrayList), 0);
         if jexc != 0 { return 0; }
-        var l_newPoints: i64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList));
+        var l_newPoints: i64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList));
         if jexc != 0 { return 0; }
         return l_newPoints;
     return 0;
 }
-recursive fn VectorExplosionGenerator__m_getInstanceStartFrame_4(this: i64, p_points: i64, p_howMuch: i64, p_type: i64, p_startFrame: i64) -> i64 {
+recursive fn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this: i64, p_points: i64, p_howMuch: i64, p_type: i64, p_startFrame: i64) -> i64 {
     var l_points: i64 = p_points;
     var l_howMuch: i64 = p_howMuch;
     var l_type: i64 = p_type;
@@ -108,7 +108,7 @@ recursive fn VectorExplosionGenerator__m_getInstanceStartFrame_4(this: i64, p_po
         loop {
             var l_pointsBasicArrayList: i64 = BasicArrayListS__new_1(l_howMuch);
             if jexc != 0 { break; }
-            jm_add_1(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1(this, l_points));
+            jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA(this, l_points));
             if jexc != 0 { break; }
             var l_frameIndex: i64 = 0;
             var l_tempBasicArrayList: i64 = 0;
@@ -116,15 +116,15 @@ recursive fn VectorExplosionGenerator__m_getInstanceStartFrame_4(this: i64, p_po
             while jt(jb(l_frameIndex < l_howMuch)) {
                 l_tempBasicArrayList = jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_frameIndex);
                 if jexc != 0 { break; }
-                l_pointBasicArrayList = jm_createListFromPoints_4(this, l_tempBasicArrayList, l_points, l_howMuch, l_type);
+                l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO(this, l_tempBasicArrayList, l_points, l_howMuch, l_type);
                 if jexc != 0 { break; }
-                jm_add_1(l_pointsBasicArrayList, l_pointBasicArrayList);
+                jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList);
                 if jexc != 0 { break; }
                 l_frameIndex = ji(l_frameIndex + 1);
             }
             if jexc != 0 { break; }
             if jt(jnot(l_startFrame)) {
-                jm_removeAt_1(l_pointsBasicArrayList, 0);
+                jm_removeAt_1__hI(l_pointsBasicArrayList, 0);
                 if jexc != 0 { break; }
             }
             return l_pointsBasicArrayList;
@@ -139,7 +139,7 @@ recursive fn VectorExplosionGenerator__m_getInstanceStartFrame_4(this: i64, p_po
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn VectorExplosionGenerator__m_createListFromPoints_4(this: i64, p_tempBasicArrayList: i64, p_points: i64, p_howMuch: i64, p_type: i64) -> i64 {
+recursive fn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this: i64, p_tempBasicArrayList: i64, p_points: i64, p_howMuch: i64, p_type: i64) -> i64 {
     var l_tempBasicArrayList: i64 = p_tempBasicArrayList;
     var l_points: i64 = p_points;
     var l_howMuch: i64 = p_howMuch;
@@ -152,7 +152,7 @@ recursive fn VectorExplosionGenerator__m_createListFromPoints_4(this: i64, p_tem
             l_sectionBasicArrayList = BasicArrayListD__new_0();
             if jexc != 0 { break; }
             while jt(jb(jr_aget(jr_aget(l_points, l_index), 0) != 1000)) {
-                jm_add_1(l_sectionBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index));
+                jm_add_1__hU(l_sectionBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index));
                 if jexc != 0 { break; }
                 l_index = ji(l_index + 1);
                 if jt(jb(l_index >= jr_alen(l_points))) {
@@ -160,24 +160,24 @@ recursive fn VectorExplosionGenerator__m_createListFromPoints_4(this: i64, p_tem
                 }
             }
             if jexc != 0 { break; }
-            l_sectionBasicArrayList = RandomTranslation__s_getInstance_2(l_sectionBasicArrayList, l_howMuch);
+            l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI(l_sectionBasicArrayList, l_howMuch);
             if jexc != 0 { break; }
             if jt(jb(l_type == VectorExplosionGenerator__uget_ROTATION(this))) {
-                l_sectionBasicArrayList = jm_getInstanceList_2(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch);
+                l_sectionBasicArrayList = jm_getInstanceList_2__hOI(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch);
                 if jexc != 0 { break; }
             }
             var l_size: i64 = jm_size_0(l_sectionBasicArrayList);
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N68924 = true;
+                var jfirst_N68937 = true;
                 loop {
-                    if !jfirst_N68924 {
+                    if !jfirst_N68937 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N68924 = false;
+                    jfirst_N68937 = false;
                     if !jt(jb(l_index2 < l_size)) { break; }
-                jm_add_1(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_sectionBasicArrayList), l_index2));
+                jm_add_1__hU(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_sectionBasicArrayList), l_index2));
                 if jexc != 0 { break; }
                 }
             }
@@ -185,7 +185,7 @@ recursive fn VectorExplosionGenerator__m_createListFromPoints_4(this: i64, p_tem
             if jt(jb(l_index >= jr_alen(l_points))) {
                 break;
             } else if jt(jb(jr_aget(jr_aget(l_points, l_index), 0) == 1000)) {
-                jm_add_1(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index));
+                jm_add_1__hU(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index));
                 if jexc != 0 { break; }
                 l_index = ji(l_index + 1);
             }
@@ -194,7 +194,7 @@ recursive fn VectorExplosionGenerator__m_createListFromPoints_4(this: i64, p_tem
         return l_pointBasicArrayList;
     return 0;
 }
-recursive fn VectorExplosionGenerator__m_createPointsBasicArrayList_1(this: i64, p_points: i64) -> i64 {
+recursive fn VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA(this: i64, p_points: i64) -> i64 {
     var l_points: i64 = p_points;
         if jt(jb(jr_alen(l_points) == 0)) {
             jthrow(Exception__new_1(jr_str("Not Points Provided")));
@@ -206,14 +206,14 @@ recursive fn VectorExplosionGenerator__m_createPointsBasicArrayList_1(this: i64,
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69572 = true;
+            var jfirst_N69585 = true;
             loop {
-                if !jfirst_N69572 {
+                if !jfirst_N69585 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69572 = false;
+                jfirst_N69585 = false;
                 if !jt(jb(l_index < jr_alen(l_points))) { break; }
-            jm_add_1(l_firstPointBasicArrayList, jm_createXY_2(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
+            jm_add_1__hU(l_firstPointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
             if jexc != 0 { break; }
             }
         }

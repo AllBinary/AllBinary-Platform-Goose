@@ -42,7 +42,7 @@ recursive fn NullRecordComparator__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NullRecordComparator__m_compare_2(this: i64, p_rec1: i64, p_rec2: i64) -> i64 {
+recursive fn NullRecordComparator__m_compare_2__pAA(this: i64, p_rec1: i64, p_rec2: i64) -> i64 {
     var l_rec1: i64 = p_rec1;
     var l_rec2: i64 = p_rec2;
         return 0;

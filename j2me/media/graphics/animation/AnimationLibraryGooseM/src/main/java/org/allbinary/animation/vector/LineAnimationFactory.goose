@@ -42,12 +42,12 @@ recursive fn LineAnimationFactory__new_1(p_basicColor: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LineAnimationFactory__m_getInstance_1(this: i64, p_instanceId: i64) -> i64 {
+recursive fn LineAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
     var l_instanceId: i64 = p_instanceId;
         return LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this));
     return 0;
 }
-recursive fn LineAnimationFactory__m_setInitialScale_1(this: i64, p_scaleProperties: i64) -> i64 {
+recursive fn LineAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
     var l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }

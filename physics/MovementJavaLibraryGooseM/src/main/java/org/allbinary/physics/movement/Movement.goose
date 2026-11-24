@@ -39,13 +39,13 @@ recursive fn Movement__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn Movement__m_init_3(this: i64, p_speedBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+recursive fn Movement__m_init_3__pOII(this: i64, p_speedBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
     var l_speedBasicDecimal: i64 = p_speedBasicDecimal;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
     return 0;
 }
-recursive fn Movement__m_process_1(this: i64, p_layer: i64) -> i64 {
+recursive fn Movement__m_process_1__pO(this: i64, p_layer: i64) -> i64 {
     var l_layer: i64 = p_layer;
     return 0;
 }

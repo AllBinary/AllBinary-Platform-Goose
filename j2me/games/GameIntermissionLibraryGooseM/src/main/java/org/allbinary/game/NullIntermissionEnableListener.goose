@@ -48,7 +48,7 @@ recursive fn NullIntermissionEnableListener__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NullIntermissionEnableListener__m_notifyIntermission_1(this: i64, p_enable: i64) -> i64 {
+recursive fn NullIntermissionEnableListener__m_notifyIntermission_1__pZ(this: i64, p_enable: i64) -> i64 {
     var l_enable: i64 = p_enable;
     return 0;
 }

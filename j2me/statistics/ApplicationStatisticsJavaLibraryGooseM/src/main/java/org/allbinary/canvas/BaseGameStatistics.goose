@@ -71,7 +71,7 @@ recursive fn BaseGameStatistics__m_init_0(this: i64) -> i64 {
         BaseGameStatistics__uset_totalFrames(this, 0);
     return 0;
 }
-recursive fn BaseGameStatistics__m_add_1(this: i64, p_string: i64) -> i64 {
+recursive fn BaseGameStatistics__m_add_1__pS(this: i64, p_string: i64) -> i64 {
     var l_string: i64 = p_string;
     return 0;
 }
@@ -87,7 +87,7 @@ recursive fn BaseGameStatistics__m_nextRefresh_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BaseGameStatistics__m_getRefreshRate_0(this: i64) -> i64 {
-        var l_elapsed: i64 = jm_getElapsed_1(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this)));
+        var l_elapsed: i64 = jm_getElapsed_1__hL(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this)));
         if jexc != 0 { return 0; }
         if jt(jb(l_elapsed > 1)) {
             var l_time: i64 = jr_i16((jldiv(BaseGameStatistics__uget_totalRefreshes(this), (jlshr(l_elapsed, BaseGameStatistics__uget_DEFAULT_SCALE_FACTOR(this))))));
@@ -102,10 +102,10 @@ recursive fn BaseGameStatistics__m_getTimeDelayHelper_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BaseGameStatistics__m_to2DCharArray_0(this: i64) -> i64 {
-        var l_totalTime: i64 = jm_getElapsed_1(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this)));
+        var l_totalTime: i64 = jm_getElapsed_1__hL(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this)));
         if jexc != 0 { return 0; }
         l_totalTime = (jlshr(l_totalTime, BaseGameStatistics__uget_DEFAULT_SCALE_FACTOR(this)));
-        if jt(jb(jt(jb(l_totalTime > 0)) && jt(jm_isTime_1(BaseGameStatistics__uget_updateDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this)))))) {
+        if jt(jb(jt(jb(l_totalTime > 0)) && jt(jm_isTime_1__hL(BaseGameStatistics__uget_updateDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this)))))) {
             var l_framesPerSec: i64 = ji((jldiv(BaseGameStatistics__uget_totalFrames(this), l_totalTime)));
             if jt(jb(l_framesPerSec < 10)) {
                 jr_aset(jr_aget(BaseGameStatistics__uget_CHAR_ARRAY(this), 1), 0, BaseGameStatistics__uget_SPACE_CHAR(this));
@@ -149,7 +149,7 @@ recursive fn BaseGameStatistics__m_to2DCharArray_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BaseGameStatistics__m_toStringArray_0(this: i64) -> i64 {
-        var l_totalTime: i64 = jm_getElapsed_1(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this)));
+        var l_totalTime: i64 = jm_getElapsed_1__hL(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this)));
         if jexc != 0 { return 0; }
         l_totalTime = (jldiv(l_totalTime, 10000));
         if jt(jb(l_totalTime > 0)) {
@@ -179,43 +179,43 @@ recursive fn BaseGameStatistics__m_toStringArray_0(this: i64) -> i64 {
         return BaseGameStatistics__uget_STRING_ARRAY(this);
     return 0;
 }
-recursive fn BaseGameStatistics__m_toStringAt_1(this: i64, p_totalTime: i64) -> i64 {
+recursive fn BaseGameStatistics__m_toStringAt_1__pL(this: i64, p_totalTime: i64) -> i64 {
     var l_totalTime: i64 = p_totalTime;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1(l_stringBuffer, jr_strOf(jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 0)));
         if jexc != 0 { return 0; }
-        jm_appendlong_1(l_stringBuffer, l_totalTime);
+        jm_appendlong_1__hL(l_stringBuffer, l_totalTime);
         if jexc != 0 { return 0; }
         jm_append_1(l_stringBuffer, jr_strOf(jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 2)));
         if jexc != 0 { return 0; }
-        jm_appendlong_1(l_stringBuffer, BaseGameStatistics__uget_totalFrames(this));
+        jm_appendlong_1__hL(l_stringBuffer, BaseGameStatistics__uget_totalFrames(this));
         if jexc != 0 { return 0; }
         jm_append_1(l_stringBuffer, jr_strOf(jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 4)));
         if jexc != 0 { return 0; }
-        jm_appendlong_1(l_stringBuffer, jldiv(BaseGameStatistics__uget_totalFrames(this), l_totalTime));
+        jm_appendlong_1__hL(l_stringBuffer, jldiv(BaseGameStatistics__uget_totalFrames(this), l_totalTime));
         if jexc != 0 { return 0; }
         if jt(jb(BaseGameStatistics__uget_totalRefreshes(this) > 0)) {
             jm_append_1(l_stringBuffer, jr_strOf(jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 6)));
             if jexc != 0 { return 0; }
-            jm_appendlong_1(l_stringBuffer, BaseGameStatistics__uget_totalRefreshes(this));
+            jm_appendlong_1__hL(l_stringBuffer, BaseGameStatistics__uget_totalRefreshes(this));
             if jexc != 0 { return 0; }
             jm_append_1(l_stringBuffer, jr_strOf(jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 8)));
             if jexc != 0 { return 0; }
-            jm_appendlong_1(l_stringBuffer, jldiv(BaseGameStatistics__uget_totalRefreshes(this), l_totalTime));
+            jm_appendlong_1__hL(l_stringBuffer, jldiv(BaseGameStatistics__uget_totalRefreshes(this), l_totalTime));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+            jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
             if jexc != 0 { return 0; }
         }
         return jm_toString_0(l_stringBuffer);
     return 0;
 }
 recursive fn BaseGameStatistics__m_toString_0(this: i64) -> i64 {
-        var l_totalTime: i64 = jm_getElapsed_1(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this)));
+        var l_totalTime: i64 = jm_getElapsed_1__hL(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this)));
         if jexc != 0 { return 0; }
         l_totalTime = (jldiv(l_totalTime, 1000));
         if jt(jb(l_totalTime > 0)) {
-            return jm_toStringAt_1(this, l_totalTime);
+            return jm_toStringAt_1__hL(this, l_totalTime);
         } else {
             return BaseGameStatistics__uget_NOT(this);
         }

@@ -37,9 +37,9 @@ recursive fn VelocityProperties__init_2(this: i64, p_maxForwardVelocity: i64, p_
     BasicVelocityProperties__init_0(this);
     if jexc != 0 { return 0; }
     VelocityProperties__initFields(this);
-        jm_setMaxForwardVelocity_1(this, l_maxForwardVelocity);
+        jm_setMaxForwardVelocity_1__hI(this, l_maxForwardVelocity);
         if jexc != 0 { return 0; }
-        jm_setMaxReverseVelocity_1(this, l_maxReverseVelocity);
+        jm_setMaxReverseVelocity_1__hI(this, l_maxReverseVelocity);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -54,7 +54,7 @@ recursive fn VelocityProperties__m_getMaxForwardVelocity_0(this: i64) -> i64 {
         return VelocityProperties__uget_maxForwardVelocity(this);
     return 0;
 }
-recursive fn VelocityProperties__m_setMaxForwardVelocity_1(this: i64, p_maxForwardVelocity: i64) -> i64 {
+recursive fn VelocityProperties__m_setMaxForwardVelocity_1__pI(this: i64, p_maxForwardVelocity: i64) -> i64 {
     var l_maxForwardVelocity: i64 = p_maxForwardVelocity;
         VelocityProperties__uset_maxForwardVelocity(this, l_maxForwardVelocity);
     return 0;
@@ -63,47 +63,47 @@ recursive fn VelocityProperties__m_getMaxReverseVelocity_0(this: i64) -> i64 {
         return VelocityProperties__uget_maxReverseVelocity(this);
     return 0;
 }
-recursive fn VelocityProperties__m_setMaxReverseVelocity_1(this: i64, p_maxReverseVelocity: i64) -> i64 {
+recursive fn VelocityProperties__m_setMaxReverseVelocity_1__pI(this: i64, p_maxReverseVelocity: i64) -> i64 {
     var l_maxReverseVelocity: i64 = p_maxReverseVelocity;
         VelocityProperties__uset_maxReverseVelocity(this, l_maxReverseVelocity);
     return 0;
 }
 recursive fn VelocityProperties__m_limitMaxXYForwardVelocity_0(this: i64) -> i64 {
-        jm_limitMaxXYVelocity_1(this, jm_getMaxForwardVelocity_0(this));
+        jm_limitMaxXYVelocity_1__hI(this, jm_getMaxForwardVelocity_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn VelocityProperties__m_limitMaxXYReverseVelocity_0(this: i64) -> i64 {
-        jm_limitMaxXYVelocity_1(this, jm_getMaxReverseVelocity_0(this));
+        jm_limitMaxXYVelocity_1__hI(this, jm_getMaxReverseVelocity_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn VelocityProperties__m_limitMaxYForwardVelocity_0(this: i64) -> i64 {
-        jm_limitMaxYVelocity_1(this, jm_getMaxForwardVelocity_0(this));
+        jm_limitMaxYVelocity_1__hI(this, jm_getMaxForwardVelocity_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn VelocityProperties__m_limitMaxYReverseVelocity_0(this: i64) -> i64 {
-        jm_limitMaxYVelocity_1(this, jm_getMaxReverseVelocity_0(this));
+        jm_limitMaxYVelocity_1__hI(this, jm_getMaxReverseVelocity_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn VelocityProperties__m_limitMaxXForwardVelocity_0(this: i64) -> i64 {
-        jm_limitMaxXVelocity_1(this, jm_getMaxForwardVelocity_0(this));
+        jm_limitMaxXVelocity_1__hI(this, jm_getMaxForwardVelocity_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn VelocityProperties__m_limitMaxXReverseVelocity_0(this: i64) -> i64 {
-        jm_limitMaxXVelocity_1(this, jm_getMaxReverseVelocity_0(this));
+        jm_limitMaxXVelocity_1__hI(this, jm_getMaxReverseVelocity_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn VelocityProperties__m_isOverXYMaxForwardVelocity_0(this: i64) -> i64 {
-        return jm_isOverXYMaxVelocity_1(this, jm_getMaxForwardVelocity_0(this));
+        return jm_isOverXYMaxVelocity_1__hI(this, jm_getMaxForwardVelocity_0(this));
     return 0;
 }
 recursive fn VelocityProperties__m_isOverXYMaxReverseVelocity_0(this: i64) -> i64 {
-        return jm_isOverXYMaxVelocity_1(this, jm_getMaxReverseVelocity_0(this));
+        return jm_isOverXYMaxVelocity_1__hI(this, jm_getMaxReverseVelocity_0(this));
     return 0;
 }
 recursive fn VelocityProperties__m_limitXYToForwardAndReverseMaxVelocity_0(this: i64) -> i64 {
@@ -113,51 +113,51 @@ recursive fn VelocityProperties__m_limitXYToForwardAndReverseMaxVelocity_0(this:
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn VelocityProperties__m_limitMaxXYVelocity_1(this: i64, p_maxVelocity: i64) -> i64 {
+recursive fn VelocityProperties__m_limitMaxXYVelocity_1__pI(this: i64, p_maxVelocity: i64) -> i64 {
     var l_maxVelocity: i64 = p_maxVelocity;
-        jm_limitMaxXVelocity_1(this, l_maxVelocity);
+        jm_limitMaxXVelocity_1__hI(this, l_maxVelocity);
         if jexc != 0 { return 0; }
-        jm_limitMaxYVelocity_1(this, l_maxVelocity);
+        jm_limitMaxYVelocity_1__hI(this, l_maxVelocity);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn VelocityProperties__m_limitMaxPositiveYVelocity_1(this: i64, p_maxVelocity: i64) -> i64 {
+recursive fn VelocityProperties__m_limitMaxPositiveYVelocity_1__pI(this: i64, p_maxVelocity: i64) -> i64 {
     var l_maxVelocity: i64 = p_maxVelocity;
         if jt(jb(jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) > l_maxVelocity)) {
-            jm_setint_1(VelocityProperties__uget_velocityYBasicDecimal(this), l_maxVelocity);
+            jm_setint_1__hI(VelocityProperties__uget_velocityYBasicDecimal(this), l_maxVelocity);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn VelocityProperties__m_limitMaxNegativeYVelocity_1(this: i64, p_maxVelocity: i64) -> i64 {
+recursive fn VelocityProperties__m_limitMaxNegativeYVelocity_1__pI(this: i64, p_maxVelocity: i64) -> i64 {
     var l_maxVelocity: i64 = p_maxVelocity;
         if jt(jb(jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) < ji(0 - l_maxVelocity))) {
-            jm_setint_1(VelocityProperties__uget_velocityYBasicDecimal(this), ji(0 - l_maxVelocity));
+            jm_setint_1__hI(VelocityProperties__uget_velocityYBasicDecimal(this), ji(0 - l_maxVelocity));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn VelocityProperties__m_limitMaxYVelocity_1(this: i64, p_maxVelocity: i64) -> i64 {
+recursive fn VelocityProperties__m_limitMaxYVelocity_1__pI(this: i64, p_maxVelocity: i64) -> i64 {
     var l_maxVelocity: i64 = p_maxVelocity;
-        jm_limitMaxPositiveYVelocity_1(this, l_maxVelocity);
+        jm_limitMaxPositiveYVelocity_1__hI(this, l_maxVelocity);
         if jexc != 0 { return 0; }
-        jm_limitMaxNegativeYVelocity_1(this, l_maxVelocity);
+        jm_limitMaxNegativeYVelocity_1__hI(this, l_maxVelocity);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn VelocityProperties__m_limitMaxXVelocity_1(this: i64, p_maxVelocity: i64) -> i64 {
+recursive fn VelocityProperties__m_limitMaxXVelocity_1__pI(this: i64, p_maxVelocity: i64) -> i64 {
     var l_maxVelocity: i64 = p_maxVelocity;
         if jt(jb(jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) > l_maxVelocity)) {
-            jm_setint_1(VelocityProperties__uget_velocityXBasicDecimal(this), l_maxVelocity);
+            jm_setint_1__hI(VelocityProperties__uget_velocityXBasicDecimal(this), l_maxVelocity);
             if jexc != 0 { return 0; }
         }
         if jt(jb(jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) < ji(0 - l_maxVelocity))) {
-            jm_setint_1(VelocityProperties__uget_velocityXBasicDecimal(this), ji(0 - l_maxVelocity));
+            jm_setint_1__hI(VelocityProperties__uget_velocityXBasicDecimal(this), ji(0 - l_maxVelocity));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn VelocityProperties__m_isOverXYMaxVelocity_1(this: i64, p_maxVelocity: i64) -> i64 {
+recursive fn VelocityProperties__m_isOverXYMaxVelocity_1__pI(this: i64, p_maxVelocity: i64) -> i64 {
     var l_maxVelocity: i64 = p_maxVelocity;
         if jt(jb(jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) > l_maxVelocity)) {
             return 1;
@@ -174,21 +174,21 @@ recursive fn VelocityProperties__m_isOverXYMaxVelocity_1(this: i64, p_maxVelocit
         return 0;
     return 0;
 }
-recursive fn VelocityProperties__m_setVelocityi_3(this: i64, p_magnitude: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+recursive fn VelocityProperties__m_setVelocityi_3__pLII(this: i64, p_magnitude: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
     var l_magnitude: i64 = p_magnitude;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
-        BasicVelocityProperties__m_setVelocityi_3(this, l_magnitude, l_angle, l_otherAngle);
+        BasicVelocityProperties__m_setVelocityi_3__hLII(this, l_magnitude, l_angle, l_otherAngle);
         if jexc != 0 { return 0; }
         jm_limitXYToForwardAndReverseMaxVelocity_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn VelocityProperties__m_addVelocityi_3(this: i64, p_magnitude: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+recursive fn VelocityProperties__m_addVelocityi_3__pLII(this: i64, p_magnitude: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
     var l_magnitude: i64 = p_magnitude;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
-        BasicVelocityProperties__m_addVelocityi_3(this, l_magnitude, l_angle, l_otherAngle);
+        BasicVelocityProperties__m_addVelocityi_3__hLII(this, l_magnitude, l_angle, l_otherAngle);
         if jexc != 0 { return 0; }
         jm_limitXYToForwardAndReverseMaxVelocity_0(this);
         if jexc != 0 { return 0; }

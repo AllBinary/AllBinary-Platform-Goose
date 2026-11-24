@@ -46,32 +46,32 @@ recursive fn LayerPlacer__new_2(p_layerInterfaceVisitor: i64, p_dimension: i64) 
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LayerPlacer__m_processList_1(this: i64, p_list: i64) -> i64 {
+recursive fn LayerPlacer__m_processList_1__pO(this: i64, p_list: i64) -> i64 {
     var l_list: i64 = p_list;
         var l_size: i64 = jm_size_0(l_list);
         if jexc != 0 { return 0; }
         var l_layerPlacementInterface: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67558 = true;
+            var jfirst_N67616 = true;
             loop {
-                if !jfirst_N67558 {
+                if !jfirst_N67616 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67558 = false;
+                jfirst_N67616 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_layerPlacementInterface = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
-            jm_process_1(this, l_layerPlacementInterface);
+            jm_process_1__hO(this, l_layerPlacementInterface);
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LayerPlacer__m_process_1(this: i64, p_layerPlacementInterface: i64) -> i64 {
+recursive fn LayerPlacer__m_process_1__pO(this: i64, p_layerPlacementInterface: i64) -> i64 {
     var l_layerPlacementInterface: i64 = p_layerPlacementInterface;
-        var l_relativePoint: i64 = jm_getPoint_1(this, l_layerPlacementInterface);
+        var l_relativePoint: i64 = jm_getPoint_1__hO(this, l_layerPlacementInterface);
         if jexc != 0 { return 0; }
         var l_layerInterfaceFactory: i64 = LayerInterfaceFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -85,10 +85,10 @@ recursive fn LayerPlacer__m_process_1(this: i64, p_layerPlacementInterface: i64)
         var l_y: i64 = 0;
         var l_z: i64 = 0;
         var l_layerInterface: i64 = 0;
-        while jt(jm_hasMoreElements_1(LayerPlacer__uget_enumerationUtil(this), l_enumeration)) {
-            l_point = jm_nextElement_1(LayerPlacer__uget_enumerationUtil(this), l_enumeration);
+        while jt(jm_hasMoreElements_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration)) {
+            l_point = jm_nextElement_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration);
             if jexc != 0 { break; }
-            l_layerHashtable = jm_get_1(l_hashtable, l_point);
+            l_layerHashtable = jm_get_1__hO(l_hashtable, l_point);
             if jexc != 0 { break; }
             l_x = ji(jm_getX_0(l_point) + jm_getX_0(l_relativePoint));
             if jexc != 0 { break; }
@@ -96,15 +96,15 @@ recursive fn LayerPlacer__m_process_1(this: i64, p_layerPlacementInterface: i64)
             if jexc != 0 { break; }
             l_z = ji(jm_getZ_0(l_point) + jm_getZ_0(l_relativePoint));
             if jexc != 0 { break; }
-            l_layerInterface = jm_getNexInstance_4(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z);
+            l_layerInterface = jm_getNexInstance_4__hOIII(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z);
             if jexc != 0 { break; }
-            jm_visit_1(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface);
+            jm_visit_1__hO(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface);
             if jexc != 0 { break; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LayerPlacer__m_getPoint_1(this: i64, p_layerPlacementInterface: i64) -> i64 {
+recursive fn LayerPlacer__m_getPoint_1__pO(this: i64, p_layerPlacementInterface: i64) -> i64 {
     var l_layerPlacementInterface: i64 = p_layerPlacementInterface;
         var l_pointFactory: i64 = PointFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -119,7 +119,7 @@ recursive fn LayerPlacer__m_getPoint_1(this: i64, p_layerPlacementInterface: i64
             if jexc != 0 { return 0; }
             var l_y: i64 = (jidiv((ji(jm_getY_0(LayerPlacer__uget_dimension(this)) - l_height)), 2));
             if jexc != 0 { return 0; }
-            return jm_createXY_2(l_pointFactory, l_x, l_y);
+            return jm_createXY_2__hII(l_pointFactory, l_x, l_y);
         } else if jt(jb(l_layerPlacementType == jgetf_UP(LayerPlacementTypeFactory__s_getInstance_0()))) {
             var l_width: i64 = jm_getWidth_0(l_layerPlacementInterface);
             if jexc != 0 { return 0; }
@@ -128,7 +128,7 @@ recursive fn LayerPlacer__m_getPoint_1(this: i64, p_layerPlacementInterface: i64
             var l_x: i64 = (jidiv((ji(jm_getX_0(LayerPlacer__uget_dimension(this)) - l_width)), 2));
             if jexc != 0 { return 0; }
             var l_y: i64 = ji(0 - l_height);
-            return jm_createXY_2(l_pointFactory, l_x, l_y);
+            return jm_createXY_2__hII(l_pointFactory, l_x, l_y);
         } else {
             jthrow(Exception__new_1(jr_str("PlacementType Not Recognized")));
             if jexc != 0 { return 0; }

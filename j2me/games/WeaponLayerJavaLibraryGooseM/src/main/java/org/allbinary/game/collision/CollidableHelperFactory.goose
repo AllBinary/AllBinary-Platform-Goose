@@ -40,7 +40,7 @@ recursive fn CollidableHelperFactory__new_0() -> i64 {
 }
 recursive fn CollidableHelperFactory__s_getInstance_0() -> i64 {
     CollidableHelperFactory__clinit();
-        if jt(jm_isFeature_1(Features__s_getInstance_0(), jgetf_COLLISIONS_WITH_SOURCE(GameFeatureFactory__s_getInstance_0()))) {
+        if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_COLLISIONS_WITH_SOURCE(GameFeatureFactory__s_getInstance_0()))) {
             return CollisionHelper__new_1(AllBinaryLayer__sget_NULL_ALLBINARY_LAYER());
         } else {
             return SourceCollisionHelper__new_1(AllBinaryLayer__sget_NULL_ALLBINARY_LAYER());

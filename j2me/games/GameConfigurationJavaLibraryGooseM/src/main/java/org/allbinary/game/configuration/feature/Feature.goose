@@ -37,9 +37,9 @@ recursive fn Feature__init_1(this: i64, p_name: i64) -> i64 {
     if jexc != 0 { return 0; }
     Feature__initFields(this);
         Feature__uset_name(this, l_name);
-        Feature__s_add_2(l_name, this);
+        Feature__s_add_2__hSO(l_name, this);
         if jexc != 0 { return 0; }
-        jm_add_1(ChangedGameFeatureListener__s_getInstance_0(), this);
+        jm_add_1__hO(ChangedGameFeatureListener__s_getInstance_0(), this);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -50,17 +50,17 @@ recursive fn Feature__new_1(p_name: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn Feature__s_getInstance_1(p_name: i64) -> i64 {
+recursive fn Feature__s_getInstance_1__pS(p_name: i64) -> i64 {
     Feature__clinit();
     var l_name: i64 = p_name;
-        return jm_get_1(Feature__sget_hashtable(), l_name);
+        return jm_get_1__hS(Feature__sget_hashtable(), l_name);
     return 0;
 }
-recursive fn Feature__s_add_2(p_name: i64, p_gameFeature: i64) -> i64 {
+recursive fn Feature__s_add_2__pSO(p_name: i64, p_gameFeature: i64) -> i64 {
     Feature__clinit();
     var l_name: i64 = p_name;
     var l_gameFeature: i64 = p_gameFeature;
-        jm_put_2(Feature__sget_hashtable(), l_name, l_gameFeature);
+        jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature);
         if jexc != 0 { return 0; }
     return 0;
 }

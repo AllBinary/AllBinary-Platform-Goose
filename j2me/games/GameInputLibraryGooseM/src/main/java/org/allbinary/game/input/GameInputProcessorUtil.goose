@@ -38,7 +38,7 @@ recursive fn GameInputProcessorUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameInputProcessorUtil__s_init_1(p_inputProcessorArray: i64) -> i64 {
+recursive fn GameInputProcessorUtil__s_init_1__pA(p_inputProcessorArray: i64) -> i64 {
     GameInputProcessorUtil__clinit();
     var l_inputProcessorArray: i64 = p_inputProcessorArray;
         var l_noInputProcessor: i64 = GameInputProcessor__s_getInstance_0();
@@ -47,12 +47,12 @@ recursive fn GameInputProcessorUtil__s_init_1(p_inputProcessorArray: i64) -> i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66214 = true;
+            var jfirst_N66220 = true;
             loop {
-                if !jfirst_N66214 {
+                if !jfirst_N66220 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66214 = false;
+                jfirst_N66220 = false;
                 if !jt(jb(l_index < l_total)) { break; }
             var l_inputProcessorCanBeNull: i64 = jr_aget(l_inputProcessorArray, l_index);
             if jexc != 0 { break; }

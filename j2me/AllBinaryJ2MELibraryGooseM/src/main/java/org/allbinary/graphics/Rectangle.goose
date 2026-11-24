@@ -50,7 +50,7 @@ recursive fn Rectangle__m_getPoint_0(this: i64) -> i64 {
         return Rectangle__uget_point(this);
     return 0;
 }
-recursive fn Rectangle__m_setPoint_1(this: i64, p_point: i64) -> i64 {
+recursive fn Rectangle__m_setPoint_1__pO(this: i64, p_point: i64) -> i64 {
     var l_point: i64 = p_point;
         Rectangle__uset_point(this, l_point);
     return 0;
@@ -67,7 +67,7 @@ recursive fn Rectangle__m_getWidth_0(this: i64) -> i64 {
         return Rectangle__uget_width(this);
     return 0;
 }
-recursive fn Rectangle__m_setWidth_1(this: i64, p_width: i64) -> i64 {
+recursive fn Rectangle__m_setWidth_1__pI(this: i64, p_width: i64) -> i64 {
     var l_width: i64 = p_width;
         Rectangle__uset_width(this, l_width);
     return 0;
@@ -76,7 +76,7 @@ recursive fn Rectangle__m_getHeight_0(this: i64) -> i64 {
         return Rectangle__uget_height(this);
     return 0;
 }
-recursive fn Rectangle__m_setHeight_1(this: i64, p_height: i64) -> i64 {
+recursive fn Rectangle__m_setHeight_1__pI(this: i64, p_height: i64) -> i64 {
     var l_height: i64 = p_height;
         Rectangle__uset_height(this, l_height);
     return 0;
@@ -84,27 +84,27 @@ recursive fn Rectangle__m_setHeight_1(this: i64, p_height: i64) -> i64 {
 recursive fn Rectangle__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_0(jm_getPoint_0(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getPoint_0(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_WIDTH_LABEL(CommonLabels__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(CommonLabels__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_getWidth_0(this));
+        jm_appendint_1__hI(l_stringBuffer, jm_getWidth_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_HEIGHT_LABEL(CommonLabels__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(CommonLabels__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_getHeight_0(this));
+        jm_appendint_1__hI(l_stringBuffer, jm_getHeight_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" MaxX: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" MaxX: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_getMaxX_0(this));
+        jm_appendint_1__hI(l_stringBuffer, jm_getMaxX_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" MaxY: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" MaxY: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_getMaxY_0(this));
+        jm_appendint_1__hI(l_stringBuffer, jm_getMaxY_0(this));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

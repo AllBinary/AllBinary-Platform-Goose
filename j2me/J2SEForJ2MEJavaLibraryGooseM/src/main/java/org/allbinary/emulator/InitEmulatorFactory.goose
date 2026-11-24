@@ -50,7 +50,7 @@ recursive fn InitEmulatorFactory__s_getInstance_0() -> i64 {
         return InitEmulatorFactory__sget_instance();
     return 0;
 }
-recursive fn InitEmulatorFactory__m_setInitEmulator_1(this: i64, p_initEmulator: i64) -> i64 {
+recursive fn InitEmulatorFactory__m_setInitEmulator_1__pZ(this: i64, p_initEmulator: i64) -> i64 {
     var l_initEmulator: i64 = p_initEmulator;
         InitEmulatorFactory__uset_initEmulator(this, l_initEmulator);
     return 0;

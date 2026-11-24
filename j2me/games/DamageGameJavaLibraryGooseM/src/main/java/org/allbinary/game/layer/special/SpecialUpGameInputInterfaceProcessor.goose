@@ -40,7 +40,7 @@ recursive fn SpecialUpGameInputInterfaceProcessor__new_1(p_collidableDestroyable
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SpecialUpGameInputInterfaceProcessor__m_processEvent_2(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn SpecialUpGameInputInterfaceProcessor__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
         jm_up_0(SpecialUpGameInputInterfaceProcessor__uget_specialGameInputInterface(this));

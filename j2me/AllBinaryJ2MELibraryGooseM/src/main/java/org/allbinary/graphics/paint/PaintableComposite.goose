@@ -42,36 +42,36 @@ recursive fn PaintableComposite__new_1(p_paintableArray: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PaintableComposite__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn PaintableComposite__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         if true {
             var l_index: i64 = ji(jr_alen(PaintableComposite__uget_paintableArray(this)) - 1);
-            var jfirst_N65820 = true;
+            var jfirst_N66332 = true;
             loop {
-                if !jfirst_N65820 {
+                if !jfirst_N66332 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N65820 = false;
+                jfirst_N66332 = false;
                 if !jt(jb(l_index >= 0)) { break; }
-            jm_paint_1(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
+            jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PaintableComposite__m_paintThreed_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn PaintableComposite__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         if true {
             var l_index: i64 = ji(jr_alen(PaintableComposite__uget_paintableArray(this)) - 1);
-            var jfirst_N66023 = true;
+            var jfirst_N66535 = true;
             loop {
-                if !jfirst_N66023 {
+                if !jfirst_N66535 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66023 = false;
+                jfirst_N66535 = false;
                 if !jt(jb(l_index >= 0)) { break; }
-            jm_paintThreed_1(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
+            jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
             if jexc != 0 { break; }
             }
         }

@@ -44,7 +44,7 @@ recursive fn MineCountedPickedUpLayerInterfaceFactory__s_init_0() -> i64 {
     return 0;
 }
 recursive fn MineCountedPickedUpLayerInterfaceFactory__init_0(this: i64) -> i64 {
-        CountedPickedUpLayerInterfaceFactory__init_3(this, jgetf_MINE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3(jm_getInstance_1(jm_get_1(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_DROP_ICON_RESOURCE(MineWeaponResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1(jm_get_1(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_DROP_RESOURCE(MineWeaponResources__s_getInstance_0())), 0));
+        CountedPickedUpLayerInterfaceFactory__init_3(this, jgetf_MINE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_DROP_ICON_RESOURCE(MineWeaponResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_DROP_RESOURCE(MineWeaponResources__s_getInstance_0())), 0));
         if jexc != 0 { return 0; }
         MineCountedPickedUpLayerInterfaceFactory__initFields(this);
     return 0;
@@ -65,17 +65,17 @@ recursive fn MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0(this: i64) -
         return 3;
     return 0;
 }
-recursive fn MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4(this: i64, p_hashtable: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+recursive fn MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this: i64, p_hashtable: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
     var l_hashtable: i64 = p_hashtable;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;
-        var l_sourceLayerInterface: i64 = jm_get_1(l_hashtable, jm_getAt_1(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0));
+        var l_sourceLayerInterface: i64 = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0));
         if jexc != 0 { return 0; }
-        var l_angle: i64 = jm_get_1(l_hashtable, jm_getAt_1(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1));
+        var l_angle: i64 = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1));
         if jexc != 0 { return 0; }
         var l_scoreableInterface: i64 = l_sourceLayerInterface;
-        return jm_getInstanceWeaponLayer_8(MineCountedPickedUpLayerInterfaceFactory__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, l_x, l_y, l_z, ji(jm_intValue_0(l_angle)), 0, MineCountedPickedUpLayerInterfaceFactory__uget_weaponProperties(this), l_scoreableInterface);
+        return jm_getInstanceWeaponLayer_8__hOIIIIIOO(MineCountedPickedUpLayerInterfaceFactory__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, l_x, l_y, l_z, ji(jm_intValue_0(l_angle)), 0, MineCountedPickedUpLayerInterfaceFactory__uget_weaponProperties(this), l_scoreableInterface);
     return 0;
 }
 

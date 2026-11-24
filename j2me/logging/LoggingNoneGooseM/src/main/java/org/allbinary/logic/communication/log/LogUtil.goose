@@ -48,23 +48,23 @@ recursive fn LogUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LogUtil__m_putP_1(this: i64, p_log: i64) -> i64 {
+recursive fn LogUtil__m_putP_1__pO(this: i64, p_log: i64) -> i64 {
     var l_log: i64 = p_log;
     return 0;
 }
-recursive fn LogUtil__m_putF_3(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64) -> i64 {
+recursive fn LogUtil__m_putF_3__pSOS(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64) -> i64 {
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
     return 0;
 }
-recursive fn LogUtil__m_putFS_3(this: i64, p_specialMessage: i64, p_className: i64, p_functionName: i64) -> i64 {
+recursive fn LogUtil__m_putFS_3__pSSS(this: i64, p_specialMessage: i64, p_className: i64, p_functionName: i64) -> i64 {
     var l_specialMessage: i64 = p_specialMessage;
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
     return 0;
 }
-recursive fn LogUtil__m_put_4(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
+recursive fn LogUtil__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;

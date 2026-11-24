@@ -53,11 +53,11 @@ recursive fn IndexedAnimation__m_getAnimationBehavior_0(this: i64) -> i64 {
 recursive fn IndexedAnimation__m_reset_0(this: i64) -> i64 {
         jm_reset_0(IndexedAnimation__uget_animationBehaviorP(this));
         if jexc != 0 { return 0; }
-        jm_setFrame_1(this, 0);
+        jm_setFrame_1__hI(this, 0);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn IndexedAnimation__m_setFrame_1(this: i64, p_index: i64) -> i64 {
+recursive fn IndexedAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
     return 0;
 }
@@ -85,7 +85,7 @@ recursive fn IndexedAnimation__m_isLastFrame_0(this: i64) -> i64 {
         }
     return 0;
 }
-recursive fn IndexedAnimation__m_setSequence_1(this: i64, p_sequence: i64) -> i64 {
+recursive fn IndexedAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) -> i64 {
     var l_sequence: i64 = p_sequence;
     return 0;
 }
@@ -93,13 +93,13 @@ recursive fn IndexedAnimation__m_getSequence_0(this: i64) -> i64 {
         return PrimitiveIntUtil__s_getArrayInstance_0();
     return 0;
 }
-recursive fn IndexedAnimation__m_setState_1(this: i64, p_indexedAnimation: i64) -> i64 {
+recursive fn IndexedAnimation__m_setState_1__pO(this: i64, p_indexedAnimation: i64) -> i64 {
     var l_indexedAnimation: i64 = p_indexedAnimation;
-        jm_setFrame_1(this, jm_getFrame_0(l_indexedAnimation));
+        jm_setFrame_1__hI(this, jm_getFrame_0(l_indexedAnimation));
         if jexc != 0 { return 0; }
-        jm_setDx_1(this, jm_getDx_0(l_indexedAnimation));
+        jm_setDx_1__hI(this, jm_getDx_0(l_indexedAnimation));
         if jexc != 0 { return 0; }
-        jm_setDy_1(this, jm_getDy_0(l_indexedAnimation));
+        jm_setDy_1__hI(this, jm_getDy_0(l_indexedAnimation));
         if jexc != 0 { return 0; }
     return 0;
 }

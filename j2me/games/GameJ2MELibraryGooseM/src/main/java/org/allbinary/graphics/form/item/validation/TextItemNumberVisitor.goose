@@ -42,17 +42,17 @@ recursive fn TextItemNumberVisitor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TextItemNumberVisitor__m_visit_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn TextItemNumberVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         var l_value: i64 = l_anyType;
         if jt(jb(jm_length_0(l_value) < 2)) {
             var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
-            if jt(jm_isNumber_1(l_stringValidationUtil, l_value)) {
+            if jt(jm_isNumber_1__hS(l_stringValidationUtil, l_value)) {
                 return jgetf_TRUE(BooleanFactory__s_getInstance_0());
             } else {
                 loop {
-                    jm_fireError_1(TextNotificationUtil__s_getInstance_0(), jr_str("Numbers Only"));
+                    jm_fireError_1__hS(TextNotificationUtil__s_getInstance_0(), jr_str("Numbers Only"));
                     if jexc != 0 { break; }
                     break;
                 }
@@ -61,7 +61,7 @@ recursive fn TextItemNumberVisitor__m_visit_1(this: i64, p_anyType: i64) -> i64 
                     jexc = 0;
                     var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                     if jexc != 0 { return 0; }
-                    jm_put_4(TextItemNumberVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e);
+                    jm_put_4__hSOSU(TextItemNumberVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e);
                     if jexc != 0 { return 0; }
                 }
                 if jexc != 0 { return 0; }

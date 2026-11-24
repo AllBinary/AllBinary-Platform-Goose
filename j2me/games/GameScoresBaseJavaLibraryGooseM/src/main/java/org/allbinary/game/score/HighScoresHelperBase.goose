@@ -43,17 +43,17 @@ recursive fn HighScoresHelperBase__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HighScoresHelperBase__m_setHighScoresArray_1(this: i64, p_highScoresArrayP: i64) -> i64 {
+recursive fn HighScoresHelperBase__m_setHighScoresArray_1__pA(this: i64, p_highScoresArrayP: i64) -> i64 {
     var l_highScoresArrayP: i64 = p_highScoresArrayP;
         if jt(jb(l_highScoresArrayP != 0)) {
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_putF_3(HighScoresHelperBase__uget_logUtil(this), jm_toString_0(jm_appendint_1(jm_append_1(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_highScoresArrayP))), this, jr_str("setHighScoresArray"));
+            jm_putF_3__hSOS(HighScoresHelperBase__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_highScoresArrayP))), this, jr_str("setHighScoresArray"));
             if jexc != 0 { return 0; }
         } else {
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_putF_3(HighScoresHelperBase__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str("setHighScoresArray"));
+            jm_putF_3__hSOS(HighScoresHelperBase__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str("setHighScoresArray"));
             if jexc != 0 { return 0; }
         }
         HighScoresHelperBase__uset_highScoresArrayP(this, l_highScoresArrayP);
@@ -68,7 +68,7 @@ recursive fn HighScoresHelperBase__m_isAnyHighScores_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HighScoresHelperBase__m_setSelectedHighScores_1(this: i64, p_selectedHighScores: i64) -> i64 {
+recursive fn HighScoresHelperBase__m_setSelectedHighScores_1__pO(this: i64, p_selectedHighScores: i64) -> i64 {
     var l_selectedHighScores: i64 = p_selectedHighScores;
     return 0;
 }

@@ -44,7 +44,7 @@ recursive fn TestingInputSingleton__init_0(this: i64) -> i64 {
         AllBinaryGameLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), ViewPosition__s_getInstanceD_0());
         if jexc != 0 { return 0; }
         TestingInputSingleton__initFields(this);
-        GameInputProcessorUtil__s_init_1(TestingInputSingleton__uget_inputProcessorArray(this));
+        GameInputProcessorUtil__s_init_1__hA(TestingInputSingleton__uget_inputProcessorArray(this));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -58,7 +58,7 @@ recursive fn TestingInputSingleton__new_0() -> i64 {
 recursive fn TestingInputSingleton__m_initInputProcessors_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn TestingInputSingleton__m_initInputProcessorsForTestInput_1(this: i64, p_aTestInputInterface: i64) -> i64 {
+recursive fn TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this: i64, p_aTestInputInterface: i64) -> i64 {
     var l_aTestInputInterface: i64 = p_aTestInputInterface;
         var l_testInputInterface: i64 = l_aTestInputInterface;
         TestingInputSingleton__uset_testInputPaintable(this, l_testInputInterface);
@@ -74,11 +74,11 @@ recursive fn TestingInputSingleton__m_initInputProcessorsForTestInput_1(this: i6
         if jexc != 0 { return 0; }
         jr_aset(TestingInputSingleton__uget_inputProcessorArray(this), Canvas__sget_KEY_NUM9(), TestingInputSingleton_6__new_2(this, l_testInputInterface));
         if jexc != 0 { return 0; }
-        GameInputProcessorUtil__s_init_1(TestingInputSingleton__uget_inputProcessorArray(this));
+        GameInputProcessorUtil__s_init_1__hA(TestingInputSingleton__uget_inputProcessorArray(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TestingInputSingleton__m_processInputList_2(this: i64, p_allbinaryLayerManager: i64, p_list: i64) -> i64 {
+recursive fn TestingInputSingleton__m_processInputList_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_list: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_list: i64 = p_list;
         var l_key: i64 = 0;
@@ -87,35 +87,35 @@ recursive fn TestingInputSingleton__m_processInputList_2(this: i64, p_allbinaryL
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70540 = true;
+            var jfirst_N72113 = true;
             loop {
-                if !jfirst_N70540 {
+                if !jfirst_N72113 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70540 = false;
+                jfirst_N72113 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameKeyEvent = (jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }
             l_key = jm_getKey_0(l_gameKeyEvent);
             if jexc != 0 { break; }
-            jm_processEvent_2(jr_aget(TestingInputSingleton__uget_inputProcessorArray(this), l_key), l_allbinaryLayerManager, GameKeyEvent__sget_NONE());
+            jm_processEvent_2__hOU(jr_aget(TestingInputSingleton__uget_inputProcessorArray(this), l_key), l_allbinaryLayerManager, GameKeyEvent__sget_NONE());
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TestingInputSingleton__m_processInput_1(this: i64, p_allbinaryLayerManager: i64) -> i64 {
+recursive fn TestingInputSingleton__m_processInput_1__pO(this: i64, p_allbinaryLayerManager: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
-        jm_processInputList_2(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this));
+        jm_processInputList_2__hOU(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this));
         if jexc != 0 { return 0; }
         jm_clear_0(jm_getGameKeyEventList_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TestingInputSingleton__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn TestingInputSingleton__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paint_1(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
+        jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -141,7 +141,7 @@ recursive fn TestingInputSingleton_1__new_2(p_jouter: i64, p_c_testInputInterfac
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TestingInputSingleton_1__m_processEvent_2(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn TestingInputSingleton_1__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
                 jm_up_0(TestingInputSingleton_1__uget_c_testInputInterface(this));
@@ -166,7 +166,7 @@ recursive fn TestingInputSingleton_2__new_2(p_jouter: i64, p_c_testInputInterfac
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TestingInputSingleton_2__m_processEvent_2(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn TestingInputSingleton_2__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
                 jm_down_0(TestingInputSingleton_2__uget_c_testInputInterface(this));
@@ -191,7 +191,7 @@ recursive fn TestingInputSingleton_3__new_2(p_jouter: i64, p_c_testInputInterfac
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TestingInputSingleton_3__m_processEvent_2(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn TestingInputSingleton_3__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
                 jm_left_0(TestingInputSingleton_3__uget_c_testInputInterface(this));
@@ -216,7 +216,7 @@ recursive fn TestingInputSingleton_4__new_2(p_jouter: i64, p_c_testInputInterfac
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TestingInputSingleton_4__m_processEvent_2(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn TestingInputSingleton_4__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
                 jm_right_0(TestingInputSingleton_4__uget_c_testInputInterface(this));
@@ -241,7 +241,7 @@ recursive fn TestingInputSingleton_5__new_2(p_jouter: i64, p_c_testInputInterfac
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TestingInputSingleton_5__m_processEvent_2(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn TestingInputSingleton_5__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
                 jm_strafeLeft_0(TestingInputSingleton_5__uget_c_testInputInterface(this));
@@ -266,7 +266,7 @@ recursive fn TestingInputSingleton_6__new_2(p_jouter: i64, p_c_testInputInterfac
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TestingInputSingleton_6__m_processEvent_2(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn TestingInputSingleton_6__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
                 jm_strafeRight_0(TestingInputSingleton_6__uget_c_testInputInterface(this));

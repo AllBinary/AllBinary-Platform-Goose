@@ -33,7 +33,7 @@ recursive fn SaveGameForm__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn SaveGameForm__s_createForm_4(p_commandListener: i64, p_title: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
+recursive fn SaveGameForm__s_createForm_4__pOSOO(p_commandListener: i64, p_title: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
     SaveGameForm__clinit();
     var l_commandListener: i64 = p_commandListener;
     var l_title: i64 = p_title;
@@ -57,13 +57,13 @@ recursive fn SaveGameForm__init_4(this: i64, p_commandListener: i64, p_title: i6
         CommandForm__init_4(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
         if jexc != 0 { return 0; }
         SaveGameForm__initFields(this);
-        jm_putF_3(SaveGameForm__uget_logUtil(this), jgetf_START(SaveGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SaveGameForm__uget_commonStrings(this)));
+        jm_putF_3__hSOS(SaveGameForm__uget_logUtil(this), jgetf_START(SaveGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SaveGameForm__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         var l_timeString: i64 = jr_strOfLong(jm_currentTimeMillis_0(ABSystemWrapper__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_appendItem_2(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str("Name: "), l_timeString, 30, TextField__sget_ANY()));
+        jm_appendItem_2__hOO(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str("Name: "), l_timeString, 30, TextField__sget_ANY()));
         if jexc != 0 { return 0; }
-        jm_initCommands_1(this, l_commandListener);
+        jm_initCommands_1__hO(this, l_commandListener);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -74,17 +74,17 @@ recursive fn SaveGameForm__new_4(p_commandListener: i64, p_title: i64, p_backgro
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SaveGameForm__m_initCommands_1(this: i64, p_cmdListener: i64) -> i64 {
+recursive fn SaveGameForm__m_initCommands_1__pO(this: i64, p_cmdListener: i64) -> i64 {
     var l_cmdListener: i64 = p_cmdListener;
         var l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         jm_removeAllCommands_0(this);
         if jexc != 0 { return 0; }
-        jm_addCommand_1(this, jgetf_SAVE(l_gameCommandsFactory));
+        jm_addCommand_1__hU(this, jgetf_SAVE(l_gameCommandsFactory));
         if jexc != 0 { return 0; }
-        jm_addCommand_1(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory));
+        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory));
         if jexc != 0 { return 0; }
-        jm_setCommandListener_1(this, l_cmdListener);
+        jm_setCommandListener_1__hO(this, l_cmdListener);
         if jexc != 0 { return 0; }
     return 0;
 }

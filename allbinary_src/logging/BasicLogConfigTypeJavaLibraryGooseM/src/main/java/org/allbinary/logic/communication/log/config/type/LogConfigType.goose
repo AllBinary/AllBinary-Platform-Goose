@@ -52,12 +52,12 @@ recursive fn LogConfigType__m_getDescription_0(this: i64) -> i64 {
         return LogConfigType__uget_description(this);
     return 0;
 }
-recursive fn LogConfigType__m_setName_1(this: i64, p_value: i64) -> i64 {
+recursive fn LogConfigType__m_setName_1__pS(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         LogConfigType__uset_name(this, l_value);
     return 0;
 }
-recursive fn LogConfigType__m_setDescription_1(this: i64, p_value: i64) -> i64 {
+recursive fn LogConfigType__m_setDescription_1__pS(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         LogConfigType__uset_description(this, l_value);
     return 0;

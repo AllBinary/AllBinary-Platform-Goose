@@ -47,7 +47,7 @@ recursive fn LocationPaintable__s_getInstance_0() -> i64 {
         return LocationPaintable__sget_instance();
     return 0;
 }
-recursive fn LocationPaintable__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn LocationPaintable__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

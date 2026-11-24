@@ -25,7 +25,7 @@ recursive fn HighScoresHelper__clinit() -> i64 {
     return 0;
 }
 recursive fn HighScoresHelper__initFields(this: i64) -> i64 {
-    HighScoresHelper__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstanceAt_2(0, 0));
+    HighScoresHelper__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstanceAt_2__hII(0, 0));
     if jexc != 0 { return 0; }
     HighScoresHelper__uset_lastIndex(this, (-1));
     if jexc != 0 { return 0; }
@@ -43,11 +43,11 @@ recursive fn HighScoresHelper__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HighScoresHelper__m_setHighScoresArray_1(this: i64, p_highScoresArrayP: i64) -> i64 {
+recursive fn HighScoresHelper__m_setHighScoresArray_1__pA(this: i64, p_highScoresArrayP: i64) -> i64 {
     var l_highScoresArrayP: i64 = p_highScoresArrayP;
-        HighScoresHelperBase__m_setHighScoresArray_1(this, l_highScoresArrayP);
+        HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP);
         if jexc != 0 { return 0; }
-        jm_setSize_1(HighScoresHelper__uget_circularIndexUtil(this), jr_alen(HighScoresHelper__uget_highScoresArrayP(this)));
+        jm_setSize_1__hI(HighScoresHelper__uget_circularIndexUtil(this), jr_alen(HighScoresHelper__uget_highScoresArrayP(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -76,12 +76,12 @@ recursive fn HighScoresHelper__m_isAnyHighScores_0(this: i64) -> i64 {
         var l_highScores: i64 = 0;
         if true {
             var l_index: i64 = ji(jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) - 1);
-            var jfirst_N66930 = true;
+            var jfirst_N66939 = true;
             loop {
-                if !jfirst_N66930 {
+                if !jfirst_N66939 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66930 = false;
+                jfirst_N66939 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_highScores = jr_aget(HighScoresHelper__uget_highScoresArrayP(this), l_index);
             if jexc != 0 { break; }

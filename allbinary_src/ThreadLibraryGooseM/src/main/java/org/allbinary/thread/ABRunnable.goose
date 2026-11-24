@@ -41,7 +41,7 @@ recursive fn ABRunnable__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ABRunnable__m_setThread_1(this: i64, p_thread: i64) -> i64 {
+recursive fn ABRunnable__m_setThread_1__pO(this: i64, p_thread: i64) -> i64 {
     var l_thread: i64 = p_thread;
     return 0;
 }
@@ -49,7 +49,7 @@ recursive fn ABRunnable__m_isRunning_0(this: i64) -> i64 {
         return ABRunnable__uget_running(this);
     return 0;
 }
-recursive fn ABRunnable__m_setRunning_1(this: i64, p_running: i64) -> i64 {
+recursive fn ABRunnable__m_setRunning_1__pZ(this: i64, p_running: i64) -> i64 {
     var l_running: i64 = p_running;
         ABRunnable__uset_running(this, l_running);
     return 0;

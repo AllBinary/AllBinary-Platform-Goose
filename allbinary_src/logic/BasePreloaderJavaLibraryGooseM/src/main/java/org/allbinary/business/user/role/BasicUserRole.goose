@@ -56,7 +56,7 @@ recursive fn BasicUserRole__init_5(this: i64, p_aRole: i64, p_aDisplayValue: i64
         BasicUserRole__uset_displayValue(this, l_aDisplayValue);
         BasicUserRole__uset_sessionTimeout(this, l_aSessionTimeout);
         BasicUserRole__uset_sessionInactivityTimeout(this, l_aSessionInactivityTimeout);
-        jm_add_1(jgetf_roleVector(BasicUserRoles__s_getInstance_0()), this);
+        jm_add_1__hO(jgetf_roleVector(BasicUserRoles__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -83,7 +83,7 @@ recursive fn BasicUserRole__m_getSessionInactivityTimeout_0(this: i64) -> i64 {
         return BasicUserRole__uget_sessionInactivityTimeout(this);
     return 0;
 }
-recursive fn BasicUserRole__m_equals_1(this: i64, p_basicUserRole: i64) -> i64 {
+recursive fn BasicUserRole__m_equals_1__pO(this: i64, p_basicUserRole: i64) -> i64 {
     var l_basicUserRole: i64 = p_basicUserRole;
         if jt(jb(jm_getRoleId_0(this) == jm_getRoleId_0(l_basicUserRole))) {
             return 1;

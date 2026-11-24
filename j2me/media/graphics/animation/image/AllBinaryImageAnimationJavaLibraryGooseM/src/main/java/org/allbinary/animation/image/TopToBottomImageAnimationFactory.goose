@@ -42,9 +42,9 @@ recursive fn TopToBottomImageAnimationFactory__new_3(p_image: i64, p_sequenceArr
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TopToBottomImageAnimationFactory__m_getInstance_1(this: i64, p_instanceId: i64) -> i64 {
+recursive fn TopToBottomImageAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
     var l_instanceId: i64 = p_instanceId;
-        var l_scaledImage: i64 = jm_createImage_5(TopToBottomImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(TopToBottomImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(TopToBottomImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(TopToBottomImageAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(TopToBottomImageAnimationFactory__uget_scaleProperties(this)));
+        var l_scaledImage: i64 = jm_createImage_5__hUIIII(TopToBottomImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(TopToBottomImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(TopToBottomImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(TopToBottomImageAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(TopToBottomImageAnimationFactory__uget_scaleProperties(this)));
         if jexc != 0 { return 0; }
         return TopToBottomImageAnimation__new_3(l_scaledImage, jm_getSequenceArray_0(this), jm_getOrCreateInstance_0(TopToBottomImageAnimationFactory__uget_animationBehaviorFactory(this)));
     return 0;

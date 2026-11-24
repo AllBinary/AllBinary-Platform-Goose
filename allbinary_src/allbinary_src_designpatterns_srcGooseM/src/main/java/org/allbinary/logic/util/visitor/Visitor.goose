@@ -45,7 +45,7 @@ recursive fn Visitor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn Visitor__m_visit_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn Visitor__m_visit_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(this));
     return 0;

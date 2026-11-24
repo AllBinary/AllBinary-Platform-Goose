@@ -44,7 +44,7 @@ recursive fn LimitCommandsVisitor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LimitCommandsVisitor__m_visit_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn LimitCommandsVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         var l_command: i64 = l_anyType;
         var l_booleanFactory: i64 = BooleanFactory__s_getInstance_0();

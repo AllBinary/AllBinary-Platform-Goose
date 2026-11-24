@@ -44,11 +44,11 @@ recursive fn MainGameDemoStatePaintable__new_2(p_ownershipPaintableInterface: i6
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn MainGameDemoStatePaintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn MainGameDemoStatePaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paint_1(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics);
+        jm_paint_1__hO(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics);
         if jexc != 0 { return 0; }
-        jm_paint_1(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics);
+        jm_paint_1__hO(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }

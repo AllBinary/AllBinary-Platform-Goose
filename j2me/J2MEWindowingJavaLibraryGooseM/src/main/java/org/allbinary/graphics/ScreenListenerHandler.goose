@@ -50,14 +50,14 @@ recursive fn ScreenListenerHandler__s_getInstance_0() -> i64 {
         return ScreenListenerHandler__sget_instance();
     return 0;
 }
-recursive fn ScreenListenerHandler__m_setListener_1(this: i64, p_screenListenerInterface: i64) -> i64 {
+recursive fn ScreenListenerHandler__m_setListener_1__pO(this: i64, p_screenListenerInterface: i64) -> i64 {
     var l_screenListenerInterface: i64 = p_screenListenerInterface;
         ScreenListenerHandler__uset_screenListenerInterface(this, l_screenListenerInterface);
     return 0;
 }
-recursive fn ScreenListenerHandler__m_fireWithState_1(this: i64, p_isFullScreen: i64) -> i64 {
+recursive fn ScreenListenerHandler__m_fireWithState_1__pZ(this: i64, p_isFullScreen: i64) -> i64 {
     var l_isFullScreen: i64 = p_isFullScreen;
-        jm_onFullScreen_1(ScreenListenerHandler__uget_screenListenerInterface(this), l_isFullScreen);
+        jm_onFullScreen_1__hZ(ScreenListenerHandler__uget_screenListenerInterface(this), l_isFullScreen);
         if jexc != 0 { return 0; }
     return 0;
 }

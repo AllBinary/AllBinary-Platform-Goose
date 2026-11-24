@@ -50,17 +50,17 @@ recursive fn BasicGameResources__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicGameResources__m_init_2(this: i64, p_ROOT: i64, p_SIZE: i64) -> i64 {
+recursive fn BasicGameResources__m_init_2__pSA(this: i64, p_ROOT: i64, p_SIZE: i64) -> i64 {
     var l_ROOT: i64 = p_ROOT;
     var l_SIZE: i64 = p_SIZE;
         loop {
             var l_scale: i64 = jm_intValue_0(jm_getValue_0(jgetf_SCALE(GameConfigurationCentral__s_getInstance_0())));
             if jexc != 0 { break; }
             if jt(jb(jt(jb(l_scale > 1)) && jt(jb(ji(l_scale - 1) < jr_alen(l_SIZE))))) {
-                jm_append_2(this, l_ROOT, jr_aget(l_SIZE, ji(l_scale - 1)));
+                jm_append_2__hSO(this, l_ROOT, jr_aget(l_SIZE, ji(l_scale - 1)));
                 if jexc != 0 { break; }
             } else {
-                jthrow(Exception__new_1(jm_toString_0(jm_appendint_1(jm_append_1(StringMaker__new_0(), jr_str("Invalid Value: ")), l_scale))));
+                jthrow(Exception__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Invalid Value: ")), l_scale))));
                 if jexc != 0 { break; }
             }
             break;
@@ -70,37 +70,37 @@ recursive fn BasicGameResources__m_init_2(this: i64, p_ROOT: i64, p_SIZE: i64) -
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(BasicGameResources__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
+            jm_put_4__hSOSU(BasicGameResources__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicGameResources__m_append_2(this: i64, p_ROOT: i64, p_sizeString: i64) -> i64 {
+recursive fn BasicGameResources__m_append_2__pSS(this: i64, p_ROOT: i64, p_sizeString: i64) -> i64 {
     var l_ROOT: i64 = p_ROOT;
     var l_sizeString: i64 = p_sizeString;
         var l_DESTROY: i64 = jr_str("_destroy");
         var l_string: i64 = jm_getString_0(this);
         if jexc != 0 { return 0; }
-        jm_delete_2(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()));
+        jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()));
         if jexc != 0 { return 0; }
-        jm_append_1(BasicGameResources__sget_stringBuffer(), l_ROOT);
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT);
         if jexc != 0 { return 0; }
-        jm_append_1(BasicGameResources__sget_stringBuffer(), l_string);
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string);
         if jexc != 0 { return 0; }
-        jm_append_1(BasicGameResources__sget_stringBuffer(), l_sizeString);
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_sizeString);
         if jexc != 0 { return 0; }
         BasicGameResources__uset_RESOURCE(this, jm_toString_0(BasicGameResources__sget_stringBuffer()));
         if jexc != 0 { return 0; }
-        jm_delete_2(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()));
+        jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer()));
         if jexc != 0 { return 0; }
-        jm_append_1(BasicGameResources__sget_stringBuffer(), l_ROOT);
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT);
         if jexc != 0 { return 0; }
-        jm_append_1(BasicGameResources__sget_stringBuffer(), l_DESTROY);
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_DESTROY);
         if jexc != 0 { return 0; }
-        jm_append_1(BasicGameResources__sget_stringBuffer(), l_string);
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string);
         if jexc != 0 { return 0; }
-        jm_append_1(BasicGameResources__sget_stringBuffer(), l_sizeString);
+        jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_sizeString);
         if jexc != 0 { return 0; }
         BasicGameResources__uset_RESOURCE_DESTROY(this, jm_toString_0(BasicGameResources__sget_stringBuffer()));
         if jexc != 0 { return 0; }

@@ -42,21 +42,21 @@ recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__new_1(p_basicAnima
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1(this: i64, p_instanceId: i64) -> i64 {
+recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
     var l_instanceId: i64 = p_instanceId;
-        return jm_getInstance_1(NullAnimationFactory__s_getFactoryInstance_0(), 0);
+        return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
     return 0;
 }
 recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFactoryInterfaceArray_0(this: i64) -> i64 {
         return BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray(this);
     return 0;
 }
-recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1(this: i64, p_basicAnimationInterfaceFactoryInterfaceArray: i64) -> i64 {
+recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA(this: i64, p_basicAnimationInterfaceFactoryInterfaceArray: i64) -> i64 {
     var l_basicAnimationInterfaceFactoryInterfaceArray: i64 = p_basicAnimationInterfaceFactoryInterfaceArray;
         BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray);
     return 0;
 }
-recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1(this: i64, p_scaleProperties: i64) -> i64 {
+recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
     var l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }

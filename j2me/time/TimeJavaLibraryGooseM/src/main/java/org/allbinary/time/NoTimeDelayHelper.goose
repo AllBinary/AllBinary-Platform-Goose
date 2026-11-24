@@ -47,17 +47,17 @@ recursive fn NoTimeDelayHelper__m_isTimeTNT_0(this: i64) -> i64 {
         return 1;
     return 0;
 }
-recursive fn NoTimeDelayHelper__m_isTimeSinceTNT_1(this: i64, p_delay: i64) -> i64 {
+recursive fn NoTimeDelayHelper__m_isTimeSinceTNT_1__pI(this: i64, p_delay: i64) -> i64 {
     var l_delay: i64 = p_delay;
         return 1;
     return 0;
 }
-recursive fn NoTimeDelayHelper__m_isTime_1(this: i64, p_currentTime: i64) -> i64 {
+recursive fn NoTimeDelayHelper__m_isTime_1__pL(this: i64, p_currentTime: i64) -> i64 {
     var l_currentTime: i64 = p_currentTime;
         return 1;
     return 0;
 }
-recursive fn NoTimeDelayHelper__m_isTimeSince_2(this: i64, p_delay: i64, p_currentTime: i64) -> i64 {
+recursive fn NoTimeDelayHelper__m_isTimeSince_2__pIL(this: i64, p_delay: i64, p_currentTime: i64) -> i64 {
     var l_delay: i64 = p_delay;
     var l_currentTime: i64 = p_currentTime;
         return 1;

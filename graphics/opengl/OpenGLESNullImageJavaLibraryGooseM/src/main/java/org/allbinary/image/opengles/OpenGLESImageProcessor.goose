@@ -47,24 +47,24 @@ recursive fn OpenGLESImageProcessor__s_getInstance_0() -> i64 {
         return OpenGLESImageProcessor__sget_instance();
     return 0;
 }
-recursive fn OpenGLESImageProcessor__m_translate_3(this: i64, p_gl: i64, p_translateX: i64, p_translateY: i64) -> i64 {
+recursive fn OpenGLESImageProcessor__m_translate_3__pODD(this: i64, p_gl: i64, p_translateX: i64, p_translateY: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_translateX: i64 = p_translateX;
     var l_translateY: i64 = p_translateY;
     return 0;
 }
-recursive fn OpenGLESImageProcessor__m_rotate_2(this: i64, p_gl: i64, p_angle: i64) -> i64 {
+recursive fn OpenGLESImageProcessor__m_rotate_2__pOD(this: i64, p_gl: i64, p_angle: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_angle: i64 = p_angle;
     return 0;
 }
-recursive fn OpenGLESImageProcessor__m_scale_3(this: i64, p_gl: i64, p_scaleX: i64, p_scaleY: i64) -> i64 {
+recursive fn OpenGLESImageProcessor__m_scale_3__pODD(this: i64, p_gl: i64, p_scaleX: i64, p_scaleY: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_scaleX: i64 = p_scaleX;
     var l_scaleY: i64 = p_scaleY;
     return 0;
 }
-recursive fn OpenGLESImageProcessor__m_colorMask_5(this: i64, p_gl: i64, p_red: i64, p_green: i64, p_blue: i64, p_alpha: i64) -> i64 {
+recursive fn OpenGLESImageProcessor__m_colorMask_5__pODDDD(this: i64, p_gl: i64, p_red: i64, p_green: i64, p_blue: i64, p_alpha: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_red: i64 = p_red;
     var l_green: i64 = p_green;

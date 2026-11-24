@@ -38,7 +38,7 @@ recursive fn OpenGLImageUtilBase__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn OpenGLImageUtilBase__m_paint_3(this: i64, p_alphaBitmap: i64, p_originalBitmap: i64, p_index: i64) -> i64 {
+recursive fn OpenGLImageUtilBase__m_paint_3__pOOI(this: i64, p_alphaBitmap: i64, p_originalBitmap: i64, p_index: i64) -> i64 {
     var l_alphaBitmap: i64 = p_alphaBitmap;
     var l_originalBitmap: i64 = p_originalBitmap;
     var l_index: i64 = p_index;
@@ -46,7 +46,7 @@ recursive fn OpenGLImageUtilBase__m_paint_3(this: i64, p_alphaBitmap: i64, p_ori
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn OpenGLImageUtilBase__m_paint_4(this: i64, p_colorBitmap: i64, p_originalBitmap: i64, p_alpha: i64, p_basicColor: i64) -> i64 {
+recursive fn OpenGLImageUtilBase__m_paint_4__pOOIO(this: i64, p_colorBitmap: i64, p_originalBitmap: i64, p_alpha: i64, p_basicColor: i64) -> i64 {
     var l_colorBitmap: i64 = p_colorBitmap;
     var l_originalBitmap: i64 = p_originalBitmap;
     var l_alpha: i64 = p_alpha;
@@ -55,13 +55,13 @@ recursive fn OpenGLImageUtilBase__m_paint_4(this: i64, p_colorBitmap: i64, p_ori
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn OpenGLImageUtilBase__m_createImage_1(this: i64, p_name: i64) -> i64 {
+recursive fn OpenGLImageUtilBase__m_createImage_1__pS(this: i64, p_name: i64) -> i64 {
     var l_name: i64 = p_name;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn OpenGLImageUtilBase__m_createImageFromInputStream_1(this: i64, p_inputStream: i64) -> i64 {
+recursive fn OpenGLImageUtilBase__m_createImageFromInputStream_1__pO(this: i64, p_inputStream: i64) -> i64 {
     var l_inputStream: i64 = p_inputStream;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }

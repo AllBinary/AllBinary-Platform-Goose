@@ -35,7 +35,7 @@ recursive fn CustomTextAnimationFactory__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CustomTextAnimationFactory__s_createDXY_5(p_text: i64, p_fontSize: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
+recursive fn CustomTextAnimationFactory__s_createDXY_5__pSIIIO(p_text: i64, p_fontSize: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
     CustomTextAnimationFactory__clinit();
     var l_text: i64 = p_text;
     var l_fontSize: i64 = p_fontSize;
@@ -62,7 +62,7 @@ recursive fn CustomTextAnimationFactory__init_3(this: i64, p_text: i64, p_fontSi
         jsetf_scaleHeight(CustomTextAnimationFactory__uget_scaleProperties(this), ji(l_fontSize - (jidiv(l_fontSize, 4))));
         CustomTextAnimationFactory__uset_initScaleHeight(this, jgetf_scaleHeight(CustomTextAnimationFactory__uget_scaleProperties(this)));
         CustomTextAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory);
-        CustomTextAnimationFactory__uset_font(this, Font__s_getFont_3(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), CustomTextAnimationFactory__uget_initScaleHeight(this)));
+        CustomTextAnimationFactory__uset_font(this, Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), CustomTextAnimationFactory__uget_initScaleHeight(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -73,7 +73,7 @@ recursive fn CustomTextAnimationFactory__new_3(p_text: i64, p_fontSize: i64, p_a
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CustomTextAnimationFactory__m_getInstance_1(this: i64, p_instanceId: i64) -> i64 {
+recursive fn CustomTextAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
     var l_instanceId: i64 = p_instanceId;
         var l_customTextAnimation: i64 = 0;
         if jt(jb(jt(jb(CustomTextAnimationFactory__uget_dx(this) != 0)) || jt(jb(CustomTextAnimationFactory__uget_dy(this) != 0)))) {
@@ -83,17 +83,17 @@ recursive fn CustomTextAnimationFactory__m_getInstance_1(this: i64, p_instanceId
             l_customTextAnimation = CustomTextAnimation__new_3(CustomTextAnimationFactory__uget_text(this), jgetf_scaleHeight(CustomTextAnimationFactory__uget_scaleProperties(this)), jm_getOrCreateInstance_0(CustomTextAnimationFactory__uget_animationBehaviorFactory(this)));
             if jexc != 0 { return 0; }
         }
-        jm_setBasicColorP_1(l_customTextAnimation, CustomTextAnimationFactory__uget_basicColor(this));
+        jm_setBasicColorP_1__hO(l_customTextAnimation, CustomTextAnimationFactory__uget_basicColor(this));
         if jexc != 0 { return 0; }
         return l_customTextAnimation;
     return 0;
 }
-recursive fn CustomTextAnimationFactory__m_setInitialScale_1(this: i64, p_scaleProperties: i64) -> i64 {
+recursive fn CustomTextAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
     var l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }
 recursive fn CustomTextAnimationFactory__m_getWidth_0(this: i64) -> i64 {
-        return jm_stringWidth_1(CustomTextAnimationFactory__uget_font(this), CustomTextAnimationFactory__uget_text(this));
+        return jm_stringWidth_1__hS(CustomTextAnimationFactory__uget_font(this), CustomTextAnimationFactory__uget_text(this));
     return 0;
 }
 recursive fn CustomTextAnimationFactory__m_getHeight_0(this: i64) -> i64 {

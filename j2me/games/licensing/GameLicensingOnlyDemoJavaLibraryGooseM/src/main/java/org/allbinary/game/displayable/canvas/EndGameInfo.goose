@@ -49,18 +49,18 @@ recursive fn EndGameInfo__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn EndGameInfo__m_update_2(this: i64, p_gameInfo: i64, p_myCanvas: i64) -> i64 {
+recursive fn EndGameInfo__m_update_2__pOO(this: i64, p_gameInfo: i64, p_myCanvas: i64) -> i64 {
     var l_gameInfo: i64 = p_gameInfo;
     var l_myCanvas: i64 = p_myCanvas;
         if jt(jm_isLastLevel_0(l_gameInfo)) {
-            jm_setWinStr_1(this, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this));
+            jm_setWinStr_1__hS(this, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this));
             if jexc != 0 { return 0; }
-            jm_setGameOverStr_1(this, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this));
+            jm_setGameOverStr_1__hS(this, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this));
             if jexc != 0 { return 0; }
         } else {
-            jm_setWinStr_1(this, EndGameInfo__uget_NORMAL_GAME_OVER_WIN(this));
+            jm_setWinStr_1__hS(this, EndGameInfo__uget_NORMAL_GAME_OVER_WIN(this));
             if jexc != 0 { return 0; }
-            jm_setGameOverStr_1(this, EndGameInfo__uget_TEASER_DEMO_GAME_END(this));
+            jm_setGameOverStr_1__hS(this, EndGameInfo__uget_TEASER_DEMO_GAME_END(this));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -69,7 +69,7 @@ recursive fn EndGameInfo__m_getGameOverStr_0(this: i64) -> i64 {
         return EndGameInfo__uget_gameOverStr(this);
     return 0;
 }
-recursive fn EndGameInfo__m_setGameOverStr_1(this: i64, p_gameOverStr: i64) -> i64 {
+recursive fn EndGameInfo__m_setGameOverStr_1__pS(this: i64, p_gameOverStr: i64) -> i64 {
     var l_gameOverStr: i64 = p_gameOverStr;
         EndGameInfo__uset_gameOverStr(this, l_gameOverStr);
     return 0;
@@ -78,7 +78,7 @@ recursive fn EndGameInfo__m_getWinStr_0(this: i64) -> i64 {
         return EndGameInfo__uget_winStr(this);
     return 0;
 }
-recursive fn EndGameInfo__m_setWinStr_1(this: i64, p_winStr: i64) -> i64 {
+recursive fn EndGameInfo__m_setWinStr_1__pS(this: i64, p_winStr: i64) -> i64 {
     var l_winStr: i64 = p_winStr;
         EndGameInfo__uset_winStr(this, l_winStr);
     return 0;

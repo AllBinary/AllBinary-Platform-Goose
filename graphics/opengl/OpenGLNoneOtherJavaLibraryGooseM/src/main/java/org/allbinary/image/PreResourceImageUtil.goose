@@ -47,17 +47,17 @@ recursive fn PreResourceImageUtil__s_getInstance_0() -> i64 {
         return PreResourceImageUtil__sget_instance();
     return 0;
 }
-recursive fn PreResourceImageUtil__m_encapsulate_1(this: i64, p_image: i64) -> i64 {
+recursive fn PreResourceImageUtil__m_encapsulate_1__pO(this: i64, p_image: i64) -> i64 {
     var l_image: i64 = p_image;
         return l_image;
     return 0;
 }
-recursive fn PreResourceImageUtil__m_updateGL_2(this: i64, p_gl: i64, p_image: i64) -> i64 {
+recursive fn PreResourceImageUtil__m_updateGL_2__pOO(this: i64, p_gl: i64, p_image: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_image: i64 = p_image;
     return 0;
 }
-recursive fn PreResourceImageUtil__m_update_2(this: i64, p_graphics: i64, p_image: i64) -> i64 {
+recursive fn PreResourceImageUtil__m_update_2__pOO(this: i64, p_graphics: i64, p_image: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_image: i64 = p_image;
     return 0;

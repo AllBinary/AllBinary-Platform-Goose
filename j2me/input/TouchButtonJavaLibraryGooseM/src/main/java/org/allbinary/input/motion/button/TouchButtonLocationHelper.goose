@@ -81,29 +81,29 @@ recursive fn TouchButtonLocationHelper__m_getRowsRemainderHalf_0(this: i64) -> i
 recursive fn TouchButtonLocationHelper__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("totalColumns: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("totalColumns: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, TouchButtonLocationHelper__uget_totalColumns(this));
+        jm_appendint_1__hI(l_stringBuffer, TouchButtonLocationHelper__uget_totalColumns(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" totalRows: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" totalRows: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, TouchButtonLocationHelper__uget_totalRows(this));
+        jm_appendint_1__hI(l_stringBuffer, TouchButtonLocationHelper__uget_totalRows(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" columnsRemainder: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" columnsRemainder: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, TouchButtonLocationHelper__uget_columnsRemainder(this));
+        jm_appendint_1__hI(l_stringBuffer, TouchButtonLocationHelper__uget_columnsRemainder(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" rowsRemainder: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" rowsRemainder: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, TouchButtonLocationHelper__uget_rowsRemainder(this));
+        jm_appendint_1__hI(l_stringBuffer, TouchButtonLocationHelper__uget_rowsRemainder(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" columnsRemainderHalf: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" columnsRemainderHalf: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, TouchButtonLocationHelper__uget_columnsRemainderHalf(this));
+        jm_appendint_1__hI(l_stringBuffer, TouchButtonLocationHelper__uget_columnsRemainderHalf(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" rowsRemainderHalf: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" rowsRemainderHalf: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, TouchButtonLocationHelper__uget_rowsRemainderHalf(this));
+        jm_appendint_1__hI(l_stringBuffer, TouchButtonLocationHelper__uget_rowsRemainderHalf(this));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

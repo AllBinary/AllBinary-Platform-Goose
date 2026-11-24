@@ -67,9 +67,9 @@ recursive fn HighScore__m_getAsBytes_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_outputStream: i64 = DataOutputStream__new_1(l_byteArrayOutputStream);
         if jexc != 0 { return 0; }
-        jm_writeUTF_1(l_outputStream, jm_getName_0(this));
+        jm_writeUTF_1__hS(l_outputStream, jm_getName_0(this));
         if jexc != 0 { return 0; }
-        jm_writeLong_1(l_outputStream, jm_getScore_0(this));
+        jm_writeLong_1__hL(l_outputStream, jm_getScore_0(this));
         if jexc != 0 { return 0; }
         return jm_toByteArray_0(l_byteArrayOutputStream);
     return 0;
@@ -82,7 +82,7 @@ recursive fn HighScore__m_getScoreString_0(this: i64) -> i64 {
         return HighScore__uget_scoreString(this);
     return 0;
 }
-recursive fn HighScore__m_setName_1(this: i64, p_name: i64) -> i64 {
+recursive fn HighScore__m_setName_1__pS(this: i64, p_name: i64) -> i64 {
     var l_name: i64 = p_name;
         HighScore__uset_name(this, l_name);
     return 0;
@@ -90,7 +90,7 @@ recursive fn HighScore__m_setName_1(this: i64, p_name: i64) -> i64 {
 recursive fn HighScore__m_toString_0(this: i64) -> i64 {
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
-        return jm_toString_0(jm_append_1(jm_append_1(jm_appendlong_1(jm_append_1(jm_append_1(StringMaker__new_0(), HighScore__uget_name(this)), jgetf_COLON(l_commonSeps)), HighScore__uget_score(this)), jgetf_FORWARD_SLASH(l_commonSeps)), HighScore__uget_scoreString(this)));
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), HighScore__uget_name(this)), jgetf_COLON(l_commonSeps)), HighScore__uget_score(this)), jgetf_FORWARD_SLASH(l_commonSeps)), HighScore__uget_scoreString(this)));
     return 0;
 }
 

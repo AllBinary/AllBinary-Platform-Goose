@@ -61,7 +61,7 @@ recursive fn AllBinaryGameLayer__new_3(p_name: i64, p_layerInfo: i64, p_viewPosi
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AllBinaryGameLayer__m_set_1(this: i64, p_gl: i64) -> i64 {
+recursive fn AllBinaryGameLayer__m_set_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))));
         if jexc != 0 { return 0; }
@@ -74,47 +74,47 @@ recursive fn AllBinaryGameLayer__m_getGameKeyEventList_0(this: i64) -> i64 {
         return AllBinaryGameLayer__uget_gameKeyEventList(this);
     return 0;
 }
-recursive fn AllBinaryGameLayer__m_processInput_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn AllBinaryGameLayer__m_processInput_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinaryGameLayer__m_processTick_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn AllBinaryGameLayer__m_processTick_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinaryGameLayer__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn AllBinaryGameLayer__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
-        ForcedLogUtil__s_log_2(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryGameLayer__m_onViewPositionChangeEvent_0(this: i64) -> i64 {
-        jm_onChangeEvent_1(this, AllBinaryGameLayer__uget_viewPositionEvent(this));
+        jm_onChangeEvent_1__hU(this, AllBinaryGameLayer__uget_viewPositionEvent(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinaryGameLayer__m_onChangeEvent_1(this: i64, p_layerManagerEvent: i64) -> i64 {
+recursive fn AllBinaryGameLayer__m_onChangeEvent_1__pO(this: i64, p_layerManagerEvent: i64) -> i64 {
     var l_layerManagerEvent: i64 = p_layerManagerEvent;
-        if jt(GameLayerUtil__s_isOnScreen_1(this)) {
-            jm_setVisible_1(this, 1);
+        if jt(GameLayerUtil__s_isOnScreen_1__hO(this)) {
+            jm_setVisible_1__hZ(this, 1);
             if jexc != 0 { return 0; }
         } else {
-            jm_setVisible_1(this, 0);
+            jm_setVisible_1__hZ(this, 0);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn AllBinaryGameLayer__m_paintFirst_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn AllBinaryGameLayer__m_paintFirst_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paint_1(AllBinaryGameLayer__uget_paintable(this), l_graphics);
+        jm_paint_1__hO(AllBinaryGameLayer__uget_paintable(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinaryGameLayer__m_paintDebug_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn AllBinaryGameLayer__m_paintDebug_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         var l_viewPosition: i64 = jm_getViewPosition_0(this);
         if jexc != 0 { return 0; }
@@ -122,25 +122,25 @@ recursive fn AllBinaryGameLayer__m_paintDebug_1(this: i64, p_graphics: i64) -> i
         if jexc != 0 { return 0; }
         var l_viewY: i64 = jm_getY_0(l_viewPosition);
         if jexc != 0 { return 0; }
-        jm_setBasicColorP_2(AllBinaryGameLayer__uget_basicSetColorUtil(this), l_graphics, AllBinaryGameLayer__uget_RED(this));
+        jm_setBasicColorP_2__hOO(AllBinaryGameLayer__uget_basicSetColorUtil(this), l_graphics, AllBinaryGameLayer__uget_RED(this));
         if jexc != 0 { return 0; }
-        jm_drawRect_4(l_graphics, l_viewX, l_viewY, jm_getWidth_0(this), jm_getHeight_0(this));
+        jm_drawRect_4__hIIII(l_graphics, l_viewX, l_viewY, jm_getWidth_0(this), jm_getHeight_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinaryGameLayer__m_setWidth_1(this: i64, p_width: i64) -> i64 {
+recursive fn AllBinaryGameLayer__m_setWidth_1__pI(this: i64, p_width: i64) -> i64 {
     var l_width: i64 = p_width;
-        AllBinaryLayer__m_setLayerWidth_1(this, l_width);
+        AllBinaryLayer__m_setLayerWidth_1__hI(this, l_width);
         if jexc != 0 { return 0; }
-        jm_setHalfWidth_1(this, jishr(l_width, 1));
+        jm_setHalfWidth_1__hI(this, jishr(l_width, 1));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinaryGameLayer__m_setHeight_1(this: i64, p_height: i64) -> i64 {
+recursive fn AllBinaryGameLayer__m_setHeight_1__pI(this: i64, p_height: i64) -> i64 {
     var l_height: i64 = p_height;
-        AllBinaryLayer__m_setLayerHeight_1(this, l_height);
+        AllBinaryLayer__m_setLayerHeight_1__hI(this, l_height);
         if jexc != 0 { return 0; }
-        jm_setHalfHeight_1(this, jishr(l_height, 1));
+        jm_setHalfHeight_1__hI(this, jishr(l_height, 1));
         if jexc != 0 { return 0; }
     return 0;
 }

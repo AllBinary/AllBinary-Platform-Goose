@@ -36,116 +36,116 @@ recursive fn ArrayUtil__s_getInstance_0() -> i64 {
         return ArrayUtil__sget_instance();
     return 0;
 }
-recursive fn ArrayUtil__m_copyOf_2(this: i64, p_original: i64, p_newLength: i64) -> i64 {
+recursive fn ArrayUtil__m_copyOf_2__pAI(this: i64, p_original: i64, p_newLength: i64) -> i64 {
     var l_original: i64 = p_original;
     var l_newLength: i64 = p_newLength;
-        return jm_copyOfType_3(this, l_original, l_newLength, jr_classNameOf(l_original));
+        return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original));
     return 0;
 }
-recursive fn ArrayUtil__m_copyOfType_3(this: i64, p_original: i64, p_newLength: i64, p_newType: i64) -> i64 {
+recursive fn ArrayUtil__m_copyOfType_3__pAIO(this: i64, p_original: i64, p_newLength: i64, p_newType: i64) -> i64 {
     var l_original: i64 = p_original;
     var l_newLength: i64 = p_newLength;
     var l_newType: i64 = p_newType;
         var l_copy: i64 = jr_newArray(l_newLength);
         if jexc != 0 { return 0; }
-        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
+        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2__hII(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
         if jexc != 0 { return 0; }
         return l_copy;
     return 0;
 }
-recursive fn ArrayUtil__m_copyOfbyte_2(this: i64, p_original: i64, p_newLength: i64) -> i64 {
+recursive fn ArrayUtil__m_copyOfbyte_2__pAI(this: i64, p_original: i64, p_newLength: i64) -> i64 {
     var l_original: i64 = p_original;
     var l_newLength: i64 = p_newLength;
         var l_copy: i64 = jr_newArray(l_newLength);
         if jexc != 0 { return 0; }
-        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
+        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2__hII(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
         if jexc != 0 { return 0; }
         return l_copy;
     return 0;
 }
-recursive fn ArrayUtil__m_copyOfshort_2(this: i64, p_original: i64, p_newLength: i64) -> i64 {
+recursive fn ArrayUtil__m_copyOfshort_2__pAI(this: i64, p_original: i64, p_newLength: i64) -> i64 {
     var l_original: i64 = p_original;
     var l_newLength: i64 = p_newLength;
         var l_copy: i64 = jr_newArray(l_newLength);
         if jexc != 0 { return 0; }
-        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
+        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2__hII(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
         if jexc != 0 { return 0; }
         return l_copy;
     return 0;
 }
-recursive fn ArrayUtil__m_copyOfint_2(this: i64, p_original: i64, p_newLength: i64) -> i64 {
+recursive fn ArrayUtil__m_copyOfint_2__pAI(this: i64, p_original: i64, p_newLength: i64) -> i64 {
     var l_original: i64 = p_original;
     var l_newLength: i64 = p_newLength;
         var l_copy: i64 = jr_newArray(l_newLength);
         if jexc != 0 { return 0; }
-        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
+        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2__hII(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
         if jexc != 0 { return 0; }
         return l_copy;
     return 0;
 }
-recursive fn ArrayUtil__m_copyOflong_2(this: i64, p_original: i64, p_newLength: i64) -> i64 {
+recursive fn ArrayUtil__m_copyOflong_2__pAI(this: i64, p_original: i64, p_newLength: i64) -> i64 {
     var l_original: i64 = p_original;
     var l_newLength: i64 = p_newLength;
         var l_copy: i64 = jr_newArray(l_newLength);
         if jexc != 0 { return 0; }
-        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
+        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2__hII(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
         if jexc != 0 { return 0; }
         return l_copy;
     return 0;
 }
-recursive fn ArrayUtil__m_copyOfchar_2(this: i64, p_original: i64, p_newLength: i64) -> i64 {
+recursive fn ArrayUtil__m_copyOfchar_2__pAI(this: i64, p_original: i64, p_newLength: i64) -> i64 {
     var l_original: i64 = p_original;
     var l_newLength: i64 = p_newLength;
         var l_copy: i64 = jr_newArray(l_newLength);
         if jexc != 0 { return 0; }
-        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
+        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2__hII(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
         if jexc != 0 { return 0; }
         return l_copy;
     return 0;
 }
-recursive fn ArrayUtil__m_copyOffloat_2(this: i64, p_original: i64, p_newLength: i64) -> i64 {
+recursive fn ArrayUtil__m_copyOffloat_2__pAI(this: i64, p_original: i64, p_newLength: i64) -> i64 {
     var l_original: i64 = p_original;
     var l_newLength: i64 = p_newLength;
         var l_copy: i64 = jr_newArray(l_newLength);
         if jexc != 0 { return 0; }
-        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
+        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2__hII(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
         if jexc != 0 { return 0; }
         return l_copy;
     return 0;
 }
-recursive fn ArrayUtil__m_copyOfdouble_2(this: i64, p_original: i64, p_newLength: i64) -> i64 {
+recursive fn ArrayUtil__m_copyOfdouble_2__pAI(this: i64, p_original: i64, p_newLength: i64) -> i64 {
     var l_original: i64 = p_original;
     var l_newLength: i64 = p_newLength;
         var l_copy: i64 = jr_newArray(l_newLength);
         if jexc != 0 { return 0; }
-        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
+        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2__hII(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
         if jexc != 0 { return 0; }
         return l_copy;
     return 0;
 }
-recursive fn ArrayUtil__m_copyOfboolean_2(this: i64, p_original: i64, p_newLength: i64) -> i64 {
+recursive fn ArrayUtil__m_copyOfboolean_2__pAI(this: i64, p_original: i64, p_newLength: i64) -> i64 {
     var l_original: i64 = p_original;
     var l_newLength: i64 = p_newLength;
         var l_copy: i64 = jr_newArray(l_newLength);
         if jexc != 0 { return 0; }
-        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
+        jr_arraycopy(l_original, 0, l_copy, 0, jm_min_2__hII(ArrayUtil__uget_mathUtil(this), jr_alen(l_original), l_newLength));
         if jexc != 0 { return 0; }
         return l_copy;
     return 0;
 }
-recursive fn ArrayUtil__m_reverse_1(this: i64, p_intArray: i64) -> i64 {
+recursive fn ArrayUtil__m_reverse_1__pA(this: i64, p_intArray: i64) -> i64 {
     var l_intArray: i64 = p_intArray;
         var l_length: i64 = ji(jr_alen(l_intArray) - 1);
         var l_temp: i64 = 0;
         var l_size: i64 = jidiv(l_length, 2);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68984 = true;
+            var jfirst_N68989 = true;
             loop {
-                if !jfirst_N68984 {
+                if !jfirst_N68989 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68984 = false;
+                jfirst_N68989 = false;
                 if !jt(jb(l_index <= l_size)) { break; }
             l_temp = jr_aget(l_intArray, l_index);
             if jexc != 0 { break; }
@@ -158,7 +158,7 @@ recursive fn ArrayUtil__m_reverse_1(this: i64, p_intArray: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ArrayUtil__m_flip_3(this: i64, p_intArray: i64, p_width: i64, p_height: i64) -> i64 {
+recursive fn ArrayUtil__m_flip_3__pAII(this: i64, p_intArray: i64, p_width: i64, p_height: i64) -> i64 {
     var l_intArray: i64 = p_intArray;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -168,21 +168,21 @@ recursive fn ArrayUtil__m_flip_3(this: i64, p_intArray: i64, p_width: i64, p_hei
         var l_rowIndex: i64 = 0;
         if true {
             var l_y: i64 = 0;
-            var jfirst_N69387 = true;
+            var jfirst_N69392 = true;
             loop {
-                if !jfirst_N69387 {
+                if !jfirst_N69392 {
                     l_y = ji(l_y + 1);
                 }
-                jfirst_N69387 = false;
+                jfirst_N69392 = false;
                 if !jt(jb(l_y <= jidiv(l_length, 2))) { break; }
             if true {
                 var l_x: i64 = 0;
-                var jfirst_N69395 = true;
+                var jfirst_N69400 = true;
                 loop {
-                    if !jfirst_N69395 {
+                    if !jfirst_N69400 {
                         l_x = ji(l_x + 1);
                     }
-                    jfirst_N69395 = false;
+                    jfirst_N69400 = false;
                     if !jt(jb(l_x < l_width)) { break; }
                 l_rowIndex = (ji((ji(l_length - l_y)) * l_width));
                 l_index = ji(l_x + (ji(l_y * l_width)));
@@ -200,7 +200,7 @@ recursive fn ArrayUtil__m_flip_3(this: i64, p_intArray: i64, p_width: i64, p_hei
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ArrayUtil__m_toStringFromTwoDimensionaArray_1(this: i64, p_twoDimensionalIntArray: i64) -> i64 {
+recursive fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: i64, p_twoDimensionalIntArray: i64) -> i64 {
     var l_twoDimensionalIntArray: i64 = p_twoDimensionalIntArray;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
@@ -211,34 +211,34 @@ recursive fn ArrayUtil__m_toStringFromTwoDimensionaArray_1(this: i64, p_twoDimen
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70107 = true;
+            var jfirst_N70112 = true;
             loop {
-                if !jfirst_N70107 {
+                if !jfirst_N70112 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70107 = false;
+                jfirst_N70112 = false;
                 if !jt(jb(l_index < l_endIndex)) { break; }
-            jm_append_1(l_stringBuffer, jgetf_BRACE_OPEN(l_commonSeps));
+            jm_append_1__hS(l_stringBuffer, jgetf_BRACE_OPEN(l_commonSeps));
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N70154 = true;
+                var jfirst_N70159 = true;
                 loop {
-                    if !jfirst_N70154 {
+                    if !jfirst_N70159 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N70154 = false;
+                    jfirst_N70159 = false;
                     if !jt(jb(l_index2 < l_endIndex2)) { break; }
-                jm_appendint_1(l_stringBuffer, ji(jr_aget(jr_aget(l_twoDimensionalIntArray, l_index), l_index2)));
+                jm_appendint_1__hU(l_stringBuffer, ji(jr_aget(jr_aget(l_twoDimensionalIntArray, l_index), l_index2)));
                 if jexc != 0 { break; }
-                jm_append_1(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps));
+                jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps));
                 if jexc != 0 { break; }
                 }
             }
             if jexc != 0 { break; }
-            jm_append_1(l_stringBuffer, jgetf_BRACE_CLOSE(l_commonSeps));
+            jm_append_1__hS(l_stringBuffer, jgetf_BRACE_CLOSE(l_commonSeps));
             if jexc != 0 { break; }
-            jm_append_1(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+            jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
             if jexc != 0 { break; }
             }
         }
@@ -246,7 +246,7 @@ recursive fn ArrayUtil__m_toStringFromTwoDimensionaArray_1(this: i64, p_twoDimen
         return jm_toString_0(l_stringBuffer);
     return 0;
 }
-recursive fn ArrayUtil__m_toStringFromObjectArray_1(this: i64, p_objectArray: i64) -> i64 {
+recursive fn ArrayUtil__m_toStringFromObjectArray_1__pA(this: i64, p_objectArray: i64) -> i64 {
     var l_objectArray: i64 = p_objectArray;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
@@ -254,16 +254,16 @@ recursive fn ArrayUtil__m_toStringFromObjectArray_1(this: i64, p_objectArray: i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70656 = true;
+            var jfirst_N70661 = true;
             loop {
-                if !jfirst_N70656 {
+                if !jfirst_N70661 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70656 = false;
+                jfirst_N70661 = false;
                 if !jt(jb(l_index < jr_alen(l_objectArray))) { break; }
-            jm_append_1(l_stringBuffer, jm_toString_1(StringUtil__s_getInstance_0(), jr_aget(l_objectArray, l_index)));
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jr_aget(l_objectArray, l_index)));
             if jexc != 0 { break; }
-            jm_append_1(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps));
+            jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps));
             if jexc != 0 { break; }
             }
         }
@@ -271,7 +271,7 @@ recursive fn ArrayUtil__m_toStringFromObjectArray_1(this: i64, p_objectArray: i6
         return jm_toString_0(l_stringBuffer);
     return 0;
 }
-recursive fn ArrayUtil__m_toStringFromByteArray_1(this: i64, p_byteArray: i64) -> i64 {
+recursive fn ArrayUtil__m_toStringFromByteArray_1__pA(this: i64, p_byteArray: i64) -> i64 {
     var l_byteArray: i64 = p_byteArray;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
@@ -279,16 +279,16 @@ recursive fn ArrayUtil__m_toStringFromByteArray_1(this: i64, p_byteArray: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71036 = true;
+            var jfirst_N71041 = true;
             loop {
-                if !jfirst_N71036 {
+                if !jfirst_N71041 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71036 = false;
+                jfirst_N71041 = false;
                 if !jt(jb(l_index < jr_alen(l_byteArray))) { break; }
-            jm_appendbyte_1(l_stringBuffer, jr_aget(l_byteArray, l_index));
+            jm_appendbyte_1__hI(l_stringBuffer, jr_aget(l_byteArray, l_index));
             if jexc != 0 { break; }
-            jm_append_1(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps));
+            jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps));
             if jexc != 0 { break; }
             }
         }

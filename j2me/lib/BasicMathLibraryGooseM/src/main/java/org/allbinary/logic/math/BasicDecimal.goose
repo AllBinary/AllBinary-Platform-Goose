@@ -35,7 +35,7 @@ recursive fn BasicDecimal__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__s_createBigDecimal_1(p_bigDecimal: i64) -> i64 {
+recursive fn BasicDecimal__s_createBigDecimal_1__pO(p_bigDecimal: i64) -> i64 {
     BasicDecimal__clinit();
     var l_bigDecimal: i64 = p_bigDecimal;
         return BasicDecimal__new_1(jm_getUnscaled_0(l_bigDecimal));
@@ -58,21 +58,21 @@ recursive fn BasicDecimal__new_1(p_units: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicDecimal__m_setint_1(this: i64, p_value: i64) -> i64 {
+recursive fn BasicDecimal__m_setint_1__pI(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         BasicDecimal__uset_units(this, l_value);
         jm_updateScaled_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_setlong_1(this: i64, p_value: i64) -> i64 {
+recursive fn BasicDecimal__m_setlong_1__pL(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         BasicDecimal__uset_units(this, l_value);
         jm_updateScaled_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_set_1(this: i64, p_bigDecimal: i64) -> i64 {
+recursive fn BasicDecimal__m_set_1__pO(this: i64, p_bigDecimal: i64) -> i64 {
     var l_bigDecimal: i64 = p_bigDecimal;
         BasicDecimal__uset_units(this, jm_getUnscaled_0(l_bigDecimal));
         if jexc != 0 { return 0; }
@@ -80,21 +80,21 @@ recursive fn BasicDecimal__m_set_1(this: i64, p_bigDecimal: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_addint_1(this: i64, p_value: i64) -> i64 {
+recursive fn BasicDecimal__m_addint_1__pI(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         BasicDecimal__uset_units(this, jladd(BasicDecimal__uget_units(this), l_value));
         jm_updateScaled_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_addlong_1(this: i64, p_value: i64) -> i64 {
+recursive fn BasicDecimal__m_addlong_1__pL(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         BasicDecimal__uset_units(this, jladd(BasicDecimal__uget_units(this), l_value));
         jm_updateScaled_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_add_1(this: i64, p_bigDecimal: i64) -> i64 {
+recursive fn BasicDecimal__m_add_1__pO(this: i64, p_bigDecimal: i64) -> i64 {
     var l_bigDecimal: i64 = p_bigDecimal;
         BasicDecimal__uset_units(this, jladd(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)));
         if jexc != 0 { return 0; }
@@ -102,21 +102,21 @@ recursive fn BasicDecimal__m_add_1(this: i64, p_bigDecimal: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_subtractint_1(this: i64, p_value: i64) -> i64 {
+recursive fn BasicDecimal__m_subtractint_1__pI(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         BasicDecimal__uset_units(this, jlsub(BasicDecimal__uget_units(this), l_value));
         jm_updateScaled_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_subtractlong_1(this: i64, p_value: i64) -> i64 {
+recursive fn BasicDecimal__m_subtractlong_1__pL(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         BasicDecimal__uset_units(this, jlsub(BasicDecimal__uget_units(this), l_value));
         jm_updateScaled_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_subtract_1(this: i64, p_bigDecimal: i64) -> i64 {
+recursive fn BasicDecimal__m_subtract_1__pO(this: i64, p_bigDecimal: i64) -> i64 {
     var l_bigDecimal: i64 = p_bigDecimal;
         BasicDecimal__uset_units(this, jlsub(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)));
         if jexc != 0 { return 0; }
@@ -124,21 +124,21 @@ recursive fn BasicDecimal__m_subtract_1(this: i64, p_bigDecimal: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_multiplyint_1(this: i64, p_value: i64) -> i64 {
+recursive fn BasicDecimal__m_multiplyint_1__pI(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         BasicDecimal__uset_units(this, jlmul(BasicDecimal__uget_units(this), l_value));
         jm_updateScaled_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_multiplylong_1(this: i64, p_value: i64) -> i64 {
+recursive fn BasicDecimal__m_multiplylong_1__pL(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         BasicDecimal__uset_units(this, jlmul(BasicDecimal__uget_units(this), l_value));
         jm_updateScaled_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_multiply_1(this: i64, p_bigDecimal: i64) -> i64 {
+recursive fn BasicDecimal__m_multiply_1__pO(this: i64, p_bigDecimal: i64) -> i64 {
     var l_bigDecimal: i64 = p_bigDecimal;
         BasicDecimal__uset_units(this, jlmul(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)));
         if jexc != 0 { return 0; }
@@ -146,21 +146,21 @@ recursive fn BasicDecimal__m_multiply_1(this: i64, p_bigDecimal: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_divideint_1(this: i64, p_value: i64) -> i64 {
+recursive fn BasicDecimal__m_divideint_1__pI(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         BasicDecimal__uset_units(this, jldiv(BasicDecimal__uget_units(this), l_value));
         jm_updateScaled_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_dividelong_1(this: i64, p_value: i64) -> i64 {
+recursive fn BasicDecimal__m_dividelong_1__pL(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         BasicDecimal__uset_units(this, jldiv(BasicDecimal__uget_units(this), l_value));
         jm_updateScaled_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicDecimal__m_divide_1(this: i64, p_bigDecimal: i64) -> i64 {
+recursive fn BasicDecimal__m_divide_1__pO(this: i64, p_bigDecimal: i64) -> i64 {
     var l_bigDecimal: i64 = p_bigDecimal;
         BasicDecimal__uset_units(this, jldiv(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)));
         if jexc != 0 { return 0; }

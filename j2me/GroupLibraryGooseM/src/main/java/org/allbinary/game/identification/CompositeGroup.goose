@@ -51,7 +51,7 @@ recursive fn CompositeGroup__m_clear_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CompositeGroup__m_add_1(this: i64, p_groupInterface: i64) -> i64 {
+recursive fn CompositeGroup__m_add_1__pO(this: i64, p_groupInterface: i64) -> i64 {
     var l_groupInterface: i64 = p_groupInterface;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -59,23 +59,23 @@ recursive fn CompositeGroup__m_add_1(this: i64, p_groupInterface: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_ADDING_LABEL(l_groupCommonFactory));
+        jm_append_1__hS(l_stringBuffer, jgetf_ADDING_LABEL(l_groupCommonFactory));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_0(l_groupInterface));
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_groupInterface));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_TO_LABEL(l_groupCommonFactory));
+        jm_append_1__hS(l_stringBuffer, jgetf_TO_LABEL(l_groupCommonFactory));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_1(StringUtil__s_getInstance_0(), CompositeGroup__uget_groupInterface(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), CompositeGroup__uget_groupInterface(this)));
         if jexc != 0 { return 0; }
-        jm_putF_3(CompositeGroup__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_ADD(l_commonStrings));
+        jm_putF_3__hSOS(CompositeGroup__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_ADD(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_add_1(CompositeGroup__uget_list(this), l_groupInterface);
+        jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CompositeGroup__m_isInGroup_1(this: i64, p_groupInterface: i64) -> i64 {
+recursive fn CompositeGroup__m_isInGroup_1__pO(this: i64, p_groupInterface: i64) -> i64 {
     var l_groupInterface: i64 = p_groupInterface;
-        if jt(jm_contains_1(CompositeGroup__uget_list(this), l_groupInterface)) {
+        if jt(jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface)) {
             return 1;
         } else {
             return 0;

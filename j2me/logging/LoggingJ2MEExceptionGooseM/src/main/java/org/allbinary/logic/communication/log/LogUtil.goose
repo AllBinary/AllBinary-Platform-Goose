@@ -53,7 +53,7 @@ recursive fn LogUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LogUtil__m_putL_1(this: i64, p_log: i64) -> i64 {
+recursive fn LogUtil__m_putL_1__pO(this: i64, p_log: i64) -> i64 {
     var l_log: i64 = p_log;
         if jt(jb(l_log == LogFactory__sget_LOG())) {
             return 0;
@@ -69,23 +69,23 @@ recursive fn LogUtil__m_putL_1(this: i64, p_log: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_functionName: i64 = jm_getFunctionName_0(l_log);
         if jexc != 0 { return 0; }
-        jm_put_4(this, l_specialMessage, l_anyType, l_functionName, l_exception);
+        jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LogUtil__m_putF_3(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64) -> i64 {
+recursive fn LogUtil__m_putF_3__pSOS(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64) -> i64 {
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
     return 0;
 }
-recursive fn LogUtil__m_putFS_3(this: i64, p_specialMessage: i64, p_className: i64, p_functionName: i64) -> i64 {
+recursive fn LogUtil__m_putFS_3__pSSS(this: i64, p_specialMessage: i64, p_className: i64, p_functionName: i64) -> i64 {
     var l_specialMessage: i64 = p_specialMessage;
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
     return 0;
 }
-recursive fn LogUtil__m_put_4(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
+recursive fn LogUtil__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
@@ -96,7 +96,7 @@ recursive fn LogUtil__m_put_4(this: i64, p_specialMessage: i64, p_anyType: i64, 
             l_className = jr_newString1(jr_classNameOf(l_anyType));
             if jexc != 0 { return 0; }
         }
-        var l_message: i64 = jm_get_4(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
+        var l_message: i64 = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
         if jexc != 0 { return 0; }
         jr_print(LogUtil__uget_LOG_SUCCESS(this));
         if jexc != 0 { return 0; }

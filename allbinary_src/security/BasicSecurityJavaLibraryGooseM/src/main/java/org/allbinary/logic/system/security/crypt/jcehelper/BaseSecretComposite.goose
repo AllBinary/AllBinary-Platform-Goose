@@ -42,12 +42,12 @@ recursive fn BaseSecretComposite__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BaseSecretComposite__m_encrypt_1(this: i64, p_array: i64) -> i64 {
+recursive fn BaseSecretComposite__m_encrypt_1__pA(this: i64, p_array: i64) -> i64 {
     var l_array: i64 = p_array;
         return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
     return 0;
 }
-recursive fn BaseSecretComposite__m_decrypt_1(this: i64, p_array: i64) -> i64 {
+recursive fn BaseSecretComposite__m_decrypt_1__pA(this: i64, p_array: i64) -> i64 {
     var l_array: i64 = p_array;
         return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
     return 0;

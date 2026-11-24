@@ -43,14 +43,14 @@ recursive fn BasicArrayListResetablePool__new_1(p_cacheableInterfaceFactoryInter
 recursive fn BasicArrayListResetablePool__m_clear_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn BasicArrayListResetablePool__m_remove_1(this: i64, p_key: i64) -> i64 {
+recursive fn BasicArrayListResetablePool__m_remove_1__pO(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
         var l_size: i64 = jm_size_0(BasicArrayListResetablePool__uget_buffers(this));
         if jexc != 0 { return 0; }
         if jt(jb(l_size > 0)) {
-            return jm_removeAt_1(BasicArrayListResetablePool__uget_buffers(this), ji(l_size - 1));
+            return jm_removeAt_1__hI(BasicArrayListResetablePool__uget_buffers(this), ji(l_size - 1));
         } else {
-            return jm_getInstance_1(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key);
+            return jm_getInstance_1__hO(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key);
         }
     return 0;
 }

@@ -56,16 +56,16 @@ recursive fn CellPosition__m_getRow_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn CellPosition__m_toString_0(this: i64) -> i64 {
-        return CellPosition__s_toStringColRow_2(jm_getColumn_0(this), jm_getRow_0(this));
+        return CellPosition__s_toStringColRow_2__hII(jm_getColumn_0(this), jm_getRow_0(this));
     return 0;
 }
-recursive fn CellPosition__s_toStringCellPosition_1(p_basicGeographicMapCellPosition: i64) -> i64 {
+recursive fn CellPosition__s_toStringCellPosition_1__pO(p_basicGeographicMapCellPosition: i64) -> i64 {
     CellPosition__clinit();
     var l_basicGeographicMapCellPosition: i64 = p_basicGeographicMapCellPosition;
-        return CellPosition__s_toStringColRow_2(jm_getColumn_0(l_basicGeographicMapCellPosition), jm_getRow_0(l_basicGeographicMapCellPosition));
+        return CellPosition__s_toStringColRow_2__hII(jm_getColumn_0(l_basicGeographicMapCellPosition), jm_getRow_0(l_basicGeographicMapCellPosition));
     return 0;
 }
-recursive fn CellPosition__s_toStringColRow_2(p_i_column: i64, p_i_row: i64) -> i64 {
+recursive fn CellPosition__s_toStringColRow_2__pII(p_i_column: i64, p_i_row: i64) -> i64 {
     CellPosition__clinit();
     var l_i_column: i64 = p_i_column;
     var l_i_row: i64 = p_i_row;
@@ -73,15 +73,15 @@ recursive fn CellPosition__s_toStringColRow_2(p_i_column: i64, p_i_row: i64) -> 
         if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_PARENTHESIS_OPEN(l_commonSeps));
+        jm_append_1__hS(l_stringBuffer, jgetf_PARENTHESIS_OPEN(l_commonSeps));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, l_i_column);
+        jm_appendint_1__hI(l_stringBuffer, l_i_column);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_COMMA(l_commonSeps));
+        jm_append_1__hS(l_stringBuffer, jgetf_COMMA(l_commonSeps));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, l_i_row);
+        jm_appendint_1__hI(l_stringBuffer, l_i_row);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_PARENTHESIS_CLOSE(l_commonSeps));
+        jm_append_1__hS(l_stringBuffer, jgetf_PARENTHESIS_CLOSE(l_commonSeps));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

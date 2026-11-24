@@ -35,7 +35,7 @@ recursive fn PCGameKey__init_2(this: i64, p_keyCode: i64, p_name: i64) -> i64 {
         var l_id: i64 = jm_getId_0(this);
         if jexc != 0 { return 0; }
         if jt(jb(l_id >= 0)) {
-            jm_add_2(InputFactory__s_getInstance_0(), l_id, this);
+            jm_add_2__hIO(InputFactory__s_getInstance_0(), l_id, this);
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -51,10 +51,10 @@ recursive fn PCGameKey__m_toString_0(this: i64) -> i64 {
         return jr_concat(jr_str("PCGameKey: "), Input__m_toString_0(this));
     return 0;
 }
-recursive fn PCGameKey__s_getString_1(p_keyCode: i64) -> i64 {
+recursive fn PCGameKey__s_getString_1__pI(p_keyCode: i64) -> i64 {
     PCGameKey__clinit();
     var l_keyCode: i64 = p_keyCode;
-        var l_input: i64 = jm_getInstanceById_1(InputFactory__s_getInstance_0(), l_keyCode);
+        var l_input: i64 = jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode);
         if jexc != 0 { return 0; }
         if jt(jb(l_input != 0)) {
             return jm_getName_0(l_input);

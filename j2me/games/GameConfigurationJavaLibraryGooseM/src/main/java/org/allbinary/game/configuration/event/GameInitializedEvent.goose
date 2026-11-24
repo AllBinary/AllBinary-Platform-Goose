@@ -43,7 +43,7 @@ recursive fn GameInitializedEvent__new_1(p_anyType: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameInitializedEvent__m_setLevel_1(this: i64, p_level: i64) -> i64 {
+recursive fn GameInitializedEvent__m_setLevel_1__pI(this: i64, p_level: i64) -> i64 {
     var l_level: i64 = p_level;
         GameInitializedEvent__uset_level(this, l_level);
         GameInitializedEvent__uset_resourceLoadingLevel(this, jgetf_LEVEL(ResourceLoadingLevelFactory__s_getInstance_0()));
@@ -54,7 +54,7 @@ recursive fn GameInitializedEvent__m_getLevel_0(this: i64) -> i64 {
         return GameInitializedEvent__uget_level(this);
     return 0;
 }
-recursive fn GameInitializedEvent__m_setResourceLoadingLevel_1(this: i64, p_resourceLoadingLevel: i64) -> i64 {
+recursive fn GameInitializedEvent__m_setResourceLoadingLevel_1__pO(this: i64, p_resourceLoadingLevel: i64) -> i64 {
     var l_resourceLoadingLevel: i64 = p_resourceLoadingLevel;
         GameInitializedEvent__uset_resourceLoadingLevel(this, l_resourceLoadingLevel);
         GameInitializedEvent__uset_level(this, jm_getLevel_0(GameInitializedEvent__uget_resourceLoadingLevel(this)));

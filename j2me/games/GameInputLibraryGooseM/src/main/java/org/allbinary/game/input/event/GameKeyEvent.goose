@@ -31,7 +31,7 @@ recursive fn GameKeyEvent__clinit() -> i64 {
 recursive fn GameKeyEvent__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn GameKeyEvent__s_createEvent_3(p_anyType: i64, p_sourceId: i64, p_key: i64) -> i64 {
+recursive fn GameKeyEvent__s_createEvent_3__pOII(p_anyType: i64, p_sourceId: i64, p_key: i64) -> i64 {
     GameKeyEvent__clinit();
     var l_anyType: i64 = p_anyType;
     var l_sourceId: i64 = p_sourceId;
@@ -50,12 +50,12 @@ recursive fn GameKeyEvent__init_6(this: i64, p_anyType: i64, p_sourceId: i64, p_
         if jexc != 0 { return 0; }
         GameKeyEvent__initFields(this);
         GameKeyEvent__uset_sourceId(this, l_sourceId);
-        jm_setOriginalKey_1(this, l_originalKey);
+        jm_setOriginalKey_1__hI(this, l_originalKey);
         if jexc != 0 { return 0; }
         GameKeyEvent__uset_key(this, l_key);
-        jm_setGameActionKey_1(this, l_gameActionKey);
+        jm_setGameActionKey_1__hI(this, l_gameActionKey);
         if jexc != 0 { return 0; }
-        jm_setRepeatEvents_1(this, l_repeated);
+        jm_setRepeatEvents_1__hZ(this, l_repeated);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -66,13 +66,13 @@ recursive fn GameKeyEvent__new_6(p_anyType: i64, p_sourceId: i64, p_originalKey:
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameKeyEvent__m_init_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn GameKeyEvent__m_init_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
-        jm_setSource_1(this, l_anyType);
+        jm_setSource_1__hO(this, l_anyType);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GameKeyEvent__m_setRepeatEvents_1(this: i64, p_repeated: i64) -> i64 {
+recursive fn GameKeyEvent__m_setRepeatEvents_1__pZ(this: i64, p_repeated: i64) -> i64 {
     var l_repeated: i64 = p_repeated;
         GameKeyEvent__uset_repeated(this, l_repeated);
     return 0;
@@ -88,9 +88,9 @@ recursive fn GameKeyEvent__m_getKey_0(this: i64) -> i64 {
 recursive fn GameKeyEvent__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("\nKey: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("\nKey: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_getKey_0(this));
+        jm_appendint_1__hI(l_stringBuffer, jm_getKey_0(this));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;
@@ -99,7 +99,7 @@ recursive fn GameKeyEvent__m_getOriginalKey_0(this: i64) -> i64 {
         return GameKeyEvent__uget_originalKey(this);
     return 0;
 }
-recursive fn GameKeyEvent__m_setOriginalKey_1(this: i64, p_originalKey: i64) -> i64 {
+recursive fn GameKeyEvent__m_setOriginalKey_1__pI(this: i64, p_originalKey: i64) -> i64 {
     var l_originalKey: i64 = p_originalKey;
         GameKeyEvent__uset_originalKey(this, l_originalKey);
     return 0;
@@ -108,7 +108,7 @@ recursive fn GameKeyEvent__m_getGameActionKey_0(this: i64) -> i64 {
         return GameKeyEvent__uget_gameActionKey(this);
     return 0;
 }
-recursive fn GameKeyEvent__m_setGameActionKey_1(this: i64, p_gameActionKey: i64) -> i64 {
+recursive fn GameKeyEvent__m_setGameActionKey_1__pI(this: i64, p_gameActionKey: i64) -> i64 {
     var l_gameActionKey: i64 = p_gameActionKey;
         GameKeyEvent__uset_gameActionKey(this, l_gameActionKey);
     return 0;

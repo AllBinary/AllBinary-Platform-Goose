@@ -27,12 +27,12 @@ recursive fn OpenGLObject3dProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn OpenGLObject3dProcessor__m_process_2(this: i64, p_gl: i64, p_object3d: i64) -> i64 {
+recursive fn OpenGLObject3dProcessor__m_process_2__pOO(this: i64, p_gl: i64, p_object3d: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_object3d: i64 = p_object3d;
     return 0;
 }
-recursive fn OpenGLObject3dProcessor__m_process_3(this: i64, p_gl: i64, p_object3d: i64, p_index: i64) -> i64 {
+recursive fn OpenGLObject3dProcessor__m_process_3__pOOI(this: i64, p_gl: i64, p_object3d: i64, p_index: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_object3d: i64 = p_object3d;
     var l_index: i64 = p_index;

@@ -80,55 +80,55 @@ recursive fn PersistentInputMapping__m_getDefault_0(this: i64) -> i64 {
         return InputToGameKeyMapping__s_getNullInstance_0();
     return 0;
 }
-recursive fn PersistentInputMapping__m_setDefault_1(this: i64, p_abeClientInformation: i64) -> i64 {
+recursive fn PersistentInputMapping__m_setDefault_1__pO(this: i64, p_abeClientInformation: i64) -> i64 {
     var l_abeClientInformation: i64 = p_abeClientInformation;
         jm_removeAll_0(jm_getInputMapping_0(this));
         if jexc != 0 { return 0; }
-        jm_addMapping_1(jm_getInputMapping_0(this), jm_getDefault_0(this));
+        jm_addMapping_1__hO(jm_getInputMapping_0(this), jm_getDefault_0(this));
         if jexc != 0 { return 0; }
-        jm_save_1(this, l_abeClientInformation);
-        if jexc != 0 { return 0; }
-    return 0;
-}
-recursive fn PersistentInputMapping__m_update_1(this: i64, p_abeClientInformation: i64) -> i64 {
-    var l_abeClientInformation: i64 = p_abeClientInformation;
-        jm_deleteAll_1(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
-        if jexc != 0 { return 0; }
-        jm_save_1(this, l_abeClientInformation);
+        jm_save_1__hO(this, l_abeClientInformation);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PersistentInputMapping__m_save_1(this: i64, p_abeClientInformation: i64) -> i64 {
+recursive fn PersistentInputMapping__m_update_1__pO(this: i64, p_abeClientInformation: i64) -> i64 {
     var l_abeClientInformation: i64 = p_abeClientInformation;
-        jm_save_2(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this)));
+        jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
         if jexc != 0 { return 0; }
-        jm_setInputToGameKeyMapping_1(PersistentInputMapping__uget_inputMappingEvent(this), jm_getInputMapping_0(this));
+        jm_save_1__hO(this, l_abeClientInformation);
+        if jexc != 0 { return 0; }
+    return 0;
+}
+recursive fn PersistentInputMapping__m_save_1__pO(this: i64, p_abeClientInformation: i64) -> i64 {
+    var l_abeClientInformation: i64 = p_abeClientInformation;
+        jm_save_2__hOU(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this)));
+        if jexc != 0 { return 0; }
+        jm_setInputToGameKeyMapping_1__hO(PersistentInputMapping__uget_inputMappingEvent(this), jm_getInputMapping_0(this));
         if jexc != 0 { return 0; }
         if jt(jb(jm_getInputMappingEventListenerInterface_0(this) != 0)) {
-            jm_onInputMappingEvent_1(jm_getInputMappingEventListenerInterface_0(this), PersistentInputMapping__uget_inputMappingEvent(this));
+            jm_onInputMappingEvent_1__hO(jm_getInputMappingEventListenerInterface_0(this), PersistentInputMapping__uget_inputMappingEvent(this));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn PersistentInputMapping__m_init_1(this: i64, p_abeClientInformation: i64) -> i64 {
+recursive fn PersistentInputMapping__m_init_1__pO(this: i64, p_abeClientInformation: i64) -> i64 {
     var l_abeClientInformation: i64 = p_abeClientInformation;
-        jm_putF_3(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)));
+        jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         loop {
-            jm_loadAll_1(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+            jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4(jgetf_EXCEPTION(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)), l_e);
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
-            jm_deleteRecoreStore_1(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+            jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
             if jexc != 0 { return 0; }
-            jm_setDefault_1(this, l_abeClientInformation);
+            jm_setDefault_1__hO(this, l_abeClientInformation);
             if jexc != 0 { return 0; }
-            jm_loadAll_1(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+            jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -143,24 +143,24 @@ recursive fn PersistentInputMapping__m_init_1(this: i64, p_abeClientInformation:
         var l_gameActionInput: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70307 = true;
+            var jfirst_N70338 = true;
             loop {
-                if !jfirst_N70307 {
+                if !jfirst_N70338 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70307 = false;
+                jfirst_N70338 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_hashtable = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
             l_enumeration = jm_keys_0(l_hashtable);
             if jexc != 0 { break; }
-            while jt(jm_hasMoreElements_1(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)) {
-                l_mappedToInput = jm_nextElement_1(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration);
+            while jt(jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)) {
+                l_mappedToInput = jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration);
                 if jexc != 0 { break; }
-                l_gameActionInput = jm_get_1(l_hashtable, l_mappedToInput);
+                l_gameActionInput = jm_get_1__hO(l_hashtable, l_mappedToInput);
                 if jexc != 0 { break; }
                 l_totalMappedTo = ji(l_totalMappedTo + 1);
-                jm_add_2(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput);
+                jm_add_2__hOO(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
@@ -169,19 +169,19 @@ recursive fn PersistentInputMapping__m_init_1(this: i64, p_abeClientInformation:
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("End - Total Loaded Keys Mapped: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("End - Total Loaded Keys Mapped: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_getTotalMapped_0(this));
+        jm_appendint_1__hI(l_stringBuffer, jm_getTotalMapped_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" to: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" to: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, l_totalMappedTo);
+        jm_appendint_1__hI(l_stringBuffer, l_totalMappedTo);
         if jexc != 0 { return 0; }
-        jm_putF_3(PersistentInputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)));
+        jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PersistentInputMapping__m_setInputMappingEventListenerInterface_1(this: i64, p_inputMappingEventListenerInterface: i64) -> i64 {
+recursive fn PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO(this: i64, p_inputMappingEventListenerInterface: i64) -> i64 {
     var l_inputMappingEventListenerInterface: i64 = p_inputMappingEventListenerInterface;
         PersistentInputMapping__uset_inputMappingEventListenerInterface(this, l_inputMappingEventListenerInterface);
     return 0;
@@ -194,13 +194,13 @@ recursive fn PersistentInputMapping__m_getInputMapping_0(this: i64) -> i64 {
         return PersistentInputMapping__uget_inputMapping(this);
     return 0;
 }
-recursive fn PersistentInputMapping__m_isDelete_1(this: i64, p_input: i64) -> i64 {
+recursive fn PersistentInputMapping__m_isDelete_1__pO(this: i64, p_input: i64) -> i64 {
     var l_input: i64 = p_input;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PersistentInputMapping__m_isSystemInput_1(this: i64, p_input: i64) -> i64 {
+recursive fn PersistentInputMapping__m_isSystemInput_1__pO(this: i64, p_input: i64) -> i64 {
     var l_input: i64 = p_input;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))));
         if jexc != 0 { return 0; }

@@ -38,7 +38,7 @@ recursive fn IndexedAnimationToImageArrayUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn IndexedAnimationToImageArrayUtil__s_getInstance_3(p_width: i64, p_height: i64, p_sequentialAnimationInterface: i64) -> i64 {
+recursive fn IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width: i64, p_height: i64, p_sequentialAnimationInterface: i64) -> i64 {
     IndexedAnimationToImageArrayUtil__clinit();
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -49,16 +49,16 @@ recursive fn IndexedAnimationToImageArrayUtil__s_getInstance_3(p_width: i64, p_h
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66647 = true;
+            var jfirst_N67072 = true;
             loop {
-                if !jfirst_N66647 {
+                if !jfirst_N67072 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66647 = false;
+                jfirst_N67072 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jm_setFrame_1(l_sequentialAnimationInterface, l_index);
+            jm_setFrame_1__hI(l_sequentialAnimationInterface, l_index);
             if jexc != 0 { break; }
-            jr_aset(l_imageArray, l_index, jm_getInstanceWH_3(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface));
+            jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface));
             if jexc != 0 { break; }
             }
         }

@@ -47,14 +47,14 @@ recursive fn OpenGLESImageTranslate__s_getInstance_0() -> i64 {
         return OpenGLESImageTranslate__sget_instance();
     return 0;
 }
-recursive fn OpenGLESImageTranslate__m_translate_4(this: i64, p_gl: i64, p_openGLESImage: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn OpenGLESImageTranslate__m_translate_4__pOODD(this: i64, p_gl: i64, p_openGLESImage: i64, p_x: i64, p_y: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_openGLESImage: i64 = p_openGLESImage;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     return 0;
 }
-recursive fn OpenGLESImageTranslate__m_translate2_2(this: i64, p_gl: i64, p_openGLESImage: i64) -> i64 {
+recursive fn OpenGLESImageTranslate__m_translate2_2__pOO(this: i64, p_gl: i64, p_openGLESImage: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_openGLESImage: i64 = p_openGLESImage;
     return 0;

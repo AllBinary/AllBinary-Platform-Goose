@@ -48,16 +48,16 @@ recursive fn ColorCompositeSpriteIndexedAnimationFactory__new_5(p_image: i64, p_
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1(this: i64, p_instanceId: i64) -> i64 {
+recursive fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
     var l_instanceId: i64 = p_instanceId;
-        var l_sprite: i64 = jm_createImage_5(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)));
+        var l_sprite: i64 = jm_createImage_5__hUIIII(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)));
         if jexc != 0 { return 0; }
         return SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(this), ColorCompositeSpriteIndexedAnimationFactory__uget_basicColorArray(this), jm_getOrCreateInstance_0(ColorCompositeSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this)));
     return 0;
 }
-recursive fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1(this: i64, p_animationInterface: i64) -> i64 {
+recursive fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) -> i64 {
     var l_animationInterface: i64 = p_animationInterface;
-        return jm_getInstance_1(this, 0);
+        return jm_getInstance_1__hI(this, 0);
     return 0;
 }
 

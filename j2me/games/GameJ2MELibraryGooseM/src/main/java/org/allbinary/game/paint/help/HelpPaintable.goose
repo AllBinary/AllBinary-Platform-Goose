@@ -57,25 +57,25 @@ recursive fn HelpPaintable__new_3(p_title: i64, p_backgroundBasicColor: i64, p_b
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HelpPaintable__m_updateMeasurement_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn HelpPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
-        HelpPaintable__uset_titleBeginWidth(this, (jishr(jm_stringWidth_1(l_font, HelpPaintable__uget_title(this)), 1)));
+        HelpPaintable__uset_titleBeginWidth(this, (jishr(jm_stringWidth_1__hS(l_font, HelpPaintable__uget_title(this)), 1)));
         if jexc != 0 { return 0; }
         HelpPaintable__uset_charHeight(this, jm_getHeight_0(l_font));
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(HelpPaintable__uget_inputInfo(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68417 = true;
+            var jfirst_N68946 = true;
             loop {
-                if !jfirst_N68417 {
+                if !jfirst_N68946 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68417 = false;
+                jfirst_N68946 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jr_aset(HelpPaintable__uget_beginWidthArray(this), l_index, (jishr(jm_stringWidth_1(l_font, jr_aget(HelpPaintable__uget_inputInfo(this), l_index)), 1)));
+            jr_aset(HelpPaintable__uget_beginWidthArray(this), l_index, (jishr(jm_stringWidth_1__hO(l_font, jr_aget(HelpPaintable__uget_inputInfo(this), l_index)), 1)));
             if jexc != 0 { break; }
             }
         }
@@ -84,7 +84,7 @@ recursive fn HelpPaintable__m_updateMeasurement_1(this: i64, p_graphics: i64) ->
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HelpPaintable__m_setInputInfoP_1(this: i64, p_inputInfo: i64) -> i64 {
+recursive fn HelpPaintable__m_setInputInfoP_1__pA(this: i64, p_inputInfo: i64) -> i64 {
     var l_inputInfo: i64 = p_inputInfo;
         HelpPaintable__uset_inputInfo(this, l_inputInfo);
         HelpPaintable__uset_beginWidthArray(this, jr_newArray(jr_alen(HelpPaintable__uget_inputInfo(this))));
@@ -92,27 +92,27 @@ recursive fn HelpPaintable__m_setInputInfoP_1(this: i64, p_inputInfo: i64) -> i6
         HelpPaintable__uset_myFontProcessor(this, HelpPaintable__uget_updateMyFontProcessor(this));
     return 0;
 }
-recursive fn HelpPaintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn HelpPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_process_1(HelpPaintable__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO(HelpPaintable__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
         var l_halfWidth: i64 = jm_getLastHalfWidth_0(HelpPaintable__uget_displayInfo(this));
         if jexc != 0 { return 0; }
-        jm_setColor_1(l_graphics, jm_intValue_0(HelpPaintable__uget_basicColor(this)));
+        jm_setColor_1__hI(l_graphics, jm_intValue_0(HelpPaintable__uget_basicColor(this)));
         if jexc != 0 { return 0; }
-        jm_drawString_4(l_graphics, HelpPaintable__uget_title(this), ji(l_halfWidth - HelpPaintable__uget_titleBeginWidth(this)), HelpPaintable__uget_charHeight(this), HelpPaintable__uget_anchor(this));
+        jm_drawString_4__hSIII(l_graphics, HelpPaintable__uget_title(this), ji(l_halfWidth - HelpPaintable__uget_titleBeginWidth(this)), HelpPaintable__uget_charHeight(this), HelpPaintable__uget_anchor(this));
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(HelpPaintable__uget_inputInfo(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69105 = true;
+            var jfirst_N69634 = true;
             loop {
-                if !jfirst_N69105 {
+                if !jfirst_N69634 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69105 = false;
+                jfirst_N69634 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jm_drawString_4(l_graphics, jr_aget(HelpPaintable__uget_inputInfo(this), l_index), ji(l_halfWidth - jr_aget(HelpPaintable__uget_beginWidthArray(this), l_index)), ji((ji(l_index + 3)) * HelpPaintable__uget_charHeight(this)), HelpPaintable__uget_anchor(this));
+            jm_drawString_4__hOIII(l_graphics, jr_aget(HelpPaintable__uget_inputInfo(this), l_index), ji(l_halfWidth - jr_aget(HelpPaintable__uget_beginWidthArray(this), l_index)), ji((ji(l_index + 3)) * HelpPaintable__uget_charHeight(this)), HelpPaintable__uget_anchor(this));
             if jexc != 0 { break; }
             }
         }

@@ -54,13 +54,13 @@ recursive fn WebCommandProcessor__s_getInstance_0() -> i64 {
         return WebCommandProcessor__sget_instance();
     return 0;
 }
-recursive fn WebCommandProcessor__m_process_3(this: i64, p_midletCommandListener: i64, p_command: i64, p_canvas: i64) -> i64 {
+recursive fn WebCommandProcessor__m_process_3__pOOO(this: i64, p_midletCommandListener: i64, p_command: i64, p_canvas: i64) -> i64 {
     var l_midletCommandListener: i64 = p_midletCommandListener;
     var l_command: i64 = p_command;
     var l_canvas: i64 = p_canvas;
         loop {
-            if jt(jb(jt(Desktop__s_isDesktopSupported_0()) && jt(jm_isSupported_1(Desktop__s_getDesktop_0(), jgetf_BROWSE(Desktop__sget_Action()))))) {
-                jm_browse_1(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1(WebCommandProcessor__uget_list(this), 0)));
+            if jt(jb(jt(Desktop__s_isDesktopSupported_0()) && jt(jm_isSupported_1__hU(Desktop__s_getDesktop_0(), jgetf_BROWSE(Desktop__sget_Action()))))) {
+                jm_browse_1__hO(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)));
                 if jexc != 0 { break; }
             }
             break;
@@ -70,7 +70,7 @@ recursive fn WebCommandProcessor__m_process_3(this: i64, p_midletCommandListener
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e);
+            jm_put_4__hSOSU(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

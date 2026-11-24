@@ -47,17 +47,17 @@ recursive fn DisplayPointScalar__s_getInstance_0() -> i64 {
         return DisplayPointScalar__sget_instance();
     return 0;
 }
-recursive fn DisplayPointScalar__m_processX_1(this: i64, p_value: i64) -> i64 {
+recursive fn DisplayPointScalar__m_processX_1__pI(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         return l_value;
     return 0;
 }
-recursive fn DisplayPointScalar__m_processY_1(this: i64, p_value: i64) -> i64 {
+recursive fn DisplayPointScalar__m_processY_1__pI(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         return l_value;
     return 0;
 }
-recursive fn DisplayPointScalar__m_process_1(this: i64, p_point: i64) -> i64 {
+recursive fn DisplayPointScalar__m_process_1__pO(this: i64, p_point: i64) -> i64 {
     var l_point: i64 = p_point;
         return l_point;
     return 0;

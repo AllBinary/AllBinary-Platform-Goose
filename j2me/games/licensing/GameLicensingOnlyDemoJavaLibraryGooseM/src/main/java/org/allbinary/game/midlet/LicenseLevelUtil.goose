@@ -47,7 +47,7 @@ recursive fn LicenseLevelUtil__s_getInstance_0() -> i64 {
         return LicenseLevelUtil__sget_instance();
     return 0;
 }
-recursive fn LicenseLevelUtil__m_getMaxLevel_2(this: i64, p_maxLevel: i64, p_demoLevel: i64) -> i64 {
+recursive fn LicenseLevelUtil__m_getMaxLevel_2__pII(this: i64, p_maxLevel: i64, p_demoLevel: i64) -> i64 {
     var l_maxLevel: i64 = p_maxLevel;
     var l_demoLevel: i64 = p_demoLevel;
         return l_demoLevel;

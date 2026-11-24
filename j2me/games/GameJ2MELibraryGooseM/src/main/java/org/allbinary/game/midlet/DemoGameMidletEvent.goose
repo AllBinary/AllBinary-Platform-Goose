@@ -43,13 +43,13 @@ recursive fn DemoGameMidletEvent__new_2(p_anyType: i64, p_demoGameMidletState: i
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn DemoGameMidletEvent__m_init_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn DemoGameMidletEvent__m_init_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
-        jm_setSource_1(this, l_anyType);
+        jm_setSource_1__hO(this, l_anyType);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn DemoGameMidletEvent__m_setDemoGameMidletState_1(this: i64, p_demoGameMidletState: i64) -> i64 {
+recursive fn DemoGameMidletEvent__m_setDemoGameMidletState_1__pO(this: i64, p_demoGameMidletState: i64) -> i64 {
     var l_demoGameMidletState: i64 = p_demoGameMidletState;
         DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState);
     return 0;

@@ -45,15 +45,15 @@ recursive fn NumberLayersSequenceAI__new_4(p_numberOfEnemiesLeft: i64, p_artific
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NumberLayersSequenceAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn NumberLayersSequenceAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         if jt(jb(jm_getIndex_0(this) == 0)) {
             if jt(jb(jm_getSize_0(l_allBinaryLayerManager) < NumberLayersSequenceAI__uget_numberOfLayersLeft(this))) {
-                jm_setIndex_1(this, 1);
+                jm_setIndex_1__hI(this, 1);
                 if jexc != 0 { return 0; }
             }
         }
-        SequenceAI__m_processAI_1(this, l_allBinaryLayerManager);
+        SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager);
         if jexc != 0 { return 0; }
     return 0;
 }

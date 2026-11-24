@@ -57,7 +57,7 @@ recursive fn SmallBasicColorCacheFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SmallBasicColorCacheFactory__m_add_1(this: i64, p_basicDefaultColor: i64) -> i64 {
+recursive fn SmallBasicColorCacheFactory__m_add_1__pO(this: i64, p_basicDefaultColor: i64) -> i64 {
     var l_basicDefaultColor: i64 = p_basicDefaultColor;
         jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), SmallBasicColorCacheFactory__uget_colorIndex(this), l_basicDefaultColor);
         if jexc != 0 { return 0; }
@@ -66,17 +66,17 @@ recursive fn SmallBasicColorCacheFactory__m_add_1(this: i64, p_basicDefaultColor
         SmallBasicColorCacheFactory__uset_colorIndex(this, ji(SmallBasicColorCacheFactory__uget_colorIndex(this) + 1));
     return 0;
 }
-recursive fn SmallBasicColorCacheFactory__m_getAndOrCreate_1(this: i64, p_colorAsInt: i64) -> i64 {
+recursive fn SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(this: i64, p_colorAsInt: i64) -> i64 {
     var l_colorAsInt: i64 = p_colorAsInt;
         var l_basicColor: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66554 = true;
+            var jfirst_N66558 = true;
             loop {
-                if !jfirst_N66554 {
+                if !jfirst_N66558 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66554 = false;
+                jfirst_N66558 = false;
                 if !jt(jb(l_index < SmallBasicColorCacheFactory__uget_SIZE(this))) { break; }
             if jt(jb(jr_aget(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this), l_index) == l_colorAsInt)) {
                 return jr_aget(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), l_index);
@@ -85,9 +85,9 @@ recursive fn SmallBasicColorCacheFactory__m_getAndOrCreate_1(this: i64, p_colorA
         }
         if jexc != 0 { return 0; }
         var l_ALPHA_MASK: i64 = ji(0xFF000000);
-        l_basicColor = jm_createInstanceAN_3(BasicColorFactory__s_getInstance_0(), (l_colorAsInt & l_ALPHA_MASK), (l_colorAsInt & 0x00FFFFFF), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+        l_basicColor = jm_createInstanceAN_3__hIIS(BasicColorFactory__s_getInstance_0(), (l_colorAsInt & l_ALPHA_MASK), (l_colorAsInt & 0x00FFFFFF), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_add_1(this, l_basicColor);
+        jm_add_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }
         return l_basicColor;
     return 0;

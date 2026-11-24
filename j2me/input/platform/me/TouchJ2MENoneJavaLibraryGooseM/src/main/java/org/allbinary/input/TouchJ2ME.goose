@@ -39,17 +39,17 @@ recursive fn TouchJ2ME__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TouchJ2ME__m_pointerDragged_2(this: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn TouchJ2ME__m_pointerDragged_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     return 0;
 }
-recursive fn TouchJ2ME__m_pointerPressed_2(this: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn TouchJ2ME__m_pointerPressed_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     return 0;
 }
-recursive fn TouchJ2ME__m_pointerReleased_2(this: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn TouchJ2ME__m_pointerReleased_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     return 0;

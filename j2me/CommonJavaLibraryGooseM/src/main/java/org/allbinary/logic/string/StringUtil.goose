@@ -61,7 +61,7 @@ recursive fn StringUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn StringUtil__m_getNonNull_1(this: i64, p_string: i64) -> i64 {
+recursive fn StringUtil__m_getNonNull_1__pS(this: i64, p_string: i64) -> i64 {
     var l_string: i64 = p_string;
         return l_string;
     return 0;
@@ -70,7 +70,7 @@ recursive fn StringUtil__m_getArrayInstance_0(this: i64) -> i64 {
         return StringUtil__uget_stringArray(this);
     return 0;
 }
-recursive fn StringUtil__m_count_2(this: i64, p_string: i64, p_aChar: i64) -> i64 {
+recursive fn StringUtil__m_count_2__pSC(this: i64, p_string: i64, p_aChar: i64) -> i64 {
     var l_string: i64 = p_string;
     var l_aChar: i64 = p_aChar;
         var l_count: i64 = 0;
@@ -78,14 +78,14 @@ recursive fn StringUtil__m_count_2(this: i64, p_string: i64, p_aChar: i64) -> i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66476 = true;
+            var jfirst_N66477 = true;
             loop {
-                if !jfirst_N66476 {
+                if !jfirst_N66477 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66476 = false;
+                jfirst_N66477 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            if jt(jb(jm_charAt_1(l_string, l_index) == l_aChar)) {
+            if jt(jb(jm_charAt_1__hI(l_string, l_index) == l_aChar)) {
                 l_count = ji(l_count + 1);
             }
             }
@@ -94,7 +94,7 @@ recursive fn StringUtil__m_count_2(this: i64, p_string: i64, p_aChar: i64) -> i6
         return l_count;
     return 0;
 }
-recursive fn StringUtil__m_toString_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn StringUtil__m_toString_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         if jt(jb(l_anyType != 0)) {
             return jm_toString_0(l_anyType);

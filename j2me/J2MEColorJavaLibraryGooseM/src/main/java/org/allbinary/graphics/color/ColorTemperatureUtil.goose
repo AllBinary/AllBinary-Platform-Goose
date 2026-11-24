@@ -50,7 +50,7 @@ recursive fn ColorTemperatureUtil__s_getInstance_0() -> i64 {
         return ColorTemperatureUtil__sget_instance();
     return 0;
 }
-recursive fn ColorTemperatureUtil__m_getBasicColor_1(this: i64, p_thirdTemp: i64) -> i64 {
+recursive fn ColorTemperatureUtil__m_getBasicColor_1__pI(this: i64, p_thirdTemp: i64) -> i64 {
     var l_thirdTemp: i64 = p_thirdTemp;
         var l_basicColor: i64 = jgetf_RED(ColorTemperatureUtil__uget_basicColorFactory(this));
         if jt(jb(l_thirdTemp > 3700)) {

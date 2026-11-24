@@ -45,35 +45,35 @@ recursive fn AllMotionRecognizer__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AllMotionRecognizer__m_processStartMotionEvent_4(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+recursive fn AllMotionRecognizer__m_processStartMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
     var l_modifiers: i64 = p_modifiers;
     return 0;
 }
-recursive fn AllMotionRecognizer__m_processEndMotionEvent_4(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+recursive fn AllMotionRecognizer__m_processEndMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
     var l_modifiers: i64 = p_modifiers;
     return 0;
 }
-recursive fn AllMotionRecognizer__m_processDraggedMotionEvent_4(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+recursive fn AllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
     var l_modifiers: i64 = p_modifiers;
     return 0;
 }
-recursive fn AllMotionRecognizer__m_processMovedMotionEvent_4(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+recursive fn AllMotionRecognizer__m_processMovedMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
     var l_modifiers: i64 = p_modifiers;
     return 0;
 }
-recursive fn AllMotionRecognizer__m_processScrolledMotionEvent_4(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+recursive fn AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;

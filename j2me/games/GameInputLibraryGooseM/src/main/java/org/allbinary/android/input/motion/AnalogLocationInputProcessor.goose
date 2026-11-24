@@ -38,7 +38,7 @@ recursive fn AnalogLocationInputProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AnalogLocationInputProcessor__m_process_2(this: i64, p_allbinaryLayerManager: i64, p_analogLocationInput: i64) -> i64 {
+recursive fn AnalogLocationInputProcessor__m_process_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_analogLocationInput: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_analogLocationInput: i64 = p_analogLocationInput;
     return 0;

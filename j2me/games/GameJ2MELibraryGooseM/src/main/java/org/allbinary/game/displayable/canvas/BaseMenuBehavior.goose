@@ -47,30 +47,30 @@ recursive fn BaseMenuBehavior__s_getInstance_0() -> i64 {
         return BaseMenuBehavior__sget_instance();
     return 0;
 }
-recursive fn BaseMenuBehavior__m_onDisplayChangeEvent_2(this: i64, p_allBinaryGameCanvas: i64, p_displayChangeEvent: i64) -> i64 {
+recursive fn BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO(this: i64, p_allBinaryGameCanvas: i64, p_displayChangeEvent: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     var l_displayChangeEvent: i64 = p_displayChangeEvent;
     return 0;
 }
-recursive fn BaseMenuBehavior__m_initSpecialPaint_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn BaseMenuBehavior__m_initSpecialPaint_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
-        jm_setNonBotPaintableP_1(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
+        jm_setNonBotPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BaseMenuBehavior__m_initMenu_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn BaseMenuBehavior__m_initMenu_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     return 0;
 }
-recursive fn BaseMenuBehavior__m_updateMenu_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn BaseMenuBehavior__m_updateMenu_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     return 0;
 }
-recursive fn BaseMenuBehavior__m_popupMenu_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn BaseMenuBehavior__m_popupMenu_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     return 0;
 }
-recursive fn BaseMenuBehavior__m_closeMenu_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn BaseMenuBehavior__m_closeMenu_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     return 0;
 }

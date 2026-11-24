@@ -52,21 +52,21 @@ recursive fn RandomRotationFactory__s_getInstance_0() -> i64 {
         return RandomRotationFactory__sget_instance();
     return 0;
 }
-recursive fn RandomRotationFactory__m_getInstanceList_2(this: i64, p_vector: i64, p_howMuch: i64) -> i64 {
+recursive fn RandomRotationFactory__m_getInstanceList_2__pOI(this: i64, p_vector: i64, p_howMuch: i64) -> i64 {
     var l_vector: i64 = p_vector;
     var l_howMuch: i64 = p_howMuch;
         var l_graphicsPipe: i64 = BasicGraphicsPipeline__new_1(l_vector);
         if jexc != 0 { return 0; }
         jm_createMatrix_0(l_graphicsPipe);
         if jexc != 0 { return 0; }
-        jm_rotateToAngle_1(l_graphicsPipe, jm_getAt_1(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1(this, l_howMuch)));
+        jm_rotateToAngle_1__hU(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1__hI(this, l_howMuch)));
         if jexc != 0 { return 0; }
         return jm_getMatrix_0(l_graphicsPipe);
     return 0;
 }
-recursive fn RandomRotationFactory__m_getNextRandomAngle_1(this: i64, p_howMuch: i64) -> i64 {
+recursive fn RandomRotationFactory__m_getNextRandomAngle_1__pI(this: i64, p_howMuch: i64) -> i64 {
     var l_howMuch: i64 = p_howMuch;
-        return jm_getNextInt_1(RandomRotationFactory__uget_myRandomFactory(this), ji(l_howMuch * 10));
+        return jm_getNextInt_1__hI(RandomRotationFactory__uget_myRandomFactory(this), ji(l_howMuch * 10));
     return 0;
 }
 

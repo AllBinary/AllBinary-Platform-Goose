@@ -58,7 +58,7 @@ recursive fn TimeDelayHelper__m_isTimeTNT_0(this: i64) -> i64 {
         return 0;
     return 0;
 }
-recursive fn TimeDelayHelper__m_isTimeSinceTNT_1(this: i64, p_delay: i64) -> i64 {
+recursive fn TimeDelayHelper__m_isTimeSinceTNT_1__pI(this: i64, p_delay: i64) -> i64 {
     var l_delay: i64 = p_delay;
         var l_currentTime: i64 = System__s_currentTimeMillis_0();
         if jexc != 0 { return 0; }
@@ -69,7 +69,7 @@ recursive fn TimeDelayHelper__m_isTimeSinceTNT_1(this: i64, p_delay: i64) -> i64
         return 0;
     return 0;
 }
-recursive fn TimeDelayHelper__m_isTime_1(this: i64, p_currentTime: i64) -> i64 {
+recursive fn TimeDelayHelper__m_isTime_1__pL(this: i64, p_currentTime: i64) -> i64 {
     var l_currentTime: i64 = p_currentTime;
         if jt(jb(jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this)) > TimeDelayHelper__uget_delay(this))) {
             TimeDelayHelper__uset_startTime(this, l_currentTime);
@@ -78,7 +78,7 @@ recursive fn TimeDelayHelper__m_isTime_1(this: i64, p_currentTime: i64) -> i64 {
         return 0;
     return 0;
 }
-recursive fn TimeDelayHelper__m_isTimeWithoutReset_1(this: i64, p_currentTime: i64) -> i64 {
+recursive fn TimeDelayHelper__m_isTimeWithoutReset_1__pL(this: i64, p_currentTime: i64) -> i64 {
     var l_currentTime: i64 = p_currentTime;
         if jt(jb(jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this)) > TimeDelayHelper__uget_delay(this))) {
             return 1;
@@ -86,7 +86,7 @@ recursive fn TimeDelayHelper__m_isTimeWithoutReset_1(this: i64, p_currentTime: i
         return 0;
     return 0;
 }
-recursive fn TimeDelayHelper__m_isTimeSince_2(this: i64, p_delay: i64, p_currentTime: i64) -> i64 {
+recursive fn TimeDelayHelper__m_isTimeSince_2__pIL(this: i64, p_delay: i64, p_currentTime: i64) -> i64 {
     var l_delay: i64 = p_delay;
     var l_currentTime: i64 = p_currentTime;
         if jt(jb(jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this)) > TimeDelayHelper__uget_delay(this))) {
@@ -100,22 +100,22 @@ recursive fn TimeDelayHelper__m_getElapsedTNT_0(this: i64) -> i64 {
         return jlsub(System__s_currentTimeMillis_0(), TimeDelayHelper__uget_startTime(this));
     return 0;
 }
-recursive fn TimeDelayHelper__m_getElapsed_1(this: i64, p_currentTime: i64) -> i64 {
+recursive fn TimeDelayHelper__m_getElapsed_1__pL(this: i64, p_currentTime: i64) -> i64 {
     var l_currentTime: i64 = p_currentTime;
         return jlsub(l_currentTime, TimeDelayHelper__uget_startTime(this));
     return 0;
 }
-recursive fn TimeDelayHelper__m_isElapsed_2(this: i64, p_currentTime: i64, p_time: i64) -> i64 {
+recursive fn TimeDelayHelper__m_isElapsed_2__pLL(this: i64, p_currentTime: i64, p_time: i64) -> i64 {
     var l_currentTime: i64 = p_currentTime;
     var l_time: i64 = p_time;
-        if jt(jb(jm_getElapsed_1(this, l_currentTime) > l_time)) {
+        if jt(jb(jm_getElapsed_1__hL(this, l_currentTime) > l_time)) {
             return 1;
         } else {
             return 0;
         }
     return 0;
 }
-recursive fn TimeDelayHelper__m_isElapsedTNT_1(this: i64, p_time: i64) -> i64 {
+recursive fn TimeDelayHelper__m_isElapsedTNT_1__pL(this: i64, p_time: i64) -> i64 {
     var l_time: i64 = p_time;
         if jt(jb(jm_getElapsedTNT_0(this) > l_time)) {
             return 1;
@@ -124,7 +124,7 @@ recursive fn TimeDelayHelper__m_isElapsedTNT_1(this: i64, p_time: i64) -> i64 {
         }
     return 0;
 }
-recursive fn TimeDelayHelper__m_setStartTime_1(this: i64, p_startTime: i64) -> i64 {
+recursive fn TimeDelayHelper__m_setStartTime_1__pL(this: i64, p_startTime: i64) -> i64 {
     var l_startTime: i64 = p_startTime;
         TimeDelayHelper__uset_startTime(this, l_startTime);
     return 0;
@@ -156,16 +156,16 @@ recursive fn TimeDelayHelper__m_resume_0(this: i64) -> i64 {
         return 0;
     return 0;
 }
-recursive fn TimeDelayHelper__m_toStringAt_1(this: i64, p_currentTime: i64) -> i64 {
+recursive fn TimeDelayHelper__m_toStringAt_1__pL(this: i64, p_currentTime: i64) -> i64 {
     var l_currentTime: i64 = p_currentTime;
-        var l_elapsed: i64 = jm_getElapsed_1(this, l_currentTime);
+        var l_elapsed: i64 = jm_getElapsed_1__hL(this, l_currentTime);
         if jexc != 0 { return 0; }
         if jt(jb(l_elapsed > 0)) {
             var l_commonLabels: i64 = CommonLabels__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_elapsedAsString: i64 = jr_strOfLong(l_elapsed);
             if jexc != 0 { return 0; }
-            return jm_toString_0(jm_append_1(jm_append_1(jm_appendlong_1(jm_append_1(jm_appendlong_1(jm_append_1(StringMaker__new_0(), jgetf_START(l_commonLabels)), TimeDelayHelper__uget_startTime(this)), jgetf_CURRENT(l_commonLabels)), l_currentTime), jgetf_ELAPSED(l_commonLabels)), l_elapsedAsString));
+            return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonLabels)), TimeDelayHelper__uget_startTime(this)), jgetf_CURRENT(l_commonLabels)), l_currentTime), jgetf_ELAPSED(l_commonLabels)), l_elapsedAsString));
         } else {
             return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         }
@@ -174,14 +174,14 @@ recursive fn TimeDelayHelper__m_toStringAt_1(this: i64, p_currentTime: i64) -> i
 recursive fn TimeDelayHelper__m_toString_0(this: i64) -> i64 {
         var l_currentTime: i64 = System__s_currentTimeMillis_0();
         if jexc != 0 { return 0; }
-        var l_elapsed: i64 = jm_getElapsed_1(this, l_currentTime);
+        var l_elapsed: i64 = jm_getElapsed_1__hL(this, l_currentTime);
         if jexc != 0 { return 0; }
         if jt(jb(l_elapsed > 0)) {
             var l_commonLabels: i64 = CommonLabels__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_elapsedAsString: i64 = jr_strOfLong(l_elapsed);
             if jexc != 0 { return 0; }
-            return jm_toString_0(jm_append_1(jm_append_1(jm_appendlong_1(jm_append_1(jm_appendlong_1(jm_append_1(StringMaker__new_0(), jgetf_START(l_commonLabels)), TimeDelayHelper__uget_startTime(this)), jgetf_CURRENT(l_commonLabels)), l_currentTime), jgetf_ELAPSED(l_commonLabels)), l_elapsedAsString));
+            return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonLabels)), TimeDelayHelper__uget_startTime(this)), jgetf_CURRENT(l_commonLabels)), l_currentTime), jgetf_ELAPSED(l_commonLabels)), l_elapsedAsString));
         } else {
             return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         }

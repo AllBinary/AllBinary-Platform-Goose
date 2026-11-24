@@ -25,7 +25,7 @@ recursive fn CountedPickedUpLayerInterfaceFactory__clinit() -> i64 {
     if CountedPickedUpLayerInterfaceFactory__sinit != 0 { return 0; }
     CountedPickedUpLayerInterfaceFactory__sinit = 1;
     PickedUpLayerInterfaceFactory__clinit();
-    CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = CountedPickedUpLayerInterfaceFactory__new_3(jgetf_NONE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayer__sget_NULL_ICON_LAYER(), jm_getInstance_1(NullAnimationFactory__s_getFactoryInstance_0(), 0));
+    CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = CountedPickedUpLayerInterfaceFactory__new_3(jgetf_NONE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayer__sget_NULL_ICON_LAYER(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
     return 0;
 }
 recursive fn CountedPickedUpLayerInterfaceFactory__initFields(this: i64) -> i64 {
@@ -42,7 +42,7 @@ recursive fn CountedPickedUpLayerInterfaceFactory__init_3(this: i64, p_pickeUpLa
         if jexc != 0 { return 0; }
         CountedPickedUpLayerInterfaceFactory__uset_id(this, jm_size_0(l_list));
         if jexc != 0 { return 0; }
-        jm_add_1(l_list, this);
+        jm_add_1__hO(l_list, this);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -53,7 +53,7 @@ recursive fn CountedPickedUpLayerInterfaceFactory__new_3(p_pickeUpLayerType: i64
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4(this: i64, p_hashtable: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+recursive fn CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this: i64, p_hashtable: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
     var l_hashtable: i64 = p_hashtable;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

@@ -38,19 +38,19 @@ recursive fn KeyPressesAI__init_3(this: i64, p_hashtable: i64, p_ownerLayerInter
         KeyPressesAI__initFields(this);
         KeyPressesAI__uset_keys(this, jr_newArray(jm_size_0(l_hashtable)));
         if jexc != 0 { return 0; }
-        var l_objectArray: i64 = jm_getKeysAsArray_1(HashtableUtil__s_getInstance_0(), l_hashtable);
+        var l_objectArray: i64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_objectArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68489 = true;
+            var jfirst_N68614 = true;
             loop {
-                if !jfirst_N68489 {
+                if !jfirst_N68614 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68489 = false;
+                jfirst_N68614 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1(l_hashtable, jr_aget(l_objectArray, l_index)));
+            jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)));
             if jexc != 0 { break; }
             }
         }
@@ -64,19 +64,19 @@ recursive fn KeyPressesAI__new_3(p_hashtable: i64, p_ownerLayerInterface: i64, p
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn KeyPressesAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn KeyPressesAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         if jt(KeyPressesAI__uget_on(this)) {
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N68772 = true;
+                var jfirst_N68897 = true;
                 loop {
-                    if !jfirst_N68772 {
+                    if !jfirst_N68897 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68772 = false;
+                    jfirst_N68897 = false;
                     if !jt(jb(l_index < jr_alen(KeyPressesAI__uget_keys(this)))) { break; }
-                BasicAI__m_processKeyAI_1(this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this), l_index)));
+                BasicAI__m_processKeyAI_1__hU(this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this), l_index)));
                 if jexc != 0 { break; }
                 }
             }
@@ -86,25 +86,25 @@ recursive fn KeyPressesAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64
 }
 recursive fn KeyPressesAI__m_toggle_0(this: i64) -> i64 {
         if jt(jm_isOn_0(this)) {
-            jm_setOn_1(this, 0);
+            jm_setOn_1__hZ(this, 0);
             if jexc != 0 { return 0; }
         } else {
-            jm_setOn_1(this, 1);
+            jm_setOn_1__hZ(this, 1);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn KeyPressesAI__m_disable_0(this: i64) -> i64 {
-        jm_setOn_1(this, 0);
+        jm_setOn_1__hZ(this, 0);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn KeyPressesAI__m_enable_0(this: i64) -> i64 {
-        jm_setOn_1(this, 1);
+        jm_setOn_1__hZ(this, 1);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn KeyPressesAI__m_setOn_1(this: i64, p_on: i64) -> i64 {
+recursive fn KeyPressesAI__m_setOn_1__pZ(this: i64, p_on: i64) -> i64 {
     var l_on: i64 = p_on;
         KeyPressesAI__uset_on(this, l_on);
     return 0;

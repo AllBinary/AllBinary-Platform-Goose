@@ -53,15 +53,15 @@ recursive fn BasicHud__init_4(this: i64, p_location: i64, p_direction: i64, p_bu
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicHud__initFields(this);
-        jm_setLocation_1(this, l_location);
+        jm_setLocation_1__hI(this, l_location);
         if jexc != 0 { return 0; }
-        jm_setDirection_1(this, l_direction);
+        jm_setDirection_1__hI(this, l_direction);
         if jexc != 0 { return 0; }
-        jm_setBufferZone_1(this, l_bufferZone);
+        jm_setBufferZone_1__hI(this, l_bufferZone);
         if jexc != 0 { return 0; }
-        jm_onDisplayChangeEvent_1(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()));
+        jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_setBasicColorP_1(this, l_basicColor);
+        jm_setBasicColorP_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }
         BasicHud__uset_color(this, jm_intValue_0(l_basicColor));
         if jexc != 0 { return 0; }
@@ -74,14 +74,14 @@ recursive fn BasicHud__new_4(p_location: i64, p_direction: i64, p_bufferZone: i6
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicHud__m_updateMeasurement_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn BasicHud__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         loop {
-            BasicHud__uset_hudGraphicsPosition(this, jm_getHudGraphicsPositionWH_4(this, jm_getLastWidth_0(BasicHud__uget_displayInfo(this)), jm_getLastHeight_0(BasicHud__uget_displayInfo(this)), BasicHud__uget_updateMaxWidth(this), BasicHud__uget_updateMaxHeight(this)));
+            BasicHud__uset_hudGraphicsPosition(this, jm_getHudGraphicsPositionWH_4__hIIII(this, jm_getLastWidth_0(BasicHud__uget_displayInfo(this)), jm_getLastHeight_0(BasicHud__uget_displayInfo(this)), BasicHud__uget_updateMaxWidth(this), BasicHud__uget_updateMaxHeight(this)));
             if jexc != 0 { break; }
             BasicHud__uset_x(this, jm_getX_0(jm_getPoint_0(BasicHud__uget_hudGraphicsPosition(this))));
             if jexc != 0 { break; }
-            jm_setY_1(this, jm_getY_0(jm_getPoint_0(BasicHud__uget_hudGraphicsPosition(this))));
+            jm_setY_1__hU(this, jm_getY_0(jm_getPoint_0(BasicHud__uget_hudGraphicsPosition(this))));
             if jexc != 0 { break; }
             break;
         }
@@ -90,7 +90,7 @@ recursive fn BasicHud__m_updateMeasurement_1(this: i64, p_graphics: i64) -> i64 
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(BasicHud__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_ON_DISPLAY_CHANGE_EVENT(BasicHud__uget_canvasStrings(this)), l_e);
+            jm_put_4__hSOSU(BasicHud__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_ON_DISPLAY_CHANGE_EVENT(BasicHud__uget_canvasStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -106,7 +106,7 @@ recursive fn BasicHud__m_getDirection_0(this: i64) -> i64 {
         return BasicHud__uget_direction(this);
     return 0;
 }
-recursive fn BasicHud__m_getHudGraphicsPositionWH_4(this: i64, p_width: i64, p_height: i64, p_maxWidth: i64, p_maxHeight: i64) -> i64 {
+recursive fn BasicHud__m_getHudGraphicsPositionWH_4__pIIII(this: i64, p_width: i64, p_height: i64, p_maxWidth: i64, p_maxHeight: i64) -> i64 {
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_maxWidth: i64 = p_maxWidth;
@@ -145,31 +145,31 @@ recursive fn BasicHud__m_getHudGraphicsPositionWH_4(this: i64, p_width: i64, p_h
             l_y = l_maxWidth;
             l_anchor = 0;
         }
-        return HudGraphicsPosition__new_2(jm_getPoint_2(this, l_x, l_y), l_anchor);
+        return HudGraphicsPosition__new_2(jm_getPoint_2__hII(this, l_x, l_y), l_anchor);
     return 0;
 }
-recursive fn BasicHud__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn BasicHud__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
-        ForcedLogUtil__s_log_2(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicHud__m_onDisplayChangeEvent_1(this: i64, p_displayChangeEvent: i64) -> i64 {
+recursive fn BasicHud__m_onDisplayChangeEvent_1__pO(this: i64, p_displayChangeEvent: i64) -> i64 {
     var l_displayChangeEvent: i64 = p_displayChangeEvent;
         BasicHud__uset_myFontProcessor(this, BasicHud__uget_updateMyFontProcessor(this));
     return 0;
 }
-recursive fn BasicHud__m_getPoint_2(this: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn BasicHud__m_getPoint_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        return jm_createXY_2(PointFactory__s_getInstance_0(), l_x, l_y);
+        return jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_x, l_y);
     return 0;
 }
 recursive fn BasicHud__m_getBufferZone_0(this: i64) -> i64 {
         return BasicHud__uget_bufferZone(this);
     return 0;
 }
-recursive fn BasicHud__m_setBufferZone_1(this: i64, p_bufferZone: i64) -> i64 {
+recursive fn BasicHud__m_setBufferZone_1__pI(this: i64, p_bufferZone: i64) -> i64 {
     var l_bufferZone: i64 = p_bufferZone;
         BasicHud__uset_bufferZone(this, l_bufferZone);
         if jt(J2MEUtil__s_isHTML_0()) {
@@ -179,12 +179,12 @@ recursive fn BasicHud__m_setBufferZone_1(this: i64, p_bufferZone: i64) -> i64 {
         }
     return 0;
 }
-recursive fn BasicHud__m_setLocation_1(this: i64, p_location: i64) -> i64 {
+recursive fn BasicHud__m_setLocation_1__pI(this: i64, p_location: i64) -> i64 {
     var l_location: i64 = p_location;
         BasicHud__uset_location(this, l_location);
     return 0;
 }
-recursive fn BasicHud__m_setDirection_1(this: i64, p_direction: i64) -> i64 {
+recursive fn BasicHud__m_setDirection_1__pI(this: i64, p_direction: i64) -> i64 {
     var l_direction: i64 = p_direction;
         BasicHud__uset_direction(this, l_direction);
     return 0;
@@ -201,12 +201,12 @@ recursive fn BasicHud__m_getX_0(this: i64) -> i64 {
         return BasicHud__uget_x(this);
     return 0;
 }
-recursive fn BasicHud__m_setX_1(this: i64, p_x: i64) -> i64 {
+recursive fn BasicHud__m_setX_1__pI(this: i64, p_x: i64) -> i64 {
     var l_x: i64 = p_x;
         BasicHud__uset_x(this, l_x);
     return 0;
 }
-recursive fn BasicHud__m_setBasicColorP_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn BasicHud__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
         BasicHud__uset_basicColor(this, l_basicColor);
     return 0;
@@ -215,7 +215,7 @@ recursive fn BasicHud__m_getBasicColorP_0(this: i64) -> i64 {
         return BasicHud__uget_basicColor(this);
     return 0;
 }
-recursive fn BasicHud__m_setY_1(this: i64, p_y: i64) -> i64 {
+recursive fn BasicHud__m_setY_1__pI(this: i64, p_y: i64) -> i64 {
     var l_y: i64 = p_y;
         BasicHud__uset_y(this, l_y);
     return 0;
@@ -224,38 +224,38 @@ recursive fn BasicHud__m_getY_0(this: i64) -> i64 {
         return BasicHud__uget_y(this);
     return 0;
 }
-recursive fn BasicHud__m_paintSSO_4(this: i64, p_graphics: i64, p_string: i64, p_string2: i64, p_offset: i64) -> i64 {
+recursive fn BasicHud__m_paintSSO_4__pOSSI(this: i64, p_graphics: i64, p_string: i64, p_string2: i64, p_offset: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_string: i64 = p_string;
     var l_string2: i64 = p_string2;
     var l_offset: i64 = p_offset;
-        jm_process_1(BasicHud__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
-        jm_setBasicColorP_2(BasicHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
+        jm_setBasicColorP_2__hOO(BasicHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
         if jexc != 0 { return 0; }
-        jm_drawString_4(l_graphics, l_string, BasicHud__uget_x(this), jm_getY_0(this), jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+        jm_drawString_4__hSIII(l_graphics, l_string, BasicHud__uget_x(this), jm_getY_0(this), jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
         if jexc != 0 { return 0; }
-        jm_drawString_4(l_graphics, l_string2, ji(BasicHud__uget_x(this) + l_offset), jm_getY_0(this), jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+        jm_drawString_4__hSIII(l_graphics, l_string2, ji(BasicHud__uget_x(this) + l_offset), jm_getY_0(this), jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicHud__m_paintSSOO_5(this: i64, p_graphics: i64, p_string: i64, p_string2: i64, p_offset: i64, p_offset2: i64) -> i64 {
+recursive fn BasicHud__m_paintSSOO_5__pOSSII(this: i64, p_graphics: i64, p_string: i64, p_string2: i64, p_offset: i64, p_offset2: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_string: i64 = p_string;
     var l_string2: i64 = p_string2;
     var l_offset: i64 = p_offset;
     var l_offset2: i64 = p_offset2;
-        jm_process_1(BasicHud__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
-        jm_setColor_1(l_graphics, jm_getColor_0(this));
+        jm_setColor_1__hI(l_graphics, jm_getColor_0(this));
         if jexc != 0 { return 0; }
-        jm_drawString_4(l_graphics, l_string, ji(BasicHud__uget_x(this) + l_offset), jm_getY_0(this), jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+        jm_drawString_4__hSIII(l_graphics, l_string, ji(BasicHud__uget_x(this) + l_offset), jm_getY_0(this), jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
         if jexc != 0 { return 0; }
-        jm_drawString_4(l_graphics, l_string2, ji(BasicHud__uget_x(this) + l_offset2), jm_getY_0(this), jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+        jm_drawString_4__hSIII(l_graphics, l_string2, ji(BasicHud__uget_x(this) + l_offset2), jm_getY_0(this), jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicHud__m_paintDXY_9(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64, p_charArray2: i64, p_offset2: i64, p_len2: i64, p_xOffset: i64, p_xOffset2: i64) -> i64 {
+recursive fn BasicHud__m_paintDXY_9__pOAIIAIIII(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64, p_charArray2: i64, p_offset2: i64, p_len2: i64, p_xOffset: i64, p_xOffset2: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_charArray: i64 = p_charArray;
     var l_offset: i64 = p_offset;
@@ -265,19 +265,19 @@ recursive fn BasicHud__m_paintDXY_9(this: i64, p_graphics: i64, p_charArray: i64
     var l_len2: i64 = p_len2;
     var l_xOffset: i64 = p_xOffset;
     var l_xOffset2: i64 = p_xOffset2;
-        jm_process_1(BasicHud__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
-        jm_setBasicColorP_2(BasicHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
+        jm_setBasicColorP_2__hOO(BasicHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
         if jexc != 0 { return 0; }
         var l_y: i64 = jm_getY_0(this);
         if jexc != 0 { return 0; }
-        jm_drawChars_6(l_graphics, l_charArray, l_offset, l_len, ji(BasicHud__uget_x(this) + l_xOffset), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, ji(BasicHud__uget_x(this) + l_xOffset), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
         if jexc != 0 { return 0; }
-        jm_drawChars_6(l_graphics, l_charArray2, l_offset2, l_len2, ji(BasicHud__uget_x(this) + l_xOffset2), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+        jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, ji(BasicHud__uget_x(this) + l_xOffset2), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicHud__m_paintDX_8(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64, p_charArray2: i64, p_offset2: i64, p_len2: i64, p_xOffset: i64) -> i64 {
+recursive fn BasicHud__m_paintDX_8__pOAIIAIII(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64, p_charArray2: i64, p_offset2: i64, p_len2: i64, p_xOffset: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_charArray: i64 = p_charArray;
     var l_offset: i64 = p_offset;
@@ -286,43 +286,43 @@ recursive fn BasicHud__m_paintDX_8(this: i64, p_graphics: i64, p_charArray: i64,
     var l_offset2: i64 = p_offset2;
     var l_len2: i64 = p_len2;
     var l_xOffset: i64 = p_xOffset;
-        jm_process_1(BasicHud__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
-        jm_setBasicColorP_2(BasicHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
+        jm_setBasicColorP_2__hOO(BasicHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
         if jexc != 0 { return 0; }
         var l_y: i64 = jm_getY_0(this);
         if jexc != 0 { return 0; }
-        jm_drawChars_6(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
         if jexc != 0 { return 0; }
-        jm_drawChars_6(l_graphics, l_charArray2, l_offset2, l_len2, ji(BasicHud__uget_x(this) + l_xOffset), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+        jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, ji(BasicHud__uget_x(this) + l_xOffset), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicHud__m_paintOffsetAndLength_4(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64) -> i64 {
+recursive fn BasicHud__m_paintOffsetAndLength_4__pOAII(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_charArray: i64 = p_charArray;
     var l_offset: i64 = p_offset;
     var l_len: i64 = p_len;
-        jm_process_1(BasicHud__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
-        jm_setBasicColorP_2(BasicHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
+        jm_setBasicColorP_2__hOO(BasicHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
         if jexc != 0 { return 0; }
         var l_y: i64 = jm_getY_0(this);
         if jexc != 0 { return 0; }
-        jm_drawChars_6(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicHud__m_paintString_2(this: i64, p_graphics: i64, p_string: i64) -> i64 {
+recursive fn BasicHud__m_paintString_2__pOS(this: i64, p_graphics: i64, p_string: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_string: i64 = p_string;
-        jm_process_1(BasicHud__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
-        jm_setBasicColorP_2(BasicHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
+        jm_setBasicColorP_2__hOO(BasicHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
         if jexc != 0 { return 0; }
         var l_y: i64 = ji(jm_getY_0(this) + BasicHud__uget_offsetY(this));
         if jexc != 0 { return 0; }
-        jm_drawString_4(l_graphics, l_string, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+        jm_drawString_4__hSIII(l_graphics, l_string, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

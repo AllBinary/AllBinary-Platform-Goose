@@ -38,7 +38,7 @@ recursive fn IconLayerFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn IconLayerFactory__s_getInstance_3(p_animationInterface: i64, p_width: i64, p_height: i64) -> i64 {
+recursive fn IconLayerFactory__s_getInstance_3__pOII(p_animationInterface: i64, p_width: i64, p_height: i64) -> i64 {
     IconLayerFactory__clinit();
     var l_animationInterface: i64 = p_animationInterface;
     var l_width: i64 = p_width;

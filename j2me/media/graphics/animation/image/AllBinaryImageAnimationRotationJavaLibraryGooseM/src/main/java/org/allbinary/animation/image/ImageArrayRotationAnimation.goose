@@ -27,7 +27,7 @@ recursive fn ImageArrayRotationAnimation__clinit() -> i64 {
 recursive fn ImageArrayRotationAnimation__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn ImageArrayRotationAnimation__s_createAnimation_2(p_anyType: i64, p_animationBehavior: i64) -> i64 {
+recursive fn ImageArrayRotationAnimation__s_createAnimation_2__pOO(p_anyType: i64, p_animationBehavior: i64) -> i64 {
     ImageArrayRotationAnimation__clinit();
     var l_anyType: i64 = p_anyType;
     var l_animationBehavior: i64 = p_animationBehavior;
@@ -43,7 +43,7 @@ recursive fn ImageArrayRotationAnimation__init_4(this: i64, p_imageArray: i64, p
         ImageArrayBaseRotationAnimation__init_3(this, l_imageArray, l_angleInfo, l_animationBehavior);
         if jexc != 0 { return 0; }
         ImageArrayRotationAnimation__initFields(this);
-        jm_initImageArray_3(this, l_imageArray, l_angleInfo, l_totalAngle);
+        jm_initImageArray_3__hAOI(this, l_imageArray, l_angleInfo, l_totalAngle);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -54,13 +54,13 @@ recursive fn ImageArrayRotationAnimation__new_4(p_imageArray: i64, p_angleInfo: 
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ImageArrayRotationAnimation__m_initImageArray_3(this: i64, p_imageArray: i64, p_angleInfo: i64, p_totalAngle: i64) -> i64 {
+recursive fn ImageArrayRotationAnimation__m_initImageArray_3__pAOI(this: i64, p_imageArray: i64, p_angleInfo: i64, p_totalAngle: i64) -> i64 {
     var l_imageArray: i64 = p_imageArray;
     var l_angleInfo: i64 = p_angleInfo;
     var l_totalAngle: i64 = p_totalAngle;
         ImageArrayRotationAnimation__uset_expectedTotalFrames(this, jidiv(l_totalAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(ImageArrayRotationAnimation__uget_angleInfo(this)))));
         if jexc != 0 { return 0; }
-        jm_adjustAngle_1(ImageArrayRotationAnimation__uget_angleInfo(this), 0);
+        jm_adjustAngle_1__hI(ImageArrayRotationAnimation__uget_angleInfo(this), 0);
         if jexc != 0 { return 0; }
         if jt(jb(ImageArrayRotationAnimation__uget_expectedTotalFrames(this) != jm_getSize_0(this))) {
             jthrow(Exception__new_1(jr_str("Wrong Number of Frames")));
@@ -68,11 +68,11 @@ recursive fn ImageArrayRotationAnimation__m_initImageArray_3(this: i64, p_imageA
         }
     return 0;
 }
-recursive fn ImageArrayRotationAnimation__m_setImageArray_1(this: i64, p_imageArray: i64) -> i64 {
+recursive fn ImageArrayRotationAnimation__m_setImageArray_1__pA(this: i64, p_imageArray: i64) -> i64 {
     var l_imageArray: i64 = p_imageArray;
-        ImageArrayBaseRotationAnimation__m_setImageArray_1(this, l_imageArray);
+        ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(this, l_imageArray);
         if jexc != 0 { return 0; }
-        jm_adjustAngle_1(ImageArrayRotationAnimation__uget_angleInfo(this), 0);
+        jm_adjustAngle_1__hI(ImageArrayRotationAnimation__uget_angleInfo(this), 0);
         if jexc != 0 { return 0; }
     return 0;
 }

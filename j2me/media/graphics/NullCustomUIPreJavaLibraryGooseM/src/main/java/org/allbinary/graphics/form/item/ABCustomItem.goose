@@ -41,17 +41,17 @@ recursive fn ABCustomItem__new_3(p_label: i64, p_backgroundBasicColor: i64, p_fo
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ABCustomItem__m_setOwner_1(this: i64, p_owner: i64) -> i64 {
+recursive fn ABCustomItem__m_setOwner_1__pO(this: i64, p_owner: i64) -> i64 {
     var l_owner: i64 = p_owner;
     return 0;
 }
-recursive fn ABCustomItem__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn ABCustomItem__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     return 0;
 }
-recursive fn ABCustomItem__m_paintUnselected_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn ABCustomItem__m_paintUnselected_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -65,7 +65,7 @@ recursive fn ABCustomItem__m_getLabel_0(this: i64) -> i64 {
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     return 0;
 }
-recursive fn ABCustomItem__m_setLabel_1(this: i64, p_label: i64) -> i64 {
+recursive fn ABCustomItem__m_setLabel_1__pS(this: i64, p_label: i64) -> i64 {
     var l_label: i64 = p_label;
     return 0;
 }
@@ -73,7 +73,7 @@ recursive fn ABCustomItem__m_getHeight_0(this: i64) -> i64 {
         return 0;
     return 0;
 }
-recursive fn ABCustomItem__m_setHeight_1(this: i64, p_height: i64) -> i64 {
+recursive fn ABCustomItem__m_setHeight_1__pI(this: i64, p_height: i64) -> i64 {
     var l_height: i64 = p_height;
     return 0;
 }
@@ -81,7 +81,7 @@ recursive fn ABCustomItem__m_getValue_0(this: i64) -> i64 {
         return jd(0.0);
     return 0;
 }
-recursive fn ABCustomItem__m_setValue_1(this: i64, p_value: i64) -> i64 {
+recursive fn ABCustomItem__m_setValue_1__pD(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
     return 0;
 }
@@ -93,7 +93,7 @@ recursive fn ABCustomItem__m_getMinimumHeight_0(this: i64) -> i64 {
         return 0;
     return 0;
 }
-recursive fn ABCustomItem__m_preMeasurement_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn ABCustomItem__m_preMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }

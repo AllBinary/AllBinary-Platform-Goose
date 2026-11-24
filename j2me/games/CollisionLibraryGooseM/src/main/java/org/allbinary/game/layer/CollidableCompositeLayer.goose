@@ -51,7 +51,7 @@ recursive fn CollidableCompositeLayer__init_4(this: i64, p_name: i64, p_layerInf
         if jexc != 0 { return 0; }
         CollidableCompositeLayer__initFields(this);
         if jt(jb(l_collidableBaseBehaviorFactory != CollidableNeverCollideBehaviorFactory__s_getInstance_0())) {
-            jm_setCollidableInferface_1(this, jm_createBehavior_0(l_collidableBaseBehaviorFactory));
+            jm_setCollidableInferface_1__hU(this, jm_createBehavior_0(l_collidableBaseBehaviorFactory));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -64,7 +64,7 @@ recursive fn CollidableCompositeLayer__new_4(p_name: i64, p_layerInfo: i64, p_vi
     return this;
 }
 recursive fn CollidableCompositeLayer__m_getArtificialIntelligenceInterface_0(this: i64) -> i64 {
-        ForcedLogUtil__s_log_2(jgetf_NOT_IMPLEMENTED(CollidableCompositeLayer__uget_commonStrings(this)), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCompositeLayer__uget_commonStrings(this)), this);
         if jexc != 0 { return 0; }
         return ArtificialIntelligence__s_getInstance_0();
     return 0;
@@ -73,7 +73,7 @@ recursive fn CollidableCompositeLayer__m_getCollidableInferface_0(this: i64) -> 
         return CollidableCompositeLayer__uget_collidableInferface(this);
     return 0;
 }
-recursive fn CollidableCompositeLayer__m_setCollidableInferface_1(this: i64, p_collidableInferface: i64) -> i64 {
+recursive fn CollidableCompositeLayer__m_setCollidableInferface_1__pO(this: i64, p_collidableInferface: i64) -> i64 {
     var l_collidableInferface: i64 = p_collidableInferface;
         CollidableCompositeLayer__uset_collidableInferface(this, l_collidableInferface);
     return 0;
@@ -82,22 +82,22 @@ recursive fn CollidableCompositeLayer__m_implmentsCollidableInterface_0(this: i6
         return 1;
     return 0;
 }
-recursive fn CollidableCompositeLayer__m_toStringAppend_1(this: i64, p_stringBuffer: i64) -> i64 {
+recursive fn CollidableCompositeLayer__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i64) -> i64 {
     var l_stringBuffer: i64 = p_stringBuffer;
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
-        AllBinaryGameLayer__m_toStringAppend_1(this, l_stringBuffer);
+        AllBinaryGameLayer__m_toStringAppend_1__hO(this, l_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_0(jm_getCollidableInferface_0(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getCollidableInferface_0(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CollidableCompositeLayer__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_toStringAppend_1(this, l_stringBuffer);
+        jm_toStringAppend_1__hO(this, l_stringBuffer);
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

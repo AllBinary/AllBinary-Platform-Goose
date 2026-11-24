@@ -43,11 +43,11 @@ recursive fn ImageTypeUtil__init_0(this: i64) -> i64 {
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageTypeUtil__initFields(this);
-        jm_add_1(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_JPG(this));
+        jm_add_1__hS(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_JPG(this));
         if jexc != 0 { return 0; }
-        jm_add_1(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_GIF(this));
+        jm_add_1__hS(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_GIF(this));
         if jexc != 0 { return 0; }
-        jm_add_1(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_PNG(this));
+        jm_add_1__hS(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_PNG(this));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -58,22 +58,22 @@ recursive fn ImageTypeUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ImageTypeUtil__m_isSupported_1(this: i64, p_mediaFileType: i64) -> i64 {
+recursive fn ImageTypeUtil__m_isSupported_1__pS(this: i64, p_mediaFileType: i64) -> i64 {
     var l_mediaFileType: i64 = p_mediaFileType;
         l_mediaFileType = jm_toLowerCase_0(l_mediaFileType);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jm_size_0(ImageTypeUtil__uget_list(this)) - 1);
-            var jfirst_N66342 = true;
+            var jfirst_N66347 = true;
             loop {
-                if !jfirst_N66342 {
+                if !jfirst_N66347 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66342 = false;
+                jfirst_N66347 = false;
                 if !jt(jb(l_index >= 0)) { break; }
-            var l_name: i64 = jm_get_1(ImageTypeUtil__uget_list(this), l_index);
+            var l_name: i64 = jm_get_1__hI(ImageTypeUtil__uget_list(this), l_index);
             if jexc != 0 { break; }
-            if jt(jb(jm_compareTo_1(l_mediaFileType, l_name) == 0)) {
+            if jt(jb(jm_compareTo_1__hS(l_mediaFileType, l_name) == 0)) {
                 return 1;
             }
             }

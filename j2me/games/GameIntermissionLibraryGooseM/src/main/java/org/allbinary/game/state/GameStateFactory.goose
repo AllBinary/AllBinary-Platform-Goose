@@ -31,13 +31,13 @@ recursive fn GameStateFactory__clinit() -> i64 {
 recursive fn GameStateFactory__initFields(this: i64) -> i64 {
     GameStateFactory__uset_index(this, 0);
     if jexc != 0 { return 0; }
-    GameStateFactory__uset_NO_GAME_STATE(this, jm_createGameState_1(this, jr_str("NO_GAME_STATE")));
+    GameStateFactory__uset_NO_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str("NO_GAME_STATE")));
     if jexc != 0 { return 0; }
-    GameStateFactory__uset_PLAYING_GAME_STATE(this, jm_createGameState_1(this, jr_str("PLAYING_GAME_STATE")));
+    GameStateFactory__uset_PLAYING_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str("PLAYING_GAME_STATE")));
     if jexc != 0 { return 0; }
-    GameStateFactory__uset_SHOW_END_RESULT_GAME_STATE(this, jm_createGameState_1(this, jr_str("SHOW_END_RESULT_GAME_STATE")));
+    GameStateFactory__uset_SHOW_END_RESULT_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str("SHOW_END_RESULT_GAME_STATE")));
     if jexc != 0 { return 0; }
-    GameStateFactory__uset_SHOW_HIGH_SCORE_GAME_STATE(this, jm_createGameState_1(this, jr_str("SHOW_HIGH_SCORE_GAME_STATE")));
+    GameStateFactory__uset_SHOW_HIGH_SCORE_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str("SHOW_HIGH_SCORE_GAME_STATE")));
     if jexc != 0 { return 0; }
     return 0;
 }
@@ -63,7 +63,7 @@ recursive fn GameStateFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameStateFactory__m_createGameState_1(this: i64, p_name: i64) -> i64 {
+recursive fn GameStateFactory__m_createGameState_1__pS(this: i64, p_name: i64) -> i64 {
     var l_name: i64 = p_name;
         return GameState__new_2(l_name, ji(GameStateFactory__uset_index(this, ji(GameStateFactory__uget_index(this) + 1)) - 1));
     return 0;

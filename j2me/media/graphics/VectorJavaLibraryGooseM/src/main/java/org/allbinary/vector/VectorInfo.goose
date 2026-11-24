@@ -52,7 +52,7 @@ recursive fn VectorInfo__m_getWidth_0(this: i64) -> i64 {
         return VectorInfo__uget_width(this);
     return 0;
 }
-recursive fn VectorInfo__m_setWidth_1(this: i64, p_width: i64) -> i64 {
+recursive fn VectorInfo__m_setWidth_1__pI(this: i64, p_width: i64) -> i64 {
     var l_width: i64 = p_width;
         VectorInfo__uset_width(this, l_width);
     return 0;
@@ -61,7 +61,7 @@ recursive fn VectorInfo__m_getHeight_0(this: i64) -> i64 {
         return VectorInfo__uget_height(this);
     return 0;
 }
-recursive fn VectorInfo__m_setHeight_1(this: i64, p_height: i64) -> i64 {
+recursive fn VectorInfo__m_setHeight_1__pI(this: i64, p_height: i64) -> i64 {
     var l_height: i64 = p_height;
         VectorInfo__uset_height(this, l_height);
     return 0;
@@ -70,7 +70,7 @@ recursive fn VectorInfo__m_getPoints_0(this: i64) -> i64 {
         return VectorInfo__uget_points(this);
     return 0;
 }
-recursive fn VectorInfo__m_setPoints_1(this: i64, p_points: i64) -> i64 {
+recursive fn VectorInfo__m_setPoints_1__pA(this: i64, p_points: i64) -> i64 {
     var l_points: i64 = p_points;
         VectorInfo__uset_points(this, l_points);
     return 0;
@@ -79,7 +79,7 @@ recursive fn VectorInfo__m_getTotalFrames_0(this: i64) -> i64 {
         return VectorInfo__uget_totalFrames(this);
     return 0;
 }
-recursive fn VectorInfo__m_setTotalFrames_1(this: i64, p_totalFrames: i64) -> i64 {
+recursive fn VectorInfo__m_setTotalFrames_1__pI(this: i64, p_totalFrames: i64) -> i64 {
     var l_totalFrames: i64 = p_totalFrames;
         VectorInfo__uset_totalFrames(this, l_totalFrames);
     return 0;

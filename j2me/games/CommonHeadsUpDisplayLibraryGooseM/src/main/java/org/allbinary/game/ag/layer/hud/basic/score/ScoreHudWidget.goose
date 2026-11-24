@@ -26,7 +26,7 @@ recursive fn ScoreHudWidget__clinit() -> i64 {
 recursive fn ScoreHudWidget__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn ScoreHudWidget__s_getInstance_3(p_maxscore: i64, p_location: i64, p_direction: i64) -> i64 {
+recursive fn ScoreHudWidget__s_getInstance_3__pIII(p_maxscore: i64, p_location: i64, p_direction: i64) -> i64 {
     ScoreHudWidget__clinit();
     var l_maxscore: i64 = p_maxscore;
     var l_location: i64 = p_location;
@@ -53,13 +53,13 @@ recursive fn ScoreHudWidget__new_5(p_maxscore: i64, p_location: i64, p_direction
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ScoreHudWidget__m_updateMeasurement_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn ScoreHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
         ScoreHudWidget__uset_updateMaxWidth(this, ji(jm_getSize_0(l_font) * 5));
         if jexc != 0 { return 0; }
-        NumberStringHud__m_updateMeasurement_1(this, l_graphics);
+        NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }

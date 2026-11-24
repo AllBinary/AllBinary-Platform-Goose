@@ -33,7 +33,7 @@ recursive fn BouncyCastleProvider__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BouncyCastleProvider__m_setParameter_2(this: i64, p_parameterName: i64, p_parameter: i64) -> i64 {
+recursive fn BouncyCastleProvider__m_setParameter_2__pSO(this: i64, p_parameterName: i64, p_parameter: i64) -> i64 {
     var l_parameterName: i64 = p_parameterName;
     var l_parameter: i64 = p_parameter;
     return 0;

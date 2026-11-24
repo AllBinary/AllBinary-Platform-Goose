@@ -46,7 +46,7 @@ recursive fn NullReader__m_read_0(this: i64) -> i64 {
         return (-1);
     return 0;
 }
-recursive fn NullReader__m_read_3(this: i64, p_cbuf: i64, p_off: i64, p_len: i64) -> i64 {
+recursive fn NullReader__m_read_3__pAII(this: i64, p_cbuf: i64, p_off: i64, p_len: i64) -> i64 {
     var l_cbuf: i64 = p_cbuf;
     var l_off: i64 = p_off;
     var l_len: i64 = p_len;
@@ -57,7 +57,7 @@ recursive fn NullReader__m_ready_0(this: i64) -> i64 {
         return 0;
     return 0;
 }
-recursive fn NullReader__m_skip_1(this: i64, p_n: i64) -> i64 {
+recursive fn NullReader__m_skip_1__pL(this: i64, p_n: i64) -> i64 {
     var l_n: i64 = p_n;
         return 0;
     return 0;

@@ -50,7 +50,7 @@ recursive fn HighScores__new_3(p_name: i64, p_heading: i64, p_columnTwoHeading: 
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HighScores__m_setList_1(this: i64, p_orderedHighScoresList: i64) -> i64 {
+recursive fn HighScores__m_setList_1__pO(this: i64, p_orderedHighScoresList: i64) -> i64 {
     var l_orderedHighScoresList: i64 = p_orderedHighScoresList;
         HighScores__uset_orderedHighScoresList(this, l_orderedHighScoresList);
     return 0;
@@ -67,9 +67,9 @@ recursive fn HighScores__m_getTotal_0(this: i64) -> i64 {
         return jm_size_0(jm_getList_0(this));
     return 0;
 }
-recursive fn HighScores__m_addHighScore_1(this: i64, p_newHighScore: i64) -> i64 {
+recursive fn HighScores__m_addHighScore_1__pO(this: i64, p_newHighScore: i64) -> i64 {
     var l_newHighScore: i64 = p_newHighScore;
-        jm_add_1(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
+        jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -85,7 +85,7 @@ recursive fn HighScores__m_getColumnTwoHeading_0(this: i64) -> i64 {
         return HighScores__uget_columnTwoHeading(this);
     return 0;
 }
-recursive fn HighScores__m_isBestScore_1(this: i64, p_newHighScore: i64) -> i64 {
+recursive fn HighScores__m_isBestScore_1__pO(this: i64, p_newHighScore: i64) -> i64 {
     var l_newHighScore: i64 = p_newHighScore;
         return 0;
     return 0;
@@ -93,15 +93,15 @@ recursive fn HighScores__m_isBestScore_1(this: i64, p_newHighScore: i64) -> i64 
 recursive fn HighScores__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("HighScores: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("HighScores: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, HighScores__uget_heading(this));
+        jm_append_1__hS(l_stringBuffer, HighScores__uget_heading(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_size_0(HighScores__uget_orderedHighScoresList(this)));
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(HighScores__uget_orderedHighScoresList(this)));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

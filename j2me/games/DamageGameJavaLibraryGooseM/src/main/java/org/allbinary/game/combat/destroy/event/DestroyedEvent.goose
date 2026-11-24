@@ -36,7 +36,7 @@ recursive fn DestroyedEvent__init_1(this: i64, p_combatGameCanvas: i64) -> i64 {
         AllBinaryEventObject__init_1(this, DestroyedEventHandler__s_getInstance_0());
         if jexc != 0 { return 0; }
         DestroyedEvent__initFields(this);
-        jm_setAllBinaryGameCanvas_1(this, l_combatGameCanvas);
+        jm_setAllBinaryGameCanvas_1__hO(this, l_combatGameCanvas);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -55,12 +55,12 @@ recursive fn DestroyedEvent__m_getLayerInterface_0(this: i64) -> i64 {
         return DestroyedEvent__uget_allBinaryLayerInterface(this);
     return 0;
 }
-recursive fn DestroyedEvent__m_setAllBinaryGameCanvas_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn DestroyedEvent__m_setAllBinaryGameCanvas_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
         DestroyedEvent__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas);
     return 0;
 }
-recursive fn DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1(this: i64, p_allBinaryLayerInterface: i64) -> i64 {
+recursive fn DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this: i64, p_allBinaryLayerInterface: i64) -> i64 {
     var l_allBinaryLayerInterface: i64 = p_allBinaryLayerInterface;
         DestroyedEvent__uset_allBinaryLayerInterface(this, l_allBinaryLayerInterface);
     return 0;
@@ -68,15 +68,15 @@ recursive fn DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1(this: i6
 recursive fn DestroyedEvent__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("DestroyedEvent: \n"));
+        jm_append_1__hS(l_stringBuffer, jr_str("DestroyedEvent: \n"));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("AllBinaryLayerInterface: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("AllBinaryLayerInterface: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_0(DestroyedEvent__uget_allBinaryLayerInterface(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(DestroyedEvent__uget_allBinaryLayerInterface(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("\nAllBinaryGameCanvas: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("\nAllBinaryGameCanvas: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_1(StringUtil__s_getInstance_0(), jm_getAllBinaryGameCanvas_0(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getAllBinaryGameCanvas_0(this)));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

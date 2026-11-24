@@ -38,7 +38,7 @@ recursive fn DemoSetup__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn DemoSetup__m_init_1(this: i64, p_gameMidlet: i64) -> i64 {
+recursive fn DemoSetup__m_init_1__pO(this: i64, p_gameMidlet: i64) -> i64 {
     var l_gameMidlet: i64 = p_gameMidlet;
     return 0;
 }

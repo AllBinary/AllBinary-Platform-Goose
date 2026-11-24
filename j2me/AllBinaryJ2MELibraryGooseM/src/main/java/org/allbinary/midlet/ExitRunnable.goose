@@ -52,15 +52,15 @@ recursive fn ExitRunnable__new_3(p_midlet: i64, p_processor: i64, p_isProgress: 
 }
 recursive fn ExitRunnable__m_run_0(this: i64) -> i64 {
         loop {
-            jm_putF_3(ExitRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)));
+            jm_putF_3__hSOS(ExitRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)));
             if jexc != 0 { break; }
-            jm_destroyAppInRunnable_2(ExitRunnable__uget_midlet(this), 0, ExitRunnable__uget_isProgress(this));
+            jm_destroyAppInRunnable_2__hZZ(ExitRunnable__uget_midlet(this), 0, ExitRunnable__uget_isProgress(this));
             if jexc != 0 { break; }
-            jm_setDisplay_1(ExitRunnable__uget_midlet(this), NullCanvas__sget_NULL_CANVAS());
+            jm_setDisplay_1__hU(ExitRunnable__uget_midlet(this), NullCanvas__sget_NULL_CANVAS());
             if jexc != 0 { break; }
             jm_notifyDestroyed_0(ExitRunnable__uget_midlet(this));
             if jexc != 0 { break; }
-            jm_putF_3(ExitRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)));
+            jm_putF_3__hSOS(ExitRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jm_process_0(ExitRunnable__uget_processor(this));
             if jexc != 0 { break; }
@@ -69,7 +69,7 @@ recursive fn ExitRunnable__m_run_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(ExitRunnable__uget_logUtil(this), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSU(ExitRunnable__uget_logUtil(this), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
             loop {
                 jm_process_0(ExitRunnable__uget_processor(this));
@@ -79,7 +79,7 @@ recursive fn ExitRunnable__m_run_0(this: i64) -> i64 {
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e2: i64 = jexc;
                 jexc = 0;
-                jm_put_4(ExitRunnable__uget_logUtil(this), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)), l_e);
+                jm_put_4__hSOSU(ExitRunnable__uget_logUtil(this), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }

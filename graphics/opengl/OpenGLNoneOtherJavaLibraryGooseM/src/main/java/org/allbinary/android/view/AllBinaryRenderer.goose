@@ -47,7 +47,7 @@ recursive fn AllBinaryRenderer__s_getInstance_0() -> i64 {
         return AllBinaryRenderer__sget_instance();
     return 0;
 }
-recursive fn AllBinaryRenderer__m_setRunnable_1(this: i64, p_runnable: i64) -> i64 {
+recursive fn AllBinaryRenderer__m_setRunnable_1__pO(this: i64, p_runnable: i64) -> i64 {
     var l_runnable: i64 = p_runnable;
     return 0;
 }

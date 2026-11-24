@@ -42,14 +42,14 @@ recursive fn UpGameKeyEventHandler__s_getInstance_0() -> i64 {
         return UpGameKeyEventHandler__sget_instance();
     return 0;
 }
-recursive fn UpGameKeyEventHandler__m_getInstanceForDevice_1(this: i64, p_deviceId: i64) -> i64 {
+recursive fn UpGameKeyEventHandler__m_getInstanceForDevice_1__pI(this: i64, p_deviceId: i64) -> i64 {
     var l_deviceId: i64 = p_deviceId;
-        var l_playerInputId: i64 = jm_getPlayerForDevice_1(UpGameKeyEventHandler__uget_playerInputIdFactory(this), l_deviceId);
+        var l_playerInputId: i64 = jm_getPlayerForDevice_1__hI(UpGameKeyEventHandler__uget_playerInputIdFactory(this), l_deviceId);
         if jexc != 0 { return 0; }
         return jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_playerInputId);
     return 0;
 }
-recursive fn UpGameKeyEventHandler__m_getInstanceForPlayer_1(this: i64, p_playerInputId: i64) -> i64 {
+recursive fn UpGameKeyEventHandler__m_getInstanceForPlayer_1__pI(this: i64, p_playerInputId: i64) -> i64 {
     var l_playerInputId: i64 = p_playerInputId;
         return jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_playerInputId);
     return 0;
@@ -72,12 +72,12 @@ recursive fn UpGameKeyEventHandler__m_removeAllListeners_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
-            var jfirst_N67114 = true;
+            var jfirst_N67124 = true;
             loop {
-                if !jfirst_N67114 {
+                if !jfirst_N67124 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67114 = false;
+                jfirst_N67124 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_removeAllListeners_0(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index));
             if jexc != 0 { break; }
@@ -86,40 +86,40 @@ recursive fn UpGameKeyEventHandler__m_removeAllListeners_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn UpGameKeyEventHandler__m_removeListenerSingleThreaded_1(this: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-        UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1(this, l_eventListenerInterface);
+        UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
-            var jfirst_N67315 = true;
+            var jfirst_N67325 = true;
             loop {
-                if !jfirst_N67315 {
+                if !jfirst_N67325 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67315 = false;
+                jfirst_N67325 = false;
                 if !jt(jb(l_index >= 0)) { break; }
-            jm_removeListenerSingleThreaded_1(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            jm_removeListenerSingleThreaded_1__hO(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn UpGameKeyEventHandler__m_removeListener_1(this: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn UpGameKeyEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-        UpGameKeyEventHandlerBase__m_removeListener_1(this, l_eventListenerInterface);
+        UpGameKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
-            var jfirst_N67547 = true;
+            var jfirst_N67557 = true;
             loop {
-                if !jfirst_N67547 {
+                if !jfirst_N67557 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67547 = false;
+                jfirst_N67557 = false;
                 if !jt(jb(l_index >= 0)) { break; }
-            jm_removeListener_1(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            jm_removeListener_1__hO(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             if jexc != 0 { break; }
             }
         }

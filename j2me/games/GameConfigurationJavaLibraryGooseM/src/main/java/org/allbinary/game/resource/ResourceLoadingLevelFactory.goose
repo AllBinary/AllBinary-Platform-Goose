@@ -62,16 +62,16 @@ recursive fn ResourceLoadingLevelFactory__s_getInstance_0() -> i64 {
         return ResourceLoadingLevelFactory__sget_instance();
     return 0;
 }
-recursive fn ResourceLoadingLevelFactory__m_getLevelString_1(this: i64, p_level: i64) -> i64 {
+recursive fn ResourceLoadingLevelFactory__m_getLevelString_1__pI(this: i64, p_level: i64) -> i64 {
     var l_level: i64 = p_level;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66343 = true;
+            var jfirst_N66345 = true;
             loop {
-                if !jfirst_N66343 {
+                if !jfirst_N66345 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66343 = false;
+                jfirst_N66345 = false;
                 if !jt(jb(l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this)))) { break; }
             if jt(jb(l_level == jm_getLevel_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index)))) {
                 return jm_getName_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index));

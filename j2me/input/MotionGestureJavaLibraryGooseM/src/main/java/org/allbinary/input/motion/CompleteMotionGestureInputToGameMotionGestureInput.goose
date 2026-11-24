@@ -54,7 +54,7 @@ recursive fn CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this: 
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
         loop {
-            PreLogUtil__s_put_3(jr_str("Compound Motion Gestures"), this, jgetf_INIT(l_commonStrings));
+            PreLogUtil__s_put_3__hSOS(jr_str("Compound Motion Gestures"), this, jgetf_INIT(l_commonStrings));
             if jexc != 0 { break; }
             var l_motionGestureConfiguration: i64 = MotionGestureConfigurationFactory__s_getInstance_0();
             if jexc != 0 { break; }
@@ -62,64 +62,64 @@ recursive fn CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this: 
             if jexc != 0 { break; }
             var l_list: i64 = BasicArrayListD__new_0();
             if jexc != 0 { break; }
-            jm_add_1(l_list, jgetf_DIAGONAL_DOWN_LEFT(l_touchMotionGestureFactory));
+            jm_add_1__hU(l_list, jgetf_DIAGONAL_DOWN_LEFT(l_touchMotionGestureFactory));
             if jexc != 0 { break; }
-            jm_addMotionGestureAction_2(l_motionGestureConfiguration, l_list, DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0());
-            if jexc != 0 { break; }
-            l_list = BasicArrayListD__new_0();
-            if jexc != 0 { break; }
-            jm_add_1(l_list, jgetf_DIAGONAL_DOWN_RIGHT(l_touchMotionGestureFactory));
-            if jexc != 0 { break; }
-            jm_addMotionGestureAction_2(l_motionGestureConfiguration, l_list, DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0());
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0());
             if jexc != 0 { break; }
             l_list = BasicArrayListD__new_0();
             if jexc != 0 { break; }
-            jm_add_1(l_list, jgetf_DIAGONAL_UP_LEFT(l_touchMotionGestureFactory));
+            jm_add_1__hU(l_list, jgetf_DIAGONAL_DOWN_RIGHT(l_touchMotionGestureFactory));
             if jexc != 0 { break; }
-            jm_addMotionGestureAction_2(l_motionGestureConfiguration, l_list, DiagonalUpLeftTouchInputToGameKeyEventAction__s_getInstance_0());
-            if jexc != 0 { break; }
-            l_list = BasicArrayListD__new_0();
-            if jexc != 0 { break; }
-            jm_add_1(l_list, jgetf_DIAGONAL_UP_RIGHT(l_touchMotionGestureFactory));
-            if jexc != 0 { break; }
-            jm_addMotionGestureAction_2(l_motionGestureConfiguration, l_list, DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0());
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0());
             if jexc != 0 { break; }
             l_list = BasicArrayListD__new_0();
             if jexc != 0 { break; }
-            jm_add_1(l_list, jgetf_LEFT(l_touchMotionGestureFactory));
+            jm_add_1__hU(l_list, jgetf_DIAGONAL_UP_LEFT(l_touchMotionGestureFactory));
             if jexc != 0 { break; }
-            jm_addMotionGestureAction_2(l_motionGestureConfiguration, l_list, LeftTouchInputToGameKeyEventAction__s_getInstance_0());
-            if jexc != 0 { break; }
-            l_list = BasicArrayListD__new_0();
-            if jexc != 0 { break; }
-            jm_add_1(l_list, jgetf_RIGHT(l_touchMotionGestureFactory));
-            if jexc != 0 { break; }
-            jm_addMotionGestureAction_2(l_motionGestureConfiguration, l_list, RightTouchInputToGameKeyEventAction__s_getInstance_0());
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalUpLeftTouchInputToGameKeyEventAction__s_getInstance_0());
             if jexc != 0 { break; }
             l_list = BasicArrayListD__new_0();
             if jexc != 0 { break; }
-            jm_add_1(l_list, jgetf_DOWN(l_touchMotionGestureFactory));
+            jm_add_1__hU(l_list, jgetf_DIAGONAL_UP_RIGHT(l_touchMotionGestureFactory));
             if jexc != 0 { break; }
-            jm_addMotionGestureAction_2(l_motionGestureConfiguration, l_list, DownTouchInputToGameKeyEventAction__s_getInstance_0());
-            if jexc != 0 { break; }
-            l_list = BasicArrayListD__new_0();
-            if jexc != 0 { break; }
-            jm_add_1(l_list, jgetf_UP(l_touchMotionGestureFactory));
-            if jexc != 0 { break; }
-            jm_addMotionGestureAction_2(l_motionGestureConfiguration, l_list, UpTouchInputToGameKeyEventAction__s_getInstance_0());
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0());
             if jexc != 0 { break; }
             l_list = BasicArrayListD__new_0();
             if jexc != 0 { break; }
-            jm_add_1(l_list, jgetf_RELEASED(l_touchMotionGestureFactory));
+            jm_add_1__hU(l_list, jgetf_LEFT(l_touchMotionGestureFactory));
             if jexc != 0 { break; }
-            jm_addMotionGestureAction_2(l_motionGestureConfiguration, l_list, ReleaseTouchInputToGameKeyEventAction__s_getInstance_0());
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, LeftTouchInputToGameKeyEventAction__s_getInstance_0());
+            if jexc != 0 { break; }
+            l_list = BasicArrayListD__new_0();
+            if jexc != 0 { break; }
+            jm_add_1__hU(l_list, jgetf_RIGHT(l_touchMotionGestureFactory));
+            if jexc != 0 { break; }
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, RightTouchInputToGameKeyEventAction__s_getInstance_0());
+            if jexc != 0 { break; }
+            l_list = BasicArrayListD__new_0();
+            if jexc != 0 { break; }
+            jm_add_1__hU(l_list, jgetf_DOWN(l_touchMotionGestureFactory));
+            if jexc != 0 { break; }
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DownTouchInputToGameKeyEventAction__s_getInstance_0());
+            if jexc != 0 { break; }
+            l_list = BasicArrayListD__new_0();
+            if jexc != 0 { break; }
+            jm_add_1__hU(l_list, jgetf_UP(l_touchMotionGestureFactory));
+            if jexc != 0 { break; }
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, UpTouchInputToGameKeyEventAction__s_getInstance_0());
+            if jexc != 0 { break; }
+            l_list = BasicArrayListD__new_0();
+            if jexc != 0 { break; }
+            jm_add_1__hU(l_list, jgetf_RELEASED(l_touchMotionGestureFactory));
+            if jexc != 0 { break; }
+            jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, ReleaseTouchInputToGameKeyEventAction__s_getInstance_0());
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(CompleteMotionGestureInputToGameMotionGestureInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
+            jm_put_4__hSOSU(CompleteMotionGestureInputToGameMotionGestureInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

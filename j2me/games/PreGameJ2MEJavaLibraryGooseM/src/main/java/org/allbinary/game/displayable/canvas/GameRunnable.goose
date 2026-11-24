@@ -52,7 +52,7 @@ recursive fn GameRunnable__m_run_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameRunnable__m_processLoopSleep_0(this: i64) -> i64 {
-        Thread__s_sleep_1(GameRunnable__uget_waitInMillis(this));
+        Thread__s_sleep_1__hL(GameRunnable__uget_waitInMillis(this));
         if jexc != 0 { return 0; }
     return 0;
 }

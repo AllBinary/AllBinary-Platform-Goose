@@ -38,21 +38,21 @@ recursive fn OpenGLVUtilBase__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn OpenGLVUtilBase__m_glTexEnvix_4(this: i64, p_gl: i64, p_target: i64, p_pname: i64, p_param: i64) -> i64 {
+recursive fn OpenGLVUtilBase__m_glTexEnvix_4__pOIII(this: i64, p_gl: i64, p_target: i64, p_pname: i64, p_param: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_param: i64 = p_param;
     return 0;
 }
-recursive fn OpenGLVUtilBase__m_glTexParameterix_4(this: i64, p_gl: i64, p_target: i64, p_pname: i64, p_param: i64) -> i64 {
+recursive fn OpenGLVUtilBase__m_glTexParameterix_4__pOIII(this: i64, p_gl: i64, p_target: i64, p_pname: i64, p_param: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_param: i64 = p_param;
     return 0;
 }
-recursive fn OpenGLVUtilBase__m_glGenerateMipmap_4(this: i64, p_gl: i64, p_textureId: i64, p_target: i64, p_generateMipMap: i64) -> i64 {
+recursive fn OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ(this: i64, p_gl: i64, p_textureId: i64, p_target: i64, p_generateMipMap: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_textureId: i64 = p_textureId;
     var l_target: i64 = p_target;

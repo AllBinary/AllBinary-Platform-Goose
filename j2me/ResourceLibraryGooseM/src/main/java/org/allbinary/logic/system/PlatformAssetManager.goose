@@ -47,11 +47,11 @@ recursive fn PlatformAssetManager__s_getInstance_0() -> i64 {
         return PlatformAssetManager__sget_instance();
     return 0;
 }
-recursive fn PlatformAssetManager__m_getResourceAsStream_1(this: i64, p_resource: i64) -> i64 {
+recursive fn PlatformAssetManager__m_getResourceAsStream_1__pS(this: i64, p_resource: i64) -> i64 {
     var l_resource: i64 = p_resource;
         var l_resourceUtil: i64 = ResourceUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_inputStream: i64 = jm_getResourceAsStream_1(l_resourceUtil, l_resource);
+        var l_inputStream: i64 = jm_getResourceAsStream_1__hS(l_resourceUtil, l_resource);
         if jexc != 0 { return 0; }
         return l_inputStream;
     return 0;

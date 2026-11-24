@@ -50,7 +50,7 @@ recursive fn AnimationFactoryImageScaleUtil__s_getInstance_0() -> i64 {
         return AnimationFactoryImageScaleUtil__sget_instance();
     return 0;
 }
-recursive fn AnimationFactoryImageScaleUtil__m_createImage_5(this: i64, p_image: i64, p_width: i64, p_height: i64, p_scaleWidth: i64, p_scaleHeight: i64) -> i64 {
+recursive fn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this: i64, p_image: i64, p_width: i64, p_height: i64, p_scaleWidth: i64, p_scaleHeight: i64) -> i64 {
     var l_image: i64 = p_image;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -65,7 +65,7 @@ recursive fn AnimationFactoryImageScaleUtil__m_createImage_5(this: i64, p_image:
             } else {
                 var l_scaledWidth: i64 = jr_d2i((jd2f(jd(jf(l_scaleX) * jf(jd2f(jl2d(l_width)))))));
                 var l_scaledHeight: i64 = jr_d2i((jd2f(jd(jf(l_scaleY) * jf(jd2f(jl2d(l_height)))))));
-                l_scaledImage = jm_scale_3(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight);
+                l_scaledImage = jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight);
                 if jexc != 0 { return 0; }
             }
         } else {
@@ -74,7 +74,7 @@ recursive fn AnimationFactoryImageScaleUtil__m_createImage_5(this: i64, p_image:
         return l_scaledImage;
     return 0;
 }
-recursive fn AnimationFactoryImageScaleUtil__m_processAdjust_1(this: i64, p_baseImageAnimationFactory: i64) -> i64 {
+recursive fn AnimationFactoryImageScaleUtil__m_processAdjust_1__pO(this: i64, p_baseImageAnimationFactory: i64) -> i64 {
     var l_baseImageAnimationFactory: i64 = p_baseImageAnimationFactory;
         var l_scaleProperties: i64 = jm_getScalePropertiesP_0(l_baseImageAnimationFactory);
         if jexc != 0 { return 0; }

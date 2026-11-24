@@ -48,17 +48,17 @@ recursive fn BoundBounceAI__new_4(p_ownerLayerInterface: i64, p_gameInput: i64, 
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BoundBounceAI__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn BoundBounceAI__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         var l_rectange: i64 = jm_getRectangleP_0(BoundBounceAI__uget_layerBounds(this));
         if jexc != 0 { return 0; }
-        jm_drawRect_4(l_graphics, jm_getX_0(jm_getPoint_0(l_rectange)), jm_getY_0(jm_getPoint_0(l_rectange)), jm_getWidth_0(l_rectange), jm_getHeight_0(l_rectange));
+        jm_drawRect_4__hIIII(l_graphics, jm_getX_0(jm_getPoint_0(l_rectange)), jm_getY_0(jm_getPoint_0(l_rectange)), jm_getWidth_0(l_rectange), jm_getHeight_0(l_rectange));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BoundBounceAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn BoundBounceAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
-        jm_visit_1(BoundBounceAI__uget_layerBounds(this), BoundBounceAI__uget_boundsVisitorInterface(this));
+        jm_visit_1__hO(BoundBounceAI__uget_layerBounds(this), BoundBounceAI__uget_boundsVisitorInterface(this));
         if jexc != 0 { return 0; }
     return 0;
 }

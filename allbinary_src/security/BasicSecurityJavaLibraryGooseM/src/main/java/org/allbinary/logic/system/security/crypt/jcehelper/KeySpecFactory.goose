@@ -55,15 +55,15 @@ recursive fn KeySpecFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn KeySpecFactory__m_getInstance_2(this: i64, p_algorithm: i64, p_keyData: i64) -> i64 {
+recursive fn KeySpecFactory__m_getInstance_2__pSA(this: i64, p_algorithm: i64, p_keyData: i64) -> i64 {
     var l_algorithm: i64 = p_algorithm;
     var l_keyData: i64 = p_keyData;
         loop {
             var l_tsUtil: i64 = TsUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            if jt(jb(jm_compareTo_2(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this)) == 0)) {
+            if jt(jb(jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this)) == 0)) {
                 return DESKeySpec__new_1(l_keyData);
-            } else if jt(jb(jm_compareTo_2(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this)) == 0)) {
+            } else if jt(jb(jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this)) == 0)) {
                 return DESedeKeySpec__new_1(l_keyData);
             } else {
                 jthrow(RuntimeException__new_0());
@@ -76,7 +76,7 @@ recursive fn KeySpecFactory__m_getInstance_2(this: i64, p_algorithm: i64, p_keyD
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            PreLogUtil__s_putOE_4(jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
             jthrow(RuntimeException__new_0());
             if jexc != 0 { return 0; }

@@ -45,9 +45,9 @@ recursive fn OscillateVelocityMovement__new_3(p_speedBasicDecimal: i64, p_oscill
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn OscillateVelocityMovement__m_process_1(this: i64, p_layer: i64) -> i64 {
+recursive fn OscillateVelocityMovement__m_process_1__pO(this: i64, p_layer: i64) -> i64 {
     var l_layer: i64 = p_layer;
-        BasicConstantVelocityMovement__m_process_1(this, l_layer);
+        BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
         if jexc != 0 { return 0; }
         if jt(jb(OscillateVelocityMovement__uget_oscillate(this) < OscillateVelocityMovement__uget_oscillateMin(this))) {
             OscillateVelocityMovement__uset_oscillatePositive(this, 1);
@@ -56,11 +56,11 @@ recursive fn OscillateVelocityMovement__m_process_1(this: i64, p_layer: i64) -> 
         }
         if jt(OscillateVelocityMovement__uget_oscillatePositive(this)) {
             OscillateVelocityMovement__uset_oscillate(this, ji(OscillateVelocityMovement__uget_oscillate(this) + 1));
-            jm_addint_1(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 2000);
+            jm_addint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 2000);
             if jexc != 0 { return 0; }
         } else {
             OscillateVelocityMovement__uset_oscillate(this, ji(OscillateVelocityMovement__uget_oscillate(this) - 1));
-            jm_subtractint_1(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 2000);
+            jm_subtractint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 2000);
             if jexc != 0 { return 0; }
         }
     return 0;

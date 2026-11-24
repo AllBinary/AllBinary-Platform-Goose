@@ -52,24 +52,24 @@ recursive fn GameNotificationHud__new_4(p_location: i64, p_direction: i64, p_buf
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameNotificationHud__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn GameNotificationHud__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
-        ForcedLogUtil__s_log_2(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GameNotificationHud__m_onGameNotificationEvent_1(this: i64, p_gameNotificationEvent: i64) -> i64 {
+recursive fn GameNotificationHud__m_onGameNotificationEvent_1__pO(this: i64, p_gameNotificationEvent: i64) -> i64 {
     var l_gameNotificationEvent: i64 = p_gameNotificationEvent;
         if jt(jb(GameNotificationHud__uget_lastGameNotificationEvent(this) != l_gameNotificationEvent)) {
             GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent);
-            jm_putF_3(GameNotificationHud__uget_logUtil(this), jm_getString_0(l_gameNotificationEvent), this, GameNotificationHud__uget_METHOD_NAME(this));
+            jm_putF_3__hSOS(GameNotificationHud__uget_logUtil(this), jm_getString_0(l_gameNotificationEvent), this, GameNotificationHud__uget_METHOD_NAME(this));
             if jexc != 0 { return 0; }
         }
-        jm_add_4(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent));
+        jm_add_4__hSUUU(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GameNotificationHud__m_add_4(this: i64, p_string: i64, p_seconds: i64, p_basicColor: i64, p_permanent: i64) -> i64 {
+recursive fn GameNotificationHud__m_add_4__pSOOO(this: i64, p_string: i64, p_seconds: i64, p_basicColor: i64, p_permanent: i64) -> i64 {
     var l_string: i64 = p_string;
     var l_seconds: i64 = p_seconds;
     var l_basicColor: i64 = p_basicColor;
@@ -79,7 +79,7 @@ recursive fn GameNotificationHud__m_add_4(this: i64, p_string: i64, p_seconds: i
 recursive fn GameNotificationHud__m_processTick_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn GameNotificationHud__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn GameNotificationHud__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }

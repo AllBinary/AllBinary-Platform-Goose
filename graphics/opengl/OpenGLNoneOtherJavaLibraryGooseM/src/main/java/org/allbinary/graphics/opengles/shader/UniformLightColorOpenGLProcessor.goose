@@ -41,7 +41,7 @@ recursive fn UniformLightColorOpenGLProcessor__new_2(p_shaderComposite: i64, p_h
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn UniformLightColorOpenGLProcessor__m_process_2(this: i64, p_gl: i64, p_unused: i64) -> i64 {
+recursive fn UniformLightColorOpenGLProcessor__m_process_2__pOO(this: i64, p_gl: i64, p_unused: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_unused: i64 = p_unused;
     return 0;

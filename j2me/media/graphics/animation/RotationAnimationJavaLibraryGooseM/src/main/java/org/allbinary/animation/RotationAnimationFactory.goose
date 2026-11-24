@@ -51,17 +51,17 @@ recursive fn RotationAnimationFactory__new_2(p_totalAngle: i64, p_angleIncrement
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn RotationAnimationFactory__m_getInstance_1(this: i64, p_instanceId: i64) -> i64 {
+recursive fn RotationAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
     var l_instanceId: i64 = p_instanceId;
-        return NullRotationAnimation__s_createTotalAngle_3(AngleInfo__s_getInstance_1(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0());
+        return NullRotationAnimation__s_createTotalAngle_3__hUIU(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0());
     return 0;
 }
-recursive fn RotationAnimationFactory__m_getInstanceAnimation_1(this: i64, p_animationInterface: i64) -> i64 {
+recursive fn RotationAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) -> i64 {
     var l_animationInterface: i64 = p_animationInterface;
-        return NullRotationAnimation__s_createTotalAngle_3(AngleInfo__s_getInstance_1(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0());
+        return NullRotationAnimation__s_createTotalAngle_3__hUIU(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0());
     return 0;
 }
-recursive fn RotationAnimationFactory__m_setInitialScale_1(this: i64, p_scaleProperties: i64) -> i64 {
+recursive fn RotationAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
     var l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }

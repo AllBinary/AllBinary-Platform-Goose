@@ -42,23 +42,23 @@ recursive fn ComboSequenceAI__new_3(p_artificialIntelligenceInterface: i64, p_ow
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ComboSequenceAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn ComboSequenceAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         var l_artificialIntelligenceInterfaceArray: i64 = jm_getArtificialIntelligenceInterface_0(this);
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_artificialIntelligenceInterfaceArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68357 = true;
+            var jfirst_N68481 = true;
             loop {
-                if !jfirst_N68357 {
+                if !jfirst_N68481 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68357 = false;
+                jfirst_N68481 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jm_setIndex_1(this, l_index);
+            jm_setIndex_1__hI(this, l_index);
             if jexc != 0 { break; }
-            SequenceAI__m_processAI_1(this, l_allBinaryLayerManager);
+            SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager);
             if jexc != 0 { break; }
             }
         }

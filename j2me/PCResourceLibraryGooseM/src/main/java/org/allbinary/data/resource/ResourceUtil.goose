@@ -55,48 +55,48 @@ recursive fn ResourceUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ResourceUtil__m_setLoadingPaths_2(this: i64, p_path: i64, p_ext: i64) -> i64 {
+recursive fn ResourceUtil__m_setLoadingPaths_2__pSS(this: i64, p_path: i64, p_ext: i64) -> i64 {
     var l_path: i64 = p_path;
     var l_ext: i64 = p_ext;
         ResourceUtil__uset_path(this, l_path);
         ResourceUtil__uset_ext(this, l_ext);
     return 0;
 }
-recursive fn ResourceUtil__m_setClassLoader_1(this: i64, p_classLoader: i64) -> i64 {
+recursive fn ResourceUtil__m_setClassLoader_1__pO(this: i64, p_classLoader: i64) -> i64 {
     var l_classLoader: i64 = p_classLoader;
     return 0;
 }
-recursive fn ResourceUtil__m_getResourceAsStream_1(this: i64, p_resource: i64) -> i64 {
+recursive fn ResourceUtil__m_getResourceAsStream_1__pS(this: i64, p_resource: i64) -> i64 {
     var l_resource: i64 = p_resource;
-        var l_inputStream: i64 = jm_getResourceAsStreamAtStart_2(this, l_resource, 2);
+        var l_inputStream: i64 = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 2);
         if jexc != 0 { return 0; }
         if jt(jb(l_inputStream == 0)) {
-            l_inputStream = jm_getResourceAsStreamAtStart_2(this, l_resource, 1);
+            l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 1);
             if jexc != 0 { return 0; }
             if jt(jb(l_inputStream == 0)) {
-                jthrow(Exception__new_1(jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("Unable to obtain: ")), l_resource))));
+                jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Unable to obtain: ")), l_resource))));
                 if jexc != 0 { return 0; }
             }
         }
         return l_inputStream;
     return 0;
 }
-recursive fn ResourceUtil__m_getResourceAsStreamAtStart_2(this: i64, p_resource: i64, p_startIndex: i64) -> i64 {
+recursive fn ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: i64, p_resource: i64, p_startIndex: i64) -> i64 {
     var l_resource: i64 = p_resource;
     var l_startIndex: i64 = p_startIndex;
-        var l_inputStream: i64 = FileInputStream__new_1(jm_toString_0(jm_append_1(jm_append_1(jm_append_1(StringMaker__new_0(), ResourceUtil__uget_path(this)), l_resource), ResourceUtil__uget_ext(this))));
+        var l_inputStream: i64 = FileInputStream__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), ResourceUtil__uget_path(this)), l_resource), ResourceUtil__uget_ext(this))));
         if jexc != 0 { return 0; }
         if jt(jb(l_inputStream != 0)) {
             var l_byteArray: i64 = jr_newArray(jm_available_0(l_inputStream));
             if jexc != 0 { return 0; }
-            jm_getByteArray_3(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray);
+            jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray);
             if jexc != 0 { return 0; }
             return ByteArrayInputStream__new_1(l_byteArray);
         }
         return l_inputStream;
     return 0;
 }
-recursive fn ResourceUtil__m_addResource_2(this: i64, p_resource: i64, p_value: i64) -> i64 {
+recursive fn ResourceUtil__m_addResource_2__pSO(this: i64, p_resource: i64, p_value: i64) -> i64 {
     var l_resource: i64 = p_resource;
     var l_value: i64 = p_value;
     return 0;

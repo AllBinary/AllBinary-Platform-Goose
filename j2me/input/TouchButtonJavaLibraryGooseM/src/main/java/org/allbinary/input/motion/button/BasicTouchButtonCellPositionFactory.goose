@@ -35,49 +35,49 @@ recursive fn BasicTouchButtonCellPositionFactory__init_0(this: i64) -> i64 {
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicTouchButtonCellPositionFactory__initFields(this);
-        jm_putF_3(BasicTouchButtonCellPositionFactory__uget_logUtil(this), jgetf_START(BasicTouchButtonCellPositionFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicTouchButtonCellPositionFactory__uget_commonStrings(this)));
+        jm_putF_3__hSOS(BasicTouchButtonCellPositionFactory__uget_logUtil(this), jgetf_START(BasicTouchButtonCellPositionFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicTouchButtonCellPositionFactory__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         var l_touchButtonLocationHelper: i64 = TouchButtonLocationHelper__new_0();
         if jexc != 0 { return 0; }
         var l_cellPositionFactory: i64 = CellPositionFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_init_2(l_cellPositionFactory, jm_getTotalColumns_0(l_touchButtonLocationHelper), jm_getTotalRows_0(l_touchButtonLocationHelper));
+        jm_init_2__hII(l_cellPositionFactory, jm_getTotalColumns_0(l_touchButtonLocationHelper), jm_getTotalRows_0(l_touchButtonLocationHelper));
         if jexc != 0 { return 0; }
-        BasicTouchButtonCellPositionFactory__uset_TOP_LEFT(this, jm_getInstanceColRow_2(l_cellPositionFactory, 0, 0));
+        BasicTouchButtonCellPositionFactory__uset_TOP_LEFT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, 0));
         if jexc != 0 { return 0; }
-        BasicTouchButtonCellPositionFactory__uset_TOP_RIGHT(this, jm_getInstanceColRow_2(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1), 0));
+        BasicTouchButtonCellPositionFactory__uset_TOP_RIGHT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1), 0));
         if jexc != 0 { return 0; }
-        BasicTouchButtonCellPositionFactory__uset_BOTTOM_LEFT(this, jm_getInstanceColRow_2(l_cellPositionFactory, 0, ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 1)));
+        BasicTouchButtonCellPositionFactory__uset_BOTTOM_LEFT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 1)));
         if jexc != 0 { return 0; }
-        BasicTouchButtonCellPositionFactory__uset_BOTTOM_RIGHT(this, jm_getInstanceColRow_2(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 1)));
+        BasicTouchButtonCellPositionFactory__uset_BOTTOM_RIGHT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 1)));
         if jexc != 0 { return 0; }
-        BasicTouchButtonCellPositionFactory__uset_BOTTOM_SECOND_FROM_RIGHT(this, jm_getInstanceColRow_2(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 2), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 1)));
+        BasicTouchButtonCellPositionFactory__uset_BOTTOM_SECOND_FROM_RIGHT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 2), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 1)));
         if jexc != 0 { return 0; }
-        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_RIGHT(this, jm_getInstanceColRow_2(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 2)));
+        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_RIGHT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 2)));
         if jexc != 0 { return 0; }
-        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_SECOND_FROM_RIGHT(this, jm_getInstanceColRow_2(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 2), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 2)));
+        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_SECOND_FROM_RIGHT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 2), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 2)));
         if jexc != 0 { return 0; }
-        BasicTouchButtonCellPositionFactory__uset_BOTTOM_SECOND_FROM_LEFT(this, jm_getInstanceColRow_2(l_cellPositionFactory, 1, ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 1)));
+        BasicTouchButtonCellPositionFactory__uset_BOTTOM_SECOND_FROM_LEFT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 1, ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 1)));
         if jexc != 0 { return 0; }
-        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_LEFT(this, jm_getInstanceColRow_2(l_cellPositionFactory, 0, ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 2)));
+        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_LEFT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 2)));
         if jexc != 0 { return 0; }
-        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_SECOND_FROM_LEFT(this, jm_getInstanceColRow_2(l_cellPositionFactory, 1, ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 2)));
+        BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_SECOND_FROM_LEFT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 1, ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 2)));
         if jexc != 0 { return 0; }
         if jt(jb(jm_getTotalRows_0(l_touchButtonLocationHelper) > 2)) {
-            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_LEFT(this, jm_getInstanceColRow_2(l_cellPositionFactory, 0, 1));
+            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_LEFT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, 1));
             if jexc != 0 { return 0; }
-            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_RIGHT(this, jm_getInstanceColRow_2(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1), 1));
+            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_RIGHT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1), 1));
             if jexc != 0 { return 0; }
         } else {
             BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_LEFT(this, jgetf_NONE(l_cellPositionFactory));
             BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_TOP_RIGHT(this, jgetf_NONE(l_cellPositionFactory));
         }
         if jt(jb(jm_getTotalRows_0(l_touchButtonLocationHelper) >= 4)) {
-            BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_RIGHT(this, jm_getInstanceColRow_2(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 3)));
+            BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_RIGHT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 3)));
             if jexc != 0 { return 0; }
-            BasicTouchButtonCellPositionFactory__uset_FOURTH_FROM_BOTTOM_RIGHT(this, jm_getInstanceColRow_2(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 4)));
+            BasicTouchButtonCellPositionFactory__uset_FOURTH_FROM_BOTTOM_RIGHT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 1), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 4)));
             if jexc != 0 { return 0; }
-            BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_LEFT(this, jm_getInstanceColRow_2(l_cellPositionFactory, 0, ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 3)));
+            BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_LEFT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 0, ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 3)));
             if jexc != 0 { return 0; }
         } else {
             BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_RIGHT(this, jgetf_NONE(l_cellPositionFactory));
@@ -85,17 +85,17 @@ recursive fn BasicTouchButtonCellPositionFactory__init_0(this: i64) -> i64 {
             BasicTouchButtonCellPositionFactory__uset_THIRD_FROM_BOTTOM_LEFT(this, jgetf_NONE(l_cellPositionFactory));
         }
         if jt(jb(jm_getTotalColumns_0(l_touchButtonLocationHelper) >= 4)) {
-            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_THIRD_FROM_RIGHT(this, jm_getInstanceColRow_2(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 3), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 2)));
+            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_THIRD_FROM_RIGHT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 3), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 2)));
             if jexc != 0 { return 0; }
-            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_FOURTH_FROM_RIGHT(this, jm_getInstanceColRow_2(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 4), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 2)));
+            BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_FOURTH_FROM_RIGHT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 4), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 2)));
             if jexc != 0 { return 0; }
-            BasicTouchButtonCellPositionFactory__uset_BOTTOM_THIRD_FROM_RIGHT(this, jm_getInstanceColRow_2(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 3), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 1)));
+            BasicTouchButtonCellPositionFactory__uset_BOTTOM_THIRD_FROM_RIGHT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 3), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 1)));
             if jexc != 0 { return 0; }
-            BasicTouchButtonCellPositionFactory__uset_BOTTOM_FOURTH_FROM_RIGHT(this, jm_getInstanceColRow_2(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 4), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 1)));
+            BasicTouchButtonCellPositionFactory__uset_BOTTOM_FOURTH_FROM_RIGHT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 4), ji(jm_getTotalRows_0(l_touchButtonLocationHelper) - 1)));
             if jexc != 0 { return 0; }
-            BasicTouchButtonCellPositionFactory__uset_TOP_SECOND_FROM_LEFT(this, jm_getInstanceColRow_2(l_cellPositionFactory, 1, 0));
+            BasicTouchButtonCellPositionFactory__uset_TOP_SECOND_FROM_LEFT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, 1, 0));
             if jexc != 0 { return 0; }
-            BasicTouchButtonCellPositionFactory__uset_TOP_SECOND_FROM_RIGHT(this, jm_getInstanceColRow_2(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 2), 0));
+            BasicTouchButtonCellPositionFactory__uset_TOP_SECOND_FROM_RIGHT(this, jm_getInstanceColRow_2__hII(l_cellPositionFactory, ji(jm_getTotalColumns_0(l_touchButtonLocationHelper) - 2), 0));
             if jexc != 0 { return 0; }
         } else {
             BasicTouchButtonCellPositionFactory__uset_SECOND_FROM_BOTTOM_THIRD_FROM_RIGHT(this, jgetf_NONE(l_cellPositionFactory));

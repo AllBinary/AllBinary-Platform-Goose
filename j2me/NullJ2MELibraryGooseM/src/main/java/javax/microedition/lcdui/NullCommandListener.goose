@@ -28,7 +28,7 @@ recursive fn NullCommandListener__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NullCommandListener__m_commandAction_2(this: i64, p_c: i64, p_d: i64) -> i64 {
+recursive fn NullCommandListener__m_commandAction_2__pOO(this: i64, p_c: i64, p_d: i64) -> i64 {
     var l_c: i64 = p_c;
     var l_d: i64 = p_d;
     return 0;

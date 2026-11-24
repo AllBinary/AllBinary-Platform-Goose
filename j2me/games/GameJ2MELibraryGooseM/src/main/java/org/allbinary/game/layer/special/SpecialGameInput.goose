@@ -56,41 +56,41 @@ recursive fn SpecialGameInput__m_strafeLeft_0(this: i64) -> i64 {
 recursive fn SpecialGameInput__m_strafeRight_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn SpecialGameInput__m_fire_2(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn SpecialGameInput__m_fire_2__pOO(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn SpecialGameInput__m_special1_2(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn SpecialGameInput__m_special1_2__pOO(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn SpecialGameInput__m_special2_2(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn SpecialGameInput__m_special2_2__pOO(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn SpecialGameInput__m_special3_2(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn SpecialGameInput__m_special3_2__pOO(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn SpecialGameInput__m_special4_2(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn SpecialGameInput__m_special4_2__pOO(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn SpecialGameInput__m_special5_2(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn SpecialGameInput__m_special5_2__pOO(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn SpecialGameInput__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn SpecialGameInput__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }
-recursive fn SpecialGameInput__m_paintThreed_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn SpecialGameInput__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }

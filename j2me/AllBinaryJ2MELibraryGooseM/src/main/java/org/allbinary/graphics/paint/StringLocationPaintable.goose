@@ -42,11 +42,11 @@ recursive fn StringLocationPaintable__new_1(p_value: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn StringLocationPaintable__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn StringLocationPaintable__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_drawString_4(l_graphics, StringLocationPaintable__uget_value(this), l_x, l_y, 0);
+        jm_drawString_4__hSIII(l_graphics, StringLocationPaintable__uget_value(this), l_x, l_y, 0);
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -51,7 +51,7 @@ recursive fn GameFrameRunnable__new_1(p_allBinaryGameCanvas: i64) -> i64 {
 recursive fn GameFrameRunnable__m_run_0(this: i64) -> i64 {
         loop {
             var l_allBinaryGameCanvas: i64 = GameFrameRunnable__uget_allBinaryGameCanvas(this);
-            jm_setStartTime_1(jm_getLoopTimeHelperP_0(l_allBinaryGameCanvas), jm_setStartTime_0(GameFrameRunnable__uget_gameTickTimeDelayHelper(this)));
+            jm_setStartTime_1__hL(jm_getLoopTimeHelperP_0(l_allBinaryGameCanvas), jm_setStartTime_0(GameFrameRunnable__uget_gameTickTimeDelayHelper(this)));
             if jexc != 0 { break; }
             jm_update_0(GameFrameRunnable__uget_gameTickDisplayInfoSingleton(this));
             if jexc != 0 { break; }
@@ -68,7 +68,7 @@ recursive fn GameFrameRunnable__m_run_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(GameFrameRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSU(GameFrameRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

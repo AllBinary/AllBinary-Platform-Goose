@@ -43,20 +43,20 @@ recursive fn KeyValuePersistance__new_1(p_recordId: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn KeyValuePersistance__m_loadAll_1(this: i64, p_abeClientInformation: i64) -> i64 {
+recursive fn KeyValuePersistance__m_loadAll_1__pO(this: i64, p_abeClientInformation: i64) -> i64 {
     var l_abeClientInformation: i64 = p_abeClientInformation;
-        jm_loadAllSize_2(this, l_abeClientInformation, 1);
+        jm_loadAllSize_2__hOI(this, l_abeClientInformation, 1);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn KeyValuePersistance__m_loadAllSize_2(this: i64, p_abeClientInformation: i64, p_size: i64) -> i64 {
+recursive fn KeyValuePersistance__m_loadAllSize_2__pOI(this: i64, p_abeClientInformation: i64, p_size: i64) -> i64 {
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_size: i64 = p_size;
         var l_recordStore: i64 = NullRecordStore__sget_NULL_RECORD_STORE();
         loop {
-            l_recordStore = RecordStore__s_openRecordStore_2(jm_getRecordId_1(this, l_abeClientInformation), 1);
+            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
             if jexc != 0 { break; }
-            var l_recordEnum: i64 = jm_enumerateRecords_3(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1);
+            var l_recordEnum: i64 = jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1);
             if jexc != 0 { break; }
             var l_hashtable: i64 = 0;
             var l_name: i64 = 0;
@@ -71,11 +71,11 @@ recursive fn KeyValuePersistance__m_loadAllSize_2(this: i64, p_abeClientInformat
             while jt(jm_hasNextElement_0(l_recordEnum)) {
                 var l_id: i64 = jm_nextRecordId_0(l_recordEnum);
                 if jexc != 0 { break; }
-                jm_delete_2(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+                jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
-                jm_putF_3(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_appendint_1(jm_append_1(l_stringBuffer, jgetf_LOADING_ID(KeyValuePersistance__uget_persistanceStrings(this))), l_id)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)));
+                jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, jgetf_LOADING_ID(KeyValuePersistance__uget_persistanceStrings(this))), l_id)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)));
                 if jexc != 0 { break; }
-                l_recordAsBytes = jm_getRecord_2(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id);
+                l_recordAsBytes = jm_getRecord_2__hOI(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id);
                 if jexc != 0 { break; }
                 if jt(jb(l_recordAsBytes != 0)) {
                     l_byteArrayInputStream = ByteArrayInputStream__new_1(l_recordAsBytes);
@@ -86,12 +86,12 @@ recursive fn KeyValuePersistance__m_loadAllSize_2(this: i64, p_abeClientInformat
                     if jexc != 0 { break; }
                     if true {
                         var l_index: i64 = 0;
-                        var jfirst_N68931 = true;
+                        var jfirst_N69214 = true;
                         loop {
-                            if !jfirst_N68931 {
+                            if !jfirst_N69214 {
                                 l_index = ji(l_index + 1);
                             }
-                            jfirst_N68931 = false;
+                            jfirst_N69214 = false;
                             if !jt(jb(l_index < l_size)) { break; }
                         l_name = jm_readUTF_0(l_inputStream);
                         if jexc != 0 { break; }
@@ -99,14 +99,14 @@ recursive fn KeyValuePersistance__m_loadAllSize_2(this: i64, p_abeClientInformat
                         if jexc != 0 { break; }
                         l_value = jm_readUTF_0(l_inputStream);
                         if jexc != 0 { break; }
-                        jm_put_2(l_hashtable, l_name, l_value);
+                        jm_put_2__hSS(l_hashtable, l_name, l_value);
                         if jexc != 0 { break; }
                         }
                     }
                     if jexc != 0 { break; }
-                    jm_add_1(KeyValuePersistance__uget_valueList(this), l_hashtable);
+                    jm_add_1__hO(KeyValuePersistance__uget_valueList(this), l_hashtable);
                     if jexc != 0 { break; }
-                    jm_add_1(KeyValuePersistance__uget_idList(this), jm_getAt_1(l_smallIntegerSingletonFactory, l_id));
+                    jm_add_1__hU(KeyValuePersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
                     if jexc != 0 { break; }
                 }
             }
@@ -120,27 +120,27 @@ recursive fn KeyValuePersistance__m_loadAllSize_2(this: i64, p_abeClientInformat
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N67959 = jexc;
+            let jsave_N68242 = jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
-                PreLogUtil__s_put_3(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)));
+                PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)));
                 if jexc != 0 { return 0; }
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N67959; }
+            if jexc == 0 { jexc = jsave_N68242; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn KeyValuePersistance__m_save_2(this: i64, p_abeClientInformation: i64, p_hashtable: i64) -> i64 {
+recursive fn KeyValuePersistance__m_save_2__pOO(this: i64, p_abeClientInformation: i64, p_hashtable: i64) -> i64 {
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_hashtable: i64 = p_hashtable;
         var l_recordStore: i64 = NullRecordStore__sget_NULL_RECORD_STORE();
         loop {
-            jm_putF_3(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)));
+            jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)));
             if jexc != 0 { break; }
-            l_recordStore = RecordStore__s_openRecordStore_2(jm_getRecordId_1(this, l_abeClientInformation), 1);
+            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
             if jexc != 0 { break; }
             var l_byteArrayOutputStream: i64 = ByteArrayOutputStream__new_0();
             if jexc != 0 { break; }
@@ -149,37 +149,37 @@ recursive fn KeyValuePersistance__m_save_2(this: i64, p_abeClientInformation: i6
             var l_value: i64 = 0;
             var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
             if jexc != 0 { break; }
-            var l_objectArray: i64 = jm_getKeysAsArray_1(HashtableUtil__s_getInstance_0(), l_hashtable);
+            var l_objectArray: i64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
             if jexc != 0 { break; }
             var l_anyType: i64 = 0;
             var l_size: i64 = jr_alen(l_objectArray);
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N70063 = true;
+                var jfirst_N70346 = true;
                 loop {
-                    if !jfirst_N70063 {
+                    if !jfirst_N70346 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70063 = false;
+                    jfirst_N70346 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                jm_writeUTF_1(l_outputStream, jr_aget(l_objectArray, l_index));
+                jm_writeUTF_1__hO(l_outputStream, jr_aget(l_objectArray, l_index));
                 if jexc != 0 { break; }
-                jm_writeUTF_1(l_outputStream, jgetf_EQUALS(l_commonSeps));
+                jm_writeUTF_1__hS(l_outputStream, jgetf_EQUALS(l_commonSeps));
                 if jexc != 0 { break; }
                 l_anyType = jr_aget(l_objectArray, l_index);
                 if jexc != 0 { break; }
-                l_value = jm_get_1(l_hashtable, l_anyType);
+                l_value = jm_get_1__hO(l_hashtable, l_anyType);
                 if jexc != 0 { break; }
-                jm_writeUTF_1(l_outputStream, l_value);
+                jm_writeUTF_1__hS(l_outputStream, l_value);
                 if jexc != 0 { break; }
                 }
             }
             if jexc != 0 { break; }
             var l_tsUtil: i64 = TsUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            var l_savedGameBytes: i64 = jm_getByteArray_1(l_tsUtil, jm_toString_0(l_byteArrayOutputStream));
+            var l_savedGameBytes: i64 = jm_getByteArray_1__hS(l_tsUtil, jm_toString_0(l_byteArrayOutputStream));
             if jexc != 0 { break; }
-            jm_addRecord_3(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
+            jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
             if jexc != 0 { break; }
             break;
         }
@@ -190,20 +190,20 @@ recursive fn KeyValuePersistance__m_save_2(this: i64, p_abeClientInformation: i6
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N69404 = jexc;
+            let jsave_N69687 = jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
-                PreLogUtil__s_put_3(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)));
+                PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N69404; }
+            if jexc == 0 { jexc = jsave_N69687; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn KeyValuePersistance__m_get_1(this: i64, p_index: i64) -> i64 {
+recursive fn KeyValuePersistance__m_get_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
         var l_hashtable: i64 = jr_aget(jgetf_objectArray(KeyValuePersistance__uget_valueList(this)), l_index);
         if jexc != 0 { return 0; }

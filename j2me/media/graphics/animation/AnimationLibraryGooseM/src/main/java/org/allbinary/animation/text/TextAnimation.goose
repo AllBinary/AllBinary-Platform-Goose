@@ -47,7 +47,7 @@ recursive fn TextAnimation__init_2(this: i64, p_text: i64, p_animationBehavior: 
         IndexedAnimation__init_1(this, l_animationBehavior);
         if jexc != 0 { return 0; }
         TextAnimation__initFields(this);
-        jm_setText_1(this, l_text);
+        jm_setText_1__hS(this, l_text);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -58,7 +58,7 @@ recursive fn TextAnimation__new_2(p_text: i64, p_animationBehavior: i64) -> i64 
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TextAnimation__m_updateMeasurement_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn TextAnimation__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -78,48 +78,48 @@ recursive fn TextAnimation__m_updateMeasurement_1(this: i64, p_graphics: i64) ->
 recursive fn TextAnimation__m_nextFrame_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn TextAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn TextAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_process_1(TextAnimation__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO(TextAnimation__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
-        jm_paintXYNoUpdate_3(this, l_graphics, l_x, l_y);
+        jm_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TextAnimation__m_paintXYNoUpdate_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn TextAnimation__m_paintXYNoUpdate_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_setBasicColorP3_3(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this));
+        jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this));
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(TextAnimation__uget_textArrayP(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68787 = true;
+            var jfirst_N69323 = true;
             loop {
-                if !jfirst_N68787 {
+                if !jfirst_N69323 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68787 = false;
+                jfirst_N69323 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jm_drawString_4(l_graphics, jr_aget(TextAnimation__uget_textArrayP(this), l_index), l_x, ji(ji(l_y + TextAnimation__uget_offsetY(this)) + (ji(l_index * TextAnimation__uget_fontHeight(this)))), TextAnimation__uget_anchor(this));
+            jm_drawString_4__hOIII(l_graphics, jr_aget(TextAnimation__uget_textArrayP(this), l_index), l_x, ji(ji(l_y + TextAnimation__uget_offsetY(this)) + (ji(l_index * TextAnimation__uget_fontHeight(this)))), TextAnimation__uget_anchor(this));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TextAnimation__m_setTextWithOnMeasure_2(this: i64, p_text: i64, p_textChangeListener: i64) -> i64 {
+recursive fn TextAnimation__m_setTextWithOnMeasure_2__pSO(this: i64, p_text: i64, p_textChangeListener: i64) -> i64 {
     var l_text: i64 = p_text;
     var l_textChangeListener: i64 = p_textChangeListener;
-        jm_setText_1(this, l_text);
+        jm_setText_1__hS(this, l_text);
         if jexc != 0 { return 0; }
         TextAnimation__uset_textChangeListener(this, l_textChangeListener);
     return 0;
 }
-recursive fn TextAnimation__m_setText_1(this: i64, p_text: i64) -> i64 {
+recursive fn TextAnimation__m_setText_1__pS(this: i64, p_text: i64) -> i64 {
     var l_text: i64 = p_text;
         var l_list: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
@@ -136,7 +136,7 @@ recursive fn TextAnimation__m_setText_1(this: i64, p_text: i64) -> i64 {
                     l_endIndex = jm_length_0(l_text);
                     if jexc != 0 { break; }
                 }
-                jm_add_1(l_list, jm_substring_2(l_text, l_startIndex, l_endIndex));
+                jm_add_1__hS(l_list, jm_substring_2__hII(l_text, l_startIndex, l_endIndex));
                 if jexc != 0 { break; }
                 if jt(jb(l_index < 0)) {
                     break;
@@ -152,14 +152,14 @@ recursive fn TextAnimation__m_setText_1(this: i64, p_text: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N69860 = true;
+                var jfirst_N70396 = true;
                 loop {
-                    if !jfirst_N69860 {
+                    if !jfirst_N70396 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69860 = false;
+                    jfirst_N70396 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                jr_aset(l_textArray, l_index, jm_get_1(l_list, l_index));
+                jr_aset(l_textArray, l_index, jm_get_1__hI(l_list, l_index));
                 if jexc != 0 { break; }
                 }
             }

@@ -31,20 +31,20 @@ recursive fn GPointCircularPool__init_1(this: i64, p_size: i64) -> i64 {
     BaseCircularPool__init_0(this);
     if jexc != 0 { return 0; }
     GPointCircularPool__initFields(this);
-        GPointCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1(l_size));
+        GPointCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_size));
         if jexc != 0 { return 0; }
         GPointCircularPool__uset_OBJECT_ARRAY(this, jr_newArray(l_size));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N66043 = true;
+            var jfirst_N66048 = true;
             loop {
-                if !jfirst_N66043 {
+                if !jfirst_N66048 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66043 = false;
+                jfirst_N66048 = false;
                 if !jt(jb(l_index >= 0)) { break; }
-            jr_aset(GPointCircularPool__uget_OBJECT_ARRAY(this), l_index, CustomGPoint__s_getInstance3_2(0, 0));
+            jr_aset(GPointCircularPool__uget_OBJECT_ARRAY(this), l_index, CustomGPoint__s_getInstance3_2__hII(0, 0));
             if jexc != 0 { break; }
             }
         }

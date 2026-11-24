@@ -35,7 +35,7 @@ recursive fn BasicGameInfoFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicGameInfoFactory__m_init_1(this: i64, p_total: i64) -> i64 {
+recursive fn BasicGameInfoFactory__m_init_1__pI(this: i64, p_total: i64) -> i64 {
     var l_total: i64 = p_total;
         BasicGameInfoFactory__uset_currentReleaseIndex(this, 0);
         BasicGameInfoFactory__uset_currentDestroyIndex(this, 0);

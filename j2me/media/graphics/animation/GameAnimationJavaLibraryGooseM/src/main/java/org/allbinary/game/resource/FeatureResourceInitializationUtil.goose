@@ -50,17 +50,17 @@ recursive fn FeatureResourceInitializationUtil__s_getInstance_0() -> i64 {
         return FeatureResourceInitializationUtil__sget_instance();
     return 0;
 }
-recursive fn FeatureResourceInitializationUtil__m_init_1(this: i64, p_level: i64) -> i64 {
+recursive fn FeatureResourceInitializationUtil__m_init_1__pI(this: i64, p_level: i64) -> i64 {
     var l_level: i64 = p_level;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3(FeatureResourceInitializationUtil__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings));
+        jm_putF_3__hSOS(FeatureResourceInitializationUtil__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings));
         if jexc != 0 { return 0; }
         var l_featuredResourceFactory: i64 = FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_init_1(l_featuredResourceFactory, l_level);
+        jm_init_1__hI(l_featuredResourceFactory, l_level);
         if jexc != 0 { return 0; }
-        jm_init_1(FeaturedResourceRelativeRelationshipFactory__s_getInstance_0(), l_level);
+        jm_init_1__hI(FeaturedResourceRelativeRelationshipFactory__s_getInstance_0(), l_level);
         if jexc != 0 { return 0; }
     return 0;
 }

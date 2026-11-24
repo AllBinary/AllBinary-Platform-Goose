@@ -42,7 +42,7 @@ recursive fn NullXmlRpcHandler__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NullXmlRpcHandler__m_execute_2(this: i64, p_method: i64, p_params: i64) -> i64 {
+recursive fn NullXmlRpcHandler__m_execute_2__pSO(this: i64, p_method: i64, p_params: i64) -> i64 {
     var l_method: i64 = p_method;
     var l_params: i64 = p_params;
         return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());

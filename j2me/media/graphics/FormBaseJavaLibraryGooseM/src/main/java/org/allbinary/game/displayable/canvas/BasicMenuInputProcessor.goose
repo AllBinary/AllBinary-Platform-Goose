@@ -48,17 +48,17 @@ recursive fn BasicMenuInputProcessor__new_3(p_gameKeyEventList: i64, p_playerInp
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicMenuInputProcessor__m_onMotionGestureEvent_1(this: i64, p_motionGestureEvent: i64) -> i64 {
+recursive fn BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(this: i64, p_motionGestureEvent: i64) -> i64 {
     var l_motionGestureEvent: i64 = p_motionGestureEvent;
-        jm_add_1(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent);
+        jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1(this: i64, p_motionGestureEvent: i64) -> i64 {
+recursive fn BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO(this: i64, p_motionGestureEvent: i64) -> i64 {
     var l_motionGestureEvent: i64 = p_motionGestureEvent;
     return 0;
 }
-recursive fn BasicMenuInputProcessor__m_setCanvas_1(this: i64, p_canvas: i64) -> i64 {
+recursive fn BasicMenuInputProcessor__m_setCanvas_1__pO(this: i64, p_canvas: i64) -> i64 {
     var l_canvas: i64 = p_canvas;
         BasicMenuInputProcessor__uset_canvas(this, l_canvas);
     return 0;

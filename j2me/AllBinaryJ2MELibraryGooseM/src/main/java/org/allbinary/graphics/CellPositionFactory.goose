@@ -55,22 +55,22 @@ recursive fn CellPositionFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CellPositionFactory__m_init_2(this: i64, p_columns: i64, p_rows: i64) -> i64 {
+recursive fn CellPositionFactory__m_init_2__pII(this: i64, p_columns: i64, p_rows: i64) -> i64 {
     var l_columns: i64 = p_columns;
     var l_rows: i64 = p_rows;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("Init: columns: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("Init: columns: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, l_columns);
+        jm_appendint_1__hI(l_stringBuffer, l_columns);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" rows: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" rows: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, l_rows);
+        jm_appendint_1__hI(l_stringBuffer, l_rows);
         if jexc != 0 { return 0; }
-        jm_putF_3(CellPositionFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
+        jm_putF_3__hSOS(CellPositionFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
         if jexc != 0 { return 0; }
         CellPositionFactory__uset_cellPositionArray(this, jr_newArray2(l_columns, l_rows));
         if jexc != 0 { return 0; }
@@ -78,23 +78,23 @@ recursive fn CellPositionFactory__m_init_2(this: i64, p_columns: i64, p_rows: i6
         CellPositionFactory__uset_rows(this, l_rows);
         if true {
             var l_column: i64 = 0;
-            var jfirst_N67144 = true;
+            var jfirst_N67151 = true;
             loop {
-                if !jfirst_N67144 {
+                if !jfirst_N67151 {
                     l_column = ji(l_column + 1);
                 }
-                jfirst_N67144 = false;
+                jfirst_N67151 = false;
                 if !jt(jb(l_column < l_columns)) { break; }
             if true {
                 var l_row: i64 = 0;
-                var jfirst_N67152 = true;
+                var jfirst_N67159 = true;
                 loop {
-                    if !jfirst_N67152 {
+                    if !jfirst_N67159 {
                         l_row = ji(l_row + 1);
                     }
-                    jfirst_N67152 = false;
+                    jfirst_N67159 = false;
                     if !jt(jb(l_row < l_rows)) { break; }
-                jm_createInstance_2(this, l_column, l_row);
+                jm_createInstance_2__hII(this, l_column, l_row);
                 if jexc != 0 { break; }
                 }
             }
@@ -104,7 +104,7 @@ recursive fn CellPositionFactory__m_init_2(this: i64, p_columns: i64, p_rows: i6
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CellPositionFactory__m_getInstanceColRow_2(this: i64, p_i_column: i64, p_i_row: i64) -> i64 {
+recursive fn CellPositionFactory__m_getInstanceColRow_2__pII(this: i64, p_i_column: i64, p_i_row: i64) -> i64 {
     var l_i_column: i64 = p_i_column;
     var l_i_row: i64 = p_i_row;
         loop {
@@ -116,14 +116,14 @@ recursive fn CellPositionFactory__m_getInstanceColRow_2(this: i64, p_i_column: i
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(CellPositionFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1(jm_append_1(jm_appendint_1(jm_append_1(jm_appendint_1(jm_append_1(jm_appendint_1(jm_append_1(StringMaker__new_0(), jr_str("columns: ")), jm_getColumns_0(this)), jr_str(" rows: ")), jm_getRows_0(this)), jr_str(" col: ")), l_i_column), jr_str(" row: ")), l_i_row)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            jm_put_4__hSOSU(CellPositionFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("columns: ")), jm_getColumns_0(this)), jr_str(" rows: ")), jm_getRows_0(this)), jr_str(" col: ")), l_i_column), jr_str(" row: ")), l_i_row)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
             return CellPositionFactory__uget_NONE(this);
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CellPositionFactory__m_createInstance_2(this: i64, p_i_column: i64, p_i_row: i64) -> i64 {
+recursive fn CellPositionFactory__m_createInstance_2__pII(this: i64, p_i_column: i64, p_i_row: i64) -> i64 {
     var l_i_column: i64 = p_i_column;
     var l_i_row: i64 = p_i_row;
         var l_cellPositionCanBeNull: i64 = jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row);

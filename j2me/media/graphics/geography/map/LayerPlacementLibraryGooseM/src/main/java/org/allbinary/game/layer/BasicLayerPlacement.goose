@@ -58,7 +58,7 @@ recursive fn BasicLayerPlacement__m_getLayerType_0(this: i64) -> i64 {
         return BasicLayerPlacement__uget_layerType(this);
     return 0;
 }
-recursive fn BasicLayerPlacement__m_setLayerType_1(this: i64, p_layerType: i64) -> i64 {
+recursive fn BasicLayerPlacement__m_setLayerType_1__pO(this: i64, p_layerType: i64) -> i64 {
     var l_layerType: i64 = p_layerType;
         BasicLayerPlacement__uset_layerType(this, l_layerType);
     return 0;

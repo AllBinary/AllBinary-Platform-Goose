@@ -48,17 +48,17 @@ recursive fn LayerBounds__m_getRectangleP_0(this: i64) -> i64 {
         return LayerBounds__uget_rectangle(this);
     return 0;
 }
-recursive fn LayerBounds__m_visit_1(this: i64, p_boundsVisitorInterface: i64) -> i64 {
+recursive fn LayerBounds__m_visit_1__pO(this: i64, p_boundsVisitorInterface: i64) -> i64 {
     var l_boundsVisitorInterface: i64 = p_boundsVisitorInterface;
     return 0;
 }
-recursive fn LayerBounds__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn LayerBounds__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
-        ForcedLogUtil__s_log_2(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LayerBounds__m_onBoundsChangeEvent_1(this: i64, p_boundsChangeEvent: i64) -> i64 {
+recursive fn LayerBounds__m_onBoundsChangeEvent_1__pO(this: i64, p_boundsChangeEvent: i64) -> i64 {
     var l_boundsChangeEvent: i64 = p_boundsChangeEvent;
         LayerBounds__uset_rectangle(this, jm_getRectangle_0(l_boundsChangeEvent));
         if jexc != 0 { return 0; }

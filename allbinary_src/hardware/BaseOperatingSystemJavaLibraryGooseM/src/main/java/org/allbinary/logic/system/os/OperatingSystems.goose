@@ -72,7 +72,7 @@ recursive fn OperatingSystems__m_isUnknownSpecificOSAllowed_0(this: i64) -> i64 
         return OperatingSystems__uget_unknownSpecificOSAllowed(this);
     return 0;
 }
-recursive fn OperatingSystems__m_setUnknownSpecificOSAllowed_1(this: i64, p_aUnknownSpecificOSAllowed: i64) -> i64 {
+recursive fn OperatingSystems__m_setUnknownSpecificOSAllowed_1__pZ(this: i64, p_aUnknownSpecificOSAllowed: i64) -> i64 {
     var l_aUnknownSpecificOSAllowed: i64 = p_aUnknownSpecificOSAllowed;
         OperatingSystems__uset_unknownSpecificOSAllowed(this, l_aUnknownSpecificOSAllowed);
     return 0;

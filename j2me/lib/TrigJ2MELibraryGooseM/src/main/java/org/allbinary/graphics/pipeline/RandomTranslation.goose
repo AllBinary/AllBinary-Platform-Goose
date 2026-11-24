@@ -38,21 +38,21 @@ recursive fn RandomTranslation__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn RandomTranslation__s_getInstance_2(p_vector: i64, p_howMuch: i64) -> i64 {
+recursive fn RandomTranslation__s_getInstance_2__pOI(p_vector: i64, p_howMuch: i64) -> i64 {
     RandomTranslation__clinit();
     var l_vector: i64 = p_vector;
     var l_howMuch: i64 = p_howMuch;
         var l_myRandomFactory: i64 = MyRandomFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_x: i64 = ji(0 - jm_getNextInt_1(l_myRandomFactory, l_howMuch));
+        var l_x: i64 = ji(0 - jm_getNextInt_1__hI(l_myRandomFactory, l_howMuch));
         if jexc != 0 { return 0; }
-        var l_y: i64 = jm_getNextInt_1(l_myRandomFactory, l_howMuch);
+        var l_y: i64 = jm_getNextInt_1__hI(l_myRandomFactory, l_howMuch);
         if jexc != 0 { return 0; }
         var l_graphicsPipe: i64 = BasicGraphicsPipeline__new_1(l_vector);
         if jexc != 0 { return 0; }
         jm_createMatrix_0(l_graphicsPipe);
         if jexc != 0 { return 0; }
-        jm_translate_2(l_graphicsPipe, l_x, l_y);
+        jm_translate_2__hII(l_graphicsPipe, l_x, l_y);
         if jexc != 0 { return 0; }
         return jm_getMatrix_0(l_graphicsPipe);
     return 0;

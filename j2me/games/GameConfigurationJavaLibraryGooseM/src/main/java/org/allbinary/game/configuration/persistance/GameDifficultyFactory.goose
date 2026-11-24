@@ -50,7 +50,7 @@ recursive fn GameDifficultyFactory__s_getInstance_0() -> i64 {
         return GameDifficultyFactory__sget_instance();
     return 0;
 }
-recursive fn GameDifficultyFactory__m_setLevel_1(this: i64, p_level: i64) -> i64 {
+recursive fn GameDifficultyFactory__m_setLevel_1__pI(this: i64, p_level: i64) -> i64 {
     var l_level: i64 = p_level;
         GameDifficultyFactory__uset_level(this, l_level);
     return 0;

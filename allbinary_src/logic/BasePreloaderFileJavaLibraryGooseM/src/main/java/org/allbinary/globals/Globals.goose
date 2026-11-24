@@ -51,58 +51,58 @@ recursive fn Globals__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn Globals__m_init_2(this: i64, p_classLoader: i64, p_pathString: i64) -> i64 {
+recursive fn Globals__m_init_2__pOS(this: i64, p_classLoader: i64, p_pathString: i64) -> i64 {
     var l_classLoader: i64 = p_classLoader;
     var l_pathString: i64 = p_pathString;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_appUrlGlobals: i64 = AppUrlGlobals__new_0();
         if jexc != 0 { return 0; }
-        jm_setWebappPath_1(l_appUrlGlobals, l_pathString);
+        jm_setWebappPath_1__hS(l_appUrlGlobals, l_pathString);
         if jexc != 0 { return 0; }
-        jm_init_1(Globals__uget_URLGLOBALS(this), l_appUrlGlobals);
+        URLGLOBALS__s_init_1__hO(l_appUrlGlobals);
         if jexc != 0 { return 0; }
-        WebappClassLoaderInfo__s_setLoader_1(l_classLoader);
+        WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader);
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("Setting Up AllBinary System Configuration Args: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("Setting Up AllBinary System Configuration Args: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, l_pathString);
+        jm_append_1__hS(l_stringBuffer, l_pathString);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" ClassLoader: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" ClassLoader: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_classNameOf(l_classLoader));
+        jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader));
         if jexc != 0 { return 0; }
-        jm_putF_3(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
+        jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
         if jexc != 0 { return 0; }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jm_isEmpty_1(l_stringValidationUtil, l_pathString)) {
-            jm_delete_2(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+        if jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_pathString)) {
+            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jr_str("No Path Provided. Using Process Path: "));
+            jm_append_1__hS(l_stringBuffer, jr_str("No Path Provided. Using Process Path: "));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, l_pathString);
+            jm_append_1__hS(l_stringBuffer, l_pathString);
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+            jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jgetf_EQUALS(CommonSeps__s_getInstance_0()));
+            jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(CommonSeps__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+            jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jm_getWebappPath_0(Globals__uget_URLGLOBALS(this)));
+            jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
             if jexc != 0 { return 0; }
-            jm_putF_3(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
+            jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
             if jexc != 0 { return 0; }
         }
-        jm_delete_2(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("Webapp Path Set To: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("Webapp Path Set To: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_getWebappPath_0(Globals__uget_URLGLOBALS(this)));
+        jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
         if jexc != 0 { return 0; }
-        jm_putF_3(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
+        jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
         if jexc != 0 { return 0; }
     return 0;
 }

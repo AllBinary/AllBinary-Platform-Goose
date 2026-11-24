@@ -59,10 +59,10 @@ recursive fn AnalogControllerConfigurationFactory__m_isAvailable_0(this: i64) ->
         return AnalogControllerConfigurationFactory__uget_available(this);
     return 0;
 }
-recursive fn AnalogControllerConfigurationFactory__m_setAvailable_1(this: i64, p_available: i64) -> i64 {
+recursive fn AnalogControllerConfigurationFactory__m_setAvailable_1__pZ(this: i64, p_available: i64) -> i64 {
     var l_available: i64 = p_available;
         AnalogControllerConfigurationFactory__uset_available(this, l_available);
-        jm_fireEvent_1(AnalogControllerConfigurationEventHandler__s_getInstance_0(), AnalogControllerConfigurationFactory__uget_analogControllerConfigurationEvent(this));
+        jm_fireEvent_1__hO(AnalogControllerConfigurationEventHandler__s_getInstance_0(), AnalogControllerConfigurationFactory__uget_analogControllerConfigurationEvent(this));
         if jexc != 0 { return 0; }
     return 0;
 }

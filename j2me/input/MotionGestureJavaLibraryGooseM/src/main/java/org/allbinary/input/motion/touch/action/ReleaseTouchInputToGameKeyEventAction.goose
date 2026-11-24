@@ -47,9 +47,9 @@ recursive fn ReleaseTouchInputToGameKeyEventAction__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         ReleaseTouchInputToGameKeyEventAction__initFields(this);
         loop {
-            jm_setGameKey_1(this, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this));
+            jm_setGameKey_1__hO(this, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this));
             if jexc != 0 { break; }
-            jm_setGameKeyEvent_1(this, jm_getInstanceForInput_2(GameKeyEventFactory__s_getInstance_0(), this, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this)));
+            jm_setGameKeyEvent_1__hU(this, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), this, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this)));
             if jexc != 0 { break; }
             break;
         }
@@ -58,7 +58,7 @@ recursive fn ReleaseTouchInputToGameKeyEventAction__init_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(ReleaseTouchInputToGameKeyEventAction__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+            jm_put_4__hSOSU(ReleaseTouchInputToGameKeyEventAction__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

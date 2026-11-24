@@ -25,7 +25,7 @@ recursive fn HorizontalScreenPatrolAI__clinit() -> i64 {
     if HorizontalScreenPatrolAI__sinit != 0 { return 0; }
     HorizontalScreenPatrolAI__sinit = 1;
     BasicAI__clinit();
-    HorizontalScreenPatrolAI__sv_SOUND = jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 433);
+    HorizontalScreenPatrolAI__sv_SOUND = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 433);
     return 0;
 }
 recursive fn HorizontalScreenPatrolAI__initFields(this: i64) -> i64 {
@@ -52,7 +52,7 @@ recursive fn HorizontalScreenPatrolAI__init_3(this: i64, p_hashtable: i64, p_own
         BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
         if jexc != 0 { return 0; }
         HorizontalScreenPatrolAI__initFields(this);
-        HorizontalScreenPatrolAI__uset_sound(this, jm_get_1(l_hashtable, HorizontalScreenPatrolAI__sget_SOUND()));
+        HorizontalScreenPatrolAI__uset_sound(this, jm_get_1__hO(l_hashtable, HorizontalScreenPatrolAI__sget_SOUND()));
         if jexc != 0 { return 0; }
         if jt(jb(HorizontalScreenPatrolAI__uget_sound(this) == 0)) {
             jthrow(Exception__new_1(jr_str("No Sound Provided!!")));
@@ -67,9 +67,9 @@ recursive fn HorizontalScreenPatrolAI__new_3(p_hashtable: i64, p_ownerLayerInter
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HorizontalScreenPatrolAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn HorizontalScreenPatrolAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
-        BasicAI__m_processKeyAI_1(this, HorizontalScreenPatrolAI__uget_keyDirection(this));
+        BasicAI__m_processKeyAI_1__hI(this, HorizontalScreenPatrolAI__uget_keyDirection(this));
         if jexc != 0 { return 0; }
         if jt(jm_isTimeTNT_0(HorizontalScreenPatrolAI__uget_timeDelayHelper(this))) {
             var l_layerInterface: i64 = jm_getOwnerLayerInterface_0(this);
@@ -77,18 +77,18 @@ recursive fn HorizontalScreenPatrolAI__m_processAI_1(this: i64, p_allBinaryLayer
             var l_currentOwnerLayerX: i64 = jm_getXP_0(l_layerInterface);
             if jexc != 0 { return 0; }
             if jt(jb(l_currentOwnerLayerX < ji(0 - jm_getWidth_0(l_layerInterface)))) {
-                var l_y: i64 = jm_getAbsoluteNextIntAllowZero_1(MyRandomFactory__s_getInstance_0(), 50);
+                var l_y: i64 = jm_getAbsoluteNextIntAllowZero_1__hI(MyRandomFactory__s_getInstance_0(), 50);
                 if jexc != 0 { return 0; }
-                jm_setPosition_3(l_layerInterface, ji(ji(jm_getLastWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this)) + jm_getWidth_0(l_layerInterface)) + 50), l_y, jm_getZP_0(l_layerInterface));
+                jm_setPosition_3__hIII(l_layerInterface, ji(ji(jm_getLastWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this)) + jm_getWidth_0(l_layerInterface)) + 50), l_y, jm_getZP_0(l_layerInterface));
                 if jexc != 0 { return 0; }
                 HorizontalScreenPatrolAI__uset_firedIndex(this, 0);
-                HorizontalScreenPatrolAI__uset_firingX(this, ji(jm_getLastHalfWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this)) + jm_getNextInt_1(MyRandomFactory__s_getInstance_0(), jm_getLastHalfWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this)))));
+                HorizontalScreenPatrolAI__uset_firingX(this, ji(jm_getLastHalfWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this)) + jm_getNextInt_1__hI(MyRandomFactory__s_getInstance_0(), jm_getLastHalfWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this)))));
                 if jexc != 0 { return 0; }
-                jm_add_1(HorizontalScreenPatrolAI__uget_secondaryPlayerQueue(this), HorizontalScreenPatrolAI__uget_sound(this));
+                jm_add_1__hO(HorizontalScreenPatrolAI__uget_secondaryPlayerQueue(this), HorizontalScreenPatrolAI__uget_sound(this));
                 if jexc != 0 { return 0; }
             }
             if jt(jb(jt(jb(l_currentOwnerLayerX < HorizontalScreenPatrolAI__uget_firingX(this))) && jt(jb(l_currentOwnerLayerX > ji(0 - jm_getWidth_0(l_layerInterface)))))) {
-                BasicAI__m_processKeyAI_1(this, Canvas__sget_KEY_NUM1());
+                BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1());
                 if jexc != 0 { return 0; }
                 var l_gameLayerManager: i64 = l_allBinaryLayerManager;
                 var l_FIRE: i64 = jishr((ji(jm_getCurrentLevel_0(jm_getGameInfo_0(l_gameLayerManager)) + 12)), 2);

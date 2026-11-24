@@ -75,77 +75,77 @@ recursive fn LogFormatUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LogFormatUtil__m_get_4(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64, p_exception: i64) -> i64 {
+recursive fn LogFormatUtil__m_get_4__pSSSO(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64, p_exception: i64) -> i64 {
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
     var l_specialMessage: i64 = p_specialMessage;
     var l_exception: i64 = p_exception;
-        var l_stringBuffer: i64 = jm_getF_2(this, l_className, l_functionName);
+        var l_stringBuffer: i64 = jm_getF_2__hSS(this, l_className, l_functionName);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1(this, l_exception)));
+        jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO(this, l_exception)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this));
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, l_specialMessage);
+        jm_append_1__hS(l_stringBuffer, l_specialMessage);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this)));
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this)));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;
 }
-recursive fn LogFormatUtil__m_getS_3(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64) -> i64 {
+recursive fn LogFormatUtil__m_getS_3__pSSS(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64) -> i64 {
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
     var l_specialMessage: i64 = p_specialMessage;
-        var l_stringBuffer: i64 = jm_getF_2(this, l_className, l_functionName);
+        var l_stringBuffer: i64 = jm_getF_2__hSS(this, l_className, l_functionName);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this));
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, l_specialMessage);
+        jm_append_1__hS(l_stringBuffer, l_specialMessage);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this)));
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this)));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;
 }
-recursive fn LogFormatUtil__m_getF_2(this: i64, p_className: i64, p_functionName: i64) -> i64 {
+recursive fn LogFormatUtil__m_getF_2__pSS(this: i64, p_className: i64, p_functionName: i64) -> i64 {
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, LogFormatUtil__uget_TIME(this));
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_TIME(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_getAsString_0(LogFormatUtil__uget_timeStampUtil(this)));
+        jm_append_1__hS(l_stringBuffer, jm_getAsString_0(LogFormatUtil__uget_timeStampUtil(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, LogFormatUtil__uget_CLASS_NAME(this));
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_CLASS_NAME(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, l_className);
+        jm_append_1__hS(l_stringBuffer, l_className);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, LogFormatUtil__uget_FUNCTION_CALL(this));
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_FUNCTION_CALL(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, l_functionName);
+        jm_append_1__hS(l_stringBuffer, l_functionName);
         if jexc != 0 { return 0; }
         return l_stringBuffer;
     return 0;
 }
-recursive fn LogFormatUtil__m_getO_1(this: i64, p_exception: i64) -> i64 {
+recursive fn LogFormatUtil__m_getO_1__pO(this: i64, p_exception: i64) -> i64 {
     var l_exception: i64 = p_exception;
         if jt(jb(l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))) {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, LogFormatUtil__uget_LOG_ERROR(this));
+            jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_LOG_ERROR(this));
             if jexc != 0 { return 0; }
             var l_exceptionAsString: i64 = jm_toString_0(l_exception);
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, l_exceptionAsString);
+            jm_append_1__hS(l_stringBuffer, l_exceptionAsString);
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, LogFormatUtil__uget_STACK_TRACE(this));
+            jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_STACK_TRACE(this));
             if jexc != 0 { return 0; }
             if jt(jb(l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))) {
-                jm_append_1(l_stringBuffer, jm_getStackTrace_1(LogFormatUtil__uget_exceptionUtil(this), l_exception));
+                jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO(LogFormatUtil__uget_exceptionUtil(this), l_exception));
                 if jexc != 0 { return 0; }
             } else {
-                jm_append_1(l_stringBuffer, jgetf_NULL_STRING(LogFormatUtil__uget_stringUtil(this)));
+                jm_append_1__hS(l_stringBuffer, jgetf_NULL_STRING(LogFormatUtil__uget_stringUtil(this)));
                 if jexc != 0 { return 0; }
             }
             return jm_toString_0(l_stringBuffer);

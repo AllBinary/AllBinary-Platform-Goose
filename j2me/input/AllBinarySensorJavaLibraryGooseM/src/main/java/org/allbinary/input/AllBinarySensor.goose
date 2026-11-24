@@ -58,7 +58,7 @@ recursive fn AllBinarySensor__m_init_0(this: i64) -> i64 {
 recursive fn AllBinarySensor__m_update_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn AllBinarySensor__s_setMax_1(p_max: i64) -> i64 {
+recursive fn AllBinarySensor__s_setMax_1__pI(p_max: i64) -> i64 {
     AllBinarySensor__clinit();
     var l_max: i64 = p_max;
         AllBinarySensor__sset_max(l_max);
@@ -74,12 +74,12 @@ recursive fn AllBinarySensor__m_getId_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn AllBinarySensor__m_shutdown_0(this: i64) -> i64 {
-        jm_putF_3(AllBinarySensor__uget_logUtil(this), jgetf_START(AllBinarySensor__uget_commonStrings(this)), this, jr_str("shutdown"));
+        jm_putF_3__hSOS(AllBinarySensor__uget_logUtil(this), jgetf_START(AllBinarySensor__uget_commonStrings(this)), this, jr_str("shutdown"));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinarySensor__m_onSensorChange_0(this: i64) -> i64 {
-        ForcedLogUtil__s_log_2(jgetf_NOT_IMPLEMENTED(AllBinarySensor__uget_commonStrings(this)), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinarySensor__uget_commonStrings(this)), this);
         if jexc != 0 { return 0; }
     return 0;
 }

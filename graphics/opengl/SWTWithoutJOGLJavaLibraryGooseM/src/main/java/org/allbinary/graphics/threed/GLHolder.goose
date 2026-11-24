@@ -42,17 +42,17 @@ recursive fn GLHolder__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GLHolder__m_runOnSurfaceCreated_1(this: i64, p_renderer: i64) -> i64 {
+recursive fn GLHolder__m_runOnSurfaceCreated_1__pO(this: i64, p_renderer: i64) -> i64 {
     var l_renderer: i64 = p_renderer;
     return 0;
 }
-recursive fn GLHolder__m_runOnSurfaceChanged_3(this: i64, p_renderer: i64, p_width: i64, p_height: i64) -> i64 {
+recursive fn GLHolder__m_runOnSurfaceChanged_3__pOII(this: i64, p_renderer: i64, p_width: i64, p_height: i64) -> i64 {
     var l_renderer: i64 = p_renderer;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     return 0;
 }
-recursive fn GLHolder__m_run_1(this: i64, p_renderer: i64) -> i64 {
+recursive fn GLHolder__m_run_1__pO(this: i64, p_renderer: i64) -> i64 {
     var l_renderer: i64 = p_renderer;
     return 0;
 }

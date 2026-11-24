@@ -39,11 +39,11 @@ recursive fn SingleLayerLayerProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SingleLayerLayerProcessor__m_process_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn SingleLayerLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         var l_layerManager: i64 = jm_getLayerManager_0(this);
         if jexc != 0 { return 0; }
-        jm_processAt_3(this, l_allBinaryLayerManager, jm_getLayerAt_1(l_layerManager, 0), 0);
+        jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0);
         if jexc != 0 { return 0; }
     return 0;
 }

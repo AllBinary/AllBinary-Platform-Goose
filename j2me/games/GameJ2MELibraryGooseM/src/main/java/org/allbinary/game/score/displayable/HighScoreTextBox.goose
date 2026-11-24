@@ -55,7 +55,7 @@ recursive fn HighScoreTextBox__init_9(this: i64, p_highScoresFactoryInterface: i
         if jt(jm_isOverScan_0(l_operatingSystemInterface)) {
             var l_username: i64 = jm_getUserName_0(InApplicationPurchaseFactory__s_getInstance_0());
             if jexc != 0 { return 0; }
-            jm_setString_1(jm_getTextFieldItem_0(this), l_username);
+            jm_setString_1__hS(jm_getTextFieldItem_0(this), l_username);
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -67,15 +67,15 @@ recursive fn HighScoreTextBox__new_9(p_highScoresFactoryInterface: i64, p_highSc
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HighScoreTextBox__m_initCommands_1(this: i64, p_cmdListener: i64) -> i64 {
+recursive fn HighScoreTextBox__m_initCommands_1__pO(this: i64, p_cmdListener: i64) -> i64 {
     var l_cmdListener: i64 = p_cmdListener;
         jm_removeAllCommands_0(this);
         if jexc != 0 { return 0; }
-        jm_addCommands_1(PostGameCommandFactory__s_getInstance_0(), this);
+        jm_addCommands_1__hO(PostGameCommandFactory__s_getInstance_0(), this);
         if jexc != 0 { return 0; }
-        jm_addCommand_1(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND());
+        jm_addCommand_1__hU(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND());
         if jexc != 0 { return 0; }
-        jm_setCommandListener_1(this, l_cmdListener);
+        jm_setCommandListener_1__hO(this, l_cmdListener);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -92,11 +92,11 @@ recursive fn HighScoreTextBox__m_close_0(this: i64) -> i64 {
         jm_close_0(HighScoreTextBox__uget_virtualKeyboardEventHandler(this));
         if jexc != 0 { return 0; }
         HighScoreTextBox__uset_paintable(this, HighScoreTextBox__uget_pleaseWait(this));
-        jm_onChangeRepaint_1(HighScoreTextBox__uget_repaintBehavior(this), this);
+        jm_onChangeRepaint_1__hO(HighScoreTextBox__uget_repaintBehavior(this), this);
         if jexc != 0 { return 0; }
         CustomTextBox__m_close_0(this);
         if jexc != 0 { return 0; }
-        jm_removeCommand_1(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND());
+        jm_removeCommand_1__hU(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND());
         if jexc != 0 { return 0; }
         jm_update_0(this);
         if jexc != 0 { return 0; }
@@ -107,24 +107,24 @@ recursive fn HighScoreTextBox__m_close_0(this: i64) -> i64 {
         }
         HighScoreTextBox__uset_paintable(this, NullPaintable__s_getInstance_0());
         if jexc != 0 { return 0; }
-        jm_onChangeRepaint_1(HighScoreTextBox__uget_repaintBehavior(this), this);
+        jm_onChangeRepaint_1__hO(HighScoreTextBox__uget_repaintBehavior(this), this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoreTextBox__m_update_0(this: i64) -> i64 {
         var l_name: i64 = jm_getString_0(jm_getTextFieldItem_0(this));
         if jexc != 0 { return 0; }
-        jm_update_1(HighScoreTextBox__uget_highScoreUtil(this), l_name);
+        jm_update_1__hS(HighScoreTextBox__uget_highScoreUtil(this), l_name);
         if jexc != 0 { return 0; }
         CustomTextBox__m_update_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HighScoreTextBox__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn HighScoreTextBox__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        CustomTextBox__m_paint_1(this, l_graphics);
+        CustomTextBox__m_paint_1__hO(this, l_graphics);
         if jexc != 0 { return 0; }
-        jm_paint_1(HighScoreTextBox__uget_paintable(this), l_graphics);
+        jm_paint_1__hO(HighScoreTextBox__uget_paintable(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -134,7 +134,7 @@ recursive fn HighScoreTextBox__m_saveHighScore_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn HighScoreTextBox__m_submit_0(this: i64) -> i64 {
-        jm_submit_1(HighScoreTextBox__uget_highScoreUtil(this), this);
+        jm_submit_1__hO(HighScoreTextBox__uget_highScoreUtil(this), this);
         if jexc != 0 { return 0; }
     return 0;
 }

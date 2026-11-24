@@ -39,14 +39,14 @@ recursive fn TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactor
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_init_1(this: i64, p_level: i64) -> i64 {
+recursive fn TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this: i64, p_level: i64) -> i64 {
     var l_level: i64 = p_level;
-        TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2(this, OpenGLImageCacheFactory__s_getInstance_0(), l_level);
+        TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI(this, OpenGLImageCacheFactory__s_getInstance_0(), l_level);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0(this: i64) -> i64 {
-        if jt(jm_isDefault_1(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) {
+        if jt(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) {
             return 1;
         } else {
             return 0;

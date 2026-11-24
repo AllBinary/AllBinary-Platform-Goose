@@ -51,10 +51,10 @@ recursive fn PressGameKeyEventHandler__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PressGameKeyEventHandler__m_addListener_1(this: i64, p_playerGameInput: i64) -> i64 {
+recursive fn PressGameKeyEventHandler__m_addListener_1__pO(this: i64, p_playerGameInput: i64) -> i64 {
     var l_playerGameInput: i64 = p_playerGameInput;
-        if jt(jnot(jm_contains_1(PressGameKeyEventHandler__uget_list(this), l_playerGameInput))) {
-            jm_add_1(PressGameKeyEventHandler__uget_list(this), l_playerGameInput);
+        if jt(jnot(jm_contains_1__hO(PressGameKeyEventHandler__uget_list(this), l_playerGameInput))) {
+            jm_add_1__hO(PressGameKeyEventHandler__uget_list(this), l_playerGameInput);
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -66,48 +66,48 @@ recursive fn PressGameKeyEventHandler__m_removeAllListeners_0(this: i64) -> i64 
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PressGameKeyEventHandler__m_removeListener_1(this: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn PressGameKeyEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-        jm_remove_1(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface);
+        jm_remove_1__hO(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface);
         if jexc != 0 { return 0; }
-        BasicEventHandler__m_removeListener_1(this, l_eventListenerInterface);
+        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PressGameKeyEventHandler__m_fireEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn PressGameKeyEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
         if true {
             var l_index: i64 = jm_size_0(PressGameKeyEventHandler__uget_list(this));
-            var jfirst_N67773 = true;
+            var jfirst_N67794 = true;
             loop {
-                jfirst_N67773 = false;
+                jfirst_N67794 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_playerGameInput: i64 = jr_aget(jgetf_objectArray(PressGameKeyEventHandler__uget_list(this)), l_index);
                 if jexc != 0 { break; }
-                jm_onPressGameKeyEvent_1(l_playerGameInput, l_eventObject);
+                jm_onPressGameKeyEvent_1__hO(l_playerGameInput, l_eventObject);
                 if jexc != 0 { break; }
                 break;
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e: i64 = jexc;
                 jexc = 0;
-                jm_put_4(PressGameKeyEventHandler__uget_logUtil(this), jgetf_EXCEPTION(PressGameKeyEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+                jm_put_4__hSOSU(PressGameKeyEventHandler__uget_logUtil(this), jgetf_EXCEPTION(PressGameKeyEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        BasicEventHandler__m_fireEvent_1(this, l_eventObject);
+        BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PressGameKeyEventHandler__m_process_2(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn PressGameKeyEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         var l_pressGameKeyEventListenerInterface: i64 = (l_eventListenerInterface);
-        jm_onPressGameKeyEvent_1(l_pressGameKeyEventListenerInterface, l_eventObject);
+        jm_onPressGameKeyEvent_1__hO(l_pressGameKeyEventListenerInterface, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }

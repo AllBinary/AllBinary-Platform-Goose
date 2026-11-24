@@ -50,7 +50,7 @@ recursive fn OpenGLESGraphicsCompositeFactory__s_getInstance_0() -> i64 {
         return OpenGLESGraphicsCompositeFactory__sget_instance();
     return 0;
 }
-recursive fn OpenGLESGraphicsCompositeFactory__m_set_1(this: i64, p_openGLESGraphicsFactory: i64) -> i64 {
+recursive fn OpenGLESGraphicsCompositeFactory__m_set_1__pO(this: i64, p_openGLESGraphicsFactory: i64) -> i64 {
     var l_openGLESGraphicsFactory: i64 = p_openGLESGraphicsFactory;
         OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this, l_openGLESGraphicsFactory);
     return 0;

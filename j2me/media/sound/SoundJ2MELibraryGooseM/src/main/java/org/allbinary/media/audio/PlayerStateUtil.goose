@@ -60,7 +60,7 @@ recursive fn PlayerStateUtil__s_getInstance_0() -> i64 {
         return PlayerStateUtil__sget_instance();
     return 0;
 }
-recursive fn PlayerStateUtil__m_convert_1(this: i64, p_state: i64) -> i64 {
+recursive fn PlayerStateUtil__m_convert_1__pI(this: i64, p_state: i64) -> i64 {
     var l_state: i64 = p_state;
         if jt(jb(l_state == Player__sget_UNREALIZED())) {
             return PlayerStateUtil__uget_UNREALIZED(this);

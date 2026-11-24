@@ -43,17 +43,17 @@ recursive fn ImmutableBasicArrayList__new_2(p_name: i64, p_size: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ImmutableBasicArrayList__m_add_1(this: i64, p_e: i64) -> i64 {
+recursive fn ImmutableBasicArrayList__m_add_1__pO(this: i64, p_e: i64) -> i64 {
     var l_e: i64 = p_e;
-        ForcedLogUtil__s_log_2(ImmutableBasicArrayList__uget_name(this), this);
+        ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this);
         if jexc != 0 { return 0; }
         return 1;
     return 0;
 }
-recursive fn ImmutableBasicArrayList__m_addAt_2(this: i64, p_index: i64, p_element: i64) -> i64 {
+recursive fn ImmutableBasicArrayList__m_addAt_2__pIO(this: i64, p_index: i64, p_element: i64) -> i64 {
     var l_index: i64 = p_index;
     var l_element: i64 = p_element;
-        ForcedLogUtil__s_log_2(ImmutableBasicArrayList__uget_name(this), this);
+        ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this);
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -43,13 +43,13 @@ recursive fn AngleIncrementInfo__init_1(this: i64, p_angleIncrement: i64) -> i64
         if jexc != 0 { return 0; }
         var l_smallIntegerSingletonFactory: i64 = SmallIntegerSingletonFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        AngleIncrementInfo__uset_DOWN_FRAME(this, jm_getAt_1(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_DOWN(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this))));
+        AngleIncrementInfo__uset_DOWN_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_DOWN(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this))));
         if jexc != 0 { return 0; }
-        AngleIncrementInfo__uset_UP_FRAME(this, jm_getAt_1(l_smallIntegerSingletonFactory, jm_getValue_0(jgetf_UP(l_angleFactory))));
+        AngleIncrementInfo__uset_UP_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_getValue_0(jgetf_UP(l_angleFactory))));
         if jexc != 0 { return 0; }
-        AngleIncrementInfo__uset_LEFT_FRAME(this, jm_getAt_1(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_LEFT(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this))));
+        AngleIncrementInfo__uset_LEFT_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_LEFT(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this))));
         if jexc != 0 { return 0; }
-        AngleIncrementInfo__uset_RIGHT_FRAME(this, jm_getAt_1(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_RIGHT(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this))));
+        AngleIncrementInfo__uset_RIGHT_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_RIGHT(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -60,9 +60,9 @@ recursive fn AngleIncrementInfo__new_1(p_angleIncrement: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AngleIncrementInfo__m_getFrameAngle_1(this: i64, p_frame: i64) -> i64 {
+recursive fn AngleIncrementInfo__m_getFrameAngle_1__pI(this: i64, p_frame: i64) -> i64 {
     var l_frame: i64 = p_frame;
-        return jm_getFrameAngle_2(AngleIncrementInfo__uget_frameUtil(this), l_frame, AngleIncrementInfo__uget_angleIncrement(this));
+        return jm_getFrameAngle_2__hII(AngleIncrementInfo__uget_frameUtil(this), l_frame, AngleIncrementInfo__uget_angleIncrement(this));
     return 0;
 }
 recursive fn AngleIncrementInfo__m_getAngleIncrement_0(this: i64) -> i64 {
@@ -70,12 +70,12 @@ recursive fn AngleIncrementInfo__m_getAngleIncrement_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn AngleIncrementInfo__m_toString_0(this: i64) -> i64 {
-        return jm_toString_0(jm_appendshort_1(jm_append_1(StringMaker__new_0(), AngleIncrementInfo__sget_INCREMENT()), AngleIncrementInfo__uget_angleIncrement(this)));
+        return jm_toString_0(jm_appendshort_1__hI(jm_append_1__hS(StringMaker__new_0(), AngleIncrementInfo__sget_INCREMENT()), AngleIncrementInfo__uget_angleIncrement(this)));
     return 0;
 }
-recursive fn AngleIncrementInfo__m_getClosestGeneralDirection_1(this: i64, p_angle: i64) -> i64 {
+recursive fn AngleIncrementInfo__m_getClosestGeneralDirection_1__pI(this: i64, p_angle: i64) -> i64 {
     var l_angle: i64 = p_angle;
-        var l_closestDirection: i64 = jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 360);
+        var l_closestDirection: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 360);
         if jexc != 0 { return 0; }
         if jt(jb(ji(jm_intValue_0(AngleIncrementInfo__uget_UP_FRAME(this)) - l_angle) < ji(jm_intValue_0(l_closestDirection) - l_angle))) {
             l_closestDirection = AngleIncrementInfo__uget_UP_FRAME(this);

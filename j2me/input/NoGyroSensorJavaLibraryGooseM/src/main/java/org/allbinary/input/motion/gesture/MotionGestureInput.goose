@@ -34,7 +34,7 @@ recursive fn MotionGestureInput__init_2(this: i64, p_id: i64, p_name: i64) -> i6
         MotionGestureInput__initFields(this);
         var l_inputFactory: i64 = InputFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_add_2(l_inputFactory, jm_getId_0(this), this);
+        jm_add_2__hIO(l_inputFactory, jm_getId_0(this), this);
         if jexc != 0 { return 0; }
     return 0;
 }

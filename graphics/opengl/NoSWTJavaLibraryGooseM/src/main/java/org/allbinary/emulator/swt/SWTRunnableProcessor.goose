@@ -47,7 +47,7 @@ recursive fn SWTRunnableProcessor__s_getInstance_0() -> i64 {
         return SWTRunnableProcessor__sget_instanceR();
     return 0;
 }
-recursive fn SWTRunnableProcessor__m_process_1(this: i64, p_display: i64) -> i64 {
+recursive fn SWTRunnableProcessor__m_process_1__pO(this: i64, p_display: i64) -> i64 {
     var l_display: i64 = p_display;
     return 0;
 }

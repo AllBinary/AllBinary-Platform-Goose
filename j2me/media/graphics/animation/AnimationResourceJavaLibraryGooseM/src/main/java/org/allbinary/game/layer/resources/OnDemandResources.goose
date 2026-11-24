@@ -52,7 +52,7 @@ recursive fn OnDemandResources__m_waitFor_0(this: i64) -> i64 {
 recursive fn OnDemandResources__m_init_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn OnDemandResources__m_initAt_5(this: i64, p_imageCache: i64, p_resourceAnimationInterfaceFactoryInterfaceFactory: i64, p_portion: i64, p_loadingString: i64, p_index: i64) -> i64 {
+recursive fn OnDemandResources__m_initAt_5__pOOISI(this: i64, p_imageCache: i64, p_resourceAnimationInterfaceFactoryInterfaceFactory: i64, p_portion: i64, p_loadingString: i64, p_index: i64) -> i64 {
     var l_imageCache: i64 = p_imageCache;
     var l_resourceAnimationInterfaceFactoryInterfaceFactory: i64 = p_resourceAnimationInterfaceFactoryInterfaceFactory;
     var l_portion: i64 = p_portion;

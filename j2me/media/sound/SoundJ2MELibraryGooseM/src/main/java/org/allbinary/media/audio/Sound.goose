@@ -52,7 +52,7 @@ recursive fn Sound__m_getPlayerP_0(this: i64) -> i64 {
         return Sound__uget_player(this);
     return 0;
 }
-recursive fn Sound__m_setPlayerP_1(this: i64, p_player: i64) -> i64 {
+recursive fn Sound__m_setPlayerP_1__pO(this: i64, p_player: i64) -> i64 {
     var l_player: i64 = p_player;
         Sound__uset_player(this, l_player);
     return 0;
@@ -75,7 +75,7 @@ recursive fn Sound__m_run_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            PreLogUtil__s_put_3(jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings));
+            PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings));
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

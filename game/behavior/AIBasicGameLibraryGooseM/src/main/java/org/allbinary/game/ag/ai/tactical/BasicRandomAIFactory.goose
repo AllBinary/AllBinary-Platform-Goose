@@ -38,17 +38,17 @@ recursive fn BasicRandomAIFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicRandomAIFactory__m_getInstance_3(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
+recursive fn BasicRandomAIFactory__m_getInstance_3__pOOO(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
     var l_hashtable: i64 = p_hashtable;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;
-        var l_visitor: i64 = jm_get_1(l_hashtable, BasicAI__sget_AI_VISITOR());
+        var l_visitor: i64 = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR());
         if jexc != 0 { return 0; }
         if jt(jb(l_visitor == 0)) {
             jthrow(Exception__new_1(jr_str("No Visitor Provided")));
             if jexc != 0 { return 0; }
         }
-        var l_inputProbability: i64 = jm_get_1(l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
+        var l_inputProbability: i64 = jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
         if jexc != 0 { return 0; }
         return BasicRandomAI__new_4(l_ownerLayerInterface, l_gameInput, l_inputProbability, l_visitor);
     return 0;

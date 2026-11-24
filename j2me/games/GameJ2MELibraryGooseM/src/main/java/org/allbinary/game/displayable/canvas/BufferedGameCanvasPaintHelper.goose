@@ -35,9 +35,9 @@ recursive fn BufferedGameCanvasPaintHelper__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     BufferedGameCanvasPaintHelper__uset_previousImage(this, NullImage__sget_NULL_IMAGE());
     if jexc != 0 { return 0; }
-    BufferedGameCanvasPaintHelper__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1(BufferedGameCanvasPaintHelper__sget_MAX_IMAGES()));
+    BufferedGameCanvasPaintHelper__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(BufferedGameCanvasPaintHelper__sget_MAX_IMAGES()));
     if jexc != 0 { return 0; }
-    BufferedGameCanvasPaintHelper__uset_drawCircularIndexUtil(this, CircularIndexUtil__s_createInstanceAt_2(ji(BufferedGameCanvasPaintHelper__sget_MAX_IMAGES() - 1), BufferedGameCanvasPaintHelper__sget_MAX_IMAGES()));
+    BufferedGameCanvasPaintHelper__uset_drawCircularIndexUtil(this, CircularIndexUtil__s_createInstanceAt_2__hII(ji(BufferedGameCanvasPaintHelper__sget_MAX_IMAGES() - 1), BufferedGameCanvasPaintHelper__sget_MAX_IMAGES()));
     if jexc != 0 { return 0; }
     BufferedGameCanvasPaintHelper__uset_anchor(this, Anchor__sget_TOP_LEFT());
     if jexc != 0 { return 0; }
@@ -61,7 +61,7 @@ recursive fn BufferedGameCanvasPaintHelper__new_1(p_gameCanvas: i64) -> i64 {
 }
 recursive fn BufferedGameCanvasPaintHelper__m_process_0(this: i64) -> i64 {
         var l_myCanvas: i64 = (BufferedGameCanvasPaintHelper__uget_gameCanvas(this));
-        jm_draw_1(l_myCanvas, jm_getGraphics_0(jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_circularIndexUtil(this)))));
+        jm_draw_1__hU(l_myCanvas, jm_getGraphics_0(jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_circularIndexUtil(this)))));
         if jexc != 0 { return 0; }
         jm_next_0(BufferedGameCanvasPaintHelper__uget_circularIndexUtil(this));
         if jexc != 0 { return 0; }
@@ -69,11 +69,11 @@ recursive fn BufferedGameCanvasPaintHelper__m_process_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BufferedGameCanvasPaintHelper__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn BufferedGameCanvasPaintHelper__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         BufferedGameCanvasPaintHelper__uset_previousImage(this, jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this))));
         if jexc != 0 { return 0; }
-        jm_drawImage_4(l_graphics, BufferedGameCanvasPaintHelper__uget_previousImage(this), 0, 0, BufferedGameCanvasPaintHelper__uget_anchor(this));
+        jm_drawImage_4__hOIII(l_graphics, BufferedGameCanvasPaintHelper__uget_previousImage(this), 0, 0, BufferedGameCanvasPaintHelper__uget_anchor(this));
         if jexc != 0 { return 0; }
     return 0;
 }

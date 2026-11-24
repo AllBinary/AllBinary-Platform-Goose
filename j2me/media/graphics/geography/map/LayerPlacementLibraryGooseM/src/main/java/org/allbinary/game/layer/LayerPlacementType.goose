@@ -46,7 +46,7 @@ recursive fn LayerPlacementType__m_getType_0(this: i64) -> i64 {
         return LayerPlacementType__uget_type(this);
     return 0;
 }
-recursive fn LayerPlacementType__m_setType_1(this: i64, p_type: i64) -> i64 {
+recursive fn LayerPlacementType__m_setType_1__pI(this: i64, p_type: i64) -> i64 {
     var l_type: i64 = p_type;
         LayerPlacementType__uset_type(this, l_type);
     return 0;

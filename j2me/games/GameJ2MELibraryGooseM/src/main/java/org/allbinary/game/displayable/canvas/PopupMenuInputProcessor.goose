@@ -51,12 +51,12 @@ recursive fn PopupMenuInputProcessor__new_4(p_gameKeyEventList: i64, p_playerInp
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PopupMenuInputProcessor__m_init_1(this: i64, p_rectangle: i64) -> i64 {
+recursive fn PopupMenuInputProcessor__m_init_1__pO(this: i64, p_rectangle: i64) -> i64 {
     var l_rectangle: i64 = p_rectangle;
         PopupMenuInputProcessor__uset_rectangle(this, l_rectangle);
     return 0;
 }
-recursive fn PopupMenuInputProcessor__m_processInput_1(this: i64, p_key: i64) -> i64 {
+recursive fn PopupMenuInputProcessor__m_processInput_1__pI(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
         if jt(jb(l_key == Canvas__sget_KEY_STAR())) {
             var l_gameCanvas: i64 = jm_getCanvas_0(this);
@@ -69,8 +69,6 @@ recursive fn PopupMenuInputProcessor__m_processInput_1(this: i64, p_key: i64) ->
     return 0;
 }
 recursive fn PopupMenuInputProcessor__m_processInputList_0(this: i64) -> i64 {
-        var jbrk_N74973 = false;
-        var jcont_N74973 = false;
         loop {
             var l_motionInputsIndex: i64 = jm_processMotionInputs_0(this);
             if jexc != 0 { break; }
@@ -82,19 +80,19 @@ recursive fn PopupMenuInputProcessor__m_processInputList_0(this: i64) -> i64 {
             var l_gameKeyEvent: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N75167 = true;
+                var jfirst_N76236 = true;
                 loop {
-                    if !jfirst_N75167 {
+                    if !jfirst_N76236 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N75167 = false;
+                    jfirst_N76236 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index);
                 if jexc != 0 { break; }
                 if jt(jb(l_gameKeyEvent != 0)) {
                     l_key = jm_getKey_0(l_gameKeyEvent);
                     if jexc != 0 { break; }
-                    if jt(jb(jm_processInput_1(this, l_key) == 1)) {
+                    if jt(jb(jm_processInput_1__hI(this, l_key) == 1)) {
                         break;
                     }
                 }
@@ -113,12 +111,10 @@ recursive fn PopupMenuInputProcessor__m_processInputList_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(PopupMenuInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(PopupMenuInputProcessor__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()), l_e);
+            jm_put_4__hSOSU(PopupMenuInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(PopupMenuInputProcessor__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()), l_e);
             if jexc != 0 { return 0; }
             return (-1);
         }
-        if jbrk_N74973 { break; }
-        if jcont_N74973 { continue; }
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -128,7 +124,7 @@ recursive fn PopupMenuInputProcessor__m_processMotionInputs_0(this: i64) -> i64 
         if jt(jb(l_lastIndex >= 0)) {
             var l_motionGestureEvent: i64 = jr_aget(jgetf_objectArray(PopupMenuInputProcessor__uget_motionGestureEventList(this)), l_lastIndex);
             if jexc != 0 { return 0; }
-            jm_processMotionInput_1(this, l_motionGestureEvent);
+            jm_processMotionInput_1__hO(this, l_motionGestureEvent);
             if jexc != 0 { return 0; }
         }
         jm_clear_0(PopupMenuInputProcessor__uget_motionGestureEventList(this));
@@ -136,10 +132,10 @@ recursive fn PopupMenuInputProcessor__m_processMotionInputs_0(this: i64) -> i64 
         return l_lastIndex;
     return 0;
 }
-recursive fn PopupMenuInputProcessor__m_processMotionInput_1(this: i64, p_motionGestureEvent: i64) -> i64 {
+recursive fn PopupMenuInputProcessor__m_processMotionInput_1__pO(this: i64, p_motionGestureEvent: i64) -> i64 {
     var l_motionGestureEvent: i64 = p_motionGestureEvent;
         if jt(jb(l_motionGestureEvent == 0)) {
-            jm_putF_3(PopupMenuInputProcessor__uget_logUtil(this), jr_str("Exception: Bug"), this, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this)));
+            jm_putF_3__hSOS(PopupMenuInputProcessor__uget_logUtil(this), jr_str("Exception: Bug"), this, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this)));
             if jexc != 0 { return 0; }
             return 0;
         }
@@ -152,7 +148,7 @@ recursive fn PopupMenuInputProcessor__m_processMotionInput_1(this: i64, p_motion
             if jexc != 0 { return 0; }
             var l_rectPoint: i64 = jm_getPoint_0(PopupMenuInputProcessor__uget_rectangle(this));
             if jexc != 0 { return 0; }
-            if jt(jm_isInside_6(PopupMenuInputProcessor__uget_rectangleCollisionUtil(this), jm_getX_0(l_rectPoint), jm_getY_0(l_rectPoint), ji(jm_getMaxX_0(PopupMenuInputProcessor__uget_rectangle(this)) + 20), jm_getMaxY_0(PopupMenuInputProcessor__uget_rectangle(this)), jm_getX_0(l_point), jm_getY_0(l_point))) {
+            if jt(jm_isInside_6__hIIIIII(PopupMenuInputProcessor__uget_rectangleCollisionUtil(this), jm_getX_0(l_rectPoint), jm_getY_0(l_rectPoint), ji(jm_getMaxX_0(PopupMenuInputProcessor__uget_rectangle(this)) + 20), jm_getMaxY_0(PopupMenuInputProcessor__uget_rectangle(this)), jm_getX_0(l_point), jm_getY_0(l_point))) {
                 if jt(jm_isTimeTNT_0(PopupMenuInputProcessor__uget_clickTimeHelper(this))) {
                     var l_gameCanvas: i64 = jm_getCanvas_0(this);
                     if jexc != 0 { return 0; }

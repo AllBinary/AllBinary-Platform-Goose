@@ -53,18 +53,18 @@ recursive fn GameConfigurationSingleton__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameConfigurationSingleton__m_getInstanceByName_1(this: i64, p_name: i64) -> i64 {
+recursive fn GameConfigurationSingleton__m_getInstanceByName_1__pS(this: i64, p_name: i64) -> i64 {
     var l_name: i64 = p_name;
-        return jm_get_1(GameConfigurationSingleton__uget_hashtable(this), l_name);
+        return jm_get_1__hS(GameConfigurationSingleton__uget_hashtable(this), l_name);
     return 0;
 }
 recursive fn GameConfigurationSingleton__m_getOptionsBasicArrayList_0(this: i64) -> i64 {
         return GameConfigurationSingleton__uget_list(this);
     return 0;
 }
-recursive fn GameConfigurationSingleton__m_add_1(this: i64, p_gameConfiguration: i64) -> i64 {
+recursive fn GameConfigurationSingleton__m_add_1__pO(this: i64, p_gameConfiguration: i64) -> i64 {
     var l_gameConfiguration: i64 = p_gameConfiguration;
-        jm_add_1(GameConfigurationSingleton__uget_list(this), l_gameConfiguration);
+        jm_add_1__hO(GameConfigurationSingleton__uget_list(this), l_gameConfiguration);
         if jexc != 0 { return 0; }
     return 0;
 }

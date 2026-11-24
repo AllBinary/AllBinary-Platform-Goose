@@ -15,30 +15,30 @@
 // Generated Code Do Not Modify
 // jpackage org.eclipse.swt.widgets
 
-// jclass Display extends Object
-var Display__sinit: i64 = 0;
-recursive fn Display__clinit() -> i64 {
-    if Display__sinit != 0 { return 0; }
-    Display__sinit = 1;
+// jclass EclipseDisplay extends Object
+var EclipseDisplay__sinit: i64 = 0;
+recursive fn EclipseDisplay__clinit() -> i64 {
+    if EclipseDisplay__sinit != 0 { return 0; }
+    EclipseDisplay__sinit = 1;
     Object__clinit();
     return 0;
 }
-recursive fn Display__initFields(this: i64) -> i64 {
+recursive fn EclipseDisplay__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn Display__init_0(this: i64) -> i64 {
+recursive fn EclipseDisplay__init_0(this: i64) -> i64 {
     Object__init_0(this);
     if jexc != 0 { return 0; }
-    return Display__initFields(this);
+    return EclipseDisplay__initFields(this);
 }
-recursive fn Display__new_0() -> i64 {
-    Display__clinit();
-    let this = jnew(jcid_Display, jsize_Display);
-    Display__init_0(this);
+recursive fn EclipseDisplay__new_0() -> i64 {
+    EclipseDisplay__clinit();
+    let this = jnew(jcid_EclipseDisplay, jsize_EclipseDisplay);
+    EclipseDisplay__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn Display__m_sleep_0(this: i64) -> i64 {
+recursive fn EclipseDisplay__m_sleep_0(this: i64) -> i64 {
     return 0;
 }
 

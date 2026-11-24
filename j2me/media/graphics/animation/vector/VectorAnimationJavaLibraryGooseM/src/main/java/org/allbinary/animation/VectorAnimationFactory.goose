@@ -38,7 +38,7 @@ recursive fn VectorAnimationFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn VectorAnimationFactory__m_getInstance_2(this: i64, p_points: i64, p_basicColor: i64) -> i64 {
+recursive fn VectorAnimationFactory__m_getInstance_2__pAO(this: i64, p_points: i64, p_basicColor: i64) -> i64 {
     var l_points: i64 = p_points;
     var l_basicColor: i64 = p_basicColor;
         return VectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0());

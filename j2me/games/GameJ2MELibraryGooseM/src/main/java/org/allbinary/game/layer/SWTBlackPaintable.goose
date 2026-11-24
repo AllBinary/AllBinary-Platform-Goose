@@ -43,9 +43,9 @@ recursive fn SWTBlackPaintable__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SWTBlackPaintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn SWTBlackPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_setBasicColorP_2(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this));
+        jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -44,14 +44,14 @@ recursive fn SpinnerAI__new_3(p_direction: i64, p_ownerLayerInterface: i64, p_ga
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SpinnerAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn SpinnerAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         if jt(SpinnerAI__uget_isEven(this)) {
-            BasicAI__m_processKeyAI_1(this, jr_aget(SpinnerAI__uget_direction(this), 0));
+            BasicAI__m_processKeyAI_1__hI(this, jr_aget(SpinnerAI__uget_direction(this), 0));
             if jexc != 0 { return 0; }
             SpinnerAI__uset_isEven(this, 0);
         } else {
-            BasicAI__m_processKeyAI_1(this, Canvas__sget_KEY_NUM1());
+            BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1());
             if jexc != 0 { return 0; }
             SpinnerAI__uset_isEven(this, 1);
         }

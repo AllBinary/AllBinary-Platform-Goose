@@ -55,21 +55,21 @@ recursive fn SystemHardwareFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SystemHardwareFactory__m_getInstance_1(this: i64, p_operatingSystemInterface: i64) -> i64 {
+recursive fn SystemHardwareFactory__m_getInstance_1__pO(this: i64, p_operatingSystemInterface: i64) -> i64 {
     var l_operatingSystemInterface: i64 = p_operatingSystemInterface;
         loop {
             if jt(jb(SystemHardwareFactory__uget_hardwareInterface(this) == NoHardware__s_getInstance_0())) {
-                SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface));
+                SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface));
                 if jexc != 0 { break; }
             }
-            jm_putF_3(SystemHardwareFactory__uget_logUtil(this), jr_str("Found Hardware"), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)));
+            jm_putF_3__hSOS(SystemHardwareFactory__uget_logUtil(this), jr_str("Found Hardware"), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)));
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(SystemHardwareFactory__uget_logUtil(this), jgetf_EXCEPTION(SystemHardwareFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSU(SystemHardwareFactory__uget_logUtil(this), jgetf_EXCEPTION(SystemHardwareFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -82,13 +82,13 @@ recursive fn SystemHardwareFactory__s_static_toString_0() -> i64 {
         if jexc != 0 { return 0; }
         var l_osBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_osBuffer, jr_str("Hardware Info: \n"));
+        jm_append_1__hS(l_osBuffer, jr_str("Hardware Info: \n"));
         if jexc != 0 { return 0; }
         if jt(jb(jgetf_hardwareInterface(l_systemHardwareFactory) != 0)) {
-            jm_append_1(l_osBuffer, jm_toString_0(jgetf_hardwareInterface(l_systemHardwareFactory)));
+            jm_append_1__hS(l_osBuffer, jm_toString_0(jgetf_hardwareInterface(l_systemHardwareFactory)));
             if jexc != 0 { return 0; }
         } else {
-            jm_append_1(l_osBuffer, jgetf_NULL_STRING(StringUtil__s_getInstance_0()));
+            jm_append_1__hS(l_osBuffer, jgetf_NULL_STRING(StringUtil__s_getInstance_0()));
             if jexc != 0 { return 0; }
         }
         return jm_toString_0(l_osBuffer);

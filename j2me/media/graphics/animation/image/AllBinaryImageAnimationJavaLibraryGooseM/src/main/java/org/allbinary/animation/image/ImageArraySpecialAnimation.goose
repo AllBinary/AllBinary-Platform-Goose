@@ -55,19 +55,19 @@ recursive fn ImageArraySpecialAnimation__m_getLoopCount_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageArraySpecialAnimation__m_setLastFrame_0(this: i64) -> i64 {
-        jm_setIndex_1(ImageArraySpecialAnimation__uget_circularIndexUtil(this), ji(jm_getSize_0(ImageArraySpecialAnimation__uget_circularIndexUtil(this)) - 1));
+        jm_setIndex_1__hI(ImageArraySpecialAnimation__uget_circularIndexUtil(this), ji(jm_getSize_0(ImageArraySpecialAnimation__uget_circularIndexUtil(this)) - 1));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageArraySpecialAnimation__m_reset_0(this: i64) -> i64 {
-        jm_setFrame_1(this, ji(jm_getSize_0(this) - 1));
+        jm_setFrame_1__hI(this, ji(jm_getSize_0(this) - 1));
         if jexc != 0 { return 0; }
         ImageArraySpecialAnimation__uset_loopCount(this, 0);
     return 0;
 }
 recursive fn ImageArraySpecialAnimation__m_nextFrame_0(this: i64) -> i64 {
         if jt(jb(jm_getFrame_0(this) > 0)) {
-            if jt(jm_isTime_1(ImageArraySpecialAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
+            if jt(jm_isTime_1__hL(ImageArraySpecialAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
                 jm_previousFrame_0(this);
                 if jexc != 0 { return 0; }
                 if jt(jb(jm_getFrame_0(this) == 0)) {
@@ -85,14 +85,14 @@ recursive fn ImageArraySpecialAnimation__m_isComplete_0(this: i64) -> i64 {
         }
     return 0;
 }
-recursive fn ImageArraySpecialAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn ImageArraySpecialAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        l_x = ji(jm_getLastHalfWidth_0(DisplayInfoSingleton__s_getInstance_0()) - (jishr(jm_getWidth_0(jm_getImage_1(this, jm_getIndex_0(ImageArraySpecialAnimation__uget_circularIndexUtil(this)))), 1)));
+        l_x = ji(jm_getLastHalfWidth_0(DisplayInfoSingleton__s_getInstance_0()) - (jishr(jm_getWidth_0(jm_getImage_1__hI(this, jm_getIndex_0(ImageArraySpecialAnimation__uget_circularIndexUtil(this)))), 1)));
         if jexc != 0 { return 0; }
         l_y = 5;
-        ImageArrayAnimation__m_paintXY_3(this, l_graphics, l_x, l_y);
+        ImageArrayAnimation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
         if jexc != 0 { return 0; }
     return 0;
 }

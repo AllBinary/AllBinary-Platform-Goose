@@ -39,10 +39,10 @@ recursive fn CompleteMotionGestureInputEvent__init_2(this: i64, p_name: i64, p_m
         AllBinaryEventObject__init_1(this, l_motionGestureInput);
         if jexc != 0 { return 0; }
         CompleteMotionGestureInputEvent__initFields(this);
-        jm_setName_1(this, l_name);
+        jm_setName_1__hS(this, l_name);
         if jexc != 0 { return 0; }
         loop {
-            jm_setMotionGestureInput_1(this, l_motionGestureInput);
+            jm_setMotionGestureInput_1__hO(this, l_motionGestureInput);
             if jexc != 0 { break; }
             break;
         }
@@ -51,7 +51,7 @@ recursive fn CompleteMotionGestureInputEvent__init_2(this: i64, p_name: i64, p_m
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(CompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("InputToGameKeyEventAction"), l_e);
+            jm_put_4__hSOSU(CompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("InputToGameKeyEventAction"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -64,7 +64,7 @@ recursive fn CompleteMotionGestureInputEvent__new_2(p_name: i64, p_motionGesture
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CompleteMotionGestureInputEvent__m_setName_1(this: i64, p_name: i64) -> i64 {
+recursive fn CompleteMotionGestureInputEvent__m_setName_1__pS(this: i64, p_name: i64) -> i64 {
     var l_name: i64 = p_name;
         CompleteMotionGestureInputEvent__uset_name(this, l_name);
     return 0;
@@ -73,7 +73,7 @@ recursive fn CompleteMotionGestureInputEvent__m_getName_0(this: i64) -> i64 {
         return CompleteMotionGestureInputEvent__uget_name(this);
     return 0;
 }
-recursive fn CompleteMotionGestureInputEvent__m_setMotionGestureInput_1(this: i64, p_motionGestureInput: i64) -> i64 {
+recursive fn CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO(this: i64, p_motionGestureInput: i64) -> i64 {
     var l_motionGestureInput: i64 = p_motionGestureInput;
         CompleteMotionGestureInputEvent__uset_motionGestureInput(this, l_motionGestureInput);
     return 0;

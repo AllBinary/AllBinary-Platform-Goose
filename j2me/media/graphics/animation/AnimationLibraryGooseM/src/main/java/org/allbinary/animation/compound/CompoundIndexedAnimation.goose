@@ -34,7 +34,7 @@ recursive fn CompoundIndexedAnimation__init_2(this: i64, p_animationInterfaceArr
         if jexc != 0 { return 0; }
         CompoundIndexedAnimation__initFields(this);
         CompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
-        CompoundIndexedAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1(jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this))));
+        CompoundIndexedAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -45,11 +45,11 @@ recursive fn CompoundIndexedAnimation__new_2(p_animationInterfaceArray: i64, p_a
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CompoundIndexedAnimation__m_setFrame_1(this: i64, p_index: i64) -> i64 {
+recursive fn CompoundIndexedAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
         var l_indexedAnimation: i64 = jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)));
         if jexc != 0 { return 0; }
-        jm_setFrame_1(l_indexedAnimation, l_index);
+        jm_setFrame_1__hI(l_indexedAnimation, l_index);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -72,7 +72,7 @@ recursive fn CompoundIndexedAnimation__m_previousFrame_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CompoundIndexedAnimation__m_setSequence_1(this: i64, p_sequence: i64) -> i64 {
+recursive fn CompoundIndexedAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) -> i64 {
     var l_sequence: i64 = p_sequence;
     return 0;
 }
@@ -85,20 +85,20 @@ recursive fn CompoundIndexedAnimation__m_nextFrame_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CompoundIndexedAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn CompoundIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_paintXY_3(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CompoundIndexedAnimation__m_paintThreedXYZ_4(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+recursive fn CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;
-        jm_paintThreedXYZ_4(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z);
+        jm_paintThreedXYZ_4__hOIII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -111,7 +111,7 @@ recursive fn CompoundIndexedAnimation__m_nextAnimation_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_next_0(CompoundIndexedAnimation__uget_circularIndexUtil(this));
         if jexc != 0 { return 0; }
-        jm_setFrame_1(this, l_frame);
+        jm_setFrame_1__hI(this, l_frame);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -120,17 +120,17 @@ recursive fn CompoundIndexedAnimation__m_previousAnimation_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_previous_0(CompoundIndexedAnimation__uget_circularIndexUtil(this));
         if jexc != 0 { return 0; }
-        jm_setFrame_1(this, l_frame);
+        jm_setFrame_1__hI(this, l_frame);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CompoundIndexedAnimation__m_setAnimation_1(this: i64, p_index: i64) -> i64 {
+recursive fn CompoundIndexedAnimation__m_setAnimation_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
         var l_frame: i64 = jm_getFrame_0(this);
         if jexc != 0 { return 0; }
-        jm_setIndex_1(CompoundIndexedAnimation__uget_circularIndexUtil(this), l_index);
+        jm_setIndex_1__hI(CompoundIndexedAnimation__uget_circularIndexUtil(this), l_index);
         if jexc != 0 { return 0; }
-        jm_setFrame_1(this, l_frame);
+        jm_setFrame_1__hI(this, l_frame);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -138,20 +138,20 @@ recursive fn CompoundIndexedAnimation__m_getAnimationInterfaceArray_0(this: i64)
         return CompoundIndexedAnimation__uget_animationInterfaceArray(this);
     return 0;
 }
-recursive fn CompoundIndexedAnimation__m_setAnimationInterfaceArray_1(this: i64, p_animationInterfaceArray: i64) -> i64 {
+recursive fn CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(this: i64, p_animationInterfaceArray: i64) -> i64 {
     var l_animationInterfaceArray: i64 = p_animationInterfaceArray;
         CompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
     return 0;
 }
-recursive fn CompoundIndexedAnimation__m_set_1(this: i64, p_gl: i64) -> i64 {
+recursive fn CompoundIndexedAnimation__m_set_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
         if true {
             var l_index: i64 = jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this));
-            var jfirst_N68970 = true;
+            var jfirst_N69497 = true;
             loop {
-                jfirst_N68970 = false;
+                jfirst_N69497 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
-            jm_set_1(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
+            jm_set_1__hO(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
             if jexc != 0 { break; }
             }
         }

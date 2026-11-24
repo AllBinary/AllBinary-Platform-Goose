@@ -39,23 +39,23 @@ recursive fn PCGameInputMapping__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PCGameInputMapping__m_init_1(this: i64, p_abeClientInformation: i64) -> i64 {
+recursive fn PCGameInputMapping__m_init_1__pO(this: i64, p_abeClientInformation: i64) -> i64 {
     var l_abeClientInformation: i64 = p_abeClientInformation;
-        jm_putF_3(PCGameInputMapping__uget_logUtil(this), jgetf_START(PCGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PCGameInputMapping__uget_commonStrings(this)));
+        jm_putF_3__hSOS(PCGameInputMapping__uget_logUtil(this), jgetf_START(PCGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PCGameInputMapping__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         PCKeyFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        PersistentInputMapping__m_init_1(this, l_abeClientInformation);
+        PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation);
         if jexc != 0 { return 0; }
         if jt(jb(jt(jb(jm_getTotalMapped_0(this) == 0)) || jt(jm_isDefaultNew_0(this)))) {
-            jm_addMapping_1(jm_getInputMapping_0(this), jm_getDefault_0(this));
+            jm_addMapping_1__hU(jm_getInputMapping_0(this), jm_getDefault_0(this));
             if jexc != 0 { return 0; }
-            jm_save_1(this, l_abeClientInformation);
+            jm_save_1__hO(this, l_abeClientInformation);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn PCGameInputMapping__m_isDelete_1(this: i64, p_input: i64) -> i64 {
+recursive fn PCGameInputMapping__m_isDelete_1__pO(this: i64, p_input: i64) -> i64 {
     var l_input: i64 = p_input;
         if jt(jb(l_input == jgetf_DEL(PCKeyFactory__s_getInstance_0()))) {
             return 1;
@@ -64,7 +64,7 @@ recursive fn PCGameInputMapping__m_isDelete_1(this: i64, p_input: i64) -> i64 {
         }
     return 0;
 }
-recursive fn PCGameInputMapping__m_isSystemInput_1(this: i64, p_input: i64) -> i64 {
+recursive fn PCGameInputMapping__m_isSystemInput_1__pO(this: i64, p_input: i64) -> i64 {
     var l_input: i64 = p_input;
         return 0;
     return 0;

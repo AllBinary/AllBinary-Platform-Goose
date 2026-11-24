@@ -51,23 +51,23 @@ recursive fn PathFindingThreadPool__new_3(p_poolName: i64, p_numThreads: i64, p_
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PathFindingThreadPool__m_runTaskWithPriority_1(this: i64, p_task: i64) -> i64 {
+recursive fn PathFindingThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
-        ThreadPool__m_runTaskWithPriority_1(this, l_task);
+        ThreadPool__m_runTaskWithPriority_1__hO(this, l_task);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PathFindingThreadPool__m_runTask_1(this: i64, p_task: i64) -> i64 {
+recursive fn PathFindingThreadPool__m_runTask_1__pO(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
-        ThreadPool__m_runTask_1(this, l_task);
+        ThreadPool__m_runTask_1__hO(this, l_task);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PathFindingThreadPool__m_startTask_1(this: i64, p_task: i64) -> i64 {
+recursive fn PathFindingThreadPool__m_startTask_1__pO(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
     return 0;
 }
-recursive fn PathFindingThreadPool__m_completedTask_1(this: i64, p_task: i64) -> i64 {
+recursive fn PathFindingThreadPool__m_completedTask_1__pO(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
     return 0;
 }

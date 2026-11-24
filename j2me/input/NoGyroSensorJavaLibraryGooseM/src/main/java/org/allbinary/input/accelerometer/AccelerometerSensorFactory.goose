@@ -48,13 +48,13 @@ recursive fn AccelerometerSensorFactory__s_init_0() -> i64 {
         if jexc != 0 { return 0; }
         var l_sensorFeatureFactory: i64 = SensorFeatureFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jm_isFeature_1(l_features, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) {
+        if jt(jm_isFeature_1__hU(l_features, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) {
             jthrow(Exception__new_1(jr_str("No Orientation Sensors")));
             if jexc != 0 { return 0; }
-        } else if jt(jm_isFeature_1(l_features, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory))) {
+        } else if jt(jm_isFeature_1__hU(l_features, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory))) {
             jthrow(Exception__new_1(jr_str("No Simulation Sensors")));
             if jexc != 0 { return 0; }
-        } else if jt(jm_isFeature_1(l_features, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))) {
+        } else if jt(jm_isFeature_1__hU(l_features, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))) {
             AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor(NoAccelerometerSensor__new_0());
             if jexc != 0 { return 0; }
         } else {

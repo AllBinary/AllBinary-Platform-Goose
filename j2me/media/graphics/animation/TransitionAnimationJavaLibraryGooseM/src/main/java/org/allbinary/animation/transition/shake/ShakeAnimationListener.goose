@@ -47,7 +47,7 @@ recursive fn ShakeAnimationListener__m_onMediumShakeEvent_0(this: i64) -> i64 {
 recursive fn ShakeAnimationListener__m_onLargeShakeEvent_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn ShakeAnimationListener__m_onShakeEvent_1(this: i64, p_shakeEvent: i64) -> i64 {
+recursive fn ShakeAnimationListener__m_onShakeEvent_1__pO(this: i64, p_shakeEvent: i64) -> i64 {
     var l_shakeEvent: i64 = p_shakeEvent;
     return 0;
 }

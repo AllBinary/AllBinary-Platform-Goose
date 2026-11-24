@@ -49,13 +49,13 @@ recursive fn ImageArrayRotationAnimationPool__s_getInstance_0() -> i64 {
         return ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL();
     return 0;
 }
-recursive fn ImageArrayRotationAnimationPool__m_remove_1(this: i64, p_key: i64) -> i64 {
+recursive fn ImageArrayRotationAnimationPool__m_remove_1__pO(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
-        var l_cacheableInterface: i64 = BasicArrayListResetablePool__m_remove_1(this, l_key);
+        var l_cacheableInterface: i64 = BasicArrayListResetablePool__m_remove_1__hO(this, l_key);
         if jexc != 0 { return 0; }
         var l_allBinaryImageRotationAnimationInfo: i64 = l_key;
         var l_imageArrayRotationAnimationCacheable: i64 = (l_cacheableInterface);
-        jm_setImageArray_1(l_imageArrayRotationAnimationCacheable, jm_getImageArray_0(l_allBinaryImageRotationAnimationInfo));
+        jm_setImageArray_1__hU(l_imageArrayRotationAnimationCacheable, jm_getImageArray_0(l_allBinaryImageRotationAnimationInfo));
         if jexc != 0 { return 0; }
         return l_cacheableInterface;
     return 0;

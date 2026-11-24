@@ -38,7 +38,7 @@ recursive fn ArtificialIntelligenceFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ArtificialIntelligenceFactory__m_getInstance_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn ArtificialIntelligenceFactory__m_getInstance_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }

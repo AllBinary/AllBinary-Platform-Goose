@@ -56,7 +56,7 @@ recursive fn GameNotificationEventHandler__m_removeAllListeners_0(this: i64) -> 
         BasicEventHandler__m_removeAllListeners_0(this);
         if jexc != 0 { return 0; }
         if jt(jb(l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER())) {
-            jm_addListenerInterface_1(this, l_eventListenerInterface);
+            jm_addListenerInterface_1__hO(this, l_eventListenerInterface);
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -66,14 +66,14 @@ recursive fn GameNotificationEventHandler__s_getInstance_0() -> i64 {
         return GameNotificationEventHandler__sget_instance();
     return 0;
 }
-recursive fn GameNotificationEventHandler__m_process_2(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn GameNotificationEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         if jt(jnot(GameNotificationEventHandler__uget_enabled(this))) {
             return 0;
         }
         var l_gameNotificationListenerInterface: i64 = l_eventListenerInterface;
-        jm_onGameNotificationEvent_1(l_gameNotificationListenerInterface, l_eventObject);
+        jm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }

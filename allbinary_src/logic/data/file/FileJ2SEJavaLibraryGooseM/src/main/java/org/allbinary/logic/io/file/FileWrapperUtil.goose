@@ -38,7 +38,7 @@ recursive fn FileWrapperUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn FileWrapperUtil__s_wrapFiles_1(p_files: i64) -> i64 {
+recursive fn FileWrapperUtil__s_wrapFiles_1__pA(p_files: i64) -> i64 {
     FileWrapperUtil__clinit();
     var l_files: i64 = p_files;
         loop {
@@ -46,12 +46,12 @@ recursive fn FileWrapperUtil__s_wrapFiles_1(p_files: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = ji(jr_alen(l_files) - 1);
-                var jfirst_N66275 = true;
+                var jfirst_N66279 = true;
                 loop {
-                    if !jfirst_N66275 {
+                    if !jfirst_N66279 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N66275 = false;
+                    jfirst_N66279 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 jr_aset(l_abFileArray, l_index, AbFile__new_1(jr_aget(l_files, l_index)));
                 if jexc != 0 { break; }
@@ -64,14 +64,14 @@ recursive fn FileWrapperUtil__s_wrapFiles_1(p_files: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putSE_4(jr_str("Exception Wrapping Files"), jr_str("FileWrapperUtil"), jr_str("wrapFiles"), l_e);
+            PreLogUtil__s_putSE_4__hSSSU(jr_str("Exception Wrapping Files"), jr_str("FileWrapperUtil"), jr_str("wrapFiles"), l_e);
             if jexc != 0 { return 0; }
             return jr_newArray(0);
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn FileWrapperUtil__s_wrapFile_1(p_file: i64) -> i64 {
+recursive fn FileWrapperUtil__s_wrapFile_1__pO(p_file: i64) -> i64 {
     FileWrapperUtil__clinit();
     var l_file: i64 = p_file;
         loop {
@@ -81,7 +81,7 @@ recursive fn FileWrapperUtil__s_wrapFile_1(p_file: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putSE_4(jr_str("Exception Wrapping File"), jr_str("FileWrapperUtil"), jr_str("wrapFile"), l_e);
+            PreLogUtil__s_putSE_4__hSSSU(jr_str("Exception Wrapping File"), jr_str("FileWrapperUtil"), jr_str("wrapFile"), l_e);
             if jexc != 0 { return 0; }
             return AbFile__sget_NULL_FILE();
         }

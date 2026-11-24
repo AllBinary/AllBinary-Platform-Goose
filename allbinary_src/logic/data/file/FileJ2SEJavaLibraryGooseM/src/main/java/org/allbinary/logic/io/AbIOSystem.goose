@@ -54,9 +54,9 @@ recursive fn AbIOSystem__m_getType_0(this: i64) -> i64 {
         return AbIOSystem__uget_type(this);
     return 0;
 }
-recursive fn AbIOSystem__m_isType_1(this: i64, p_type: i64) -> i64 {
+recursive fn AbIOSystem__m_isType_1__pS(this: i64, p_type: i64) -> i64 {
     var l_type: i64 = p_type;
-        if jt(jb(jm_compareTo_1(AbIOSystem__uget_type(this), l_type) == 0)) {
+        if jt(jb(jm_compareTo_1__hS(AbIOSystem__uget_type(this), l_type) == 0)) {
             return 1;
         } else {
             return 0;

@@ -47,10 +47,10 @@ recursive fn FontDebugFactory__s_getInstance_0() -> i64 {
         return FontDebugFactory__sget_instance();
     return 0;
 }
-recursive fn FontDebugFactory__m_setFont_2(this: i64, p_font: i64, p_graphics: i64) -> i64 {
+recursive fn FontDebugFactory__m_setFont_2__pOO(this: i64, p_font: i64, p_graphics: i64) -> i64 {
     var l_font: i64 = p_font;
     var l_graphics: i64 = p_graphics;
-        jm_setFont_1(l_graphics, l_font);
+        jm_setFont_1__hO(l_graphics, l_font);
         if jexc != 0 { return 0; }
     return 0;
 }

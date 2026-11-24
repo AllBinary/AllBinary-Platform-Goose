@@ -41,7 +41,7 @@ recursive fn ScrollMapEvent__new_1(p_anyType: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ScrollMapEvent__m_setDx_1(this: i64, p_dx: i64) -> i64 {
+recursive fn ScrollMapEvent__m_setDx_1__pI(this: i64, p_dx: i64) -> i64 {
     var l_dx: i64 = p_dx;
         ScrollMapEvent__uset_dx(this, l_dx);
     return 0;
@@ -50,7 +50,7 @@ recursive fn ScrollMapEvent__m_getDx_0(this: i64) -> i64 {
         return ScrollMapEvent__uget_dx(this);
     return 0;
 }
-recursive fn ScrollMapEvent__m_setDy_1(this: i64, p_dy: i64) -> i64 {
+recursive fn ScrollMapEvent__m_setDy_1__pI(this: i64, p_dy: i64) -> i64 {
     var l_dy: i64 = p_dy;
         ScrollMapEvent__uset_dy(this, l_dy);
     return 0;
@@ -59,7 +59,7 @@ recursive fn ScrollMapEvent__m_getDy_0(this: i64) -> i64 {
         return ScrollMapEvent__uget_dy(this);
     return 0;
 }
-recursive fn ScrollMapEvent__m_setDxDy_2(this: i64, p_dx: i64, p_dy: i64) -> i64 {
+recursive fn ScrollMapEvent__m_setDxDy_2__pII(this: i64, p_dx: i64, p_dy: i64) -> i64 {
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
         ScrollMapEvent__uset_dx(this, l_dx);

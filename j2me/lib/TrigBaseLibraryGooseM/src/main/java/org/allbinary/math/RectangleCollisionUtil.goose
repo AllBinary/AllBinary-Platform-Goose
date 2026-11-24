@@ -48,7 +48,7 @@ recursive fn RectangleCollisionUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn RectangleCollisionUtil__m_isCollision_8(this: i64, p_rectX1: i64, p_rectY1: i64, p_rectX2: i64, p_rectY2: i64, p_rect2X1: i64, p_rect2Y1: i64, p_rect2X2: i64, p_rect2Y2: i64) -> i64 {
+recursive fn RectangleCollisionUtil__m_isCollision_8__pIIIIIIII(this: i64, p_rectX1: i64, p_rectY1: i64, p_rectX2: i64, p_rectY2: i64, p_rect2X1: i64, p_rect2Y1: i64, p_rect2X2: i64, p_rect2Y2: i64) -> i64 {
     var l_rectX1: i64 = p_rectX1;
     var l_rectY1: i64 = p_rectY1;
     var l_rectX2: i64 = p_rectX2;
@@ -64,7 +64,7 @@ recursive fn RectangleCollisionUtil__m_isCollision_8(this: i64, p_rectX1: i64, p
         }
     return 0;
 }
-recursive fn RectangleCollisionUtil__m_isInside_6(this: i64, p_rectX1: i64, p_rectY1: i64, p_rectX2: i64, p_rectY2: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn RectangleCollisionUtil__m_isInside_6__pIIIIII(this: i64, p_rectX1: i64, p_rectY1: i64, p_rectX2: i64, p_rectY2: i64, p_x: i64, p_y: i64) -> i64 {
     var l_rectX1: i64 = p_rectX1;
     var l_rectY1: i64 = p_rectY1;
     var l_rectX2: i64 = p_rectX2;

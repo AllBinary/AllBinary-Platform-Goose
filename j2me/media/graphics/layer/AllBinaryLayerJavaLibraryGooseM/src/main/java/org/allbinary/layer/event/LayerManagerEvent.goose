@@ -49,7 +49,7 @@ recursive fn LayerManagerEvent__m_getLayerInterface_0(this: i64) -> i64 {
         return LayerManagerEvent__uget_layerInterface(this);
     return 0;
 }
-recursive fn LayerManagerEvent__m_setLayerInterface_1(this: i64, p_layerInterface: i64) -> i64 {
+recursive fn LayerManagerEvent__m_setLayerInterface_1__pO(this: i64, p_layerInterface: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
         LayerManagerEvent__uset_layerInterface(this, l_layerInterface);
     return 0;
@@ -57,15 +57,15 @@ recursive fn LayerManagerEvent__m_setLayerInterface_1(this: i64, p_layerInterfac
 recursive fn LayerManagerEvent__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("LayerManagerEvent: \n"));
+        jm_append_1__hS(l_stringBuffer, jr_str("LayerManagerEvent: \n"));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("LayerInterface: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("LayerInterface: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_0(jm_getLayerInterface_0(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getLayerInterface_0(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("\nCRUD: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("\nCRUD: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, LayerManagerEvent__uget_crud(this));
+        jm_append_1__hS(l_stringBuffer, LayerManagerEvent__uget_crud(this));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

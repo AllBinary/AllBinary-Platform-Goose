@@ -39,15 +39,15 @@ recursive fn TerrainEventHandler__s_init_0() -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TerrainEventHandler__s_getInstance_1(p_anyType: i64) -> i64 {
+recursive fn TerrainEventHandler__s_getInstance_1__pO(p_anyType: i64) -> i64 {
     TerrainEventHandler__clinit();
     var l_anyType: i64 = p_anyType;
-        var l_eventHandlerCanBeNull: i64 = jm_get_1(TerrainEventHandler__sget_hashtable(), l_anyType);
+        var l_eventHandlerCanBeNull: i64 = jm_get_1__hO(TerrainEventHandler__sget_hashtable(), l_anyType);
         if jexc != 0 { return 0; }
         if jt(jb(l_eventHandlerCanBeNull == 0)) {
             l_eventHandlerCanBeNull = TerrainEventHandler__new_0();
             if jexc != 0 { return 0; }
-            jm_put_2(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull);
+            jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull);
             if jexc != 0 { return 0; }
         }
         return l_eventHandlerCanBeNull;
@@ -66,10 +66,10 @@ recursive fn TerrainEventHandler__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TerrainEventHandler__m_addListener_1(this: i64, p_terrainEventListener: i64) -> i64 {
+recursive fn TerrainEventHandler__m_addListener_1__pO(this: i64, p_terrainEventListener: i64) -> i64 {
     var l_terrainEventListener: i64 = p_terrainEventListener;
-        if jt(jnot(jm_contains_1(TerrainEventHandler__uget_list(this), l_terrainEventListener))) {
-            jm_add_1(TerrainEventHandler__uget_list(this), l_terrainEventListener);
+        if jt(jnot(jm_contains_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener))) {
+            jm_add_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener);
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -81,48 +81,48 @@ recursive fn TerrainEventHandler__m_removeAllListeners_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TerrainEventHandler__m_removeListener_1(this: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn TerrainEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-        jm_remove_1(TerrainEventHandler__uget_list(this), l_eventListenerInterface);
+        jm_remove_1__hO(TerrainEventHandler__uget_list(this), l_eventListenerInterface);
         if jexc != 0 { return 0; }
-        BasicEventHandler__m_removeListener_1(this, l_eventListenerInterface);
+        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TerrainEventHandler__m_fireEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn TerrainEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
         if true {
             var l_index: i64 = jm_size_0(TerrainEventHandler__uget_list(this));
-            var jfirst_N67768 = true;
+            var jfirst_N67789 = true;
             loop {
-                jfirst_N67768 = false;
+                jfirst_N67789 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
-                var l_terrainEventListener: i64 = jm_get_1(TerrainEventHandler__uget_list(this), l_index);
+                var l_terrainEventListener: i64 = jm_get_1__hI(TerrainEventHandler__uget_list(this), l_index);
                 if jexc != 0 { break; }
-                jm_onTerrainEvent_1(l_terrainEventListener, l_eventObject);
+                jm_onTerrainEvent_1__hO(l_terrainEventListener, l_eventObject);
                 if jexc != 0 { break; }
                 break;
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e: i64 = jexc;
                 jexc = 0;
-                jm_put_4(TerrainEventHandler__uget_logUtil(this), jgetf_EXCEPTION(TerrainEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+                jm_put_4__hSOSU(TerrainEventHandler__uget_logUtil(this), jgetf_EXCEPTION(TerrainEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        BasicEventHandler__m_fireEvent_1(this, l_eventObject);
+        BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TerrainEventHandler__m_process_2(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn TerrainEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         var l_terrainEventListenerInterface: i64 = l_eventListenerInterface;
-        jm_onTerrainEvent_1(l_terrainEventListenerInterface, l_eventObject);
+        jm_onTerrainEvent_1__hO(l_terrainEventListenerInterface, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }

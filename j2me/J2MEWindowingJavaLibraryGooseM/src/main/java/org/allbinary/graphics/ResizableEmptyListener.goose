@@ -38,7 +38,7 @@ recursive fn ResizableEmptyListener__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ResizableEmptyListener__m_onResizable_1(this: i64, p_isResizable: i64) -> i64 {
+recursive fn ResizableEmptyListener__m_onResizable_1__pZ(this: i64, p_isResizable: i64) -> i64 {
     var l_isResizable: i64 = p_isResizable;
     return 0;
 }

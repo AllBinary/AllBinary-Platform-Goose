@@ -29,7 +29,7 @@ recursive fn CaptionAnimationHelper__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     CaptionAnimationHelper__uset_textAnimation(this, TextAnimation__new_2(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), AnimationBehavior__s_getInstance_0()));
     if jexc != 0 { return 0; }
-    CaptionAnimationHelper__uset_animation(this, jm_getInstance_1(NullAnimationFactory__s_getFactoryInstance_0(), 0));
+    CaptionAnimationHelper__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
     if jexc != 0 { return 0; }
     return 0;
 }
@@ -62,29 +62,29 @@ recursive fn CaptionAnimationHelper__m_isShowing_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn CaptionAnimationHelper__m_tick_0(this: i64) -> i64 {
-        if jt(jm_isTime_1(CaptionAnimationHelper__uget_timeHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
-            CaptionAnimationHelper__uset_animation(this, jm_getInstance_1(NullAnimationFactory__s_getFactoryInstance_0(), 0));
+        if jt(jm_isTime_1__hL(CaptionAnimationHelper__uget_timeHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
+            CaptionAnimationHelper__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn CaptionAnimationHelper__m_update_2(this: i64, p_message: i64, p_basicColor: i64) -> i64 {
+recursive fn CaptionAnimationHelper__m_update_2__pSO(this: i64, p_message: i64, p_basicColor: i64) -> i64 {
     var l_message: i64 = p_message;
     var l_basicColor: i64 = p_basicColor;
-        jm_setBasicColorP_1(CaptionAnimationHelper__uget_textAnimation(this), l_basicColor);
+        jm_setBasicColorP_1__hO(CaptionAnimationHelper__uget_textAnimation(this), l_basicColor);
         if jexc != 0 { return 0; }
-        jm_setText_1(CaptionAnimationHelper__uget_textAnimation(this), l_message);
+        jm_setText_1__hS(CaptionAnimationHelper__uget_textAnimation(this), l_message);
         if jexc != 0 { return 0; }
         CaptionAnimationHelper__uset_animation(this, CaptionAnimationHelper__uget_captionAnimation(this));
         jm_setStartTimeTNT_0(CaptionAnimationHelper__uget_timeHelper(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CaptionAnimationHelper__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn CaptionAnimationHelper__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_paintXY_3(CaptionAnimationHelper__uget_animation(this), l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII(CaptionAnimationHelper__uget_animation(this), l_graphics, l_x, l_y);
         if jexc != 0 { return 0; }
     return 0;
 }

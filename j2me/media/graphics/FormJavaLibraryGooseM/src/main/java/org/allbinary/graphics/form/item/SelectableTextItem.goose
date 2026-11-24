@@ -48,19 +48,19 @@ recursive fn SelectableTextItem__m_isFocusable_0(this: i64) -> i64 {
         return 1;
     return 0;
 }
-recursive fn SelectableTextItem__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn SelectableTextItem__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_process_1(SelectableTextItem__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO(SelectableTextItem__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
         var l_stringComponent: i64 = jm_getLabelStringComponent_0(this);
         if jexc != 0 { return 0; }
         if jt(jb(l_stringComponent != 0)) {
-            jm_setColor_1(l_graphics, jm_intValue_0(jm_getForegroundBasicColor_0(l_stringComponent)));
+            jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getForegroundBasicColor_0(l_stringComponent)));
             if jexc != 0 { return 0; }
         }
-        jm_drawString_4(l_graphics, jm_getLabel_0(this), ji(l_x + 2), l_y, 0);
+        jm_drawString_4__hUIII(l_graphics, jm_getLabel_0(this), ji(l_x + 2), l_y, 0);
         if jexc != 0 { return 0; }
     return 0;
 }

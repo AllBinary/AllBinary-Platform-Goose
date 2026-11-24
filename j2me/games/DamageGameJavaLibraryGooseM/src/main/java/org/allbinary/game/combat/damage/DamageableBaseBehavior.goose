@@ -51,12 +51,12 @@ recursive fn DamageableBaseBehavior__m_getName_0(this: i64) -> i64 {
         return jr_classNameOf(this);
     return 0;
 }
-recursive fn DamageableBaseBehavior__m_damage_2(this: i64, p_damage: i64, p_damageType: i64) -> i64 {
+recursive fn DamageableBaseBehavior__m_damage_2__pII(this: i64, p_damage: i64, p_damageType: i64) -> i64 {
     var l_damage: i64 = p_damage;
     var l_damageType: i64 = p_damageType;
     return 0;
 }
-recursive fn DamageableBaseBehavior__m_getDamage_1(this: i64, p_damageType: i64) -> i64 {
+recursive fn DamageableBaseBehavior__m_getDamage_1__pI(this: i64, p_damageType: i64) -> i64 {
     var l_damageType: i64 = p_damageType;
         return 6000;
     return 0;

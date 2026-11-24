@@ -62,7 +62,7 @@ recursive fn LurchRotationAI__m_update_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             var l_rotationAnimationInterfaceCompositeInterface: i64 = jm_getOwnerLayerInterface_0(this);
             if jexc != 0 { return 0; }
-            jm_setFrame_1(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo)));
+            jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo)));
             if jexc != 0 { return 0; }
         } else if jt(jb(LurchRotationAI__uget_currentRelativeAngle(this) == 180)) {
             var l_rotationAnimationInterface: i64 = LurchRotationAI__uget_rotationAnimationInterface(this);
@@ -70,7 +70,7 @@ recursive fn LurchRotationAI__m_update_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             var l_rotationAnimationInterfaceCompositeInterface: i64 = jm_getOwnerLayerInterface_0(this);
             if jexc != 0 { return 0; }
-            jm_setFrame_1(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo)));
+            jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo)));
             if jexc != 0 { return 0; }
         }
     return 0;

@@ -38,16 +38,16 @@ recursive fn GameDifficultyOptions__init_5(this: i64, p_commandListener: i64, p_
         CommandForm__init_4(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
         if jexc != 0 { return 0; }
         GameDifficultyOptions__initFields(this);
-        jm_putF_3(GameDifficultyOptions__uget_logUtil(this), jgetf_START(GameDifficultyOptions__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameDifficultyOptions__uget_commonStrings(this)));
+        jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(this), jgetf_START(GameDifficultyOptions__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameDifficultyOptions__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         GameDifficultyOptions__uset_list(this, l_list);
         jm_update_0(this);
         if jexc != 0 { return 0; }
-        jm_initCommands_1(this, l_commandListener);
+        jm_initCommands_1__hO(this, l_commandListener);
         if jexc != 0 { return 0; }
         var l_gameDifficultyFactory: i64 = GameDifficultyFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_setSelectedId_1(this, jm_getLevel_0(l_gameDifficultyFactory));
+        jm_setSelectedId_1__hI(this, jm_getLevel_0(l_gameDifficultyFactory));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -73,46 +73,46 @@ recursive fn GameDifficultyOptions__m_close_0(this: i64) -> i64 {
 recursive fn GameDifficultyOptions__m_save_0(this: i64) -> i64 {
         var l_gameDifficultyFactory: i64 = GameDifficultyFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_setLevel_1(l_gameDifficultyFactory, jm_getSelectedId_0(this));
+        jm_setLevel_1__hI(l_gameDifficultyFactory, jm_getSelectedId_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GameDifficultyOptions__m_initCommands_1(this: i64, p_cmdListener: i64) -> i64 {
+recursive fn GameDifficultyOptions__m_initCommands_1__pO(this: i64, p_cmdListener: i64) -> i64 {
     var l_cmdListener: i64 = p_cmdListener;
         var l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         jm_removeAllCommands_0(this);
         if jexc != 0 { return 0; }
-        jm_addCommand_1(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory));
+        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory));
         if jexc != 0 { return 0; }
-        jm_setCommandListener_1(this, l_cmdListener);
+        jm_setCommandListener_1__hO(this, l_cmdListener);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameDifficultyOptions__m_update_0(this: i64) -> i64 {
         jm_deleteAll_0(this);
         if jexc != 0 { return 0; }
-        jm_add_3(this, GameDifficultyOptions__uget_list(this), jr_str("Difficulty"), Choice__sget_EXCLUSIVE());
+        jm_add_3__hOSI(this, GameDifficultyOptions__uget_list(this), jr_str("Difficulty"), Choice__sget_EXCLUSIVE());
         if jexc != 0 { return 0; }
         CommandForm__m_update_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GameDifficultyOptions__m_add_3(this: i64, p_list: i64, p_name: i64, p_option: i64) -> i64 {
+recursive fn GameDifficultyOptions__m_add_3__pOSI(this: i64, p_list: i64, p_name: i64, p_option: i64) -> i64 {
     var l_list: i64 = p_list;
     var l_name: i64 = p_name;
     var l_option: i64 = p_option;
-        var l_choiceGroup: i64 = jm_getChoiceGroup_3(this, l_list, l_name, l_option);
+        var l_choiceGroup: i64 = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option);
         if jexc != 0 { return 0; }
         if jt(jb(jm_size_0(l_list) > 0)) {
-            jm_setSelectedIndex_2(l_choiceGroup, 0, 1);
+            jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1);
             if jexc != 0 { return 0; }
         }
-        jm_appendItem_2(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup);
+        jm_appendItem_2__hOO(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GameDifficultyOptions__m_getChoiceGroup_3(this: i64, p_list: i64, p_name: i64, p_option: i64) -> i64 {
+recursive fn GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this: i64, p_list: i64, p_name: i64, p_option: i64) -> i64 {
     var l_list: i64 = p_list;
     var l_name: i64 = p_name;
     var l_option: i64 = p_option;
@@ -125,18 +125,18 @@ recursive fn GameDifficultyOptions__m_getChoiceGroup_3(this: i64, p_list: i64, p
         var l_anyType: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68934 = true;
+            var jfirst_N71655 = true;
             loop {
-                if !jfirst_N68934 {
+                if !jfirst_N71655 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68934 = false;
+                jfirst_N71655 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_anyType = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
-            jm_putF_3(GameDifficultyOptions__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), l_NAME), jm_toString_0(l_anyType))), this, l_METHOD_NAME);
+            jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NAME), jm_toString_0(l_anyType))), this, l_METHOD_NAME);
             if jexc != 0 { break; }
-            jm_append_2(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE());
+            jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE());
             if jexc != 0 { break; }
             }
         }
@@ -144,24 +144,24 @@ recursive fn GameDifficultyOptions__m_getChoiceGroup_3(this: i64, p_list: i64, p
         return l_choiceGroup;
     return 0;
 }
-recursive fn GameDifficultyOptions__m_setSelectedId_1(this: i64, p_id: i64) -> i64 {
+recursive fn GameDifficultyOptions__m_setSelectedId_1__pI(this: i64, p_id: i64) -> i64 {
     var l_id: i64 = p_id;
-        var l_choiceGroup: i64 = jm_get_1(this, 0);
+        var l_choiceGroup: i64 = jm_get_1__hI(this, 0);
         if jexc != 0 { return 0; }
-        jm_setSelectedIndex_2(l_choiceGroup, l_id, 1);
+        jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_id, 1);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameDifficultyOptions__m_getSelectedId_0(this: i64) -> i64 {
-        var l_choiceGroup: i64 = jm_get_1(this, 0);
+        var l_choiceGroup: i64 = jm_get_1__hI(this, 0);
         if jexc != 0 { return 0; }
         return jm_getSelectedIndex_0(l_choiceGroup);
     return 0;
 }
 recursive fn GameDifficultyOptions__m_getSelectedText_0(this: i64) -> i64 {
-        var l_choiceGroup: i64 = jm_get_1(this, 0);
+        var l_choiceGroup: i64 = jm_get_1__hI(this, 0);
         if jexc != 0 { return 0; }
-        var l_value: i64 = jm_intValue_0(Integer__s_valueOf_1(jm_getString_1(l_choiceGroup, jm_getSelectedIndex_0(l_choiceGroup))));
+        var l_value: i64 = jm_intValue_0(Integer__s_valueOfString_1(jm_getString_1__hI(l_choiceGroup, jm_getSelectedIndex_0(l_choiceGroup))));
         if jexc != 0 { return 0; }
         return l_value;
     return 0;

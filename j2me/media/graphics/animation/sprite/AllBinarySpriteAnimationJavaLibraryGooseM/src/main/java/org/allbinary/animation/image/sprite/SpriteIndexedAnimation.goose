@@ -39,7 +39,7 @@ recursive fn SpriteIndexedAnimation__init_4(this: i64, p_sprite: i64, p_image: i
         SpriteIndexedAnimation__uset_image(this, l_image);
         SpriteIndexedAnimation__uset_basicColorArray(this, l_basicColorArray);
         if jt(jb(jt(jb(jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)) != 0)) && jt(jb(jm_getSize_0(this) != jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))))) {
-            jthrow(Exception__new_1(jm_toString_0(jm_appendint_1(jm_append_1(jm_appendint_1(jm_append_1(StringMaker__new_0(), jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())), jm_getSize_0(this)), jr_str("!=")), jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))))));
+            jthrow(Exception__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())), jm_getSize_0(this)), jr_str("!=")), jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))))));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -55,19 +55,19 @@ recursive fn SpriteIndexedAnimation__m_getAnimationSize_0(this: i64) -> i64 {
         return jm_getSize_0(this);
     return 0;
 }
-recursive fn SpriteIndexedAnimation__m_setBasicColorP_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn SpriteIndexedAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67991 = true;
+            var jfirst_N69031 = true;
             loop {
-                if !jfirst_N67991 {
+                if !jfirst_N69031 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67991 = false;
+                jfirst_N69031 = false;
                 if !jt(jb(l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))) { break; }
             if jt(jb(l_basicColor == jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), l_index))) {
-                jm_setFrame_1(this, l_index);
+                jm_setFrame_1__hI(this, l_index);
                 if jexc != 0 { break; }
                 break;
             }
@@ -84,32 +84,32 @@ recursive fn SpriteIndexedAnimation__m_getBasicColorP_0(this: i64) -> i64 {
         }
     return 0;
 }
-recursive fn SpriteIndexedAnimation__m_paintFrame_4(this: i64, p_graphics: i64, p_frame: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn SpriteIndexedAnimation__m_paintFrame_4__pOIII(this: i64, p_graphics: i64, p_frame: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_frame: i64 = p_frame;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_setFrame_1(this, l_frame);
+        jm_setFrame_1__hI(this, l_frame);
         if jexc != 0 { return 0; }
-        jm_setPosition_2(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y);
+        jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y);
         if jexc != 0 { return 0; }
-        jm_paint_1(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn SpriteIndexedAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn SpriteIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_setPosition_2(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y);
+        jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y);
         if jexc != 0 { return 0; }
-        jm_paint_1(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn SpriteIndexedAnimation__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn SpriteIndexedAnimation__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paint_1(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -127,9 +127,9 @@ recursive fn SpriteIndexedAnimation__m_getSize_0(this: i64) -> i64 {
         return jm_getRawFrameCount_0(SpriteIndexedAnimation__uget_sprite(this));
     return 0;
 }
-recursive fn SpriteIndexedAnimation__m_setFrame_1(this: i64, p_frame: i64) -> i64 {
+recursive fn SpriteIndexedAnimation__m_setFrame_1__pI(this: i64, p_frame: i64) -> i64 {
     var l_frame: i64 = p_frame;
-        jm_setFrame_1(SpriteIndexedAnimation__uget_sprite(this), l_frame);
+        jm_setFrame_1__hI(SpriteIndexedAnimation__uget_sprite(this), l_frame);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -149,7 +149,7 @@ recursive fn SpriteIndexedAnimation__m_getLastFrame_0(this: i64) -> i64 {
         return jm_getSize_0(this);
     return 0;
 }
-recursive fn SpriteIndexedAnimation__m_setSequence_1(this: i64, p_sequence: i64) -> i64 {
+recursive fn SpriteIndexedAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) -> i64 {
     var l_sequence: i64 = p_sequence;
     return 0;
 }

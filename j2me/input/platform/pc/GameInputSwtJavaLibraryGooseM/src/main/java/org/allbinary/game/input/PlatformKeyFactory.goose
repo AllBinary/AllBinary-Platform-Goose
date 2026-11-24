@@ -51,49 +51,49 @@ recursive fn PlatformKeyFactory__s_getInstance_0() -> i64 {
         return PlatformKeyFactory__sget_instance();
     return 0;
 }
-recursive fn PlatformKeyFactory__m_getString_1(this: i64, p_keyCode: i64) -> i64 {
+recursive fn PlatformKeyFactory__m_getString_1__pI(this: i64, p_keyCode: i64) -> i64 {
     var l_keyCode: i64 = p_keyCode;
-        return PCGameKey__s_getString_1(l_keyCode);
+        return PCGameKey__s_getString_1__hI(l_keyCode);
     return 0;
 }
-recursive fn PlatformKeyFactory__m_isSubmission_1(this: i64, p_input: i64) -> i64 {
+recursive fn PlatformKeyFactory__m_isSubmission_1__pO(this: i64, p_input: i64) -> i64 {
     var l_input: i64 = p_input;
-        return jm_isSubmission_1(PCKeyFactory__s_getInstance_0(), l_input);
+        return jm_isSubmission_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 }
-recursive fn PlatformKeyFactory__m_isDelete_1(this: i64, p_input: i64) -> i64 {
+recursive fn PlatformKeyFactory__m_isDelete_1__pO(this: i64, p_input: i64) -> i64 {
     var l_input: i64 = p_input;
-        return jm_isDelete_1(PCKeyFactory__s_getInstance_0(), l_input);
+        return jm_isDelete_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 }
-recursive fn PlatformKeyFactory__m_isBackSpace_1(this: i64, p_input: i64) -> i64 {
+recursive fn PlatformKeyFactory__m_isBackSpace_1__pO(this: i64, p_input: i64) -> i64 {
     var l_input: i64 = p_input;
-        return jm_isBackSpace_1(PCKeyFactory__s_getInstance_0(), l_input);
+        return jm_isBackSpace_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 }
-recursive fn PlatformKeyFactory__m_isUp_1(this: i64, p_input: i64) -> i64 {
+recursive fn PlatformKeyFactory__m_isUp_1__pO(this: i64, p_input: i64) -> i64 {
     var l_input: i64 = p_input;
-        return jm_isUp_1(PCKeyFactory__s_getInstance_0(), l_input);
+        return jm_isUp_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 }
-recursive fn PlatformKeyFactory__m_isDown_1(this: i64, p_input: i64) -> i64 {
+recursive fn PlatformKeyFactory__m_isDown_1__pO(this: i64, p_input: i64) -> i64 {
     var l_input: i64 = p_input;
-        return jm_isDown_1(PCKeyFactory__s_getInstance_0(), l_input);
+        return jm_isDown_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 }
-recursive fn PlatformKeyFactory__m_isEnter_1(this: i64, p_input: i64) -> i64 {
+recursive fn PlatformKeyFactory__m_isEnter_1__pO(this: i64, p_input: i64) -> i64 {
     var l_input: i64 = p_input;
-        return jm_isEnter_1(PCKeyFactory__s_getInstance_0(), l_input);
+        return jm_isEnter_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 }
-recursive fn PlatformKeyFactory__m_isLeft_1(this: i64, p_input: i64) -> i64 {
+recursive fn PlatformKeyFactory__m_isLeft_1__pO(this: i64, p_input: i64) -> i64 {
     var l_input: i64 = p_input;
-        return jm_isLeft_1(PCKeyFactory__s_getInstance_0(), l_input);
+        return jm_isLeft_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 }
-recursive fn PlatformKeyFactory__m_isRight_1(this: i64, p_input: i64) -> i64 {
+recursive fn PlatformKeyFactory__m_isRight_1__pO(this: i64, p_input: i64) -> i64 {
     var l_input: i64 = p_input;
-        return jm_isRight_1(PCKeyFactory__s_getInstance_0(), l_input);
+        return jm_isRight_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
     return 0;
 }
 

@@ -38,7 +38,7 @@ recursive fn TouchButtonsPaintableCompositeFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TouchButtonsPaintableCompositeFactory__s_getInstance_2(p_inputMappingInterface: i64, p_basicColor: i64) -> i64 {
+recursive fn TouchButtonsPaintableCompositeFactory__s_getInstance_2__pOO(p_inputMappingInterface: i64, p_basicColor: i64) -> i64 {
     TouchButtonsPaintableCompositeFactory__clinit();
     var l_inputMappingInterface: i64 = p_inputMappingInterface;
     var l_basicColor: i64 = p_basicColor;

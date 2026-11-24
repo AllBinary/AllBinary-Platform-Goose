@@ -72,100 +72,100 @@ recursive fn LayerManagerLogging__s_getInstance_0() -> i64 {
         return LayerManagerLogging__sget_instance();
     return 0;
 }
-recursive fn LayerManagerLogging__m_append_1(this: i64, p_layerInterface: i64) -> i64 {
+recursive fn LayerManagerLogging__m_append_1__pO(this: i64, p_layerInterface: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
-        jm_delete_2(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
         if jexc != 0 { return 0; }
-        jm_putF_3(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(jm_appendint_1(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_APPEND_(this)), jm_getName_0(l_layerInterface))), this, LayerManagerLogging__uget_APPEND(this));
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_APPEND_(this)), jm_getName_0(l_layerInterface))), this, LayerManagerLogging__uget_APPEND(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LayerManagerLogging__m_appendAt_2(this: i64, p_layerInterface: i64, p_index: i64) -> i64 {
+recursive fn LayerManagerLogging__m_appendAt_2__pOI(this: i64, p_layerInterface: i64, p_index: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
     var l_index: i64 = p_index;
-        jm_delete_2(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
         if jexc != 0 { return 0; }
-        jm_putF_3(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_appendint_1(jm_append_1(jm_append_1(jm_append_1(jm_appendint_1(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_APPEND_(this)), jm_getName_0(l_layerInterface)), LayerManagerLogging__uget__AT_(this)), l_index)), this, LayerManagerLogging__uget_APPEND(this));
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_APPEND_(this)), jm_getName_0(l_layerInterface)), LayerManagerLogging__uget__AT_(this)), l_index)), this, LayerManagerLogging__uget_APPEND(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LayerManagerLogging__m_remove_1(this: i64, p_layerInterface: i64) -> i64 {
+recursive fn LayerManagerLogging__m_remove_1__pO(this: i64, p_layerInterface: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
         if jt(jb(l_layerInterface == 0)) {
-            jm_delete_2(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+            jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
             if jexc != 0 { return 0; }
-            jm_putF_3(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(jm_appendint_1(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this)), jm_toString_1(StringUtil__s_getInstance_0(), l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
+            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
             if jexc != 0 { return 0; }
         } else {
-            jm_delete_2(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+            jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
             if jexc != 0 { return 0; }
-            jm_putF_3(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(jm_appendint_1(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this)), jm_getName_0(l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
+            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this)), jm_getName_0(l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn LayerManagerLogging__m_removeResult_3(this: i64, p_layerManager: i64, p_layerInterface: i64, p_result: i64) -> i64 {
+recursive fn LayerManagerLogging__m_removeResult_3__pOOZ(this: i64, p_layerManager: i64, p_layerInterface: i64, p_result: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_layerInterface: i64 = p_layerInterface;
     var l_result: i64 = p_result;
         if jt(jb(l_layerInterface == 0)) {
-            jm_delete_2(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+            jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
             if jexc != 0 { return 0; }
-            jm_putF_3(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(jm_appendint_1(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_REMOVE_(this)), jm_toString_1(StringUtil__s_getInstance_0(), l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
+            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_REMOVE_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
             if jexc != 0 { return 0; }
         } else if jt(l_result) {
             if jt(LayerManagerLogging__sget_removeFailed()) {
-                jm_delete_2(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+                jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
                 if jexc != 0 { return 0; }
-                jm_putF_3(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(jm_appendint_1(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_REMOVE_(this)), jm_getName_0(l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
+                jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_REMOVE_(this)), jm_getName_0(l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
                 if jexc != 0 { return 0; }
             }
         } else {
-            jm_delete_2(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+            jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
             if jexc != 0 { return 0; }
-            jm_putF_3(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(jm_appendint_1(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_DID_NOT_REMOVE(this)), jm_getName_0(l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
+            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_DID_NOT_REMOVE(this)), jm_getName_0(l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
             if jexc != 0 { return 0; }
             LayerManagerLogging__sset_removeFailed(1);
         }
     return 0;
 }
-recursive fn LayerManagerLogging__m_log_1(this: i64, p_layerManager: i64) -> i64 {
+recursive fn LayerManagerLogging__m_log_1__pO(this: i64, p_layerManager: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
-        jm_delete_2(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
         if jexc != 0 { return 0; }
         var l_size: i64 = jm_getSize_0(l_layerManager);
         if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_append_1(jm_append_1(LayerManagerLogging__uget_stringBuilder(this), Integer__s_toHexString_1(jm_hashCode_1(TsUtil__s_getInstance_0(), l_layerManager))), jgetf_COLON_SEP(l_commonSeps));
+        jm_append_1__hS(jm_append_1__hU(LayerManagerLogging__uget_stringBuilder(this), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_layerManager))), jgetf_COLON_SEP(l_commonSeps));
         if jexc != 0 { return 0; }
-        jm_append_1(jm_appendint_1(LayerManagerLogging__uget_stringBuilder(this), l_size), jgetf_COLON_SEP(l_commonSeps));
+        jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), l_size), jgetf_COLON_SEP(l_commonSeps));
         if jexc != 0 { return 0; }
         var l_allBinaryLayer: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70696 = true;
+            var jfirst_N70722 = true;
             loop {
-                if !jfirst_N70696 {
+                if !jfirst_N70722 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70696 = false;
+                jfirst_N70722 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_allBinaryLayer = (jm_getLayerAt_1(l_layerManager, l_index));
+            l_allBinaryLayer = (jm_getLayerAt_1__hI(l_layerManager, l_index));
             if jexc != 0 { break; }
-            jm_append_1(jm_append_1(LayerManagerLogging__uget_stringBuilder(this), jm_getName_0(l_allBinaryLayer)), jgetf_COMMA(l_commonSeps));
+            jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(this), jm_getName_0(l_allBinaryLayer)), jgetf_COMMA(l_commonSeps));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        jm_putF_3(LayerManagerLogging__uget_logUtil(this), jm_toString_0(LayerManagerLogging__uget_stringBuilder(this)), this, LayerManagerLogging__uget_REMOVE(this));
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(LayerManagerLogging__uget_stringBuilder(this)), this, LayerManagerLogging__uget_REMOVE(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LayerManagerLogging__m_clear_0(this: i64) -> i64 {
-        jm_delete_2(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
         if jexc != 0 { return 0; }
-        jm_putF_3(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1(jm_appendint_1(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_CLEAR(this))), this, LayerManagerLogging__uget_CLEAR(this));
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_CLEAR(this))), this, LayerManagerLogging__uget_CLEAR(this));
         if jexc != 0 { return 0; }
     return 0;
 }

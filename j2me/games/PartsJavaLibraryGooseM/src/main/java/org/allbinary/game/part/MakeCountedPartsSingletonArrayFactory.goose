@@ -52,20 +52,20 @@ recursive fn MakeCountedPartsSingletonArrayFactory__s_getInstance_0() -> i64 {
         return MakeCountedPartsSingletonArrayFactory__sget_instance();
     return 0;
 }
-recursive fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1(this: i64, p_partInterfaceArray: i64) -> i64 {
+recursive fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this: i64, p_partInterfaceArray: i64) -> i64 {
     var l_partInterfaceArray: i64 = p_partInterfaceArray;
         MakeCountedPartsSingletonArrayFactory__uset_list(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68406 = true;
+            var jfirst_N68476 = true;
             loop {
-                if !jfirst_N68406 {
+                if !jfirst_N68476 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68406 = false;
+                jfirst_N68476 = false;
                 if !jt(jb(l_index < jr_alen(l_partInterfaceArray))) { break; }
-            jm_add_1(MakeCountedPartsSingletonArrayFactory__uget_list(this), jr_aget(l_partInterfaceArray, l_index));
+            jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), jr_aget(l_partInterfaceArray, l_index));
             if jexc != 0 { break; }
             }
         }
@@ -77,47 +77,47 @@ recursive fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1(this: i64, p_
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68658 = true;
+            var jfirst_N68728 = true;
             loop {
-                if !jfirst_N68658 {
+                if !jfirst_N68728 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68658 = false;
+                jfirst_N68728 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index);
             if jexc != 0 { break; }
-            jm_add_1(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface));
+            jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("Total Parts: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("Total Parts: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_size_0(MakeCountedPartsSingletonArrayFactory__uget_list(this)));
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(MakeCountedPartsSingletonArrayFactory__uget_list(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" Counted: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" Counted: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_size_0(l_countedBasicArrayList));
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_countedBasicArrayList));
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3(MakeCountedPartsSingletonArrayFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings));
+        jm_putF_3__hSOS(MakeCountedPartsSingletonArrayFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings));
         if jexc != 0 { return 0; }
         var l_newPartInterfaceArray: i64 = jr_newArray(jm_size_0(MakeCountedPartsSingletonArrayFactory__uget_list(this)));
         if jexc != 0 { return 0; }
         var l_newSize: i64 = jr_alen(l_newPartInterfaceArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69261 = true;
+            var jfirst_N69331 = true;
             loop {
-                if !jfirst_N69261 {
+                if !jfirst_N69331 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69261 = false;
+                jfirst_N69331 = false;
                 if !jt(jb(l_index < l_newSize)) { break; }
-            jr_aset(l_newPartInterfaceArray, l_index, jm_get_1(MakeCountedPartsSingletonArrayFactory__uget_list(this), l_index));
+            jr_aset(l_newPartInterfaceArray, l_index, jm_get_1__hI(MakeCountedPartsSingletonArrayFactory__uget_list(this), l_index));
             if jexc != 0 { break; }
             }
         }

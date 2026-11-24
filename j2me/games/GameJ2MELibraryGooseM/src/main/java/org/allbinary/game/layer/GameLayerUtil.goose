@@ -39,17 +39,17 @@ recursive fn GameLayerUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameLayerUtil__s_isOnScreen_1(p_layer: i64) -> i64 {
+recursive fn GameLayerUtil__s_isOnScreen_1__pO(p_layer: i64) -> i64 {
     GameLayerUtil__clinit();
     var l_layer: i64 = p_layer;
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_viewPosition: i64 = jm_getViewPosition_0(l_layer);
         if jexc != 0 { return 0; }
-        return GameLayerUtil__s_isInside_8(jm_getX_0(l_viewPosition), jm_getY_0(l_viewPosition), jm_getX2_0(l_viewPosition), jm_getY2_0(l_viewPosition), 0, 0, jm_getLastWidth_0(l_displayInfo), jm_getLastHeight_0(l_displayInfo));
+        return GameLayerUtil__s_isInside_8__hIIIIIIII(jm_getX_0(l_viewPosition), jm_getY_0(l_viewPosition), jm_getX2_0(l_viewPosition), jm_getY2_0(l_viewPosition), 0, 0, jm_getLastWidth_0(l_displayInfo), jm_getLastHeight_0(l_displayInfo));
     return 0;
 }
-recursive fn GameLayerUtil__s_isInside_8(p_rectX1: i64, p_rectY1: i64, p_rectX2: i64, p_rectY2: i64, p_rect2X1: i64, p_rect2Y1: i64, p_rect2X2: i64, p_rect2Y2: i64) -> i64 {
+recursive fn GameLayerUtil__s_isInside_8__pIIIIIIII(p_rectX1: i64, p_rectY1: i64, p_rectX2: i64, p_rectY2: i64, p_rect2X1: i64, p_rect2Y1: i64, p_rect2X2: i64, p_rect2Y2: i64) -> i64 {
     GameLayerUtil__clinit();
     var l_rectX1: i64 = p_rectX1;
     var l_rectY1: i64 = p_rectY1;

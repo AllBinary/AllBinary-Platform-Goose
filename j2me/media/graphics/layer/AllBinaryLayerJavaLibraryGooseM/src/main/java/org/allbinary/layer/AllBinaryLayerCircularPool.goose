@@ -39,21 +39,21 @@ recursive fn AllBinaryLayerCircularPool__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2(this: i64, p_allbinaryLayerFactoryInterface: i64, p_total: i64) -> i64 {
+recursive fn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI(this: i64, p_allbinaryLayerFactoryInterface: i64, p_total: i64) -> i64 {
     var l_allbinaryLayerFactoryInterface: i64 = p_allbinaryLayerFactoryInterface;
     var l_total: i64 = p_total;
-        AllBinaryLayerCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1(l_total));
+        AllBinaryLayerCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_total));
         if jexc != 0 { return 0; }
         AllBinaryLayerCircularPool__uset_OBJECT_ARRAY(this, jr_newArray(l_total));
         if jexc != 0 { return 0; }
         if true {
             var l_localIndex: i64 = 0;
-            var jfirst_N66474 = true;
+            var jfirst_N66485 = true;
             loop {
-                if !jfirst_N66474 {
+                if !jfirst_N66485 {
                     l_localIndex = ji(l_localIndex + 1);
                 }
-                jfirst_N66474 = false;
+                jfirst_N66485 = false;
                 if !jt(jb(l_localIndex < l_total)) { break; }
             jr_aset(AllBinaryLayerCircularPool__uget_OBJECT_ARRAY(this), l_localIndex, jm_getInstance_0(l_allbinaryLayerFactoryInterface));
             if jexc != 0 { break; }

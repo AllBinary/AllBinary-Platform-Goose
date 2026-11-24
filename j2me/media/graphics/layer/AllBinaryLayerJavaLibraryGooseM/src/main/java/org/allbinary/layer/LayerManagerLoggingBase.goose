@@ -38,20 +38,20 @@ recursive fn LayerManagerLoggingBase__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LayerManagerLoggingBase__m_append_1(this: i64, p_layerInterface: i64) -> i64 {
+recursive fn LayerManagerLoggingBase__m_append_1__pO(this: i64, p_layerInterface: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
     return 0;
 }
-recursive fn LayerManagerLoggingBase__m_appendAt_2(this: i64, p_layerInterface: i64, p_index: i64) -> i64 {
+recursive fn LayerManagerLoggingBase__m_appendAt_2__pOI(this: i64, p_layerInterface: i64, p_index: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
     var l_index: i64 = p_index;
     return 0;
 }
-recursive fn LayerManagerLoggingBase__m_remove_1(this: i64, p_layerInterface: i64) -> i64 {
+recursive fn LayerManagerLoggingBase__m_remove_1__pO(this: i64, p_layerInterface: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
     return 0;
 }
-recursive fn LayerManagerLoggingBase__m_removeResult_3(this: i64, p_layerManager: i64, p_layerInterface: i64, p_result: i64) -> i64 {
+recursive fn LayerManagerLoggingBase__m_removeResult_3__pOOZ(this: i64, p_layerManager: i64, p_layerInterface: i64, p_result: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_layerInterface: i64 = p_layerInterface;
     var l_result: i64 = p_result;

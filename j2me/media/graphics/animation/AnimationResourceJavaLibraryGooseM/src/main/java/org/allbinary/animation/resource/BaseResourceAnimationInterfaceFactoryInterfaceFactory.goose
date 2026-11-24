@@ -56,35 +56,35 @@ recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getName_0(
         return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this);
     return 0;
 }
-recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1(this: i64, p_level: i64) -> i64 {
+recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this: i64, p_level: i64) -> i64 {
     var l_level: i64 = p_level;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("Available List of Animations: ")), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings));
+        jm_putF_3__hSOS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Available List of Animations: ")), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_setInitialized_1(this, 1);
+        jm_setInitialized_1__hZ(this, 1);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2(this: i64, p_imageCache: i64, p_level: i64) -> i64 {
+recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this: i64, p_imageCache: i64, p_level: i64) -> i64 {
     var l_imageCache: i64 = p_imageCache;
     var l_level: i64 = p_level;
     return 0;
 }
-recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2(this: i64, p_resource: i64, p_animationInterfaceFactoryInterface: i64) -> i64 {
+recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(this: i64, p_resource: i64, p_animationInterfaceFactoryInterface: i64) -> i64 {
     var l_resource: i64 = p_resource;
     var l_animationInterfaceFactoryInterface: i64 = p_animationInterfaceFactoryInterface;
-        if jt(jm_containsKey_1(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource)) {
-            jthrow(Exception__new_1(jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("Resource Already Created: ")), l_resource))));
+        if jt(jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource)) {
+            jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Already Created: ")), l_resource))));
             if jexc != 0 { return 0; }
         }
-        jm_put_2(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface);
+        jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1(this: i64, p_resource: i64) -> i64 {
+recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS(this: i64, p_resource: i64) -> i64 {
     var l_resource: i64 = p_resource;
-        var l_basicAnimationInterfaceFactoryInterfaceCanBeNull: i64 = jm_get_1(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource);
+        var l_basicAnimationInterfaceFactoryInterfaceCanBeNull: i64 = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource);
         if jexc != 0 { return 0; }
         if jt(jb(l_basicAnimationInterfaceFactoryInterfaceCanBeNull == 0)) {
             return NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY();
@@ -92,9 +92,9 @@ recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getBasicAn
         return l_basicAnimationInterfaceFactoryInterfaceCanBeNull;
     return 0;
 }
-recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1(this: i64, p_resource: i64) -> i64 {
+recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS(this: i64, p_resource: i64) -> i64 {
     var l_resource: i64 = p_resource;
-        var l_rectangleCanBeNull: i64 = jm_get_1(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource);
+        var l_rectangleCanBeNull: i64 = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource);
         if jexc != 0 { return 0; }
         if jt(jb(l_rectangleCanBeNull == 0)) {
             return RectangleFactory__sget_SINGLETON();
@@ -102,16 +102,16 @@ recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectang
         return l_rectangleCanBeNull;
     return 0;
 }
-recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2(this: i64, p_resource: i64, p_rectangle: i64) -> i64 {
+recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(this: i64, p_resource: i64, p_rectangle: i64) -> i64 {
     var l_resource: i64 = p_resource;
     var l_rectangle: i64 = p_rectangle;
-        jm_put_2(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle);
+        jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArrays_1(this: i64, p_resource: i64) -> i64 {
+recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArrays_1__pS(this: i64, p_resource: i64) -> i64 {
     var l_resource: i64 = p_resource;
-        var l_valueCanBeNull: i64 = jm_get_1(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource);
+        var l_valueCanBeNull: i64 = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource);
         if jexc != 0 { return 0; }
         if jt(jb(l_valueCanBeNull != 0)) {
             var l_rectangleArrayOfArrays: i64 = l_valueCanBeNull;
@@ -121,10 +121,10 @@ recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectang
         }
     return 0;
 }
-recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2(this: i64, p_resource: i64, p_rectangleArrayOfArrays: i64) -> i64 {
+recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(this: i64, p_resource: i64, p_rectangleArrayOfArrays: i64) -> i64 {
     var l_resource: i64 = p_resource;
     var l_rectangleArrayOfArrays: i64 = p_rectangleArrayOfArrays;
-        jm_put_2(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
+        jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -132,7 +132,7 @@ recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isFeature_
         return 0;
     return 0;
 }
-recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1(this: i64, p_level: i64) -> i64 {
+recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI(this: i64, p_level: i64) -> i64 {
     var l_level: i64 = p_level;
         var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -144,7 +144,7 @@ recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingL
     return 0;
 }
 recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0(this: i64) -> i64 {
-        return jm_toString_0(jm_append_1(jm_append_1(jm_append_1(jm_append_1(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
     return 0;
 }
 recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getHashtable_0(this: i64) -> i64 {
@@ -159,7 +159,7 @@ recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectang
         return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this);
     return 0;
 }
-recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_setInitialized_1(this: i64, p_initialized: i64) -> i64 {
+recursive fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_setInitialized_1__pZ(this: i64, p_initialized: i64) -> i64 {
     var l_initialized: i64 = p_initialized;
         BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_initialized(this, l_initialized);
     return 0;

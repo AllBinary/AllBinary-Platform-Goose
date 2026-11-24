@@ -38,7 +38,7 @@ recursive fn HighScoresCanvasChangeLevelInputProcessorFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1(this: i64, p_highScoresCanvas: i64) -> i64 {
+recursive fn HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO(this: i64, p_highScoresCanvas: i64) -> i64 {
     var l_highScoresCanvas: i64 = p_highScoresCanvas;
         return HighScoresCanvasLevelChangeInputProcessor__new_1(l_highScoresCanvas);
     return 0;

@@ -73,12 +73,12 @@ recursive fn DirectionUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn DirectionUtil__m_getAngle_1(this: i64, p_direction: i64) -> i64 {
+recursive fn DirectionUtil__m_getAngle_1__pO(this: i64, p_direction: i64) -> i64 {
     var l_direction: i64 = p_direction;
         return jr_aget(DirectionUtil__uget_directionArray2(this), jm_getValue_0(l_direction));
     return 0;
 }
-recursive fn DirectionUtil__m_getFrameAngle_1(this: i64, p_direction: i64) -> i64 {
+recursive fn DirectionUtil__m_getFrameAngle_1__pO(this: i64, p_direction: i64) -> i64 {
     var l_direction: i64 = p_direction;
         return jr_aget(DirectionUtil__uget_directionArray(this), jm_getValue_0(l_direction));
     return 0;

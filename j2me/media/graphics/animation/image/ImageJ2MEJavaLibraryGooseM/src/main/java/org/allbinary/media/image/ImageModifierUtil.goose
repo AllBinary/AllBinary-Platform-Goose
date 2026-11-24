@@ -47,33 +47,33 @@ recursive fn ImageModifierUtil__s_getInstanceOrCreate_0() -> i64 {
         return ImageModifierUtil__sget_instance();
     return 0;
 }
-recursive fn ImageModifierUtil__m_setColor_4(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_basicColor: i64) -> i64 {
+recursive fn ImageModifierUtil__m_setColor_4__pOOIO(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_basicColor: i64) -> i64 {
     var l_unusedOriginalImage: i64 = p_unusedOriginalImage;
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
     var l_basicColor: i64 = p_basicColor;
     return 0;
 }
-recursive fn ImageModifierUtil__m_changeColor_4(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_basicColor: i64) -> i64 {
+recursive fn ImageModifierUtil__m_changeColor_4__pOOIO(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_basicColor: i64) -> i64 {
     var l_unusedOriginalImage: i64 = p_unusedOriginalImage;
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
     var l_basicColor: i64 = p_basicColor;
     return 0;
 }
-recursive fn ImageModifierUtil__m_setAlpha_4(this: i64, p_originalImage: i64, p_image: i64, p_imageIndex: i64, p_alphaInt: i64) -> i64 {
+recursive fn ImageModifierUtil__m_setAlpha_4__pOOII(this: i64, p_originalImage: i64, p_image: i64, p_imageIndex: i64, p_alphaInt: i64) -> i64 {
     var l_originalImage: i64 = p_originalImage;
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
     var l_alphaInt: i64 = p_alphaInt;
     return 0;
 }
-recursive fn ImageModifierUtil__m_getImageArray_1(this: i64, p_originalImageArray: i64) -> i64 {
+recursive fn ImageModifierUtil__m_getImageArray_1__pA(this: i64, p_originalImageArray: i64) -> i64 {
     var l_originalImageArray: i64 = p_originalImageArray;
         return l_originalImageArray;
     return 0;
 }
-recursive fn ImageModifierUtil__m_handleImage_3(this: i64, p_imageArray: i64, p_index: i64, p_image: i64) -> i64 {
+recursive fn ImageModifierUtil__m_handleImage_3__pAIO(this: i64, p_imageArray: i64, p_index: i64, p_image: i64) -> i64 {
     var l_imageArray: i64 = p_imageArray;
     var l_index: i64 = p_index;
     var l_image: i64 = p_image;

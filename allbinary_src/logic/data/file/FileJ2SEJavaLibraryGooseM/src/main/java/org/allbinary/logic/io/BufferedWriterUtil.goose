@@ -56,76 +56,76 @@ recursive fn BufferedWriterUtil__s_getInstance_0() -> i64 {
         return BufferedWriterUtil__sget_instance();
     return 0;
 }
-recursive fn BufferedWriterUtil__m_overwrite_2(this: i64, p_path: i64, p_data: i64) -> i64 {
+recursive fn BufferedWriterUtil__m_overwrite_2__pSS(this: i64, p_path: i64, p_data: i64) -> i64 {
     var l_path: i64 = p_path;
     var l_data: i64 = p_data;
-        var l_abFile: i64 = AbFile__s_createAbFile_1(l_path);
+        var l_abFile: i64 = AbFile__s_createAbFile_1__hS(l_path);
         if jexc != 0 { return 0; }
         if jt(jm_exists_0(l_abFile)) {
-            jm_putF_3(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), l_path), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
+            jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), l_path), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
             jm_delete_0(l_abFile);
             if jexc != 0 { return 0; }
         } else {
-            var l_name: i64 = jm_removeNameFromPath_1(AbPathData__s_getInstance_0(), l_path);
+            var l_name: i64 = jm_removeNameFromPath_1__hS(AbPathData__s_getInstance_0(), l_path);
             if jexc != 0 { return 0; }
-            var l_abFileDirectory: i64 = AbFile__s_createAbFile_1(l_name);
+            var l_abFileDirectory: i64 = AbFile__s_createAbFile_1__hS(l_name);
             if jexc != 0 { return 0; }
             if jt(jm_exists_0(l_abFileDirectory)) {
             } else {
                 var l_stringBuilder: i64 = StringMaker__new_0();
                 if jexc != 0 { return 0; }
-                jm_putF_3(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(jm_append_1(l_stringBuilder, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))), jgetf_COLON_SEP(BufferedWriterUtil__uget_commonLabels(this))), l_name)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
+                jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuilder, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))), jgetf_COLON_SEP(BufferedWriterUtil__uget_commonLabels(this))), l_name)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
                 var l_result: i64 = jm_mkdirs_0(l_abFileDirectory);
                 if jexc != 0 { return 0; }
-                jm_delete_2(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
+                jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
                 if jexc != 0 { return 0; }
-                jm_putF_3(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_appendboolean_1(jm_append_1(l_stringBuilder, jgetf_RESULT_(BufferedWriterUtil__uget_commonLabels(this))), l_result)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
+                jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringBuilder, jgetf_RESULT_(BufferedWriterUtil__uget_commonLabels(this))), l_result)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
             }
         }
-        jm_write_2(this, l_abFile, l_data);
+        jm_write_2__hOS(this, l_abFile, l_data);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BufferedWriterUtil__m_overwrite_2(this: i64, p_abFile: i64, p_data: i64) -> i64 {
+recursive fn BufferedWriterUtil__m_overwrite_2__pOS(this: i64, p_abFile: i64, p_data: i64) -> i64 {
     var l_abFile: i64 = p_abFile;
     var l_data: i64 = p_data;
         if jt(jm_exists_0(l_abFile)) {
-            jm_putF_3(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), jm_getPath_0(l_abFile)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
+            jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), jm_getPath_0(l_abFile)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
             jm_delete_0(l_abFile);
             if jexc != 0 { return 0; }
         } else {
-            var l_name: i64 = jm_removeNameFromPath_1(AbPathData__s_getInstance_0(), jm_getAbsolutePath_0(l_abFile));
+            var l_name: i64 = jm_removeNameFromPath_1__hS(AbPathData__s_getInstance_0(), jm_getAbsolutePath_0(l_abFile));
             if jexc != 0 { return 0; }
-            var l_abFileDirectory: i64 = AbFile__s_createAbFile_1(l_name);
+            var l_abFileDirectory: i64 = AbFile__s_createAbFile_1__hS(l_name);
             if jexc != 0 { return 0; }
             if jt(jm_exists_0(l_abFileDirectory)) {
             } else {
                 var l_stringBuilder: i64 = StringMaker__new_0();
                 if jexc != 0 { return 0; }
-                jm_putF_3(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(jm_append_1(l_stringBuilder, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))), jgetf_COLON_SEP(BufferedWriterUtil__uget_commonLabels(this))), l_name)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
+                jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuilder, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))), jgetf_COLON_SEP(BufferedWriterUtil__uget_commonLabels(this))), l_name)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
                 var l_result: i64 = jm_mkdirs_0(l_abFileDirectory);
                 if jexc != 0 { return 0; }
-                jm_delete_2(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
+                jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
                 if jexc != 0 { return 0; }
-                jm_putF_3(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_appendboolean_1(jm_append_1(l_stringBuilder, jgetf_RESULT_(BufferedWriterUtil__uget_commonLabels(this))), l_result)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
+                jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringBuilder, jgetf_RESULT_(BufferedWriterUtil__uget_commonLabels(this))), l_result)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
             }
         }
-        jm_write_2(this, l_abFile, l_data);
+        jm_write_2__hOS(this, l_abFile, l_data);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BufferedWriterUtil__m_write_2(this: i64, p_abFile: i64, p_data: i64) -> i64 {
+recursive fn BufferedWriterUtil__m_write_2__pOS(this: i64, p_abFile: i64, p_data: i64) -> i64 {
     var l_abFile: i64 = p_abFile;
     var l_data: i64 = p_data;
-        var l_fileOut: i64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1(l_abFile)));
+        var l_fileOut: i64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_abFile)));
         if jexc != 0 { return 0; }
-        jm_write_3(l_fileOut, l_data, 0, jm_length_0(l_data));
+        jm_write_3__hSII(l_fileOut, l_data, 0, jm_length_0(l_data));
         if jexc != 0 { return 0; }
         jm_newLine_0(l_fileOut);
         if jexc != 0 { return 0; }

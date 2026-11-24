@@ -36,7 +36,7 @@ recursive fn SoftwareInformation__init_3(this: i64, p_name: i64, p_version: i64,
     SoftwareInformation__initFields(this);
         SoftwareInformation__uset_name(this, l_name);
         SoftwareInformation__uset_version(this, l_version);
-        SoftwareInformation__uset_shortName(this, jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), l_shortName), KotlinUtil__s_getShortName_0())));
+        SoftwareInformation__uset_shortName(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), KotlinUtil__s_getShortName_0())));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -64,13 +64,13 @@ recursive fn SoftwareInformation__m_toString_0(this: i64) -> i64 {
         var l_VERSION: i64 = jr_str("Version: ");
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, l_NAME);
+        jm_append_1__hS(l_stringBuffer, l_NAME);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_getName_0(this));
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, l_VERSION);
+        jm_append_1__hS(l_stringBuffer, l_VERSION);
         if jexc != 0 { return 0; }
         jm_append_1(l_stringBuffer, jr_strOf(jm_getVersion_0(this)));
         if jexc != 0 { return 0; }

@@ -42,7 +42,7 @@ recursive fn OpenGLImageFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn OpenGLImageFactory__m_getInstance_3(this: i64, p_image: i64, p_bitmapFactory: i64, p_textureFactory: i64) -> i64 {
+recursive fn OpenGLImageFactory__m_getInstance_3__pOOO(this: i64, p_image: i64, p_bitmapFactory: i64, p_textureFactory: i64) -> i64 {
     var l_image: i64 = p_image;
     var l_bitmapFactory: i64 = p_bitmapFactory;
     var l_textureFactory: i64 = p_textureFactory;

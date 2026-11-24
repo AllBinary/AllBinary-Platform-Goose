@@ -63,12 +63,12 @@ recursive fn DropLayerFactory__m_getSize_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn DropLayerFactory__m_getRandomInstance_0(this: i64) -> i64 {
-        return jm_getRandom_1(DropLayerFactory__uget_basicArrayListUtil(this), DropLayerFactory__uget_list(this));
+        return jm_getRandom_1__hO(DropLayerFactory__uget_basicArrayListUtil(this), DropLayerFactory__uget_list(this));
     return 0;
 }
-recursive fn DropLayerFactory__m_add_1(this: i64, p_layerInterfaceFactoryInterface: i64) -> i64 {
+recursive fn DropLayerFactory__m_add_1__pO(this: i64, p_layerInterfaceFactoryInterface: i64) -> i64 {
     var l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
-        jm_add_1(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+        jm_add_1__hO(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
         if jexc != 0 { return 0; }
     return 0;
 }

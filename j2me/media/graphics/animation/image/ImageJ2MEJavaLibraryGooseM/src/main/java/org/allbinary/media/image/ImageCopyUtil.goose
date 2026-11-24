@@ -63,22 +63,22 @@ recursive fn ImageCopyUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ImageCopyUtil__m_createImageForRotation_1(this: i64, p_originalImage: i64) -> i64 {
+recursive fn ImageCopyUtil__m_createImageForRotation_1__pO(this: i64, p_originalImage: i64) -> i64 {
     var l_originalImage: i64 = p_originalImage;
-        return jm_createImage_1(this, l_originalImage);
+        return jm_createImage_1__hO(this, l_originalImage);
     return 0;
 }
-recursive fn ImageCopyUtil__m_createImage_1(this: i64, p_originalImage: i64) -> i64 {
+recursive fn ImageCopyUtil__m_createImage_1__pO(this: i64, p_originalImage: i64) -> i64 {
     var l_originalImage: i64 = p_originalImage;
-        if jt(jnot(jm_isFeature_1(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) {
-            jm_put_4(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0());
+        if jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) {
+            jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0());
             if jexc != 0 { return 0; }
             return l_originalImage;
         }
-        var l_image: i64 = jm_createImageWH_2(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage));
+        var l_image: i64 = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage));
         if jexc != 0 { return 0; }
         if jt(jm_isMutable_0(l_image)) {
-            jm_drawImage_4(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this));
+            jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this));
             if jexc != 0 { return 0; }
             return l_image;
         } else {
@@ -87,18 +87,18 @@ recursive fn ImageCopyUtil__m_createImage_1(this: i64, p_originalImage: i64) -> 
         }
     return 0;
 }
-recursive fn ImageCopyUtil__m_createImageScale_3(this: i64, p_originalImage: i64, p_canvasScale: i64, p_resize: i64) -> i64 {
+recursive fn ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p_canvasScale: i64, p_resize: i64) -> i64 {
     var l_originalImage: i64 = p_originalImage;
     var l_canvasScale: i64 = p_canvasScale;
     var l_resize: i64 = p_resize;
-        if jt(jnot(jm_isFeature_1(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) {
-            jm_put_4(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0());
+        if jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) {
+            jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0());
             if jexc != 0 { return 0; }
             return l_originalImage;
         }
-        var l_newWidth: i64 = ji((jd2f(jd(jf(jm_getWidth_0(l_originalImage)) * jf(l_canvasScale)))));
+        var l_newWidth: i64 = jr_d2i((jd2f(jd(jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))) * jf(l_canvasScale)))));
         if jexc != 0 { return 0; }
-        var l_newHeight: i64 = ji((jd2f(jd(jf(jm_getHeight_0(l_originalImage)) * jf(l_canvasScale)))));
+        var l_newHeight: i64 = jr_d2i((jd2f(jd(jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))) * jf(l_canvasScale)))));
         if jexc != 0 { return 0; }
         if jt(l_resize) {
             if jt(jb(l_newWidth < l_newHeight)) {
@@ -108,7 +108,7 @@ recursive fn ImageCopyUtil__m_createImageScale_3(this: i64, p_originalImage: i64
                 l_newHeight = l_newWidth;
             }
         }
-        var l_image: i64 = jm_createImageWH_2(ImageCopyUtil__uget_imageCreationUtil(this), l_newWidth, l_newHeight);
+        var l_image: i64 = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), l_newWidth, l_newHeight);
         if jexc != 0 { return 0; }
         if jt(jm_isMutable_0(l_image)) {
             var l_halfWidthDelta: i64 = jidiv((ji(l_newWidth - jm_getWidth_0(l_originalImage))), 2);
@@ -117,7 +117,7 @@ recursive fn ImageCopyUtil__m_createImageScale_3(this: i64, p_originalImage: i64
             if jexc != 0 { return 0; }
             var l_graphics: i64 = jm_getGraphics_0(l_image);
             if jexc != 0 { return 0; }
-            jm_drawImage_4(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this));
+            jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this));
             if jexc != 0 { return 0; }
             return l_image;
         } else {

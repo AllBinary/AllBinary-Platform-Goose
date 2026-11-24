@@ -45,11 +45,11 @@ recursive fn CustomGravityConstantVelocityMovement__new_2(p_speedBasicDecimal: i
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CustomGravityConstantVelocityMovement__m_process_1(this: i64, p_layer: i64) -> i64 {
+recursive fn CustomGravityConstantVelocityMovement__m_process_1__pO(this: i64, p_layer: i64) -> i64 {
     var l_layer: i64 = p_layer;
-        BasicConstantVelocityMovement__m_process_1(this, l_layer);
+        BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
         if jexc != 0 { return 0; }
-        jm_process_2(CustomGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), CustomGravityConstantVelocityMovement__uget_customGravity(this));
+        jm_process_2__hUI(CustomGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), CustomGravityConstantVelocityMovement__uget_customGravity(this));
         if jexc != 0 { return 0; }
         var l_velocityProperties: i64 = jm_getVelocityProperties_0(this);
         if jexc != 0 { return 0; }

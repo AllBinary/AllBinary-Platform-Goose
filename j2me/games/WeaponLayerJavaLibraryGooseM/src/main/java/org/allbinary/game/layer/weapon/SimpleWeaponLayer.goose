@@ -28,7 +28,7 @@ recursive fn SimpleWeaponLayer__initFields(this: i64) -> i64 {
 }
 recursive fn SimpleWeaponLayer__s_createDestroyed_0() -> i64 {
     SimpleWeaponLayer__clinit();
-        return jm_getInstanceAnimation_1(jm_getProcedural_1(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_THIRD_EXPLOSION_RESOURCE(ExplosionResources__s_getInstance_0())), jm_getInstance_1(NullIndexedAnimationFactory__s_getFactoryInstance_0(), 0));
+        return jm_getInstanceAnimation_1__hU(jm_getProcedural_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_THIRD_EXPLOSION_RESOURCE(ExplosionResources__s_getInstance_0())), jm_getInstance_1__hI(NullIndexedAnimationFactory__s_getFactoryInstance_0(), 0));
     return 0;
 }
 recursive fn SimpleWeaponLayer__init_8(this: i64, p_name: i64, p_remoteInfo: i64, p_multiPlayerType: i64, p_movement: i64, p_animationInterface: i64, p_destroyedAnimationInterface: i64, p_rectangle: i64, p_viewPosition: i64) -> i64 {
@@ -43,7 +43,7 @@ recursive fn SimpleWeaponLayer__init_8(this: i64, p_name: i64, p_remoteInfo: i64
         WeaponLayer__init_8(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition);
         if jexc != 0 { return 0; }
         SimpleWeaponLayer__initFields(this);
-        jm_setCollidableInferface_1(this, CollidableWeaponBehavior__new_1(1));
+        jm_setCollidableInferface_1__hO(this, CollidableWeaponBehavior__new_1(1));
         if jexc != 0 { return 0; }
     return 0;
 }

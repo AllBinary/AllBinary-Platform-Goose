@@ -43,13 +43,13 @@ recursive fn GameKeyFromMotionGestureEventListener__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameKeyFromMotionGestureEventListener__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn GameKeyFromMotionGestureEventListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
-        ForcedLogUtil__s_log_2(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1(this: i64, p_completeMotionGestureInputEvent: i64) -> i64 {
+recursive fn GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this: i64, p_completeMotionGestureInputEvent: i64) -> i64 {
     var l_completeMotionGestureInputEvent: i64 = p_completeMotionGestureInputEvent;
         loop {
             var l_gameKeyCompleteMotionGestureInputEvent: i64 = l_completeMotionGestureInputEvent;
@@ -57,12 +57,12 @@ recursive fn GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInp
             if jexc != 0 { break; }
             if jt(jb(l_gameKeyEvent != GameKeyFromMotionGestureEventListener__uget_previousGameKeyEvent(this))) {
                 if jt(jb(GameKeyFromMotionGestureEventListener__uget_previousGameKeyEvent(this) != GameKeyEvent__sget_NONE())) {
-                    jm_fireEvent_1(UpGameKeyEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__uget_previousGameKeyEvent(this));
+                    jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__uget_previousGameKeyEvent(this));
                     if jexc != 0 { break; }
                 }
                 GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent(this, l_gameKeyEvent);
                 if jt(jb(jt(jb(l_gameKeyEvent != 0)) && jt(jb(l_gameKeyEvent != GameKeyEvent__sget_NONE())))) {
-                    jm_fireEvent_1(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+                    jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
                     if jexc != 0 { break; }
                 }
             }
@@ -73,7 +73,7 @@ recursive fn GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInp
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(GameKeyFromMotionGestureEventListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("onCompleteMotionGestureInputEvent"), l_e);
+            jm_put_4__hSOSU(GameKeyFromMotionGestureEventListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("onCompleteMotionGestureInputEvent"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

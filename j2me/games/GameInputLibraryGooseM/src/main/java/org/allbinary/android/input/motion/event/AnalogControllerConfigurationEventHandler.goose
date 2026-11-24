@@ -51,10 +51,10 @@ recursive fn AnalogControllerConfigurationEventHandler__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AnalogControllerConfigurationEventHandler__m_addListener_1(this: i64, p_analogControllerConfigurationEventListenerInterface: i64) -> i64 {
+recursive fn AnalogControllerConfigurationEventHandler__m_addListener_1__pO(this: i64, p_analogControllerConfigurationEventListenerInterface: i64) -> i64 {
     var l_analogControllerConfigurationEventListenerInterface: i64 = p_analogControllerConfigurationEventListenerInterface;
-        if jt(jnot(jm_contains_1(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface))) {
-            jm_add_1(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface);
+        if jt(jnot(jm_contains_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface))) {
+            jm_add_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface);
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -66,48 +66,48 @@ recursive fn AnalogControllerConfigurationEventHandler__m_removeAllListeners_0(t
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AnalogControllerConfigurationEventHandler__m_removeListener_1(this: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn AnalogControllerConfigurationEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-        jm_remove_1(AnalogControllerConfigurationEventHandler__uget_list(this), l_eventListenerInterface);
+        jm_remove_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_eventListenerInterface);
         if jexc != 0 { return 0; }
-        BasicEventHandler__m_removeListener_1(this, l_eventListenerInterface);
+        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AnalogControllerConfigurationEventHandler__m_fireEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
         if true {
             var l_index: i64 = jm_size_0(AnalogControllerConfigurationEventHandler__uget_list(this));
-            var jfirst_N67225 = true;
+            var jfirst_N67239 = true;
             loop {
-                jfirst_N67225 = false;
+                jfirst_N67239 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_playerGameInput: i64 = jr_aget(jgetf_objectArray(AnalogControllerConfigurationEventHandler__uget_list(this)), l_index);
                 if jexc != 0 { break; }
-                jm_onAnalogControllerConfigurationEvent_1(l_playerGameInput, l_eventObject);
+                jm_onAnalogControllerConfigurationEvent_1__hO(l_playerGameInput, l_eventObject);
                 if jexc != 0 { break; }
                 break;
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e: i64 = jexc;
                 jexc = 0;
-                jm_put_4(AnalogControllerConfigurationEventHandler__uget_logUtil(this), jgetf_EXCEPTION(AnalogControllerConfigurationEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+                jm_put_4__hSOSU(AnalogControllerConfigurationEventHandler__uget_logUtil(this), jgetf_EXCEPTION(AnalogControllerConfigurationEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        BasicEventHandler__m_fireEvent_1(this, l_eventObject);
+        BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AnalogControllerConfigurationEventHandler__m_process_2(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn AnalogControllerConfigurationEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         var l_analogControllerConfigurationEventListenerInterface: i64 = (l_eventListenerInterface);
-        jm_onAnalogControllerConfigurationEvent_1(l_analogControllerConfigurationEventListenerInterface, l_eventObject);
+        jm_onAnalogControllerConfigurationEvent_1__hO(l_analogControllerConfigurationEventListenerInterface, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }

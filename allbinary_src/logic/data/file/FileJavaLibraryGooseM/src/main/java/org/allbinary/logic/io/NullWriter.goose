@@ -42,21 +42,21 @@ recursive fn NullWriter__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NullWriter__m_write_1(this: i64, p_c: i64) -> i64 {
+recursive fn NullWriter__m_write_1__pI(this: i64, p_c: i64) -> i64 {
     var l_c: i64 = p_c;
     return 0;
 }
-recursive fn NullWriter__m_write_3(this: i64, p_cbuf: i64, p_off: i64, p_len: i64) -> i64 {
+recursive fn NullWriter__m_write_3__pAII(this: i64, p_cbuf: i64, p_off: i64, p_len: i64) -> i64 {
     var l_cbuf: i64 = p_cbuf;
     var l_off: i64 = p_off;
     var l_len: i64 = p_len;
     return 0;
 }
-recursive fn NullWriter__m_write_1(this: i64, p_str: i64) -> i64 {
+recursive fn NullWriter__m_write_1__pS(this: i64, p_str: i64) -> i64 {
     var l_str: i64 = p_str;
     return 0;
 }
-recursive fn NullWriter__m_write_3(this: i64, p_str: i64, p_off: i64, p_len: i64) -> i64 {
+recursive fn NullWriter__m_write_3__pSII(this: i64, p_str: i64, p_off: i64, p_len: i64) -> i64 {
     var l_str: i64 = p_str;
     var l_off: i64 = p_off;
     var l_len: i64 = p_len;

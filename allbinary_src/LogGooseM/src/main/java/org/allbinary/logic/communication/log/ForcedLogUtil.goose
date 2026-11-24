@@ -38,7 +38,7 @@ recursive fn ForcedLogUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ForcedLogUtil__s_log_2(p_message: i64, p_anyType: i64) -> i64 {
+recursive fn ForcedLogUtil__s_log_2__pSO(p_message: i64, p_anyType: i64) -> i64 {
     ForcedLogUtil__clinit();
     var l_message: i64 = p_message;
     var l_anyType: i64 = p_anyType;
@@ -50,7 +50,7 @@ recursive fn ForcedLogUtil__s_log_2(p_message: i64, p_anyType: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4(jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), l_anyType, jr_str("log"), l_e);
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), l_anyType, jr_str("log"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

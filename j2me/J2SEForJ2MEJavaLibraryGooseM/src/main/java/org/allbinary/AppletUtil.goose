@@ -48,7 +48,7 @@ recursive fn AppletUtil__s_setApplet_0() -> i64 {
         AppletUtil__sset_applet(1);
     return 0;
 }
-recursive fn AppletUtil__s_isAppletLoader_1(p_anyType: i64) -> i64 {
+recursive fn AppletUtil__s_isAppletLoader_1__pO(p_anyType: i64) -> i64 {
     AppletUtil__clinit();
     var l_anyType: i64 = p_anyType;
         return AppletUtil__sget_applet();

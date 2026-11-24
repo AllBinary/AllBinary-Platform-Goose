@@ -77,7 +77,7 @@ recursive fn OpenGLCapabilities__m_isInitialized_0(this: i64) -> i64 {
         return 1;
     return 0;
 }
-recursive fn OpenGLCapabilities__m_initCapabilities_1(this: i64, p_gl: i64) -> i64 {
+recursive fn OpenGLCapabilities__m_initCapabilities_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
     return 0;
 }
@@ -93,7 +93,7 @@ recursive fn OpenGLCapabilities__m_isVertexBufferObjectSupport_0(this: i64) -> i
         return 0;
     return 0;
 }
-recursive fn OpenGLCapabilities__m_isTextureSizeValid_1(this: i64, p_widthAndHeight: i64) -> i64 {
+recursive fn OpenGLCapabilities__m_isTextureSizeValid_1__pI(this: i64, p_widthAndHeight: i64) -> i64 {
     var l_widthAndHeight: i64 = p_widthAndHeight;
         return 1;
     return 0;

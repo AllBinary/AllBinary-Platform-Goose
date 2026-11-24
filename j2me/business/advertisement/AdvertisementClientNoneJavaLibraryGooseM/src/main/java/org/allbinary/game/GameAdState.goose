@@ -31,7 +31,7 @@ recursive fn GameAdState__init_1(this: i64, p_adConfiguration: i64) -> i64 {
         GameAdStateBase__init_1(this, l_adConfiguration);
         if jexc != 0 { return 0; }
         GameAdState__initFields(this);
-        jm_addListenerInterface_1(VirtualKeyboardEventHandler__s_getInstance_0(), this);
+        jm_addListenerInterface_1__hO(VirtualKeyboardEventHandler__s_getInstance_0(), this);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -42,13 +42,13 @@ recursive fn GameAdState__new_1(p_adConfiguration: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameAdState__m_onVirtualKeyboardEvent_1(this: i64, p_virtualKeyboardEvent: i64) -> i64 {
+recursive fn GameAdState__m_onVirtualKeyboardEvent_1__pO(this: i64, p_virtualKeyboardEvent: i64) -> i64 {
     var l_virtualKeyboardEvent: i64 = p_virtualKeyboardEvent;
     return 0;
 }
-recursive fn GameAdState__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn GameAdState__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
-        GameAdStateBase__m_onEvent_1(this, l_eventObject);
+        GameAdStateBase__m_onEvent_1__hO(this, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }

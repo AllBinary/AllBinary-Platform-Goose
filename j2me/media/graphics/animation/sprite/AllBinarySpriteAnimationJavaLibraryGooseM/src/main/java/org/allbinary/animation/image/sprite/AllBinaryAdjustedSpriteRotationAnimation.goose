@@ -47,13 +47,13 @@ recursive fn AllBinaryAdjustedSpriteRotationAnimation__new_5(p_sprite: i64, p_im
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3(this: i64, p_g: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(this: i64, p_g: i64, p_x: i64, p_y: i64) -> i64 {
     var l_g: i64 = p_g;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_setPosition_2(AllBinaryAdjustedSpriteRotationAnimation__uget_sprite(this), ji(l_x + AllBinaryAdjustedSpriteRotationAnimation__uget_dx(this)), ji(l_y + AllBinaryAdjustedSpriteRotationAnimation__uget_dy(this)));
+        jm_setPosition_2__hII(AllBinaryAdjustedSpriteRotationAnimation__uget_sprite(this), ji(l_x + AllBinaryAdjustedSpriteRotationAnimation__uget_dx(this)), ji(l_y + AllBinaryAdjustedSpriteRotationAnimation__uget_dy(this)));
         if jexc != 0 { return 0; }
-        jm_paint_1(this, l_g);
+        jm_paint_1__hO(this, l_g);
         if jexc != 0 { return 0; }
     return 0;
 }

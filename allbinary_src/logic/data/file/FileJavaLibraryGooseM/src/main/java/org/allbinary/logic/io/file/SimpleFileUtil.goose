@@ -75,14 +75,14 @@ recursive fn SimpleFileUtil__s_nullReader_0() -> i64 {
         return NullReader__sget_NULL_READER();
     return 0;
 }
-recursive fn SimpleFileUtil__m_loadFileAsList_3(this: i64, p_inputStream: i64, p_max: i64, p_byteArray1: i64) -> i64 {
+recursive fn SimpleFileUtil__m_loadFileAsList_3__pOIA(this: i64, p_inputStream: i64, p_max: i64, p_byteArray1: i64) -> i64 {
     var l_inputStream: i64 = p_inputStream;
     var l_max: i64 = p_max;
     var l_byteArray1: i64 = p_byteArray1;
-        return jm_loadFileAsListReturnLine_4(this, l_inputStream, l_max, l_byteArray1, 0);
+        return jm_loadFileAsListReturnLine_4__hOIAI(this, l_inputStream, l_max, l_byteArray1, 0);
     return 0;
 }
-recursive fn SimpleFileUtil__m_loadFileAsListReturnLine_4(this: i64, p_inputStream: i64, p_max: i64, p_byteArray1: i64, p_includeReturnLine: i64) -> i64 {
+recursive fn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this: i64, p_inputStream: i64, p_max: i64, p_byteArray1: i64, p_includeReturnLine: i64) -> i64 {
     var l_inputStream: i64 = p_inputStream;
     var l_max: i64 = p_max;
     var l_byteArray1: i64 = p_byteArray1;
@@ -96,18 +96,18 @@ recursive fn SimpleFileUtil__m_loadFileAsListReturnLine_4(this: i64, p_inputStre
         loop {
             var l_outputStream2: i64 = ByteArrayOutputStream__new_1(l_max);
             if jexc != 0 { break; }
-            l_byteArray = jm_getByteArray_3(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1);
+            l_byteArray = jm_getByteArray_3__hOOA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1);
             if jexc != 0 { break; }
-            jm_close_1(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
+            jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_close_1(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
+            jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
             if jexc != 0 { return 0; }
-            jm_put_4(SimpleFileUtil__uget_logUtil(this), jgetf_EXCEPTION(SimpleFileUtil__uget_commonStrings(this)), this, jgetf_ADD(SimpleFileUtil__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSU(SimpleFileUtil__uget_logUtil(this), jgetf_EXCEPTION(SimpleFileUtil__uget_commonStrings(this)), this, jgetf_ADD(SimpleFileUtil__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -133,7 +133,7 @@ recursive fn SimpleFileUtil__m_loadFileAsListReturnLine_4(this: i64, p_inputStre
             }
             var l_s: i64 = jr_newString3(l_byteArray, l_startIndex, (ji(ji(ji(l_index + l_includeReturnLine) - l_returnLine) - l_startIndex)));
             if jexc != 0 { break; }
-            jm_add_1(l_stringList, l_s);
+            jm_add_1__hS(l_stringList, l_s);
             if jexc != 0 { break; }
             l_index = ji(l_index + 1);
         }
@@ -141,19 +141,19 @@ recursive fn SimpleFileUtil__m_loadFileAsListReturnLine_4(this: i64, p_inputStre
         return l_stringList;
     return 0;
 }
-recursive fn SimpleFileUtil__m_createStringFromArrayOfStrings_1(this: i64, p_stringArray: i64) -> i64 {
+recursive fn SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this: i64, p_stringArray: i64) -> i64 {
     var l_stringArray: i64 = p_stringArray;
         var l_stringMaker: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_stringArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69190 = true;
+            var jfirst_N69204 = true;
             loop {
-                if !jfirst_N69190 {
+                if !jfirst_N69204 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69190 = false;
+                jfirst_N69204 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_append_1(l_stringMaker, jr_strOf(jr_aget(l_stringArray, l_index)));
             if jexc != 0 { break; }

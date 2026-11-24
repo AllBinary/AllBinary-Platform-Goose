@@ -41,12 +41,12 @@ recursive fn InputProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn InputProcessor__m_keyPressedByDevice_2(this: i64, p_keyCode: i64, p_deviceId: i64) -> i64 {
+recursive fn InputProcessor__m_keyPressedByDevice_2__pII(this: i64, p_keyCode: i64, p_deviceId: i64) -> i64 {
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
     return 0;
 }
-recursive fn InputProcessor__m_keyReleasedByDevice_3(this: i64, p_canvas: i64, p_keyCode: i64, p_deviceId: i64) -> i64 {
+recursive fn InputProcessor__m_keyReleasedByDevice_3__pOII(this: i64, p_canvas: i64, p_keyCode: i64, p_deviceId: i64) -> i64 {
     var l_canvas: i64 = p_canvas;
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;

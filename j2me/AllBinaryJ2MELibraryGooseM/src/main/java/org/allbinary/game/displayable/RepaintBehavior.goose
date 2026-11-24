@@ -52,17 +52,17 @@ recursive fn RepaintBehavior__s_getInstance_0() -> i64 {
         return RepaintBehavior__sget_instance();
     return 0;
 }
-recursive fn RepaintBehavior__m_repaint_1(this: i64, p_canvas: i64) -> i64 {
+recursive fn RepaintBehavior__m_repaint_1__pO(this: i64, p_canvas: i64) -> i64 {
     var l_canvas: i64 = p_canvas;
     return 0;
 }
-recursive fn RepaintBehavior__m_onChangeRepaint_1(this: i64, p_canvas: i64) -> i64 {
+recursive fn RepaintBehavior__m_onChangeRepaint_1__pO(this: i64, p_canvas: i64) -> i64 {
     var l_canvas: i64 = p_canvas;
         var l_features: i64 = Features__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_openGLFeatureFactory: i64 = OpenGLFeatureFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jm_isFeature_1(l_features, jgetf_OPENGL(l_openGLFeatureFactory))) {
+        if jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory))) {
             jm_process_0(DisplayInfoSingleton__s_getInstance_0());
             if jexc != 0 { return 0; }
         } else {

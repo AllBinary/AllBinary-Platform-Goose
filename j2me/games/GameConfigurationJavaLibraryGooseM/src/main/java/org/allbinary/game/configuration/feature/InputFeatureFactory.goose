@@ -62,7 +62,7 @@ recursive fn InputFeatureFactory__new_0() -> i64 {
 recursive fn InputFeatureFactory__m_isSingleKeyProcessing_0(this: i64) -> i64 {
         var l_features: i64 = Features__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jm_isFeature_1(l_features, InputFeatureFactory__uget_SINGLE_KEY_REPEAT_PRESS(this))) || jt(jm_isFeature_1(l_features, InputFeatureFactory__uget_SINGLE_KEY_PRESS(this))))) {
+        if jt(jb(jt(jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_REPEAT_PRESS(this))) || jt(jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_PRESS(this))))) {
             return 1;
         } else {
             return 0;

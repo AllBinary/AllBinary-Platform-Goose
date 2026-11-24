@@ -50,7 +50,7 @@ recursive fn OpenGLESImageExclusionUtil__s_getInstance_0() -> i64 {
         return OpenGLESImageExclusionUtil__sget_instance();
     return 0;
 }
-recursive fn OpenGLESImageExclusionUtil__m_isCustomScaling_1(this: i64, p_image: i64) -> i64 {
+recursive fn OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this: i64, p_image: i64) -> i64 {
     var l_image: i64 = p_image;
         return 0;
     return 0;

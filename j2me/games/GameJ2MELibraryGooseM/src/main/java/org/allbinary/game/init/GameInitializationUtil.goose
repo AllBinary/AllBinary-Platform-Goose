@@ -45,52 +45,52 @@ recursive fn GameInitializationUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameInitializationUtil__m_initDemo_3(this: i64, p_abeClientInformation: i64, p_canvas: i64, p_gameInitializationInterfaceFactoryInterface: i64) -> i64 {
+recursive fn GameInitializationUtil__m_initDemo_3__pOOO(this: i64, p_abeClientInformation: i64, p_canvas: i64, p_gameInitializationInterfaceFactoryInterface: i64) -> i64 {
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_canvas: i64 = p_canvas;
     var l_gameInitializationInterfaceFactoryInterface: i64 = p_gameInitializationInterfaceFactoryInterface;
         var l_mainFeatureFactory: i64 = MainFeatureFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jm_isChangedFeature_1(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(l_mainFeatureFactory))) {
+        if jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(l_mainFeatureFactory))) {
             var l_gameInitializationInterface: i64 = jm_getInstance_0(l_gameInitializationInterfaceFactoryInterface);
             if jexc != 0 { return 0; }
             var l_features: i64 = Features__s_getInstance_0();
             if jexc != 0 { return 0; }
-            if jt(jm_isFeature_1(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory))) {
-                jm_initGame_3(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface);
+            if jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory))) {
+                jm_initGame_3__hOOO(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface);
                 if jexc != 0 { return 0; }
-            } else if jt(jm_isFeature_1(l_features, jgetf_LOAD_ONDEMAND(l_mainFeatureFactory))) {
+            } else if jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(l_mainFeatureFactory))) {
                 var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_init_3(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)));
+                jm_init_3__hOUI(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)));
                 if jexc != 0 { return 0; }
-                jm_setResourceLoadingLevel_1(GameInitializationUtil__uget_EVENT(this), jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory));
+                jm_setResourceLoadingLevel_1__hU(GameInitializationUtil__uget_EVENT(this), jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory));
                 if jexc != 0 { return 0; }
             } else {
                 jthrow(Exception__new_1(jr_str("No Loading Feature Available")));
                 if jexc != 0 { return 0; }
             }
-            jm_fireEvent_1(GameInitializedEventHandler__s_getInstance_0(), GameInitializationUtil__uget_EVENT(this));
+            jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), GameInitializationUtil__uget_EVENT(this));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn GameInitializationUtil__m_initGame_3(this: i64, p_abeClientInformation: i64, p_canvas: i64, p_gameInitializationInterfaceFactoryInterface: i64) -> i64 {
+recursive fn GameInitializationUtil__m_initGame_3__pOOO(this: i64, p_abeClientInformation: i64, p_canvas: i64, p_gameInitializationInterfaceFactoryInterface: i64) -> i64 {
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_canvas: i64 = p_canvas;
     var l_gameInitializationInterfaceFactoryInterface: i64 = p_gameInitializationInterfaceFactoryInterface;
-        if jt(jm_isChangedFeature_1(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()))) {
+        if jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()))) {
             var l_gameInitializationInterface: i64 = jm_getInstance_0(l_gameInitializationInterfaceFactoryInterface);
             if jexc != 0 { return 0; }
             var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_init_3(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)));
+            jm_init_3__hOUI(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)));
             if jexc != 0 { return 0; }
-            jm_setResourceLoadingLevel_1(GameInitializationUtil__uget_EVENT(this), jgetf_LOAD_ALL(l_resourceLoadingLevelFactory));
+            jm_setResourceLoadingLevel_1__hU(GameInitializationUtil__uget_EVENT(this), jgetf_LOAD_ALL(l_resourceLoadingLevelFactory));
             if jexc != 0 { return 0; }
-            jm_fireEvent_1(GameInitializedEventHandler__s_getInstance_0(), GameInitializationUtil__uget_EVENT(this));
+            jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), GameInitializationUtil__uget_EVENT(this));
             if jexc != 0 { return 0; }
-            jm_remove_1(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()));
+            jm_remove_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
         }
     return 0;

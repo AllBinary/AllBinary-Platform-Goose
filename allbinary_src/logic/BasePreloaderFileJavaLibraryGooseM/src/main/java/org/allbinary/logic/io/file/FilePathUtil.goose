@@ -39,7 +39,7 @@ recursive fn FilePathUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn FilePathUtil__s_adjust_1(p_path: i64) -> i64 {
+recursive fn FilePathUtil__s_adjust_1__pS(p_path: i64) -> i64 {
     FilePathUtil__clinit();
     var l_path: i64 = p_path;
         var l_abPathData: i64 = AbPathData__s_getInstance_0();
@@ -48,7 +48,7 @@ recursive fn FilePathUtil__s_adjust_1(p_path: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_filePathData: i64 = FilePathData__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jm_isEmpty_1(l_stringValidationUtil, l_path)) {
+        if jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_path)) {
             return jgetf_PATH_START(l_filePathData);
         }
         l_path = String__m_replaceChar_2(l_path, jgetf_SEPARATORCHAR(l_abPathData), jgetf_SEPARATORCHAR(l_filePathData));

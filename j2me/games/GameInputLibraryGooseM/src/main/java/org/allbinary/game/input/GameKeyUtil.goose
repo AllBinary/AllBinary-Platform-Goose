@@ -42,7 +42,7 @@ recursive fn GameKeyUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameKeyUtil__m_isDirectionKey_1(this: i64, p_key: i64) -> i64 {
+recursive fn GameKeyUtil__m_isDirectionKey_1__pI(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
         if jt(jb(jt(jb(jt(jb(jt(jb(l_key == Canvas__sget_UP())) || jt(jb(l_key == Canvas__sget_DOWN())))) || jt(jb(l_key == Canvas__sget_LEFT())))) || jt(jb(l_key == Canvas__sget_RIGHT())))) {
             return 1;

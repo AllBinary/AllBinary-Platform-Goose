@@ -29,7 +29,7 @@ recursive fn LockedFeatureNotificationUtil__clinit() -> i64 {
     return 0;
 }
 recursive fn LockedFeatureNotificationUtil__initFields(this: i64) -> i64 {
-    LockedFeatureNotificationUtil__uset_gameNotificationEvent(this, GameNotificationEvent__new_5(this, jgetf_LOCKED(LicenseStrings__s_getInstance_0()), jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 3), jgetf_RED(BasicColorFactory__s_getInstance_0()), jgetf_FALSE(BooleanFactory__s_getInstance_0())));
+    LockedFeatureNotificationUtil__uset_gameNotificationEvent(this, GameNotificationEvent__new_5(this, jgetf_LOCKED(LicenseStrings__s_getInstance_0()), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 3), jgetf_RED(BasicColorFactory__s_getInstance_0()), jgetf_FALSE(BooleanFactory__s_getInstance_0())));
     if jexc != 0 { return 0; }
     return 0;
 }
@@ -51,19 +51,19 @@ recursive fn LockedFeatureNotificationUtil__s_getInstance_0() -> i64 {
     return 0;
 }
 recursive fn LockedFeatureNotificationUtil__m_fire_0(this: i64) -> i64 {
-        jm_add_1(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
         if jexc != 0 { return 0; }
-        jm_fireEvent_1(GameNotificationEventHandler__s_getInstance_0(), LockedFeatureNotificationUtil__uget_gameNotificationEvent(this));
+        jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), LockedFeatureNotificationUtil__uget_gameNotificationEvent(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LockedFeatureNotificationUtil__m_fireWithColor_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn LockedFeatureNotificationUtil__m_fireWithColor_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
-        jm_add_1(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
         if jexc != 0 { return 0; }
-        jm_setBasicColorP_1(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor);
+        jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor);
         if jexc != 0 { return 0; }
-        jm_fireEvent_1(GameNotificationEventHandler__s_getInstance_0(), LockedFeatureNotificationUtil__uget_gameNotificationEvent(this));
+        jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), LockedFeatureNotificationUtil__uget_gameNotificationEvent(this));
         if jexc != 0 { return 0; }
     return 0;
 }

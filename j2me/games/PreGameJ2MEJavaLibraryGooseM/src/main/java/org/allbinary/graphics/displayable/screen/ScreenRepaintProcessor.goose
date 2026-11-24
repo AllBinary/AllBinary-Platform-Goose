@@ -43,7 +43,7 @@ recursive fn ScreenRepaintProcessor__new_1(p_displayable: i64) -> i64 {
     return this;
 }
 recursive fn ScreenRepaintProcessor__m_process_0(this: i64) -> i64 {
-        ScreenRepaintUtil__s_repaint_1(ScreenRepaintProcessor__uget_displayable(this));
+        ScreenRepaintUtil__s_repaint_1__hO(ScreenRepaintProcessor__uget_displayable(this));
         if jexc != 0 { return 0; }
     return 0;
 }

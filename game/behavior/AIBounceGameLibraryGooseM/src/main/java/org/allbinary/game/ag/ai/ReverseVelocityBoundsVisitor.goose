@@ -57,28 +57,28 @@ recursive fn ReverseVelocityBoundsVisitor__m_getY_0(this: i64) -> i64 {
 }
 recursive fn ReverseVelocityBoundsVisitor__m_minX_0(this: i64) -> i64 {
         if jt(jb(jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this))) < 0)) {
-            jm_multiplyint_1(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), (-1));
+            jm_multiplyint_1__hI(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), (-1));
         if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn ReverseVelocityBoundsVisitor__m_maxX_0(this: i64) -> i64 {
         if jt(jb(jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this))) > 0)) {
-            jm_multiplyint_1(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), (-1));
+            jm_multiplyint_1__hI(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), (-1));
         if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn ReverseVelocityBoundsVisitor__m_minY_0(this: i64) -> i64 {
         if jt(jb(jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this))) < 0)) {
-            jm_multiplyint_1(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), (-1));
+            jm_multiplyint_1__hI(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), (-1));
         if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn ReverseVelocityBoundsVisitor__m_maxY_0(this: i64) -> i64 {
         if jt(jb(jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this))) > 0)) {
-            jm_multiplyint_1(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), (-1));
+            jm_multiplyint_1__hI(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), (-1));
         if jexc != 0 { return 0; }
         }
     return 0;

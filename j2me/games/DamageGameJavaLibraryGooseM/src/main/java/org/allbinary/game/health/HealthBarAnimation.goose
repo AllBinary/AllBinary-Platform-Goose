@@ -59,7 +59,7 @@ recursive fn HealthBarAnimation__new_2(p_layerInterface: i64, p_location: i64) -
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HealthBarAnimation__m_onHealthChange_1(this: i64, p_newX2: i64) -> i64 {
+recursive fn HealthBarAnimation__m_onHealthChange_1__pI(this: i64, p_newX2: i64) -> i64 {
     var l_newX2: i64 = p_newX2;
         HealthBarAnimation__uset_x2(this, l_newX2);
         var l_quarter: i64 = (jishr(jm_getWidth_0(HealthBarAnimation__uget_allbinaryLayer(this)), 2));

@@ -46,7 +46,7 @@ recursive fn AnalogLocationInput__m_getRz_0(this: i64) -> i64 {
         return AnalogLocationInput__uget_rz(this);
     return 0;
 }
-recursive fn AnalogLocationInput__m_setRz_1(this: i64, p_rz: i64) -> i64 {
+recursive fn AnalogLocationInput__m_setRz_1__pI(this: i64, p_rz: i64) -> i64 {
     var l_rz: i64 = p_rz;
         AnalogLocationInput__uset_rz(this, l_rz);
     return 0;
@@ -55,7 +55,7 @@ recursive fn AnalogLocationInput__m_getRightTrigger_0(this: i64) -> i64 {
         return AnalogLocationInput__uget_rightTrigger(this);
     return 0;
 }
-recursive fn AnalogLocationInput__m_setRightTrigger_1(this: i64, p_rightTrigger: i64) -> i64 {
+recursive fn AnalogLocationInput__m_setRightTrigger_1__pI(this: i64, p_rightTrigger: i64) -> i64 {
     var l_rightTrigger: i64 = p_rightTrigger;
         AnalogLocationInput__uset_rightTrigger(this, l_rightTrigger);
     return 0;
@@ -64,7 +64,7 @@ recursive fn AnalogLocationInput__m_getLeftTrigger_0(this: i64) -> i64 {
         return AnalogLocationInput__uget_leftTrigger(this);
     return 0;
 }
-recursive fn AnalogLocationInput__m_setLeftTrigger_1(this: i64, p_leftTrigger: i64) -> i64 {
+recursive fn AnalogLocationInput__m_setLeftTrigger_1__pI(this: i64, p_leftTrigger: i64) -> i64 {
     var l_leftTrigger: i64 = p_leftTrigger;
         AnalogLocationInput__uset_leftTrigger(this, l_leftTrigger);
     return 0;

@@ -49,21 +49,21 @@ recursive fn DemoCanvasBasicStartInputProcessor__m_processInputList_0(this: i64)
         var l_gameKeyEvent: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69331 = true;
+            var jfirst_N70408 = true;
             loop {
-                if !jfirst_N69331 {
+                if !jfirst_N70408 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69331 = false;
+                jfirst_N70408 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
-            jm_putF_3(DemoCanvasBasicStartInputProcessor__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("Start GameKey: ")), jm_toString_1(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()));
+            jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Start GameKey: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        jm_commandAction_2(jm_getCustomCommandListener_0(jm_getCanvas_0(this)), jgetf_START_COMMAND(GameCommandsFactory__s_getInstance_0()), NullCanvas__sget_NULL_CANVAS());
+        jm_commandAction_2__hUU(jm_getCustomCommandListener_0(jm_getCanvas_0(this)), jgetf_START_COMMAND(GameCommandsFactory__s_getInstance_0()), NullCanvas__sget_NULL_CANVAS());
         if jexc != 0 { return 0; }
         return l_size;
     return 0;

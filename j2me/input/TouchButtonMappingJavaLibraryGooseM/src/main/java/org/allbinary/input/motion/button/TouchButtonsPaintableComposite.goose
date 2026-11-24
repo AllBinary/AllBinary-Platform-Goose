@@ -50,7 +50,7 @@ recursive fn TouchButtonsPaintableComposite__init_2(this: i64, p_inputMappingInt
     if jexc != 0 { return 0; }
     TouchButtonsPaintableComposite__initFields(this);
         TouchButtonsPaintableComposite__uset_inputMappingInterface(this, l_inputMappingInterface);
-        jm_addListenerInterface_1(CompleteMotionGestureInputEventHandler__s_getInstance_0(), this);
+        jm_addListenerInterface_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), this);
         if jexc != 0 { return 0; }
         TouchButtonsPaintableComposite__uset_touchButtonsPaintable(this, TouchButtonsMappingPaintable__new_1(l_basicColor));
         if jexc != 0 { return 0; }
@@ -63,16 +63,16 @@ recursive fn TouchButtonsPaintableComposite__new_2(p_inputMappingInterface: i64,
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TouchButtonsPaintableComposite__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn TouchButtonsPaintableComposite__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
-        ForcedLogUtil__s_log_2(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1(this: i64, p_completeMotionGestureInputEvent: i64) -> i64 {
+recursive fn TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO(this: i64, p_completeMotionGestureInputEvent: i64) -> i64 {
     var l_completeMotionGestureInputEvent: i64 = p_completeMotionGestureInputEvent;
         loop {
-            jm_putF_3(TouchButtonsPaintableComposite__uget_logUtil(this), jgetf_START(TouchButtonsPaintableComposite__uget_commonStrings(this)), this, jr_str("onCompleteMotionGestureInputEvent"));
+            jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), jgetf_START(TouchButtonsPaintableComposite__uget_commonStrings(this)), this, jr_str("onCompleteMotionGestureInputEvent"));
             if jexc != 0 { break; }
             var l_touchMotionGestureFactory: i64 = TouchMotionGestureFactory__s_getInstance_0();
             if jexc != 0 { break; }
@@ -82,39 +82,39 @@ recursive fn TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent
             var l_motionGestureInput: i64 = jm_getMotionGestureInput_0(l_completeMotionGestureInputEvent);
             if jexc != 0 { break; }
             if jt(jb(l_motionGestureInput == jgetf_RELEASED(l_touchMotionGestureFactory))) {
-                jm_putF_3(TouchButtonsPaintableComposite__uget_logUtil(this), TouchButtonsPaintableComposite__uget_RELEASE(this), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
+                jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), TouchButtonsPaintableComposite__uget_RELEASE(this), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
                 if jexc != 0 { break; }
                 TouchButtonsPaintableComposite__uset_released(this, 1);
                 return 0;
             }
             if jt(jb(jt(jb(l_motionGestureInput == jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))) && jt(jnot(jm_isTimeTNT_0(TouchButtonsPaintableComposite__uget_timeHelper(this)))))) {
-                jm_putF_3(TouchButtonsPaintableComposite__uget_logUtil(this), TouchButtonsPaintableComposite__uget_FAST_REPEAT(this), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
+                jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), TouchButtonsPaintableComposite__uget_FAST_REPEAT(this), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
                 if jexc != 0 { break; }
                 return 0;
             }
             if jt(jnot(TouchButtonsPaintableComposite__uget_released(this))) {
-                jm_putF_3(TouchButtonsPaintableComposite__uget_logUtil(this), TouchButtonsPaintableComposite__uget_IGNORE(this), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
+                jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), TouchButtonsPaintableComposite__uget_IGNORE(this), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
                 if jexc != 0 { break; }
                 return 0;
             }
             TouchButtonsPaintableComposite__uset_released(this, 0);
-            jm_putF_3(TouchButtonsPaintableComposite__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("GameKey: ")), jm_toString_1(StringUtil__s_getInstance_0(), l_gameKey)), jr_str(" MotionGestureInput: ")), jm_toString_1(StringUtil__s_getInstance_0(), l_motionGestureInput))), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
+            jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("GameKey: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameKey)), jr_str(" MotionGestureInput: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_motionGestureInput))), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
             if jexc != 0 { break; }
-            jm_processInputMapping_2(TouchButtonsPaintableComposite__uget_inputMappingInterface(this), l_gameKey, l_motionGestureInput);
+            jm_processInputMapping_2__hOO(TouchButtonsPaintableComposite__uget_inputMappingInterface(this), l_gameKey, l_motionGestureInput);
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(TouchButtonsPaintableComposite__uget_logUtil(this), jgetf_EXCEPTION(TouchButtonsPaintableComposite__uget_commonStrings(this)), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this), l_e);
+            jm_put_4__hSOSU(TouchButtonsPaintableComposite__uget_logUtil(this), jgetf_EXCEPTION(TouchButtonsPaintableComposite__uget_commonStrings(this)), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButtonsPaintableComposite__m_process_0(this: i64) -> i64 {
-        jm_removeListener_1(CompleteMotionGestureInputEventHandler__s_getInstance_0(), this);
+        jm_removeListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), this);
         if jexc != 0 { return 0; }
     return 0;
 }

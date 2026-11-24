@@ -38,7 +38,7 @@ recursive fn ScreenRepaintUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ScreenRepaintUtil__s_repaint_1(p_displayable: i64) -> i64 {
+recursive fn ScreenRepaintUtil__s_repaint_1__pO(p_displayable: i64) -> i64 {
     ScreenRepaintUtil__clinit();
     var l_displayable: i64 = p_displayable;
     return 0;

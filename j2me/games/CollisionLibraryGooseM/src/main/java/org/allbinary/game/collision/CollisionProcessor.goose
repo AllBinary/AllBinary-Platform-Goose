@@ -24,7 +24,7 @@ recursive fn CollisionProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CollisionProcessor__m_isCollision_2(this: i64, p_myLayer: i64, p_myLayer2: i64) -> i64 {
+recursive fn CollisionProcessor__m_isCollision_2__pOO(this: i64, p_myLayer: i64, p_myLayer2: i64) -> i64 {
     var l_myLayer: i64 = p_myLayer;
     var l_myLayer2: i64 = p_myLayer2;
         return 0;

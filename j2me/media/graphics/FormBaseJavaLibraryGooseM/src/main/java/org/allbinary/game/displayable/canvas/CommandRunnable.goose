@@ -50,22 +50,22 @@ recursive fn CommandRunnable__new_2(p_commandFormInputProcessor: i64, p_command:
 }
 recursive fn CommandRunnable__m_run_0(this: i64) -> i64 {
         loop {
-            jm_putF_3(CommandRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)));
+            jm_putF_3__hSOS(CommandRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)));
             if jexc != 0 { break; }
             var l_canvas: i64 = jm_getCanvas_0(CommandRunnable__uget_commandFormInputProcessor(this));
             if jexc != 0 { break; }
             var l_commandListener: i64 = jm_getCustomCommandListener_0(l_canvas);
             if jexc != 0 { break; }
-            jm_commandAction_2(l_commandListener, CommandRunnable__uget_command(this), l_canvas);
+            jm_commandAction_2__hOO(l_commandListener, CommandRunnable__uget_command(this), l_canvas);
             if jexc != 0 { break; }
-            jm_putF_3(CommandRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)));
+            jm_putF_3__hSOS(CommandRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)));
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(CommandRunnable__uget_logUtil(this), jgetf_EXCEPTION(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSU(CommandRunnable__uget_logUtil(this), jgetf_EXCEPTION(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

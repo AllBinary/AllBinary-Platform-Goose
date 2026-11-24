@@ -39,7 +39,7 @@ recursive fn NoSound__init_0(this: i64) -> i64 {
         Sound__init_1(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
         NoSound__initFields(this);
-        jm_setPlayerP_1(this, NoPlayer__sget_NO_PLAYER());
+        jm_setPlayerP_1__hU(this, NoPlayer__sget_NO_PLAYER());
         if jexc != 0 { return 0; }
     return 0;
 }

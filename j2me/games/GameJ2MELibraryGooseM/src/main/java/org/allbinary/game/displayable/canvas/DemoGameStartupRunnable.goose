@@ -50,7 +50,7 @@ recursive fn DemoGameStartupRunnable__new_1(p_demoCanvas: i64) -> i64 {
 }
 recursive fn DemoGameStartupRunnable__m_run_0(this: i64) -> i64 {
         loop {
-            jm_setRunning_1(this, 1);
+            jm_setRunning_1__hZ(this, 1);
             if jexc != 0 { break; }
             jm_stopGameDemo_0(DemoGameStartupRunnable__uget_demoCanvas(this));
             if jexc != 0 { break; }
@@ -58,18 +58,18 @@ recursive fn DemoGameStartupRunnable__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_start_0(DemoGameStartupRunnable__uget_demoCanvas(this));
             if jexc != 0 { break; }
-            jm_setRunning_1(this, 0);
+            jm_setRunning_1__hZ(this, 0);
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_setRunning_1(this, 0);
+            jm_setRunning_1__hZ(this, 0);
             if jexc != 0 { return 0; }
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(DemoGameStartupRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSU(DemoGameStartupRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

@@ -33,7 +33,7 @@ recursive fn OpenGLUtil__s_getInstance_0() -> i64 {
         return OpenGLUtil__sget_instance();
     return 0;
 }
-recursive fn OpenGLUtil__m_addImage_1(this: i64, p_image: i64) -> i64 {
+recursive fn OpenGLUtil__m_addImage_1__pO(this: i64, p_image: i64) -> i64 {
     var l_image: i64 = p_image;
         return l_image;
     return 0;
@@ -41,7 +41,7 @@ recursive fn OpenGLUtil__m_addImage_1(this: i64, p_image: i64) -> i64 {
 recursive fn OpenGLUtil__m_clear_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn OpenGLUtil__m_addRunnable_1(this: i64, p_runnable: i64) -> i64 {
+recursive fn OpenGLUtil__m_addRunnable_1__pO(this: i64, p_runnable: i64) -> i64 {
     var l_runnable: i64 = p_runnable;
     return 0;
 }

@@ -58,7 +58,7 @@ recursive fn AllBinaryVibration__s_init_0() -> i64 {
         }
     return 0;
 }
-recursive fn AllBinaryVibration__m_vibrate_3(this: i64, p_duration: i64, p_type: i64, p_volume: i64) -> i64 {
+recursive fn AllBinaryVibration__m_vibrate_3__pIII(this: i64, p_duration: i64, p_type: i64, p_volume: i64) -> i64 {
     var l_duration: i64 = p_duration;
     var l_type: i64 = p_type;
     var l_volume: i64 = p_volume;

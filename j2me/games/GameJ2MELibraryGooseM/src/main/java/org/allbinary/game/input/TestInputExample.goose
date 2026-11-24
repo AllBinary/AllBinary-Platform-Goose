@@ -59,11 +59,11 @@ recursive fn TestInputExample__m_strafeLeft_0(this: i64) -> i64 {
 recursive fn TestInputExample__m_strafeRight_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn TestInputExample__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn TestInputExample__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }
-recursive fn TestInputExample__m_paintThreed_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn TestInputExample__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }

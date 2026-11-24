@@ -38,7 +38,7 @@ recursive fn ItemPaintable__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ItemPaintable__m_paint_4(this: i64, p_graphics: i64, p_currentIndex: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn ItemPaintable__m_paint_4__pOIII(this: i64, p_graphics: i64, p_currentIndex: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_currentIndex: i64 = p_currentIndex;
     var l_x: i64 = p_x;

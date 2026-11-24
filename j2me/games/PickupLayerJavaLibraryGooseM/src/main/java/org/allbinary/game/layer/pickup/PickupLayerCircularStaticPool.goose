@@ -48,16 +48,16 @@ recursive fn PickupLayerCircularStaticPool__s_getInstance_0() -> i64 {
         return PickupLayerCircularStaticPool__sget_SINGLETON();
     return 0;
 }
-recursive fn PickupLayerCircularStaticPool__m_getInstanceXYZ_4(this: i64, p_pickedUpLayerInterfaceFactoryInterface: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+recursive fn PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII(this: i64, p_pickedUpLayerInterfaceFactoryInterface: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
     var l_pickedUpLayerInterfaceFactoryInterface: i64 = p_pickedUpLayerInterfaceFactoryInterface;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;
         var l_pickupLayer: i64 = jm_getNextInstance_0(this);
         if jexc != 0 { return 0; }
-        jm_initXYZ_3(l_pickupLayer, l_x, l_y, l_z);
+        jm_initXYZ_3__hIII(l_pickupLayer, l_x, l_y, l_z);
         if jexc != 0 { return 0; }
-        jm_init_2(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface));
+        jm_init_2__hOU(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface));
         if jexc != 0 { return 0; }
         return l_pickupLayer;
     return 0;

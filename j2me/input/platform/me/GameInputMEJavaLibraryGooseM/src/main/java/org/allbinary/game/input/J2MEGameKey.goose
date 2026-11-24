@@ -37,7 +37,7 @@ recursive fn J2MEGameKey__init_2(this: i64, p_key: i64, p_keyName: i64) -> i64 {
         if jt(jb(l_id >= 0)) {
             var l_inputFactory: i64 = InputFactory__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_add_2(l_inputFactory, l_id, this);
+            jm_add_2__hIO(l_inputFactory, l_id, this);
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -50,13 +50,13 @@ recursive fn J2MEGameKey__new_2(p_key: i64, p_keyName: i64) -> i64 {
     return this;
 }
 recursive fn J2MEGameKey__m_toString_0(this: i64) -> i64 {
-        return jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("J2MEGameKey: ")), Input__m_toString_0(this)));
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("J2MEGameKey: ")), Input__m_toString_0(this)));
     return 0;
 }
-recursive fn J2MEGameKey__s_getString_1(p_keyCode: i64) -> i64 {
+recursive fn J2MEGameKey__s_getString_1__pI(p_keyCode: i64) -> i64 {
     J2MEGameKey__clinit();
     var l_keyCode: i64 = p_keyCode;
-        var l_input: i64 = jm_getInstanceById_1(InputFactory__s_getInstance_0(), l_keyCode);
+        var l_input: i64 = jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode);
         if jexc != 0 { return 0; }
         if jt(jb(l_input != 0)) {
             return jm_getName_0(l_input);

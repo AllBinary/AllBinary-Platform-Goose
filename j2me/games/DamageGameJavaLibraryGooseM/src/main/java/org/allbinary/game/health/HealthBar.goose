@@ -38,7 +38,7 @@ recursive fn HealthBar__init_4(this: i64, p_layerInterface: i64, p_healthInterfa
         HealthBar__uset_allbinaryLayer(this, l_layerInterface);
         HealthBar__uset_animationInterface(this, l_animationInterface);
         HealthBar__uset_healthInterface(this, l_healthInterface);
-        jm_addListener_1(HealthBar__uget_healthInterface(this), this);
+        jm_addListener_1__hO(HealthBar__uget_healthInterface(this), this);
         if jexc != 0 { return 0; }
         jm_onHealthChange_0(this);
         if jexc != 0 { return 0; }
@@ -52,19 +52,19 @@ recursive fn HealthBar__new_4(p_layerInterface: i64, p_healthInterface: i64, p_a
     return this;
 }
 recursive fn HealthBar__m_onHealthChange_0(this: i64) -> i64 {
-        jm_onHealthChange_1(HealthBar__uget_animationInterface(this), jidiv(ji(jm_getHealth_0(HealthBar__uget_healthInterface(this)) * jm_getWidth_0(HealthBar__uget_allbinaryLayer(this))), jm_getMaxHealth_0(HealthBar__uget_healthInterface(this))));
+        jm_onHealthChange_1__hI(HealthBar__uget_animationInterface(this), jidiv(ji(jm_getHealth_0(HealthBar__uget_healthInterface(this)) * jm_getWidth_0(HealthBar__uget_allbinaryLayer(this))), jm_getMaxHealth_0(HealthBar__uget_healthInterface(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HealthBar__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn HealthBar__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paintXY_3(HealthBar__uget_animationInterface(this), l_graphics, 0, 0);
+        jm_paintXY_3__hOII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HealthBar__m_paintThreed_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn HealthBar__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paintThreedXYZ_4(HealthBar__uget_animationInterface(this), l_graphics, 0, 0, 0);
+        jm_paintThreedXYZ_4__hOIII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0, 0);
         if jexc != 0 { return 0; }
     return 0;
 }

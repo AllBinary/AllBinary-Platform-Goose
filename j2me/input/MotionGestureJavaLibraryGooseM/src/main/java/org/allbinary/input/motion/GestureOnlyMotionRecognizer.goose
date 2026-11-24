@@ -51,48 +51,48 @@ recursive fn GestureOnlyMotionRecognizer__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GestureOnlyMotionRecognizer__m_processStartMotionEvent_4(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+recursive fn GestureOnlyMotionRecognizer__m_processStartMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
     var l_modifiers: i64 = p_modifiers;
         var l_point: i64 = jm_getNextInstance_0(GestureOnlyMotionRecognizer__sget_pointCircularPool());
         if jexc != 0 { return 0; }
-        jm_setX_1(l_point, l_x);
+        jm_setX_1__hI(l_point, l_x);
         if jexc != 0 { return 0; }
-        jm_setY_1(l_point, l_y);
+        jm_setY_1__hI(l_point, l_y);
         if jexc != 0 { return 0; }
-        jm_processPressedMotionEvent_3(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers);
+        jm_processPressedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GestureOnlyMotionRecognizer__m_processEndMotionEvent_4(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+recursive fn GestureOnlyMotionRecognizer__m_processEndMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
     var l_modifiers: i64 = p_modifiers;
         var l_point: i64 = jm_getNextInstance_0(GestureOnlyMotionRecognizer__sget_pointCircularPool());
         if jexc != 0 { return 0; }
-        jm_setX_1(l_point, l_x);
+        jm_setX_1__hI(l_point, l_x);
         if jexc != 0 { return 0; }
-        jm_setY_1(l_point, l_y);
+        jm_setY_1__hI(l_point, l_y);
         if jexc != 0 { return 0; }
-        jm_processReleasedMotionEvent_3(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers);
+        jm_processReleasedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+recursive fn GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
     var l_modifiers: i64 = p_modifiers;
         var l_point: i64 = jm_getNextInstance_0(GestureOnlyMotionRecognizer__sget_pointCircularPool());
         if jexc != 0 { return 0; }
-        jm_setX_1(l_point, l_x);
+        jm_setX_1__hI(l_point, l_x);
         if jexc != 0 { return 0; }
-        jm_setY_1(l_point, l_y);
+        jm_setY_1__hI(l_point, l_y);
         if jexc != 0 { return 0; }
-        jm_processDraggedMotionEvent_3(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers);
+        jm_processDraggedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers);
         if jexc != 0 { return 0; }
     return 0;
 }

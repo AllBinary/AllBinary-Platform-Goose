@@ -40,12 +40,12 @@ recursive fn TrueTypeFontUtilBase__new_1(p_scale: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TrueTypeFontUtilBase__m_getAsTextureSize_1(this: i64, p_textureSize: i64) -> i64 {
+recursive fn TrueTypeFontUtilBase__m_getAsTextureSize_1__pI(this: i64, p_textureSize: i64) -> i64 {
     var l_textureSize: i64 = p_textureSize;
         return (-1);
     return 0;
 }
-recursive fn TrueTypeFontUtilBase__m_getCellSize_1(this: i64, p_cellSize: i64) -> i64 {
+recursive fn TrueTypeFontUtilBase__m_getCellSize_1__pI(this: i64, p_cellSize: i64) -> i64 {
     var l_cellSize: i64 = p_cellSize;
         return (-1);
     return 0;

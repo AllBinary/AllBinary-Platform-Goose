@@ -51,7 +51,7 @@ recursive fn AdjustCustomTextAnimation__m_getDx_0(this: i64) -> i64 {
         return AdjustCustomTextAnimation__uget_dx(this);
     return 0;
 }
-recursive fn AdjustCustomTextAnimation__m_setDx_1(this: i64, p_dx: i64) -> i64 {
+recursive fn AdjustCustomTextAnimation__m_setDx_1__pI(this: i64, p_dx: i64) -> i64 {
     var l_dx: i64 = p_dx;
         AdjustCustomTextAnimation__uset_dx(this, l_dx);
     return 0;
@@ -60,16 +60,16 @@ recursive fn AdjustCustomTextAnimation__m_getDy_0(this: i64) -> i64 {
         return AdjustCustomTextAnimation__uget_dy(this);
     return 0;
 }
-recursive fn AdjustCustomTextAnimation__m_setDy_1(this: i64, p_dy: i64) -> i64 {
+recursive fn AdjustCustomTextAnimation__m_setDy_1__pI(this: i64, p_dy: i64) -> i64 {
     var l_dy: i64 = p_dy;
         AdjustCustomTextAnimation__uset_dy(this, l_dy);
     return 0;
 }
-recursive fn AdjustCustomTextAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn AdjustCustomTextAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        CustomTextAnimation__m_paintXY_3(this, l_graphics, ji(l_x + AdjustCustomTextAnimation__uget_dx(this)), ji(l_y + AdjustCustomTextAnimation__uget_dy(this)));
+        CustomTextAnimation__m_paintXY_3__hOII(this, l_graphics, ji(l_x + AdjustCustomTextAnimation__uget_dx(this)), ji(l_y + AdjustCustomTextAnimation__uget_dy(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -62,7 +62,7 @@ recursive fn TouchButtonsMappingPaintable__m_init_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(TouchButtonsMappingPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("updateRectangle"), l_e);
+            jm_put_4__hSOSU(TouchButtonsMappingPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("updateRectangle"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -81,23 +81,23 @@ recursive fn TouchButtonsMappingPaintable__m_createPaintableTable_0(this: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_totalColumns - 1);
-            var jfirst_N68299 = true;
+            var jfirst_N68895 = true;
             loop {
-                if !jfirst_N68299 {
+                if !jfirst_N68895 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68299 = false;
+                jfirst_N68895 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if true {
                 var l_rowIndex: i64 = ji(l_totalRows - 1);
-                var jfirst_N68307 = true;
+                var jfirst_N68903 = true;
                 loop {
-                    if !jfirst_N68307 {
+                    if !jfirst_N68903 {
                         l_rowIndex = ji(l_rowIndex - 1);
                     }
-                    jfirst_N68307 = false;
+                    jfirst_N68903 = false;
                     if !jt(jb(l_rowIndex >= 0)) { break; }
-                jr_aset(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex, TouchButton__s_createButton_6(jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonBlankResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jm_getInstanceColRow_2(l_cellPositionFactory, l_index, l_rowIndex), jm_getColumnsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this)), jm_getRowsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))));
+                jr_aset(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex, TouchButton__s_createButton_6__hUUUUII(jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonBlankResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jm_getInstanceColRow_2__hII(l_cellPositionFactory, l_index, l_rowIndex), jm_getColumnsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this)), jm_getRowsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))));
                 if jexc != 0 { break; }
                 }
             }
@@ -108,7 +108,7 @@ recursive fn TouchButtonsMappingPaintable__m_createPaintableTable_0(this: i64) -
         return l_paintableTable;
     return 0;
 }
-recursive fn TouchButtonsMappingPaintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn TouchButtonsMappingPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         var l_totalColumns: i64 = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this));
         if jexc != 0 { return 0; }
@@ -116,23 +116,23 @@ recursive fn TouchButtonsMappingPaintable__m_paint_1(this: i64, p_graphics: i64)
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_totalColumns - 1);
-            var jfirst_N68804 = true;
+            var jfirst_N69400 = true;
             loop {
-                if !jfirst_N68804 {
+                if !jfirst_N69400 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68804 = false;
+                jfirst_N69400 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if true {
                 var l_rowIndex: i64 = ji(l_totalRows - 1);
-                var jfirst_N68812 = true;
+                var jfirst_N69408 = true;
                 loop {
-                    if !jfirst_N68812 {
+                    if !jfirst_N69408 {
                         l_rowIndex = ji(l_rowIndex - 1);
                     }
-                    jfirst_N68812 = false;
+                    jfirst_N69408 = false;
                     if !jt(jb(l_rowIndex >= 0)) { break; }
-                jm_paint_1(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics);
+                jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics);
                 if jexc != 0 { break; }
                 }
             }

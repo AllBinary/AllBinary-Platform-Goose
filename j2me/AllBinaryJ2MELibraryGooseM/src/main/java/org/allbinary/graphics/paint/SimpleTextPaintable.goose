@@ -56,11 +56,11 @@ recursive fn SimpleTextPaintable__new_2(p_text: i64, p_basicColor: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SimpleTextPaintable__m_updateMeasurement_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn SimpleTextPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
-        SimpleTextPaintable__uset_topScoresWidth(this, (jishr(jm_stringWidth_1(l_font, SimpleTextPaintable__uget_text(this)), 1)));
+        SimpleTextPaintable__uset_topScoresWidth(this, (jishr(jm_stringWidth_1__hS(l_font, SimpleTextPaintable__uget_text(this)), 1)));
         if jexc != 0 { return 0; }
         SimpleTextPaintable__uset_fontHeight(this, jm_getHeight_0(l_font));
         if jexc != 0 { return 0; }
@@ -68,19 +68,19 @@ recursive fn SimpleTextPaintable__m_updateMeasurement_1(this: i64, p_graphics: i
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn SimpleTextPaintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn SimpleTextPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_process_1(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
         var l_width: i64 = jr_aget(jm_getLast_0(SimpleTextPaintable__uget_displayInfoSingleton(this)), jgetf_WIDTH(SimpleTextPaintable__uget_displayInfoSingleton(this)));
         if jexc != 0 { return 0; }
-        jm_setColor_1(l_graphics, jm_intValue_0(jm_getBasicColorP_0(this)));
+        jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getBasicColorP_0(this)));
         if jexc != 0 { return 0; }
-        jm_drawString_4(l_graphics, SimpleTextPaintable__uget_text(this), ji((jishr(l_width, 1)) - SimpleTextPaintable__uget_topScoresWidth(this)), SimpleTextPaintable__uget_fontHeight(this), SimpleTextPaintable__uget_anchor(this));
+        jm_drawString_4__hSIII(l_graphics, SimpleTextPaintable__uget_text(this), ji((jishr(l_width, 1)) - SimpleTextPaintable__uget_topScoresWidth(this)), SimpleTextPaintable__uget_fontHeight(this), SimpleTextPaintable__uget_anchor(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn SimpleTextPaintable__m_setBasicColorP_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn SimpleTextPaintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
         SimpleTextPaintable__uset_basicColor(this, l_basicColor);
     return 0;
@@ -89,7 +89,7 @@ recursive fn SimpleTextPaintable__m_getBasicColorP_0(this: i64) -> i64 {
         return SimpleTextPaintable__uget_basicColor(this);
     return 0;
 }
-recursive fn SimpleTextPaintable__m_setText_1(this: i64, p_text: i64) -> i64 {
+recursive fn SimpleTextPaintable__m_setText_1__pS(this: i64, p_text: i64) -> i64 {
     var l_text: i64 = p_text;
         SimpleTextPaintable__uset_text(this, l_text);
         SimpleTextPaintable__uset_myFontProcessor(this, SimpleTextPaintable__uget_updateMyFontProcessor(this));

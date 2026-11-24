@@ -25,39 +25,39 @@ recursive fn AbFile__clinit() -> i64 {
     if AbFile__sinit != 0 { return 0; }
     AbFile__sinit = 1;
     Object__clinit();
-    AbFile__sv_NULL_FILE = AbFile__s_createAbFileFromRawPath_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    AbFile__sv_NULL_FILE = AbFile__s_createAbFileFromRawPath_1__hS(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
     return 0;
 }
 recursive fn AbFile__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn AbFile__s_createAbFileWithChild_2(p_file: i64, p_childPathName: i64) -> i64 {
+recursive fn AbFile__s_createAbFileWithChild_2__pOS(p_file: i64, p_childPathName: i64) -> i64 {
     AbFile__clinit();
     var l_file: i64 = p_file;
     var l_childPathName: i64 = p_childPathName;
         return AbFile__new_1(File__new_2(jm_getFile_0(l_file), l_childPathName));
     return 0;
 }
-recursive fn AbFile__s_createAbFile_1(p_filePath: i64) -> i64 {
+recursive fn AbFile__s_createAbFile_1__pS(p_filePath: i64) -> i64 {
     AbFile__clinit();
     var l_filePath: i64 = p_filePath;
         return AbFile__new_1(File__new_1(jm_toFileSystemString_0(AbPath__new_2(l_filePath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))));
     return 0;
 }
-recursive fn AbFile__s_createAbFilePathAndName_2(p_filePath: i64, p_fileName: i64) -> i64 {
+recursive fn AbFile__s_createAbFilePathAndName_2__pSS(p_filePath: i64, p_fileName: i64) -> i64 {
     AbFile__clinit();
     var l_filePath: i64 = p_filePath;
     var l_fileName: i64 = p_fileName;
         return AbFile__new_1(File__new_2(jm_toFileSystemString_0(AbPath__new_2(l_filePath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))), l_fileName));
     return 0;
 }
-recursive fn AbFile__s_createAbFileFromAbPath_1(p_abPath: i64) -> i64 {
+recursive fn AbFile__s_createAbFileFromAbPath_1__pO(p_abPath: i64) -> i64 {
     AbFile__clinit();
     var l_abPath: i64 = p_abPath;
         return AbFile__new_1(File__new_1(jm_toFileSystemString_0(l_abPath)));
     return 0;
 }
-recursive fn AbFile__s_createAbFileFromRawPath_1(p_filePath: i64) -> i64 {
+recursive fn AbFile__s_createAbFileFromRawPath_1__pS(p_filePath: i64) -> i64 {
     AbFile__clinit();
     var l_filePath: i64 = p_filePath;
         return AbFile__new_1(File__new_1(l_filePath));
@@ -171,23 +171,23 @@ recursive fn AbFile__m_list_0(this: i64) -> i64 {
         return jm_list_0(AbFile__uget_file(this));
     return 0;
 }
-recursive fn AbFile__m_listWithFilter_1(this: i64, p_filter: i64) -> i64 {
+recursive fn AbFile__m_listWithFilter_1__pO(this: i64, p_filter: i64) -> i64 {
     var l_filter: i64 = p_filter;
-        return jm_list_1(AbFile__uget_file(this), l_filter);
+        return jm_list_1__hO(AbFile__uget_file(this), l_filter);
     return 0;
 }
 recursive fn AbFile__m_listFiles_0(this: i64) -> i64 {
         return jm_listFiles_0(AbFile__uget_file(this));
     return 0;
 }
-recursive fn AbFile__m_listFilesFileNameFilter_1(this: i64, p_filter: i64) -> i64 {
+recursive fn AbFile__m_listFilesFileNameFilter_1__pO(this: i64, p_filter: i64) -> i64 {
     var l_filter: i64 = p_filter;
-        return jm_listFiles_1(AbFile__uget_file(this), l_filter);
+        return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
     return 0;
 }
-recursive fn AbFile__m_listFilesFileFilter_1(this: i64, p_filter: i64) -> i64 {
+recursive fn AbFile__m_listFilesFileFilter_1__pO(this: i64, p_filter: i64) -> i64 {
     var l_filter: i64 = p_filter;
-        return jm_listFiles_1(AbFile__uget_file(this), l_filter);
+        return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
     return 0;
 }
 recursive fn AbFile__m_mkdir_0(this: i64) -> i64 {
@@ -198,51 +198,51 @@ recursive fn AbFile__m_mkdirs_0(this: i64) -> i64 {
         return jm_mkdirs_0(AbFile__uget_file(this));
     return 0;
 }
-recursive fn AbFile__m_renameTo_1(this: i64, p_dest: i64) -> i64 {
+recursive fn AbFile__m_renameTo_1__pO(this: i64, p_dest: i64) -> i64 {
     var l_dest: i64 = p_dest;
-        return jm_renameTo_1(AbFile__uget_file(this), jm_getFile_0(l_dest));
+        return jm_renameTo_1__hO(AbFile__uget_file(this), jm_getFile_0(l_dest));
     return 0;
 }
-recursive fn AbFile__m_setLastModified_1(this: i64, p_time: i64) -> i64 {
+recursive fn AbFile__m_setLastModified_1__pL(this: i64, p_time: i64) -> i64 {
     var l_time: i64 = p_time;
-        return jm_setLastModified_1(AbFile__uget_file(this), l_time);
+        return jm_setLastModified_1__hL(AbFile__uget_file(this), l_time);
     return 0;
 }
 recursive fn AbFile__m_setReadOnly_0(this: i64) -> i64 {
         return jm_setReadOnly_0(AbFile__uget_file(this));
     return 0;
 }
-recursive fn AbFile__m_setWritable_2(this: i64, p_writable: i64, p_ownerOnly: i64) -> i64 {
+recursive fn AbFile__m_setWritable_2__pZZ(this: i64, p_writable: i64, p_ownerOnly: i64) -> i64 {
     var l_writable: i64 = p_writable;
     var l_ownerOnly: i64 = p_ownerOnly;
-        return jm_setExecutable_2(AbFile__uget_file(this), l_writable, l_ownerOnly);
+        return jm_setExecutable_2__hZZ(AbFile__uget_file(this), l_writable, l_ownerOnly);
     return 0;
 }
-recursive fn AbFile__m_setWritable_1(this: i64, p_writable: i64) -> i64 {
+recursive fn AbFile__m_setWritable_1__pZ(this: i64, p_writable: i64) -> i64 {
     var l_writable: i64 = p_writable;
-        return jm_setWritable_1(AbFile__uget_file(this), l_writable);
+        return jm_setWritable_1__hZ(AbFile__uget_file(this), l_writable);
     return 0;
 }
-recursive fn AbFile__m_setReadable_2(this: i64, p_readable: i64, p_ownerOnly: i64) -> i64 {
+recursive fn AbFile__m_setReadable_2__pZZ(this: i64, p_readable: i64, p_ownerOnly: i64) -> i64 {
     var l_readable: i64 = p_readable;
     var l_ownerOnly: i64 = p_ownerOnly;
-        return jm_setReadable_2(AbFile__uget_file(this), l_readable, l_ownerOnly);
+        return jm_setReadable_2__hZZ(AbFile__uget_file(this), l_readable, l_ownerOnly);
     return 0;
 }
-recursive fn AbFile__m_setReadable_1(this: i64, p_readable: i64) -> i64 {
+recursive fn AbFile__m_setReadable_1__pZ(this: i64, p_readable: i64) -> i64 {
     var l_readable: i64 = p_readable;
-        return jm_setReadable_1(AbFile__uget_file(this), l_readable);
+        return jm_setReadable_1__hZ(AbFile__uget_file(this), l_readable);
     return 0;
 }
-recursive fn AbFile__m_setExecutable_2(this: i64, p_executable: i64, p_ownerOnly: i64) -> i64 {
+recursive fn AbFile__m_setExecutable_2__pZZ(this: i64, p_executable: i64, p_ownerOnly: i64) -> i64 {
     var l_executable: i64 = p_executable;
     var l_ownerOnly: i64 = p_ownerOnly;
-        return jm_setExecutable_2(AbFile__uget_file(this), l_executable, l_ownerOnly);
+        return jm_setExecutable_2__hZZ(AbFile__uget_file(this), l_executable, l_ownerOnly);
     return 0;
 }
-recursive fn AbFile__m_setExecutable_1(this: i64, p_executable: i64) -> i64 {
+recursive fn AbFile__m_setExecutable_1__pZ(this: i64, p_executable: i64) -> i64 {
     var l_executable: i64 = p_executable;
-        return jm_setExecutable_1(AbFile__uget_file(this), l_executable);
+        return jm_setExecutable_1__hZ(AbFile__uget_file(this), l_executable);
     return 0;
 }
 recursive fn AbFile__m_canExecute_0(this: i64) -> i64 {
@@ -261,14 +261,14 @@ recursive fn AbFile__m_getUsableSpace_0(this: i64) -> i64 {
         return jm_getUsableSpace_0(AbFile__uget_file(this));
     return 0;
 }
-recursive fn AbFile__m_compareTo_1(this: i64, p_pathname: i64) -> i64 {
+recursive fn AbFile__m_compareTo_1__pO(this: i64, p_pathname: i64) -> i64 {
     var l_pathname: i64 = p_pathname;
-        return jm_compareTo_1(AbFile__uget_file(this), l_pathname);
+        return jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname);
     return 0;
 }
-recursive fn AbFile__m_equals_1(this: i64, p_obj: i64) -> i64 {
+recursive fn AbFile__m_equals_1__pO(this: i64, p_obj: i64) -> i64 {
     var l_obj: i64 = p_obj;
-        return jm_equalsNotstring_2(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj);
+        return jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj);
     return 0;
 }
 recursive fn AbFile__m_hashCode_0(this: i64) -> i64 {

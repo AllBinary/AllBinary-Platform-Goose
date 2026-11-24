@@ -46,7 +46,7 @@ recursive fn NullPlayerGameInputComposite__m_getName_0(this: i64) -> i64 {
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     return 0;
 }
-recursive fn NullPlayerGameInputComposite__m_processInput_1(this: i64, p_layerManager: i64) -> i64 {
+recursive fn NullPlayerGameInputComposite__m_processInput_1__pO(this: i64, p_layerManager: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     return 0;
 }

@@ -46,47 +46,47 @@ recursive fn PlayerGameInput__new_3(p_gameKeyEventList: i64, p_removalGameKeyEve
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PlayerGameInput__m_onPressGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn PlayerGameInput__m_onPressGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
-        jm_add_1(this, l_gameKeyEvent);
+        jm_add_1__hO(this, l_gameKeyEvent);
         if jexc != 0 { return 0; }
-        jm_addForRemoval_1(this, l_gameKeyEvent);
+        jm_addForRemoval_1__hO(this, l_gameKeyEvent);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PlayerGameInput__m_onDownGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn PlayerGameInput__m_onDownGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
-        jm_add_1(this, l_gameKeyEvent);
+        jm_add_1__hO(this, l_gameKeyEvent);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PlayerGameInput__m_onDownKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn PlayerGameInput__m_onDownKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
-        jm_add_1(this, l_gameKeyEvent);
+        jm_add_1__hO(this, l_gameKeyEvent);
         if jexc != 0 { return 0; }
-        jm_addForRemoval_1(this, l_gameKeyEvent);
-        if jexc != 0 { return 0; }
-    return 0;
-}
-recursive fn PlayerGameInput__m_onDownKey_1(this: i64, p_gameKeyEvent: i64) -> i64 {
-    var l_gameKeyEvent: i64 = p_gameKeyEvent;
-        PreLogUtil__s_put_3(jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameKeyEvent))), this, jgetf_ON_DOWN_GAME_KEY(PlayerGameInput__uget_gameInputStrings(this)));
+        jm_addForRemoval_1__hO(this, l_gameKeyEvent);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PlayerGameInput__m_onUpGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn PlayerGameInput__m_onDownKey_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
-        jm_addForRemoval_1(this, l_gameKeyEvent);
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameKeyEvent))), this, jgetf_ON_DOWN_GAME_KEY(PlayerGameInput__uget_gameInputStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PlayerGameInput__m_onUpKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn PlayerGameInput__m_onUpGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
+    var l_gameKeyEvent: i64 = p_gameKeyEvent;
+        jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+        if jexc != 0 { return 0; }
+    return 0;
+}
+recursive fn PlayerGameInput__m_onUpKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn PlayerGameInput__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn PlayerGameInput__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
-        ForcedLogUtil__s_log_2(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }

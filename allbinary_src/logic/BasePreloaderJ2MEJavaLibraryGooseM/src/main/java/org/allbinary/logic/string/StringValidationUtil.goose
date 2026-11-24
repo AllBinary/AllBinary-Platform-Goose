@@ -53,7 +53,7 @@ recursive fn StringValidationUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn StringValidationUtil__m_containsSpaces_1(this: i64, p_value: i64) -> i64 {
+recursive fn StringValidationUtil__m_containsSpaces_1__pS(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         if jt(jb(String__m_indexOfChar_1(l_value, 32) >= 0)) {
             return 1;
@@ -61,21 +61,21 @@ recursive fn StringValidationUtil__m_containsSpaces_1(this: i64, p_value: i64) -
         return 0;
     return 0;
 }
-recursive fn StringValidationUtil__m_isNumber_1(this: i64, p_value: i64) -> i64 {
+recursive fn StringValidationUtil__m_isNumber_1__pS(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         var l_numberOfDecimalPoints: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66234 = true;
+            var jfirst_N66237 = true;
             loop {
-                if !jfirst_N66234 {
+                if !jfirst_N66237 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66234 = false;
+                jfirst_N66237 = false;
                 if !jt(jb(l_index < jm_length_0(l_value))) { break; }
-            var l_digit: i64 = jm_charAt_1(l_value, l_index);
+            var l_digit: i64 = jm_charAt_1__hI(l_value, l_index);
             if jexc != 0 { break; }
-            if jt(jb(jt(jnot(jm_isNumberFromChar_1(this, l_digit))) && jt(jb(l_digit != 46)))) {
+            if jt(jb(jt(jnot(jm_isNumberFromChar_1__hC(this, l_digit))) && jt(jb(l_digit != 46)))) {
                 return 0;
             }
             if jt(jb(l_digit == 46)) {
@@ -90,7 +90,7 @@ recursive fn StringValidationUtil__m_isNumber_1(this: i64, p_value: i64) -> i64 
         return 1;
     return 0;
 }
-recursive fn StringValidationUtil__m_isNumberFromChar_1(this: i64, p_digit: i64) -> i64 {
+recursive fn StringValidationUtil__m_isNumberFromChar_1__pC(this: i64, p_digit: i64) -> i64 {
     var l_digit: i64 = p_digit;
         if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(l_digit != 48)) && jt(jb(l_digit != 49)))) && jt(jb(l_digit != 50)))) && jt(jb(l_digit != 51)))) && jt(jb(l_digit != 52)))) && jt(jb(l_digit != 53)))) && jt(jb(l_digit != 54)))) && jt(jb(l_digit != 55)))) && jt(jb(l_digit != 56)))) && jt(jb(l_digit != 57)))) {
             return 0;
@@ -98,7 +98,7 @@ recursive fn StringValidationUtil__m_isNumberFromChar_1(this: i64, p_digit: i64)
         return 1;
     return 0;
 }
-recursive fn StringValidationUtil__m_isValidRequired_3(this: i64, p_value: i64, p_min: i64, p_max: i64) -> i64 {
+recursive fn StringValidationUtil__m_isValidRequired_3__pSII(this: i64, p_value: i64, p_min: i64, p_max: i64) -> i64 {
     var l_value: i64 = p_value;
     var l_min: i64 = p_min;
     var l_max: i64 = p_max;
@@ -108,20 +108,20 @@ recursive fn StringValidationUtil__m_isValidRequired_3(this: i64, p_value: i64, 
         return 1;
     return 0;
 }
-recursive fn StringValidationUtil__m_isValidRequiredNumber_3(this: i64, p_value: i64, p_min: i64, p_max: i64) -> i64 {
+recursive fn StringValidationUtil__m_isValidRequiredNumber_3__pSII(this: i64, p_value: i64, p_min: i64, p_max: i64) -> i64 {
     var l_value: i64 = p_value;
     var l_min: i64 = p_min;
     var l_max: i64 = p_max;
-        if jt(jb(jt(jb(jt(jm_isEmpty_1(this, l_value)) || jt(jb(jm_length_0(l_value) < l_min)))) || jt(jb(jm_length_0(l_value) > l_max)))) {
+        if jt(jb(jt(jb(jt(jm_isEmpty_1__hS(this, l_value)) || jt(jb(jm_length_0(l_value) < l_min)))) || jt(jb(jm_length_0(l_value) > l_max)))) {
             return 0;
         }
-        if jt(jnot(jm_isNumber_1(this, l_value))) {
+        if jt(jnot(jm_isNumber_1__hS(this, l_value))) {
             return 0;
         }
         return 1;
     return 0;
 }
-recursive fn StringValidationUtil__m_isValidNotRequired_3(this: i64, p_value: i64, p_min: i64, p_max: i64) -> i64 {
+recursive fn StringValidationUtil__m_isValidNotRequired_3__pSII(this: i64, p_value: i64, p_min: i64, p_max: i64) -> i64 {
     var l_value: i64 = p_value;
     var l_min: i64 = p_min;
     var l_max: i64 = p_max;
@@ -133,24 +133,24 @@ recursive fn StringValidationUtil__m_isValidNotRequired_3(this: i64, p_value: i6
         return 1;
     return 0;
 }
-recursive fn StringValidationUtil__m_isValidNotRequiredNumber_3(this: i64, p_value: i64, p_min: i64, p_max: i64) -> i64 {
+recursive fn StringValidationUtil__m_isValidNotRequiredNumber_3__pSII(this: i64, p_value: i64, p_min: i64, p_max: i64) -> i64 {
     var l_value: i64 = p_value;
     var l_min: i64 = p_min;
     var l_max: i64 = p_max;
         if jt(jb(jm_length_0(l_value) > 0)) {
-            if jt(jb(jt(jb(jt(jb(jm_compareTo_2(StringValidationUtil__uget_tsUtil(this), l_value, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) == 0)) || jt(jb(jm_length_0(l_value) < l_min)))) || jt(jb(jm_length_0(l_value) > l_max)))) {
+            if jt(jb(jt(jb(jt(jb(jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_value, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) == 0)) || jt(jb(jm_length_0(l_value) < l_min)))) || jt(jb(jm_length_0(l_value) > l_max)))) {
                 return 0;
             }
-            if jt(jnot(jm_isNumber_1(this, l_value))) {
+            if jt(jnot(jm_isNumber_1__hS(this, l_value))) {
                 return 0;
             }
         }
         return 1;
     return 0;
 }
-recursive fn StringValidationUtil__m_isEmpty_1(this: i64, p_string: i64) -> i64 {
+recursive fn StringValidationUtil__m_isEmpty_1__pS(this: i64, p_string: i64) -> i64 {
     var l_string: i64 = p_string;
-        if jt(jb(jt(jb(jm_compareTo_2(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) != 0)) && jt(jb(jm_compareTo_2(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_EMPTY_STRING(StringValidationUtil__uget_stringUtil(this))) != 0)))) {
+        if jt(jb(jt(jb(jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) != 0)) && jt(jb(jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_EMPTY_STRING(StringValidationUtil__uget_stringUtil(this))) != 0)))) {
             return 0;
         } else {
             return 1;

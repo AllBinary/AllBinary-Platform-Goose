@@ -38,20 +38,20 @@ recursive fn BufferedIOUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BufferedIOUtil__s_copy_2(p_backupFile: i64, p_backupFileBak: i64) -> i64 {
+recursive fn BufferedIOUtil__s_copy_2__pOO(p_backupFile: i64, p_backupFileBak: i64) -> i64 {
     BufferedIOUtil__clinit();
     var l_backupFile: i64 = p_backupFile;
     var l_backupFileBak: i64 = p_backupFileBak;
         var l_line: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        var l_tmpOut: i64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1(l_backupFileBak)));
+        var l_tmpOut: i64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFileBak)));
         if jexc != 0 { return 0; }
-        var l_tmpIn: i64 = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1(l_backupFile)));
+        var l_tmpIn: i64 = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFile)));
         if jexc != 0 { return 0; }
         while jt(jm_ready_0(l_tmpIn)) {
             l_line = jm_readLine_0(l_tmpIn);
             if jexc != 0 { break; }
-            jm_write_3(l_tmpOut, l_line, 0, jm_length_0(l_line));
+            jm_write_3__hSII(l_tmpOut, l_line, 0, jm_length_0(l_line));
             if jexc != 0 { break; }
             jm_newLine_0(l_tmpOut);
             if jexc != 0 { break; }

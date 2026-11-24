@@ -51,7 +51,7 @@ recursive fn GameCanvasPauseRunnable__m_processLoopSleep_0(this: i64) -> i64 {
         loop {
             var l_features: i64 = Features__s_getInstance_0();
             if jexc != 0 { break; }
-            var l_isOpenGL: i64 = jm_isDefault_1(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()));
+            var l_isOpenGL: i64 = jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(l_isOpenGL) {
                 jm_processSleep_0(GameCanvasPauseRunnable__uget_allBinaryGameCanvas(this));
@@ -64,7 +64,7 @@ recursive fn GameCanvasPauseRunnable__m_processLoopSleep_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(GameCanvasPauseRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSU(GameCanvasPauseRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

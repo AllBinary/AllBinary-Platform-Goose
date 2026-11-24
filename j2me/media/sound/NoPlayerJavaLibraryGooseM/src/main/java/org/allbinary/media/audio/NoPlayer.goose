@@ -50,7 +50,7 @@ recursive fn NoPlayer__m_getContentType_0(this: i64) -> i64 {
         return jgetf_NULL_STRING(StringUtil__s_getInstance_0());
     return 0;
 }
-recursive fn NoPlayer__m_getControl_1(this: i64, p_controlType: i64) -> i64 {
+recursive fn NoPlayer__m_getControl_1__pS(this: i64, p_controlType: i64) -> i64 {
     var l_controlType: i64 = p_controlType;
         return NullControl__new_0();
     return 0;

@@ -36,7 +36,7 @@ recursive fn PacePatrolAI__init_3(this: i64, p_hashtable: i64, p_ownerLayerInter
         BasePatrolAI__init_3(this, l_hashtable, l_ownerLayerInterface, l_gameInput);
         if jexc != 0 { return 0; }
         PacePatrolAI__initFields(this);
-        jm_addListenerInterface_1(TrackingEventHandler__s_getInstance_0(), this);
+        jm_addListenerInterface_1__hO(TrackingEventHandler__s_getInstance_0(), this);
         if jexc != 0 { return 0; }
         PacePatrolAI__uset_trackingList(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
@@ -49,7 +49,7 @@ recursive fn PacePatrolAI__new_3(p_hashtable: i64, p_ownerLayerInterface: i64, p
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PacePatrolAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn PacePatrolAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         jm_update_0(this);
         if jexc != 0 { return 0; }
@@ -59,26 +59,26 @@ recursive fn PacePatrolAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64
         if jexc != 0 { return 0; }
         if jt(jb(l_direction == jgetf_LEFT(l_directionFactory))) {
             if jt(jb(jt(jb(PacePatrolAI__uget_lastKeyDirection(this) != PacePatrolAI__uget_keyDirection(this))) || jt(jnot(PacePatrolAI__uget_isFollowLimitedByTerrain(this))))) {
-                BasePatrolAI__m_processKeyAI_1(this, Canvas__sget_LEFT());
+                BasePatrolAI__m_processKeyAI_1__hU(this, Canvas__sget_LEFT());
                 if jexc != 0 { return 0; }
             }
             PacePatrolAI__uset_keyDirection(this, Canvas__sget_LEFT());
             PacePatrolAI__uset_lastKeyDirection(this, PacePatrolAI__uget_keyDirection(this));
             PacePatrolAI__uset_xTotalDistance(this, 0);
-            BasePatrolAI__m_processKeyAI_1(this, Canvas__sget_KEY_NUM1());
+            BasePatrolAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1());
             if jexc != 0 { return 0; }
         } else if jt(jb(l_direction == jgetf_RIGHT(l_directionFactory))) {
             if jt(jb(jt(jb(PacePatrolAI__uget_lastKeyDirection(this) != PacePatrolAI__uget_keyDirection(this))) || jt(jnot(PacePatrolAI__uget_isFollowLimitedByTerrain(this))))) {
-                BasePatrolAI__m_processKeyAI_1(this, Canvas__sget_RIGHT());
+                BasePatrolAI__m_processKeyAI_1__hU(this, Canvas__sget_RIGHT());
                 if jexc != 0 { return 0; }
             }
             PacePatrolAI__uset_keyDirection(this, Canvas__sget_RIGHT());
             PacePatrolAI__uset_lastKeyDirection(this, PacePatrolAI__uget_keyDirection(this));
             PacePatrolAI__uset_xTotalDistance(this, 0);
-            BasePatrolAI__m_processKeyAI_1(this, Canvas__sget_KEY_NUM1());
+            BasePatrolAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1());
             if jexc != 0 { return 0; }
         } else {
-            BasePatrolAI__m_processKeyAI_1(this, PacePatrolAI__uget_keyDirection(this));
+            BasePatrolAI__m_processKeyAI_1__hU(this, PacePatrolAI__uget_keyDirection(this));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -96,14 +96,14 @@ recursive fn PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70361 = true;
+            var jfirst_N71364 = true;
             loop {
-                if !jfirst_N70361 {
+                if !jfirst_N71364 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70361 = false;
+                jfirst_N71364 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_lastTrackingEvent = jm_get_1(PacePatrolAI__uget_trackingList(this), 0);
+            l_lastTrackingEvent = jm_get_1__hI(PacePatrolAI__uget_trackingList(this), 0);
             if jexc != 0 { break; }
             l_lastTrackingLayerInterface = jm_getLayerInterface_0(l_lastTrackingEvent);
             if jexc != 0 { break; }
@@ -139,17 +139,17 @@ recursive fn PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this: i64) -
 recursive fn PacePatrolAI__m_disable_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn PacePatrolAI__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn PacePatrolAI__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
-        ForcedLogUtil__s_log_2(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PacePatrolAI__m_onMovement_1(this: i64, p_trackingEvent: i64) -> i64 {
+recursive fn PacePatrolAI__m_onMovement_1__pO(this: i64, p_trackingEvent: i64) -> i64 {
     var l_trackingEvent: i64 = p_trackingEvent;
         jm_clear_0(PacePatrolAI__uget_trackingList(this));
         if jexc != 0 { return 0; }
-        jm_add_1(PacePatrolAI__uget_trackingList(this), l_trackingEvent);
+        jm_add_1__hO(PacePatrolAI__uget_trackingList(this), l_trackingEvent);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -157,7 +157,7 @@ recursive fn PacePatrolAI__m_getFiringDistance_0(this: i64) -> i64 {
         return PacePatrolAI__uget_firingDistance(this);
     return 0;
 }
-recursive fn PacePatrolAI__m_setFiringDistance_1(this: i64, p_firingDistance: i64) -> i64 {
+recursive fn PacePatrolAI__m_setFiringDistance_1__pI(this: i64, p_firingDistance: i64) -> i64 {
     var l_firingDistance: i64 = p_firingDistance;
         PacePatrolAI__uset_firingDistance(this, l_firingDistance);
     return 0;

@@ -76,16 +76,16 @@ recursive fn ThreadPool__m_init_0(this: i64) -> i64 {
             var l_pooledThread: i64 = 0;
             if true {
                 var l_i: i64 = 0;
-                var jfirst_N67954 = true;
+                var jfirst_N67971 = true;
                 loop {
-                    if !jfirst_N67954 {
+                    if !jfirst_N67971 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N67954 = false;
+                    jfirst_N67971 = false;
                     if !jt(jb(l_i < ThreadPool__uget_numThreads(this))) { break; }
                 l_pooledThread = PooledThread__new_1(this);
                 if jexc != 0 { break; }
-                jm_setPriority_1(l_pooledThread, ThreadPool__uget_priority(this));
+                jm_setPriority_1__hI(l_pooledThread, ThreadPool__uget_priority(this));
                 if jexc != 0 { break; }
                 jm_start_0(l_pooledThread);
                 if jexc != 0 { break; }
@@ -100,7 +100,7 @@ recursive fn ThreadPool__m_runAPriorityTask_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ThreadPool__m_runTaskWithPriority_1(this: i64, p_task: i64) -> i64 {
+recursive fn ThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
         if true {
             if jt(jnot(ThreadPool__uget_isAlive(this))) {
@@ -114,14 +114,14 @@ recursive fn ThreadPool__m_runTaskWithPriority_1(this: i64, p_task: i64) -> i64 
                 var l_lowerPriorityRunnable: i64 = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this));
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N68400 = true;
+                    var jfirst_N68417 = true;
                     loop {
-                        if !jfirst_N68400 {
+                        if !jfirst_N68417 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N68400 = false;
+                        jfirst_N68417 = false;
                         if !jt(jb(l_index < l_size)) { break; }
-                    l_runnable = jm_get_1(ThreadPool__uget_taskQueue(this), l_index);
+                    l_runnable = jm_get_1__hI(ThreadPool__uget_taskQueue(this), l_index);
                     if jexc != 0 { break; }
                     if jt(jb(jm_getPriority_0(l_runnable) > jm_getPriority_0(l_task))) {
                         l_lowerPriorityRunnable = l_runnable;
@@ -131,12 +131,12 @@ recursive fn ThreadPool__m_runTaskWithPriority_1(this: i64, p_task: i64) -> i64 
                 }
                 if jexc != 0 { return 0; }
                 if jt(jb(l_lowerPriorityRunnable == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this)))) {
-                    jm_add_1(ThreadPool__uget_taskQueue(this), l_task);
+                    jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task);
                     if jexc != 0 { return 0; }
                 } else {
-                    var l_index: i64 = jm_indexOf_1(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable);
+                    var l_index: i64 = jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable);
                     if jexc != 0 { return 0; }
-                    jm_addAt_2(ThreadPool__uget_taskQueue(this), l_index, l_task);
+                    jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this), l_index, l_task);
                     if jexc != 0 { return 0; }
                 }
                 jm_notify_0(this);
@@ -145,7 +145,7 @@ recursive fn ThreadPool__m_runTaskWithPriority_1(this: i64, p_task: i64) -> i64 
         }
     return 0;
 }
-recursive fn ThreadPool__m_runTask_1(this: i64, p_task: i64) -> i64 {
+recursive fn ThreadPool__m_runTask_1__pO(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
         if true {
             if jt(jnot(ThreadPool__uget_isAlive(this))) {
@@ -153,7 +153,7 @@ recursive fn ThreadPool__m_runTask_1(this: i64, p_task: i64) -> i64 {
                 if jexc != 0 { return 0; }
             }
             if jt(jb(l_task != 0)) {
-                jm_add_1(ThreadPool__uget_taskQueue(this), l_task);
+                jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task);
                 if jexc != 0 { return 0; }
                 jm_notify_0(this);
                 if jexc != 0 { return 0; }
@@ -171,7 +171,7 @@ recursive fn ThreadPool__m_getTask_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
             }
             if jexc != 0 { return 0; }
-            var l_runnable: i64 = jm_removeAt_1(ThreadPool__uget_taskQueue(this), 0);
+            var l_runnable: i64 = jm_removeAt_1__hI(ThreadPool__uget_taskQueue(this), 0);
             if jexc != 0 { return 0; }
             return l_runnable;
         }
@@ -230,16 +230,16 @@ recursive fn ThreadPool__m_threadStopped_0(this: i64) -> i64 {
         }
     return 0;
 }
-recursive fn ThreadPool__m_startTask_1(this: i64, p_task: i64) -> i64 {
+recursive fn ThreadPool__m_startTask_1__pO(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
     return 0;
 }
-recursive fn ThreadPool__m_completedTask_1(this: i64, p_task: i64) -> i64 {
+recursive fn ThreadPool__m_completedTask_1__pO(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
     return 0;
 }
 recursive fn ThreadPool__m_createName_0(this: i64) -> i64 {
-        return jm_toString_0(jm_appendint_1(jm_append_1(jm_append_1(StringMaker__new_0(), ThreadPool__uget_poolName(this)), ThreadPool__sget_ROOT_NAME()), ji(ThreadPool__uset_threadID(this, ji(ThreadPool__uget_threadID(this) + 1)) - 1)));
+        return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), ThreadPool__uget_poolName(this)), ThreadPool__sget_ROOT_NAME()), ji(ThreadPool__uset_threadID(this, ji(ThreadPool__uget_threadID(this) + 1)) - 1)));
     return 0;
 }
 

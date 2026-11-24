@@ -54,7 +54,7 @@ recursive fn DestroyedLayerProcessor__s_getInstance_0() -> i64 {
         return DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR();
     return 0;
 }
-recursive fn DestroyedLayerProcessor__m_process_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn DestroyedLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         var l_list: i64 = jm_getList_0(this);
         if jexc != 0 { return 0; }
@@ -68,22 +68,22 @@ recursive fn DestroyedLayerProcessor__m_process_1(this: i64, p_allBinaryLayerMan
         var l_layerInterface: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71121 = true;
+            var jfirst_N71771 = true;
             loop {
-                if !jfirst_N71121 {
+                if !jfirst_N71771 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71121 = false;
+                jfirst_N71771 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_layerInterfaceCanBeNull: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
             if jt(jb(l_layerInterfaceCanBeNull != 0)) {
                 l_layerInterface = l_layerInterfaceCanBeNull;
-                jm_remove_1(l_allBinaryLayerManager, l_layerInterface);
+                jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface);
                 if jexc != 0 { break; }
-                l_destroyedEvent = jm_getInstanceForLayer_1(l_destroyEventCircularStaticPool, l_layerInterface);
+                l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface);
                 if jexc != 0 { break; }
-                jm_fireEvent_1(l_destroyedEventHandler, l_destroyedEvent);
+                jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent);
                 if jexc != 0 { break; }
             } else {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();

@@ -47,9 +47,9 @@ recursive fn SequenceAI__new_3(p_artificialIntelligenceInterfaceArray: i64, p_ow
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SequenceAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn SequenceAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
-        jm_processAI_1(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager);
+        jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -68,7 +68,7 @@ recursive fn SequenceAI__m_getIndex_0(this: i64) -> i64 {
         return SequenceAI__uget_index(this);
     return 0;
 }
-recursive fn SequenceAI__m_setIndex_1(this: i64, p_index: i64) -> i64 {
+recursive fn SequenceAI__m_setIndex_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
         SequenceAI__uset_index(this, l_index);
     return 0;
@@ -84,11 +84,11 @@ recursive fn SequenceAI__m_getName_0(this: i64) -> i64 {
 recursive fn SequenceAI__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, ArrayAI__m_toString_0(this));
+        jm_append_1__hS(l_stringBuffer, ArrayAI__m_toString_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" Selected AI: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" Selected AI: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_1(StringUtil__s_getInstance_0(), jm_getSelectedArtificialIntelligenceInterface_0(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getSelectedArtificialIntelligenceInterface_0(this)));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

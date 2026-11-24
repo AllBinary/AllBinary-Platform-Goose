@@ -51,85 +51,85 @@ recursive fn ResourceUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ResourceUtil__m_setLoadingPaths_2(this: i64, p_path: i64, p_ext: i64) -> i64 {
+recursive fn ResourceUtil__m_setLoadingPaths_2__pSS(this: i64, p_path: i64, p_ext: i64) -> i64 {
     var l_path: i64 = p_path;
     var l_ext: i64 = p_ext;
-        jm_putF_3(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str("setLoadingPaths"));
+        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str("setLoadingPaths"));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ResourceUtil__m_getResourceAsStream_1(this: i64, p_resource: i64) -> i64 {
+recursive fn ResourceUtil__m_getResourceAsStream_1__pS(this: i64, p_resource: i64) -> i64 {
     var l_resource: i64 = p_resource;
-        var l_inputStream: i64 = jm_getResourceAsStream_1(jr_classNameOf(l_resource), l_resource);
+        var l_inputStream: i64 = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resource);
         if jexc != 0 { return 0; }
         if jt(jb(l_inputStream == 0)) {
-            l_inputStream = jm_getResourceAsStreamAtStart_2(this, l_resource, 2);
+            l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 2);
             if jexc != 0 { return 0; }
             if jt(jb(l_inputStream == 0)) {
-                l_inputStream = jm_getResourceAsStreamAtStart_2(this, l_resource, 1);
+                l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 1);
                 if jexc != 0 { return 0; }
                 if jt(jb(l_inputStream == 0)) {
                     var l_stringMaker: i64 = StringMaker__new_0();
                     if jexc != 0 { return 0; }
                     var l_index: i64 = String__m_lastIndexOfChar_1(l_resource, 47);
                     if jexc != 0 { return 0; }
-                    var l_resourcePath: i64 = jm_substring_1(l_resource, ji(l_index + 1));
+                    var l_resourcePath: i64 = jm_substring_1__hI(l_resource, ji(l_index + 1));
                     if jexc != 0 { return 0; }
-                    l_inputStream = jm_getResourceAsStream_1(jr_classNameOf(l_resource), l_resourcePath);
+                    l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
                     if jexc != 0 { return 0; }
                     if jt(jb(l_inputStream == 0)) {
-                        l_resourcePath = jm_substring_1(l_resource, l_index);
+                        l_resourcePath = jm_substring_1__hI(l_resource, l_index);
                         if jexc != 0 { return 0; }
-                        l_inputStream = jm_getResourceAsStream_1(jr_classNameOf(l_resource), l_resourcePath);
+                        l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
                         if jexc != 0 { return 0; }
                         if jt(jb(l_inputStream == 0)) {
                             var l_RES: i64 = jr_str("res");
-                            l_resourcePath = jm_toString_0(jm_append_1(jm_append_1(l_stringMaker, l_RES), jm_substring_1(l_resource, l_index)));
+                            l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), jm_substring_1__hI(l_resource, l_index)));
                             if jexc != 0 { return 0; }
-                            l_inputStream = jm_getResourceAsStream_1(jr_classNameOf(l_resource), l_resourcePath);
+                            l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
                             if jexc != 0 { return 0; }
                             if jt(jb(l_inputStream == 0)) {
-                                jm_delete_2(l_stringMaker, 0, jm_length_0(l_stringMaker));
+                                jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
                                 if jexc != 0 { return 0; }
-                                l_resourcePath = jm_toString_0(jm_append_1(jm_append_1(jm_append_1(l_stringMaker, jr_str("/")), l_RES), jm_substring_1(l_resource, l_index)));
+                                l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("/")), l_RES), jm_substring_1__hI(l_resource, l_index)));
                                 if jexc != 0 { return 0; }
-                                l_inputStream = jm_getResourceAsStream_1(jr_classNameOf(l_resource), l_resourcePath);
+                                l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
                                 if jexc != 0 { return 0; }
                                 var l_COLON: i64 = jgetf_COLON(CommonSeps__s_getInstance_0());
                                 if jexc != 0 { return 0; }
                                 if jt(jb(l_inputStream == 0)) {
-                                    jm_delete_2(l_stringMaker, 0, jm_length_0(l_stringMaker));
+                                    jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
                                     if jexc != 0 { return 0; }
-                                    l_resourcePath = jm_toString_0(jm_append_1(jm_append_1(jm_append_1(l_stringMaker, l_RES), l_COLON), jm_substring_1(l_resource, l_index)));
+                                    l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, l_index)));
                                     if jexc != 0 { return 0; }
-                                    l_inputStream = jm_getResourceAsStream_1(jr_classNameOf(l_resource), l_resourcePath);
+                                    l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
                                     if jexc != 0 { return 0; }
                                     if jt(jb(l_inputStream == 0)) {
-                                        jm_delete_2(l_stringMaker, 0, jm_length_0(l_stringMaker));
+                                        jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
                                         if jexc != 0 { return 0; }
-                                        l_resourcePath = jm_toString_0(jm_append_1(jm_append_1(jm_append_1(l_stringMaker, l_RES), l_COLON), jm_substring_1(l_resource, ji(l_index + 1))));
+                                        l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, ji(l_index + 1))));
                                         if jexc != 0 { return 0; }
-                                        l_inputStream = jm_getResourceAsStream_1(jr_classNameOf(l_resource), l_resourcePath);
+                                        l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
                                         if jexc != 0 { return 0; }
                                         if jt(jb(l_inputStream == 0)) {
                                             var l_RESOURCE_STRING: i64 = jr_str("resource");
-                                            jm_delete_2(l_stringMaker, 0, jm_length_0(l_stringMaker));
+                                            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
                                             if jexc != 0 { return 0; }
-                                            l_resourcePath = jm_toString_0(jm_append_1(jm_append_1(jm_append_1(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1(l_resource, l_index)));
+                                            l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, l_index)));
                                             if jexc != 0 { return 0; }
-                                            l_inputStream = jm_getResourceAsStream_1(jr_classNameOf(l_resource), l_resourcePath);
+                                            l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
                                             if jexc != 0 { return 0; }
                                             if jt(jb(l_inputStream == 0)) {
-                                                jm_delete_2(l_stringMaker, 0, jm_length_0(l_stringMaker));
+                                                jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
                                                 if jexc != 0 { return 0; }
-                                                l_resourcePath = jm_toString_0(jm_append_1(jm_append_1(jm_append_1(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1(l_resource, ji(l_index + 1))));
+                                                l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, ji(l_index + 1))));
                                                 if jexc != 0 { return 0; }
-                                                l_inputStream = jm_getResourceAsStream_1(jr_classNameOf(l_resource), l_resourcePath);
+                                                l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
                                                 if jexc != 0 { return 0; }
                                                 if jt(jb(l_inputStream == 0)) {
-                                                    jm_delete_2(l_stringMaker, 0, jm_length_0(l_stringMaker));
+                                                    jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
                                                     if jexc != 0 { return 0; }
-                                                    jthrow(Exception__new_1(jm_toString_0(jm_append_1(jm_append_1(l_stringMaker, jr_str("Unable to obtain: ")), l_resource))));
+                                                    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("Unable to obtain: ")), l_resource))));
                                                     if jexc != 0 { return 0; }
                                                 }
                                             }
@@ -145,16 +145,16 @@ recursive fn ResourceUtil__m_getResourceAsStream_1(this: i64, p_resource: i64) -
         return l_inputStream;
     return 0;
 }
-recursive fn ResourceUtil__m_getResourceAsStreamAtStart_2(this: i64, p_resource: i64, p_startIndex: i64) -> i64 {
+recursive fn ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: i64, p_resource: i64, p_startIndex: i64) -> i64 {
     var l_resource: i64 = p_resource;
     var l_startIndex: i64 = p_startIndex;
         var l_stringMaker: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        var l_index: i64 = jm_indexOf_1(l_resource, jgetf_COLON(CommonSeps__s_getInstance_0()));
+        var l_index: i64 = jm_indexOf_1__hS(l_resource, jgetf_COLON(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        var l_resourcePath: i64 = jm_substring_1(l_resource, ji(l_index + l_startIndex));
+        var l_resourcePath: i64 = jm_substring_1__hI(l_resource, ji(l_index + l_startIndex));
         if jexc != 0 { return 0; }
-        var l_inputStream: i64 = jm_getResourceAsStream_1(jr_classNameOf(l_resource), l_resourcePath);
+        var l_inputStream: i64 = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
         if jexc != 0 { return 0; }
         if jt(jb(l_inputStream != 0)) {
             return l_inputStream;
@@ -162,7 +162,7 @@ recursive fn ResourceUtil__m_getResourceAsStreamAtStart_2(this: i64, p_resource:
         return l_inputStream;
     return 0;
 }
-recursive fn ResourceUtil__m_addResource_2(this: i64, p_resource: i64, p_value: i64) -> i64 {
+recursive fn ResourceUtil__m_addResource_2__pSO(this: i64, p_resource: i64, p_value: i64) -> i64 {
     var l_resource: i64 = p_resource;
     var l_value: i64 = p_value;
     return 0;

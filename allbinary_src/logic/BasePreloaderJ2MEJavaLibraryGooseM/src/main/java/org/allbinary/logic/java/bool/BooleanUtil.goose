@@ -51,20 +51,20 @@ recursive fn BooleanUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BooleanUtil__m_getFromString_1(this: i64, p_booleanString: i64) -> i64 {
+recursive fn BooleanUtil__m_getFromString_1__pS(this: i64, p_booleanString: i64) -> i64 {
     var l_booleanString: i64 = p_booleanString;
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_booleanFactory: i64 = BooleanFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jm_isEmpty_1(l_stringValidationUtil, l_booleanString)) {
+        if jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_booleanString)) {
             return 0;
         }
         var l_booleanStringLowerCase: i64 = jm_toLowerCase_0(l_booleanString);
         if jexc != 0 { return 0; }
-        if jt(jb(jm_compareTo_2(BooleanUtil__uget_tsUtil(this), l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0)) {
+        if jt(jb(jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this), l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0)) {
             return 1;
-        } else if jt(jb(jm_compareTo_2(BooleanUtil__uget_tsUtil(this), l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0)) {
+        } else if jt(jb(jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this), l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0)) {
             return 0;
         } else {
             jthrow(Exception__new_1(jr_str("Invalid booleanString - Must be true or false")));
@@ -72,33 +72,33 @@ recursive fn BooleanUtil__m_getFromString_1(this: i64, p_booleanString: i64) -> 
         }
     return 0;
 }
-recursive fn BooleanUtil__m_isStringBoolean_1(this: i64, p_booleanString: i64) -> i64 {
+recursive fn BooleanUtil__m_isStringBoolean_1__pS(this: i64, p_booleanString: i64) -> i64 {
     var l_booleanString: i64 = p_booleanString;
         var l_booleanFactory: i64 = BooleanFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_booleanStringLowerCase: i64 = jm_toLowerCase_0(l_booleanString);
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jm_compareTo_1(l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0)) || jt(jb(jm_compareTo_1(l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0)))) {
+        if jt(jb(jt(jb(jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0)) || jt(jb(jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0)))) {
             return 1;
         }
         return 0;
     return 0;
 }
-recursive fn BooleanUtil__m_toStringFromBooleanArray_1(this: i64, p_booleanArray: i64) -> i64 {
+recursive fn BooleanUtil__m_toStringFromBooleanArray_1__pA(this: i64, p_booleanArray: i64) -> i64 {
     var l_booleanArray: i64 = p_booleanArray;
         var l_stringMaker: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_booleanArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67145 = true;
+            var jfirst_N67151 = true;
             loop {
-                if !jfirst_N67145 {
+                if !jfirst_N67151 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67145 = false;
+                jfirst_N67151 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jm_appendboolean_1(l_stringMaker, jr_aget(l_booleanArray, l_index));
+            jm_appendboolean_1__hZ(l_stringMaker, jr_aget(l_booleanArray, l_index));
             if jexc != 0 { break; }
             }
         }

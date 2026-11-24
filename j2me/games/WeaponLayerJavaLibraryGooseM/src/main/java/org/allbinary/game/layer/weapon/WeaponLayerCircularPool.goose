@@ -39,7 +39,7 @@ recursive fn WeaponLayerCircularPool__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn WeaponLayerCircularPool__m_getInstanceWeaponLayer_8(this: i64, p_sourceLayerInterface: i64, p_x: i64, p_y: i64, p_z: i64, p_angle: i64, p_otherAngle: i64, p_weaponProperties: i64, p_scoreable: i64) -> i64 {
+recursive fn WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(this: i64, p_sourceLayerInterface: i64, p_x: i64, p_y: i64, p_z: i64, p_angle: i64, p_otherAngle: i64, p_weaponProperties: i64, p_scoreable: i64) -> i64 {
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -50,9 +50,9 @@ recursive fn WeaponLayerCircularPool__m_getInstanceWeaponLayer_8(this: i64, p_so
     var l_scoreable: i64 = p_scoreable;
         var l_weaponLayer: i64 = AllBinaryLayerCircularPool__m_getNextInstance_0(this);
         if jexc != 0 { return 0; }
-        jm_initXYZ_3(l_weaponLayer, l_x, l_y, l_z);
+        jm_initXYZ_3__hIII(l_weaponLayer, l_x, l_y, l_z);
         if jexc != 0 { return 0; }
-        jm_init_5(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable);
+        jm_init_5__hOIIOO(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable);
         if jexc != 0 { return 0; }
         return l_weaponLayer;
     return 0;

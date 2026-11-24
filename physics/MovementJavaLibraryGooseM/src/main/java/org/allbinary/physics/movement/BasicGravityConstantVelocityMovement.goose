@@ -43,11 +43,11 @@ recursive fn BasicGravityConstantVelocityMovement__new_1(p_speedBasicDecimal: i6
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicGravityConstantVelocityMovement__m_process_1(this: i64, p_layer: i64) -> i64 {
+recursive fn BasicGravityConstantVelocityMovement__m_process_1__pO(this: i64, p_layer: i64) -> i64 {
     var l_layer: i64 = p_layer;
-        BasicConstantVelocityMovement__m_process_1(this, l_layer);
+        BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
         if jexc != 0 { return 0; }
-        jm_process_2(BasicGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(BasicGravityConstantVelocityMovement__uget_gravityUtil(this)));
+        jm_process_2__hUI(BasicGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(BasicGravityConstantVelocityMovement__uget_gravityUtil(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

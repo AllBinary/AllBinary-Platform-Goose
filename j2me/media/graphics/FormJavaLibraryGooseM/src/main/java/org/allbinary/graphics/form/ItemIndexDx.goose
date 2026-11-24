@@ -47,7 +47,7 @@ recursive fn ItemIndexDx__s_getInstance_0() -> i64 {
         return ItemIndexDx__sget_instance();
     return 0;
 }
-recursive fn ItemIndexDx__m_getDx_4(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) -> i64 {
+recursive fn ItemIndexDx__m_getDx_4__pIOII(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) -> i64 {
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;
     var l_dx: i64 = p_dx;

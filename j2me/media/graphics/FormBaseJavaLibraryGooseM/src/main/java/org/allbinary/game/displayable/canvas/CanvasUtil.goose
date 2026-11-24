@@ -39,7 +39,7 @@ recursive fn CanvasUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CanvasUtil__s_getKeyName_1(p_key: i64) -> i64 {
+recursive fn CanvasUtil__s_getKeyName_1__pI(p_key: i64) -> i64 {
     CanvasUtil__clinit();
     var l_key: i64 = p_key;
         var l_commonPhoneStrings: i64 = CommonPhoneStrings__s_getInstance_0();

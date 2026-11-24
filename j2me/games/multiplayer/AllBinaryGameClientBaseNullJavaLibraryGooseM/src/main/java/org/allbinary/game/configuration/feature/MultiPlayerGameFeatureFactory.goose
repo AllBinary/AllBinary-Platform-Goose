@@ -34,12 +34,12 @@ recursive fn MultiPlayerGameFeatureFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn MultiPlayerGameFeatureFactory__m_addCommands_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn MultiPlayerGameFeatureFactory__m_addCommands_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         var l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_canvas: i64 = l_anyType;
-        jm_addCommand_1(l_canvas, jgetf_QUIT_COMMAND(l_gameCommandsFactory));
+        jm_addCommand_1__hU(l_canvas, jgetf_QUIT_COMMAND(l_gameCommandsFactory));
         if jexc != 0 { return 0; }
     return 0;
 }

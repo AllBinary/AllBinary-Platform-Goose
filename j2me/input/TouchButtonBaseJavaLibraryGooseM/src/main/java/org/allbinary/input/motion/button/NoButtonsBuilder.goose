@@ -43,7 +43,7 @@ recursive fn NoButtonsBuilder__new_0() -> i64 {
 }
 recursive fn NoButtonsBuilder__m_getList_0(this: i64) -> i64 {
         loop {
-            jm_putF_3(NoButtonsBuilder__uget_logUtil(this), jgetf_START(NoButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(NoButtonsBuilder__uget_commonStrings(this)));
+            jm_putF_3__hSOS(NoButtonsBuilder__uget_logUtil(this), jgetf_START(NoButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(NoButtonsBuilder__uget_commonStrings(this)));
             if jexc != 0 { break; }
             var l_list: i64 = jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
             if jexc != 0 { break; }
@@ -53,7 +53,7 @@ recursive fn NoButtonsBuilder__m_getList_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(NoButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(NoButtonsBuilder__uget_commonStrings(this)), this, jgetf_GET_LIST(NoButtonsBuilder__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSU(NoButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(NoButtonsBuilder__uget_commonStrings(this)), this, jgetf_GET_LIST(NoButtonsBuilder__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
             return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
         }

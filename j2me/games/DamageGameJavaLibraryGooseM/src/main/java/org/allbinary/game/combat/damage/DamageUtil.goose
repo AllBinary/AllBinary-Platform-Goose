@@ -53,35 +53,35 @@ recursive fn DamageUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn DamageUtil__m_process_2(this: i64, p_damageableInterface: i64, p_damageableInterface2: i64) -> i64 {
+recursive fn DamageUtil__m_process_2__pOO(this: i64, p_damageableInterface: i64, p_damageableInterface2: i64) -> i64 {
     var l_damageableInterface: i64 = p_damageableInterface;
     var l_damageableInterface2: i64 = p_damageableInterface2;
-        jm_damage_2(l_damageableInterface, jm_getDamage_1(l_damageableInterface2, 0), 0);
+        jm_damage_2__hII(l_damageableInterface, jm_getDamage_1__hI(l_damageableInterface2, 0), 0);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn DamageUtil__m_debugDamage_2(this: i64, p_collidableInterfaceCompositeInterface1: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+recursive fn DamageUtil__m_debugDamage_2__pOO(this: i64, p_collidableInterfaceCompositeInterface1: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
     var l_collidableInterfaceCompositeInterface1: i64 = p_collidableInterfaceCompositeInterface1;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
         var l_collidableDestroyableDamageableLayer: i64 = l_collidableInterfaceCompositeInterface;
-        var l_damage: i64 = jm_getDamage_1(l_collidableDestroyableDamageableLayer, 0);
+        var l_damage: i64 = jm_getDamage_1__hI(l_collidableDestroyableDamageableLayer, 0);
         if jexc != 0 { return 0; }
         if jt(jb(l_damage > 20000)) {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jr_str("Collision "));
+            jm_append_1__hS(l_stringBuffer, jr_str("Collision "));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface1));
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface1));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jr_str(" with: "));
+            jm_append_1__hS(l_stringBuffer, jr_str(" with: "));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface));
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_collidableInterfaceCompositeInterface));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jr_str(" damage: "));
+            jm_append_1__hS(l_stringBuffer, jr_str(" damage: "));
             if jexc != 0 { return 0; }
-            jm_appendint_1(l_stringBuffer, l_damage);
+            jm_appendint_1__hI(l_stringBuffer, l_damage);
             if jexc != 0 { return 0; }
-            jm_putF_3(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this));
+            jm_putF_3__hSOS(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this));
             if jexc != 0 { return 0; }
         }
     return 0;

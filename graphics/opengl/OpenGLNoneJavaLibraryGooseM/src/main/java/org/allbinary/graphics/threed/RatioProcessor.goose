@@ -38,7 +38,7 @@ recursive fn RatioProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn RatioProcessor__m_setCustom_3(this: i64, p_width: i64, p_height: i64, p_ratio: i64) -> i64 {
+recursive fn RatioProcessor__m_setCustom_3__pIID(this: i64, p_width: i64, p_height: i64, p_ratio: i64) -> i64 {
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_ratio: i64 = p_ratio;

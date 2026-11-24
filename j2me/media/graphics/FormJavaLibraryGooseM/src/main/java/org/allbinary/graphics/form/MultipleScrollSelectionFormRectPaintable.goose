@@ -42,9 +42,9 @@ recursive fn MultipleScrollSelectionFormRectPaintable__new_1(p_multipleScrollSel
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn MultipleScrollSelectionFormRectPaintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn MultipleScrollSelectionFormRectPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_fillRect_1(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics);
+        jm_fillRect_1__hO(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }

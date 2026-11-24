@@ -48,15 +48,15 @@ recursive fn StoreRoleFactory__init_0(this: i64) -> i64 {
     StoreRoleFactory__initFields(this);
         var l_basicUserRoleFactory: i64 = BasicUserRoleFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_add_1(StoreRoleFactory__uget_roles(this), jgetf_CUSTOMER(l_basicUserRoleFactory));
+        jm_add_1__hU(StoreRoleFactory__uget_roles(this), jgetf_CUSTOMER(l_basicUserRoleFactory));
         if jexc != 0 { return 0; }
-        jm_add_1(StoreRoleFactory__uget_roles(this), jgetf_SUBSCRIBERCUSTOMER(l_basicUserRoleFactory));
+        jm_add_1__hU(StoreRoleFactory__uget_roles(this), jgetf_SUBSCRIBERCUSTOMER(l_basicUserRoleFactory));
         if jexc != 0 { return 0; }
-        jm_add_1(StoreRoleFactory__uget_roles(this), jgetf_WHOLESALECUSTOMER(l_basicUserRoleFactory));
+        jm_add_1__hU(StoreRoleFactory__uget_roles(this), jgetf_WHOLESALECUSTOMER(l_basicUserRoleFactory));
         if jexc != 0 { return 0; }
-        jm_add_1(StoreRoleFactory__uget_subscriberRoles(this), jgetf_SUBSCRIBERCUSTOMER(l_basicUserRoleFactory));
+        jm_add_1__hU(StoreRoleFactory__uget_subscriberRoles(this), jgetf_SUBSCRIBERCUSTOMER(l_basicUserRoleFactory));
         if jexc != 0 { return 0; }
-        jm_add_1(StoreRoleFactory__uget_wholesaleRoles(this), jgetf_WHOLESALECUSTOMER(l_basicUserRoleFactory));
+        jm_add_1__hU(StoreRoleFactory__uget_wholesaleRoles(this), jgetf_WHOLESALECUSTOMER(l_basicUserRoleFactory));
         if jexc != 0 { return 0; }
     return 0;
 }

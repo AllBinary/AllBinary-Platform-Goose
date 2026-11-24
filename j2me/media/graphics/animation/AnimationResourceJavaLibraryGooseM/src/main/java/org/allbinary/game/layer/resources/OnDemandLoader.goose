@@ -46,27 +46,27 @@ recursive fn OnDemandLoader__new_3(p_onDemandResourcesFactory: i64, p_gameLayerP
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn OnDemandLoader__m_init_3(this: i64, p_imageCache: i64, p_level: i64, p_loadingString: i64) -> i64 {
+recursive fn OnDemandLoader__m_init_3__pOIS(this: i64, p_imageCache: i64, p_level: i64, p_loadingString: i64) -> i64 {
     var l_imageCache: i64 = p_imageCache;
     var l_level: i64 = p_level;
     var l_loadingString: i64 = p_loadingString;
         var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jm_isFeature_1(Features__s_getInstance_0(), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0()))) {
+        if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0()))) {
             if jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this))) {
                 return 0;
             }
-            jm_initAll_2(this, l_imageCache, l_loadingString);
+            jm_initAll_2__hOS(this, l_imageCache, l_loadingString);
             if jexc != 0 { return 0; }
         } else if jt(jb(l_level != jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))) {
-            var l_layerPlacementInterfaceBasicArrayListFactoryInterface: i64 = jm_getInstance_1(OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(this), l_level);
+            var l_layerPlacementInterfaceBasicArrayListFactoryInterface: i64 = jm_getInstance_1__hI(OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(this), l_level);
             if jexc != 0 { return 0; }
-            jm_initLevel_4(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
+            jm_initLevel_4__hOOIS(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn OnDemandLoader__m_initAll_2(this: i64, p_imageCache: i64, p_loadingString: i64) -> i64 {
+recursive fn OnDemandLoader__m_initAll_2__pOS(this: i64, p_imageCache: i64, p_loadingString: i64) -> i64 {
     var l_imageCache: i64 = p_imageCache;
     var l_loadingString: i64 = p_loadingString;
         var l_index: i64 = 0;
@@ -74,14 +74,14 @@ recursive fn OnDemandLoader__m_initAll_2(this: i64, p_imageCache: i64, p_loading
         var l_onDemandResources: i64 = 0;
         if true {
             var l_onDemandIndex: i64 = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-            var jfirst_N68436 = true;
+            var jfirst_N68639 = true;
             loop {
-                jfirst_N68436 = false;
+                jfirst_N68639 = false;
                 if !jt(jb(jr_predec(l_onDemandIndex) >= 0)) { break; }
             l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex);
             if jexc != 0 { break; }
             if jt(jb(l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES())) {
-                l_index = jm_initAt_5(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index);
+                l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index);
                 if jexc != 0 { break; }
             }
             }
@@ -89,7 +89,7 @@ recursive fn OnDemandLoader__m_initAll_2(this: i64, p_imageCache: i64, p_loading
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn OnDemandLoader__m_initLevel_4(this: i64, p_layerPlacementInterfaceBasicArrayListFactoryInterface: i64, p_imageCache: i64, p_level: i64, p_loadingString: i64) -> i64 {
+recursive fn OnDemandLoader__m_initLevel_4__pOOIS(this: i64, p_layerPlacementInterfaceBasicArrayListFactoryInterface: i64, p_imageCache: i64, p_level: i64, p_loadingString: i64) -> i64 {
     var l_layerPlacementInterfaceBasicArrayListFactoryInterface: i64 = p_layerPlacementInterfaceBasicArrayListFactoryInterface;
     var l_imageCache: i64 = p_imageCache;
     var l_level: i64 = p_level;
@@ -100,19 +100,19 @@ recursive fn OnDemandLoader__m_initLevel_4(this: i64, p_layerPlacementInterfaceB
         var l_index: i64 = 0;
         var l_onDemandArray: i64 = jm_getOnDemandResources_0(l_layerPlacementInterfaceBasicArrayListFactoryInterface);
         if jexc != 0 { return 0; }
-        PreLogUtil__s_put_3(jm_toString_0(jm_appendint_1(jm_append_1(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_onDemandArray))), this, jr_str("initLevel"));
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_onDemandArray))), this, jr_str("initLevel"));
         if jexc != 0 { return 0; }
         var l_onDemandResources: i64 = 0;
         if true {
             var l_onDemandIndex: i64 = jr_alen(l_onDemandArray);
-            var jfirst_N69060 = true;
+            var jfirst_N69263 = true;
             loop {
-                jfirst_N69060 = false;
+                jfirst_N69263 = false;
                 if !jt(jb(jr_predec(l_onDemandIndex) >= 0)) { break; }
             l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex));
             if jexc != 0 { break; }
             if jt(jb(l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES())) {
-                l_index = jm_initAt_5(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index);
+                l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index);
                 if jexc != 0 { break; }
             }
             }

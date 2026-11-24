@@ -48,7 +48,7 @@ recursive fn EndGameProcessor__new_1(p_gameCanvas: i64) -> i64 {
 }
 recursive fn EndGameProcessor__m_process_0(this: i64) -> i64 {
         if jt(jm_isHighScoreSubmitted_0(EndGameProcessor__uget_gameCanvas(this))) {
-            if jt(jm_isElapsedTNT_1(jm_getGameStateTimeHelper_0(EndGameProcessor__uget_gameCanvas(this)), EndGameProcessor__uget_WAIT(this))) {
+            if jt(jm_isElapsedTNT_1__hL(jm_getGameStateTimeHelper_0(EndGameProcessor__uget_gameCanvas(this)), EndGameProcessor__uget_WAIT(this))) {
                 if jt(jb(jm_getGameState_0(EndGameProcessor__uget_gameCanvas(this)) == jgetf_SHOW_END_RESULT_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))) {
                     var l_highScoresBase: i64 = jgetf_highScoresHelper(EndGameProcessor__uget_gameCanvas(this));
                     var l_highScores: i64 = jm_getSelectedHighScores_0(l_highScoresBase);
@@ -56,17 +56,17 @@ recursive fn EndGameProcessor__m_process_0(this: i64) -> i64 {
                     if jt(jb(l_highScores != NullHighScoresSingletonFactory__s_getInstance_0())) {
                         jm_selectHighScores_0(l_highScoresBase);
                         if jexc != 0 { return 0; }
-                        jm_setHighScores_1(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores);
+                        jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores);
                         if jexc != 0 { return 0; }
-                        jm_setGameState_1(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)));
+                        jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)));
                         if jexc != 0 { return 0; }
-                        jm_setHighScoresPaintable_1(EndGameProcessor__uget_gameCanvas(this), jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)));
+                        jm_setHighScoresPaintable_1__hU(EndGameProcessor__uget_gameCanvas(this), jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)));
                         if jexc != 0 { return 0; }
                     }
                 } else if jt(jb(jm_getGameState_0(EndGameProcessor__uget_gameCanvas(this)) == jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))) {
-                    jm_setGameState_1(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_END_RESULT_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)));
+                    jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_END_RESULT_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)));
                     if jexc != 0 { return 0; }
-                    jm_setHighScoresPaintable_1(EndGameProcessor__uget_gameCanvas(this), NullPaintable__s_getInstance_0());
+                    jm_setHighScoresPaintable_1__hU(EndGameProcessor__uget_gameCanvas(this), NullPaintable__s_getInstance_0());
                     if jexc != 0 { return 0; }
                 }
             }

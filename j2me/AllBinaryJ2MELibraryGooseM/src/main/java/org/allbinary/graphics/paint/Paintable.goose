@@ -38,15 +38,15 @@ recursive fn Paintable__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn Paintable__m_setBasicColorP_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn Paintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
     return 0;
 }
-recursive fn Paintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn Paintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }
-recursive fn Paintable__m_paintThreed_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn Paintable__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }

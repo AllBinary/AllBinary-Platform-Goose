@@ -52,7 +52,7 @@ recursive fn ThreadUtil__s_getInstance_0() -> i64 {
         return ThreadUtil__sget_instance();
     return 0;
 }
-recursive fn ThreadUtil__m_isRunning_1(this: i64, p_thread: i64) -> i64 {
+recursive fn ThreadUtil__m_isRunning_1__pO(this: i64, p_thread: i64) -> i64 {
     var l_thread: i64 = p_thread;
         if jt(jb(jt(jb(l_thread != 0)) && jt(jm_isAlive_0(l_thread)))) {
             return 1;
@@ -61,10 +61,10 @@ recursive fn ThreadUtil__m_isRunning_1(this: i64, p_thread: i64) -> i64 {
         }
     return 0;
 }
-recursive fn ThreadUtil__m_join_1(this: i64, p_thread: i64) -> i64 {
+recursive fn ThreadUtil__m_join_1__pO(this: i64, p_thread: i64) -> i64 {
     var l_thread: i64 = p_thread;
-        if jt(jm_isRunning_1(ThreadUtil__s_getInstance_0(), l_thread)) {
-            jm_putF_3(ThreadUtil__uget_logUtil(this), jr_str("Waiting for Thread To Join/End"), this, ThreadUtil__uget_JOIN(this));
+        if jt(jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread)) {
+            jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this), jr_str("Waiting for Thread To Join/End"), this, ThreadUtil__uget_JOIN(this));
             if jexc != 0 { return 0; }
             jm_join_0(l_thread);
             if jexc != 0 { return 0; }

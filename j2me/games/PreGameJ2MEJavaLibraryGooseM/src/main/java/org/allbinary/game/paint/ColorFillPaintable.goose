@@ -43,11 +43,11 @@ recursive fn ColorFillPaintable__new_1(p_basicColor: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ColorFillPaintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn ColorFillPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_setColor_1(l_graphics, ColorFillPaintable__uget_colorP(this));
+        jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(this));
         if jexc != 0 { return 0; }
-        jm_fillRect_4(l_graphics, 0, 0, jm_getLastWidth_0(ColorFillPaintable__uget_displayInfoSingleton(this)), jm_getLastHeight_0(ColorFillPaintable__uget_displayInfoSingleton(this)));
+        jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(ColorFillPaintable__uget_displayInfoSingleton(this)), jm_getLastHeight_0(ColorFillPaintable__uget_displayInfoSingleton(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

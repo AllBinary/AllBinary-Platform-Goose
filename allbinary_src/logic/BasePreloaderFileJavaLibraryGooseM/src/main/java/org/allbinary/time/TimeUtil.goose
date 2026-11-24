@@ -51,7 +51,7 @@ recursive fn TimeUtil__s_getInstance_0() -> i64 {
         return TimeUtil__sget_instance();
     return 0;
 }
-recursive fn TimeUtil__m_setCalendar_5(this: i64, p_calendar: i64, p_yearString: i64, p_monthString: i64, p_dayString: i64, p_hourString: i64) -> i64 {
+recursive fn TimeUtil__m_setCalendar_5__pOSSSS(this: i64, p_calendar: i64, p_yearString: i64, p_monthString: i64, p_dayString: i64, p_hourString: i64) -> i64 {
     var l_calendar: i64 = p_calendar;
     var l_yearString: i64 = p_yearString;
     var l_monthString: i64 = p_monthString;
@@ -65,11 +65,11 @@ recursive fn TimeUtil__m_setCalendar_5(this: i64, p_calendar: i64, p_yearString:
         if jexc != 0 { return 0; }
         var l_hour: i64 = jm_intValue_0(Integer__new_1(l_hourString));
         if jexc != 0 { return 0; }
-        jm_set_5(l_calendar, l_year, l_month, l_day, l_hour, 0);
+        jm_set_5__hIIIII(l_calendar, l_year, l_month, l_day, l_hour, 0);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TimeUtil__m_setCalendarWithTime_7(this: i64, p_calendar: i64, p_yearString: i64, p_monthString: i64, p_dayString: i64, p_hourString: i64, p_minuteString: i64, p_secondString: i64) -> i64 {
+recursive fn TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this: i64, p_calendar: i64, p_yearString: i64, p_monthString: i64, p_dayString: i64, p_hourString: i64, p_minuteString: i64, p_secondString: i64) -> i64 {
     var l_calendar: i64 = p_calendar;
     var l_yearString: i64 = p_yearString;
     var l_monthString: i64 = p_monthString;
@@ -89,11 +89,11 @@ recursive fn TimeUtil__m_setCalendarWithTime_7(this: i64, p_calendar: i64, p_yea
         if jexc != 0 { return 0; }
         var l_second: i64 = jm_intValue_0(Integer__new_1(l_secondString));
         if jexc != 0 { return 0; }
-        jm_set_6(l_calendar, l_year, l_month, l_day, l_hour, l_minute, l_second);
+        jm_set_6__hIIIIII(l_calendar, l_year, l_month, l_day, l_hour, l_minute, l_second);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TimeUtil__m_setExpirationCalendar_7(this: i64, p_calendar: i64, p_yearsString: i64, p_monthsString: i64, p_daysString: i64, p_hoursString: i64, p_minutesString: i64, p_secondsString: i64) -> i64 {
+recursive fn TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(this: i64, p_calendar: i64, p_yearsString: i64, p_monthsString: i64, p_daysString: i64, p_hoursString: i64, p_minutesString: i64, p_secondsString: i64) -> i64 {
     var l_calendar: i64 = p_calendar;
     var l_yearsString: i64 = p_yearsString;
     var l_monthsString: i64 = p_monthsString;
@@ -101,23 +101,23 @@ recursive fn TimeUtil__m_setExpirationCalendar_7(this: i64, p_calendar: i64, p_y
     var l_hoursString: i64 = p_hoursString;
     var l_minutesString: i64 = p_minutesString;
     var l_secondsString: i64 = p_secondsString;
-        var l_year: i64 = jladd(jm_get_1(l_calendar, Calendar__sget_YEAR()), jm_intValue_0(Integer__new_1(l_yearsString)));
+        var l_year: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_YEAR()), jm_intValue_0(Integer__new_1(l_yearsString)));
         if jexc != 0 { return 0; }
-        var l_month: i64 = jladd(jm_get_1(l_calendar, Calendar__sget_MONTH()), jm_intValue_0(Integer__new_1(l_monthsString)));
+        var l_month: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_MONTH()), jm_intValue_0(Integer__new_1(l_monthsString)));
         if jexc != 0 { return 0; }
-        var l_day: i64 = jladd(jm_get_1(l_calendar, Calendar__sget_DAY_OF_MONTH()), jm_intValue_0(Integer__new_1(l_daysString)));
+        var l_day: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_DAY_OF_MONTH()), jm_intValue_0(Integer__new_1(l_daysString)));
         if jexc != 0 { return 0; }
-        var l_hour: i64 = jladd(jm_get_1(l_calendar, Calendar__sget_HOUR()), jm_intValue_0(Integer__new_1(l_hoursString)));
+        var l_hour: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_HOUR()), jm_intValue_0(Integer__new_1(l_hoursString)));
         if jexc != 0 { return 0; }
-        var l_minute: i64 = jladd(jm_get_1(l_calendar, Calendar__sget_MINUTE()), jm_intValue_0(Integer__new_1(l_minutesString)));
+        var l_minute: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_MINUTE()), jm_intValue_0(Integer__new_1(l_minutesString)));
         if jexc != 0 { return 0; }
-        var l_second: i64 = jladd(jm_get_1(l_calendar, Calendar__sget_SECOND()), jm_intValue_0(Integer__new_1(l_secondsString)));
+        var l_second: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_SECOND()), jm_intValue_0(Integer__new_1(l_secondsString)));
         if jexc != 0 { return 0; }
-        jm_set_6(l_calendar, l_year, l_month, l_day, l_hour, l_minute, l_second);
+        jm_set_6__hIIIIII(l_calendar, l_year, l_month, l_day, l_hour, l_minute, l_second);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TimeUtil__m_getTotalTime_6(this: i64, p_yearString: i64, p_monthString: i64, p_dayString: i64, p_hourString: i64, p_minuteString: i64, p_secondString: i64) -> i64 {
+recursive fn TimeUtil__m_getTotalTime_6__pSSSSSS(this: i64, p_yearString: i64, p_monthString: i64, p_dayString: i64, p_hourString: i64, p_minuteString: i64, p_secondString: i64) -> i64 {
     var l_yearString: i64 = p_yearString;
     var l_monthString: i64 = p_monthString;
     var l_dayString: i64 = p_dayString;
@@ -126,7 +126,7 @@ recursive fn TimeUtil__m_getTotalTime_6(this: i64, p_yearString: i64, p_monthStr
     var l_secondString: i64 = p_secondString;
         var l_time: i64 = jm_getTimeInMillis_0(TimeUtil__sget_calendar());
         if jexc != 0 { return 0; }
-        jm_setExpirationCalendar_7(this, TimeUtil__sget_calendar(), l_yearString, l_monthString, l_dayString, l_hourString, l_minuteString, l_secondString);
+        jm_setExpirationCalendar_7__hOSSSSSS(this, TimeUtil__sget_calendar(), l_yearString, l_monthString, l_dayString, l_hourString, l_minuteString, l_secondString);
         if jexc != 0 { return 0; }
         var l_timeDelta: i64 = jm_getTimeInMillis_0(TimeUtil__sget_calendar());
         if jexc != 0 { return 0; }

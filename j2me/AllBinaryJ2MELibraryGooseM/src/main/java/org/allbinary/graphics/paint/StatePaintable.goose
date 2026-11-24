@@ -39,7 +39,7 @@ recursive fn StatePaintable__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn StatePaintable__m_setState_1(this: i64, p_state: i64) -> i64 {
+recursive fn StatePaintable__m_setState_1__pI(this: i64, p_state: i64) -> i64 {
     var l_state: i64 = p_state;
     return 0;
 }

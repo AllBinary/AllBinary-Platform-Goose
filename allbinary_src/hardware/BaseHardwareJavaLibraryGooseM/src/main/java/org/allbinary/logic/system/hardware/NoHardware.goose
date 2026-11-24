@@ -47,7 +47,7 @@ recursive fn NoHardware__s_getInstance_0() -> i64 {
         return NoHardware__sget_instance();
     return 0;
 }
-recursive fn NoHardware__m_getComponent_1(this: i64, p_index: i64) -> i64 {
+recursive fn NoHardware__m_getComponent_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
         return NoHardwareComponent__s_getInstance_0();
     return 0;
@@ -56,12 +56,12 @@ recursive fn NoHardware__m_toString_0(this: i64) -> i64 {
         return jr_str("No Hardware");
     return 0;
 }
-recursive fn NoHardware__m_compareTo_1(this: i64, p_hardwareInterface: i64) -> i64 {
+recursive fn NoHardware__m_compareTo_1__pO(this: i64, p_hardwareInterface: i64) -> i64 {
     var l_hardwareInterface: i64 = p_hardwareInterface;
         return 1;
     return 0;
 }
-recursive fn NoHardware__m_difference_1(this: i64, p_hardwareInterface: i64) -> i64 {
+recursive fn NoHardware__m_difference_1__pO(this: i64, p_hardwareInterface: i64) -> i64 {
     var l_hardwareInterface: i64 = p_hardwareInterface;
         return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
     return 0;

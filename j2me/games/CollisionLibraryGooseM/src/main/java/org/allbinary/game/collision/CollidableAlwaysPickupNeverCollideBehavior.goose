@@ -39,7 +39,7 @@ recursive fn CollidableAlwaysPickupNeverCollideBehavior__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1(this: i64, p_layerInterface: i64) -> i64 {
+recursive fn CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO(this: i64, p_layerInterface: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
         return jgetf_PICKUP(CollisionTypeFactory__s_getInstance_0());
     return 0;

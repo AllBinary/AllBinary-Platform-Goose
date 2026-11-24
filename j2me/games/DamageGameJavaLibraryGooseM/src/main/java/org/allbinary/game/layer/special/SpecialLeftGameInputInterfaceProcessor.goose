@@ -40,7 +40,7 @@ recursive fn SpecialLeftGameInputInterfaceProcessor__new_1(p_collidableDestroyab
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SpecialLeftGameInputInterfaceProcessor__m_processEvent_2(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn SpecialLeftGameInputInterfaceProcessor__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
         jm_left_0(SpecialLeftGameInputInterfaceProcessor__uget_specialGameInputInterface(this));

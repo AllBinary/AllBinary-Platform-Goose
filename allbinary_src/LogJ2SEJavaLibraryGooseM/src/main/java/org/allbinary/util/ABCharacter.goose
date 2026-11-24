@@ -38,7 +38,7 @@ recursive fn ABCharacter__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ABCharacter__s_toString_1(p_ch: i64) -> i64 {
+recursive fn ABCharacter__s_toString_1__pC(p_ch: i64) -> i64 {
     ABCharacter__clinit();
     var l_ch: i64 = p_ch;
         return jr_strOfChar(l_ch);

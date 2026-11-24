@@ -44,9 +44,9 @@ recursive fn BaseBasicArrayListCache__new_0() -> i64 {
 recursive fn BaseBasicArrayListCache__m_log_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("S: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("S: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_size_0(BaseBasicArrayListCache__uget_list(this)));
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(BaseBasicArrayListCache__uget_list(this)));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

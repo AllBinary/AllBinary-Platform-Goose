@@ -42,7 +42,7 @@ recursive fn AllBinaryNoVibration__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AllBinaryNoVibration__m_vibrate_3(this: i64, p_duration: i64, p_type: i64, p_volume: i64) -> i64 {
+recursive fn AllBinaryNoVibration__m_vibrate_3__pIII(this: i64, p_duration: i64, p_type: i64, p_volume: i64) -> i64 {
     var l_duration: i64 = p_duration;
     var l_type: i64 = p_type;
     var l_volume: i64 = p_volume;

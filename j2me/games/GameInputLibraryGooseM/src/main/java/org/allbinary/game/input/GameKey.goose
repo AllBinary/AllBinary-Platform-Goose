@@ -46,7 +46,7 @@ recursive fn GameKey__new_2(p_key: i64, p_name: i64) -> i64 {
     return this;
 }
 recursive fn GameKey__m_toString_0(this: i64) -> i64 {
-        return jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("GameKey ")), Input__m_toString_0(this)));
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("GameKey ")), Input__m_toString_0(this)));
     return 0;
 }
 

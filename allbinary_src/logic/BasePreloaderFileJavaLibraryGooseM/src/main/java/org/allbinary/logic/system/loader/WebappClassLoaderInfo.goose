@@ -43,7 +43,7 @@ recursive fn WebappClassLoaderInfo__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn WebappClassLoaderInfo__s_setLoader_1(p_classLoader: i64) -> i64 {
+recursive fn WebappClassLoaderInfo__s_setLoader_1__pO(p_classLoader: i64) -> i64 {
     WebappClassLoaderInfo__clinit();
     var l_classLoader: i64 = p_classLoader;
         WebappClassLoaderInfo__sset_classLoader(l_classLoader);

@@ -49,19 +49,19 @@ recursive fn AnimationFactoryInitializationVisitor__m_toString_0(this: i64) -> i
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_appendfloat_1(jm_append_1(l_stringBuffer, jgetf_DX_LABEL(PositionStrings__s_getInstance_0())), jd2f(jl2d(AnimationFactoryInitializationVisitor__uget_dx(this))));
+        jm_appendfloat_1__hD(jm_append_1__hS(l_stringBuffer, jgetf_DX_LABEL(PositionStrings__s_getInstance_0())), jd2f(jl2d(AnimationFactoryInitializationVisitor__uget_dx(this))));
         if jexc != 0 { return 0; }
-        jm_appendfloat_1(jm_append_1(l_stringBuffer, jgetf_DY_LABEL(PositionStrings__s_getInstance_0())), jd2f(jl2d(AnimationFactoryInitializationVisitor__uget_dy(this))));
+        jm_appendfloat_1__hD(jm_append_1__hS(l_stringBuffer, jgetf_DY_LABEL(PositionStrings__s_getInstance_0())), jd2f(jl2d(AnimationFactoryInitializationVisitor__uget_dy(this))));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels));
+        jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_width(this));
+        jm_appendint_1__hI(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_width(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels));
+        jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_height(this));
+        jm_appendint_1__hI(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_height(this));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

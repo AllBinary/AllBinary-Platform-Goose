@@ -38,19 +38,19 @@ recursive fn VelocityBehaviorBase__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn VelocityBehaviorBase__m_reduce_3(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) -> i64 {
+recursive fn VelocityBehaviorBase__m_reduce_3__pOII(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) -> i64 {
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_nominator: i64 = p_nominator;
     var l_denominator: i64 = p_denominator;
     return 0;
 }
-recursive fn VelocityBehaviorBase__m_reduceX_3(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) -> i64 {
+recursive fn VelocityBehaviorBase__m_reduceX_3__pOII(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) -> i64 {
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_nominator: i64 = p_nominator;
     var l_denominator: i64 = p_denominator;
     return 0;
 }
-recursive fn VelocityBehaviorBase__m_reduceY_3(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) -> i64 {
+recursive fn VelocityBehaviorBase__m_reduceY_3__pOII(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) -> i64 {
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_nominator: i64 = p_nominator;
     var l_denominator: i64 = p_denominator;

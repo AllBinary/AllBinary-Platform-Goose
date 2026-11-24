@@ -51,7 +51,7 @@ recursive fn ArcedMultiBeamWeaponPart__new_7(p_animationInterface: i64, p_source
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ArcedMultiBeamWeaponPart__m_processScore_5(this: i64, p_allbinaryLayerManager: i64, p_angle: i64, p_otherAngle: i64, p_weaponProperties: i64, p_scoreableInterface: i64) -> i64 {
+recursive fn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this: i64, p_allbinaryLayerManager: i64, p_angle: i64, p_otherAngle: i64, p_weaponProperties: i64, p_scoreableInterface: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
@@ -63,14 +63,14 @@ recursive fn ArcedMultiBeamWeaponPart__m_processScore_5(this: i64, p_allbinaryLa
         var l_weaponLayer: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71383 = true;
+            var jfirst_N71548 = true;
             loop {
-                if !jfirst_N71383 {
+                if !jfirst_N71548 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71383 = false;
+                jfirst_N71548 = false;
                 if !jt(jb(l_index < ArcedMultiBeamWeaponPart__uget_total(this))) { break; }
-            l_weaponLayer = jm_getInstanceWeaponLayer_8(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji(l_minAngle + l_increment)), l_otherAngle, l_weaponProperties, l_scoreableInterface);
+            l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji(l_minAngle + l_increment)), l_otherAngle, l_weaponProperties, l_scoreableInterface);
             if jexc != 0 { break; }
             jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
             if jexc != 0 { break; }

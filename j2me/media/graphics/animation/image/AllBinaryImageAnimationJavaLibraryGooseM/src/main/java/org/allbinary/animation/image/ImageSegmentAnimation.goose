@@ -40,7 +40,7 @@ recursive fn ImageSegmentAnimation__init_3(this: i64, p_image: i64, p_sequenceAr
         if jexc != 0 { return 0; }
         ImageSegmentAnimation__uset_drawHeight(this, jm_getHeight_0(jm_getImage_0(this)));
         if jexc != 0 { return 0; }
-        ImageSegmentAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1(ImageSegmentAnimation__uget_drawHeight(this)));
+        ImageSegmentAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(ImageSegmentAnimation__uget_drawHeight(this)));
         if jexc != 0 { return 0; }
         ImageSegmentAnimation__uset_sequenceArray(this, l_sequenceArray);
     return 0;
@@ -62,9 +62,9 @@ recursive fn ImageSegmentAnimation__m_previousFrame_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ImageSegmentAnimation__m_setFrame_1(this: i64, p_index: i64) -> i64 {
+recursive fn ImageSegmentAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
-        jm_setIndex_1(ImageSegmentAnimation__uget_circularIndexUtil(this), l_index);
+        jm_setIndex_1__hI(ImageSegmentAnimation__uget_circularIndexUtil(this), l_index);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -76,7 +76,7 @@ recursive fn ImageSegmentAnimation__m_getSize_0(this: i64) -> i64 {
         return jm_getSize_0(ImageSegmentAnimation__uget_circularIndexUtil(this));
     return 0;
 }
-recursive fn ImageSegmentAnimation__m_setSequence_1(this: i64, p_sequenceArray: i64) -> i64 {
+recursive fn ImageSegmentAnimation__m_setSequence_1__pA(this: i64, p_sequenceArray: i64) -> i64 {
     var l_sequenceArray: i64 = p_sequenceArray;
         ImageSegmentAnimation__uset_sequenceArray(this, l_sequenceArray);
     return 0;
@@ -85,7 +85,7 @@ recursive fn ImageSegmentAnimation__m_getSequence_0(this: i64) -> i64 {
         return ImageSegmentAnimation__uget_sequenceArray(this);
     return 0;
 }
-recursive fn ImageSegmentAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn ImageSegmentAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -95,7 +95,7 @@ recursive fn ImageSegmentAnimation__m_getStartX_0(this: i64) -> i64 {
         return ImageSegmentAnimation__uget_startX(this);
     return 0;
 }
-recursive fn ImageSegmentAnimation__m_setStartX_1(this: i64, p_startX: i64) -> i64 {
+recursive fn ImageSegmentAnimation__m_setStartX_1__pI(this: i64, p_startX: i64) -> i64 {
     var l_startX: i64 = p_startX;
         ImageSegmentAnimation__uset_startX(this, l_startX);
     return 0;
@@ -104,7 +104,7 @@ recursive fn ImageSegmentAnimation__m_getStartY_0(this: i64) -> i64 {
         return ImageSegmentAnimation__uget_startY(this);
     return 0;
 }
-recursive fn ImageSegmentAnimation__m_setStartY_1(this: i64, p_startY: i64) -> i64 {
+recursive fn ImageSegmentAnimation__m_setStartY_1__pI(this: i64, p_startY: i64) -> i64 {
     var l_startY: i64 = p_startY;
         ImageSegmentAnimation__uset_startY(this, l_startY);
     return 0;
@@ -113,7 +113,7 @@ recursive fn ImageSegmentAnimation__m_getDrawWidth_0(this: i64) -> i64 {
         return ImageSegmentAnimation__uget_drawWidth(this);
     return 0;
 }
-recursive fn ImageSegmentAnimation__m_setDrawWidth_1(this: i64, p_drawWidth: i64) -> i64 {
+recursive fn ImageSegmentAnimation__m_setDrawWidth_1__pI(this: i64, p_drawWidth: i64) -> i64 {
     var l_drawWidth: i64 = p_drawWidth;
         ImageSegmentAnimation__uset_drawWidth(this, l_drawWidth);
     return 0;
@@ -122,7 +122,7 @@ recursive fn ImageSegmentAnimation__m_getDrawHeight_0(this: i64) -> i64 {
         return ImageSegmentAnimation__uget_drawHeight(this);
     return 0;
 }
-recursive fn ImageSegmentAnimation__m_setDrawHeight_1(this: i64, p_drawHeight: i64) -> i64 {
+recursive fn ImageSegmentAnimation__m_setDrawHeight_1__pI(this: i64, p_drawHeight: i64) -> i64 {
     var l_drawHeight: i64 = p_drawHeight;
         ImageSegmentAnimation__uset_drawHeight(this, l_drawHeight);
     return 0;

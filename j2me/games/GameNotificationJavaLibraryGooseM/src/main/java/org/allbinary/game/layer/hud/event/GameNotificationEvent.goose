@@ -40,10 +40,10 @@ recursive fn GameNotificationEvent__init_5(this: i64, p_anyType: i64, p_string: 
         AllBinaryEventObject__init_1(this, l_anyType);
         if jexc != 0 { return 0; }
         GameNotificationEvent__initFields(this);
-        jm_setString_1(this, l_string);
+        jm_setString_1__hS(this, l_string);
         if jexc != 0 { return 0; }
         GameNotificationEvent__uset_seconds(this, l_seconds);
-        jm_setBasicColorP_1(this, l_basicColor);
+        jm_setBasicColorP_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }
         GameNotificationEvent__uset_removeable(this, l_permanent);
     return 0;
@@ -71,12 +71,12 @@ recursive fn GameNotificationEvent__m_getPermanent_0(this: i64) -> i64 {
         return GameNotificationEvent__uget_removeable(this);
     return 0;
 }
-recursive fn GameNotificationEvent__m_setString_1(this: i64, p_string: i64) -> i64 {
+recursive fn GameNotificationEvent__m_setString_1__pS(this: i64, p_string: i64) -> i64 {
     var l_string: i64 = p_string;
         GameNotificationEvent__uset_string(this, l_string);
     return 0;
 }
-recursive fn GameNotificationEvent__m_setBasicColorP_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn GameNotificationEvent__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
         GameNotificationEvent__uset_basicColor(this, l_basicColor);
     return 0;

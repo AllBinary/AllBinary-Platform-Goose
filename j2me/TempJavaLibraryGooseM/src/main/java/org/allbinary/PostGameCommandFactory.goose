@@ -48,7 +48,7 @@ recursive fn PostGameCommandFactory__s_getInstance_0() -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PostGameCommandFactory__m_addCommands_1(this: i64, p_canvas: i64) -> i64 {
+recursive fn PostGameCommandFactory__m_addCommands_1__pO(this: i64, p_canvas: i64) -> i64 {
     var l_canvas: i64 = p_canvas;
     return 0;
 }

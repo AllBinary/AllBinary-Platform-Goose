@@ -47,9 +47,9 @@ recursive fn PostGameCommandFactory__s_getInstance_0() -> i64 {
         return PostGameCommandFactory__sget_instance();
     return 0;
 }
-recursive fn PostGameCommandFactory__m_addCommands_1(this: i64, p_canvas: i64) -> i64 {
+recursive fn PostGameCommandFactory__m_addCommands_1__pO(this: i64, p_canvas: i64) -> i64 {
     var l_canvas: i64 = p_canvas;
-        jm_addCommands_1(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
+        jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
         if jexc != 0 { return 0; }
     return 0;
 }

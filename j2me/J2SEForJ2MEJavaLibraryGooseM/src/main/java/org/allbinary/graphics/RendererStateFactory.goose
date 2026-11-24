@@ -52,7 +52,7 @@ recursive fn RendererStateFactory__s_getInstance_0() -> i64 {
         return RendererStateFactory__sget_instance();
     return 0;
 }
-recursive fn RendererStateFactory__m_setLoaded_1(this: i64, p_loaded: i64) -> i64 {
+recursive fn RendererStateFactory__m_setLoaded_1__pZ(this: i64, p_loaded: i64) -> i64 {
     var l_loaded: i64 = p_loaded;
         RendererStateFactory__uset_loaded(this, l_loaded);
     return 0;
@@ -61,7 +61,7 @@ recursive fn RendererStateFactory__m_isLoaded_0(this: i64) -> i64 {
         return RendererStateFactory__uget_loaded(this);
     return 0;
 }
-recursive fn RendererStateFactory__m_setSurfaceChanged_1(this: i64, p_initialized: i64) -> i64 {
+recursive fn RendererStateFactory__m_setSurfaceChanged_1__pZ(this: i64, p_initialized: i64) -> i64 {
     var l_initialized: i64 = p_initialized;
         RendererStateFactory__uset_surfaceChanged(this, l_initialized);
     return 0;

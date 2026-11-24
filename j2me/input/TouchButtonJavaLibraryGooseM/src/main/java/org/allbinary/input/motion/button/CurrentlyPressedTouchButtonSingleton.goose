@@ -55,29 +55,29 @@ recursive fn CurrentlyPressedTouchButtonSingleton__m_size_0(this: i64) -> i64 {
         return jm_size_0(CurrentlyPressedTouchButtonSingleton__uget_list(this));
     return 0;
 }
-recursive fn CurrentlyPressedTouchButtonSingleton__m_removeAt_1(this: i64, p_index: i64) -> i64 {
+recursive fn CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
-        return jm_removeAt_1(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_index);
+        return jm_removeAt_1__hI(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_index);
     return 0;
 }
-recursive fn CurrentlyPressedTouchButtonSingleton__m_remove_1(this: i64, p_touchButtonInput: i64) -> i64 {
+recursive fn CurrentlyPressedTouchButtonSingleton__m_remove_1__pO(this: i64, p_touchButtonInput: i64) -> i64 {
     var l_touchButtonInput: i64 = p_touchButtonInput;
-        return jm_remove_1(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+        return jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
     return 0;
 }
-recursive fn CurrentlyPressedTouchButtonSingleton__m_get_1(this: i64, p_index: i64) -> i64 {
+recursive fn CurrentlyPressedTouchButtonSingleton__m_get_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
         return jr_aget(jgetf_objectArray(CurrentlyPressedTouchButtonSingleton__uget_list(this)), l_index);
     return 0;
 }
-recursive fn CurrentlyPressedTouchButtonSingleton__m_contains_1(this: i64, p_touchButtonInput: i64) -> i64 {
+recursive fn CurrentlyPressedTouchButtonSingleton__m_contains_1__pO(this: i64, p_touchButtonInput: i64) -> i64 {
     var l_touchButtonInput: i64 = p_touchButtonInput;
-        return jm_contains_1(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+        return jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
     return 0;
 }
-recursive fn CurrentlyPressedTouchButtonSingleton__m_add_1(this: i64, p_touchButtonInput: i64) -> i64 {
+recursive fn CurrentlyPressedTouchButtonSingleton__m_add_1__pO(this: i64, p_touchButtonInput: i64) -> i64 {
     var l_touchButtonInput: i64 = p_touchButtonInput;
-        jm_add_1(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+        jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
         if jexc != 0 { return 0; }
     return 0;
 }

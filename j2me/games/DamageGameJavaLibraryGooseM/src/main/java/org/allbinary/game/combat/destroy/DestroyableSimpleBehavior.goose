@@ -48,11 +48,11 @@ recursive fn DestroyableSimpleBehavior__m_isDestroyed_0(this: i64) -> i64 {
         return DestroyableSimpleBehavior__uget_destroyed(this);
     return 0;
 }
-recursive fn DestroyableSimpleBehavior__m_setDestroyed_1(this: i64, p_destroyed: i64) -> i64 {
+recursive fn DestroyableSimpleBehavior__m_setDestroyed_1__pZ(this: i64, p_destroyed: i64) -> i64 {
     var l_destroyed: i64 = p_destroyed;
         DestroyableSimpleBehavior__uset_destroyed(this, l_destroyed);
         if jt(jm_isDestroyed_0(this)) {
-            jm_add_1(DestroyedLayerProcessor__s_getInstance_0(), DestroyableSimpleBehavior__uget_ownerLayer(this));
+            jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), DestroyableSimpleBehavior__uget_ownerLayer(this));
             if jexc != 0 { return 0; }
         }
     return 0;

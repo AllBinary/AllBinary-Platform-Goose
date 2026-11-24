@@ -42,52 +42,52 @@ recursive fn DragVelocityBehavior__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn DragVelocityBehavior__m_reduce_3(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) -> i64 {
+recursive fn DragVelocityBehavior__m_reduce_3__pOII(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) -> i64 {
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_nominator: i64 = p_nominator;
     var l_denominator: i64 = p_denominator;
         if jt(jb(jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)) != 0)) {
             var l_basicDecimal: i64 = jm_getVelocityXBasicDecimalP_0(l_velocityProperties);
             if jexc != 0 { return 0; }
-            jm_multiplyint_1(l_basicDecimal, l_nominator);
+            jm_multiplyint_1__hI(l_basicDecimal, l_nominator);
             if jexc != 0 { return 0; }
-            jm_divideint_1(l_basicDecimal, l_denominator);
+            jm_divideint_1__hI(l_basicDecimal, l_denominator);
             if jexc != 0 { return 0; }
         }
         if jt(jb(jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0)) {
             var l_basicDecimal: i64 = jm_getVelocityYBasicDecimalP_0(l_velocityProperties);
             if jexc != 0 { return 0; }
-            jm_multiplyint_1(l_basicDecimal, l_nominator);
+            jm_multiplyint_1__hI(l_basicDecimal, l_nominator);
             if jexc != 0 { return 0; }
-            jm_divideint_1(l_basicDecimal, l_denominator);
+            jm_divideint_1__hI(l_basicDecimal, l_denominator);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn DragVelocityBehavior__m_reduceX_3(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) -> i64 {
+recursive fn DragVelocityBehavior__m_reduceX_3__pOII(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) -> i64 {
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_nominator: i64 = p_nominator;
     var l_denominator: i64 = p_denominator;
         var l_basicDecimal: i64 = jm_getVelocityXBasicDecimalP_0(l_velocityProperties);
         if jexc != 0 { return 0; }
         if jt(jb(jm_getUnscaled_0(l_basicDecimal) != 0)) {
-            jm_multiplyint_1(l_basicDecimal, l_nominator);
+            jm_multiplyint_1__hI(l_basicDecimal, l_nominator);
             if jexc != 0 { return 0; }
-            jm_divideint_1(l_basicDecimal, l_denominator);
+            jm_divideint_1__hI(l_basicDecimal, l_denominator);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn DragVelocityBehavior__m_reduceY_3(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) -> i64 {
+recursive fn DragVelocityBehavior__m_reduceY_3__pOII(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) -> i64 {
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_nominator: i64 = p_nominator;
     var l_denominator: i64 = p_denominator;
         if jt(jb(jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0)) {
             var l_basicDecimal: i64 = jm_getVelocityYBasicDecimalP_0(l_velocityProperties);
             if jexc != 0 { return 0; }
-            jm_multiplyint_1(l_basicDecimal, l_nominator);
+            jm_multiplyint_1__hI(l_basicDecimal, l_nominator);
             if jexc != 0 { return 0; }
-            jm_divideint_1(l_basicDecimal, l_denominator);
+            jm_divideint_1__hI(l_basicDecimal, l_denominator);
             if jexc != 0 { return 0; }
         }
     return 0;

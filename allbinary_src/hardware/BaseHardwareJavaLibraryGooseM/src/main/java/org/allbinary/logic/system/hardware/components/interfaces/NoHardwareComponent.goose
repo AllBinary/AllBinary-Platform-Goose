@@ -47,7 +47,7 @@ recursive fn NoHardwareComponent__s_getInstance_0() -> i64 {
         return NoHardwareComponent__sget_instance();
     return 0;
 }
-recursive fn NoHardwareComponent__m_compareTo_1(this: i64, p_componentInterface: i64) -> i64 {
+recursive fn NoHardwareComponent__m_compareTo_1__pO(this: i64, p_componentInterface: i64) -> i64 {
     var l_componentInterface: i64 = p_componentInterface;
         if jt(jb(this == l_componentInterface)) {
             return 1;

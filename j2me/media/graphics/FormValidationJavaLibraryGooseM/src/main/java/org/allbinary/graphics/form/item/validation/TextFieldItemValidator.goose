@@ -78,13 +78,13 @@ recursive fn TextFieldItemValidator__m_toList_0(this: i64) -> i64 {
         } else {
             var l_label: i64 = jm_getLabel_0(TextFieldItemValidator__uget_textFieldItem(this));
             if jexc != 0 { return 0; }
-            var l_name: i64 = jm_substring_2(l_label, 0, ji(jm_length_0(l_label) - 2));
+            var l_name: i64 = jm_substring_2__hII(l_label, 0, ji(jm_length_0(l_label) - 2));
             if jexc != 0 { return 0; }
             if jt(jb(l_textLength < TextFieldItemValidator__uget_min(this))) {
-                jm_add_1(l_list, jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), l_name), jr_str(" is to short"))));
+                jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jr_str(" is to short"))));
                 if jexc != 0 { return 0; }
             } else if jt(jb(l_textLength > TextFieldItemValidator__uget_max(this))) {
-                jm_add_1(l_list, jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), l_name), jr_str(" is to long"))));
+                jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jr_str(" is to long"))));
                 if jexc != 0 { return 0; }
             }
         }

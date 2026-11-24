@@ -38,7 +38,7 @@ recursive fn AbFileNativeUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AbFileNativeUtil__s_get_1(p_file: i64) -> i64 {
+recursive fn AbFileNativeUtil__s_get_1__pO(p_file: i64) -> i64 {
     AbFileNativeUtil__clinit();
     var l_file: i64 = p_file;
         return jm_getFile_0(l_file);

@@ -52,10 +52,10 @@ recursive fn BasicRandomAI__new_4(p_ownerLayerInterface: i64, p_gameInput: i64, 
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicRandomAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn BasicRandomAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
-        if jt(jm_isTime_1(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
-            BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this))));
+        if jt(jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
+            BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1__hI(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this))));
             if jexc != 0 { return 0; }
             var l_repeat: i64 = 0;
             var l_repeatLikelyhoodIntegerArray: i64 = jm_getRepeatLikelyhoodIntegerArray_0(BasicRandomAI__uget_inputProbability(this));
@@ -66,18 +66,18 @@ recursive fn BasicRandomAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i6
             if jt(jnot(l_repeat)) {
                 var l_likelyhoodIntegerArray: i64 = jm_getLikelyhoodIntegerArray_0(BasicRandomAI__uget_inputProbability(this));
                 if jexc != 0 { return 0; }
-                BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this))));
+                BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1__hI(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this))));
                 if jexc != 0 { return 0; }
                 var l_size: i64 = jr_alen(BasicRandomAI__uget_keyArray(this));
                 var l_likelyhoodIntegerKeyArray: i64 = 0;
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N69759 = true;
+                    var jfirst_N70758 = true;
                     loop {
-                        if !jfirst_N69759 {
+                        if !jfirst_N70758 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N69759 = false;
+                        jfirst_N70758 = false;
                         if !jt(jb(l_index < l_size)) { break; }
                     var l_key: i64 = jr_aget(BasicRandomAI__uget_keyArray(this), l_index);
                     if jexc != 0 { break; }
@@ -85,7 +85,7 @@ recursive fn BasicRandomAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i6
                     if jexc != 0 { break; }
                     if jt(jb(jt(jb(jr_alen(l_likelyhoodIntegerArray) >= l_key)) && jt(jb(jr_aget(l_likelyhoodIntegerKeyArray, 0) != 0)))) {
                         if jt(jb(jt(jb(BasicRandomAI__uget_i_random(this) >= jm_intValue_0(jr_aget(l_likelyhoodIntegerKeyArray, 0)))) && jt(jb(BasicRandomAI__uget_i_random(this) < jm_intValue_0(jr_aget(l_likelyhoodIntegerKeyArray, 1)))))) {
-                            jm_setLastKey_1(this, l_key);
+                            jm_setLastKey_1__hI(this, l_key);
                             if jexc != 0 { break; }
                             break;
                         }
@@ -94,7 +94,7 @@ recursive fn BasicRandomAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i6
                 }
                 if jexc != 0 { return 0; }
             }
-            jm_visit_1(BasicRandomAI__uget_visitor(this), this);
+            jm_visit_1__hO(BasicRandomAI__uget_visitor(this), this);
             if jexc != 0 { return 0; }
         }
     return 0;

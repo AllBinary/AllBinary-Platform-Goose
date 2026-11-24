@@ -56,7 +56,7 @@ recursive fn InGameOptionsFormFactory__s_getInstance_0() -> i64 {
         return InGameOptionsFormFactory__sget_instance();
     return 0;
 }
-recursive fn InGameOptionsFormFactory__m_init_5(this: i64, p_commandListener: i64, p_initInterface: i64, p_title: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
+recursive fn InGameOptionsFormFactory__m_init_5__pOOSOO(this: i64, p_commandListener: i64, p_initInterface: i64, p_title: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
     var l_commandListener: i64 = p_commandListener;
     var l_initInterface: i64 = p_initInterface;
     var l_title: i64 = p_title;
@@ -76,7 +76,7 @@ recursive fn InGameOptionsFormFactory__m_init_5(this: i64, p_commandListener: i6
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(InGameOptionsFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
+            jm_put_4__hSOSU(InGameOptionsFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

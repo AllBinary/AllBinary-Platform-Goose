@@ -53,11 +53,11 @@ recursive fn IndependentVectorExplosionRotationAnimationFactory__new_3(p_vectorI
     return this;
 }
 recursive fn IndependentVectorExplosionRotationAnimationFactory__m_init_0(this: i64) -> i64 {
-        IndependentVectorExplosionRotationAnimationFactory__uset_framePoints(this, jm_getInstance_1(VectorRotationGenerator__s_getInstance_0(), IndependentVectorExplosionRotationAnimationFactory__uget_vectorInfo(this)));
+        IndependentVectorExplosionRotationAnimationFactory__uset_framePoints(this, jm_getInstance_1__hO(VectorRotationGenerator__s_getInstance_0(), IndependentVectorExplosionRotationAnimationFactory__uget_vectorInfo(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1(this: i64, p_animationInterface: i64) -> i64 {
+recursive fn IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) -> i64 {
     var l_animationInterface: i64 = p_animationInterface;
         var l_frame: i64 = 0;
         if jt(jb(l_animationInterface != 0)) {
@@ -65,9 +65,9 @@ recursive fn IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAn
             l_frame = jm_getFrame_0(l_rotationAnimationInterface);
             if jexc != 0 { return 0; }
         }
-        var l_points: i64 = jm_getInstance_3(IndependentVectorExplosionRotationAnimationFactory__uget_vectorExplosionGenerator(this), jr_aget(IndependentVectorExplosionRotationAnimationFactory__uget_framePoints(this), l_frame), 6, jgetf_ROTATION(IndependentVectorExplosionRotationAnimationFactory__uget_vectorExplosionGenerator(this)));
+        var l_points: i64 = jm_getInstance_3__hAIU(IndependentVectorExplosionRotationAnimationFactory__uget_vectorExplosionGenerator(this), jr_aget(IndependentVectorExplosionRotationAnimationFactory__uget_framePoints(this), l_frame), 6, jgetf_ROTATION(IndependentVectorExplosionRotationAnimationFactory__uget_vectorExplosionGenerator(this)));
         if jexc != 0 { return 0; }
-        return jm_getInstance_2(IndependentVectorExplosionRotationAnimationFactory__uget_vectorAnimationFactoryInterface(this), l_points, IndependentVectorExplosionRotationAnimationFactory__uget_basicColor(this));
+        return jm_getInstance_2__hAO(IndependentVectorExplosionRotationAnimationFactory__uget_vectorAnimationFactoryInterface(this), l_points, IndependentVectorExplosionRotationAnimationFactory__uget_basicColor(this));
     return 0;
 }
 

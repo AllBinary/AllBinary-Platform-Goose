@@ -35,9 +35,9 @@ recursive fn Input__init_2(this: i64, p_id: i64, p_name: i64) -> i64 {
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Input__initFields(this);
-        jm_setId_1(this, l_id);
+        jm_setId_1__hI(this, l_id);
         if jexc != 0 { return 0; }
-        jm_setName_1(this, l_name);
+        jm_setName_1__hS(this, l_name);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -52,7 +52,7 @@ recursive fn Input__m_getId_0(this: i64) -> i64 {
         return Input__uget_id(this);
     return 0;
 }
-recursive fn Input__m_setId_1(this: i64, p_key: i64) -> i64 {
+recursive fn Input__m_setId_1__pI(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
         Input__uset_id(this, l_key);
     return 0;
@@ -61,7 +61,7 @@ recursive fn Input__m_getName_0(this: i64) -> i64 {
         return Input__uget_name(this);
     return 0;
 }
-recursive fn Input__m_setName_1(this: i64, p_keyName: i64) -> i64 {
+recursive fn Input__m_setName_1__pS(this: i64, p_keyName: i64) -> i64 {
     var l_keyName: i64 = p_keyName;
         Input__uset_name(this, l_keyName);
     return 0;
@@ -69,13 +69,13 @@ recursive fn Input__m_setName_1(this: i64, p_keyName: i64) -> i64 {
 recursive fn Input__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("Name: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("Name: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_getName_0(this));
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" Id: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" Id: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_getId_0(this));
+        jm_appendint_1__hI(l_stringBuffer, jm_getId_0(this));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

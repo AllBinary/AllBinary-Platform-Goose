@@ -33,7 +33,7 @@ recursive fn ScoreableAddOnlyForHud__init_1(this: i64, p_scoreVectorGraphic: i64
         if jexc != 0 { return 0; }
         ScoreableAddOnlyForHud__initFields(this);
         ScoreableAddOnlyForHud__uset_scoreHudWidget(this, l_scoreVectorGraphic);
-        jm_set_1(jm_getScoreHudWidget_0(this), 0);
+        jm_set_1__hI(jm_getScoreHudWidget_0(this), 0);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -44,15 +44,15 @@ recursive fn ScoreableAddOnlyForHud__new_1(p_scoreVectorGraphic: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ScoreableAddOnlyForHud__m_removePoints_1(this: i64, p_points: i64) -> i64 {
+recursive fn ScoreableAddOnlyForHud__m_removePoints_1__pI(this: i64, p_points: i64) -> i64 {
     var l_points: i64 = p_points;
     return 0;
 }
-recursive fn ScoreableAddOnlyForHud__m_addPoints_1(this: i64, p_points: i64) -> i64 {
+recursive fn ScoreableAddOnlyForHud__m_addPoints_1__pI(this: i64, p_points: i64) -> i64 {
     var l_points: i64 = p_points;
-        Scoreable__m_addPoints_1(this, l_points);
+        Scoreable__m_addPoints_1__hI(this, l_points);
         if jexc != 0 { return 0; }
-        jm_add_1(jm_getScoreHudWidget_0(this), l_points);
+        jm_add_1__hI(jm_getScoreHudWidget_0(this), l_points);
         if jexc != 0 { return 0; }
     return 0;
 }

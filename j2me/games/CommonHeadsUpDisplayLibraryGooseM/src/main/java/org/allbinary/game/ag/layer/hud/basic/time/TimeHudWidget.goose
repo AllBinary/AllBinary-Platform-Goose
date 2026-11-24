@@ -35,7 +35,7 @@ recursive fn TimeHudWidget__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TimeHudWidget__s_getInstance_4(p_location: i64, p_direction: i64, p_basicColor: i64, p_timer: i64) -> i64 {
+recursive fn TimeHudWidget__s_getInstance_4__pIIOO(p_location: i64, p_direction: i64, p_basicColor: i64, p_timer: i64) -> i64 {
     TimeHudWidget__clinit();
     var l_location: i64 = p_location;
     var l_direction: i64 = p_direction;
@@ -66,15 +66,15 @@ recursive fn TimeHudWidget__new_5(p_location: i64, p_direction: i64, p_bufferZon
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TimeHudWidget__m_updateMeasurement_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn TimeHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
         TimeHudWidget__uset_updateMaxWidth(this, ji(jm_getSize_0(l_font) * 5));
         if jexc != 0 { return 0; }
-        TimeHudWidget__uset_offset(this, ji(jm_stringWidth_1(l_font, TimeHudWidget__uget_TIME_STRING(this)) + MyFontProcessor__s_defaultStringWidth_2(l_font, 3)));
+        TimeHudWidget__uset_offset(this, ji(jm_stringWidth_1__hS(l_font, TimeHudWidget__uget_TIME_STRING(this)) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 3)));
         if jexc != 0 { return 0; }
-        BasicHud__m_updateMeasurement_1(this, l_graphics);
+        BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -96,9 +96,9 @@ recursive fn TimeHudWidget__m_getTimer_0(this: i64) -> i64 {
         return TimeHudWidget__uget_timer(this);
     return 0;
 }
-recursive fn TimeHudWidget__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn TimeHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        BasicHud__m_paintDX_8(this, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(this), 0, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(this)), TimeHudWidget__uget_string(this), 0, TimeHudWidget__uget_totalDigits(this), TimeHudWidget__uget_offset(this));
+        BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(this), 0, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(this)), TimeHudWidget__uget_string(this), 0, TimeHudWidget__uget_totalDigits(this), TimeHudWidget__uget_offset(this));
         if jexc != 0 { return 0; }
     return 0;
 }

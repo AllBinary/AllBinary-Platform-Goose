@@ -54,7 +54,7 @@ recursive fn MyFormUtil__s_getInstance_0() -> i64 {
         return MyFormUtil__sget_instance();
     return 0;
 }
-recursive fn MyFormUtil__m_updateMeasurement_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn MyFormUtil__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -62,19 +62,19 @@ recursive fn MyFormUtil__m_updateMeasurement_1(this: i64, p_graphics: i64) -> i6
         if jexc != 0 { return 0; }
         var l_features: i64 = Features__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_isOpenGL: i64 = jm_isDefault_1(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()));
+        var l_isOpenGL: i64 = jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         var l_TOTAL_CHAR_WIDTH: i64 = (if jt(jb(jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) && jt(l_isOpenGL))) { 2 } else { 3 });
         if jexc != 0 { return 0; }
-        var l_width: i64 = MyFontProcessor__s_defaultStringWidth_2(l_font, l_TOTAL_CHAR_WIDTH);
+        var l_width: i64 = MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_TOTAL_CHAR_WIDTH);
         if jexc != 0 { return 0; }
         var l_pointFactory: i64 = PointFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         if jt(jb(jm_getLastHeight_0(l_displayInfo) < 320)) {
-            MyFormUtil__uset_popupMenuRectangle(this, Rectangle__new_3(jm_createXY_2(l_pointFactory, 0, 25), l_width, ji((ji(jm_getHeight_0(l_font) * 4)) + 2)));
+            MyFormUtil__uset_popupMenuRectangle(this, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 0, 25), l_width, ji((ji(jm_getHeight_0(l_font) * 4)) + 2)));
             if jexc != 0 { return 0; }
         } else {
-            MyFormUtil__uset_popupMenuRectangle(this, Rectangle__new_3(jm_createXY_2(l_pointFactory, 0, ji(jm_getLastHalfHeight_0(l_displayInfo) - 70)), l_width, (ji(jm_getHeight_0(l_font) * 5))));
+            MyFormUtil__uset_popupMenuRectangle(this, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 0, ji(jm_getLastHalfHeight_0(l_displayInfo) - 70)), l_width, (ji(jm_getHeight_0(l_font) * 5))));
             if jexc != 0 { return 0; }
         }
     return 0;

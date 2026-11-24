@@ -50,14 +50,14 @@ recursive fn DistanceUtil__s_getInstance_0() -> i64 {
         return DistanceUtil__sget_instance();
     return 0;
 }
-recursive fn DistanceUtil__m_getDistance_4(this: i64, p_x1: i64, p_y1: i64, p_x2: i64, p_y2: i64) -> i64 {
+recursive fn DistanceUtil__m_getDistance_4__pIIII(this: i64, p_x1: i64, p_y1: i64, p_x2: i64, p_y2: i64) -> i64 {
     var l_x1: i64 = p_x1;
     var l_y1: i64 = p_y1;
     var l_x2: i64 = p_x2;
     var l_y2: i64 = p_y2;
         var l_dx: i64 = ji(l_x1 - l_x2);
         var l_dy: i64 = ji(l_y1 - l_y2);
-        return jm_sqrt_1(DistanceUtil__uget_mathUtil(this), ji((ji(l_dx * l_dx)) + (ji(l_dy * l_dy))));
+        return jm_sqrt_1__hI(DistanceUtil__uget_mathUtil(this), ji((ji(l_dx * l_dx)) + (ji(l_dy * l_dy))));
     return 0;
 }
 

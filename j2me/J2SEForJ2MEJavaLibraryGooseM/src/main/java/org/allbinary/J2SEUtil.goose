@@ -47,21 +47,21 @@ recursive fn J2SEUtil__s_getInstance_0() -> i64 {
         return J2SEUtil__sget_instance();
     return 0;
 }
-recursive fn J2SEUtil__m_getHashMapAsArray_1(this: i64, p_hashMap: i64) -> i64 {
+recursive fn J2SEUtil__m_getHashMapAsArray_1__pO(this: i64, p_hashMap: i64) -> i64 {
     var l_hashMap: i64 = p_hashMap;
         var l_objectArray: i64 = jm_toArray_0(jm_keySet_0(l_hashMap));
         if jexc != 0 { return 0; }
         return l_objectArray;
     return 0;
 }
-recursive fn J2SEUtil__m_getMapAsArray_1(this: i64, p_map: i64) -> i64 {
+recursive fn J2SEUtil__m_getMapAsArray_1__pO(this: i64, p_map: i64) -> i64 {
     var l_map: i64 = p_map;
         var l_objectArray: i64 = jm_toArray_0(jm_keySet_0(l_map));
         if jexc != 0 { return 0; }
         return l_objectArray;
     return 0;
 }
-recursive fn J2SEUtil__m_getSetAsArray_1(this: i64, p_set: i64) -> i64 {
+recursive fn J2SEUtil__m_getSetAsArray_1__pO(this: i64, p_set: i64) -> i64 {
     var l_set: i64 = p_set;
         var l_objectArray: i64 = jm_toArray_0(l_set);
         if jexc != 0 { return 0; }

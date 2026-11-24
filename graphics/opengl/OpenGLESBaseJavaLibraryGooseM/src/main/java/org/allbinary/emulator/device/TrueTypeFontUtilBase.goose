@@ -65,7 +65,7 @@ recursive fn TrueTypeFontUtilBase__init_1(this: i64, p_scale: i64) -> i64 {
         TrueTypeFontUtilBase__uset_fontSize(this, ji((ji(20 + 6)) * TrueTypeFontUtilBase__uget_scale(this)));
         TrueTypeFontUtilBase__uset_baseCharWidth(this, ji(TrueTypeFontUtilBase__uget_fontSize(this) + (ji(6 * TrueTypeFontUtilBase__uget_scale(this)))));
         TrueTypeFontUtilBase__uset_cellSize(this, ji(TrueTypeFontUtilBase__uget_fontSize(this) + (ji(6 * TrueTypeFontUtilBase__uget_scale(this)))));
-        TrueTypeFontUtilBase__uset_textureSize(this, jm_getAsTextureSize_1(this, ji(TrueTypeFontUtilBase__uget_CELLS_PER_ROW(this) * TrueTypeFontUtilBase__uget_cellSize(this))));
+        TrueTypeFontUtilBase__uset_textureSize(this, jm_getAsTextureSize_1__hI(this, ji(TrueTypeFontUtilBase__uget_CELLS_PER_ROW(this) * TrueTypeFontUtilBase__uget_cellSize(this))));
         if jexc != 0 { return 0; }
         TrueTypeFontUtilBase__uset_actualCellsPerRow(this, jidiv(TrueTypeFontUtilBase__uget_textureSize(this), TrueTypeFontUtilBase__uget_cellSize(this)));
     return 0;
@@ -77,7 +77,7 @@ recursive fn TrueTypeFontUtilBase__new_1(p_scale: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TrueTypeFontUtilBase__m_getAsTextureSize_1(this: i64, p_textureSize: i64) -> i64 {
+recursive fn TrueTypeFontUtilBase__m_getAsTextureSize_1__pI(this: i64, p_textureSize: i64) -> i64 {
     var l_textureSize: i64 = p_textureSize;
         if jt(jb(l_textureSize <= 64)) {
             l_textureSize = 64;
@@ -93,7 +93,7 @@ recursive fn TrueTypeFontUtilBase__m_getAsTextureSize_1(this: i64, p_textureSize
         return l_textureSize;
     return 0;
 }
-recursive fn TrueTypeFontUtilBase__m_getCellSize_1(this: i64, p_cellSize: i64) -> i64 {
+recursive fn TrueTypeFontUtilBase__m_getCellSize_1__pI(this: i64, p_cellSize: i64) -> i64 {
     var l_cellSize: i64 = p_cellSize;
         if jt(jb(l_cellSize <= 16)) {
             l_cellSize = 16;

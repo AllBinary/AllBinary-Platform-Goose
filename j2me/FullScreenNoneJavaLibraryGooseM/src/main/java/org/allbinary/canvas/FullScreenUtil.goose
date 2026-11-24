@@ -47,34 +47,34 @@ recursive fn FullScreenUtil__s_getInstance_0() -> i64 {
         return FullScreenUtil__sget_instance();
     return 0;
 }
-recursive fn FullScreenUtil__m_initOnRun_2(this: i64, p_fullScreenInterface: i64, p_commandListener: i64) -> i64 {
+recursive fn FullScreenUtil__m_initOnRun_2__pOO(this: i64, p_fullScreenInterface: i64, p_commandListener: i64) -> i64 {
     var l_fullScreenInterface: i64 = p_fullScreenInterface;
     var l_commandListener: i64 = p_commandListener;
         if jt(jb(l_commandListener != 0)) {
-            jm_init_1(this, l_fullScreenInterface);
+            jm_init_1__hO(this, l_fullScreenInterface);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn FullScreenUtil__m_init_1(this: i64, p_fullScreenInterface: i64) -> i64 {
+recursive fn FullScreenUtil__m_init_1__pO(this: i64, p_fullScreenInterface: i64) -> i64 {
     var l_fullScreenInterface: i64 = p_fullScreenInterface;
     return 0;
 }
-recursive fn FullScreenUtil__m_isScreenChange_1(this: i64, p_isFullScreen: i64) -> i64 {
+recursive fn FullScreenUtil__m_isScreenChange_1__pZ(this: i64, p_isFullScreen: i64) -> i64 {
     var l_isFullScreen: i64 = p_isFullScreen;
         var l_mainFeatureFactory: i64 = MainFeatureFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_features: i64 = Features__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jm_isFeature_1(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen)) {
+        if jt(jb(jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen)) {
             return 1;
         }
         return 0;
     return 0;
 }
-recursive fn FullScreenUtil__m_isScreenChangeCanvas_1(this: i64, p_fullScreenInterface: i64) -> i64 {
+recursive fn FullScreenUtil__m_isScreenChangeCanvas_1__pO(this: i64, p_fullScreenInterface: i64) -> i64 {
     var l_fullScreenInterface: i64 = p_fullScreenInterface;
-        return jm_isScreenChange_1(this, 0);
+        return jm_isScreenChange_1__hZ(this, 0);
     return 0;
 }
 

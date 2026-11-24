@@ -33,18 +33,18 @@ recursive fn ScreenRelationalUtil__s_getInstance_0() -> i64 {
         return ScreenRelationalUtil__sget_instance();
     return 0;
 }
-recursive fn ScreenRelationalUtil__m_getScaleImage_1(this: i64, p_image: i64) -> i64 {
+recursive fn ScreenRelationalUtil__m_getScaleImage_1__pO(this: i64, p_image: i64) -> i64 {
     var l_image: i64 = p_image;
-        return jm_getScaleWH_2(this, jm_getWidth_0(l_image), jm_getHeight_0(l_image));
+        return jm_getScaleWH_2__hII(this, jm_getWidth_0(l_image), jm_getHeight_0(l_image));
     return 0;
 }
-recursive fn ScreenRelationalUtil__m_getScaleWH_2(this: i64, p_aWidth: i64, p_aHeight: i64) -> i64 {
+recursive fn ScreenRelationalUtil__m_getScaleWH_2__pII(this: i64, p_aWidth: i64, p_aHeight: i64) -> i64 {
     var l_aWidth: i64 = p_aWidth;
     var l_aHeight: i64 = p_aHeight;
-        return jm_getScaleWHA_3(this, l_aWidth, l_aHeight, 20);
+        return jm_getScaleWHA_3__hIII(this, l_aWidth, l_aHeight, 20);
     return 0;
 }
-recursive fn ScreenRelationalUtil__m_getScaleWHA_3(this: i64, p_aWidth: i64, p_aHeight: i64, p_add: i64) -> i64 {
+recursive fn ScreenRelationalUtil__m_getScaleWHA_3__pIII(this: i64, p_aWidth: i64, p_aHeight: i64, p_add: i64) -> i64 {
     var l_aWidth: i64 = p_aWidth;
     var l_aHeight: i64 = p_aHeight;
     var l_add: i64 = p_add;
@@ -64,17 +64,17 @@ recursive fn ScreenRelationalUtil__m_getScaleWHA_3(this: i64, p_aWidth: i64, p_a
         return l_scale;
     return 0;
 }
-recursive fn ScreenRelationalUtil__m_getScaledHeight_2(this: i64, p_aWidth: i64, p_aHeight: i64) -> i64 {
+recursive fn ScreenRelationalUtil__m_getScaledHeight_2__pII(this: i64, p_aWidth: i64, p_aHeight: i64) -> i64 {
     var l_aWidth: i64 = p_aWidth;
     var l_aHeight: i64 = p_aHeight;
-        return jr_d2i((jd2f(jd(jf(jm_getScaleWH_2(this, l_aWidth, l_aHeight)) * jf(jd2f(jl2d(l_aHeight)))))));
+        return jr_d2i((jd2f(jd(jf(jm_getScaleWH_2__hII(this, l_aWidth, l_aHeight)) * jf(jd2f(jl2d(l_aHeight)))))));
     return 0;
 }
-recursive fn ScreenRelationalUtil__m_getScaledHeightAdd_3(this: i64, p_aWidth: i64, p_aHeight: i64, p_add: i64) -> i64 {
+recursive fn ScreenRelationalUtil__m_getScaledHeightAdd_3__pIII(this: i64, p_aWidth: i64, p_aHeight: i64, p_add: i64) -> i64 {
     var l_aWidth: i64 = p_aWidth;
     var l_aHeight: i64 = p_aHeight;
     var l_add: i64 = p_add;
-        return jr_d2i((jd2f(jd(jf(jm_getScaleWHA_3(this, l_aWidth, l_aHeight, l_add)) * jf(jd2f(jl2d(l_aHeight)))))));
+        return jr_d2i((jd2f(jd(jf(jm_getScaleWHA_3__hIII(this, l_aWidth, l_aHeight, l_add)) * jf(jd2f(jl2d(l_aHeight)))))));
     return 0;
 }
 

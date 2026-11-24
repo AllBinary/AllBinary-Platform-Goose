@@ -29,7 +29,7 @@ recursive fn TextNotificationUtil__clinit() -> i64 {
     return 0;
 }
 recursive fn TextNotificationUtil__initFields(this: i64) -> i64 {
-    TextNotificationUtil__uset_TWO(this, jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 2));
+    TextNotificationUtil__uset_TWO(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2));
     if jexc != 0 { return 0; }
     TextNotificationUtil__uset_FALSE(this, jgetf_FALSE(BooleanFactory__s_getInstance_0()));
     if jexc != 0 { return 0; }
@@ -54,35 +54,35 @@ recursive fn TextNotificationUtil__s_getInstance_0() -> i64 {
         return TextNotificationUtil__sget_instance();
     return 0;
 }
-recursive fn TextNotificationUtil__m_fireError_1(this: i64, p_message: i64) -> i64 {
+recursive fn TextNotificationUtil__m_fireError_1__pS(this: i64, p_message: i64) -> i64 {
     var l_message: i64 = p_message;
-        jm_add_1(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
         if jexc != 0 { return 0; }
-        jm_fire_1(this, l_message);
+        jm_fire_1__hS(this, l_message);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TextNotificationUtil__m_fireNew_1(this: i64, p_message: i64) -> i64 {
+recursive fn TextNotificationUtil__m_fireNew_1__pS(this: i64, p_message: i64) -> i64 {
     var l_message: i64 = p_message;
-        jm_add_1(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
         if jexc != 0 { return 0; }
-        jm_fire_1(this, l_message);
+        jm_fire_1__hS(this, l_message);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TextNotificationUtil__m_fireSuccess_1(this: i64, p_message: i64) -> i64 {
+recursive fn TextNotificationUtil__m_fireSuccess_1__pS(this: i64, p_message: i64) -> i64 {
     var l_message: i64 = p_message;
-        jm_add_1(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
         if jexc != 0 { return 0; }
-        jm_fire_1(this, l_message);
+        jm_fire_1__hS(this, l_message);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TextNotificationUtil__m_fire_1(this: i64, p_message: i64) -> i64 {
+recursive fn TextNotificationUtil__m_fire_1__pS(this: i64, p_message: i64) -> i64 {
     var l_message: i64 = p_message;
         var l_gameNotificationEvent: i64 = GameNotificationEvent__new_5(this, l_message, TextNotificationUtil__uget_TWO(this), jgetf_RED(BasicColorFactory__s_getInstance_0()), TextNotificationUtil__uget_FALSE(this));
         if jexc != 0 { return 0; }
-        jm_fireEvent_1(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent);
+        jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent);
         if jexc != 0 { return 0; }
     return 0;
 }

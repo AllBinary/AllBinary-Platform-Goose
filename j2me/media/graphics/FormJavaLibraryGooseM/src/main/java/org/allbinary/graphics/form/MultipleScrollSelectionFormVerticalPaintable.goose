@@ -42,13 +42,13 @@ recursive fn MultipleScrollSelectionFormVerticalPaintable__new_1(p_multipleScrol
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn MultipleScrollSelectionFormVerticalPaintable__m_paint_5(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) -> i64 {
+recursive fn MultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
-        return jm_paintVertical_5(MultipleScrollSelectionFormVerticalPaintable__uget_multipleScrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
+        return jm_paintVertical_5__hOIOII(MultipleScrollSelectionFormVerticalPaintable__uget_multipleScrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
     return 0;
 }
 

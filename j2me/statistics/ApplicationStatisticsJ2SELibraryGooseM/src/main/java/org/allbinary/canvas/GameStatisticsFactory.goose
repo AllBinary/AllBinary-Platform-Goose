@@ -50,20 +50,20 @@ recursive fn GameStatisticsFactory__s_getInstance_0() -> i64 {
         return GameStatisticsFactory__sget_instance();
     return 0;
 }
-recursive fn GameStatisticsFactory__m_add_1(this: i64, p_string: i64) -> i64 {
+recursive fn GameStatisticsFactory__m_add_1__pS(this: i64, p_string: i64) -> i64 {
     var l_string: i64 = p_string;
         if jt(jb(jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)) > 12000)) {
-            jm_delete_2(GameStatisticsFactory__uget_stringBuffer(this), 0, jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)));
+            jm_delete_2__hII(GameStatisticsFactory__uget_stringBuffer(this), 0, jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)));
             if jexc != 0 { return 0; }
-            jm_append_1(GameStatisticsFactory__uget_stringBuffer(this), jr_str("Old Stats Cleared"));
+            jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), jr_str("Old Stats Cleared"));
             if jexc != 0 { return 0; }
         }
-        jm_append_1(GameStatisticsFactory__uget_stringBuffer(this), l_string);
+        jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), l_string);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameStatisticsFactory__m_toString_0(this: i64) -> i64 {
-        return jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), BaseGameStatistics__m_toString_0(this)), jm_toString_0(GameStatisticsFactory__uget_stringBuffer(this))));
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BaseGameStatistics__m_toString_0(this)), jm_toString_0(GameStatisticsFactory__uget_stringBuffer(this))));
     return 0;
 }
 

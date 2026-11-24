@@ -51,19 +51,19 @@ recursive fn TrueTypeFontUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TrueTypeFontUtil__m_getAsTextureSize_1(this: i64, p_textureSize: i64) -> i64 {
+recursive fn TrueTypeFontUtil__m_getAsTextureSize_1__pI(this: i64, p_textureSize: i64) -> i64 {
     var l_textureSize: i64 = p_textureSize;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TrueTypeFontUtil__m_getCellSize_1(this: i64, p_cellSize: i64) -> i64 {
+recursive fn TrueTypeFontUtil__m_getCellSize_1__pI(this: i64, p_cellSize: i64) -> i64 {
     var l_cellSize: i64 = p_cellSize;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TrueTypeFontUtil__m_getFontBitmap_4(this: i64, p_filename: i64, p_fontSize: i64, p_cellSize: i64, p_basicColor: i64) -> i64 {
+recursive fn TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(this: i64, p_filename: i64, p_fontSize: i64, p_cellSize: i64, p_basicColor: i64) -> i64 {
     var l_filename: i64 = p_filename;
     var l_fontSize: i64 = p_fontSize;
     var l_cellSize: i64 = p_cellSize;
@@ -75,7 +75,7 @@ recursive fn TrueTypeFontUtil__m_getFontBitmap_4(this: i64, p_filename: i64, p_f
 recursive fn TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn TrueTypeFontUtil__m_getFontBitmapGL_4(this: i64, p_gl: i64, p_filename: i64, p_cellSize: i64, p_basicColor: i64) -> i64 {
+recursive fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: i64, p_gl: i64, p_filename: i64, p_cellSize: i64, p_basicColor: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_filename: i64 = p_filename;
     var l_cellSize: i64 = p_cellSize;
@@ -84,7 +84,7 @@ recursive fn TrueTypeFontUtil__m_getFontBitmapGL_4(this: i64, p_gl: i64, p_filen
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TrueTypeFontUtil__m_getFontWidths_2(this: i64, p_filename: i64, p_fontSize: i64) -> i64 {
+recursive fn TrueTypeFontUtil__m_getFontWidths_2__pSI(this: i64, p_filename: i64, p_fontSize: i64) -> i64 {
     var l_filename: i64 = p_filename;
     var l_fontSize: i64 = p_fontSize;
         jthrow(RuntimeException__new_0());

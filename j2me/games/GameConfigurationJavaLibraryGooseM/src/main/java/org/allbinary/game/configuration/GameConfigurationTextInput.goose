@@ -49,11 +49,11 @@ recursive fn GameConfigurationTextInput__init_2(this: i64, p_label: i64, p_text:
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GameConfigurationTextInput__initFields(this);
-        jm_setText_1(this, l_text);
+        jm_setText_1__hS(this, l_text);
         if jexc != 0 { return 0; }
-        jm_setLabel_1(this, l_label);
+        jm_setLabel_1__hS(this, l_label);
         if jexc != 0 { return 0; }
-        jm_put_2(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this), this);
+        jm_put_2__hOO(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this), this);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -64,18 +64,18 @@ recursive fn GameConfigurationTextInput__new_2(p_label: i64, p_text: i64) -> i64
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameConfigurationTextInput__s_update_1(p_textField: i64) -> i64 {
+recursive fn GameConfigurationTextInput__s_update_1__pO(p_textField: i64) -> i64 {
     GameConfigurationTextInput__clinit();
     var l_textField: i64 = p_textField;
         var l_anyType: i64 = jm_getLabel_0(l_textField);
         if jexc != 0 { return 0; }
-        var l_gameConfigurationTextInput: i64 = jm_get_1(GameConfigurationTextInput__sget_hashtable(), l_anyType);
+        var l_gameConfigurationTextInput: i64 = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType);
         if jexc != 0 { return 0; }
-        jm_setText_1(l_gameConfigurationTextInput, jm_getString_0(l_textField));
+        jm_setText_1__hS(l_gameConfigurationTextInput, jm_getString_0(l_textField));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GameConfigurationTextInput__m_setText_1(this: i64, p_text: i64) -> i64 {
+recursive fn GameConfigurationTextInput__m_setText_1__pS(this: i64, p_text: i64) -> i64 {
     var l_text: i64 = p_text;
         GameConfigurationTextInput__uset_text(this, l_text);
     return 0;
@@ -84,7 +84,7 @@ recursive fn GameConfigurationTextInput__m_getText_0(this: i64) -> i64 {
         return GameConfigurationTextInput__uget_text(this);
     return 0;
 }
-recursive fn GameConfigurationTextInput__m_setLabel_1(this: i64, p_label: i64) -> i64 {
+recursive fn GameConfigurationTextInput__m_setLabel_1__pS(this: i64, p_label: i64) -> i64 {
     var l_label: i64 = p_label;
         GameConfigurationTextInput__uset_label(this, l_label);
     return 0;

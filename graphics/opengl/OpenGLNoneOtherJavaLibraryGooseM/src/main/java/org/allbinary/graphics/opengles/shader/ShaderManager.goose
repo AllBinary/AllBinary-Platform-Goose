@@ -57,7 +57,7 @@ recursive fn ShaderManager__new_2(p_GL_VERTEX_SHADER: i64, p_GL_FRAGMENT_SHADER:
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ShaderManager__m_load_4(this: i64, p_gl: i64, p_resource: i64, p_shaderAsStringArray: i64, p_shaderType: i64) -> i64 {
+recursive fn ShaderManager__m_load_4__pOSAI(this: i64, p_gl: i64, p_resource: i64, p_shaderAsStringArray: i64, p_shaderType: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_resource: i64 = p_resource;
     var l_shaderAsStringArray: i64 = p_shaderAsStringArray;
@@ -65,7 +65,7 @@ recursive fn ShaderManager__m_load_4(this: i64, p_gl: i64, p_resource: i64, p_sh
         return (-1);
     return 0;
 }
-recursive fn ShaderManager__m_loadShader_4(this: i64, p_gl: i64, p_resource: i64, p_stringList: i64, p_shaderType: i64) -> i64 {
+recursive fn ShaderManager__m_loadShader_4__pOSOI(this: i64, p_gl: i64, p_resource: i64, p_stringList: i64, p_shaderType: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_resource: i64 = p_resource;
     var l_stringList: i64 = p_stringList;

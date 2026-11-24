@@ -50,17 +50,17 @@ recursive fn ThreadFactoryUtil__s_getInstance_0() -> i64 {
         return ThreadFactoryUtil__sget_instance();
     return 0;
 }
-recursive fn ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1(this: i64, p_runnable: i64) -> i64 {
+recursive fn ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(this: i64, p_runnable: i64) -> i64 {
     var l_runnable: i64 = p_runnable;
-        return jm_getInstanceType_2(this, l_runnable, jm_getType_0(l_runnable));
+        return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable));
     return 0;
 }
-recursive fn ThreadFactoryUtil__m_getInstanceForRunnable_1(this: i64, p_runnable: i64) -> i64 {
+recursive fn ThreadFactoryUtil__m_getInstanceForRunnable_1__pO(this: i64, p_runnable: i64) -> i64 {
     var l_runnable: i64 = p_runnable;
-        return jm_getInstanceType_2(this, l_runnable, jm_getType_0(l_runnable));
+        return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable));
     return 0;
 }
-recursive fn ThreadFactoryUtil__m_getInstanceType_2(this: i64, p_runnable: i64, p_type: i64) -> i64 {
+recursive fn ThreadFactoryUtil__m_getInstanceType_2__pOI(this: i64, p_runnable: i64, p_type: i64) -> i64 {
     var l_runnable: i64 = p_runnable;
     var l_type: i64 = p_type;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
@@ -69,29 +69,29 @@ recursive fn ThreadFactoryUtil__m_getInstanceType_2(this: i64, p_runnable: i64, 
             if jt(jb(jt(jb(l_type == DemoCanvas__sget_TYPE())) || jt(jb(l_type == AllBinaryGameCanvas__sget_TYPE())))) {
                 var l_demoGameSingleThreadStartRunnable: i64 = RunnableCanvasSingleThreadStartRunnable__new_1(l_runnable);
                 if jexc != 0 { return 0; }
-                PreLogUtil__s_put_3(jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")), jm_toString_1(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings));
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings));
                 if jexc != 0 { return 0; }
                 var l_primaryThreadPool: i64 = PrimaryThreadPool__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_runTask_1(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable);
+                jm_runTask_1__hO(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable);
                 if jexc != 0 { return 0; }
             } else {
-                PreLogUtil__s_put_3(jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("Using Pseudo Thread for Runnable under PlayN/HTML5: ")), jm_toString_1(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings));
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Using Pseudo Thread for Runnable under PlayN/HTML5: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings));
                 if jexc != 0 { return 0; }
                 var l_primaryThreadPool: i64 = PrimaryThreadPool__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_runTask_1(l_primaryThreadPool, l_runnable);
+                jm_runTask_1__hO(l_primaryThreadPool, l_runnable);
                 if jexc != 0 { return 0; }
             }
         }
         var l_thread: i64 = Thread__new_2(l_runnable, jm_toString_0(l_runnable));
         if jexc != 0 { return 0; }
-        jm_putF_3(ThreadFactoryUtil__uget_logUtil(this), jm_toString_0(l_thread), this, jgetf_CONSTRUCTOR(l_commonStrings));
+        jm_putF_3__hSOS(ThreadFactoryUtil__uget_logUtil(this), jm_toString_0(l_thread), this, jgetf_CONSTRUCTOR(l_commonStrings));
         if jexc != 0 { return 0; }
         return l_thread;
     return 0;
 }
-recursive fn ThreadFactoryUtil__m_start_1(this: i64, p_thread: i64) -> i64 {
+recursive fn ThreadFactoryUtil__m_start_1__pO(this: i64, p_thread: i64) -> i64 {
     var l_thread: i64 = p_thread;
         jm_start_0(l_thread);
         if jexc != 0 { return 0; }

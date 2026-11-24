@@ -55,9 +55,9 @@ recursive fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstan
         return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON();
     return 0;
 }
-recursive fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1(this: i64, p_hashtable: i64) -> i64 {
+recursive fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(this: i64, p_hashtable: i64) -> i64 {
     var l_hashtable: i64 = p_hashtable;
-        var l_typeInteger: i64 = jm_get_1(l_hashtable, BasicAI__sget_ID());
+        var l_typeInteger: i64 = jm_get_1__hO(l_hashtable, BasicAI__sget_ID());
         if jexc != 0 { return 0; }
         var l_type: i64 = jm_intValue_0(l_typeInteger);
         if jexc != 0 { return 0; }
@@ -66,9 +66,9 @@ recursive fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstan
         return l_artificialIntelligenceInterfaceFactoryInterface;
     return 0;
 }
-recursive fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1(this: i64, p_artificialIntelligenceInterfaceFactoryInterface: i64) -> i64 {
+recursive fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(this: i64, p_artificialIntelligenceInterfaceFactoryInterface: i64) -> i64 {
     var l_artificialIntelligenceInterfaceFactoryInterface: i64 = p_artificialIntelligenceInterfaceFactoryInterface;
-        jm_add_1(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface);
+        jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface);
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -95,12 +95,15 @@
         </dependency>
         -->
     
+        <!-- Not available for this language
         <dependency>
             <groupId>com.google.android</groupId>
             <artifactId>androidGoose</artifactId>
             <version>1.5_r4</version>
             <scope>provided</scope>
         </dependency>
+        -->
+        <!-- Not available for this language
         <dependency>
             <groupId>com.google.android</groupId>
             <artifactId>androidGoose</artifactId>
@@ -108,6 +111,7 @@
             <scope>provided</scope>
             <classifier>sources</classifier>
         </dependency>
+        -->
                 
     </dependencies>
 

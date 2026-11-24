@@ -33,7 +33,7 @@ recursive fn OrientationToGameKeyEvent__init_0(this: i64) -> i64 {
     Object__init_0(this);
     if jexc != 0 { return 0; }
     OrientationToGameKeyEvent__initFields(this);
-        if jt(jm_isFeature_1(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(SensorFeatureFactory__s_getInstance_0()))) {
+        if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(SensorFeatureFactory__s_getInstance_0()))) {
             OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, NoGyroSensor__new_0());
             if jexc != 0 { return 0; }
         } else {
@@ -49,7 +49,7 @@ recursive fn OrientationToGameKeyEvent__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1(this: i64, p_allBinaryGyroSensor: i64) -> i64 {
+recursive fn OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO(this: i64, p_allBinaryGyroSensor: i64) -> i64 {
     var l_allBinaryGyroSensor: i64 = p_allBinaryGyroSensor;
         OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, l_allBinaryGyroSensor);
     return 0;
@@ -61,7 +61,7 @@ recursive fn OrientationToGameKeyEvent__m_getAllBinaryGyroSensor_0(this: i64) ->
 recursive fn OrientationToGameKeyEvent__m_process_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn OrientationToGameKeyEvent__m_updateGameKeyEvents_4(this: i64, p_orientation: i64, p_yaw: i64, p_pitch: i64, p_roll: i64) -> i64 {
+recursive fn OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII(this: i64, p_orientation: i64, p_yaw: i64, p_pitch: i64, p_roll: i64) -> i64 {
     var l_orientation: i64 = p_orientation;
     var l_yaw: i64 = p_yaw;
     var l_pitch: i64 = p_pitch;

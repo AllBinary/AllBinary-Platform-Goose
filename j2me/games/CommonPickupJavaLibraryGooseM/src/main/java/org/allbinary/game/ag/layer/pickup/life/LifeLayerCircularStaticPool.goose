@@ -32,7 +32,7 @@ recursive fn LifeLayerCircularStaticPool__init_2(this: i64, p_allbinaryLayerFact
     AllBinaryLayerCircularPool__init_0(this);
     if jexc != 0 { return 0; }
     LifeLayerCircularStaticPool__initFields(this);
-        AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2(this, l_allbinaryLayerFactoryInterface, l_total);
+        AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -43,14 +43,14 @@ recursive fn LifeLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LifeLayerCircularStaticPool__m_visit_1(this: i64, p_sourceLayerInterface: i64) -> i64 {
+recursive fn LifeLayerCircularStaticPool__m_visit_1__pO(this: i64, p_sourceLayerInterface: i64) -> i64 {
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
         var l_lifeLayer: i64 = jm_getNextInstance_0(this);
         if jexc != 0 { return 0; }
         var l_lifeInterfaceCompositeInterface: i64 = l_sourceLayerInterface;
         var l_lifeInterface: i64 = jm_getLifeInterface_0(l_lifeInterfaceCompositeInterface);
         if jexc != 0 { return 0; }
-        jm_visit_1(l_lifeLayer, l_lifeInterface);
+        jm_visit_1__hO(l_lifeLayer, l_lifeInterface);
         if jexc != 0 { return 0; }
     return 0;
 }

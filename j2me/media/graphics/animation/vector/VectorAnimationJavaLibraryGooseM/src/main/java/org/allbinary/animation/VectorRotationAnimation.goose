@@ -30,10 +30,10 @@ recursive fn VectorRotationAnimation__init_3(this: i64, p_currentPoints: i64, p_
     var l_currentPoints: i64 = p_currentPoints;
     var l_basicColor: i64 = p_basicColor;
     var l_animationBehavior: i64 = p_animationBehavior;
-        VectorBaseRotationAnimation__init_4(this, AngleInfo__s_getInstance_1(jr_i16((jidiv(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jr_alen(l_currentPoints))))), l_currentPoints, l_basicColor, l_animationBehavior);
+        VectorBaseRotationAnimation__init_4(this, AngleInfo__s_getInstance_1__hI(jr_i16((jidiv(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jr_alen(l_currentPoints))))), l_currentPoints, l_basicColor, l_animationBehavior);
         if jexc != 0 { return 0; }
         VectorRotationAnimation__initFields(this);
-        jm_adjustAngle_1(VectorRotationAnimation__uget_angleInfo(this), jm_getFrame_0(this));
+        jm_adjustAngle_1__hI(VectorRotationAnimation__uget_angleInfo(this), jm_getFrame_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -44,37 +44,37 @@ recursive fn VectorRotationAnimation__new_3(p_currentPoints: i64, p_basicColor: 
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn VectorRotationAnimation__m_setFrameByDirection_1(this: i64, p_direction: i64) -> i64 {
+recursive fn VectorRotationAnimation__m_setFrameByDirection_1__pO(this: i64, p_direction: i64) -> i64 {
     var l_direction: i64 = p_direction;
-        var l_angle: i64 = jm_getFrameAngle_1(VectorRotationAnimation__uget_directionUtil(this), l_direction);
+        var l_angle: i64 = jm_getFrameAngle_1__hO(VectorRotationAnimation__uget_directionUtil(this), l_direction);
         if jexc != 0 { return 0; }
-        jm_adjustFrameToAngle_1(this, l_angle);
+        jm_adjustFrameToAngle_1__hO(this, l_angle);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn VectorRotationAnimation__m_setFrameToAngle_1(this: i64, p_angle: i64) -> i64 {
+recursive fn VectorRotationAnimation__m_setFrameToAngle_1__pO(this: i64, p_angle: i64) -> i64 {
     var l_angle: i64 = p_angle;
-        jm_adjustFrameToAngle_1(this, l_angle);
+        jm_adjustFrameToAngle_1__hO(this, l_angle);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn VectorRotationAnimation__m_setFrame_1(this: i64, p_index: i64) -> i64 {
+recursive fn VectorRotationAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
-        VectorBaseRotationAnimation__m_setFrame_1(this, l_index);
+        VectorBaseRotationAnimation__m_setFrame_1__hI(this, l_index);
         if jexc != 0 { return 0; }
-        jm_adjustAngle_1(VectorRotationAnimation__uget_angleInfo(this), jm_getFrame_0(this));
-        if jexc != 0 { return 0; }
-    return 0;
-}
-recursive fn VectorRotationAnimation__m_adjustFrame_1(this: i64, p_newAngle: i64) -> i64 {
-    var l_newAngle: i64 = p_newAngle;
-        jm_setFrame_1(this, jm_getFrameForAngle_2(VectorRotationAnimation__uget_frameUtil(this), l_newAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(VectorRotationAnimation__uget_angleInfo(this)))));
+        jm_adjustAngle_1__hI(VectorRotationAnimation__uget_angleInfo(this), jm_getFrame_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn VectorRotationAnimation__m_adjustFrameToAngle_1(this: i64, p_newAngle: i64) -> i64 {
+recursive fn VectorRotationAnimation__m_adjustFrame_1__pI(this: i64, p_newAngle: i64) -> i64 {
     var l_newAngle: i64 = p_newAngle;
-        jm_adjustFrame_1(this, jm_getValue_0(l_newAngle));
+        jm_setFrame_1__hI(this, jm_getFrameForAngle_2__hII(VectorRotationAnimation__uget_frameUtil(this), l_newAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(VectorRotationAnimation__uget_angleInfo(this)))));
+        if jexc != 0 { return 0; }
+    return 0;
+}
+recursive fn VectorRotationAnimation__m_adjustFrameToAngle_1__pO(this: i64, p_newAngle: i64) -> i64 {
+    var l_newAngle: i64 = p_newAngle;
+        jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle));
         if jexc != 0 { return 0; }
     return 0;
 }

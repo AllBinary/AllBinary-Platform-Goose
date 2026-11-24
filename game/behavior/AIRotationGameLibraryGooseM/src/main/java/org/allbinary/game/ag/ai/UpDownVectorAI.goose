@@ -39,7 +39,7 @@ recursive fn UpDownVectorAI__init_2(this: i64, p_ownerLayerInterface: i64, p_gam
         if jexc != 0 { return 0; }
         UpDownVectorAI__uset_velocityInterface(this, jm_getVelocityProperties_0(l_velocityInterfaceCompositeInterface));
         if jexc != 0 { return 0; }
-        jm_setint_1(jm_getVelocityYBasicDecimalP_0(UpDownVectorAI__uget_velocityInterface(this)), 0);
+        jm_setint_1__hI(jm_getVelocityYBasicDecimalP_0(UpDownVectorAI__uget_velocityInterface(this)), 0);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -50,29 +50,29 @@ recursive fn UpDownVectorAI__new_2(p_ownerLayerInterface: i64, p_gameInput: i64)
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn UpDownVectorAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn UpDownVectorAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         var l_y: i64 = ji(jm_getHeight_0(jm_getOwnerLayerInterface_0(this)) * 270);
         if jexc != 0 { return 0; }
         if jt(jb(UpDownVectorAI__uget_index(this) < 5)) {
             var l_basicDecimal: i64 = jm_getVelocityYBasicDecimalP_0(UpDownVectorAI__uget_velocityInterface(this));
             if jexc != 0 { return 0; }
-            jm_setint_1(l_basicDecimal, 0);
+            jm_setint_1__hI(l_basicDecimal, 0);
             if jexc != 0 { return 0; }
-            jm_addint_1(l_basicDecimal, l_y);
+            jm_addint_1__hI(l_basicDecimal, l_y);
             if jexc != 0 { return 0; }
             UpDownVectorAI__uset_index(this, ji(UpDownVectorAI__uget_index(this) + 1));
         } else if jt(jb(UpDownVectorAI__uget_index(this) < 10)) {
             var l_basicDecimal: i64 = jm_getVelocityYBasicDecimalP_0(UpDownVectorAI__uget_velocityInterface(this));
             if jexc != 0 { return 0; }
-            jm_setint_1(l_basicDecimal, 0);
+            jm_setint_1__hI(l_basicDecimal, 0);
             if jexc != 0 { return 0; }
-            jm_subtractint_1(l_basicDecimal, l_y);
+            jm_subtractint_1__hI(l_basicDecimal, l_y);
             if jexc != 0 { return 0; }
             UpDownVectorAI__uset_index(this, ji(UpDownVectorAI__uget_index(this) + 1));
         } else {
             UpDownVectorAI__uset_index(this, 0);
-            jm_processAI_1(this, l_allBinaryLayerManager);
+            jm_processAI_1__hO(this, l_allBinaryLayerManager);
             if jexc != 0 { return 0; }
         }
     return 0;

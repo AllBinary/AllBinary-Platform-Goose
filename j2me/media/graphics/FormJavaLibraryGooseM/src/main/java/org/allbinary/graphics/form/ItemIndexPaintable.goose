@@ -47,7 +47,7 @@ recursive fn ItemIndexPaintable__s_getInstance_0() -> i64 {
         return ItemIndexPaintable__sget_instance();
     return 0;
 }
-recursive fn ItemIndexPaintable__m_paint_5(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) -> i64 {
+recursive fn ItemIndexPaintable__m_paint_5__pOIOII(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;

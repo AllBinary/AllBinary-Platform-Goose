@@ -39,7 +39,7 @@ recursive fn NullIndexedAnimationInner__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NullIndexedAnimationInner__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn NullIndexedAnimationInner__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

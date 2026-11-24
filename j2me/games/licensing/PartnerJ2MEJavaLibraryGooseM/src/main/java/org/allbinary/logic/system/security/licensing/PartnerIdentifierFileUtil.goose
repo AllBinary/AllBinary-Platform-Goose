@@ -56,13 +56,13 @@ recursive fn PartnerIdentifierFileUtil__m_get_0(this: i64) -> i64 {
         loop {
             var l_resourceUtil: i64 = ResourceUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            var l_inputStream: i64 = jm_getResourceAsStream_1(l_resourceUtil, PartnerIdentifierFileUtil__uget_FILE_NAME(this));
+            var l_inputStream: i64 = jm_getResourceAsStream_1__hS(l_resourceUtil, PartnerIdentifierFileUtil__uget_FILE_NAME(this));
             if jexc != 0 { break; }
             var l_inputStreamReader: i64 = InputStreamReader__new_1(l_inputStream);
             if jexc != 0 { break; }
             var l_chars: i64 = jr_newArray(30);
             if jexc != 0 { break; }
-            var l_size: i64 = jm_read_1(l_inputStreamReader, l_chars);
+            var l_size: i64 = jm_read_1__hA(l_inputStreamReader, l_chars);
             if jexc != 0 { break; }
             var l_partnerString: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
             if jexc != 0 { break; }
@@ -80,7 +80,7 @@ recursive fn PartnerIdentifierFileUtil__m_get_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(PartnerIdentifierFileUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET(l_commonStrings), l_e);
+            jm_put_4__hSOSU(PartnerIdentifierFileUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
             return jgetf_NULL_STRING(StringUtil__s_getInstance_0());
         }

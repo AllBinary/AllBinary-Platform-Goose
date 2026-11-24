@@ -58,22 +58,22 @@ recursive fn WindowsOperatingSystemFactory__m_getOperatingSystemInstance_0(this:
             var l_osName: i64 = jm_getName_0(SystemProperties__s_getInstance_0());
             if jexc != 0 { break; }
             var l_operatingSystemInterface: i64 = 0;
-            if jt(jb(jm_compareTo_1(l_osName, jgetf_WINDOWS_NT(l_operatingSystems)) == 0)) {
+            if jt(jb(jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_NT(l_operatingSystems)) == 0)) {
                 l_operatingSystemInterface = WindowsOS__new_0();
                 if jexc != 0 { break; }
-            } else if jt(jb(jm_compareTo_1(l_osName, jgetf_WINDOWS_10(l_operatingSystems)) == 0)) {
+            } else if jt(jb(jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_10(l_operatingSystems)) == 0)) {
                 l_operatingSystemInterface = WindowsOS__new_0();
                 if jexc != 0 { break; }
-            } else if jt(jb(jm_compareTo_1(l_osName, jgetf_WINDOWS_11(l_operatingSystems)) == 0)) {
+            } else if jt(jb(jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_11(l_operatingSystems)) == 0)) {
                 l_operatingSystemInterface = WindowsOS__new_0();
                 if jexc != 0 { break; }
-            } else if jt(jb(jm_compareTo_1(l_osName, jgetf_WINDOWS2000(l_operatingSystems)) == 0)) {
+            } else if jt(jb(jm_compareTo_1__hS(l_osName, jgetf_WINDOWS2000(l_operatingSystems)) == 0)) {
                 l_operatingSystemInterface = WindowsOS__new_0();
                 if jexc != 0 { break; }
-            } else if jt(jb(jm_compareTo_1(l_osName, jgetf_WINDOWS_XP(l_operatingSystems)) == 0)) {
+            } else if jt(jb(jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_XP(l_operatingSystems)) == 0)) {
                 l_operatingSystemInterface = WindowsOS__new_0();
                 if jexc != 0 { break; }
-            } else if jt(jb(jm_compareTo_1(l_osName, jgetf_WINDOWS_VISTA(l_operatingSystems)) == 0)) {
+            } else if jt(jb(jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_VISTA(l_operatingSystems)) == 0)) {
                 l_operatingSystemInterface = WindowsOS__new_0();
                 if jexc != 0 { break; }
             } else {
@@ -91,10 +91,10 @@ recursive fn WindowsOperatingSystemFactory__m_getOperatingSystemInstance_0(this:
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_put_4(WindowsOperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+                jm_put_4__hSOSU(WindowsOperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
                 if jexc != 0 { return 0; }
             }
             return NoOperatingSystem__sget_NO_OPERATING_SYSTEM();

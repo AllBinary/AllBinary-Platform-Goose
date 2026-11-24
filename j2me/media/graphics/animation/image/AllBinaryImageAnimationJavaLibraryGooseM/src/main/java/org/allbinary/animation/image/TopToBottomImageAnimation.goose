@@ -38,7 +38,7 @@ recursive fn TopToBottomImageAnimation__init_3(this: i64, p_image: i64, p_sequen
         TopToBottomImageAnimation__initFields(this);
         TopToBottomImageAnimation__uset_currentHeight(this, 0);
         if jt(jb(jr_aget(jm_getSequence_0(this), 0) == (-1))) {
-            jm_setFrame_1(this, ji(jm_getSize_0(this) - 1));
+            jm_setFrame_1__hI(this, ji(jm_getSize_0(this) - 1));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -74,9 +74,9 @@ recursive fn TopToBottomImageAnimation__m_previousFrame_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TopToBottomImageAnimation__m_setFrame_1(this: i64, p_index: i64) -> i64 {
+recursive fn TopToBottomImageAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
-        ImageSegmentAnimation__m_setFrame_1(this, l_index);
+        ImageSegmentAnimation__m_setFrame_1__hI(this, l_index);
         if jexc != 0 { return 0; }
         jm_update_0(this);
         if jexc != 0 { return 0; }
@@ -87,11 +87,11 @@ recursive fn TopToBottomImageAnimation__m_update_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TopToBottomImageAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn TopToBottomImageAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_drawRegion_9(l_graphics, jm_getImage_0(this), jm_getStartX_0(this), jm_getStartY_0(this), jm_getDrawWidth_0(this), TopToBottomImageAnimation__uget_currentHeight(this), Sprite__sget_TRANS_NONE(), l_x, l_y, TopToBottomImageAnimation__uget_anchor(this));
+        jm_drawRegion_9__hUIIIIIIII(l_graphics, jm_getImage_0(this), jm_getStartX_0(this), jm_getStartY_0(this), jm_getDrawWidth_0(this), TopToBottomImageAnimation__uget_currentHeight(this), Sprite__sget_TRANS_NONE(), l_x, l_y, TopToBottomImageAnimation__uget_anchor(this));
         if jexc != 0 { return 0; }
     return 0;
 }

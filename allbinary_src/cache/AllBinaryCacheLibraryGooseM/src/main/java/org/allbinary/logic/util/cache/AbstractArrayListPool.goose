@@ -51,30 +51,30 @@ recursive fn AbstractArrayListPool__m_clear_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AbstractArrayListPool__m_remove_1(this: i64, p_key: i64) -> i64 {
+recursive fn AbstractArrayListPool__m_remove_1__pO(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbstractArrayListPool__uget_commonStrings(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AbstractArrayListPool__m_add_1(this: i64, p_cacheableInterface: i64) -> i64 {
+recursive fn AbstractArrayListPool__m_add_1__pO(this: i64, p_cacheableInterface: i64) -> i64 {
     var l_cacheableInterface: i64 = p_cacheableInterface;
-        jm_add_1(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface);
+        jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AbstractArrayListPool__m_addArray_1(this: i64, p_cacheableInterfaces: i64) -> i64 {
+recursive fn AbstractArrayListPool__m_addArray_1__pA(this: i64, p_cacheableInterfaces: i64) -> i64 {
     var l_cacheableInterfaces: i64 = p_cacheableInterfaces;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66865 = true;
+            var jfirst_N66875 = true;
             loop {
-                if !jfirst_N66865 {
+                if !jfirst_N66875 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66865 = false;
+                jfirst_N66875 = false;
                 if !jt(jb(l_index < jr_alen(l_cacheableInterfaces))) { break; }
-            jm_add_1(AbstractArrayListPool__uget_buffers(this), jr_aget(l_cacheableInterfaces, l_index));
+            jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), jr_aget(l_cacheableInterfaces, l_index));
             if jexc != 0 { break; }
             }
         }

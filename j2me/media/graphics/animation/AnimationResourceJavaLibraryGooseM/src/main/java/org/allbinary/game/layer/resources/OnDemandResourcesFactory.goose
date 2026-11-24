@@ -42,7 +42,7 @@ recursive fn OnDemandResourcesFactory__m_size_0(this: i64) -> i64 {
         return 0;
     return 0;
 }
-recursive fn OnDemandResourcesFactory__m_remove_1(this: i64, p_layerId: i64) -> i64 {
+recursive fn OnDemandResourcesFactory__m_remove_1__pI(this: i64, p_layerId: i64) -> i64 {
     var l_layerId: i64 = p_layerId;
         return OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES();
     return 0;

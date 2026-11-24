@@ -50,7 +50,7 @@ recursive fn NullTickable__s_getInstance_0() -> i64 {
         return NullTickable__sget_SINGLETON();
     return 0;
 }
-recursive fn NullTickable__m_processTick_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn NullTickable__m_processTick_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     return 0;
 }

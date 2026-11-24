@@ -47,17 +47,17 @@ recursive fn VectorUtil__s_getInstance_0() -> i64 {
         return VectorUtil__sget_instance();
     return 0;
 }
-recursive fn VectorUtil__m_getSize_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn VectorUtil__m_getSize_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         var l_vector: i64 = l_anyType;
         return jm_size_0(l_vector);
     return 0;
 }
-recursive fn VectorUtil__m_elementAt_2(this: i64, p_anyType: i64, p_index: i64) -> i64 {
+recursive fn VectorUtil__m_elementAt_2__pOI(this: i64, p_anyType: i64, p_index: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
     var l_index: i64 = p_index;
         var l_vector: i64 = l_anyType;
-        return jm_elementAt_1(l_vector, l_index);
+        return jm_elementAt_1__hI(l_vector, l_index);
     return 0;
 }
 

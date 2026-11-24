@@ -50,7 +50,7 @@ recursive fn Processor__s_getInstance_0() -> i64 {
 recursive fn Processor__m_process_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn Processor__m_processt_1(this: i64, p_timeDelta: i64) -> i64 {
+recursive fn Processor__m_processt_1__pL(this: i64, p_timeDelta: i64) -> i64 {
     var l_timeDelta: i64 = p_timeDelta;
     return 0;
 }

@@ -33,7 +33,7 @@ recursive fn OpenGLThreadUtil__s_getInstance_0() -> i64 {
         return OpenGLThreadUtil__sget_instance();
     return 0;
 }
-recursive fn OpenGLThreadUtil__m_set_1(this: i64, p_glSurfaceView: i64) -> i64 {
+recursive fn OpenGLThreadUtil__m_set_1__pO(this: i64, p_glSurfaceView: i64) -> i64 {
     var l_glSurfaceView: i64 = p_glSurfaceView;
     return 0;
 }

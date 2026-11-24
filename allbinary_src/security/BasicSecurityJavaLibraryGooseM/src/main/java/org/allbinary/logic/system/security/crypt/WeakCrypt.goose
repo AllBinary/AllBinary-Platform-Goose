@@ -45,7 +45,7 @@ recursive fn WeakCrypt__init_1(this: i64, p_key: i64) -> i64 {
     if jexc != 0 { return 0; }
     WeakCrypt__initFields(this);
         loop {
-            jm_init_1(WeakCrypt__uget_abCrypt(this), jr_aget(WeakCrypt__sget_keys(), l_key));
+            jm_init_1__hU(WeakCrypt__uget_abCrypt(this), jr_aget(WeakCrypt__sget_keys(), l_key));
             if jexc != 0 { break; }
             break;
         }
@@ -54,7 +54,7 @@ recursive fn WeakCrypt__init_1(this: i64, p_key: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            PreLogUtil__s_putOE_4(jgetf_EXCEPTION(l_commonStrings), this, jr_str("SuperCrypt(key)"), l_e);
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_str("SuperCrypt(key)"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -67,28 +67,28 @@ recursive fn WeakCrypt__new_1(p_key: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn WeakCrypt__m_encrypt_1(this: i64, p_value: i64) -> i64 {
+recursive fn WeakCrypt__m_encrypt_1__pS(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         loop {
-            var l_crypted: i64 = jm_encrypt_1(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1(WeakCrypt__uget_tsUtil(this), l_value));
+            var l_crypted: i64 = jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value));
             if jexc != 0 { break; }
-            return DatabaseEncoder__s_encode_1(l_crypted);
+            return DatabaseEncoder__s_encode_1__hA(l_crypted);
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4(jr_str("Encrypt Failed"), this, jr_str("encrypt"), l_e);
+            PreLogUtil__s_putOE_4__hSOSU(jr_str("Encrypt Failed"), this, jr_str("encrypt"), l_e);
             if jexc != 0 { return 0; }
             return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn WeakCrypt__m_decrypt_1(this: i64, p_value: i64) -> i64 {
+recursive fn WeakCrypt__m_decrypt_1__pS(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         loop {
-            var l_decrypted: i64 = jm_decrypt_1(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1(l_value));
+            var l_decrypted: i64 = jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value));
             if jexc != 0 { break; }
             return jr_newString1(l_decrypted);
             break;
@@ -96,7 +96,7 @@ recursive fn WeakCrypt__m_decrypt_1(this: i64, p_value: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4(jr_str("decrypt Failed"), this, jr_str("decrypt"), l_e);
+            PreLogUtil__s_putOE_4__hSOSU(jr_str("decrypt Failed"), this, jr_str("decrypt"), l_e);
             if jexc != 0 { return 0; }
             return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         }

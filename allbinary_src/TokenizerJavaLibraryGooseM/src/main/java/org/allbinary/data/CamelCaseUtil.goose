@@ -50,36 +50,36 @@ recursive fn CamelCaseUtil__s_getInstance_0() -> i64 {
         return CamelCaseUtil__sget_instance();
     return 0;
 }
-recursive fn CamelCaseUtil__m_getAsCamelCase_2(this: i64, p_string: i64, p_stringBuilder: i64) -> i64 {
+recursive fn CamelCaseUtil__m_getAsCamelCase_2__pSO(this: i64, p_string: i64, p_stringBuilder: i64) -> i64 {
     var l_string: i64 = p_string;
     var l_stringBuilder: i64 = p_stringBuilder;
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_delete_2(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
+        jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
         if jexc != 0 { return 0; }
         var l_list: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
         var l_tokenizer: i64 = Tokenizer__new_1(jgetf_UNDERSCORE(CamelCaseUtil__uget_commonSeps(this)));
         if jexc != 0 { return 0; }
-        jm_getTokensFromString_2(l_tokenizer, l_string, l_list);
+        jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list);
         if jexc != 0 { return 0; }
         var l_size: i64 = jm_size_0(l_list);
         if jexc != 0 { return 0; }
         var l_word: i64 = 0;
         if true {
             var l_i: i64 = 0;
-            var jfirst_N67183 = true;
+            var jfirst_N67195 = true;
             loop {
-                if !jfirst_N67183 {
+                if !jfirst_N67195 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N67183 = false;
+                jfirst_N67195 = false;
                 if !jt(jb(l_i < l_size)) { break; }
-            l_word = jm_get_1(l_list, l_i);
+            l_word = jm_get_1__hI(l_list, l_i);
             if jexc != 0 { break; }
-            l_word = (if jt(jm_isEmpty_1(l_stringValidationUtil, l_word)) { l_word } else { jm_toString_0(jm_append_1(jm_appendchar_1(StringMaker__new_0(), Character__s_toUpperCase_1(jm_charAt_1(l_word, 0))), jm_toLowerCase_0(jm_substring_1(l_word, 1)))) });
+            l_word = (if jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word)) { l_word } else { jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hU(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1)))) });
             if jexc != 0 { break; }
-            jm_append_1(l_stringBuilder, l_word);
+            jm_append_1__hS(l_stringBuilder, l_word);
             if jexc != 0 { break; }
             }
         }

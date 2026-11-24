@@ -42,7 +42,7 @@ recursive fn CollisionHelper__new_1(p_sourceLayerInterface: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CollisionHelper__m_isCollidable_1(this: i64, p_layerInterface: i64) -> i64 {
+recursive fn CollisionHelper__m_isCollidable_1__pO(this: i64, p_layerInterface: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
         return 1;
     return 0;
@@ -51,7 +51,7 @@ recursive fn CollisionHelper__m_getOwnerLayerInterface_0(this: i64) -> i64 {
         return CollisionHelper__uget_sourceLayerInterface(this);
     return 0;
 }
-recursive fn CollisionHelper__m_setOwnerLayerInterface_1(this: i64, p_sourceLayerInterface: i64) -> i64 {
+recursive fn CollisionHelper__m_setOwnerLayerInterface_1__pO(this: i64, p_sourceLayerInterface: i64) -> i64 {
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
         CollisionHelper__uset_sourceLayerInterface(this, l_sourceLayerInterface);
     return 0;

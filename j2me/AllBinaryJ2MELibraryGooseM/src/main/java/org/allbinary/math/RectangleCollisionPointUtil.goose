@@ -39,7 +39,7 @@ recursive fn RectangleCollisionPointUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn RectangleCollisionPointUtil__s_allPointsInside_5(p_rectX1: i64, p_rectY1: i64, p_rectX2: i64, p_rectY2: i64, p_list: i64) -> i64 {
+recursive fn RectangleCollisionPointUtil__s_allPointsInside_5__pIIIIO(p_rectX1: i64, p_rectY1: i64, p_rectX2: i64, p_rectY2: i64, p_list: i64) -> i64 {
     RectangleCollisionPointUtil__clinit();
     var l_rectX1: i64 = p_rectX1;
     var l_rectY1: i64 = p_rectY1;
@@ -51,13 +51,13 @@ recursive fn RectangleCollisionPointUtil__s_allPointsInside_5(p_rectX1: i64, p_r
         var l_point: i64 = 0;
         if true {
             var l_index: i64 = jm_size_0(l_list);
-            var jfirst_N66150 = true;
+            var jfirst_N66155 = true;
             loop {
-                jfirst_N66150 = false;
+                jfirst_N66155 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_point = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
-            if jt(jnot(jm_isInside_6(l_rectangleCollisionUtil, l_rectX1, l_rectY1, l_rectX2, l_rectY2, jm_getX_0(l_point), jm_getY_0(l_point)))) {
+            if jt(jnot(jm_isInside_6__hIIIIII(l_rectangleCollisionUtil, l_rectX1, l_rectY1, l_rectX2, l_rectY2, jm_getX_0(l_point), jm_getY_0(l_point)))) {
                 return 0;
             }
             }
@@ -66,7 +66,7 @@ recursive fn RectangleCollisionPointUtil__s_allPointsInside_5(p_rectX1: i64, p_r
         return 1;
     return 0;
 }
-recursive fn RectangleCollisionPointUtil__s_allPointsInsideCell_7(p_rectX1: i64, p_rectY1: i64, p_rectX2: i64, p_rectY2: i64, p_list: i64, p_xCellSize: i64, p_yCellSize: i64) -> i64 {
+recursive fn RectangleCollisionPointUtil__s_allPointsInsideCell_7__pIIIIOII(p_rectX1: i64, p_rectY1: i64, p_rectX2: i64, p_rectY2: i64, p_list: i64, p_xCellSize: i64, p_yCellSize: i64) -> i64 {
     RectangleCollisionPointUtil__clinit();
     var l_rectX1: i64 = p_rectX1;
     var l_rectY1: i64 = p_rectY1;
@@ -80,13 +80,13 @@ recursive fn RectangleCollisionPointUtil__s_allPointsInsideCell_7(p_rectX1: i64,
         var l_point: i64 = 0;
         if true {
             var l_index: i64 = jm_size_0(l_list);
-            var jfirst_N66572 = true;
+            var jfirst_N66577 = true;
             loop {
-                jfirst_N66572 = false;
+                jfirst_N66577 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_point = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
-            if jt(jnot(jm_isInside_6(l_rectangleCollisionUtil, l_rectX1, l_rectY1, l_rectX2, l_rectY2, ji(jm_getX_0(l_point) * l_xCellSize), ji(jm_getY_0(l_point) * l_yCellSize)))) {
+            if jt(jnot(jm_isInside_6__hIIIIII(l_rectangleCollisionUtil, l_rectX1, l_rectY1, l_rectX2, l_rectY2, ji(jm_getX_0(l_point) * l_xCellSize), ji(jm_getY_0(l_point) * l_yCellSize)))) {
                 return 0;
             }
             }

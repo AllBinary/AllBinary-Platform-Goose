@@ -38,17 +38,17 @@ recursive fn MotionInputMappingEventListener__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn MotionInputMappingEventListener__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn MotionInputMappingEventListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
-        ForcedLogUtil__s_log_2(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn MotionInputMappingEventListener__m_onInputMappingEvent_1(this: i64, p_inputMappingEvent: i64) -> i64 {
+recursive fn MotionInputMappingEventListener__m_onInputMappingEvent_1__pO(this: i64, p_inputMappingEvent: i64) -> i64 {
     var l_inputMappingEvent: i64 = p_inputMappingEvent;
         jm_updateAll_0(GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
-        jm_updateAll_1(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(l_inputMappingEvent));
+        jm_updateAll_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(l_inputMappingEvent));
         if jexc != 0 { return 0; }
     return 0;
 }

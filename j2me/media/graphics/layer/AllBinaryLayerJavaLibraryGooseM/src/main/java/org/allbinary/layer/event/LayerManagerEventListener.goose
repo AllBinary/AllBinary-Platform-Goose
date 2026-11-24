@@ -38,15 +38,15 @@ recursive fn LayerManagerEventListener__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LayerManagerEventListener__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn LayerManagerEventListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
     return 0;
 }
-recursive fn LayerManagerEventListener__m_onCreateLayerManagerEvent_1(this: i64, p_layerManagerEvent: i64) -> i64 {
+recursive fn LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO(this: i64, p_layerManagerEvent: i64) -> i64 {
     var l_layerManagerEvent: i64 = p_layerManagerEvent;
     return 0;
 }
-recursive fn LayerManagerEventListener__m_onDeleteLayerManagerEvent_1(this: i64, p_layerManagerEvent: i64) -> i64 {
+recursive fn LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO(this: i64, p_layerManagerEvent: i64) -> i64 {
     var l_layerManagerEvent: i64 = p_layerManagerEvent;
     return 0;
 }

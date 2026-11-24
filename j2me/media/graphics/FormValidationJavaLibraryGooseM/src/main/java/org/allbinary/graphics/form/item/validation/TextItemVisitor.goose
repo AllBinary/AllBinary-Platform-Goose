@@ -39,7 +39,7 @@ recursive fn TextItemVisitor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TextItemVisitor__m_visit_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn TextItemVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         var l_value: i64 = l_anyType;
         if jt(jb(jm_length_0(l_value) < 2)) {

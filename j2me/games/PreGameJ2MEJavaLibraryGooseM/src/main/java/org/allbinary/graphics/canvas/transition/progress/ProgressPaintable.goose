@@ -42,9 +42,9 @@ recursive fn ProgressPaintable__new_1(p_progressCanvas: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ProgressPaintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn ProgressPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paint2_1(ProgressPaintable__uget_progressCanvas(this), l_graphics);
+        jm_paint2_1__hO(ProgressPaintable__uget_progressCanvas(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }

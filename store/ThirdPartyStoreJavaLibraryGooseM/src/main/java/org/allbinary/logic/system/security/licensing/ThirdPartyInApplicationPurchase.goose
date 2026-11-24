@@ -38,12 +38,12 @@ recursive fn ThirdPartyInApplicationPurchase__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ThirdPartyInApplicationPurchase__m_isPurchased_1(this: i64, p_lockableFeature: i64) -> i64 {
+recursive fn ThirdPartyInApplicationPurchase__m_isPurchased_1__pO(this: i64, p_lockableFeature: i64) -> i64 {
     var l_lockableFeature: i64 = p_lockableFeature;
         return 0;
     return 0;
 }
-recursive fn ThirdPartyInApplicationPurchase__m_onCreate_2(this: i64, p_anyType: i64, p_stateObject: i64) -> i64 {
+recursive fn ThirdPartyInApplicationPurchase__m_onCreate_2__pOO(this: i64, p_anyType: i64, p_stateObject: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
     var l_stateObject: i64 = p_stateObject;
     return 0;
@@ -54,27 +54,27 @@ recursive fn ThirdPartyInApplicationPurchase__m_onDestroy_0(this: i64) -> i64 {
 recursive fn ThirdPartyInApplicationPurchase__m_onStart_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn ThirdPartyInApplicationPurchase__m_onActivityResult_3(this: i64, p_requestCode: i64, p_resultCode: i64, p_dataObject: i64) -> i64 {
+recursive fn ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO(this: i64, p_requestCode: i64, p_resultCode: i64, p_dataObject: i64) -> i64 {
     var l_requestCode: i64 = p_requestCode;
     var l_resultCode: i64 = p_resultCode;
     var l_dataObject: i64 = p_dataObject;
     return 0;
 }
-recursive fn ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
     return 0;
 }
 recursive fn ThirdPartyInApplicationPurchase__m_onStop_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn ThirdPartyInApplicationPurchase__m_requestPurchase_1(this: i64, p_lockableFeature: i64) -> i64 {
+recursive fn ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO(this: i64, p_lockableFeature: i64) -> i64 {
     var l_lockableFeature: i64 = p_lockableFeature;
     return 0;
 }
 recursive fn ThirdPartyInApplicationPurchase__m_requestReceipts_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn ThirdPartyInApplicationPurchase__m_add_1(this: i64, p_lockableFeature: i64) -> i64 {
+recursive fn ThirdPartyInApplicationPurchase__m_add_1__pO(this: i64, p_lockableFeature: i64) -> i64 {
     var l_lockableFeature: i64 = p_lockableFeature;
     return 0;
 }

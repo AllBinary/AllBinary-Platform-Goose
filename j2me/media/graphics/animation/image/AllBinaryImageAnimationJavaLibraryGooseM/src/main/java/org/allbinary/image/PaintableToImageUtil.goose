@@ -42,16 +42,16 @@ recursive fn PaintableToImageUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PaintableToImageUtil__s_getImage_3(p_paintableInterface: i64, p_width: i64, p_height: i64) -> i64 {
+recursive fn PaintableToImageUtil__s_getImage_3__pOII(p_paintableInterface: i64, p_width: i64, p_height: i64) -> i64 {
     PaintableToImageUtil__clinit();
     var l_paintableInterface: i64 = p_paintableInterface;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
-        var l_image: i64 = jm_get_3(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), l_width, l_height);
+        var l_image: i64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), l_width, l_height);
         if jexc != 0 { return 0; }
         var l_graphics: i64 = jm_getGraphics_0(l_image);
         if jexc != 0 { return 0; }
-        jm_paint_1(l_paintableInterface, l_graphics);
+        jm_paint_1__hO(l_paintableInterface, l_graphics);
         if jexc != 0 { return 0; }
         return l_image;
     return 0;

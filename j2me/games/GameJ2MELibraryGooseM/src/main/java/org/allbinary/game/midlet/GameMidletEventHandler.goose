@@ -48,11 +48,11 @@ recursive fn GameMidletEventHandler__s_getInstance_0() -> i64 {
         return GameMidletEventHandler__sget_gameKeyEventHandler();
     return 0;
 }
-recursive fn GameMidletEventHandler__m_process_2(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn GameMidletEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         var l_gameMidletEventListener: i64 = l_eventListenerInterface;
-        jm_onGameEnd_1(l_gameMidletEventListener, l_eventObject);
+        jm_onGameEnd_1__hO(l_gameMidletEventListener, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }

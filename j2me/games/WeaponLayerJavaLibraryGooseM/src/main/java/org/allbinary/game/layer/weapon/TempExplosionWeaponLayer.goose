@@ -37,15 +37,15 @@ recursive fn TempExplosionWeaponLayer__new_6(p_name: i64, p_movement: i64, p_ani
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TempExplosionWeaponLayer__m_processTick_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn TempExplosionWeaponLayer__m_processTick_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
-        if jt(jm_isTime_1(TempExplosionWeaponLayer__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
-            jm_collide_2(jm_getCollidableInferface_0(this), this, this);
+        if jt(jm_isTime_1__hL(TempExplosionWeaponLayer__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
+            jm_collide_2__hOO(jm_getCollidableInferface_0(this), this, this);
             if jexc != 0 { return 0; }
             TempExplosionWeaponLayer__uset_totalDamage(this, ji(jm_getInitDamage_0(this) + 1));
             if jexc != 0 { return 0; }
         }
-        SimpleWeaponLayer__m_processTick_1(this, l_allBinaryLayerManager);
+        SimpleWeaponLayer__m_processTick_1__hO(this, l_allBinaryLayerManager);
         if jexc != 0 { return 0; }
     return 0;
 }

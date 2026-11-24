@@ -47,7 +47,7 @@ recursive fn AnalogInputBuilder__s_getInstance_0() -> i64 {
         return AnalogInputBuilder__sget_instance();
     return 0;
 }
-recursive fn AnalogInputBuilder__m_disable_2(this: i64, p_inputProcessorArray: i64, p_collidableDestroyableDamageableLayer: i64) -> i64 {
+recursive fn AnalogInputBuilder__m_disable_2__pAO(this: i64, p_inputProcessorArray: i64, p_collidableDestroyableDamageableLayer: i64) -> i64 {
     var l_inputProcessorArray: i64 = p_inputProcessorArray;
     var l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
         jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
@@ -64,7 +64,7 @@ recursive fn AnalogInputBuilder__m_disable_2(this: i64, p_inputProcessorArray: i
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AnalogInputBuilder__m_enable_2(this: i64, p_inputProcessorArray: i64, p_collidableDestroyableDamageableLayer: i64) -> i64 {
+recursive fn AnalogInputBuilder__m_enable_2__pAO(this: i64, p_inputProcessorArray: i64, p_collidableDestroyableDamageableLayer: i64) -> i64 {
     var l_inputProcessorArray: i64 = p_inputProcessorArray;
     var l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
         jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialAnalogUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));

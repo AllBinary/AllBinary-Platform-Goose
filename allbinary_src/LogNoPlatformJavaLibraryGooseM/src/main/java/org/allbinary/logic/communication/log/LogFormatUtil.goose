@@ -48,7 +48,7 @@ recursive fn LogFormatUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LogFormatUtil__m_get_4(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64, p_exception: i64) -> i64 {
+recursive fn LogFormatUtil__m_get_4__pSSSO(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64, p_exception: i64) -> i64 {
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
     var l_specialMessage: i64 = p_specialMessage;
@@ -57,7 +57,7 @@ recursive fn LogFormatUtil__m_get_4(this: i64, p_className: i64, p_functionName:
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LogFormatUtil__m_getS_3(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64) -> i64 {
+recursive fn LogFormatUtil__m_getS_3__pSSS(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64) -> i64 {
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
     var l_specialMessage: i64 = p_specialMessage;
@@ -65,7 +65,7 @@ recursive fn LogFormatUtil__m_getS_3(this: i64, p_className: i64, p_functionName
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LogFormatUtil__m_getO_1(this: i64, p_exception: i64) -> i64 {
+recursive fn LogFormatUtil__m_getO_1__pO(this: i64, p_exception: i64) -> i64 {
     var l_exception: i64 = p_exception;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }

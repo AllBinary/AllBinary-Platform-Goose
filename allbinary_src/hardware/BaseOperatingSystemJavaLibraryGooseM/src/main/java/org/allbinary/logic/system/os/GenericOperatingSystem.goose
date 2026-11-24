@@ -41,19 +41,19 @@ recursive fn GenericOperatingSystem__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_EMPTY_STRING: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jm_isEmpty_1(l_stringValidationUtil, jm_getName_0(l_systemProperties))) {
+        if jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getName_0(l_systemProperties))) {
             GenericOperatingSystem__uset_osName(this, l_EMPTY_STRING);
         } else {
             GenericOperatingSystem__uset_osName(this, jm_getName_0(l_systemProperties));
             if jexc != 0 { return 0; }
         }
-        if jt(jm_isEmpty_1(l_stringValidationUtil, jm_getArch_0(l_systemProperties))) {
+        if jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties))) {
             GenericOperatingSystem__uset_osArch(this, l_EMPTY_STRING);
         } else {
             GenericOperatingSystem__uset_osArch(this, jm_getArch_0(l_systemProperties));
             if jexc != 0 { return 0; }
         }
-        if jt(jm_isEmpty_1(l_stringValidationUtil, jm_getVersion_0(l_systemProperties))) {
+        if jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties))) {
             GenericOperatingSystem__uset_osVersion(this, l_EMPTY_STRING);
         } else {
             GenericOperatingSystem__uset_osVersion(this, jm_getVersion_0(l_systemProperties));
@@ -109,23 +109,23 @@ recursive fn GenericOperatingSystem__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_osBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_osBuffer, jr_str("Operating System Info: \n"));
+        jm_append_1__hS(l_osBuffer, jr_str("Operating System Info: \n"));
         if jexc != 0 { return 0; }
-        jm_append_1(l_osBuffer, jm_getName_0(this));
+        jm_append_1__hS(l_osBuffer, jm_getName_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_osBuffer, l_NEW_LINE);
+        jm_append_1__hS(l_osBuffer, l_NEW_LINE);
         if jexc != 0 { return 0; }
         jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_osBuffer, l_NEW_LINE);
+        jm_append_1__hS(l_osBuffer, l_NEW_LINE);
         if jexc != 0 { return 0; }
         jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_osBuffer, l_NEW_LINE);
+        jm_append_1__hS(l_osBuffer, l_NEW_LINE);
         if jexc != 0 { return 0; }
-        jm_append_1(l_osBuffer, jm_toString_1(StringUtil__s_getInstance_0(), jm_getCharacterSet_0(this)));
+        jm_append_1__hS(l_osBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getCharacterSet_0(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_osBuffer, l_NEW_LINE);
+        jm_append_1__hS(l_osBuffer, l_NEW_LINE);
         if jexc != 0 { return 0; }
         return jm_toString_0(l_osBuffer);
     return 0;

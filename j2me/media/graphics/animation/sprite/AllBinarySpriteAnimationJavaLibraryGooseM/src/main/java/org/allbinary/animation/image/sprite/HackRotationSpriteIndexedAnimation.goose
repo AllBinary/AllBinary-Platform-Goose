@@ -32,7 +32,7 @@ recursive fn HackRotationSpriteIndexedAnimation__init_4(this: i64, p_sprite: i64
     var l_image: i64 = p_image;
     var l_angleInfo: i64 = p_angleInfo;
     var l_animationBehavior: i64 = p_animationBehavior;
-        RotationAnimation__init_3(this, l_angleInfo, CircularIndexUtil__s_createInstance_1(jidiv(360, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior);
+        RotationAnimation__init_3(this, l_angleInfo, CircularIndexUtil__s_createInstance_1__hI(jidiv(360, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior);
         if jexc != 0 { return 0; }
         HackRotationSpriteIndexedAnimation__initFields(this);
         HackRotationSpriteIndexedAnimation__uset_sprite(this, l_sprite);
@@ -50,30 +50,30 @@ recursive fn HackRotationSpriteIndexedAnimation__m_getAnimationSize_0(this: i64)
         return jm_getSize_0(this);
     return 0;
 }
-recursive fn HackRotationSpriteIndexedAnimation__m_paintFrame_4(this: i64, p_g: i64, p_frame: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(this: i64, p_g: i64, p_frame: i64, p_x: i64, p_y: i64) -> i64 {
     var l_g: i64 = p_g;
     var l_frame: i64 = p_frame;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_setFrame_1(this, l_frame);
+        jm_setFrame_1__hI(this, l_frame);
         if jexc != 0 { return 0; }
-        jm_paintXY_3(this, l_g, l_x, l_y);
+        jm_paintXY_3__hOII(this, l_g, l_x, l_y);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HackRotationSpriteIndexedAnimation__m_paintXY_3(this: i64, p_g: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(this: i64, p_g: i64, p_x: i64, p_y: i64) -> i64 {
     var l_g: i64 = p_g;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_setPosition_2(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_x, l_y);
+        jm_setPosition_2__hII(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_x, l_y);
         if jexc != 0 { return 0; }
-        jm_paint_1(this, l_g);
+        jm_paint_1__hO(this, l_g);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HackRotationSpriteIndexedAnimation__m_paint_1(this: i64, p_g: i64) -> i64 {
+recursive fn HackRotationSpriteIndexedAnimation__m_paint_1__pO(this: i64, p_g: i64) -> i64 {
     var l_g: i64 = p_g;
-        jm_paint_1(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g);
+        jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -91,9 +91,9 @@ recursive fn HackRotationSpriteIndexedAnimation__m_getSize_0(this: i64) -> i64 {
         return jm_getRawFrameCount_0(HackRotationSpriteIndexedAnimation__uget_sprite(this));
     return 0;
 }
-recursive fn HackRotationSpriteIndexedAnimation__m_setFrame_1(this: i64, p_frame: i64) -> i64 {
+recursive fn HackRotationSpriteIndexedAnimation__m_setFrame_1__pI(this: i64, p_frame: i64) -> i64 {
     var l_frame: i64 = p_frame;
-        jm_setFrame_1(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_frame);
+        jm_setFrame_1__hI(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_frame);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -101,7 +101,7 @@ recursive fn HackRotationSpriteIndexedAnimation__m_getFrame_0(this: i64) -> i64 
         return jm_getFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this));
     return 0;
 }
-recursive fn HackRotationSpriteIndexedAnimation__m_setSequence_1(this: i64, p_sequence: i64) -> i64 {
+recursive fn HackRotationSpriteIndexedAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) -> i64 {
     var l_sequence: i64 = p_sequence;
     return 0;
 }

@@ -30,10 +30,20 @@ recursive fn TouchScreenTypeFactory__clinit() -> i64 {
 recursive fn TouchScreenTypeFactory__initFields(this: i64) -> i64 {
     return 0;
 }
+recursive fn TouchScreenTypeFactory__s_getInstance_0() -> i64 {
+    TouchScreenTypeFactory__clinit();
+        return TouchScreenTypeFactory__sget_instance();
+    return 0;
+}
 recursive fn TouchScreenTypeFactory__init_0(this: i64) -> i64 {
     Object__init_0(this);
     if jexc != 0 { return 0; }
-    return TouchScreenTypeFactory__initFields(this);
+    TouchScreenTypeFactory__initFields(this);
+        var l_touchScreenFactory: i64 = TouchScreenFactory__s_getInstance_0();
+        if jexc != 0 { return 0; }
+        jm_setTouch_1__hZ(l_touchScreenFactory, 0);
+        if jexc != 0 { return 0; }
+    return 0;
 }
 recursive fn TouchScreenTypeFactory__new_0() -> i64 {
     TouchScreenTypeFactory__clinit();
@@ -41,17 +51,5 @@ recursive fn TouchScreenTypeFactory__new_0() -> i64 {
     TouchScreenTypeFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
-}
-recursive fn TouchScreenTypeFactory__s_getInstance_0() -> i64 {
-    TouchScreenTypeFactory__clinit();
-        return TouchScreenTypeFactory__sget_instance();
-    return 0;
-}
-recursive fn TouchScreenTypeFactory__m_TouchScreenTypeFactory_0(this: i64) -> i64 {
-        var l_touchScreenFactory: i64 = TouchScreenFactory__s_getInstance_0();
-        if jexc != 0 { return 0; }
-        jm_setTouch_1(l_touchScreenFactory, 0);
-        if jexc != 0 { return 0; }
-    return 0;
 }
 

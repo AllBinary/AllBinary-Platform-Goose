@@ -52,22 +52,22 @@ recursive fn FileStreamFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn FileStreamFactory__m_getFileInputStreamInstance_2(this: i64, p_path: i64, p_fileName: i64) -> i64 {
+recursive fn FileStreamFactory__m_getFileInputStreamInstance_2__pSS(this: i64, p_path: i64, p_fileName: i64) -> i64 {
     var l_path: i64 = p_path;
     var l_fileName: i64 = p_fileName;
         var l_FILEABPATH: i64 = AbPath__new_2(l_path, l_fileName);
         if jexc != 0 { return 0; }
-        var l_file: i64 = AbFile__s_createAbFileFromAbPath_1(l_FILEABPATH);
+        var l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
         if jexc != 0 { return 0; }
-        return AbFileInputStream__s_createFromAbFile_1(l_file);
+        return AbFileInputStream__s_createFromAbFile_1__hO(l_file);
     return 0;
 }
-recursive fn FileStreamFactory__m_getFileOutputStreamInstance_2(this: i64, p_path: i64, p_fileName: i64) -> i64 {
+recursive fn FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this: i64, p_path: i64, p_fileName: i64) -> i64 {
     var l_path: i64 = p_path;
     var l_fileName: i64 = p_fileName;
         var l_FILEABPATH: i64 = AbPath__new_2(l_path, l_fileName);
         if jexc != 0 { return 0; }
-        var l_file: i64 = AbFile__s_createAbFileFromAbPath_1(l_FILEABPATH);
+        var l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
         if jexc != 0 { return 0; }
         if jt(jm_exists_0(l_file)) {
             jm_delete_0(l_file);
@@ -75,15 +75,15 @@ recursive fn FileStreamFactory__m_getFileOutputStreamInstance_2(this: i64, p_pat
             jm_createNewFile_0(l_file);
             if jexc != 0 { return 0; }
         }
-        return AbFileOutputStream__s_createFromAbFile_1(l_file);
+        return AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
     return 0;
 }
-recursive fn FileStreamFactory__m_delete_2(this: i64, p_path: i64, p_fileName: i64) -> i64 {
+recursive fn FileStreamFactory__m_delete_2__pSS(this: i64, p_path: i64, p_fileName: i64) -> i64 {
     var l_path: i64 = p_path;
     var l_fileName: i64 = p_fileName;
         var l_FILEABPATH: i64 = AbPath__new_2(l_path, l_fileName);
         if jexc != 0 { return 0; }
-        var l_file: i64 = AbFile__s_createAbFileFromAbPath_1(l_FILEABPATH);
+        var l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
         if jexc != 0 { return 0; }
         jm_delete_0(l_file);
         if jexc != 0 { return 0; }

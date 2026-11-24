@@ -25,7 +25,7 @@ recursive fn MultipleScrollSelectionHorizontalForm__initFields(this: i64) -> i64
     if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn MultipleScrollSelectionHorizontalForm__s_createForm_7(p_title: i64, p_items: i64, p_rectangle: i64, p_formType: i64, p_border: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
+recursive fn MultipleScrollSelectionHorizontalForm__s_createForm_7__pSAOOIOO(p_title: i64, p_items: i64, p_rectangle: i64, p_formType: i64, p_border: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
     MultipleScrollSelectionHorizontalForm__clinit();
     var l_title: i64 = p_title;
     var l_items: i64 = p_items;
@@ -36,7 +36,7 @@ recursive fn MultipleScrollSelectionHorizontalForm__s_createForm_7(p_title: i64,
     var l_foregroundBasicColor: i64 = p_foregroundBasicColor;
         var l_scrollSelectionForm: i64 = MultipleScrollSelectionHorizontalForm__new_6(l_title, l_items, ItemPaintableFactory__s_getInstance_0(), l_border, l_backgroundBasicColor, l_foregroundBasicColor);
         if jexc != 0 { return 0; }
-        jm_init_2(l_scrollSelectionForm, l_rectangle, l_formType);
+        jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType);
         if jexc != 0 { return 0; }
         return l_scrollSelectionForm;
     return 0;
@@ -65,18 +65,18 @@ recursive fn MultipleScrollSelectionHorizontalForm__new_6(p_title: i64, p_items:
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn MultipleScrollSelectionHorizontalForm__m_fillRect_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_setColor_1(l_graphics, MultipleScrollSelectionHorizontalForm__uget_backgroundColor(this));
+        jm_setColor_1__hI(l_graphics, MultipleScrollSelectionHorizontalForm__uget_backgroundColor(this));
         if jexc != 0 { return 0; }
-        jm_fillRect_4(l_graphics, MultipleScrollSelectionHorizontalForm__uget_x(this), MultipleScrollSelectionHorizontalForm__uget_y(this), jm_getWidth_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)), jm_getHeight_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)));
+        jm_fillRect_4__hUUII(l_graphics, MultipleScrollSelectionHorizontalForm__uget_x(this), MultipleScrollSelectionHorizontalForm__uget_y(this), jm_getWidth_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)), jm_getHeight_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn MultipleScrollSelectionHorizontalForm__m_init_2(this: i64, p_rectangle: i64, p_formType: i64) -> i64 {
+recursive fn MultipleScrollSelectionHorizontalForm__m_init_2__pOO(this: i64, p_rectangle: i64, p_formType: i64) -> i64 {
     var l_rectangle: i64 = p_rectangle;
     var l_formType: i64 = p_formType;
-        ScrollSelectionForm__m_init_2(this, l_rectangle, l_formType);
+        ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType);
         if jexc != 0 { return 0; }
         var l_formTypeFactory: i64 = FormTypeFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -93,7 +93,7 @@ recursive fn MultipleScrollSelectionHorizontalForm__m_init_2(this: i64, p_rectan
         }
     return 0;
 }
-recursive fn MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -103,29 +103,29 @@ recursive fn MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1(this: 
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) -> i64 {
+recursive fn MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
-        var l_dx2: i64 = ji(jm_paintItem_5(this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this));
+        var l_dx2: i64 = ji(jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this));
         if jexc != 0 { return 0; }
-        jm_paint_4(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy);
+        jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy);
         if jexc != 0 { return 0; }
         l_dx = l_dx2;
         return l_dx;
     return 0;
 }
-recursive fn MultipleScrollSelectionHorizontalForm__m_paintVertical_5(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) -> i64 {
+recursive fn MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
-        jm_paintItem_5(this, l_graphics, l_index, l_item, l_dx, l_dy);
+        jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_dx, l_dy);
         if jexc != 0 { return 0; }
-        jm_paint_4(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy);
+        jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy);
         if jexc != 0 { return 0; }
         return l_dx;
     return 0;
@@ -134,10 +134,10 @@ recursive fn MultipleScrollSelectionHorizontalForm__m_getStartIndex_0(this: i64)
         return jm_getSelectedIndex_0(this);
     return 0;
 }
-recursive fn MultipleScrollSelectionHorizontalForm__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         loop {
-            jm_process_1(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics);
+            jm_process_1__hO(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics);
             if jexc != 0 { break; }
             var l_start: i64 = jm_getStartIndex_0(this);
             if jexc != 0 { break; }
@@ -145,31 +145,31 @@ recursive fn MultipleScrollSelectionHorizontalForm__m_paint_1(this: i64, p_graph
             if jexc != 0 { break; }
             var l_dx: i64 = MultipleScrollSelectionHorizontalForm__uget_x(this);
             var l_dy: i64 = MultipleScrollSelectionHorizontalForm__uget_y(this);
-            jm_paint_1(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this), l_graphics);
+            jm_paint_1__hO(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this), l_graphics);
             if jexc != 0 { break; }
-            jm_drawString_4(l_graphics, jm_getTitle_0(this), MultipleScrollSelectionHorizontalForm__uget_x(this), ji(MultipleScrollSelectionHorizontalForm__uget_y(this) - MultipleScrollSelectionHorizontalForm__uget_fontHeight(this)), 0);
+            jm_drawString_4__hUUUI(l_graphics, jm_getTitle_0(this), MultipleScrollSelectionHorizontalForm__uget_x(this), ji(MultipleScrollSelectionHorizontalForm__uget_y(this) - MultipleScrollSelectionHorizontalForm__uget_fontHeight(this)), 0);
             if jexc != 0 { break; }
             var l_item: i64 = 0;
             if true {
                 var l_index: i64 = l_start;
-                var jfirst_N70796 = true;
+                var jfirst_N71358 = true;
                 loop {
-                    if !jfirst_N70796 {
+                    if !jfirst_N71358 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70796 = false;
+                    jfirst_N71358 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                l_item = jm_get_1(this, l_index);
+                l_item = jm_get_1__hI(this, l_index);
                 if jexc != 0 { break; }
                 if jt(jb(l_dx >= jm_getMaxX_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)))) {
                     if jt(MultipleScrollSelectionHorizontalForm__uget_logged(this)) {
                     } else {
                         MultipleScrollSelectionHorizontalForm__uset_logged(this, 1);
-                        PreLogUtil__s_put_3(jm_toString_0(jm_appendint_1(jm_append_1(StringMaker__new_0(), jr_str("painting beyond maxx: ")), jm_getMaxX_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)))), this, jgetf_PAINT(MultipleScrollSelectionHorizontalForm__uget_canvasStrings(this)));
+                        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("painting beyond maxx: ")), jm_getMaxX_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)))), this, jgetf_PAINT(MultipleScrollSelectionHorizontalForm__uget_canvasStrings(this)));
                         if jexc != 0 { break; }
                     }
                 }
-                l_dx = jm_paint_5(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_dx, l_dy);
+                l_dx = jm_paint_5__hOIOII(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_dx, l_dy);
                 if jexc != 0 { break; }
                 }
             }
@@ -179,7 +179,7 @@ recursive fn MultipleScrollSelectionHorizontalForm__m_paint_1(this: i64, p_graph
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_put_3(jgetf_EXCEPTION(MultipleScrollSelectionHorizontalForm__uget_commonStrings(this)), this, jgetf_PAINT(MultipleScrollSelectionHorizontalForm__uget_canvasStrings(this)));
+            PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(MultipleScrollSelectionHorizontalForm__uget_commonStrings(this)), this, jgetf_PAINT(MultipleScrollSelectionHorizontalForm__uget_canvasStrings(this)));
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

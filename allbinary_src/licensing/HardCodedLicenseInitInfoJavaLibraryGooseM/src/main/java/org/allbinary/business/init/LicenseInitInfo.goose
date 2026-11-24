@@ -48,16 +48,16 @@ recursive fn LicenseInitInfo__m_getLicenseId_0(this: i64) -> i64 {
         return LicenseInitInfo__uget_id(this);
     return 0;
 }
-recursive fn LicenseInitInfo__m_getServer_1(this: i64, p_index: i64) -> i64 {
+recursive fn LicenseInitInfo__m_getServer_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
-        return jm_get_1(LicenseInitInfo__uget_serverList(this), l_index);
+        return jm_get_1__hI(LicenseInitInfo__uget_serverList(this), l_index);
     return 0;
 }
 recursive fn LicenseInitInfo__m_getNumberOfServers_0(this: i64) -> i64 {
         return jm_size_0(LicenseInitInfo__uget_serverList(this));
     return 0;
 }
-recursive fn LicenseInitInfo__m_setLicenseId_1(this: i64, p_value: i64) -> i64 {
+recursive fn LicenseInitInfo__m_setLicenseId_1__pS(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         LicenseInitInfo__uset_id(this, l_value);
     return 0;
@@ -67,16 +67,16 @@ recursive fn LicenseInitInfo__m_clearServers_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LicenseInitInfo__m_setServer_2(this: i64, p_value: i64, p_index: i64) -> i64 {
+recursive fn LicenseInitInfo__m_setServer_2__pSI(this: i64, p_value: i64, p_index: i64) -> i64 {
     var l_value: i64 = p_value;
     var l_index: i64 = p_index;
-        jm_addAt_2(LicenseInitInfo__uget_serverList(this), l_index, l_value);
+        jm_addAt_2__hIS(LicenseInitInfo__uget_serverList(this), l_index, l_value);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LicenseInitInfo__m_addServer_1(this: i64, p_value: i64) -> i64 {
+recursive fn LicenseInitInfo__m_addServer_1__pS(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
-        jm_add_1(LicenseInitInfo__uget_serverList(this), l_value);
+        jm_add_1__hS(LicenseInitInfo__uget_serverList(this), l_value);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -84,7 +84,7 @@ recursive fn LicenseInitInfo__m_getServerList_0(this: i64) -> i64 {
         return LicenseInitInfo__uget_serverList(this);
     return 0;
 }
-recursive fn LicenseInitInfo__m_setServerList_1(this: i64, p_servers: i64) -> i64 {
+recursive fn LicenseInitInfo__m_setServerList_1__pO(this: i64, p_servers: i64) -> i64 {
     var l_servers: i64 = p_servers;
         if jt(jb(DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0())) {
             LicenseInitInfo__uset_serverList(this, l_servers);

@@ -59,19 +59,19 @@ recursive fn OwnershipPaintable__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn OwnershipPaintable__m_updateMeasurement_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn OwnershipPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
         OwnershipPaintable__uset_COPYRIGHT_Y(this, ji(2 * jm_getHeight_0(l_font)));
         if jexc != 0 { return 0; }
-        OwnershipPaintable__uset_beginWidth(this, (jishr(jm_stringWidth_1(l_font, OwnershipPaintable__uget_COPYRIGHT(this)), 1)));
+        OwnershipPaintable__uset_beginWidth(this, (jishr(jm_stringWidth_1__hS(l_font, OwnershipPaintable__uget_COPYRIGHT(this)), 1)));
         if jexc != 0 { return 0; }
         OwnershipPaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn OwnershipPaintable__m_setBasicColorP_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn OwnershipPaintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
         OwnershipPaintable__uset_basicColor(this, l_basicColor);
         OwnershipPaintable__uset_color(this, jm_intValue_0(l_basicColor));
@@ -82,17 +82,17 @@ recursive fn OwnershipPaintable__m_getBasicColorP_0(this: i64) -> i64 {
         return OwnershipPaintable__uget_basicColor(this);
     return 0;
 }
-recursive fn OwnershipPaintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn OwnershipPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_process_1(OwnershipPaintable__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO(OwnershipPaintable__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
-        jm_setColor_1(l_graphics, OwnershipPaintable__uget_color(this));
+        jm_setColor_1__hI(l_graphics, OwnershipPaintable__uget_color(this));
         if jexc != 0 { return 0; }
         var l_halfWidth: i64 = jm_getLastHalfWidth_0(OwnershipPaintable__uget_displayInfo(this));
         if jexc != 0 { return 0; }
         var l_height: i64 = jm_getLastHeight_0(OwnershipPaintable__uget_displayInfo(this));
         if jexc != 0 { return 0; }
-        jm_drawString_4(l_graphics, OwnershipPaintable__uget_COPYRIGHT(this), ji(l_halfWidth - OwnershipPaintable__uget_beginWidth(this)), ji(l_height - OwnershipPaintable__uget_COPYRIGHT_Y(this)), OwnershipPaintable__uget_anchor(this));
+        jm_drawString_4__hSIII(l_graphics, OwnershipPaintable__uget_COPYRIGHT(this), ji(l_halfWidth - OwnershipPaintable__uget_beginWidth(this)), ji(l_height - OwnershipPaintable__uget_COPYRIGHT_Y(this)), OwnershipPaintable__uget_anchor(this));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -42,9 +42,9 @@ recursive fn GameCanvasNonBotPaintable__new_1(p_gameCanvas: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameCanvasNonBotPaintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn GameCanvasNonBotPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_nonBotPaint_1(GameCanvasNonBotPaintable__uget_gameCanvas(this), l_graphics);
+        jm_nonBotPaint_1__hO(GameCanvasNonBotPaintable__uget_gameCanvas(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -55,13 +55,13 @@ recursive fn CompositeShaderUpdater__new_4(p_uniformBlockArray: i64, p_uniformAr
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CompositeShaderUpdater__m_onSurfaceCreated_3(this: i64, p_gl: i64, p_eglConfig: i64, p_programHandle: i64) -> i64 {
+recursive fn CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI(this: i64, p_gl: i64, p_eglConfig: i64, p_programHandle: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_eglConfig: i64 = p_eglConfig;
     var l_programHandle: i64 = p_programHandle;
     return 0;
 }
-recursive fn CompositeShaderUpdater__m_onSurfaceDestroyed_1(this: i64, p_gl: i64) -> i64 {
+recursive fn CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
     return 0;
 }

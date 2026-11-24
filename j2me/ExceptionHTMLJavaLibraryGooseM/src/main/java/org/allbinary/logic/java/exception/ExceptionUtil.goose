@@ -55,7 +55,7 @@ recursive fn ExceptionUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ExceptionUtil__m_getStackTrace_1(this: i64, p_e: i64) -> i64 {
+recursive fn ExceptionUtil__m_getStackTrace_1__pO(this: i64, p_e: i64) -> i64 {
     var l_e: i64 = p_e;
         jm_printStackTrace_0(l_e);
         if jexc != 0 { return 0; }

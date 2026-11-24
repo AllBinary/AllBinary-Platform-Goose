@@ -50,7 +50,7 @@ recursive fn AllBinaryEventObject__m_getSource_0(this: i64) -> i64 {
         return AllBinaryEventObject__uget_source(this);
     return 0;
 }
-recursive fn AllBinaryEventObject__m_setSource_1(this: i64, p_source: i64) -> i64 {
+recursive fn AllBinaryEventObject__m_setSource_1__pO(this: i64, p_source: i64) -> i64 {
     var l_source: i64 = p_source;
         AllBinaryEventObject__uset_source(this, l_source);
     return 0;

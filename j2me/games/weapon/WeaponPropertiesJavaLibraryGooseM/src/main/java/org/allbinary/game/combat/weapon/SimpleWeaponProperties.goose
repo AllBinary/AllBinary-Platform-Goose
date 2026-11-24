@@ -39,17 +39,17 @@ recursive fn SimpleWeaponProperties__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SimpleWeaponProperties__m_set_1(this: i64, p_simpleWeaponProperties: i64) -> i64 {
+recursive fn SimpleWeaponProperties__m_set_1__pO(this: i64, p_simpleWeaponProperties: i64) -> i64 {
     var l_simpleWeaponProperties: i64 = p_simpleWeaponProperties;
-        jm_setDamage_1(this, jm_getDamage_0(l_simpleWeaponProperties));
+        jm_setDamage_1__hI(this, jm_getDamage_0(l_simpleWeaponProperties));
         if jexc != 0 { return 0; }
-        jm_setDissipation_1(this, jm_getDissipation_0(l_simpleWeaponProperties));
+        jm_setDissipation_1__hI(this, jm_getDissipation_0(l_simpleWeaponProperties));
         if jexc != 0 { return 0; }
-        jm_setRange_1(this, jm_getRange_0(l_simpleWeaponProperties));
+        jm_setRange_1__hI(this, jm_getRange_0(l_simpleWeaponProperties));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn SimpleWeaponProperties__m_setDamage_1(this: i64, p_damage: i64) -> i64 {
+recursive fn SimpleWeaponProperties__m_setDamage_1__pI(this: i64, p_damage: i64) -> i64 {
     var l_damage: i64 = p_damage;
         SimpleWeaponProperties__uset_damage(this, l_damage);
     return 0;
@@ -58,7 +58,7 @@ recursive fn SimpleWeaponProperties__m_getDamage_0(this: i64) -> i64 {
         return SimpleWeaponProperties__uget_damage(this);
     return 0;
 }
-recursive fn SimpleWeaponProperties__m_setDissipation_1(this: i64, p_dissipation: i64) -> i64 {
+recursive fn SimpleWeaponProperties__m_setDissipation_1__pI(this: i64, p_dissipation: i64) -> i64 {
     var l_dissipation: i64 = p_dissipation;
         SimpleWeaponProperties__uset_dissipation(this, l_dissipation);
     return 0;
@@ -71,7 +71,7 @@ recursive fn SimpleWeaponProperties__m_getRange_0(this: i64) -> i64 {
         return SimpleWeaponProperties__uget_range(this);
     return 0;
 }
-recursive fn SimpleWeaponProperties__m_setRange_1(this: i64, p_range: i64) -> i64 {
+recursive fn SimpleWeaponProperties__m_setRange_1__pI(this: i64, p_range: i64) -> i64 {
     var l_range: i64 = p_range;
         SimpleWeaponProperties__uset_range(this, l_range);
     return 0;

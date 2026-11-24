@@ -47,15 +47,15 @@ recursive fn ImmediateCommandFormInputProcessor__new_4(p_gameKeyEventList: i64, 
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
         loop {
-            CommandFormInputProcessor__m_onPressGameKeyEvent_1(this, l_gameKeyEvent);
+            CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent);
             if jexc != 0 { break; }
             if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
                 jm_processInputList_0(this);
                 if jexc != 0 { break; }
-                jm_onChangeRepaint_1(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
+                jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
                 if jexc != 0 { break; }
             }
             break;
@@ -63,21 +63,21 @@ recursive fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1(this: i
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_PRESS_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e);
+            jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_PRESS_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
         loop {
-            CommandFormInputProcessor__m_onDownGameKeyEvent_1(this, l_gameKeyEvent);
+            CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent);
             if jexc != 0 { break; }
             if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
                 jm_processInputList_0(this);
                 if jexc != 0 { break; }
-                jm_onChangeRepaint_1(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
+                jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
                 if jexc != 0 { break; }
             }
             break;
@@ -85,21 +85,21 @@ recursive fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1(this: i6
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_DOWN_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e);
+            jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_DOWN_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
         loop {
-            CommandFormInputProcessor__m_onUpGameKeyEvent_1(this, l_gameKeyEvent);
+            CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent);
             if jexc != 0 { break; }
             if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
                 jm_processInputList_0(this);
                 if jexc != 0 { break; }
-                jm_onChangeRepaint_1(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
+                jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
                 if jexc != 0 { break; }
             }
             break;
@@ -107,21 +107,21 @@ recursive fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1(this: i64,
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_UP_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e);
+            jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_UP_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1(this: i64, p_motionGestureEvent: i64) -> i64 {
+recursive fn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this: i64, p_motionGestureEvent: i64) -> i64 {
     var l_motionGestureEvent: i64 = p_motionGestureEvent;
         loop {
-            CommandFormInputProcessor__m_onMotionGestureEvent_1(this, l_motionGestureEvent);
+            CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent);
             if jexc != 0 { break; }
             if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
                 jm_processInputList_0(this);
                 if jexc != 0 { break; }
-                jm_onChangeRepaint_1(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
+                jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
                 if jexc != 0 { break; }
             }
             break;
@@ -129,7 +129,7 @@ recursive fn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1(this: 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jr_str("onMotionGestureEvent"), l_e);
+            jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jr_str("onMotionGestureEvent"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

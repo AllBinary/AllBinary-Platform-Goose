@@ -48,15 +48,15 @@ recursive fn BasicLayerProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicLayerProcessor__m_add_1(this: i64, p_layerInterface: i64) -> i64 {
+recursive fn BasicLayerProcessor__m_add_1__pO(this: i64, p_layerInterface: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
-        if jt(jnot(jm_contains_1(BasicLayerProcessor__uget_list(this), l_layerInterface))) {
-            jm_add_1(BasicLayerProcessor__uget_list(this), l_layerInterface);
+        if jt(jnot(jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface))) {
+            jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn BasicLayerProcessor__m_process_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn BasicLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())));
         if jexc != 0 { return 0; }

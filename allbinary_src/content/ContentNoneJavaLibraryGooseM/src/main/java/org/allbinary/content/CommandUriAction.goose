@@ -50,12 +50,12 @@ recursive fn CommandUriAction__s_getInstance_0() -> i64 {
         return CommandUriAction__sget_instance();
     return 0;
 }
-recursive fn CommandUriAction__m_add_2(this: i64, p_command: i64, p_url: i64) -> i64 {
+recursive fn CommandUriAction__m_add_2__pOS(this: i64, p_command: i64, p_url: i64) -> i64 {
     var l_command: i64 = p_command;
     var l_url: i64 = p_url;
     return 0;
 }
-recursive fn CommandUriAction__m_process_1(this: i64, p_command: i64) -> i64 {
+recursive fn CommandUriAction__m_process_1__pO(this: i64, p_command: i64) -> i64 {
     var l_command: i64 = p_command;
     return 0;
 }

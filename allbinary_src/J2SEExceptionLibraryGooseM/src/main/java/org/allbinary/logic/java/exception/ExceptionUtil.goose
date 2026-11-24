@@ -55,14 +55,14 @@ recursive fn ExceptionUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ExceptionUtil__m_getStackTrace_1(this: i64, p_e: i64) -> i64 {
+recursive fn ExceptionUtil__m_getStackTrace_1__pO(this: i64, p_e: i64) -> i64 {
     var l_e: i64 = p_e;
         if jt(jb(l_e != 0)) {
             var l_byteArrayOutputStream: i64 = ByteArrayOutputStream__new_0();
             if jexc != 0 { return 0; }
             var l_printStream: i64 = PrintStream__new_1(l_byteArrayOutputStream);
             if jexc != 0 { return 0; }
-            jm_printStackTrace_1(l_e, l_printStream);
+            jm_printStackTrace_1__hO(l_e, l_printStream);
             if jexc != 0 { return 0; }
             var l_output: i64 = jm_toString_0(l_byteArrayOutputStream);
             if jexc != 0 { return 0; }

@@ -42,15 +42,15 @@ recursive fn NullEmulatorView__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NullEmulatorView__m_setMidlet_1(this: i64, p_midlet: i64) -> i64 {
+recursive fn NullEmulatorView__m_setMidlet_1__pO(this: i64, p_midlet: i64) -> i64 {
     var l_midlet: i64 = p_midlet;
     return 0;
 }
-recursive fn NullEmulatorView__m_onEmulatorInitComplete_1(this: i64, p_midletActivity: i64) -> i64 {
+recursive fn NullEmulatorView__m_onEmulatorInitComplete_1__pO(this: i64, p_midletActivity: i64) -> i64 {
     var l_midletActivity: i64 = p_midletActivity;
     return 0;
 }
-recursive fn NullEmulatorView__m_onSetDisplayable_1(this: i64, p_displayable: i64) -> i64 {
+recursive fn NullEmulatorView__m_onSetDisplayable_1__pO(this: i64, p_displayable: i64) -> i64 {
     var l_displayable: i64 = p_displayable;
     return 0;
 }

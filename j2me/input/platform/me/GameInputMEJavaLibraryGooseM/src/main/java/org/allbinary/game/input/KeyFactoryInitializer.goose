@@ -42,7 +42,7 @@ recursive fn KeyFactoryInitializer__new_0() -> i64 {
     return this;
 }
 recursive fn KeyFactoryInitializer__m_init_0(this: i64) -> i64 {
-        jm_putF_3(KeyFactoryInitializer__uget_logUtil(this), jgetf_START(KeyFactoryInitializer__uget_commonStrings(this)), this, jgetf_INIT(KeyFactoryInitializer__uget_commonStrings(this)));
+        jm_putF_3__hSOS(KeyFactoryInitializer__uget_logUtil(this), jgetf_START(KeyFactoryInitializer__uget_commonStrings(this)), this, jgetf_INIT(KeyFactoryInitializer__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

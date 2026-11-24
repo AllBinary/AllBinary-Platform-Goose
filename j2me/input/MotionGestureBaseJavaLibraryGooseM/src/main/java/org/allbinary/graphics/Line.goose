@@ -36,9 +36,9 @@ recursive fn Line__init_2(this: i64, p_p1: i64, p_p2: i64) -> i64 {
         Line__uset_p1(this, jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         Line__uset_p2(this, Line__uget_p1(this));
-        jm_setP1_1(this, l_p1);
+        jm_setP1_1__hO(this, l_p1);
         if jexc != 0 { return 0; }
-        jm_setP2_1(this, l_p2);
+        jm_setP2_1__hO(this, l_p2);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -76,14 +76,14 @@ recursive fn Line__m_getP2_0(this: i64) -> i64 {
         return Line__uget_p2(this);
     return 0;
 }
-recursive fn Line__m_setP1_1(this: i64, p_p1: i64) -> i64 {
+recursive fn Line__m_setP1_1__pO(this: i64, p_p1: i64) -> i64 {
     var l_p1: i64 = p_p1;
         Line__uset_p1(this, l_p1);
         jm_update_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn Line__m_setP2_1(this: i64, p_p2: i64) -> i64 {
+recursive fn Line__m_setP2_1__pO(this: i64, p_p2: i64) -> i64 {
     var l_p2: i64 = p_p2;
         Line__uset_p2(this, l_p2);
         jm_update_0(this);

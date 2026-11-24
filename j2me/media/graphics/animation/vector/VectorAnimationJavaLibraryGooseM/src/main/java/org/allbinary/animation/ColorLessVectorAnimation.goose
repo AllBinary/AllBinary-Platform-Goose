@@ -41,11 +41,11 @@ recursive fn ColorLessVectorAnimation__new_2(p_currentPoints: i64, p_animationBe
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ColorLessVectorAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn ColorLessVectorAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_paintVectors_3(this, l_graphics, l_x, l_y);
+        jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y);
         if jexc != 0 { return 0; }
     return 0;
 }

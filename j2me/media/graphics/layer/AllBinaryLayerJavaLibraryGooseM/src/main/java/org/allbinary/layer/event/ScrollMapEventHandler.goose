@@ -48,11 +48,11 @@ recursive fn ScrollMapEventHandler__s_getInstance_0() -> i64 {
         return ScrollMapEventHandler__sget_SINGLETON();
     return 0;
 }
-recursive fn ScrollMapEventHandler__m_process_2(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn ScrollMapEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         var l_scrollMapEventListenerInterface: i64 = (l_eventListenerInterface);
-        jm_onMoveEvent_1(l_scrollMapEventListenerInterface, l_eventObject);
+        jm_onMoveEvent_1__hO(l_scrollMapEventListenerInterface, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -46,32 +46,32 @@ recursive fn AbCrypt__new_1(p_algorithm: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AbCrypt__m_init_1(this: i64, p_keyAsString: i64) -> i64 {
+recursive fn AbCrypt__m_init_1__pS(this: i64, p_keyAsString: i64) -> i64 {
     var l_keyAsString: i64 = p_keyAsString;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
         loop {
             loop {
-                Security__s_addProvider_1(BouncyCastleProvider__new_0());
+                Security__s_addProvider_1__hO(BouncyCastleProvider__new_0());
                 if jexc != 0 { break; }
                 break;
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e: i64 = jexc;
                 jexc = 0;
-                PreLogUtil__s_putOE_4(jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
+                PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
-            var l_key: i64 = jm_getByteArray_1(AbCrypt__uget_tsUtil(this), l_keyAsString);
+            var l_key: i64 = jm_getByteArray_1__hS(AbCrypt__uget_tsUtil(this), l_keyAsString);
             if jexc != 0 { break; }
-            var l_keySpec: i64 = jm_getInstance_2(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key);
+            var l_keySpec: i64 = jm_getInstance_2__hSA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key);
             if jexc != 0 { break; }
-            var l_keyFactory: i64 = SecretKeyFactory__s_getInstance_1(AbCrypt__uget_algorithm(this));
+            var l_keyFactory: i64 = SecretKeyFactory__s_getInstance_1__hS(AbCrypt__uget_algorithm(this));
             if jexc != 0 { break; }
-            var l_secretKey: i64 = jm_generateSecret_1(l_keyFactory, l_keySpec);
+            var l_secretKey: i64 = jm_generateSecret_1__hO(l_keyFactory, l_keySpec);
             if jexc != 0 { break; }
-            var l_cipher: i64 = Cipher__s_getInstance_1(AbCrypt__uget_algorithm(this));
+            var l_cipher: i64 = Cipher__s_getInstance_1__hS(AbCrypt__uget_algorithm(this));
             if jexc != 0 { break; }
             AbCrypt__uset_secretComposite(this, SecretComposite__new_3(l_secretKey, l_cipher, l_key));
             if jexc != 0 { break; }
@@ -80,38 +80,38 @@ recursive fn AbCrypt__m_init_1(this: i64, p_keyAsString: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4(jr_str("init Failed"), this, jgetf_INIT(l_commonStrings), l_e);
+            PreLogUtil__s_putOE_4__hSOSU(jr_str("init Failed"), this, jgetf_INIT(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AbCrypt__m_encrypt_1(this: i64, p_array: i64) -> i64 {
+recursive fn AbCrypt__m_encrypt_1__pA(this: i64, p_array: i64) -> i64 {
     var l_array: i64 = p_array;
         loop {
-            return jm_encrypt_1(AbCrypt__uget_secretComposite(this), l_array);
+            return jm_encrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array);
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4(jr_str("Encrypt Failed"), this, jr_str("encrypt"), l_e);
+            PreLogUtil__s_putOE_4__hSOSU(jr_str("Encrypt Failed"), this, jr_str("encrypt"), l_e);
             if jexc != 0 { return 0; }
             return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AbCrypt__m_decrypt_1(this: i64, p_array: i64) -> i64 {
+recursive fn AbCrypt__m_decrypt_1__pA(this: i64, p_array: i64) -> i64 {
     var l_array: i64 = p_array;
         loop {
-            return jm_decrypt_1(AbCrypt__uget_secretComposite(this), l_array);
+            return jm_decrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array);
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4(jr_str("decrypt Failed"), this, jr_str("decrypt"), l_e);
+            PreLogUtil__s_putOE_4__hSOSU(jr_str("decrypt Failed"), this, jr_str("decrypt"), l_e);
             if jexc != 0 { return 0; }
             return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
         }

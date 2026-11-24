@@ -51,7 +51,7 @@ recursive fn HardwareFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HardwareFactory__m_getInstance_1(this: i64, p_os: i64) -> i64 {
+recursive fn HardwareFactory__m_getInstance_1__pO(this: i64, p_os: i64) -> i64 {
     var l_os: i64 = p_os;
         loop {
             return HardwareFactory__uget_SINGLETON(this);

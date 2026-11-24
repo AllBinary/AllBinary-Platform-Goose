@@ -29,7 +29,7 @@ recursive fn NullUtil__clinit() -> i64 {
     return 0;
 }
 recursive fn NullUtil__initFields(this: i64) -> i64 {
-    NullUtil__uset_NULL_OBJECT(this, Any__new_0());
+    NullUtil__uset_NULL_OBJECT(this, Object__new_0());
     if jexc != 0 { return 0; }
     NullUtil__uset_NULL_CLASS(this, jr_classNameOf(NullUtil__uget_NULL_OBJECT(this)));
     if jexc != 0 { return 0; }

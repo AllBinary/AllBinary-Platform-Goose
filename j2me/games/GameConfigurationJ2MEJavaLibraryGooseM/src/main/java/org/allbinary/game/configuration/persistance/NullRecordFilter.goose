@@ -42,7 +42,7 @@ recursive fn NullRecordFilter__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NullRecordFilter__m_matches_1(this: i64, p_candidate: i64) -> i64 {
+recursive fn NullRecordFilter__m_matches_1__pA(this: i64, p_candidate: i64) -> i64 {
     var l_candidate: i64 = p_candidate;
         return 1;
     return 0;

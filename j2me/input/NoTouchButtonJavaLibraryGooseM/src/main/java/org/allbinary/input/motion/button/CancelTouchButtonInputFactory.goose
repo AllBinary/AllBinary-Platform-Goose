@@ -50,12 +50,12 @@ recursive fn CancelTouchButtonInputFactory__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jr_alen(CancelTouchButtonInputFactory__uget_cancelInputArray(this)) - 1);
-            var jfirst_N67114 = true;
+            var jfirst_N67127 = true;
             loop {
-                if !jfirst_N67114 {
+                if !jfirst_N67127 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67114 = false;
+                jfirst_N67127 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), l_index, jgetf_NONE(l_basicTouchInputFactory));
             if jexc != 0 { break; }
@@ -79,7 +79,7 @@ recursive fn CancelTouchButtonInputFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CancelTouchButtonInputFactory__m_getCancel_1(this: i64, p_touchButtonInput: i64) -> i64 {
+recursive fn CancelTouchButtonInputFactory__m_getCancel_1__pO(this: i64, p_touchButtonInput: i64) -> i64 {
     var l_touchButtonInput: i64 = p_touchButtonInput;
         return jr_aget(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getId_0(l_touchButtonInput));
     return 0;

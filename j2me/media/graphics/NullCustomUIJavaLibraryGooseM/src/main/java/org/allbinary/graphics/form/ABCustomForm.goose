@@ -42,7 +42,7 @@ recursive fn ABCustomForm__m_size_0(this: i64) -> i64 {
         return 0;
     return 0;
 }
-recursive fn ABCustomForm__m_setSelectedIndex_1(this: i64, p_index: i64) -> i64 {
+recursive fn ABCustomForm__m_setSelectedIndex_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
     return 0;
 }
@@ -53,26 +53,26 @@ recursive fn ABCustomForm__m_getSelectedIndex_0(this: i64) -> i64 {
 recursive fn ABCustomForm__m_deleteAll_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn ABCustomForm__m_delete_1(this: i64, p_itemNum: i64) -> i64 {
+recursive fn ABCustomForm__m_delete_1__pI(this: i64, p_itemNum: i64) -> i64 {
     var l_itemNum: i64 = p_itemNum;
     return 0;
 }
-recursive fn ABCustomForm__m_append_1(this: i64, p_item: i64) -> i64 {
+recursive fn ABCustomForm__m_append_1__pO(this: i64, p_item: i64) -> i64 {
     var l_item: i64 = p_item;
         return (-1);
     return 0;
 }
-recursive fn ABCustomForm__m_insert_2(this: i64, p_itemNum: i64, p_item: i64) -> i64 {
+recursive fn ABCustomForm__m_insert_2__pIO(this: i64, p_itemNum: i64, p_item: i64) -> i64 {
     var l_itemNum: i64 = p_itemNum;
     var l_item: i64 = p_item;
     return 0;
 }
-recursive fn ABCustomForm__m_set_2(this: i64, p_itemNum: i64, p_item: i64) -> i64 {
+recursive fn ABCustomForm__m_set_2__pIO(this: i64, p_itemNum: i64, p_item: i64) -> i64 {
     var l_itemNum: i64 = p_itemNum;
     var l_item: i64 = p_item;
     return 0;
 }
-recursive fn ABCustomForm__m_get_1(this: i64, p_itemNum: i64) -> i64 {
+recursive fn ABCustomForm__m_get_1__pI(this: i64, p_itemNum: i64) -> i64 {
     var l_itemNum: i64 = p_itemNum;
         return ABCustomItem__s_getNullInstance_0();
     return 0;
@@ -82,7 +82,7 @@ recursive fn ABCustomForm__m_getWidth_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ABCustomForm__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn ABCustomForm__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }

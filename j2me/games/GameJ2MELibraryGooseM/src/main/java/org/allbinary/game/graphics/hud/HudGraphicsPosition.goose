@@ -39,9 +39,9 @@ recursive fn HudGraphicsPosition__init_2(this: i64, p_point: i64, p_anchor: i64)
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HudGraphicsPosition__initFields(this);
-        jm_setAnchor_1(this, l_anchor);
+        jm_setAnchor_1__hI(this, l_anchor);
         if jexc != 0 { return 0; }
-        jm_setPoint_1(this, l_point);
+        jm_setPoint_1__hO(this, l_point);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -56,7 +56,7 @@ recursive fn HudGraphicsPosition__m_getAnchor_0(this: i64) -> i64 {
         return HudGraphicsPosition__uget_anchor(this);
     return 0;
 }
-recursive fn HudGraphicsPosition__m_setAnchor_1(this: i64, p_anchor: i64) -> i64 {
+recursive fn HudGraphicsPosition__m_setAnchor_1__pI(this: i64, p_anchor: i64) -> i64 {
     var l_anchor: i64 = p_anchor;
         HudGraphicsPosition__uset_anchor(this, l_anchor);
     return 0;
@@ -65,7 +65,7 @@ recursive fn HudGraphicsPosition__m_getPoint_0(this: i64) -> i64 {
         return HudGraphicsPosition__uget_point(this);
     return 0;
 }
-recursive fn HudGraphicsPosition__m_setPoint_1(this: i64, p_point: i64) -> i64 {
+recursive fn HudGraphicsPosition__m_setPoint_1__pO(this: i64, p_point: i64) -> i64 {
     var l_point: i64 = p_point;
         HudGraphicsPosition__uset_point(this, l_point);
     return 0;

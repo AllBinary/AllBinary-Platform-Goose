@@ -46,15 +46,15 @@ recursive fn InGameOptionsForm__init_4(this: i64, p_commandListener: i64, p_titl
         CommandForm__init_4(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
         if jexc != 0 { return 0; }
         InGameOptionsForm__initFields(this);
-        jm_putF_3(InGameOptionsForm__uget_logUtil(this), jgetf_START(InGameOptionsForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this)));
+        jm_putF_3__hSOS(InGameOptionsForm__uget_logUtil(this), jgetf_START(InGameOptionsForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         var l_gameFeatureFormUtil: i64 = GameFeatureFormUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_addChoiceGroup_3(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE());
+        jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE());
         if jexc != 0 { return 0; }
-        jm_addChoiceGroup_3(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE());
+        jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE());
         if jexc != 0 { return 0; }
-        jm_initCommands_1(this, l_commandListener);
+        jm_initCommands_1__hO(this, l_commandListener);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -65,15 +65,15 @@ recursive fn InGameOptionsForm__new_4(p_commandListener: i64, p_title: i64, p_ba
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn InGameOptionsForm__m_initCommands_1(this: i64, p_cmdListener: i64) -> i64 {
+recursive fn InGameOptionsForm__m_initCommands_1__pO(this: i64, p_cmdListener: i64) -> i64 {
     var l_cmdListener: i64 = p_cmdListener;
         jm_removeAllCommands_0(this);
         if jexc != 0 { return 0; }
-        jm_addCommand_1(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()));
+        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_addCommand_1(this, InGameOptionsForm__sget_DEFAULT());
+        jm_addCommand_1__hO(this, InGameOptionsForm__sget_DEFAULT());
         if jexc != 0 { return 0; }
-        jm_setCommandListener_1(this, l_cmdListener);
+        jm_setCommandListener_1__hO(this, l_cmdListener);
         if jexc != 0 { return 0; }
     return 0;
 }

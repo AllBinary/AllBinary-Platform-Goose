@@ -27,7 +27,7 @@ recursive fn HealthIncludingLifeBar__clinit() -> i64 {
 recursive fn HealthIncludingLifeBar__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn HealthIncludingLifeBar__s_createHealthIncludingLifeBar_5(p_layerInterface: i64, p_life: i64, p_healthInterface: i64, p_location: i64, p_direction: i64) -> i64 {
+recursive fn HealthIncludingLifeBar__s_createHealthIncludingLifeBar_5__pOOOII(p_layerInterface: i64, p_life: i64, p_healthInterface: i64, p_location: i64, p_direction: i64) -> i64 {
     HealthIncludingLifeBar__clinit();
     var l_layerInterface: i64 = p_layerInterface;
     var l_life: i64 = p_life;
@@ -50,7 +50,7 @@ recursive fn HealthIncludingLifeBar__init_5(this: i64, p_layerInterface: i64, p_
         HealthIncludingLifeBar__uset_animationInterface(this, l_animationInterface);
         HealthIncludingLifeBar__uset_life(this, l_life);
         HealthIncludingLifeBar__uset_healthInterface(this, l_healthInterface);
-        jm_addListener_1(HealthIncludingLifeBar__uget_healthInterface(this), this);
+        jm_addListener_1__hO(HealthIncludingLifeBar__uget_healthInterface(this), this);
         if jexc != 0 { return 0; }
         jm_onHealthChange_0(this);
         if jexc != 0 { return 0; }
@@ -64,19 +64,19 @@ recursive fn HealthIncludingLifeBar__new_5(p_layerInterface: i64, p_life: i64, p
     return this;
 }
 recursive fn HealthIncludingLifeBar__m_onHealthChange_0(this: i64) -> i64 {
-        jm_onHealthChange_1(HealthIncludingLifeBar__uget_animationInterface(this), jidiv((ji((ji(jm_getHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) + (ji(jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) * jm_get_0(HealthIncludingLifeBar__uget_life(this)))))) * jm_getWidth_0(HealthIncludingLifeBar__uget_allbinaryLayer(this)))), (ji(jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) + (ji(jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) * jm_getStartLives_0(HealthIncludingLifeBar__uget_life(this))))))));
+        jm_onHealthChange_1__hI(HealthIncludingLifeBar__uget_animationInterface(this), jidiv((ji((ji(jm_getHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) + (ji(jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) * jm_get_0(HealthIncludingLifeBar__uget_life(this)))))) * jm_getWidth_0(HealthIncludingLifeBar__uget_allbinaryLayer(this)))), (ji(jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) + (ji(jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) * jm_getStartLives_0(HealthIncludingLifeBar__uget_life(this))))))));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HealthIncludingLifeBar__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn HealthIncludingLifeBar__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paintXY_3(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0);
+        jm_paintXY_3__hOII(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HealthIncludingLifeBar__m_paintThreed_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn HealthIncludingLifeBar__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paintThreedXYZ_4(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0, 0);
+        jm_paintThreedXYZ_4__hOIII(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0, 0);
         if jexc != 0 { return 0; }
     return 0;
 }

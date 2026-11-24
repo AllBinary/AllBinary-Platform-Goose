@@ -52,7 +52,7 @@ recursive fn ArtificialIntelligence__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ArtificialIntelligence__m_processAI_1(this: i64, p_layerManager: i64) -> i64 {
+recursive fn ArtificialIntelligence__m_processAI_1__pO(this: i64, p_layerManager: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     return 0;
 }

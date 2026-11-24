@@ -43,7 +43,7 @@ recursive fn InputMappingEvent__new_1(p_anyType: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn InputMappingEvent__m_setInputToGameKeyMapping_1(this: i64, p_inputToGameKeyMapping: i64) -> i64 {
+recursive fn InputMappingEvent__m_setInputToGameKeyMapping_1__pO(this: i64, p_inputToGameKeyMapping: i64) -> i64 {
     var l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
         InputMappingEvent__uset_inputToGameKeyMapping(this, l_inputToGameKeyMapping);
     return 0;

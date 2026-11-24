@@ -41,7 +41,7 @@ recursive fn DamageWeaponLayer__init_11(this: i64, p_name: i64, p_remoteInfo: i6
         WeaponLayer__init_8(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition);
         if jexc != 0 { return 0; }
         DamageWeaponLayer__initFields(this);
-        jm_setCollidableInferface_1(this, CollidableDamageWeaponBehavior__new_1(1));
+        jm_setCollidableInferface_1__hO(this, CollidableDamageWeaponBehavior__new_1(1));
         if jexc != 0 { return 0; }
     return 0;
 }

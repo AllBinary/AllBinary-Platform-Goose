@@ -38,20 +38,20 @@ recursive fn DemoCanvasProgressUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn DemoCanvasProgressUtil__s_showProgress_1(p_demoCanvas: i64) -> i64 {
+recursive fn DemoCanvasProgressUtil__s_showProgress_1__pO(p_demoCanvas: i64) -> i64 {
     DemoCanvasProgressUtil__clinit();
     var l_demoCanvas: i64 = p_demoCanvas;
-        DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2(l_demoCanvas, 0);
+        DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas, 0);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2(p_demoCanvas: i64, p_background: i64) -> i64 {
+recursive fn DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ(p_demoCanvas: i64, p_background: i64) -> i64 {
     DemoCanvasProgressUtil__clinit();
     var l_demoCanvas: i64 = p_demoCanvas;
     var l_background: i64 = p_background;
         var l_progressCanvas: i64 = ProgressCanvasFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_startBackground_1(l_progressCanvas, l_background);
+        jm_startBackground_1__hZ(l_progressCanvas, l_background);
         if jexc != 0 { return 0; }
         var l_paintableArray: i64 = jr_newArray(2);
         if jexc != 0 { return 0; }
@@ -59,9 +59,9 @@ recursive fn DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2(p
         if jexc != 0 { return 0; }
         jr_aset(l_paintableArray, 1, jm_getDefaultPaintableInterface_0(l_demoCanvas));
         if jexc != 0 { return 0; }
-        jm_setDefaultPaintableInterface_1(l_demoCanvas, PaintableComposite__new_1(l_paintableArray));
+        jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, PaintableComposite__new_1(l_paintableArray));
         if jexc != 0 { return 0; }
-        jm_setPaintableInterface_1(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas));
+        jm_setPaintableInterface_1__hU(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -55,10 +55,10 @@ recursive fn LayerManagerEventHandler__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LayerManagerEventHandler__m_addListener_1(this: i64, p_layerManagerEventListener: i64) -> i64 {
+recursive fn LayerManagerEventHandler__m_addListener_1__pO(this: i64, p_layerManagerEventListener: i64) -> i64 {
     var l_layerManagerEventListener: i64 = p_layerManagerEventListener;
-        if jt(jnot(jm_contains_1(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) {
-            jm_add_1(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener);
+        if jt(jnot(jm_contains_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) {
+            jm_add_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener);
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -70,62 +70,62 @@ recursive fn LayerManagerEventHandler__m_removeAllListeners_0(this: i64) -> i64 
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LayerManagerEventHandler__m_removeListener_1(this: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn LayerManagerEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-        jm_remove_1(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface);
+        jm_remove_1__hO(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface);
         if jexc != 0 { return 0; }
-        BasicEventHandler__m_removeListener_1(this, l_eventListenerInterface);
+        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LayerManagerEventHandler__m_fireEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn LayerManagerEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
         if true {
             var l_index: i64 = jm_size_0(LayerManagerEventHandler__uget_list(this));
-            var jfirst_N67856 = true;
+            var jfirst_N67911 = true;
             loop {
-                jfirst_N67856 = false;
+                jfirst_N67911 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_layerManagerEventListener: i64 = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index);
                 if jexc != 0 { break; }
-                jm_onCreateLayerManagerEvent_1(l_layerManagerEventListener, l_eventObject);
+                jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
                 if jexc != 0 { break; }
                 break;
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e: i64 = jexc;
                 jexc = 0;
-                jm_put_4(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+                jm_put_4__hSOSU(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        BasicEventHandler__m_fireEvent_1(this, l_eventObject);
+        BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LayerManagerEventHandler__m_fireDeleteEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
         if true {
             var l_index: i64 = jm_size_0(LayerManagerEventHandler__uget_list(this));
-            var jfirst_N68348 = true;
+            var jfirst_N68403 = true;
             loop {
-                jfirst_N68348 = false;
+                jfirst_N68403 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_layerManagerEventListener: i64 = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index);
                 if jexc != 0 { break; }
-                jm_onDeleteLayerManagerEvent_1(l_layerManagerEventListener, l_eventObject);
+                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
                 if jexc != 0 { break; }
                 break;
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e: i64 = jexc;
                 jexc = 0;
-                jm_put_4(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+                jm_put_4__hSOSU(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
@@ -141,14 +141,14 @@ recursive fn LayerManagerEventHandler__m_fireDeleteEvent_1(this: i64, p_eventObj
                 l_eventListenerInterface = jr_aget(jgetf_objectArray(l_eventListenerInterfaceList), l_listenerIndex);
                 if jexc != 0 { break; }
                 l_layerManagerEventListenerInterface = (l_eventListenerInterface);
-                jm_onDeleteLayerManagerEvent_1(l_layerManagerEventListenerInterface, l_eventObject);
+                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject);
                 if jexc != 0 { break; }
                 break;
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e: i64 = jexc;
                 jexc = 0;
-                jm_put_4(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+                jm_put_4__hSOSU(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
@@ -157,11 +157,11 @@ recursive fn LayerManagerEventHandler__m_fireDeleteEvent_1(this: i64, p_eventObj
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LayerManagerEventHandler__m_process_2(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn LayerManagerEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         var l_layerManagerEventListenerInterface: i64 = (l_eventListenerInterface);
-        jm_onCreateLayerManagerEvent_1(l_layerManagerEventListenerInterface, l_eventObject);
+        jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }

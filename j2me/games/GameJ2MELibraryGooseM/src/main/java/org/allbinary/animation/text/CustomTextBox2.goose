@@ -38,7 +38,7 @@ recursive fn CustomTextBox2__init_8(this: i64, p_cmdListener: i64, p_label: i64,
         CustomTextBox__init_8(this, l_cmdListener, l_label, l_text, l_maxSize, l_constraints, l_font, l_backgroundBasicColor, l_foregroundBasicColor);
         if jexc != 0 { return 0; }
         CustomTextBox2__initFields(this);
-        jm_setFocus_1(jm_getTextFieldItem_0(this), 1);
+        jm_setFocus_1__hZ(jm_getTextFieldItem_0(this), 1);
         if jexc != 0 { return 0; }
     return 0;
 }

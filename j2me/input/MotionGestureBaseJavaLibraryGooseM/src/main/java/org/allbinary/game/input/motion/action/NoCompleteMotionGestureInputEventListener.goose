@@ -43,13 +43,13 @@ recursive fn NoCompleteMotionGestureInputEventListener__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NoCompleteMotionGestureInputEventListener__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
-        ForcedLogUtil__s_log_2(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1(this: i64, p_completeMotionGestureInputEvent: i64) -> i64 {
+recursive fn NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this: i64, p_completeMotionGestureInputEvent: i64) -> i64 {
     var l_completeMotionGestureInputEvent: i64 = p_completeMotionGestureInputEvent;
     return 0;
 }

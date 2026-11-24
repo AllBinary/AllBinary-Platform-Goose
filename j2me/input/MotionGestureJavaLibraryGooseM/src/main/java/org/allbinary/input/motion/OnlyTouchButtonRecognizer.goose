@@ -44,17 +44,17 @@ recursive fn OnlyTouchButtonRecognizer__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn OnlyTouchButtonRecognizer__m_processStartMotionEvent_4(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+recursive fn OnlyTouchButtonRecognizer__m_processStartMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
     var l_modifiers: i64 = p_modifiers;
-        if jt(jm_pressTouchButtonInput_3(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) {
+        if jt(jm_pressTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) {
             OnlyTouchButtonRecognizer__uset_touchButtonProcessing(this, 1);
         }
     return 0;
 }
-recursive fn OnlyTouchButtonRecognizer__m_processEndMotionEvent_4(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+recursive fn OnlyTouchButtonRecognizer__m_processEndMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
@@ -62,18 +62,18 @@ recursive fn OnlyTouchButtonRecognizer__m_processEndMotionEvent_4(this: i64, p_x
         if jt(OnlyTouchButtonRecognizer__uget_touchButtonProcessing(this)) {
             OnlyTouchButtonRecognizer__uset_touchButtonProcessing(this, 0);
         }
-        if jt(jm_releaseTouchButtonInput_3(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) {
+        if jt(jm_releaseTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) {
             return 0;
         }
     return 0;
 }
-recursive fn OnlyTouchButtonRecognizer__m_processDraggedMotionEvent_4(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+recursive fn OnlyTouchButtonRecognizer__m_processDraggedMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
     var l_modifiers: i64 = p_modifiers;
         if jt(OnlyTouchButtonRecognizer__uget_touchButtonProcessing(this)) {
-            jm_pressTouchButtonInput_3(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId);
+            jm_pressTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId);
             if jexc != 0 { return 0; }
         }
     return 0;

@@ -29,11 +29,11 @@ recursive fn NullCanvas__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NullCanvas__m_setFullScreenMode_1(this: i64, p_mode: i64) -> i64 {
+recursive fn NullCanvas__m_setFullScreenMode_1__pZ(this: i64, p_mode: i64) -> i64 {
     var l_mode: i64 = p_mode;
     return 0;
 }
-recursive fn NullCanvas__m_sizeChanged_2(this: i64, p_w: i64, p_h: i64) -> i64 {
+recursive fn NullCanvas__m_sizeChanged_2__pII(this: i64, p_w: i64, p_h: i64) -> i64 {
     var l_w: i64 = p_w;
     var l_h: i64 = p_h;
     return 0;
@@ -43,24 +43,24 @@ recursive fn NullCanvas__m_getCommandStack_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn NullCanvas__m_isCommand_1(this: i64, p_command: i64) -> i64 {
+recursive fn NullCanvas__m_isCommand_1__pO(this: i64, p_command: i64) -> i64 {
     var l_command: i64 = p_command;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn NullCanvas__m_addCommand_1(this: i64, p_command: i64) -> i64 {
+recursive fn NullCanvas__m_addCommand_1__pO(this: i64, p_command: i64) -> i64 {
     var l_command: i64 = p_command;
     return 0;
 }
-recursive fn NullCanvas__m_removeCommand_1(this: i64, p_command: i64) -> i64 {
+recursive fn NullCanvas__m_removeCommand_1__pO(this: i64, p_command: i64) -> i64 {
     var l_command: i64 = p_command;
     return 0;
 }
 recursive fn NullCanvas__m_removeAllCommands_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn NullCanvas__m_setCommandListener_1(this: i64, p_l: i64) -> i64 {
+recursive fn NullCanvas__m_setCommandListener_1__pO(this: i64, p_l: i64) -> i64 {
     var l_l: i64 = p_l;
     return 0;
 }
@@ -86,30 +86,30 @@ recursive fn NullCanvas__m_unPause_0(this: i64) -> i64 {
 recursive fn NullCanvas__m_process_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn NullCanvas__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn NullCanvas__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }
 recursive fn NullCanvas__m_destroy_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn NullCanvas__m_setPaused_1(this: i64, p_isPaused: i64) -> i64 {
+recursive fn NullCanvas__m_setPaused_1__pZ(this: i64, p_isPaused: i64) -> i64 {
     var l_isPaused: i64 = p_isPaused;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn NullCanvas__m_pointerDragged_2(this: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn NullCanvas__m_pointerDragged_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     return 0;
 }
-recursive fn NullCanvas__m_pointerPressed_2(this: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn NullCanvas__m_pointerPressed_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     return 0;
 }
-recursive fn NullCanvas__m_pointerReleased_2(this: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn NullCanvas__m_pointerReleased_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     return 0;

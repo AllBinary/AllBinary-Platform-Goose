@@ -44,7 +44,7 @@ recursive fn Intermission__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn Intermission__m_setListener_1(this: i64, p_enableListener: i64) -> i64 {
+recursive fn Intermission__m_setListener_1__pO(this: i64, p_enableListener: i64) -> i64 {
     var l_enableListener: i64 = p_enableListener;
         Intermission__uset_intermissionEnableListener(this, l_enableListener);
     return 0;
@@ -53,14 +53,14 @@ recursive fn Intermission__m_getTimeDelayHelper_0(this: i64) -> i64 {
         return Intermission__uget_timeElapsedHelper(this);
     return 0;
 }
-recursive fn Intermission__m_setEnabled_1(this: i64, p_enabled: i64) -> i64 {
+recursive fn Intermission__m_setEnabled_1__pZ(this: i64, p_enabled: i64) -> i64 {
     var l_enabled: i64 = p_enabled;
         Intermission__uset_enabled(this, l_enabled);
         if jt(jm_isEnabled_0(this)) {
             jm_setStartTimeTNT_0(jm_getTimeDelayHelper_0(this));
             if jexc != 0 { return 0; }
         }
-        jm_notifyIntermission_1(Intermission__uget_intermissionEnableListener(this), l_enabled);
+        jm_notifyIntermission_1__hZ(Intermission__uget_intermissionEnableListener(this), l_enabled);
         if jexc != 0 { return 0; }
     return 0;
 }

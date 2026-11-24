@@ -56,12 +56,12 @@ recursive fn RotationAnimation__m_previousRotationX_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn RotationAnimation__m_nextRotation_0(this: i64) -> i64 {
-        jm_adjustAngle_1(RotationAnimation__uget_angleInfo(this), jm_next_0(RotationAnimation__uget_circularIndexUtil(this)));
+        jm_adjustAngle_1__hI(RotationAnimation__uget_angleInfo(this), jm_next_0(RotationAnimation__uget_circularIndexUtil(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RotationAnimation__m_previousRotation_0(this: i64) -> i64 {
-        jm_adjustAngle_1(RotationAnimation__uget_angleInfo(this), jm_previous_0(RotationAnimation__uget_circularIndexUtil(this)));
+        jm_adjustAngle_1__hI(RotationAnimation__uget_angleInfo(this), jm_previous_0(RotationAnimation__uget_circularIndexUtil(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -71,39 +71,39 @@ recursive fn RotationAnimation__m_nextRotationZ_0(this: i64) -> i64 {
 recursive fn RotationAnimation__m_previousRotationZ_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn RotationAnimation__m_setFrame_1(this: i64, p_index: i64) -> i64 {
+recursive fn RotationAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
-        jm_setIndex_1(RotationAnimation__uget_circularIndexUtil(this), l_index);
+        jm_setIndex_1__hI(RotationAnimation__uget_circularIndexUtil(this), l_index);
         if jexc != 0 { return 0; }
         var l_newFrame: i64 = jm_getIndex_0(RotationAnimation__uget_circularIndexUtil(this));
         if jexc != 0 { return 0; }
-        jm_adjustAngle_1(RotationAnimation__uget_angleInfo(this), l_newFrame);
+        jm_adjustAngle_1__hI(RotationAnimation__uget_angleInfo(this), l_newFrame);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn RotationAnimation__m_setFrameByDirection_1(this: i64, p_direction: i64) -> i64 {
+recursive fn RotationAnimation__m_setFrameByDirection_1__pO(this: i64, p_direction: i64) -> i64 {
     var l_direction: i64 = p_direction;
-        var l_angle: i64 = jm_getFrameAngle_1(RotationAnimation__uget_directionUtil(this), l_direction);
+        var l_angle: i64 = jm_getFrameAngle_1__hO(RotationAnimation__uget_directionUtil(this), l_direction);
         if jexc != 0 { return 0; }
-        jm_adjustFrameToAngle_1(this, l_angle);
-        if jexc != 0 { return 0; }
-    return 0;
-}
-recursive fn RotationAnimation__m_setFrameToAngle_1(this: i64, p_angle: i64) -> i64 {
-    var l_angle: i64 = p_angle;
-        jm_adjustFrameToAngle_1(this, l_angle);
+        jm_adjustFrameToAngle_1__hO(this, l_angle);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn RotationAnimation__m_adjustFrameToAngle_1(this: i64, p_angle: i64) -> i64 {
+recursive fn RotationAnimation__m_setFrameToAngle_1__pO(this: i64, p_angle: i64) -> i64 {
     var l_angle: i64 = p_angle;
-        jm_adjustFrame_1(this, jm_getValue_0(l_angle));
+        jm_adjustFrameToAngle_1__hO(this, l_angle);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn RotationAnimation__m_adjustFrame_1(this: i64, p_angle: i64) -> i64 {
+recursive fn RotationAnimation__m_adjustFrameToAngle_1__pO(this: i64, p_angle: i64) -> i64 {
     var l_angle: i64 = p_angle;
-        jm_setFrame_1(this, jm_getFrameForAngle_2(RotationAnimation__uget_frameUtil(this), l_angle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(RotationAnimation__uget_angleInfo(this)))));
+        jm_adjustFrame_1__hI(this, jm_getValue_0(l_angle));
+        if jexc != 0 { return 0; }
+    return 0;
+}
+recursive fn RotationAnimation__m_adjustFrame_1__pI(this: i64, p_angle: i64) -> i64 {
+    var l_angle: i64 = p_angle;
+        jm_setFrame_1__hI(this, jm_getFrameForAngle_2__hII(RotationAnimation__uget_frameUtil(this), l_angle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(RotationAnimation__uget_angleInfo(this)))));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -120,7 +120,7 @@ recursive fn RotationAnimation__m_getAngleInfoP_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn RotationAnimation__m_toString_0(this: i64) -> i64 {
-        return jm_toString_0(jm_append_1(jm_append_1(jm_append_1(jm_append_1(jm_append_1(StringMaker__new_0(), IndexedAnimation__m_toString_0(this)), jr_str("circularIndexUtil: ")), jm_toString_0(RotationAnimation__uget_circularIndexUtil(this))), jr_str("angleInfo: ")), jm_toString_0(RotationAnimation__uget_angleInfo(this))));
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), IndexedAnimation__m_toString_0(this)), jr_str("circularIndexUtil: ")), jm_toString_0(RotationAnimation__uget_circularIndexUtil(this))), jr_str("angleInfo: ")), jm_toString_0(RotationAnimation__uget_angleInfo(this))));
     return 0;
 }
 

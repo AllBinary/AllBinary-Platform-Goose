@@ -45,9 +45,9 @@ recursive fn CommonSeps__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     CommonSeps__uset_UNDERSCORE(this, jr_str("_"));
     if jexc != 0 { return 0; }
-    CommonSeps__uset_COLON_SEP(this, jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), CommonSeps__uget_COLON(this)), CommonSeps__uget_SPACE(this))));
+    CommonSeps__uset_COLON_SEP(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CommonSeps__uget_COLON(this)), CommonSeps__uget_SPACE(this))));
     if jexc != 0 { return 0; }
-    CommonSeps__uset_COMMA_SEP(this, jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), CommonSeps__uget_COMMA(this)), CommonSeps__uget_SPACE(this))));
+    CommonSeps__uset_COMMA_SEP(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CommonSeps__uget_COMMA(this)), CommonSeps__uget_SPACE(this))));
     if jexc != 0 { return 0; }
     CommonSeps__uset_PARENTHESIS_OPEN(this, jr_str("("));
     if jexc != 0 { return 0; }

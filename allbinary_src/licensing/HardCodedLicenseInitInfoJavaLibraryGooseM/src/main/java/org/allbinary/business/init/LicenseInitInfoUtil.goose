@@ -44,7 +44,7 @@ recursive fn LicenseInitInfoUtil__s_getInstance_0() -> i64 {
         return LicenseInitInfoUtil__sget_instance();
     return 0;
 }
-recursive fn LicenseInitInfoUtil__m_setFilePath_1(this: i64, p_filePath: i64) -> i64 {
+recursive fn LicenseInitInfoUtil__m_setFilePath_1__pS(this: i64, p_filePath: i64) -> i64 {
     var l_filePath: i64 = p_filePath;
     return 0;
 }
@@ -61,21 +61,21 @@ recursive fn LicenseInitInfoUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LicenseInitInfoUtil__m_write_1(this: i64, p_initData: i64) -> i64 {
+recursive fn LicenseInitInfoUtil__m_write_1__pO(this: i64, p_initData: i64) -> i64 {
     var l_initData: i64 = p_initData;
     return 0;
 }
 recursive fn LicenseInitInfoUtil__m_read_0(this: i64) -> i64 {
-        return jm_readAgain_1(this, 0);
+        return jm_readAgain_1__hI(this, 0);
     return 0;
 }
-recursive fn LicenseInitInfoUtil__m_readAgain_1(this: i64, p_initializeCounter: i64) -> i64 {
+recursive fn LicenseInitInfoUtil__m_readAgain_1__pI(this: i64, p_initializeCounter: i64) -> i64 {
     var l_initializeCounter: i64 = p_initializeCounter;
         var l_licenseInitInfo: i64 = LicenseInitInfo__new_0();
         if jexc != 0 { return 0; }
         jm_clearServers_0(l_licenseInitInfo);
         if jexc != 0 { return 0; }
-        jm_addServer_1(l_licenseInitInfo, LicenseInitInfoUtil__uget_OFFICIAL_ALLBINARY_SERVICES_SERVER(this));
+        jm_addServer_1__hS(l_licenseInitInfo, LicenseInitInfoUtil__uget_OFFICIAL_ALLBINARY_SERVICES_SERVER(this));
         if jexc != 0 { return 0; }
         return l_licenseInitInfo;
     return 0;

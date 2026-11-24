@@ -51,15 +51,15 @@ recursive fn TerrainEventCircularStaticPool__s_getInstance_0() -> i64 {
     return 0;
 }
 recursive fn TerrainEventCircularStaticPool__m_init_0(this: i64) -> i64 {
-        jm_initAllBinaryEventCircularPool_1(TerrainEventCircularStaticPool__uget_EVENT_POOL(this), TerrainEventFactory__new_0());
+        jm_initAllBinaryEventCircularPool_1__hO(TerrainEventCircularStaticPool__uget_EVENT_POOL(this), TerrainEventFactory__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TerrainEventCircularStaticPool__m_getNext_1(this: i64, p_basicTerrainInfo: i64) -> i64 {
+recursive fn TerrainEventCircularStaticPool__m_getNext_1__pO(this: i64, p_basicTerrainInfo: i64) -> i64 {
     var l_basicTerrainInfo: i64 = p_basicTerrainInfo;
         var l_trackingEvent: i64 = jm_getNextInstance_0(TerrainEventCircularStaticPool__uget_EVENT_POOL(this));
         if jexc != 0 { return 0; }
-        jm_setBasicTerrainInfoForCircularStaticPool_1(l_trackingEvent, l_basicTerrainInfo);
+        jm_setBasicTerrainInfoForCircularStaticPool_1__hO(l_trackingEvent, l_basicTerrainInfo);
         if jexc != 0 { return 0; }
         return l_trackingEvent;
     return 0;

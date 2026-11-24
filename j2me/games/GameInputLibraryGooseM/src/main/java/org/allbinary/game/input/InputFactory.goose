@@ -61,12 +61,12 @@ recursive fn InputFactory__init_0(this: i64) -> i64 {
         var l_size: i64 = jr_alen(InputFactory__uget_inputIntegerArray(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67225 = true;
+            var jfirst_N67233 = true;
             loop {
-                if !jfirst_N67225 {
+                if !jfirst_N67233 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67225 = false;
+                jfirst_N67233 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(InputFactory__uget_inputIntegerArray(this), l_index, InputFactory__uget_NO_INPUT(this));
             if jexc != 0 { break; }
@@ -82,20 +82,20 @@ recursive fn InputFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn InputFactory__m_add_2(this: i64, p_id: i64, p_input: i64) -> i64 {
+recursive fn InputFactory__m_add_2__pIO(this: i64, p_id: i64, p_input: i64) -> i64 {
     var l_id: i64 = p_id;
     var l_input: i64 = p_input;
         jr_aset(InputFactory__uget_inputIntegerArray(this), l_id, l_input);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn InputFactory__m_getInstanceById_1(this: i64, p_id: i64) -> i64 {
+recursive fn InputFactory__m_getInstanceById_1__pI(this: i64, p_id: i64) -> i64 {
     var l_id: i64 = p_id;
         if jt(jb(l_id < 0)) {
             l_id = ji(0 - l_id);
         }
         if jt(jb(l_id > jr_alen(InputFactory__uget_inputIntegerArray(this)))) {
-            jm_putF_3(InputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1(jm_append_1(StringMaker__new_0(), jr_str("Warning id: ")), l_id)), this, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this)));
+            jm_putF_3__hSOS(InputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Warning id: ")), l_id)), this, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
             return InputFactory__uget_NO_INPUT(this);
         }

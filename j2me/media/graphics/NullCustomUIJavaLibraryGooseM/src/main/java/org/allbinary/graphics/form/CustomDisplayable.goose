@@ -24,7 +24,7 @@ recursive fn CustomDisplayable__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CustomDisplayable__m_setTitle_1(this: i64, p_title: i64) -> i64 {
+recursive fn CustomDisplayable__m_setTitle_1__pS(this: i64, p_title: i64) -> i64 {
     var l_title: i64 = p_title;
     return 0;
 }

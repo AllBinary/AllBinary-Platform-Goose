@@ -51,7 +51,7 @@ recursive fn FeaturedResourceRelativeRelationshipFactory__s_getInstance_0() -> i
         return FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE();
     return 0;
 }
-recursive fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2(this: i64, p_resource: i64, p_layer: i64) -> i64 {
+recursive fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(this: i64, p_resource: i64, p_layer: i64) -> i64 {
     var l_resource: i64 = p_resource;
     var l_layer: i64 = p_layer;
         var l_featureReleaseList: i64 = jm_getList_0(this);
@@ -60,30 +60,30 @@ recursive fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelations
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68067 = true;
+            var jfirst_N68129 = true;
             loop {
-                if !jfirst_N68067 {
+                if !jfirst_N68129 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68067 = false;
+                jfirst_N68129 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_featureInterface: i64 = jr_aget(jgetf_objectArray(l_featureReleaseList), l_index);
             if jexc != 0 { break; }
             if jt(jm_isFeature_0(l_featureInterface)) {
-                var l_list: i64 = jm_getResourceRelativeRelationshipList_1(l_featureInterface, l_resource);
+                var l_list: i64 = jm_getResourceRelativeRelationshipList_1__hS(l_featureInterface, l_resource);
                 if jexc != 0 { break; }
                 if jt(jb(l_list != jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this)))) {
-                    return jm_duplicate_2(this, l_list, l_layer);
+                    return jm_duplicate_2__hOO(this, l_list, l_layer);
                 }
             }
             }
         }
         if jexc != 0 { return 0; }
-        jthrow(Exception__new_1(jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("Not available for current feature selection or Resource: ")), l_resource))));
+        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Not available for current feature selection or Resource: ")), l_resource))));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2(this: i64, p_list: i64, p_layer: i64) -> i64 {
+recursive fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this: i64, p_list: i64, p_layer: i64) -> i64 {
     var l_list: i64 = p_list;
     var l_layer: i64 = p_layer;
         var l_pointFactory: i64 = PointFactory__s_getInstance_0();
@@ -94,16 +94,16 @@ recursive fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2(this: i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68659 = true;
+            var jfirst_N68721 = true;
             loop {
-                if !jfirst_N68659 {
+                if !jfirst_N68721 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68659 = false;
+                jfirst_N68721 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_relativeRelationship: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
-            jm_add_1(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
+            jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
             if jexc != 0 { break; }
             }
         }

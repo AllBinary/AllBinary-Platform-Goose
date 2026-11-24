@@ -47,7 +47,7 @@ recursive fn NullAllBinaryGameCanvas__m_getLayerManager_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn NullAllBinaryGameCanvas__m_addCommand_1(this: i64, p_cmd: i64) -> i64 {
+recursive fn NullAllBinaryGameCanvas__m_addCommand_1__pO(this: i64, p_cmd: i64) -> i64 {
     var l_cmd: i64 = p_cmd;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
@@ -63,13 +63,13 @@ recursive fn NullAllBinaryGameCanvas__m_getWidth_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn NullAllBinaryGameCanvas__m_removeCommand_1(this: i64, p_cmd: i64) -> i64 {
+recursive fn NullAllBinaryGameCanvas__m_removeCommand_1__pO(this: i64, p_cmd: i64) -> i64 {
     var l_cmd: i64 = p_cmd;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn NullAllBinaryGameCanvas__m_setCommandListener_1(this: i64, p_l: i64) -> i64 {
+recursive fn NullAllBinaryGameCanvas__m_setCommandListener_1__pO(this: i64, p_l: i64) -> i64 {
     var l_l: i64 = p_l;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }

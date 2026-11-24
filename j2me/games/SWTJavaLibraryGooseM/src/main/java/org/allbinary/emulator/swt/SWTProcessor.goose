@@ -51,7 +51,7 @@ recursive fn SWTProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SWTProcessor__m_process_1(this: i64, p_display: i64) -> i64 {
+recursive fn SWTProcessor__m_process_1__pO(this: i64, p_display: i64) -> i64 {
     var l_display: i64 = p_display;
         jm_sleep_0(l_display);
         if jexc != 0 { return 0; }

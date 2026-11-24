@@ -32,7 +32,7 @@ recursive fn BufferedLineReader__init_1(this: i64, p_file: i64) -> i64 {
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BufferedLineReader__initFields(this);
-        BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1(l_file))));
+        BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file))));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -43,7 +43,7 @@ recursive fn BufferedLineReader__new_1(p_file: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BufferedLineReader__m_readUpToLines_1(this: i64, p_readAheadIndex: i64) -> i64 {
+recursive fn BufferedLineReader__m_readUpToLines_1__pL(this: i64, p_readAheadIndex: i64) -> i64 {
     var l_readAheadIndex: i64 = p_readAheadIndex;
     return 0;
 }

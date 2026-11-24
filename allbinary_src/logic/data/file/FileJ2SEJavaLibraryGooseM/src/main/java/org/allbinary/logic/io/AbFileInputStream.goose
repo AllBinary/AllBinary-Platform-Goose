@@ -40,13 +40,13 @@ recursive fn AbFileInputStream__new_1(p_name: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AbFileInputStream__s_createFromAbFile_1(p_file: i64) -> i64 {
+recursive fn AbFileInputStream__s_createFromAbFile_1__pO(p_file: i64) -> i64 {
     AbFileInputStream__clinit();
     var l_file: i64 = p_file;
-        return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1(l_file)));
+        return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
     return 0;
 }
-recursive fn AbFileInputStream__s_createFromFile_1(p_file: i64) -> i64 {
+recursive fn AbFileInputStream__s_createFromFile_1__pO(p_file: i64) -> i64 {
     AbFileInputStream__clinit();
     var l_file: i64 = p_file;
         return AbFileInputStream__new_1(jm_getPath_0(l_file));

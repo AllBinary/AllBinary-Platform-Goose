@@ -48,7 +48,7 @@ recursive fn AllBinaryMediaManager__s_isMuted_0() -> i64 {
         return 0;
     return 0;
 }
-recursive fn AllBinaryMediaManager__s_setMuted_1(p_aMuted: i64) -> i64 {
+recursive fn AllBinaryMediaManager__s_setMuted_1__pZ(p_aMuted: i64) -> i64 {
     AllBinaryMediaManager__clinit();
     var l_aMuted: i64 = p_aMuted;
     return 0;
@@ -58,22 +58,22 @@ recursive fn AllBinaryMediaManager__s_update_0() -> i64 {
         return 1;
     return 0;
 }
-recursive fn AllBinaryMediaManager__s_init_1(p_soundsFactoryInterface: i64) -> i64 {
+recursive fn AllBinaryMediaManager__s_init_1__pO(p_soundsFactoryInterface: i64) -> i64 {
     AllBinaryMediaManager__clinit();
     var l_soundsFactoryInterface: i64 = p_soundsFactoryInterface;
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_commonString: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jgetf_INIT(l_commonString));
+        jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jgetf_INIT(l_commonString));
         if jexc != 0 { return 0; }
-        jm_addNormalPortion_2(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str("Media Manager"));
+        jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str("Media Manager"));
         if jexc != 0 { return 0; }
         jm_init_0(Sounds__new_1(l_soundsFactoryInterface));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinaryMediaManager__s_shutdown_1(p_soundsFactoryInterface: i64) -> i64 {
+recursive fn AllBinaryMediaManager__s_shutdown_1__pO(p_soundsFactoryInterface: i64) -> i64 {
     AllBinaryMediaManager__clinit();
     var l_soundsFactoryInterface: i64 = p_soundsFactoryInterface;
         jm_stopAll_0(Sounds__new_1(l_soundsFactoryInterface));
@@ -84,7 +84,7 @@ recursive fn AllBinaryMediaManager__s_shutdown_1(p_soundsFactoryInterface: i64) 
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinaryMediaManager__s_createPlayerFromInputStream_2(p_stream: i64, p_type: i64) -> i64 {
+recursive fn AllBinaryMediaManager__s_createPlayerFromInputStream_2__pOS(p_stream: i64, p_type: i64) -> i64 {
     AllBinaryMediaManager__clinit();
     var l_stream: i64 = p_stream;
     var l_type: i64 = p_type;
@@ -92,37 +92,37 @@ recursive fn AllBinaryMediaManager__s_createPlayerFromInputStream_2(p_stream: i6
         if jexc != 0 { return 0; }
         var l_commonString: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jr_str("creatPlayer(InputStream)"));
+        jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jr_str("creatPlayer(InputStream)"));
         if jexc != 0 { return 0; }
         return NoPlayer__sget_NO_PLAYER();
     return 0;
 }
-recursive fn AllBinaryMediaManager__s_createPlayer_1(p_locator: i64) -> i64 {
+recursive fn AllBinaryMediaManager__s_createPlayer_1__pS(p_locator: i64) -> i64 {
     AllBinaryMediaManager__clinit();
     var l_locator: i64 = p_locator;
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_commonString: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jr_str("creatPlayer(locator)"));
+        jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jr_str("creatPlayer(locator)"));
         if jexc != 0 { return 0; }
         return NoPlayer__sget_NO_PLAYER();
     return 0;
 }
-recursive fn AllBinaryMediaManager__s_playTone_3(p_frequency: i64, p_time: i64, p_volume: i64) -> i64 {
+recursive fn AllBinaryMediaManager__s_playTone_3__pIII(p_frequency: i64, p_time: i64, p_volume: i64) -> i64 {
     AllBinaryMediaManager__clinit();
     var l_frequency: i64 = p_frequency;
     var l_time: i64 = p_time;
     var l_volume: i64 = p_volume;
     return 0;
 }
-recursive fn AllBinaryMediaManager__s_getSupportedContentTypes_1(p_protocol: i64) -> i64 {
+recursive fn AllBinaryMediaManager__s_getSupportedContentTypes_1__pS(p_protocol: i64) -> i64 {
     AllBinaryMediaManager__clinit();
     var l_protocol: i64 = p_protocol;
         return jm_getArrayInstance_0(StringUtil__s_getInstance_0());
     return 0;
 }
-recursive fn AllBinaryMediaManager__s_getSupportedProtocols_1(p_content_type: i64) -> i64 {
+recursive fn AllBinaryMediaManager__s_getSupportedProtocols_1__pS(p_content_type: i64) -> i64 {
     AllBinaryMediaManager__clinit();
     var l_content_type: i64 = p_content_type;
         return jm_getArrayInstance_0(StringUtil__s_getInstance_0());

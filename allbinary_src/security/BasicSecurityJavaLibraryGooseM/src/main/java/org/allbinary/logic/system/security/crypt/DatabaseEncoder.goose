@@ -39,7 +39,7 @@ recursive fn DatabaseEncoder__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn DatabaseEncoder__s_encode_1(p_value: i64) -> i64 {
+recursive fn DatabaseEncoder__s_encode_1__pA(p_value: i64) -> i64 {
     DatabaseEncoder__clinit();
     var l_value: i64 = p_value;
         loop {
@@ -48,17 +48,17 @@ recursive fn DatabaseEncoder__s_encode_1(p_value: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N67067 = true;
+                var jfirst_N67080 = true;
                 loop {
-                    if !jfirst_N67067 {
+                    if !jfirst_N67080 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N67067 = false;
+                    jfirst_N67080 = false;
                     if !jt(jb(l_index < jr_alen(l_array))) { break; }
-                jm_append_1(l_stringBuffer, jm_toString_0(Byte__new_1(jr_aget(l_array, l_index))));
+                jm_append_1__hS(l_stringBuffer, jm_toString_0(Byte__new_1(jr_aget(l_array, l_index))));
                 if jexc != 0 { break; }
                 if jt(jb(l_index < ji(jr_alen(l_array) - 1))) {
-                    jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+                    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
                     if jexc != 0 { break; }
                 }
                 }
@@ -72,20 +72,20 @@ recursive fn DatabaseEncoder__s_encode_1(p_value: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            PreLogUtil__s_putOE_4(jgetf_EXCEPTION(l_commonStrings), jr_str("DatabaseEncoder"), jr_str("decode"), l_e);
+            PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_str("DatabaseEncoder"), jr_str("decode"), l_e);
             if jexc != 0 { return 0; }
             return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn DatabaseEncoder__s_decode_1(p_value: i64) -> i64 {
+recursive fn DatabaseEncoder__s_decode_1__pS(p_value: i64) -> i64 {
     DatabaseEncoder__clinit();
     var l_value: i64 = p_value;
         loop {
             var l_tokenizer: i64 = Tokenizer__new_1(jgetf_SPACE(CommonSeps__s_getInstance_0()));
             if jexc != 0 { break; }
-            var l_vector: i64 = jm_getTokensFromString_2(l_tokenizer, l_value, BasicArrayListD__new_0());
+            var l_vector: i64 = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0());
             if jexc != 0 { break; }
             var l_size: i64 = jm_size_0(l_vector);
             if jexc != 0 { break; }
@@ -94,16 +94,16 @@ recursive fn DatabaseEncoder__s_decode_1(p_value: i64) -> i64 {
             var l_byteOfData: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N67850 = true;
+                var jfirst_N67863 = true;
                 loop {
-                    if !jfirst_N67850 {
+                    if !jfirst_N67863 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N67850 = false;
+                    jfirst_N67863 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_byteOfData = jr_aget(jgetf_objectArray(l_vector), l_index);
                 if jexc != 0 { break; }
-                jr_aset(l_decode, l_index, Byte__s_parseByte_1(l_byteOfData));
+                jr_aset(l_decode, l_index, Byte__s_parseByte_1__hS(l_byteOfData));
                 if jexc != 0 { break; }
                 }
             }
@@ -116,7 +116,7 @@ recursive fn DatabaseEncoder__s_decode_1(p_value: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            PreLogUtil__s_putSE_4(jgetf_EXCEPTION(l_commonStrings), jr_str("DatabaseEncoder"), jr_str("decode"), l_e);
+            PreLogUtil__s_putSE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_str("DatabaseEncoder"), jr_str("decode"), l_e);
             if jexc != 0 { return 0; }
             return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
         }

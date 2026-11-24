@@ -25,7 +25,7 @@ recursive fn TimedFireAI__clinit() -> i64 {
     if TimedFireAI__sinit != 0 { return 0; }
     TimedFireAI__sinit = 1;
     BasicAI__clinit();
-    TimedFireAI__sv_TIME = jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 1);
+    TimedFireAI__sv_TIME = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 1);
     return 0;
 }
 recursive fn TimedFireAI__initFields(this: i64) -> i64 {
@@ -50,12 +50,12 @@ recursive fn TimedFireAI__new_3(p_delay: i64, p_ownerLayerInterface: i64, p_game
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TimedFireAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn TimedFireAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         var l_timeFiredInterface: i64 = jm_getOwnerLayerInterface_0(this);
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jm_isTime_1(TimedFireAI__uget_maxFireDelayTimeHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && jt(jb(jladd(jm_getLastFireTime_0(l_timeFiredInterface), jgetf_delay(TimedFireAI__uget_maxFireDelayTimeHelper(this))) < jm_getStartTime_0(TimedFireAI__uget_maxFireDelayTimeHelper(this)))))) {
-            BasicAI__m_processKeyAI_1(this, Canvas__sget_KEY_NUM1());
+        if jt(jb(jt(jm_isTime_1__hL(TimedFireAI__uget_maxFireDelayTimeHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && jt(jb(jladd(jm_getLastFireTime_0(l_timeFiredInterface), jgetf_delay(TimedFireAI__uget_maxFireDelayTimeHelper(this))) < jm_getStartTime_0(TimedFireAI__uget_maxFireDelayTimeHelper(this)))))) {
+            BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1());
             if jexc != 0 { return 0; }
             jsetf_delay(TimedFireAI__uget_maxFireDelayTimeHelper(this), TimedFireAI__uget_delay(this));
         }

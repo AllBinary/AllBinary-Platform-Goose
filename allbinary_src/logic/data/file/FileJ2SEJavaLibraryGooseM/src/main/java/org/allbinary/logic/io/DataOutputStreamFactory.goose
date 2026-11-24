@@ -47,21 +47,21 @@ recursive fn DataOutputStreamFactory__s_getInstance_0() -> i64 {
         return DataOutputStreamFactory__sget_instance();
     return 0;
 }
-recursive fn DataOutputStreamFactory__m_getInstanceForAbFile_1(this: i64, p_file: i64) -> i64 {
+recursive fn DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(this: i64, p_file: i64) -> i64 {
     var l_file: i64 = p_file;
-        var l_idFileOutputStream: i64 = AbFileOutputStream__s_createFromAbFile_1(l_file);
+        var l_idFileOutputStream: i64 = AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
         if jexc != 0 { return 0; }
         var l_idOutData: i64 = AbDataOutputStream__new_1(l_idFileOutputStream);
         if jexc != 0 { return 0; }
         return l_idOutData;
     return 0;
 }
-recursive fn DataOutputStreamFactory__m_getInstance_2(this: i64, p_filePath: i64, p_fileName: i64) -> i64 {
+recursive fn DataOutputStreamFactory__m_getInstance_2__pSS(this: i64, p_filePath: i64, p_fileName: i64) -> i64 {
     var l_filePath: i64 = p_filePath;
     var l_fileName: i64 = p_fileName;
         var l_fileStreamFactory: i64 = FileStreamFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_fileOutputStream: i64 = jm_getFileOutputStreamInstance_2(l_fileStreamFactory, l_filePath, l_fileName);
+        var l_fileOutputStream: i64 = jm_getFileOutputStreamInstance_2__hSS(l_fileStreamFactory, l_filePath, l_fileName);
         if jexc != 0 { return 0; }
         var l_idOutData: i64 = AbDataOutputStream__new_1(l_fileOutputStream);
         if jexc != 0 { return 0; }

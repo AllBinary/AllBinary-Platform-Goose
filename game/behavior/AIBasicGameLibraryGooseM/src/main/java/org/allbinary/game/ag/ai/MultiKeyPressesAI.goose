@@ -49,7 +49,7 @@ recursive fn MultiKeyPressesAI__new_3(p_hashtable: i64, p_ownerLayerInterface: i
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn MultiKeyPressesAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn MultiKeyPressesAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     return 0;
 }
@@ -61,17 +61,17 @@ recursive fn MultiKeyPressesAI__m_update_0(this: i64) -> i64 {
         if jt(jm_isOn_0(this)) {
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N69138 = true;
+                var jfirst_N69265 = true;
                 loop {
-                    if !jfirst_N69138 {
+                    if !jfirst_N69265 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69138 = false;
+                    jfirst_N69265 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_key: i64 = jm_intValue_0(jr_aget(l_keys, l_index));
                 if jexc != 0 { break; }
                 if jt(jb(l_key != (-1))) {
-                    jm_add_1(l_gameInput, jm_getInstanceForKey_2(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key));
+                    jm_add_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key));
                     if jexc != 0 { break; }
                 }
                 }
@@ -80,17 +80,17 @@ recursive fn MultiKeyPressesAI__m_update_0(this: i64) -> i64 {
         } else {
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N68917 = true;
+                var jfirst_N69044 = true;
                 loop {
-                    if !jfirst_N68917 {
+                    if !jfirst_N69044 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68917 = false;
+                    jfirst_N69044 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_key: i64 = jm_intValue_0(jr_aget(l_keys, l_index));
                 if jexc != 0 { break; }
                 if jt(jb(l_key != (-1))) {
-                    jm_addForRemoval_1(l_gameInput, jm_getInstanceForKey_2(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key));
+                    jm_addForRemoval_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key));
                     if jexc != 0 { break; }
                 }
                 }
@@ -100,7 +100,7 @@ recursive fn MultiKeyPressesAI__m_update_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn MultiKeyPressesAI__m_toggle_0(this: i64) -> i64 {
-        if jt(jm_isTime_1(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) {
+        if jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) {
             KeyPressesAI__m_toggle_0(this);
             if jexc != 0 { return 0; }
             jm_update_0(this);
@@ -109,7 +109,7 @@ recursive fn MultiKeyPressesAI__m_toggle_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn MultiKeyPressesAI__m_disable_0(this: i64) -> i64 {
-        if jt(jm_isTime_1(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) {
+        if jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) {
             KeyPressesAI__m_disable_0(this);
             if jexc != 0 { return 0; }
             jm_update_0(this);
@@ -118,7 +118,7 @@ recursive fn MultiKeyPressesAI__m_disable_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn MultiKeyPressesAI__m_enable_0(this: i64) -> i64 {
-        if jt(jm_isTime_1(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) {
+        if jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) {
             KeyPressesAI__m_enable_0(this);
             if jexc != 0 { return 0; }
             jm_update_0(this);

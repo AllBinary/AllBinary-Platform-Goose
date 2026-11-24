@@ -29,7 +29,7 @@ recursive fn GroupCommonFactory__clinit() -> i64 {
     return 0;
 }
 recursive fn GroupCommonFactory__initFields(this: i64) -> i64 {
-    GroupCommonFactory__uset_ID(this, jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 10));
+    GroupCommonFactory__uset_ID(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 10));
     if jexc != 0 { return 0; }
     GroupCommonFactory__uset_GROUP_NAME_LABEL(this, jr_str("Group Name: "));
     if jexc != 0 { return 0; }

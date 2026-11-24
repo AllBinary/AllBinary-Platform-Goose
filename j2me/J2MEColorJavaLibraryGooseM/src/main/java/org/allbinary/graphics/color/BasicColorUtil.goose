@@ -56,7 +56,7 @@ recursive fn BasicColorUtil__s_getInstance_0() -> i64 {
         return BasicColorUtil__sget_instance();
     return 0;
 }
-recursive fn BasicColorUtil__m_getRGB_3(this: i64, p_red: i64, p_green: i64, p_blue: i64) -> i64 {
+recursive fn BasicColorUtil__m_getRGB_3__pIII(this: i64, p_red: i64, p_green: i64, p_blue: i64) -> i64 {
     var l_red: i64 = p_red;
     var l_green: i64 = p_green;
     var l_blue: i64 = p_blue;
@@ -72,7 +72,7 @@ recursive fn BasicColorUtil__m_getRGB_3(this: i64, p_red: i64, p_green: i64, p_b
         return l_value;
     return 0;
 }
-recursive fn BasicColorUtil__m_getARGB_4(this: i64, p_alphaValue: i64, p_r: i64, p_g: i64, p_b: i64) -> i64 {
+recursive fn BasicColorUtil__m_getARGB_4__pIIII(this: i64, p_alphaValue: i64, p_r: i64, p_g: i64, p_b: i64) -> i64 {
     var l_alphaValue: i64 = p_alphaValue;
     var l_r: i64 = p_r;
     var l_g: i64 = p_g;
@@ -80,13 +80,13 @@ recursive fn BasicColorUtil__m_getARGB_4(this: i64, p_alphaValue: i64, p_r: i64,
         return ji(ji(ji((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this))) + (((jishl(l_r, 16)) & 0x00FF0000))) + (((jishl(l_g, 8)) & 0x0000FF00))) + ((l_b & 0x000000FF)));
     return 0;
 }
-recursive fn BasicColorUtil__m_get_2(this: i64, p_alphaValue: i64, p_color: i64) -> i64 {
+recursive fn BasicColorUtil__m_get_2__pII(this: i64, p_alphaValue: i64, p_color: i64) -> i64 {
     var l_alphaValue: i64 = p_alphaValue;
     var l_color: i64 = p_color;
         return ji((((jishl(l_alphaValue, 24)) & BasicColorUtil__uget_ALPHA(this))) + l_color);
     return 0;
 }
-recursive fn BasicColorUtil__m_invert_1(this: i64, p_color: i64) -> i64 {
+recursive fn BasicColorUtil__m_invert_1__pI(this: i64, p_color: i64) -> i64 {
     var l_color: i64 = p_color;
         return ((ji(0xFFFFFF - l_color)) | BasicColorUtil__uget_ALPHA(this));
     return 0;

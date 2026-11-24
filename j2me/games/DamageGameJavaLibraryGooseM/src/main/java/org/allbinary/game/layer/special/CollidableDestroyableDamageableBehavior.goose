@@ -43,36 +43,36 @@ recursive fn CollidableDestroyableDamageableBehavior__new_1(p_collidable: i64) -
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CollidableDestroyableDamageableBehavior__m_isCollision_2(this: i64, p_ownerLayer: i64, p_collisionLayer: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(this: i64, p_ownerLayer: i64, p_collisionLayer: i64) -> i64 {
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collisionLayer: i64 = p_collisionLayer;
         if jt(jb(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0))) {
-            return CollidableBaseBehavior__m_isCollision_2(this, l_ownerLayer, l_collisionLayer);
+            return CollidableBaseBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer);
         }
         return 0;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableBehavior__m_collide_2(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
         var l_ownerCollidableDestroyableDamageableLayer: i64 = l_ownerLayer;
         var l_collidableDestroyableDamageableLayer: i64 = l_collidableInterfaceCompositeInterface;
-        jm_damage_2(l_ownerCollidableDestroyableDamageableLayer, jm_getDamage_1(l_collidableDestroyableDamageableLayer, 0), 0);
+        jm_damage_2__hII(l_ownerCollidableDestroyableDamageableLayer, jm_getDamage_1__hI(l_collidableDestroyableDamageableLayer, 0), 0);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
-        ForcedLogUtil__s_log_2(jr_str("No Longer Used"), this);
+        ForcedLogUtil__s_log_2__hSO(jr_str("No Longer Used"), this);
         if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableBehavior__m_collideInterface_2(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
-        ForcedLogUtil__s_log_2(jr_str("No Longer Used"), this);
+        ForcedLogUtil__s_log_2__hSO(jr_str("No Longer Used"), this);
         if jexc != 0 { return 0; }
     return 0;
 }

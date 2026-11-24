@@ -47,7 +47,7 @@ recursive fn NotificationUtil__s_getInstance_0() -> i64 {
         return NotificationUtil__sget_SINGLETON();
     return 0;
 }
-recursive fn NotificationUtil__m_notify_3(this: i64, p_command: i64, p_resource: i64, p_message: i64) -> i64 {
+recursive fn NotificationUtil__m_notify_3__pOSS(this: i64, p_command: i64, p_resource: i64, p_message: i64) -> i64 {
     var l_command: i64 = p_command;
     var l_resource: i64 = p_resource;
     var l_message: i64 = p_message;

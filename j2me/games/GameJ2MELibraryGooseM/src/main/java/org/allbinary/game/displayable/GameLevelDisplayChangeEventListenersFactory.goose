@@ -50,11 +50,11 @@ recursive fn GameLevelDisplayChangeEventListenersFactory__s_getInstance_0() -> i
         return GameLevelDisplayChangeEventListenersFactory__sget_instance();
     return 0;
 }
-recursive fn GameLevelDisplayChangeEventListenersFactory__m_add_1(this: i64, p_displayChangeEventListener: i64) -> i64 {
+recursive fn GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(this: i64, p_displayChangeEventListener: i64) -> i64 {
     var l_displayChangeEventListener: i64 = p_displayChangeEventListener;
-        jm_add_1(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener);
+        jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener);
         if jexc != 0 { return 0; }
-        jm_addListenerInterface_1(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener);
+        jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -64,13 +64,13 @@ recursive fn GameLevelDisplayChangeEventListenersFactory__m_clear_0(this: i64) -
         var l_displayChangeEventListener: i64 = 0;
         if true {
             var l_index: i64 = jm_size_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this));
-            var jfirst_N67000 = true;
+            var jfirst_N67013 = true;
             loop {
-                jfirst_N67000 = false;
+                jfirst_N67013 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_displayChangeEventListener = jr_aget(jgetf_objectArray(GameLevelDisplayChangeEventListenersFactory__uget_list(this)), l_index);
             if jexc != 0 { break; }
-            jm_removeListener_1(l_displayChangeEventHandler, l_displayChangeEventListener);
+            jm_removeListener_1__hO(l_displayChangeEventHandler, l_displayChangeEventListener);
             if jexc != 0 { break; }
             }
         }

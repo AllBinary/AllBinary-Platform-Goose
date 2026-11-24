@@ -25,7 +25,7 @@ recursive fn IconLayer__clinit() -> i64 {
     if IconLayer__sinit != 0 { return 0; }
     IconLayer__sinit = 1;
     AllBinaryLayer__clinit();
-    IconLayer__sv_NULL_ICON_LAYER = IconLayer__new_3(jm_getInstance_1(NullAnimationFactory__s_getFactoryInstance_0(), 0), 0, 0);
+    IconLayer__sv_NULL_ICON_LAYER = IconLayer__new_3(jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), 0, 0);
     return 0;
 }
 recursive fn IconLayer__initFields(this: i64) -> i64 {
@@ -48,15 +48,15 @@ recursive fn IconLayer__new_3(p_animationInterface: i64, p_width: i64, p_height:
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn IconLayer__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn IconLayer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paintXY_3(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this));
+        jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn IconLayer__m_paintThreed_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn IconLayer__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paintThreedXYZ_4(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this), IconLayer__uget_z(this));
+        jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this), IconLayer__uget_z(this));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -55,7 +55,7 @@ recursive fn ImageAnimation__m_nextFrame_0(this: i64) -> i64 {
 recursive fn ImageAnimation__m_previousFrame_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn ImageAnimation__m_setFrame_1(this: i64, p_index: i64) -> i64 {
+recursive fn ImageAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
     return 0;
 }
@@ -67,7 +67,7 @@ recursive fn ImageAnimation__m_getSize_0(this: i64) -> i64 {
         return 1;
     return 0;
 }
-recursive fn ImageAnimation__m_setSequence_1(this: i64, p_sequence: i64) -> i64 {
+recursive fn ImageAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) -> i64 {
     var l_sequence: i64 = p_sequence;
     return 0;
 }
@@ -75,11 +75,11 @@ recursive fn ImageAnimation__m_getSequence_0(this: i64) -> i64 {
         return PrimitiveIntUtil__s_getArrayInstance_0();
     return 0;
 }
-recursive fn ImageAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn ImageAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_drawImage_4(l_graphics, ImageAnimation__uget_image(this), l_x, l_y, ImageAnimation__uget_anchor(this));
+        jm_drawImage_4__hOIII(l_graphics, ImageAnimation__uget_image(this), l_x, l_y, ImageAnimation__uget_anchor(this));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -88,12 +88,12 @@ recursive fn ImageAnimation__m_getImage_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageAnimation__m_close_0(this: i64) -> i64 {
-        jm_disposeImage_1(DisposalUtil__s_getInstance_0(), ImageAnimation__uget_image(this));
+        jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), ImageAnimation__uget_image(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageAnimation__m_finalize_0(this: i64) -> i64 {
-        jm_disposeImage_1(DisposalUtil__s_getInstance_0(), ImageAnimation__uget_image(this));
+        jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), ImageAnimation__uget_image(this));
         if jexc != 0 { return 0; }
     return 0;
 }

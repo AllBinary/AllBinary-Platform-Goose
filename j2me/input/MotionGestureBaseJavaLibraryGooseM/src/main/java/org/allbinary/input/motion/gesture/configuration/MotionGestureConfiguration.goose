@@ -56,10 +56,10 @@ recursive fn MotionGestureConfiguration__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn MotionGestureConfiguration__m_addMotionGestureAction_2(this: i64, p_list: i64, p_commandAction: i64) -> i64 {
+recursive fn MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(this: i64, p_list: i64, p_commandAction: i64) -> i64 {
     var l_list: i64 = p_list;
     var l_commandAction: i64 = p_commandAction;
-        jm_add_1(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
+        jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -80,12 +80,12 @@ recursive fn MotionGestureConfiguration__m_isExecutingActionsAllowed_0(this: i64
         return MotionGestureConfiguration__uget_executingActions(this);
     return 0;
 }
-recursive fn MotionGestureConfiguration__m_setExecutingActionsAllowed_1(this: i64, p_executingActionAllowed: i64) -> i64 {
+recursive fn MotionGestureConfiguration__m_setExecutingActionsAllowed_1__pZ(this: i64, p_executingActionAllowed: i64) -> i64 {
     var l_executingActionAllowed: i64 = p_executingActionAllowed;
         MotionGestureConfiguration__uset_executingActions(this, l_executingActionAllowed);
     return 0;
 }
-recursive fn MotionGestureConfiguration__m_setDiagonalMotionGestureAllowed_1(this: i64, p_diagonalMotionGestureAllowed: i64) -> i64 {
+recursive fn MotionGestureConfiguration__m_setDiagonalMotionGestureAllowed_1__pZ(this: i64, p_diagonalMotionGestureAllowed: i64) -> i64 {
     var l_diagonalMotionGestureAllowed: i64 = p_diagonalMotionGestureAllowed;
         MotionGestureConfiguration__uset_diagonalMotionGestureAllowed(this, l_diagonalMotionGestureAllowed);
     return 0;
@@ -94,7 +94,7 @@ recursive fn MotionGestureConfiguration__m_getDiagonalTolerance_0(this: i64) -> 
         return MotionGestureConfiguration__uget_diagonalTolerance(this);
     return 0;
 }
-recursive fn MotionGestureConfiguration__m_setDiagonalTolerance_1(this: i64, p_diagonalTolerance: i64) -> i64 {
+recursive fn MotionGestureConfiguration__m_setDiagonalTolerance_1__pI(this: i64, p_diagonalTolerance: i64) -> i64 {
     var l_diagonalTolerance: i64 = p_diagonalTolerance;
         MotionGestureConfiguration__uset_diagonalTolerance(this, l_diagonalTolerance);
     return 0;
@@ -103,7 +103,7 @@ recursive fn MotionGestureConfiguration__m_getMinimumMotionGesture_0(this: i64) 
         return MotionGestureConfiguration__uget_minimumMotionGesture(this);
     return 0;
 }
-recursive fn MotionGestureConfiguration__m_setMinimumMotionGesture_1(this: i64, p_minimumMotionGesture: i64) -> i64 {
+recursive fn MotionGestureConfiguration__m_setMinimumMotionGesture_1__pI(this: i64, p_minimumMotionGesture: i64) -> i64 {
     var l_minimumMotionGesture: i64 = p_minimumMotionGesture;
         MotionGestureConfiguration__uset_minimumMotionGesture(this, l_minimumMotionGesture);
     return 0;
@@ -112,7 +112,7 @@ recursive fn MotionGestureConfiguration__m_getButton_0(this: i64) -> i64 {
         return MotionGestureConfiguration__uget_button(this);
     return 0;
 }
-recursive fn MotionGestureConfiguration__m_setButton_1(this: i64, p_button: i64) -> i64 {
+recursive fn MotionGestureConfiguration__m_setButton_1__pS(this: i64, p_button: i64) -> i64 {
     var l_button: i64 = p_button;
         MotionGestureConfiguration__uset_button(this, l_button);
     return 0;
@@ -121,7 +121,7 @@ recursive fn MotionGestureConfiguration__m_getColor_0(this: i64) -> i64 {
         return MotionGestureConfiguration__uget_color(this);
     return 0;
 }
-recursive fn MotionGestureConfiguration__m_setColor_1(this: i64, p_color: i64) -> i64 {
+recursive fn MotionGestureConfiguration__m_setColor_1__pO(this: i64, p_color: i64) -> i64 {
     var l_color: i64 = p_color;
         MotionGestureConfiguration__uset_color(this, l_color);
     return 0;
@@ -130,7 +130,7 @@ recursive fn MotionGestureConfiguration__m_getMouseButtonMask_0(this: i64) -> i6
         return MotionGestureConfiguration__uget_mouseButtonMask(this);
     return 0;
 }
-recursive fn MotionGestureConfiguration__m_setMouseButtonMask_1(this: i64, p_mouseButtonMask: i64) -> i64 {
+recursive fn MotionGestureConfiguration__m_setMouseButtonMask_1__pI(this: i64, p_mouseButtonMask: i64) -> i64 {
     var l_mouseButtonMask: i64 = p_mouseButtonMask;
         MotionGestureConfiguration__uset_mouseButtonMask(this, l_mouseButtonMask);
     return 0;

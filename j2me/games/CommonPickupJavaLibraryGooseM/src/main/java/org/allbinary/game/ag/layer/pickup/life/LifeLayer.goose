@@ -39,13 +39,13 @@ recursive fn LifeLayer__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LifeLayer__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn LifeLayer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }
-recursive fn LifeLayer__m_visit_1(this: i64, p_lifeInterface: i64) -> i64 {
+recursive fn LifeLayer__m_visit_1__pO(this: i64, p_lifeInterface: i64) -> i64 {
     var l_lifeInterface: i64 = p_lifeInterface;
-        jm_add_1(l_lifeInterface, jr_i16(1));
+        jm_add_1__hI(l_lifeInterface, jr_i16(1));
         if jexc != 0 { return 0; }
     return 0;
 }

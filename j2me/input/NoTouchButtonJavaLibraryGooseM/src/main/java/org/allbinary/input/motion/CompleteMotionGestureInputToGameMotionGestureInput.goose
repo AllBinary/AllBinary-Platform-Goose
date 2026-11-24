@@ -51,7 +51,7 @@ recursive fn CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0
     return 0;
 }
 recursive fn CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this: i64) -> i64 {
-        PreLogUtil__s_put_3(jr_str("No Touch Button = No Compound Motion Gestures"), this, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(this)));
+        PreLogUtil__s_put_3__hSOS(jr_str("No Touch Button = No Compound Motion Gestures"), this, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

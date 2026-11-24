@@ -40,7 +40,7 @@ recursive fn LifePickedUpLayerInterfaceFactory__s_init_0() -> i64 {
     return 0;
 }
 recursive fn LifePickedUpLayerInterfaceFactory__init_0(this: i64) -> i64 {
-        PickedUpLayerInterfaceFactory__init_3(this, jgetf_LIFE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3(jm_getInstance_1(jm_get_1(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1(jm_get_1(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0));
+        PickedUpLayerInterfaceFactory__init_3(this, jgetf_LIFE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0));
         if jexc != 0 { return 0; }
         LifePickedUpLayerInterfaceFactory__initFields(this);
     return 0;
@@ -61,9 +61,9 @@ recursive fn LifePickedUpLayerInterfaceFactory__s_getInstance_0() -> i64 {
         return LifePickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface();
     return 0;
 }
-recursive fn LifePickedUpLayerInterfaceFactory__m_process_1(this: i64, p_sourceLayerInterface: i64) -> i64 {
+recursive fn LifePickedUpLayerInterfaceFactory__m_process_1__pO(this: i64, p_sourceLayerInterface: i64) -> i64 {
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
-        jm_visit_1(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
+        jm_visit_1__hO(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
         if jexc != 0 { return 0; }
     return 0;
 }

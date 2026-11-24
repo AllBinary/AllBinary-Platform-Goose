@@ -50,7 +50,7 @@ recursive fn AngleIncrementInfoFactory__s_getInstance_0() -> i64 {
         return AngleIncrementInfoFactory__sget_instance();
     return 0;
 }
-recursive fn AngleIncrementInfoFactory__m_getAt_1(this: i64, p_angleIncrement: i64) -> i64 {
+recursive fn AngleIncrementInfoFactory__m_getAt_1__pI(this: i64, p_angleIncrement: i64) -> i64 {
     var l_angleIncrement: i64 = p_angleIncrement;
         var l_halfAngleIncrement: i64 = (jishr(l_angleIncrement, 1));
         var l_angleIncrementInfo: i64 = 0;

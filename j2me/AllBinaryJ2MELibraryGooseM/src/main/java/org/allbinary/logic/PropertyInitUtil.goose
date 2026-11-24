@@ -42,14 +42,14 @@ recursive fn PropertyInitUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PropertyInitUtil__s_getInstance_1(p_value: i64) -> i64 {
+recursive fn PropertyInitUtil__s_getInstance_1__pI(p_value: i64) -> i64 {
     PropertyInitUtil__clinit();
     var l_value: i64 = p_value;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3(l_logUtil, jm_toString_0(jm_appendint_1(jm_append_1(StringMaker__new_0(), jr_str("PropertyInitUtil: ")), l_value)), l_logUtil, jgetf_CONSTRUCTOR(l_commonStrings));
+        jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("PropertyInitUtil: ")), l_value)), l_logUtil, jgetf_CONSTRUCTOR(l_commonStrings));
         if jexc != 0 { return 0; }
         return PropertyInitUtil__sget_instance();
     return 0;

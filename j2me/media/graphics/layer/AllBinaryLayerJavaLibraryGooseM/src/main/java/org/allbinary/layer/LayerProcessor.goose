@@ -44,7 +44,7 @@ recursive fn LayerProcessor__new_1(p_layerManager: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LayerProcessor__m_processAt_3(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_index: i64) -> i64 {
+recursive fn LayerProcessor__m_processAt_3__pOOI(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_index: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     var l_layerInterface: i64 = p_layerInterface;
     var l_index: i64 = p_index;
@@ -52,7 +52,7 @@ recursive fn LayerProcessor__m_processAt_3(this: i64, p_allBinaryLayerManager: i
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LayerProcessor__m_isProcessorLayer_1(this: i64, p_layerInterface: i64) -> i64 {
+recursive fn LayerProcessor__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this))));
         if jexc != 0 { return 0; }
@@ -62,7 +62,7 @@ recursive fn LayerProcessor__m_getLayerManager_0(this: i64) -> i64 {
         return LayerProcessor__uget_layerManager(this);
     return 0;
 }
-recursive fn LayerProcessor__m_process_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn LayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         var l_layerManager: i64 = jm_getLayerManager_0(this);
         if jexc != 0 { return 0; }
@@ -70,14 +70,14 @@ recursive fn LayerProcessor__m_process_1(this: i64, p_allBinaryLayerManager: i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68163 = true;
+            var jfirst_N68192 = true;
             loop {
-                if !jfirst_N68163 {
+                if !jfirst_N68192 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68163 = false;
+                jfirst_N68192 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jm_processAt_3(this, l_allBinaryLayerManager, jm_getLayerAt_1(l_layerManager, l_index), l_index);
+            jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index);
             if jexc != 0 { break; }
             }
         }

@@ -51,23 +51,23 @@ recursive fn MusicThreadPool__new_3(p_poolName: i64, p_numThreads: i64, p_priori
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn MusicThreadPool__m_runTask_1(this: i64, p_task: i64) -> i64 {
+recursive fn MusicThreadPool__m_runTask_1__pO(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
-        jm_putF_3(MusicThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1(jm_append_1(StringMaker__new_0(), jm_toString_1(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_ADD_TASK(MusicThreadPool__uget_threadPoolStrings(this)));
+        jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_ADD_TASK(MusicThreadPool__uget_threadPoolStrings(this)));
         if jexc != 0 { return 0; }
-        ThreadPool__m_runTask_1(this, l_task);
-        if jexc != 0 { return 0; }
-    return 0;
-}
-recursive fn MusicThreadPool__m_startTask_1(this: i64, p_task: i64) -> i64 {
-    var l_task: i64 = p_task;
-        jm_putF_3(MusicThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1(jm_append_1(jm_append_1(StringMaker__new_0(), jgetf_START_TASK(MusicThreadPool__uget_threadPoolStrings(this))), jm_toString_1(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_RUN(MusicThreadPool__uget_commonStrings(this)));
+        ThreadPool__m_runTask_1__hO(this, l_task);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn MusicThreadPool__m_completedTask_1(this: i64, p_task: i64) -> i64 {
+recursive fn MusicThreadPool__m_startTask_1__pO(this: i64, p_task: i64) -> i64 {
     var l_task: i64 = p_task;
-        jm_putF_3(MusicThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1(jm_append_1(jm_append_1(StringMaker__new_0(), jgetf_COMPLETE_TASK(MusicThreadPool__uget_threadPoolStrings(this))), jm_toString_1(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_RUN(MusicThreadPool__uget_commonStrings(this)));
+        jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(MusicThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_RUN(MusicThreadPool__uget_commonStrings(this)));
+        if jexc != 0 { return 0; }
+    return 0;
+}
+recursive fn MusicThreadPool__m_completedTask_1__pO(this: i64, p_task: i64) -> i64 {
+    var l_task: i64 = p_task;
+        jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(MusicThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_RUN(MusicThreadPool__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

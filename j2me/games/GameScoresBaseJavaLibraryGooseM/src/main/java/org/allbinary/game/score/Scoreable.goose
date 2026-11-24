@@ -25,7 +25,7 @@ recursive fn Scoreable__clinit() -> i64 {
     if Scoreable__sinit != 0 { return 0; }
     Scoreable__sinit = 1;
     Object__clinit();
-    Scoreable__sv_ID = jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 3);
+    Scoreable__sv_ID = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 3);
     return 0;
 }
 recursive fn Scoreable__initFields(this: i64) -> i64 {
@@ -46,17 +46,17 @@ recursive fn Scoreable__new_1(p_points: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn Scoreable__m_addPoints_1(this: i64, p_points: i64) -> i64 {
+recursive fn Scoreable__m_addPoints_1__pI(this: i64, p_points: i64) -> i64 {
     var l_points: i64 = p_points;
         Scoreable__uset_points(this, ji(Scoreable__uget_points(this) + l_points));
     return 0;
 }
-recursive fn Scoreable__m_removePoints_1(this: i64, p_points: i64) -> i64 {
+recursive fn Scoreable__m_removePoints_1__pI(this: i64, p_points: i64) -> i64 {
     var l_points: i64 = p_points;
         Scoreable__uset_points(this, ji(Scoreable__uget_points(this) - l_points));
     return 0;
 }
-recursive fn Scoreable__m_setPoints_1(this: i64, p_points: i64) -> i64 {
+recursive fn Scoreable__m_setPoints_1__pI(this: i64, p_points: i64) -> i64 {
     var l_points: i64 = p_points;
         Scoreable__uset_points(this, l_points);
     return 0;

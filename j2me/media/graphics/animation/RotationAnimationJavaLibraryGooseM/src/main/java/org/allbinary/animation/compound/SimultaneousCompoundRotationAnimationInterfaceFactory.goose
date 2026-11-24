@@ -33,7 +33,7 @@ recursive fn SimultaneousCompoundRotationAnimationInterfaceFactory__init_2(this:
         if jexc != 0 { return 0; }
         SimultaneousCompoundRotationAnimationInterfaceFactory__initFields(this);
         if jt(jb(l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0())) {
-            ForcedLogUtil__s_log_2(jr_str("Using default AnimationBehaviorFactory with IndexedAnimationFactory"), this);
+            ForcedLogUtil__s_log_2__hSO(jr_str("Using default AnimationBehaviorFactory with IndexedAnimationFactory"), this);
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -45,12 +45,12 @@ recursive fn SimultaneousCompoundRotationAnimationInterfaceFactory__new_2(p_basi
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SimultaneousCompoundRotationAnimationInterfaceFactory__m_createArray_1(this: i64, p_size: i64) -> i64 {
+recursive fn SimultaneousCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI(this: i64, p_size: i64) -> i64 {
     var l_size: i64 = p_size;
         return jr_newArray(l_size);
     return 0;
 }
-recursive fn SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1(this: i64, p_animationInterfaceArray: i64) -> i64 {
+recursive fn SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(this: i64, p_animationInterfaceArray: i64) -> i64 {
     var l_animationInterfaceArray: i64 = p_animationInterfaceArray;
         return SimultaneousCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
     return 0;

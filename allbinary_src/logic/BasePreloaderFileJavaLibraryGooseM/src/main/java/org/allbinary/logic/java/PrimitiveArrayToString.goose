@@ -38,21 +38,21 @@ recursive fn PrimitiveArrayToString__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PrimitiveArrayToString__s_toString_1(p_floats: i64) -> i64 {
+recursive fn PrimitiveArrayToString__s_toString_1__pA(p_floats: i64) -> i64 {
     PrimitiveArrayToString__clinit();
     var l_floats: i64 = p_floats;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N65785 = true;
+            var jfirst_N65787 = true;
             loop {
-                if !jfirst_N65785 {
+                if !jfirst_N65787 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N65785 = false;
+                jfirst_N65787 = false;
                 if !jt(jb(l_index < jr_alen(l_floats))) { break; }
-            jm_appendfloat_1(l_stringBuffer, jr_aget(l_floats, l_index));
+            jm_appendfloat_1__hD(l_stringBuffer, jr_aget(l_floats, l_index));
             if jexc != 0 { break; }
             }
         }

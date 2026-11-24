@@ -25,23 +25,23 @@ recursive fn ShaderOpenGLProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ShaderOpenGLProcessor__m_process0_1(this: i64, p_gl: i64) -> i64 {
+recursive fn ShaderOpenGLProcessor__m_process0_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
     return 0;
 }
-recursive fn ShaderOpenGLProcessor__m_process1_1(this: i64, p_gl: i64) -> i64 {
+recursive fn ShaderOpenGLProcessor__m_process1_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
     return 0;
 }
-recursive fn ShaderOpenGLProcessor__m_process_1(this: i64, p_gl: i64) -> i64 {
+recursive fn ShaderOpenGLProcessor__m_process_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
     return 0;
 }
-recursive fn ShaderOpenGLProcessor__m_process2_1(this: i64, p_gl: i64) -> i64 {
+recursive fn ShaderOpenGLProcessor__m_process2_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
     return 0;
 }
-recursive fn ShaderOpenGLProcessor__m_process3_1(this: i64, p_gl: i64) -> i64 {
+recursive fn ShaderOpenGLProcessor__m_process3_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
     return 0;
 }

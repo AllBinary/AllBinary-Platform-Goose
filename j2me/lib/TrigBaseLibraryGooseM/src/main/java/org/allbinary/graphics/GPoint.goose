@@ -31,7 +31,7 @@ recursive fn GPoint__clinit() -> i64 {
 recursive fn GPoint__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn GPoint__s_getInstance_1(p_point: i64) -> i64 {
+recursive fn GPoint__s_getInstance_1__pO(p_point: i64) -> i64 {
     GPoint__clinit();
     var l_point: i64 = p_point;
         return GPoint__new_3(jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point));
@@ -81,10 +81,10 @@ recursive fn GPoint__m_getRawZ_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn GPoint__m_toString_0(this: i64) -> i64 {
-        return GPoint__s_toStringStatic_3(jm_getX_0(this), jm_getY_0(this), jm_getZ_0(this));
+        return GPoint__s_toStringStatic_3__hIII(jm_getX_0(this), jm_getY_0(this), jm_getZ_0(this));
     return 0;
 }
-recursive fn GPoint__s_toStringStatic_3(p_x: i64, p_y: i64, p_z: i64) -> i64 {
+recursive fn GPoint__s_toStringStatic_3__pIII(p_x: i64, p_y: i64, p_z: i64) -> i64 {
     GPoint__clinit();
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -93,23 +93,23 @@ recursive fn GPoint__s_toStringStatic_3(p_x: i64, p_y: i64, p_z: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_positionStrings: i64 = PositionStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, GPoint__sget_POINT_LABEL());
+        jm_append_1__hS(l_stringBuffer, GPoint__sget_POINT_LABEL());
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
+        jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, l_x);
+        jm_appendint_1__hI(l_stringBuffer, l_x);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
+        jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, l_y);
+        jm_appendint_1__hI(l_stringBuffer, l_y);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
+        jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, l_z);
+        jm_appendint_1__hI(l_stringBuffer, l_z);
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

@@ -44,7 +44,7 @@ recursive fn LayerCollisionUtil__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_gameFeatureFactory: i64 = GameFeatureFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())) && jt(jnot(jm_isFeature_1(l_features, jgetf_COLLISIONS_FORCED_TWO_DIMENSIONAL(l_gameFeatureFactory)))))) {
+        if jt(jb(jt(jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())) && jt(jnot(jm_isFeature_1__hU(l_features, jgetf_COLLISIONS_FORCED_TWO_DIMENSIONAL(l_gameFeatureFactory)))))) {
             LayerCollisionUtil__uset_collisionProcessor(this, CollisionThreedProcessor__new_0());
             if jexc != 0 { return 0; }
         } else {
@@ -60,10 +60,10 @@ recursive fn LayerCollisionUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LayerCollisionUtil__m_isCollision_2(this: i64, p_myLayer: i64, p_myLayer2: i64) -> i64 {
+recursive fn LayerCollisionUtil__m_isCollision_2__pOO(this: i64, p_myLayer: i64, p_myLayer2: i64) -> i64 {
     var l_myLayer: i64 = p_myLayer;
     var l_myLayer2: i64 = p_myLayer2;
-        return jm_isCollision_2(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2);
+        return jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2);
     return 0;
 }
 

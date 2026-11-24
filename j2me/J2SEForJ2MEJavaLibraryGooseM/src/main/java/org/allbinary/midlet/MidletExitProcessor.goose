@@ -43,7 +43,7 @@ recursive fn MidletExitProcessor__new_1(p_midlet: i64) -> i64 {
     return this;
 }
 recursive fn MidletExitProcessor__m_process_0(this: i64) -> i64 {
-        System__s_exit_1(0);
+        System__s_exit_1__hI(0);
         if jexc != 0 { return 0; }
     return 0;
 }

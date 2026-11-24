@@ -50,7 +50,7 @@ recursive fn BasicTerrainInfo__m_getAngle_0(this: i64) -> i64 {
         return BasicTerrainInfo__uget_angle(this);
     return 0;
 }
-recursive fn BasicTerrainInfo__m_setAngle_1(this: i64, p_angle: i64) -> i64 {
+recursive fn BasicTerrainInfo__m_setAngle_1__pO(this: i64, p_angle: i64) -> i64 {
     var l_angle: i64 = p_angle;
         BasicTerrainInfo__uset_angle(this, l_angle);
     return 0;

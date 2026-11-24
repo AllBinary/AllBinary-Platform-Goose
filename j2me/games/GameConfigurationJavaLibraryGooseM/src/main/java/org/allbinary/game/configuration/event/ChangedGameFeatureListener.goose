@@ -47,9 +47,9 @@ recursive fn ChangedGameFeatureListener__s_getInstance_0() -> i64 {
         return ChangedGameFeatureListener__sget_gameFeatureListener();
     return 0;
 }
-recursive fn ChangedGameFeatureListener__m_isChangedGameConfiguration_1(this: i64, p_gameConfiguration: i64) -> i64 {
+recursive fn ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(this: i64, p_gameConfiguration: i64) -> i64 {
     var l_gameConfiguration: i64 = p_gameConfiguration;
-        return jm_contains_1(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
+        return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
     return 0;
 }
 

@@ -48,28 +48,28 @@ recursive fn GameInputProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameInputProcessor__m_processEvent_2(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn GameInputProcessor__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn GameInputProcessor__m_processReleasedEvent_2(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn GameInputProcessor__m_processReleasedEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn GameInputProcessor__m_processAnalog_3(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64, p_analogValue: i64) -> i64 {
+recursive fn GameInputProcessor__m_processAnalog_3__pOOI(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64, p_analogValue: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     var l_analogValue: i64 = p_analogValue;
     return 0;
 }
-recursive fn GameInputProcessor__m_process_2(this: i64, p_allbinaryLayerManager: i64, p_keyAsInteger: i64) -> i64 {
+recursive fn GameInputProcessor__m_process_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_keyAsInteger: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_keyAsInteger: i64 = p_keyAsInteger;
     return 0;
 }
-recursive fn GameInputProcessor__m_processReleased_2(this: i64, p_allbinaryLayerManager: i64, p_keyAsInteger: i64) -> i64 {
+recursive fn GameInputProcessor__m_processReleased_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_keyAsInteger: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_keyAsInteger: i64 = p_keyAsInteger;
     return 0;

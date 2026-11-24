@@ -31,13 +31,13 @@ recursive fn CustomGPoint__clinit() -> i64 {
 recursive fn CustomGPoint__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn CustomGPoint__s_getInstance_1(p_point: i64) -> i64 {
+recursive fn CustomGPoint__s_getInstance_1__pO(p_point: i64) -> i64 {
     CustomGPoint__clinit();
     var l_point: i64 = p_point;
         return CustomGPoint__new_3(jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point));
     return 0;
 }
-recursive fn CustomGPoint__s_getInstance3_2(p_x: i64, p_y: i64) -> i64 {
+recursive fn CustomGPoint__s_getInstance3_2__pII(p_x: i64, p_y: i64) -> i64 {
     CustomGPoint__clinit();
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -60,7 +60,7 @@ recursive fn CustomGPoint__new_3(p_x: i64, p_y: i64, p_z: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CustomGPoint__m_setX_1(this: i64, p_x: i64) -> i64 {
+recursive fn CustomGPoint__m_setX_1__pI(this: i64, p_x: i64) -> i64 {
     var l_x: i64 = p_x;
         CustomGPoint__uset_cx(this, l_x);
     return 0;
@@ -69,7 +69,7 @@ recursive fn CustomGPoint__m_getX_0(this: i64) -> i64 {
         return CustomGPoint__uget_cx(this);
     return 0;
 }
-recursive fn CustomGPoint__m_setY_1(this: i64, p_y: i64) -> i64 {
+recursive fn CustomGPoint__m_setY_1__pI(this: i64, p_y: i64) -> i64 {
     var l_y: i64 = p_y;
         CustomGPoint__uset_cy(this, l_y);
     return 0;
@@ -78,7 +78,7 @@ recursive fn CustomGPoint__m_getY_0(this: i64) -> i64 {
         return CustomGPoint__uget_cy(this);
     return 0;
 }
-recursive fn CustomGPoint__m_setZ_1(this: i64, p_z: i64) -> i64 {
+recursive fn CustomGPoint__m_setZ_1__pI(this: i64, p_z: i64) -> i64 {
     var l_z: i64 = p_z;
         CustomGPoint__uset_cz(this, l_z);
     return 0;

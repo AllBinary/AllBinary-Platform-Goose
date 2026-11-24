@@ -60,12 +60,12 @@ recursive fn LicenseInitInfoUtil__s_getInstance_0() -> i64 {
         return LicenseInitInfoUtil__sget_instance();
     return 0;
 }
-recursive fn LicenseInitInfoUtil__m_setFilePath_1(this: i64, p_filePath: i64) -> i64 {
+recursive fn LicenseInitInfoUtil__m_setFilePath_1__pS(this: i64, p_filePath: i64) -> i64 {
     var l_filePath: i64 = p_filePath;
         LicenseInitInfoUtil__uset_filePath(this, l_filePath);
     return 0;
 }
-recursive fn LicenseInitInfoUtil__m_write_1(this: i64, p_initData: i64) -> i64 {
+recursive fn LicenseInitInfoUtil__m_write_1__pO(this: i64, p_initData: i64) -> i64 {
     var l_initData: i64 = p_initData;
         if jt(jb(LicenseInitInfoUtil__uget_filePath(this) == jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this)))) {
             LicenseInitInfoUtil__uset_filePath(this, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())));
@@ -74,29 +74,29 @@ recursive fn LicenseInitInfoUtil__m_write_1(this: i64, p_initData: i64) -> i64 {
         loop {
             var l_tsUtil: i64 = TsUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            var l_dataOutputStream: i64 = jm_getInstance_2(DataOutputStreamFactory__s_getInstance_0(), LicenseInitInfoUtil__uget_filePath(this), LicenseInitInfoUtil__uget_INITFILENAME(this));
+            var l_dataOutputStream: i64 = jm_getInstance_2__hSS(DataOutputStreamFactory__s_getInstance_0(), LicenseInitInfoUtil__uget_filePath(this), LicenseInitInfoUtil__uget_INITFILENAME(this));
             if jexc != 0 { break; }
-            var l_licenseIdCrypted: i64 = jm_getByteArray_1(l_tsUtil, jm_encrypt_1(WeakCrypt__new_1(1), jm_getLicenseId_0(l_initData)));
+            var l_licenseIdCrypted: i64 = jm_getByteArray_1__hU(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(1), jm_getLicenseId_0(l_initData)));
             if jexc != 0 { break; }
-            jm_writeUTF_1(l_dataOutputStream, DatabaseEncoder__s_encode_1(l_licenseIdCrypted));
+            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_licenseIdCrypted));
             if jexc != 0 { break; }
             var l_numberOfLicenseServers: i64 = jm_getNumberOfServers_0(l_initData);
             if jexc != 0 { break; }
-            jm_writeInt_1(l_dataOutputStream, l_numberOfLicenseServers);
+            jm_writeInt_1__hI(l_dataOutputStream, l_numberOfLicenseServers);
             if jexc != 0 { break; }
             var l_licenseServerCrypted: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N68237 = true;
+                var jfirst_N68259 = true;
                 loop {
-                    if !jfirst_N68237 {
+                    if !jfirst_N68259 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68237 = false;
+                    jfirst_N68259 = false;
                     if !jt(jb(l_index < l_numberOfLicenseServers)) { break; }
-                l_licenseServerCrypted = jm_getByteArray_1(l_tsUtil, jm_encrypt_1(WeakCrypt__new_1(3), jm_getServer_1(l_initData, l_index)));
+                l_licenseServerCrypted = jm_getByteArray_1__hU(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(3), jm_getServer_1__hI(l_initData, l_index)));
                 if jexc != 0 { break; }
-                jm_writeUTF_1(l_dataOutputStream, DatabaseEncoder__s_encode_1(l_licenseServerCrypted));
+                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_licenseServerCrypted));
                 if jexc != 0 { break; }
                 }
             }
@@ -106,9 +106,9 @@ recursive fn LicenseInitInfoUtil__m_write_1(this: i64, p_initData: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(LicenseInitInfoUtil__uget_logUtil(this), jr_concat(jr_str("Command Failed: "), LicenseInitInfoUtil__uget_INITFILENAME(this)), this, jr_str("write"), l_e);
+            jm_put_4__hSOSU(LicenseInitInfoUtil__uget_logUtil(this), jr_concat(jr_str("Command Failed: "), LicenseInitInfoUtil__uget_INITFILENAME(this)), this, jr_str("write"), l_e);
             if jexc != 0 { return 0; }
-            jm_delete_2(FileStreamFactory__s_getInstance_0(), LicenseInitInfoUtil__uget_filePath(this), LicenseInitInfoUtil__uget_INITFILENAME(this));
+            jm_delete_2__hSS(FileStreamFactory__s_getInstance_0(), LicenseInitInfoUtil__uget_filePath(this), LicenseInitInfoUtil__uget_INITFILENAME(this));
             if jexc != 0 { return 0; }
             jthrow(l_e);
             if jexc != 0 { return 0; }
@@ -117,10 +117,10 @@ recursive fn LicenseInitInfoUtil__m_write_1(this: i64, p_initData: i64) -> i64 {
     return 0;
 }
 recursive fn LicenseInitInfoUtil__m_read_0(this: i64) -> i64 {
-        return jm_readAgain_1(this, 0);
+        return jm_readAgain_1__hI(this, 0);
     return 0;
 }
-recursive fn LicenseInitInfoUtil__m_readAgain_1(this: i64, p_initializeCounter: i64) -> i64 {
+recursive fn LicenseInitInfoUtil__m_readAgain_1__pI(this: i64, p_initializeCounter: i64) -> i64 {
     var l_initializeCounter: i64 = p_initializeCounter;
         var l_METHOD_NAME: i64 = jr_str("readAgain");
         if jt(jb(LicenseInitInfoUtil__uget_filePath(this) == jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this)))) {
@@ -128,44 +128,44 @@ recursive fn LicenseInitInfoUtil__m_readAgain_1(this: i64, p_initializeCounter: 
             if jexc != 0 { return 0; }
         }
         loop {
-            jm_putF_3(LicenseInitInfoUtil__uget_logUtil(this), jr_concat(jr_str("LicenseInitInfo File: "), LicenseInitInfoUtil__uget_INITFILENAME(this)), this, l_METHOD_NAME);
+            jm_putF_3__hSOS(LicenseInitInfoUtil__uget_logUtil(this), jr_concat(jr_str("LicenseInitInfo File: "), LicenseInitInfoUtil__uget_INITFILENAME(this)), this, l_METHOD_NAME);
             if jexc != 0 { break; }
             var l_fileStreamFactory: i64 = FileStreamFactory__s_getInstance_0();
             if jexc != 0 { break; }
-            var l_iFile: i64 = jm_getFileInputStreamInstance_2(l_fileStreamFactory, LicenseInitInfoUtil__uget_filePath(this), LicenseInitInfoUtil__uget_INITFILENAME(this));
+            var l_iFile: i64 = jm_getFileInputStreamInstance_2__hSS(l_fileStreamFactory, LicenseInitInfoUtil__uget_filePath(this), LicenseInitInfoUtil__uget_INITFILENAME(this));
             if jexc != 0 { break; }
             if jt(jb(l_iFile != 0)) {
                 var l_iData: i64 = AbDataInputStream__new_1(l_iFile);
                 if jexc != 0 { break; }
                 var l_initInfo: i64 = LicenseInitInfo__new_0();
                 if jexc != 0 { break; }
-                var l_decodedByteArray: i64 = DatabaseEncoder__s_decode_1(jm_readUTF_0(l_iData));
+                var l_decodedByteArray: i64 = DatabaseEncoder__s_decode_1__hU(jm_readUTF_0(l_iData));
                 if jexc != 0 { break; }
                 var l_licenseIdDecoded: i64 = jr_newString1(l_decodedByteArray);
                 if jexc != 0 { break; }
-                jm_setLicenseId_1(l_initInfo, jm_decrypt_1(WeakCrypt__new_1(1), l_licenseIdDecoded));
+                jm_setLicenseId_1__hU(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_licenseIdDecoded));
                 if jexc != 0 { break; }
                 var l_numberOfLicenseServers: i64 = jm_readInt_0(l_iData);
                 if jexc != 0 { break; }
-                var l_NEXT_FILE: i64 = jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jgetf_NEXT(CommonLabels__s_getInstance_0())), jr_str(" License Server From File: ")));
+                var l_NEXT_FILE: i64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NEXT(CommonLabels__s_getInstance_0())), jr_str(" License Server From File: ")));
                 if jexc != 0 { break; }
                 var l_licenseServerDecoded: i64 = 0;
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N69620 = true;
+                    var jfirst_N69642 = true;
                     loop {
-                        if !jfirst_N69620 {
+                        if !jfirst_N69642 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N69620 = false;
+                        jfirst_N69642 = false;
                         if !jt(jb(l_index < l_numberOfLicenseServers)) { break; }
-                    l_decodedByteArray = DatabaseEncoder__s_decode_1(jm_readUTF_0(l_iData));
+                    l_decodedByteArray = DatabaseEncoder__s_decode_1__hU(jm_readUTF_0(l_iData));
                     if jexc != 0 { break; }
                     l_licenseServerDecoded = jr_newString1(l_decodedByteArray);
                     if jexc != 0 { break; }
-                    jm_setServer_2(l_initInfo, jm_decrypt_1(WeakCrypt__new_1(3), l_licenseServerDecoded), l_index);
+                    jm_setServer_2__hUI(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(3), l_licenseServerDecoded), l_index);
                     if jexc != 0 { break; }
-                    jm_putF_3(LicenseInitInfoUtil__uget_logUtil(this), jr_concat(l_NEXT_FILE, jm_getServer_1(l_initInfo, l_index)), this, l_METHOD_NAME);
+                    jm_putF_3__hSOS(LicenseInitInfoUtil__uget_logUtil(this), jr_concat(l_NEXT_FILE, jm_getServer_1__hI(l_initInfo, l_index)), this, l_METHOD_NAME);
                     if jexc != 0 { break; }
                     }
                 }
@@ -181,14 +181,14 @@ recursive fn LicenseInitInfoUtil__m_readAgain_1(this: i64, p_initializeCounter: 
             var l_e: i64 = jexc;
             jexc = 0;
             loop {
-                jm_put_4(LicenseInitInfoUtil__uget_logUtil(this), jr_concat(jr_str("Command Failed: "), LicenseInitInfoUtil__uget_INITFILENAME(this)), this, l_METHOD_NAME, l_e);
+                jm_put_4__hSOSU(LicenseInitInfoUtil__uget_logUtil(this), jr_concat(jr_str("Command Failed: "), LicenseInitInfoUtil__uget_INITFILENAME(this)), this, l_METHOD_NAME, l_e);
                 if jexc != 0 { break; }
                 break;
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e2: i64 = jexc;
                 jexc = 0;
-                jm_put_4(LicenseInitInfoUtil__uget_logUtil(this), jr_concat(jr_str("LicenseInitInfo Read Retry: "), LicenseInitInfoUtil__uget_INITFILENAME(this)), this, jr_str("readAgain()"), l_e2);
+                jm_put_4__hSOSU(LicenseInitInfoUtil__uget_logUtil(this), jr_concat(jr_str("LicenseInitInfo Read Retry: "), LicenseInitInfoUtil__uget_INITFILENAME(this)), this, jr_str("readAgain()"), l_e2);
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }

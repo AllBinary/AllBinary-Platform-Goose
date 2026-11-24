@@ -53,12 +53,12 @@ recursive fn NoHighScoresFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NoHighScoresFactory__m_fetchHighScores_2(this: i64, p_gameInfo: i64, p_highScoresResultsListener: i64) -> i64 {
+recursive fn NoHighScoresFactory__m_fetchHighScores_2__pOO(this: i64, p_gameInfo: i64, p_highScoresResultsListener: i64) -> i64 {
     var l_gameInfo: i64 = p_gameInfo;
     var l_highScoresResultsListener: i64 = p_highScoresResultsListener;
-        jm_putF_3(NoHighScoresFactory__uget_logUtil(this), jr_str("Getting No HighScores"), this, jr_str("fetchHighScores"));
+        jm_putF_3__hSOS(NoHighScoresFactory__uget_logUtil(this), jr_str("Getting No HighScores"), this, jr_str("fetchHighScores"));
         if jexc != 0 { return 0; }
-        jm_setHighScoresArray_1(l_highScoresResultsListener, NoHighScoresFactory__uget_NO_HIGH_SCORES(this));
+        jm_setHighScoresArray_1__hA(l_highScoresResultsListener, NoHighScoresFactory__uget_NO_HIGH_SCORES(this));
         if jexc != 0 { return 0; }
     return 0;
 }

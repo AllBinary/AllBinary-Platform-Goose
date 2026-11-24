@@ -56,7 +56,7 @@ recursive fn DestroyableBaseBehavior__m_isDestroyed_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn DestroyableBaseBehavior__m_setDestroyed_1(this: i64, p_destroyed: i64) -> i64 {
+recursive fn DestroyableBaseBehavior__m_setDestroyed_1__pZ(this: i64, p_destroyed: i64) -> i64 {
     var l_destroyed: i64 = p_destroyed;
     return 0;
 }

@@ -40,10 +40,10 @@ recursive fn Special1GameInputInterfaceProcessor__new_1(p_collidableDestroyableD
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn Special1GameInputInterfaceProcessor__m_processEvent_2(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn Special1GameInputInterfaceProcessor__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
-        jm_special1_2(Special1GameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent);
+        jm_special1_2__hOO(Special1GameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent);
         if jexc != 0 { return 0; }
     return 0;
 }

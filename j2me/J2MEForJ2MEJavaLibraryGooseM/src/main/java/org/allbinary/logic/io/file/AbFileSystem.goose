@@ -52,35 +52,35 @@ recursive fn AbFileSystem__s_getInstance_0() -> i64 {
         return AbFileSystem__sget_instance();
     return 0;
 }
-recursive fn AbFileSystem__m_isDirectoryOrFile_1(this: i64, p_path: i64) -> i64 {
+recursive fn AbFileSystem__m_isDirectoryOrFile_1__pS(this: i64, p_path: i64) -> i64 {
     var l_path: i64 = p_path;
         return 0;
     return 0;
 }
-recursive fn AbFileSystem__m_isDirectory_1(this: i64, p_path: i64) -> i64 {
+recursive fn AbFileSystem__m_isDirectory_1__pS(this: i64, p_path: i64) -> i64 {
     var l_path: i64 = p_path;
         return 0;
     return 0;
 }
-recursive fn AbFileSystem__m_getFilesAsStringArrayForPath_1(this: i64, p_currentDirPath: i64) -> i64 {
+recursive fn AbFileSystem__m_getFilesAsStringArrayForPath_1__pS(this: i64, p_currentDirPath: i64) -> i64 {
     var l_currentDirPath: i64 = p_currentDirPath;
         return jm_getArrayInstance_0(StringUtil__s_getInstance_0());
     return 0;
 }
-recursive fn AbFileSystem__m_readAsString_1(this: i64, p_fileName: i64) -> i64 {
+recursive fn AbFileSystem__m_readAsString_1__pS(this: i64, p_fileName: i64) -> i64 {
     var l_fileName: i64 = p_fileName;
         var l_bytes: i64 = jr_newArray(1000000);
         if jexc != 0 { return 0; }
-        return jm_readAsString_2(this, l_fileName, l_bytes);
+        return jm_readAsString_2__hSA(this, l_fileName, l_bytes);
     return 0;
 }
-recursive fn AbFileSystem__m_readAsString_2(this: i64, p_fileName: i64, p_bytes: i64) -> i64 {
+recursive fn AbFileSystem__m_readAsString_2__pSA(this: i64, p_fileName: i64, p_bytes: i64) -> i64 {
     var l_fileName: i64 = p_fileName;
     var l_bytes: i64 = p_bytes;
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     return 0;
 }
-recursive fn AbFileSystem__m_close_1(this: i64, p_closeable: i64) -> i64 {
+recursive fn AbFileSystem__m_close_1__pO(this: i64, p_closeable: i64) -> i64 {
     var l_closeable: i64 = p_closeable;
         loop {
             if jt(jb(l_closeable != 0)) {
@@ -94,7 +94,7 @@ recursive fn AbFileSystem__m_close_1(this: i64, p_closeable: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jgetf_CLOSE(AbFileSystem__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jgetf_CLOSE(AbFileSystem__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
             return 0;
         }

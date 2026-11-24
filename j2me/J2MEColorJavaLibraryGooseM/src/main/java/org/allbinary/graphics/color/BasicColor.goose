@@ -80,27 +80,27 @@ recursive fn BasicColor__m_toInt_0(this: i64) -> i64 {
 recursive fn BasicColor__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("BasicColor: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("BasicColor: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("Alpha: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("Alpha: "));
         if jexc != 0 { return 0; }
-        jm_appendshort_1(l_stringBuffer, BasicColor__uget_alpha(this));
+        jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_alpha(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" Red: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" Red: "));
         if jexc != 0 { return 0; }
-        jm_appendshort_1(l_stringBuffer, BasicColor__uget_red(this));
+        jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_red(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" Green: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" Green: "));
         if jexc != 0 { return 0; }
-        jm_appendshort_1(l_stringBuffer, BasicColor__uget_green(this));
+        jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_green(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" Blue: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" Blue: "));
         if jexc != 0 { return 0; }
-        jm_appendshort_1(l_stringBuffer, BasicColor__uget_blue(this));
+        jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_blue(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" Value: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" Value: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, BasicColor__uget_value(this));
+        jm_appendint_1__hI(l_stringBuffer, BasicColor__uget_value(this));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

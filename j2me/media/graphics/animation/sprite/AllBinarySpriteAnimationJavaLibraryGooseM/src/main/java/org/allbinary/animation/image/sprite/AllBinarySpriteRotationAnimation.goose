@@ -30,10 +30,10 @@ recursive fn AllBinarySpriteRotationAnimation__init_3(this: i64, p_sprite: i64, 
     var l_sprite: i64 = p_sprite;
     var l_image: i64 = p_image;
     var l_animationBehavior: i64 = p_animationBehavior;
-        HackRotationSpriteIndexedAnimation__init_4(this, l_sprite, l_image, AngleInfo__s_getInstance_1(jr_i16((jidiv(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getRawFrameCount_0(l_sprite))))), l_animationBehavior);
+        HackRotationSpriteIndexedAnimation__init_4(this, l_sprite, l_image, AngleInfo__s_getInstance_1__hI(jr_i16((jidiv(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getRawFrameCount_0(l_sprite))))), l_animationBehavior);
         if jexc != 0 { return 0; }
         AllBinarySpriteRotationAnimation__initFields(this);
-        jm_adjustAngle_1(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
+        jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -47,48 +47,48 @@ recursive fn AllBinarySpriteRotationAnimation__new_3(p_sprite: i64, p_image: i64
 recursive fn AllBinarySpriteRotationAnimation__m_nextRotation_0(this: i64) -> i64 {
         jm_nextFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this));
         if jexc != 0 { return 0; }
-        jm_adjustAngle_1(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
+        jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinarySpriteRotationAnimation__m_previousRotation_0(this: i64) -> i64 {
         jm_prevFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this));
         if jexc != 0 { return 0; }
-        jm_adjustAngle_1(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
+        jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinarySpriteRotationAnimation__m_setFrameByDirection_1(this: i64, p_direction: i64) -> i64 {
+recursive fn AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(this: i64, p_direction: i64) -> i64 {
     var l_direction: i64 = p_direction;
-        var l_angle: i64 = jm_getFrameAngle_1(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction);
+        var l_angle: i64 = jm_getFrameAngle_1__hO(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction);
         if jexc != 0 { return 0; }
-        jm_adjustFrameToAngle_1(this, l_angle);
+        jm_adjustFrameToAngle_1__hO(this, l_angle);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinarySpriteRotationAnimation__m_setFrameToAngle_1(this: i64, p_angle: i64) -> i64 {
+recursive fn AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO(this: i64, p_angle: i64) -> i64 {
     var l_angle: i64 = p_angle;
-        jm_adjustFrameToAngle_1(this, l_angle);
+        jm_adjustFrameToAngle_1__hO(this, l_angle);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinarySpriteRotationAnimation__m_setFrame_1(this: i64, p_index: i64) -> i64 {
+recursive fn AllBinarySpriteRotationAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
-        jm_setFrame_1(AllBinarySpriteRotationAnimation__uget_sprite(this), l_index);
+        jm_setFrame_1__hI(AllBinarySpriteRotationAnimation__uget_sprite(this), l_index);
         if jexc != 0 { return 0; }
-        jm_adjustAngle_1(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(this));
-        if jexc != 0 { return 0; }
-    return 0;
-}
-recursive fn AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1(this: i64, p_angle: i64) -> i64 {
-    var l_angle: i64 = p_angle;
-        jm_adjustFrame_1(this, jm_getValue_0(l_angle));
+        jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinarySpriteRotationAnimation__m_adjustFrame_1(this: i64, p_angle: i64) -> i64 {
+recursive fn AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO(this: i64, p_angle: i64) -> i64 {
     var l_angle: i64 = p_angle;
-        jm_setFrame_1(this, jm_getFrameForAngle_2(AllBinarySpriteRotationAnimation__uget_frameUtil(this), l_angle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(AllBinarySpriteRotationAnimation__uget_angleInfo(this)))));
+        jm_adjustFrame_1__hI(this, jm_getValue_0(l_angle));
+        if jexc != 0 { return 0; }
+    return 0;
+}
+recursive fn AllBinarySpriteRotationAnimation__m_adjustFrame_1__pI(this: i64, p_angle: i64) -> i64 {
+    var l_angle: i64 = p_angle;
+        jm_setFrame_1__hI(this, jm_getFrameForAngle_2__hII(AllBinarySpriteRotationAnimation__uget_frameUtil(this), l_angle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(AllBinarySpriteRotationAnimation__uget_angleInfo(this)))));
         if jexc != 0 { return 0; }
     return 0;
 }

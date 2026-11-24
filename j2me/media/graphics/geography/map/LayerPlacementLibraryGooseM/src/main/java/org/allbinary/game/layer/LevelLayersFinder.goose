@@ -50,7 +50,7 @@ recursive fn LevelLayersFinder__s_getInstance_0() -> i64 {
         return LevelLayersFinder__sget_instance();
     return 0;
 }
-recursive fn LevelLayersFinder__m_get_1(this: i64, p_hashtable: i64) -> i64 {
+recursive fn LevelLayersFinder__m_get_1__pO(this: i64, p_hashtable: i64) -> i64 {
     var l_hashtable: i64 = p_hashtable;
         var l_smallIntegerSingletonFactory: i64 = SmallIntegerSingletonFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -61,15 +61,15 @@ recursive fn LevelLayersFinder__m_get_1(this: i64, p_hashtable: i64) -> i64 {
         var l_layerHashtableCanBeNull: i64 = 0;
         var l_integerCanBeNull: i64 = 0;
         var l_cachedIntegerCanBeNull: i64 = 0;
-        while jt(jm_hasMoreElements_1(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) {
-            l_layerHashtableCanBeNull = jm_get_1(l_hashtable, jm_nextElement_1(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration));
+        while jt(jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) {
+            l_layerHashtableCanBeNull = jm_get_1__hO(l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration));
             if jexc != 0 { break; }
-            l_integerCanBeNull = jm_get_1(l_layerHashtableCanBeNull, Layer__sget_ID());
+            l_integerCanBeNull = jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID());
             if jexc != 0 { break; }
-            l_cachedIntegerCanBeNull = jm_getAt_1(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull));
+            l_cachedIntegerCanBeNull = jm_getAt_1__hU(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull));
             if jexc != 0 { break; }
-            if jt(jnot(jm_contains_1(l_list, l_cachedIntegerCanBeNull))) {
-                jm_add_1(l_list, l_cachedIntegerCanBeNull);
+            if jt(jnot(jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull))) {
+                jm_add_1__hO(l_list, l_cachedIntegerCanBeNull);
                 if jexc != 0 { break; }
             }
         }

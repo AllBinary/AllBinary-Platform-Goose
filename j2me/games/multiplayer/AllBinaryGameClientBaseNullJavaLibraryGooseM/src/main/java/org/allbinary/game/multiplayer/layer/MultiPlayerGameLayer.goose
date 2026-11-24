@@ -48,11 +48,11 @@ recursive fn MultiPlayerGameLayer__m_getMultiplayerBehavior_0(this: i64) -> i64 
         return MultiplayerBehavior__sget_NULL_MULTIPLAYER_BEHAVIOR();
     return 0;
 }
-recursive fn MultiPlayerGameLayer__m_setPingInfo_1(this: i64, p_show: i64) -> i64 {
+recursive fn MultiPlayerGameLayer__m_setPingInfo_1__pZ(this: i64, p_show: i64) -> i64 {
     var l_show: i64 = p_show;
     return 0;
 }
-recursive fn MultiPlayerGameLayer__m_setFiring_1(this: i64, p_firing: i64) -> i64 {
+recursive fn MultiPlayerGameLayer__m_setFiring_1__pI(this: i64, p_firing: i64) -> i64 {
     var l_firing: i64 = p_firing;
     return 0;
 }

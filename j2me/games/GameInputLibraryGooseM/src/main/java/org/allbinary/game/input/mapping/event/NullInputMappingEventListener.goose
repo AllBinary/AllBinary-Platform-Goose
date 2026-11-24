@@ -42,11 +42,11 @@ recursive fn NullInputMappingEventListener__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NullInputMappingEventListener__m_onInputMappingEvent_1(this: i64, p_inputMappingEvent: i64) -> i64 {
+recursive fn NullInputMappingEventListener__m_onInputMappingEvent_1__pO(this: i64, p_inputMappingEvent: i64) -> i64 {
     var l_inputMappingEvent: i64 = p_inputMappingEvent;
     return 0;
 }
-recursive fn NullInputMappingEventListener__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn NullInputMappingEventListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
     return 0;
 }

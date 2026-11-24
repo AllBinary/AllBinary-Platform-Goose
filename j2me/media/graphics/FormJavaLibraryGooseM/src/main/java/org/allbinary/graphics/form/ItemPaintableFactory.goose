@@ -47,7 +47,7 @@ recursive fn ItemPaintableFactory__s_getInstance_0() -> i64 {
         return ItemPaintableFactory__sget_instance();
     return 0;
 }
-recursive fn ItemPaintableFactory__m_getInstanceItemPaintable_1(this: i64, p_paintableForm: i64) -> i64 {
+recursive fn ItemPaintableFactory__m_getInstanceItemPaintable_1__pO(this: i64, p_paintableForm: i64) -> i64 {
     var l_paintableForm: i64 = p_paintableForm;
         return ItemPaintableFactory__sget_instance();
     return 0;

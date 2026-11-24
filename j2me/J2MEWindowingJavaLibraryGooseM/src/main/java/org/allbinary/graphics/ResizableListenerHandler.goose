@@ -47,15 +47,15 @@ recursive fn ResizableListenerHandler__s_getInstance_0() -> i64 {
         return ResizableListenerHandler__sget_instance();
     return 0;
 }
-recursive fn ResizableListenerHandler__m_setListener_1(this: i64, p_resizableListenerInterface: i64) -> i64 {
+recursive fn ResizableListenerHandler__m_setListener_1__pO(this: i64, p_resizableListenerInterface: i64) -> i64 {
     var l_resizableListenerInterface: i64 = p_resizableListenerInterface;
     return 0;
 }
-recursive fn ResizableListenerHandler__m_fire_1(this: i64, p_isFullScreen: i64) -> i64 {
+recursive fn ResizableListenerHandler__m_fire_1__pZ(this: i64, p_isFullScreen: i64) -> i64 {
     var l_isFullScreen: i64 = p_isFullScreen;
     return 0;
 }
-recursive fn ResizableListenerHandler__m_fireEvent_1(this: i64, p_value: i64) -> i64 {
+recursive fn ResizableListenerHandler__m_fireEvent_1__pZ(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
     return 0;
 }

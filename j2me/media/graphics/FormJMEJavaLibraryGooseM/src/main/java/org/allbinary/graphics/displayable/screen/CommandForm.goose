@@ -33,7 +33,7 @@ recursive fn CommandForm__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     CommandForm__uset_commonStrings(this, CommonStrings__s_getInstance_0());
     if jexc != 0 { return 0; }
-    CommandForm__uset_repaintProcessor(this, jm_create_1(ScreenRepaintProcessorFactory__s_getInstance_0(), this));
+    CommandForm__uset_repaintProcessor(this, jm_create_1__hO(ScreenRepaintProcessorFactory__s_getInstance_0(), this));
     if jexc != 0 { return 0; }
     return 0;
 }
@@ -64,7 +64,7 @@ recursive fn CommandForm__init_4(this: i64, p_commandListener: i64, p_formTitle:
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(CommandForm__uget_logUtil(this), jgetf_EXCEPTION(CommandForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(CommandForm__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSU(CommandForm__uget_logUtil(this), jgetf_EXCEPTION(CommandForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(CommandForm__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -77,17 +77,17 @@ recursive fn CommandForm__new_4(p_commandListener: i64, p_formTitle: i64, p_back
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CommandForm__m_initCommands_1(this: i64, p_cmdListener: i64) -> i64 {
+recursive fn CommandForm__m_initCommands_1__pO(this: i64, p_cmdListener: i64) -> i64 {
     var l_cmdListener: i64 = p_cmdListener;
     return 0;
 }
 recursive fn CommandForm__m_open_0(this: i64) -> i64 {
-        jm_putF_3(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jr_str("open"));
+        jm_putF_3__hSOS(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jr_str("open"));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CommandForm__m_close_0(this: i64) -> i64 {
-        jm_putF_3(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jgetf_CLOSE(CommandForm__uget_commonStrings(this)));
+        jm_putF_3__hSOS(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jgetf_CLOSE(CommandForm__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -100,11 +100,11 @@ recursive fn CommandForm__m_getSourceId_0(this: i64) -> i64 {
         return 0;
     return 0;
 }
-recursive fn CommandForm__m_addCommand_1(this: i64, p_command: i64) -> i64 {
+recursive fn CommandForm__m_addCommand_1__pO(this: i64, p_command: i64) -> i64 {
     var l_command: i64 = p_command;
-        jm_push_1(CommandForm__uget_commandStack(this), l_command);
+        jm_push_1__hO(CommandForm__uget_commandStack(this), l_command);
         if jexc != 0 { return 0; }
-        Form__m_addCommand_1(this, l_command);
+        Form__m_addCommand_1__hO(this, l_command);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -113,14 +113,14 @@ recursive fn CommandForm__m_removeAllCommands_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68559 = true;
+            var jfirst_N69982 = true;
             loop {
-                if !jfirst_N68559 {
+                if !jfirst_N69982 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68559 = false;
+                jfirst_N69982 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            Form__m_removeCommand_1(this, jm_pop_0(CommandForm__uget_commandStack(this)));
+            Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this)));
             if jexc != 0 { break; }
             }
         }

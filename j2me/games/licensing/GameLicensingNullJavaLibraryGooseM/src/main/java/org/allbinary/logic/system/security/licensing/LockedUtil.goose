@@ -51,7 +51,7 @@ recursive fn LockedUtil__m_isLocked_0(this: i64) -> i64 {
         return 1;
     return 0;
 }
-recursive fn LockedUtil__m_isLockedFeature_1(this: i64, p_lockableFeatrue: i64) -> i64 {
+recursive fn LockedUtil__m_isLockedFeature_1__pO(this: i64, p_lockableFeatrue: i64) -> i64 {
     var l_lockableFeatrue: i64 = p_lockableFeatrue;
         return 1;
     return 0;

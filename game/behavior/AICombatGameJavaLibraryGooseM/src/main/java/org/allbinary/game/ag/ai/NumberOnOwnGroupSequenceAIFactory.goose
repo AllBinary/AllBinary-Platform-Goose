@@ -41,7 +41,7 @@ recursive fn NumberOnOwnGroupSequenceAIFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4(this: i64, p_hashtable: i64, p_artificialIntelligenceInterface: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
+recursive fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this: i64, p_hashtable: i64, p_artificialIntelligenceInterface: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
     var l_hashtable: i64 = p_hashtable;
     var l_artificialIntelligenceInterface: i64 = p_artificialIntelligenceInterface;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
@@ -52,38 +52,38 @@ recursive fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4(this: i64, p_has
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68178 = true;
+            var jfirst_N68245 = true;
             loop {
-                if !jfirst_N68178 {
+                if !jfirst_N68245 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68178 = false;
+                jfirst_N68245 = false;
                 if !jt(jb(l_index < jr_alen(l_integerArray))) { break; }
-            var l_integerCanBeNull: i64 = jm_get_1(l_hashtable, jr_aget(l_integerArray, l_index));
+            var l_integerCanBeNull: i64 = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index));
             if jexc != 0 { break; }
             if jt(jb(l_integerCanBeNull == 0)) {
                 break;
             }
-            jm_add_1(l_list, l_integerCanBeNull);
+            jm_add_1__hO(l_list, l_integerCanBeNull);
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("Total AI Properties: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("Total AI Properties: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_size_0(l_list));
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_list));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" == Total AI: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" == Total AI: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jr_alen(l_artificialIntelligenceInterface));
+        jm_appendint_1__hI(l_stringBuffer, jr_alen(l_artificialIntelligenceInterface));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" + 1"));
+        jm_append_1__hS(l_stringBuffer, jr_str(" + 1"));
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3(NumberOnOwnGroupSequenceAIFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings));
+        jm_putF_3__hSOS(NumberOnOwnGroupSequenceAIFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings));
         if jexc != 0 { return 0; }
         if jt(jb(ji(jr_alen(l_artificialIntelligenceInterface) - 1) > jm_size_0(l_list))) {
             jthrow(Exception__new_1(jr_str("Not enough AI properties.")));
@@ -97,12 +97,12 @@ recursive fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4(this: i64, p_has
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68942 = true;
+            var jfirst_N69009 = true;
             loop {
-                if !jfirst_N68942 {
+                if !jfirst_N69009 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68942 = false;
+                jfirst_N69009 = false;
                 if !jt(jb(l_index < jr_alen(l_numberOnSameTeam))) { break; }
             jr_aset(l_numberOnSameTeam, l_index, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }

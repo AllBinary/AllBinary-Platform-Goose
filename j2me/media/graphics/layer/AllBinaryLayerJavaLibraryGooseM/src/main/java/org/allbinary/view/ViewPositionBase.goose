@@ -58,7 +58,7 @@ recursive fn ViewPositionBase__m_getZ2_0(this: i64) -> i64 {
         return jm_getZ_0(this);
     return 0;
 }
-recursive fn ViewPositionBase__m_setAllbinaryLayer_1(this: i64, p_allbinaryLayer: i64) -> i64 {
+recursive fn ViewPositionBase__m_setAllbinaryLayer_1__pO(this: i64, p_allbinaryLayer: i64) -> i64 {
     var l_allbinaryLayer: i64 = p_allbinaryLayer;
     return 0;
 }

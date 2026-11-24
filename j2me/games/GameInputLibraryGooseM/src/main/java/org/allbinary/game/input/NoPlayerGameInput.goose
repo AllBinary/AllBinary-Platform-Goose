@@ -48,11 +48,11 @@ recursive fn NoPlayerGameInput__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NoPlayerGameInput__m_onDownGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn NoPlayerGameInput__m_onDownGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn NoPlayerGameInput__m_onUpGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn NoPlayerGameInput__m_onUpGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }

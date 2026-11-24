@@ -51,8 +51,6 @@ recursive fn CheatGameInputProcessor__new_1(p_gameCanvas: i64) -> i64 {
     return this;
 }
 recursive fn CheatGameInputProcessor__m_update_0(this: i64) -> i64 {
-        var jbrk_N74930 = false;
-        var jcont_N74930 = false;
         loop {
             var l_gameLayerManager: i64 = jm_getLayerManager_0(CheatGameInputProcessor__uget_gameCanvas(this));
             if jexc != 0 { break; }
@@ -62,16 +60,16 @@ recursive fn CheatGameInputProcessor__m_update_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N75082 = true;
+                var jfirst_N76177 = true;
                 loop {
-                    if !jfirst_N75082 {
+                    if !jfirst_N76177 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N75082 = false;
+                    jfirst_N76177 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_anyType: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
                 if jexc != 0 { break; }
-                var l_key: i64 = GameKeyEventUtil__s_getKey_1(l_anyType);
+                var l_key: i64 = GameKeyEventUtil__s_getKey_1__hO(l_anyType);
                 if jexc != 0 { break; }
                 if jt(jb(l_key == jm_getId_0(jgetf_LEVEL_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this))))) {
                     jm_strafeLeft_0(CheatGameInputProcessor__sget_inputProcessor());
@@ -99,11 +97,11 @@ recursive fn CheatGameInputProcessor__m_update_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     break;
                 } else if jt(jb(l_key == jm_getId_0(jgetf_KEY_NUM1(CheatGameInputProcessor__uget_gameKeyFactory(this))))) {
-                    jm_special1_2(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE());
+                    jm_special1_2__hOU(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE());
                     if jexc != 0 { break; }
                     break;
                 } else if jt(jb(l_key == jm_getId_0(jgetf_KEY_NUM3(CheatGameInputProcessor__uget_gameKeyFactory(this))))) {
-                    jm_special2_2(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE());
+                    jm_special2_2__hOU(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE());
                     if jexc != 0 { break; }
                     break;
                 }
@@ -117,11 +115,9 @@ recursive fn CheatGameInputProcessor__m_update_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(CheatGameInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(CheatGameInputProcessor__uget_commonStrings(this)), this, jgetf_UPDATE(CheatGameInputProcessor__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSU(CheatGameInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(CheatGameInputProcessor__uget_commonStrings(this)), this, jgetf_UPDATE(CheatGameInputProcessor__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
-        if jbrk_N74930 { break; }
-        if jcont_N74930 { continue; }
         if jexc != 0 { return 0; }
     return 0;
 }

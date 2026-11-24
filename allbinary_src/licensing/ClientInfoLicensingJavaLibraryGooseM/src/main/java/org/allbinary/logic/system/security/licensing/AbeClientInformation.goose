@@ -48,24 +48,24 @@ recursive fn AbeClientInformation__new_4(p_name: i64, p_version: i64, p_specialN
 }
 recursive fn AbeClientInformation__m_init_0(this: i64) -> i64 {
         loop {
-            jm_setOperatingSystemInterface_1(this, jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()));
+            jm_setOperatingSystemInterface_1__hU(this, jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             var l_licenseInitInfo: i64 = jm_read_0(LicenseInitInfoUtil__s_getInstance_0());
             if jexc != 0 { break; }
-            jm_setLicenseId_1(this, jm_getLicenseId_0(l_licenseInitInfo));
+            jm_setLicenseId_1__hS(this, jm_getLicenseId_0(l_licenseInitInfo));
             if jexc != 0 { break; }
-            jm_setLicenseServers_1(this, jm_getServerList_0(l_licenseInitInfo));
+            jm_setLicenseServers_1__hU(this, jm_getServerList_0(l_licenseInitInfo));
             if jexc != 0 { break; }
             var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            if jt(jm_isEmpty_1(l_stringValidationUtil, jm_getLicenseId_0(this))) {
+            if jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getLicenseId_0(this))) {
                 var l_NONE: i64 = jr_str("No License Id");
-                jm_setLicenseId_1(this, l_NONE);
+                jm_setLicenseId_1__hS(this, l_NONE);
                 if jexc != 0 { break; }
             }
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { break; }
-            PreLogUtil__s_put_3(jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("Special Name: ")), jm_getSpecialName_0(this))), this, jgetf_CONSTRUCTOR(l_commonStrings));
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hU(jm_append_1__hS(StringMaker__new_0(), jr_str("Special Name: ")), jm_getSpecialName_0(this))), this, jgetf_CONSTRUCTOR(l_commonStrings));
             if jexc != 0 { break; }
             break;
         }
@@ -76,7 +76,7 @@ recursive fn AbeClientInformation__m_init_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+            jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

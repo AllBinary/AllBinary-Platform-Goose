@@ -64,10 +64,10 @@ recursive fn GameFeatureChoiceGroups__m_get_0(this: i64) -> i64 {
         return GameFeatureChoiceGroups__uget_hashtable(this);
     return 0;
 }
-recursive fn GameFeatureChoiceGroups__m_add_2(this: i64, p_name: i64, p_list: i64) -> i64 {
+recursive fn GameFeatureChoiceGroups__m_add_2__pSO(this: i64, p_name: i64, p_list: i64) -> i64 {
     var l_name: i64 = p_name;
     var l_list: i64 = p_list;
-        jm_put_2(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);
+        jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);
         if jexc != 0 { return 0; }
     return 0;
 }

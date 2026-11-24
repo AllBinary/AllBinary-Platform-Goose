@@ -38,7 +38,7 @@ recursive fn TouchButtonsPaintableFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TouchButtonsPaintableFactory__s_getInstance_1(p_basicColor: i64) -> i64 {
+recursive fn TouchButtonsPaintableFactory__s_getInstance_1__pO(p_basicColor: i64) -> i64 {
     TouchButtonsPaintableFactory__clinit();
     var l_basicColor: i64 = p_basicColor;
         return Paintable__new_0();

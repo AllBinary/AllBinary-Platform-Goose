@@ -60,74 +60,74 @@ recursive fn GameConfigurationUtil__s_getInstance_0() -> i64 {
         return GameConfigurationUtil__sget_instance();
     return 0;
 }
-recursive fn GameConfigurationUtil__m_change_2(this: i64, p_gameOptionsForm: i64, p_gauge: i64) -> i64 {
+recursive fn GameConfigurationUtil__m_change_2__pOO(this: i64, p_gameOptionsForm: i64, p_gauge: i64) -> i64 {
     var l_gameOptionsForm: i64 = p_gameOptionsForm;
     var l_gauge: i64 = p_gauge;
-        jm_update_1(this, l_gauge);
+        jm_update_1__hO(this, l_gauge);
         if jexc != 0 { return 0; }
         var l_gameConfigurationSingleton: i64 = GameConfigurationSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_gameConfiguration: i64 = jm_getInstanceByName_1(l_gameConfigurationSingleton, jm_getLabel_0(l_gauge));
+        var l_gameConfiguration: i64 = jm_getInstanceByName_1__hS(l_gameConfigurationSingleton, jm_getLabel_0(l_gauge));
         if jexc != 0 { return 0; }
-        jm_updateChallange_2(this, l_gameOptionsForm, l_gameConfiguration);
+        jm_updateChallange_2__hOO(this, l_gameOptionsForm, l_gameConfiguration);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GameConfigurationUtil__m_update_1(this: i64, p_gauge: i64) -> i64 {
+recursive fn GameConfigurationUtil__m_update_1__pO(this: i64, p_gauge: i64) -> i64 {
     var l_gauge: i64 = p_gauge;
         var l_gameConfigurationSingleton: i64 = GameConfigurationSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_gameConfiguration: i64 = jm_getInstanceByName_1(l_gameConfigurationSingleton, jm_getLabel_0(l_gauge));
+        var l_gameConfiguration: i64 = jm_getInstanceByName_1__hS(l_gameConfigurationSingleton, jm_getLabel_0(l_gauge));
         if jexc != 0 { return 0; }
         var l_smallIntegerSingletonFactory: i64 = SmallIntegerSingletonFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_value: i64 = jm_getAt_1(l_smallIntegerSingletonFactory, jladd(jm_getValue_0(l_gauge), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
+        var l_value: i64 = jm_getAt_1__hU(l_smallIntegerSingletonFactory, jladd(jm_getValue_0(l_gauge), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, GameConfigurationUtil__uget_GAUGE_UPDATE(this));
+        jm_append_1__hS(l_stringBuffer, GameConfigurationUtil__uget_GAUGE_UPDATE(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_getName_0(l_gameConfiguration));
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_gameConfiguration));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, GameConfigurationUtil__uget_FROM(this));
+        jm_append_1__hS(l_stringBuffer, GameConfigurationUtil__uget_FROM(this));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(l_gameConfiguration))));
+        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(l_gameConfiguration))));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, GameConfigurationUtil__uget_TO(this));
+        jm_append_1__hS(l_stringBuffer, GameConfigurationUtil__uget_TO(this));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, ji(jm_intValue_0(l_value)));
+        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(l_value)));
         if jexc != 0 { return 0; }
-        jm_putF_3(GameConfigurationUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_UPDATE(GameConfigurationUtil__uget_commonStrings(this)));
+        jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_UPDATE(GameConfigurationUtil__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
-        jm_setValue_1(l_gameConfiguration, l_value);
+        jm_setValue_1__hO(l_gameConfiguration, l_value);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GameConfigurationUtil__m_setDefault_1(this: i64, p_gauge: i64) -> i64 {
+recursive fn GameConfigurationUtil__m_setDefault_1__pO(this: i64, p_gauge: i64) -> i64 {
     var l_gauge: i64 = p_gauge;
         var l_gameConfigurationSingleton: i64 = GameConfigurationSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_gameConfiguration: i64 = jm_getInstanceByName_1(l_gameConfigurationSingleton, jm_getLabel_0(l_gauge));
+        var l_gameConfiguration: i64 = jm_getInstanceByName_1__hS(l_gameConfigurationSingleton, jm_getLabel_0(l_gauge));
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("Gauge Default: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("Gauge Default: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_getName_0(l_gameConfiguration));
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_gameConfiguration));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, GameConfigurationUtil__uget_TO(this));
+        jm_append_1__hS(l_stringBuffer, GameConfigurationUtil__uget_TO(this));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, ji(jm_intValue_0(jm_getDefaultValue_0(l_gameConfiguration))));
+        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getDefaultValue_0(l_gameConfiguration))));
         if jexc != 0 { return 0; }
-        jm_putF_3(GameConfigurationUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("setDefault"));
+        jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("setDefault"));
         if jexc != 0 { return 0; }
-        jm_setValue_1(l_gauge, jlsub(jm_intValue_0(jm_getDefaultValue_0(l_gameConfiguration)), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
+        jm_setValue_1__hU(l_gauge, jlsub(jm_intValue_0(jm_getDefaultValue_0(l_gameConfiguration)), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
         if jexc != 0 { return 0; }
-        jm_setValue_1(l_gameConfiguration, jm_getDefaultValue_0(l_gameConfiguration));
+        jm_setValue_1__hU(l_gameConfiguration, jm_getDefaultValue_0(l_gameConfiguration));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GameConfigurationUtil__m_updateChallange_2(this: i64, p_gameOptionsForm: i64, p_gameConfiguration: i64) -> i64 {
+recursive fn GameConfigurationUtil__m_updateChallange_2__pOO(this: i64, p_gameOptionsForm: i64, p_gameConfiguration: i64) -> i64 {
     var l_gameOptionsForm: i64 = p_gameOptionsForm;
     var l_gameConfiguration: i64 = p_gameConfiguration;
         var l_gameConfigurationSingleton: i64 = GameConfigurationSingleton__s_getInstance_0();
@@ -135,46 +135,46 @@ recursive fn GameConfigurationUtil__m_updateChallange_2(this: i64, p_gameOptions
         var l_gameConfigurationCentral: i64 = GameConfigurationCentral__s_getInstance_0();
         if jexc != 0 { return 0; }
         if jt(jb(l_gameConfiguration == jgetf_CHALLENGE_LEVEL(l_gameConfigurationCentral))) {
-            jm_putF_3(GameConfigurationUtil__uget_logUtil(this), jgetf_START(GameConfigurationUtil__uget_commonStrings(this)), this, jr_str("updateChallange"));
+            jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(this), jgetf_START(GameConfigurationUtil__uget_commonStrings(this)), this, jr_str("updateChallange"));
             if jexc != 0 { return 0; }
-            jm_setValue_1(jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
+            jm_setValue_1__hU(jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
             if jexc != 0 { return 0; }
-            jm_setValue_1(jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
+            jm_setValue_1__hU(jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
             if jexc != 0 { return 0; }
-            jm_setValue_1(jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
+            jm_setValue_1__hU(jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
             if jexc != 0 { return 0; }
-            jm_setValue_1(jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
+            jm_setValue_1__hU(jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
             if jexc != 0 { return 0; }
             var l_size: i64 = jm_size_0(l_gameOptionsForm);
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N69386 = true;
+                var jfirst_N71103 = true;
                 loop {
-                    if !jfirst_N69386 {
+                    if !jfirst_N71103 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69386 = false;
+                    jfirst_N71103 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_item: i64 = jm_get_1(l_gameOptionsForm, l_index);
+                var l_item: i64 = jm_get_1__hI(l_gameOptionsForm, l_index);
                 if jexc != 0 { break; }
                 if jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) {
                     var l_gauge: i64 = l_item;
                     var l_name: i64 = jm_getLabel_0(l_item);
                     if jexc != 0 { break; }
-                    var l_nextGameConfiguration: i64 = jm_getInstanceByName_1(l_gameConfigurationSingleton, l_name);
+                    var l_nextGameConfiguration: i64 = jm_getInstanceByName_1__hS(l_gameConfigurationSingleton, l_name);
                     if jexc != 0 { break; }
                     if jt(jb(l_nextGameConfiguration == jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral))) {
-                        jm_setValue_1(l_gauge, jlsub(jm_intValue_0(jm_getValue_0(jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral))), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
+                        jm_setValue_1__hU(l_gauge, jlsub(jm_intValue_0(jm_getValue_0(jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral))), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
                         if jexc != 0 { break; }
                     } else if jt(jb(l_nextGameConfiguration == jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral))) {
-                        jm_setValue_1(l_gauge, jlsub(jm_intValue_0(jm_getValue_0(jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral))), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
+                        jm_setValue_1__hU(l_gauge, jlsub(jm_intValue_0(jm_getValue_0(jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral))), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
                         if jexc != 0 { break; }
                     } else if jt(jb(l_nextGameConfiguration == jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral))) {
-                        jm_setValue_1(l_gauge, jlsub(jm_intValue_0(jm_getValue_0(jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral))), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
+                        jm_setValue_1__hU(l_gauge, jlsub(jm_intValue_0(jm_getValue_0(jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral))), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
                         if jexc != 0 { break; }
                     } else if jt(jb(l_nextGameConfiguration == jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral))) {
-                        jm_setValue_1(l_gauge, jlsub(jm_intValue_0(jm_getValue_0(jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral))), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
+                        jm_setValue_1__hU(l_gauge, jlsub(jm_intValue_0(jm_getValue_0(jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral))), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
                         if jexc != 0 { break; }
                     }
                 }
@@ -185,7 +185,7 @@ recursive fn GameConfigurationUtil__m_updateChallange_2(this: i64, p_gameOptions
     return 0;
 }
 recursive fn GameConfigurationUtil__m_updateCompetitionValue_0(this: i64) -> i64 {
-        jm_putF_3(GameConfigurationUtil__uget_logUtil(this), jgetf_START(GameConfigurationUtil__uget_commonStrings(this)), this, jr_str("updateCompetitionValue"));
+        jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(this), jgetf_START(GameConfigurationUtil__uget_commonStrings(this)), this, jr_str("updateCompetitionValue"));
         if jexc != 0 { return 0; }
         var l_gameConfigurationCentral: i64 = GameConfigurationCentral__s_getInstance_0();
         if jexc != 0 { return 0; }

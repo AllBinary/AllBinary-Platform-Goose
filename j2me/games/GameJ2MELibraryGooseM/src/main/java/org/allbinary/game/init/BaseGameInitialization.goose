@@ -56,24 +56,24 @@ recursive fn BaseGameInitialization__new_2(p_resourceInitializationArray: i64, p
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BaseGameInitialization__m_initKey_1(this: i64, p_portion: i64) -> i64 {
+recursive fn BaseGameInitialization__m_initKey_1__pI(this: i64, p_portion: i64) -> i64 {
     var l_portion: i64 = p_portion;
     return 0;
 }
-recursive fn BaseGameInitialization__m_initKeyMapping_2(this: i64, p_abeClientInformation: i64, p_portion: i64) -> i64 {
+recursive fn BaseGameInitialization__m_initKeyMapping_2__pOI(this: i64, p_abeClientInformation: i64, p_portion: i64) -> i64 {
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_portion: i64 = p_portion;
-        if jt(jm_isChangedFeature_1(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))) {
-            jm_init_1(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation);
+        if jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))) {
+            jm_init_1__hO(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation);
             if jexc != 0 { return 0; }
-            jm_addNormalPortion_2(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str("Game Keys"));
+            jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str("Game Keys"));
             if jexc != 0 { return 0; }
-            jm_remove_1(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()));
+            jm_remove_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn BaseGameInitialization__m_init_3(this: i64, p_abeClientInformation: i64, p_commandListener: i64, p_level: i64) -> i64 {
+recursive fn BaseGameInitialization__m_init_3__pOOI(this: i64, p_abeClientInformation: i64, p_commandListener: i64, p_level: i64) -> i64 {
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_commandListener: i64 = p_commandListener;
     var l_level: i64 = p_level;
@@ -84,38 +84,38 @@ recursive fn BaseGameInitialization__m_init_3(this: i64, p_abeClientInformation:
             if jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)))) {
                 l_localPortion = 8;
             }
-            jm_setInitialized_1(this, 1);
+            jm_setInitialized_1__hZ(this, 1);
             if jexc != 0 { return 0; }
-            jm_initKey_1(this, jm_getPortion_0(this));
+            jm_initKey_1__hI(this, jm_getPortion_0(this));
             if jexc != 0 { return 0; }
-            jm_initKeyMapping_2(this, l_abeClientInformation, jm_getPortion_0(this));
+            jm_initKeyMapping_2__hOI(this, l_abeClientInformation, jm_getPortion_0(this));
             if jexc != 0 { return 0; }
             jm_init_0(GameKeyEventFactory__s_getInstance_0());
             if jexc != 0 { return 0; }
             var l_progressCanvas: i64 = ProgressCanvasFactory__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_addNormalPortion_2(l_progressCanvas, l_localPortion, jr_str("Game Key Events"));
+            jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str("Game Key Events"));
             if jexc != 0 { return 0; }
-            jm_init_1(BasicTouchInputFactory__s_getInstance_0(), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+            jm_init_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
             if jexc != 0 { return 0; }
             CancelTouchButtonInputFactory__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_addNormalPortion_2(l_progressCanvas, l_localPortion, jr_str("Touch Input"));
+            jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str("Touch Input"));
             if jexc != 0 { return 0; }
             jm_init_0(CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0());
             if jexc != 0 { return 0; }
-            jm_addNormalPortion_2(l_progressCanvas, l_localPortion, jr_str("Motion Input"));
+            jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str("Motion Input"));
             if jexc != 0 { return 0; }
             GameFeatureImageCacheFactory__s_init_0();
             if jexc != 0 { return 0; }
-            jm_addNormalPortion_2(l_progressCanvas, l_localPortion, jr_str("Image Cache"));
+            jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str("Image Cache"));
             if jexc != 0 { return 0; }
             jm_init_0(jr_aget(BaseGameInitialization__uget_resourceInitializationArray(this), BaseGameInitialization__uget_EARLY_RESOURCES(this)));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn BaseGameInitialization__m_resourceInitialization_1(this: i64, p_level: i64) -> i64 {
+recursive fn BaseGameInitialization__m_resourceInitialization_1__pI(this: i64, p_level: i64) -> i64 {
     var l_level: i64 = p_level;
         var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -145,10 +145,10 @@ recursive fn BaseGameInitialization__m_resourceAnimationChange_0(this: i64) -> i
         if jexc != 0 { return 0; }
         var l_gameConfigurationCentral: i64 = GameConfigurationCentral__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jm_isChangedGameConfiguration_1(l_changedGameFeatureListener, jgetf_SCALE(l_gameConfigurationCentral))) {
+        if jt(jm_isChangedGameConfiguration_1__hU(l_changedGameFeatureListener, jgetf_SCALE(l_gameConfigurationCentral))) {
             return 1;
         }
-        if jt(jm_isChangedFeature_1(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()))) {
+        if jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()))) {
             return 1;
         }
         return 0;
@@ -166,7 +166,7 @@ recursive fn BaseGameInitialization__m_clearResources_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BaseGameInitialization__m_setGameInitialized_1(this: i64, p_gameInitialized: i64) -> i64 {
+recursive fn BaseGameInitialization__m_setGameInitialized_1__pZ(this: i64, p_gameInitialized: i64) -> i64 {
     var l_gameInitialized: i64 = p_gameInitialized;
         BaseGameInitialization__uset_gameInitialized(this, l_gameInitialized);
     return 0;
@@ -179,7 +179,7 @@ recursive fn BaseGameInitialization__m_getPortion_0(this: i64) -> i64 {
         return BaseGameInitialization__uget_portion(this);
     return 0;
 }
-recursive fn BaseGameInitialization__m_setInitialized_1(this: i64, p_initialized: i64) -> i64 {
+recursive fn BaseGameInitialization__m_setInitialized_1__pZ(this: i64, p_initialized: i64) -> i64 {
     var l_initialized: i64 = p_initialized;
         BaseGameInitialization__uset_initialized(this, l_initialized);
     return 0;

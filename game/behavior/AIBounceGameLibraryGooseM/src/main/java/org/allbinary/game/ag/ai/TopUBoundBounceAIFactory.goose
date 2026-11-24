@@ -38,7 +38,7 @@ recursive fn TopUBoundBounceAIFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TopUBoundBounceAIFactory__m_getInstance_3(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
+recursive fn TopUBoundBounceAIFactory__m_getInstance_3__pOOO(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
     var l_hashtable: i64 = p_hashtable;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;
@@ -51,7 +51,7 @@ recursive fn TopUBoundBounceAIFactory__m_getInstance_3(this: i64, p_hashtable: i
         if jexc != 0 { return 0; }
         var l_halfHeight: i64 = ji(ji(ji(jm_getHeight_0(l_ownerLayerInterface) * 2) + l_maxDistancePerTick) + 1);
         if jexc != 0 { return 0; }
-        var l_point: i64 = jm_createXY_2(PointFactory__s_getInstance_0(), l_halfWidth, ji(l_halfHeight + 60));
+        var l_point: i64 = jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_halfWidth, ji(l_halfHeight + 60));
         if jexc != 0 { return 0; }
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }

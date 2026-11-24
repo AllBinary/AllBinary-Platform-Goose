@@ -55,11 +55,11 @@ recursive fn CacheType__m_getType_0(this: i64) -> i64 {
 recursive fn CacheType__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("CacheType: Vendor: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("CacheType: Vendor: "));
         if jexc != 0 { return 0; }
         jm_append_1(l_stringBuffer, jr_strOf(jm_getVendor_0(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" Type: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" Type: "));
         if jexc != 0 { return 0; }
         jm_append_1(l_stringBuffer, jr_strOf(jm_getType_0(this)));
         if jexc != 0 { return 0; }

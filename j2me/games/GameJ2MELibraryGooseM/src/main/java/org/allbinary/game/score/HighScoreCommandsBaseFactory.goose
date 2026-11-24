@@ -44,16 +44,16 @@ recursive fn HighScoreCommandsBaseFactory__new_1(p_HIGH_SCORE_COMMANDS: i64) -> 
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1(this: i64, p_command: i64) -> i64 {
+recursive fn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this: i64, p_command: i64) -> i64 {
     var l_command: i64 = p_command;
         if true {
             var l_index: i64 = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
-            var jfirst_N66071 = true;
+            var jfirst_N66586 = true;
             loop {
-                if !jfirst_N66071 {
+                if !jfirst_N66586 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66071 = false;
+                jfirst_N66586 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if jt(jb(l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index))) {
                 return 1;
@@ -64,16 +64,16 @@ recursive fn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1(this: i64, p_c
         return 0;
     return 0;
 }
-recursive fn HighScoreCommandsBaseFactory__m_getIndex_1(this: i64, p_command: i64) -> i64 {
+recursive fn HighScoreCommandsBaseFactory__m_getIndex_1__pO(this: i64, p_command: i64) -> i64 {
     var l_command: i64 = p_command;
         if true {
             var l_index: i64 = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
-            var jfirst_N66274 = true;
+            var jfirst_N66789 = true;
             loop {
-                if !jfirst_N66274 {
+                if !jfirst_N66789 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66274 = false;
+                jfirst_N66789 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if jt(jb(l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index))) {
                 return l_index;

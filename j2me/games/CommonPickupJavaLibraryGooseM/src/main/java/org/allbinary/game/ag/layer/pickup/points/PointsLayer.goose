@@ -42,13 +42,13 @@ recursive fn PointsLayer__new_1(p_points: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PointsLayer__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn PointsLayer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }
-recursive fn PointsLayer__m_visit_1(this: i64, p_scoreableInterface: i64) -> i64 {
+recursive fn PointsLayer__m_visit_1__pO(this: i64, p_scoreableInterface: i64) -> i64 {
     var l_scoreableInterface: i64 = p_scoreableInterface;
-        jm_addPoints_1(l_scoreableInterface, PointsLayer__uget_points(this));
+        jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(this));
         if jexc != 0 { return 0; }
     return 0;
 }

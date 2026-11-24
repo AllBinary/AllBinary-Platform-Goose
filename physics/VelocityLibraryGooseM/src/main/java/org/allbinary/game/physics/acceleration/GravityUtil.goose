@@ -52,10 +52,10 @@ recursive fn GravityUtil__s_getInstance_0() -> i64 {
         return GravityUtil__sget_instance();
     return 0;
 }
-recursive fn GravityUtil__m_process_2(this: i64, p_velocityProperties: i64, p_customGravity: i64) -> i64 {
+recursive fn GravityUtil__m_process_2__pOI(this: i64, p_velocityProperties: i64, p_customGravity: i64) -> i64 {
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_customGravity: i64 = p_customGravity;
-        jm_addint_1(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity);
+        jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity);
         if jexc != 0 { return 0; }
     return 0;
 }

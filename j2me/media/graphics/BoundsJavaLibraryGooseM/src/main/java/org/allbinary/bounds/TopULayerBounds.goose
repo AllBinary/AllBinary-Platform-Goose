@@ -40,7 +40,7 @@ recursive fn TopULayerBounds__new_1(p_rectangle: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TopULayerBounds__m_visit_1(this: i64, p_boundsVisitorInterface: i64) -> i64 {
+recursive fn TopULayerBounds__m_visit_1__pO(this: i64, p_boundsVisitorInterface: i64) -> i64 {
     var l_boundsVisitorInterface: i64 = p_boundsVisitorInterface;
         if jt(jb(jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(TopULayerBounds__uget_rectangle(this)))) {
             jm_maxX_0(l_boundsVisitorInterface);

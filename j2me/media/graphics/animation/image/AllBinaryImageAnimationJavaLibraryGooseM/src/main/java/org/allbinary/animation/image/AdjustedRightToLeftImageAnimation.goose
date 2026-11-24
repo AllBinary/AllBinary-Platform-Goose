@@ -35,7 +35,7 @@ recursive fn AdjustedRightToLeftImageAnimation__init_4(this: i64, p_image: i64, 
         RightToLeftImageAnimation__init_2(this, l_image, l_animationBehavior);
         if jexc != 0 { return 0; }
         AdjustedRightToLeftImageAnimation__initFields(this);
-        jm_init_2(this, l_dx, l_dy);
+        jm_init_2__hII(this, l_dx, l_dy);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -46,18 +46,18 @@ recursive fn AdjustedRightToLeftImageAnimation__new_4(p_image: i64, p_dx: i64, p
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AdjustedRightToLeftImageAnimation__m_init_2(this: i64, p_dx: i64, p_dy: i64) -> i64 {
+recursive fn AdjustedRightToLeftImageAnimation__m_init_2__pII(this: i64, p_dx: i64, p_dy: i64) -> i64 {
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
         AdjustedRightToLeftImageAnimation__uset_dx(this, l_dx);
         AdjustedRightToLeftImageAnimation__uset_dy(this, l_dy);
     return 0;
 }
-recursive fn AdjustedRightToLeftImageAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        RightToLeftImageAnimation__m_paintXY_3(this, l_graphics, ji(l_x + AdjustedRightToLeftImageAnimation__uget_dx(this)), ji(l_y + AdjustedRightToLeftImageAnimation__uget_dy(this)));
+        RightToLeftImageAnimation__m_paintXY_3__hOII(this, l_graphics, ji(l_x + AdjustedRightToLeftImageAnimation__uget_dx(this)), ji(l_y + AdjustedRightToLeftImageAnimation__uget_dy(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

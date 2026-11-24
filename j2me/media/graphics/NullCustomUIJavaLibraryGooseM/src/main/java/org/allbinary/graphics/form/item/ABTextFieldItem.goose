@@ -41,7 +41,7 @@ recursive fn ABTextFieldItem__m_getLabel_0(this: i64) -> i64 {
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     return 0;
 }
-recursive fn ABTextFieldItem__m_setLabel_1(this: i64, p_label: i64) -> i64 {
+recursive fn ABTextFieldItem__m_setLabel_1__pS(this: i64, p_label: i64) -> i64 {
     var l_label: i64 = p_label;
     return 0;
 }
@@ -49,11 +49,11 @@ recursive fn ABTextFieldItem__m_getString_0(this: i64) -> i64 {
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     return 0;
 }
-recursive fn ABTextFieldItem__m_setString_1(this: i64, p_string: i64) -> i64 {
+recursive fn ABTextFieldItem__m_setString_1__pS(this: i64, p_string: i64) -> i64 {
     var l_string: i64 = p_string;
     return 0;
 }
-recursive fn ABTextFieldItem__m_setFocus_1(this: i64, p_state: i64) -> i64 {
+recursive fn ABTextFieldItem__m_setFocus_1__pZ(this: i64, p_state: i64) -> i64 {
     var l_state: i64 = p_state;
     return 0;
 }
@@ -61,11 +61,11 @@ recursive fn ABTextFieldItem__m_getFontHeight_0(this: i64) -> i64 {
         return jm_getHeight_0(ABTextFieldItem__uget_font(this));
     return 0;
 }
-recursive fn ABTextFieldItem__m_setBackgroundBasicColorP_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn ABTextFieldItem__m_setBackgroundBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
     return 0;
 }
-recursive fn ABTextFieldItem__m_setForegroundBasicColorP_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn ABTextFieldItem__m_setForegroundBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
     return 0;
 }

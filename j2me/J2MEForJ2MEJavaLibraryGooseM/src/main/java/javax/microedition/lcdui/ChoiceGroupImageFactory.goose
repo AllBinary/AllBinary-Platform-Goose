@@ -39,13 +39,13 @@ recursive fn ChoiceGroupImageFactory__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     ChoiceGroupImageFactory__uset_midpUtil(this, MIDPUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
-    ChoiceGroupImageFactory__uset_imgMultiOffO(this, jm_createImageFromByteArray_3(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_multiOff(this), 0, jr_alen(ChoiceGroupImageFactory__uget_multiOff(this))));
+    ChoiceGroupImageFactory__uset_imgMultiOffO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_multiOff(this), 0, jr_alen(ChoiceGroupImageFactory__uget_multiOff(this))));
     if jexc != 0 { return 0; }
-    ChoiceGroupImageFactory__uset_imgMultiOnO(this, jm_createImageFromByteArray_3(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_multiOn(this), 0, jr_alen(ChoiceGroupImageFactory__uget_multiOn(this))));
+    ChoiceGroupImageFactory__uset_imgMultiOnO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_multiOn(this), 0, jr_alen(ChoiceGroupImageFactory__uget_multiOn(this))));
     if jexc != 0 { return 0; }
-    ChoiceGroupImageFactory__uset_imgRadioOffO(this, jm_createImageFromByteArray_3(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_radioOff(this), 0, jr_alen(ChoiceGroupImageFactory__uget_radioOff(this))));
+    ChoiceGroupImageFactory__uset_imgRadioOffO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_radioOff(this), 0, jr_alen(ChoiceGroupImageFactory__uget_radioOff(this))));
     if jexc != 0 { return 0; }
-    ChoiceGroupImageFactory__uset_imgRadioOnO(this, jm_createImageFromByteArray_3(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_radioOn(this), 0, jr_alen(ChoiceGroupImageFactory__uget_radioOn(this))));
+    ChoiceGroupImageFactory__uset_imgRadioOnO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_radioOn(this), 0, jr_alen(ChoiceGroupImageFactory__uget_radioOn(this))));
     if jexc != 0 { return 0; }
     ChoiceGroupImageFactory__uset_imgMultiOff(this, ChoiceGroupImageFactory__uget_imgMultiOffO(this));
     if jexc != 0 { return 0; }
@@ -80,7 +80,7 @@ recursive fn ChoiceGroupImageFactory__m_getImageArray_0(this: i64) -> i64 {
         return ChoiceGroupImageFactory__uget_imageArray(this);
     return 0;
 }
-recursive fn ChoiceGroupImageFactory__m_init_1(this: i64, p_imageArray: i64) -> i64 {
+recursive fn ChoiceGroupImageFactory__m_init_1__pA(this: i64, p_imageArray: i64) -> i64 {
     var l_imageArray: i64 = p_imageArray;
         ChoiceGroupImageFactory__uset_imgMultiOff(this, jr_aget(l_imageArray, 0));
         if jexc != 0 { return 0; }

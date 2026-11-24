@@ -54,7 +54,7 @@ recursive fn BasicCryptUtil__s_getInstance_0() -> i64 {
         return BasicCryptUtil__sget_instance();
     return 0;
 }
-recursive fn BasicCryptUtil__m_getDecryptedInputStream_2(this: i64, p_inputStream: i64, p_cryptInterface: i64) -> i64 {
+recursive fn BasicCryptUtil__m_getDecryptedInputStream_2__pOO(this: i64, p_inputStream: i64, p_cryptInterface: i64) -> i64 {
     var l_inputStream: i64 = p_inputStream;
     var l_cryptInterface: i64 = p_cryptInterface;
         var l_buffer: i64 = ByteArrayOutputStream__new_0();
@@ -66,21 +66,21 @@ recursive fn BasicCryptUtil__m_getDecryptedInputStream_2(this: i64, p_inputStrea
             if jt(jb(l_ch == (-1))) {
                 break;
             }
-            jm_write_1(l_buffer, l_ch);
+            jm_write_1__hI(l_buffer, l_ch);
             if jexc != 0 { break; }
         }
         if jexc != 0 { return 0; }
-        var l_decrypted: i64 = jm_decrypt_1(l_cryptInterface, jm_toByteArray_0(l_buffer));
+        var l_decrypted: i64 = jm_decrypt_1__hU(l_cryptInterface, jm_toByteArray_0(l_buffer));
         if jexc != 0 { return 0; }
         var l_decryptedString: i64 = jr_newString1(l_decrypted);
         if jexc != 0 { return 0; }
-        var l_index: i64 = jm_indexOf_1(l_decryptedString, BasicCryptUtil__uget_XML_START(this));
+        var l_index: i64 = jm_indexOf_1__hS(l_decryptedString, BasicCryptUtil__uget_XML_START(this));
         if jexc != 0 { return 0; }
         if jt(jb(l_index > 0)) {
-            l_decryptedString = jm_substring_1(l_decryptedString, l_index);
+            l_decryptedString = jm_substring_1__hI(l_decryptedString, l_index);
             if jexc != 0 { return 0; }
         }
-        return ByteArrayInputStream__new_1(jm_getByteArray_1(BasicCryptUtil__uget_tsUtil(this), l_decryptedString));
+        return ByteArrayInputStream__new_1(jm_getByteArray_1__hS(BasicCryptUtil__uget_tsUtil(this), l_decryptedString));
     return 0;
 }
 

@@ -54,7 +54,7 @@ recursive fn GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0(this: i64) 
 recursive fn GameKeyCompleteMotionGestureInputEvent__m_update_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
         GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, l_gameKeyEvent);
     return 0;
@@ -63,7 +63,7 @@ recursive fn GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0(this: i
         return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this);
     return 0;
 }
-recursive fn GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1(this: i64, p_gameKey: i64) -> i64 {
+recursive fn GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(this: i64, p_gameKey: i64) -> i64 {
     var l_gameKey: i64 = p_gameKey;
         GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, l_gameKey);
     return 0;

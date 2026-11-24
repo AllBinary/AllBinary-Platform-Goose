@@ -29,11 +29,11 @@ recursive fn ARectangleFilledAnimation__new_0() -> i64 {
 recursive fn ARectangleFilledAnimation__m_nextFrame_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn ARectangleFilledAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_unusedX: i64, p_unusedY: i64) -> i64 {
+recursive fn ARectangleFilledAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_unusedX: i64, p_unusedY: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_unusedX: i64 = p_unusedX;
     var l_unusedY: i64 = p_unusedY;
-        RectangleFilledAnimation__m_paintXY_3(this, l_graphics, ARectangleFilledAnimation__uget_x(this), ARectangleFilledAnimation__uget_y(this));
+        RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, ARectangleFilledAnimation__uget_x(this), ARectangleFilledAnimation__uget_y(this));
         if jexc != 0 { return 0; }
     return 0;
 }

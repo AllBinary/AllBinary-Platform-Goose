@@ -43,15 +43,15 @@ recursive fn ResourceRelativeRelationshipFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ResourceRelativeRelationshipFactory__m_init_1(this: i64, p_level: i64) -> i64 {
+recursive fn ResourceRelativeRelationshipFactory__m_init_1__pI(this: i64, p_level: i64) -> i64 {
     var l_level: i64 = p_level;
-        jm_setInitialized_1(this, 1);
+        jm_setInitialized_1__hZ(this, 1);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1(this: i64, p_resource: i64) -> i64 {
+recursive fn ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1__pS(this: i64, p_resource: i64) -> i64 {
     var l_resource: i64 = p_resource;
-        var l_listCanBeNull: i64 = jm_get_1(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource);
+        var l_listCanBeNull: i64 = jm_get_1__hS(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource);
         if jexc != 0 { return 0; }
         if jt(jb(l_listCanBeNull == 0)) {
             return jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this));
@@ -59,22 +59,22 @@ recursive fn ResourceRelativeRelationshipFactory__m_getResourceRelativeRelations
         return l_listCanBeNull;
     return 0;
 }
-recursive fn ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2(this: i64, p_resource: i64, p_hardPoint: i64) -> i64 {
+recursive fn ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO(this: i64, p_resource: i64, p_hardPoint: i64) -> i64 {
     var l_resource: i64 = p_resource;
     var l_hardPoint: i64 = p_hardPoint;
-        var l_list: i64 = jm_getResourceRelativeRelationshipList_1(this, l_resource);
+        var l_list: i64 = jm_getResourceRelativeRelationshipList_1__hS(this, l_resource);
         if jexc != 0 { return 0; }
         if jt(jb(l_list == jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this)))) {
             l_list = BasicArrayListD__new_0();
             if jexc != 0 { return 0; }
         }
-        jm_add_1(l_list, l_hardPoint);
+        jm_add_1__hO(l_list, l_hardPoint);
         if jexc != 0 { return 0; }
-        jm_put_2(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list);
+        jm_put_2__hSO(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn ResourceRelativeRelationshipFactory__m_isLoadingLevel_1(this: i64, p_level: i64) -> i64 {
+recursive fn ResourceRelativeRelationshipFactory__m_isLoadingLevel_1__pI(this: i64, p_level: i64) -> i64 {
     var l_level: i64 = p_level;
         return 0;
     return 0;
@@ -83,7 +83,7 @@ recursive fn ResourceRelativeRelationshipFactory__m_isFeature_0(this: i64) -> i6
         return 0;
     return 0;
 }
-recursive fn ResourceRelativeRelationshipFactory__m_setInitialized_1(this: i64, p_initialized: i64) -> i64 {
+recursive fn ResourceRelativeRelationshipFactory__m_setInitialized_1__pZ(this: i64, p_initialized: i64) -> i64 {
     var l_initialized: i64 = p_initialized;
         ResourceRelativeRelationshipFactory__uset_initialized(this, l_initialized);
     return 0;

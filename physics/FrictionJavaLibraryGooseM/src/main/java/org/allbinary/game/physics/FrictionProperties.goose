@@ -39,10 +39,10 @@ recursive fn FrictionProperties__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn FrictionProperties__m_friction_2(this: i64, p_velocityProperties: i64, p_nominator: i64) -> i64 {
+recursive fn FrictionProperties__m_friction_2__pOI(this: i64, p_velocityProperties: i64, p_nominator: i64) -> i64 {
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_nominator: i64 = p_nominator;
-        jm_reduce_3(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0());
+        jm_reduce_3__hOII(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0());
         if jexc != 0 { return 0; }
     return 0;
 }

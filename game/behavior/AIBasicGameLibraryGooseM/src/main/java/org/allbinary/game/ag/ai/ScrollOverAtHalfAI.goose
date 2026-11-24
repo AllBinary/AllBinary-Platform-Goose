@@ -41,7 +41,7 @@ recursive fn ScrollOverAtHalfAI__new_2(p_ownerLayerInterface: i64, p_gameInput: 
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ScrollOverAtHalfAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn ScrollOverAtHalfAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         var l_ownerLayerInterface: i64 = jm_getOwnerLayerInterface_0(this);
         if jexc != 0 { return 0; }
@@ -56,19 +56,19 @@ recursive fn ScrollOverAtHalfAI__m_processAI_1(this: i64, p_allBinaryLayerManage
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
         if jt(jb(l_x > ji(jm_getLastWidth_0(l_displayInfo) - l_halfWidth))) {
-            jm_setPosition_3(l_ownerLayerInterface, ji(l_halfWidth + 1), l_y, jm_getZP_0(l_ownerLayerInterface));
+            jm_setPosition_3__hIII(l_ownerLayerInterface, ji(l_halfWidth + 1), l_y, jm_getZP_0(l_ownerLayerInterface));
             if jexc != 0 { return 0; }
         }
         if jt(jb(l_y > ji(jm_getLastHeight_0(l_displayInfo) - l_halfHeight))) {
-            jm_setPosition_3(l_ownerLayerInterface, l_x, ji(l_halfHeight + 1), jm_getZP_0(l_ownerLayerInterface));
+            jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, ji(l_halfHeight + 1), jm_getZP_0(l_ownerLayerInterface));
             if jexc != 0 { return 0; }
         }
         if jt(jb(l_x < ji(0 - l_halfWidth))) {
-            jm_setPosition_3(l_ownerLayerInterface, ji(jm_getLastWidth_0(l_displayInfo) - l_halfWidth), l_y, jm_getZP_0(l_ownerLayerInterface));
+            jm_setPosition_3__hIII(l_ownerLayerInterface, ji(jm_getLastWidth_0(l_displayInfo) - l_halfWidth), l_y, jm_getZP_0(l_ownerLayerInterface));
             if jexc != 0 { return 0; }
         }
         if jt(jb(l_y < ji(0 - l_halfHeight))) {
-            jm_setPosition_3(l_ownerLayerInterface, l_x, ji(jm_getLastHeight_0(l_displayInfo) - l_halfHeight), jm_getZP_0(l_ownerLayerInterface));
+            jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, ji(jm_getLastHeight_0(l_displayInfo) - l_halfHeight), jm_getZP_0(l_ownerLayerInterface));
             if jexc != 0 { return 0; }
         }
     return 0;

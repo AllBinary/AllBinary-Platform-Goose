@@ -51,21 +51,21 @@ recursive fn Vertex__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_positionStrings: i64 = PositionStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
+        jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_0(Vertex__uget_x(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(Vertex__uget_x(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
+        jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_0(Vertex__uget_y(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(Vertex__uget_y(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
+        jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_0(Vertex__uget_z(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(Vertex__uget_z(this)));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

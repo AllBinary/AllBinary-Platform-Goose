@@ -39,17 +39,17 @@ recursive fn HealLayer__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HealLayer__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn HealLayer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }
-recursive fn HealLayer__m_visit_1(this: i64, p_healthInterface: i64) -> i64 {
+recursive fn HealLayer__m_visit_1__pO(this: i64, p_healthInterface: i64) -> i64 {
     var l_healthInterface: i64 = p_healthInterface;
         if jt(jm_isAlive_0(l_healthInterface)) {
             jm_healMax_0(l_healthInterface);
             if jexc != 0 { return 0; }
         } else {
-            jm_putF_3(HealLayer__uget_logUtil(this), jr_str("Heal attempt on dead: Does not currently occur"), this, jr_str("visit"));
+            jm_putF_3__hSOS(HealLayer__uget_logUtil(this), jr_str("Heal attempt on dead: Does not currently occur"), this, jr_str("visit"));
             if jexc != 0 { return 0; }
         }
     return 0;

@@ -41,7 +41,7 @@ recursive fn UniformTextureOpenGLProcessor__new_2(p_shaderComposite: i64, p_hand
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn UniformTextureOpenGLProcessor__m_process_3(this: i64, p_gl: i64, p_unused: i64, p_index: i64) -> i64 {
+recursive fn UniformTextureOpenGLProcessor__m_process_3__pOOI(this: i64, p_gl: i64, p_unused: i64, p_index: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_unused: i64 = p_unused;
     var l_index: i64 = p_index;

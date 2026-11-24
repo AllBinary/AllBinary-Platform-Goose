@@ -40,11 +40,11 @@ recursive fn SpecialAnalogRightGameInputProcessor__new_1(p_collidableDestroyable
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SpecialAnalogRightGameInputProcessor__m_processAnalog_3(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64, p_xAnalogValue: i64) -> i64 {
+recursive fn SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64, p_xAnalogValue: i64) -> i64 {
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     var l_xAnalogValue: i64 = p_xAnalogValue;
-        jm_rightAnalog_1(SpecialAnalogRightGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_xAnalogValue);
+        jm_rightAnalog_1__hI(SpecialAnalogRightGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_xAnalogValue);
         if jexc != 0 { return 0; }
     return 0;
 }

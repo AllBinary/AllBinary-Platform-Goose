@@ -58,19 +58,19 @@ recursive fn SystemProperties__new_0() -> i64 {
     return this;
 }
 recursive fn SystemProperties__m_getName_0(this: i64) -> i64 {
-        return System__s_getProperty_1(SystemProperties__uget_OS_NAME(this));
+        return System__s_getProperty_1__hS(SystemProperties__uget_OS_NAME(this));
     return 0;
 }
 recursive fn SystemProperties__m_getArch_0(this: i64) -> i64 {
-        return System__s_getProperty_1(SystemProperties__uget_OS_ARCH(this));
+        return System__s_getProperty_1__hS(SystemProperties__uget_OS_ARCH(this));
     return 0;
 }
 recursive fn SystemProperties__m_getVersion_0(this: i64) -> i64 {
-        return System__s_getProperty_1(SystemProperties__uget_OS_VERSION(this));
+        return System__s_getProperty_1__hS(SystemProperties__uget_OS_VERSION(this));
     return 0;
 }
 recursive fn SystemProperties__m_getUserHomePath_0(this: i64) -> i64 {
-        return System__s_getProperty_1(SystemProperties__uget_USER_HOME(this));
+        return System__s_getProperty_1__hS(SystemProperties__uget_USER_HOME(this));
     return 0;
 }
 

@@ -30,7 +30,7 @@ recursive fn NoGyroSensor__init_0(this: i64) -> i64 {
     AllBinaryOrientationSensor__init_0(this);
     if jexc != 0 { return 0; }
     NoGyroSensor__initFields(this);
-        jm_putF_3(NoGyroSensor__uget_logUtil(this), jgetf_START(NoGyroSensor__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(NoGyroSensor__uget_commonStrings(this)));
+        jm_putF_3__hSOS(NoGyroSensor__uget_logUtil(this), jgetf_START(NoGyroSensor__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(NoGyroSensor__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

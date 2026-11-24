@@ -42,7 +42,7 @@ recursive fn HudTimer__init_1(this: i64, p_maxTime: i64) -> i64 {
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HudTimer__initFields(this);
-        HudTimer__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1(l_maxTime));
+        HudTimer__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(l_maxTime));
         if jexc != 0 { return 0; }
         HudTimer__uset_maxTime(this, l_maxTime);
     return 0;
@@ -75,19 +75,19 @@ recursive fn HudTimer__m_update_0(this: i64) -> i64 {
                 HudTimer__uset_hundrethsString(this, HudTimer__uget_MAX(this));
             }
         } else if jt(jb(l_lastLowerTime != HudTimer__uget_hundredthTime(this))) {
-            HudTimer__uset_hundrethsString(this, jm_getCharArray_1(HudTimer__uget_primitiveLongUtil(this), ji(HudTimer__uget_hundredthTime(this))));
+            HudTimer__uset_hundrethsString(this, jm_getCharArray_1__hI(HudTimer__uget_primitiveLongUtil(this), ji(HudTimer__uget_hundredthTime(this))));
             if jexc != 0 { return 0; }
             HudTimer__uset_totalDigits(this, jm_getCurrentTotalDigits_0(HudTimer__uget_primitiveLongUtil(this)));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn HudTimer__m_reduce_1(this: i64, p_value: i64) -> i64 {
+recursive fn HudTimer__m_reduce_1__pI(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         HudTimer__uset_modifier(this, jlsub(HudTimer__uget_modifier(this), l_value));
     return 0;
 }
-recursive fn HudTimer__m_add_1(this: i64, p_value: i64) -> i64 {
+recursive fn HudTimer__m_add_1__pI(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         HudTimer__uset_modifier(this, jladd(HudTimer__uget_modifier(this), l_value));
     return 0;

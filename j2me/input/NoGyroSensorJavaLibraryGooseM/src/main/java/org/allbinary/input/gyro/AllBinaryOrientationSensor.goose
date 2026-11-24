@@ -33,7 +33,7 @@ recursive fn AllBinaryOrientationSensor__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinaryOrientationSensor__m_setListener_1(this: i64, p_completeMotionGestureInputEventListenerInterface: i64) -> i64 {
+recursive fn AllBinaryOrientationSensor__m_setListener_1__pO(this: i64, p_completeMotionGestureInputEventListenerInterface: i64) -> i64 {
     var l_completeMotionGestureInputEventListenerInterface: i64 = p_completeMotionGestureInputEventListenerInterface;
         AllBinaryOrientationSensor__uset_listener(this, l_completeMotionGestureInputEventListenerInterface);
     return 0;

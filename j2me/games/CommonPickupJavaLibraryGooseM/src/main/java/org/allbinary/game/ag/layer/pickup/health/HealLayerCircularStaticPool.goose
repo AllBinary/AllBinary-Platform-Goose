@@ -32,7 +32,7 @@ recursive fn HealLayerCircularStaticPool__init_2(this: i64, p_allbinaryLayerFact
     AllBinaryLayerCircularPool__init_0(this);
     if jexc != 0 { return 0; }
     HealLayerCircularStaticPool__initFields(this);
-        AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2(this, l_allbinaryLayerFactoryInterface, l_total);
+        AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -43,14 +43,14 @@ recursive fn HealLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HealLayerCircularStaticPool__m_visit_1(this: i64, p_sourceLayerInterface: i64) -> i64 {
+recursive fn HealLayerCircularStaticPool__m_visit_1__pO(this: i64, p_sourceLayerInterface: i64) -> i64 {
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
         var l_healLayer: i64 = jm_getNextInstance_0(this);
         if jexc != 0 { return 0; }
         var l_healthInterfaceCompositeInterface: i64 = l_sourceLayerInterface;
         var l_healthInterface: i64 = jm_getHealthInterface_0(l_healthInterfaceCompositeInterface);
         if jexc != 0 { return 0; }
-        jm_visit_1(l_healLayer, l_healthInterface);
+        jm_visit_1__hO(l_healLayer, l_healthInterface);
         if jexc != 0 { return 0; }
     return 0;
 }

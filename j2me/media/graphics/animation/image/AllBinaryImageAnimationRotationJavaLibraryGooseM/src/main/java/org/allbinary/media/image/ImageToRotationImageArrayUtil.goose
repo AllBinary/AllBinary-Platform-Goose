@@ -48,7 +48,7 @@ recursive fn ImageToRotationImageArrayUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ImageToRotationImageArrayUtil__m_generate_3(this: i64, p_image: i64, p_angleIncrement: i64, p_totalAngle: i64) -> i64 {
+recursive fn ImageToRotationImageArrayUtil__m_generate_3__pOII(this: i64, p_image: i64, p_angleIncrement: i64, p_totalAngle: i64) -> i64 {
     var l_image: i64 = p_image;
     var l_angleIncrement: i64 = p_angleIncrement;
     var l_totalAngle: i64 = p_totalAngle;
@@ -61,14 +61,14 @@ recursive fn ImageToRotationImageArrayUtil__m_generate_3(this: i64, p_image: i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 1;
-            var jfirst_N66002 = true;
+            var jfirst_N66414 = true;
             loop {
-                if !jfirst_N66002 {
+                if !jfirst_N66414 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66002 = false;
+                jfirst_N66414 = false;
                 if !jt(jb(l_index < l_totalFrames)) { break; }
-            jr_aset(l_imageArray, l_index, jm_createRotatedImage_2(l_imageRotationUtil, l_image, ji(l_index * l_angleIncrement)));
+            jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji(l_index * l_angleIncrement)));
             if jexc != 0 { break; }
             }
         }

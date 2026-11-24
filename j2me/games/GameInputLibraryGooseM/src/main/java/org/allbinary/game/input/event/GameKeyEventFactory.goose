@@ -70,17 +70,17 @@ recursive fn GameKeyEventFactory__m_init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = GameKeyEventFactory__uget_MAX_SOURCES(this);
-            var jfirst_N67202 = true;
+            var jfirst_N67212 = true;
             loop {
-                jfirst_N67202 = false;
+                jfirst_N67212 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             if true {
                 var l_index2: i64 = l_size;
-                var jfirst_N67210 = true;
+                var jfirst_N67220 = true;
                 loop {
-                    jfirst_N67210 = false;
+                    jfirst_N67220 = false;
                     if !jt(jb(jr_predec(l_index2) >= 0)) { break; }
-                jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2));
+                jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3__hUII(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2));
                 if jexc != 0 { break; }
                 }
             }
@@ -90,7 +90,7 @@ recursive fn GameKeyEventFactory__m_init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GameKeyEventFactory__m_getInstanceForKey_2(this: i64, p_anyType: i64, p_key: i64) -> i64 {
+recursive fn GameKeyEventFactory__m_getInstanceForKey_2__pOI(this: i64, p_anyType: i64, p_key: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
     var l_key: i64 = p_key;
         var l_gameKeyEvent: i64 = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), l_key);
@@ -98,7 +98,7 @@ recursive fn GameKeyEventFactory__m_getInstanceForKey_2(this: i64, p_anyType: i6
         return l_gameKeyEvent;
     return 0;
 }
-recursive fn GameKeyEventFactory__m_getInstanceForInput_2(this: i64, p_anyType: i64, p_input: i64) -> i64 {
+recursive fn GameKeyEventFactory__m_getInstanceForInput_2__pOO(this: i64, p_anyType: i64, p_input: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
     var l_input: i64 = p_input;
         var l_gameKeyEvent: i64 = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), jm_getId_0(l_input));

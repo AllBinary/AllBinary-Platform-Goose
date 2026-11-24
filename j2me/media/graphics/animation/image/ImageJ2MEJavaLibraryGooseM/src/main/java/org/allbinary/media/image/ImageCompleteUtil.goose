@@ -47,7 +47,7 @@ recursive fn ImageCompleteUtil__s_getInstance_0() -> i64 {
         return ImageCompleteUtil__sget_instance();
     return 0;
 }
-recursive fn ImageCompleteUtil__m_waitForImage_2(this: i64, p_image: i64, p_name: i64) -> i64 {
+recursive fn ImageCompleteUtil__m_waitForImage_2__pOS(this: i64, p_image: i64, p_name: i64) -> i64 {
     var l_image: i64 = p_image;
     var l_name: i64 = p_name;
     return 0;

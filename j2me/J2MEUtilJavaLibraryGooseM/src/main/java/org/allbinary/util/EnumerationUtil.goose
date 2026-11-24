@@ -47,22 +47,22 @@ recursive fn EnumerationUtil__s_getInstance_0() -> i64 {
         return EnumerationUtil__sget_instance();
     return 0;
 }
-recursive fn EnumerationUtil__m_hasMoreElements_1(this: i64, p_enumeration: i64) -> i64 {
+recursive fn EnumerationUtil__m_hasMoreElements_1__pO(this: i64, p_enumeration: i64) -> i64 {
     var l_enumeration: i64 = p_enumeration;
         return jm_hasMoreElements_0(l_enumeration);
     return 0;
 }
-recursive fn EnumerationUtil__m_nextElement_1(this: i64, p_enumeration: i64) -> i64 {
+recursive fn EnumerationUtil__m_nextElement_1__pO(this: i64, p_enumeration: i64) -> i64 {
     var l_enumeration: i64 = p_enumeration;
         return jm_nextElement_0(l_enumeration);
     return 0;
 }
-recursive fn EnumerationUtil__m_getAsArray_1(this: i64, p_enumeration: i64) -> i64 {
+recursive fn EnumerationUtil__m_getAsArray_1__pO(this: i64, p_enumeration: i64) -> i64 {
     var l_enumeration: i64 = p_enumeration;
         var l_basicArrayList: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
-        while jt(jm_hasMoreElements_1(this, l_enumeration)) {
-            jm_add_1(l_basicArrayList, jm_nextElement_1(this, l_enumeration));
+        while jt(jm_hasMoreElements_1__hO(this, l_enumeration)) {
+            jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration));
             if jexc != 0 { break; }
         }
         if jexc != 0 { return 0; }

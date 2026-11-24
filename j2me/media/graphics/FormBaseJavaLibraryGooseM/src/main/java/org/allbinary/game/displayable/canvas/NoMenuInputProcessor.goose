@@ -48,15 +48,15 @@ recursive fn NoMenuInputProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NoMenuInputProcessor__m_onDownGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn NoMenuInputProcessor__m_onUpGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn NoMenuInputProcessor__m_onMotionGestureEvent_1(this: i64, p_motionGestureEvent: i64) -> i64 {
+recursive fn NoMenuInputProcessor__m_onMotionGestureEvent_1__pO(this: i64, p_motionGestureEvent: i64) -> i64 {
     var l_motionGestureEvent: i64 = p_motionGestureEvent;
     return 0;
 }

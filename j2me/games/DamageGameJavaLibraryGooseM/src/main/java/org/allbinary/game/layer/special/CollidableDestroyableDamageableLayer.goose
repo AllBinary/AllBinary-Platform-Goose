@@ -79,11 +79,11 @@ recursive fn CollidableDestroyableDamageableLayer__new_4(p_groupInterface: i64, 
     return this;
 }
 recursive fn CollidableDestroyableDamageableLayer__m_initPosition_0(this: i64) -> i64 {
-        jm_setPosition_3(this, CollidableDestroyableDamageableLayer__uget_initX(this), CollidableDestroyableDamageableLayer__uget_initY(this), CollidableDestroyableDamageableLayer__uget_initZ(this));
+        jm_setPosition_3__hIII(this, CollidableDestroyableDamageableLayer__uget_initX(this), CollidableDestroyableDamageableLayer__uget_initY(this), CollidableDestroyableDamageableLayer__uget_initZ(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_initPositionXYZ_3(this: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;
@@ -92,20 +92,20 @@ recursive fn CollidableDestroyableDamageableLayer__m_initPositionXYZ_3(this: i64
         CollidableDestroyableDamageableLayer__uset_initZ(this, l_z);
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        CollidableCompositeLayer__m_paint_1(this, l_graphics);
+        CollidableCompositeLayer__m_paint_1__hO(this, l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_damage_2(this: i64, p_damage: i64, p_damageType: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_damage_2__pII(this: i64, p_damage: i64, p_damageType: i64) -> i64 {
     var l_damage: i64 = p_damage;
     var l_damageType: i64 = p_damageType;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CollidableDestroyableDamageableLayer__uget_commonStrings(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_getDamage_1(this: i64, p_damageType: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_getDamage_1__pI(this: i64, p_damageType: i64) -> i64 {
     var l_damageType: i64 = p_damageType;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CollidableDestroyableDamageableLayer__uget_commonStrings(this))));
         if jexc != 0 { return 0; }
@@ -120,12 +120,12 @@ recursive fn CollidableDestroyableDamageableLayer__m_getGroupInterface_0(this: i
         return CollidableDestroyableDamageableLayer__uget_groupInterface(this);
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_setGroupInterface_1(this: i64, p_teamInterface: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA(this: i64, p_teamInterface: i64) -> i64 {
     var l_teamInterface: i64 = p_teamInterface;
         CollidableDestroyableDamageableLayer__uset_groupInterface(this, l_teamInterface);
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1(this: i64, p_allBinaryGameLayerManager: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO(this: i64, p_allBinaryGameLayerManager: i64) -> i64 {
     var l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
         CollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager);
         if jt(jb(CollidableDestroyableDamageableLayer__uget_allBinaryGameLayerManagerP(this) == 0)) {
@@ -138,7 +138,7 @@ recursive fn CollidableDestroyableDamageableLayer__m_isReadyForExplosion_0(this:
         return CollidableDestroyableDamageableLayer__uget_readyForExplosion(this);
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_setReadyForExplosion_1(this: i64, p_isReadyForExplosion: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_setReadyForExplosion_1__pZ(this: i64, p_isReadyForExplosion: i64) -> i64 {
     var l_isReadyForExplosion: i64 = p_isReadyForExplosion;
         CollidableDestroyableDamageableLayer__uset_readyForExplosion(this, l_isReadyForExplosion);
     return 0;
@@ -177,65 +177,65 @@ recursive fn CollidableDestroyableDamageableLayer__m_strafeLeft_0(this: i64) -> 
 recursive fn CollidableDestroyableDamageableLayer__m_strafeRight_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_fire_2(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_fire_2__pOO(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_special1_2(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_special1_2__pOO(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_special2_2(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_special2_2__pOO(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_special3_2(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_special3_2__pOO(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_special4_2(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_special4_2__pOO(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_special5_2(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_special5_2__pOO(this: i64, p_layerManager: i64, p_gameKeyEvent: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_upAnalog_1(this: i64, p_yAnalogValue: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_upAnalog_1__pI(this: i64, p_yAnalogValue: i64) -> i64 {
     var l_yAnalogValue: i64 = p_yAnalogValue;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_downAnalog_1(this: i64, p_yAnalogValue: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_downAnalog_1__pI(this: i64, p_yAnalogValue: i64) -> i64 {
     var l_yAnalogValue: i64 = p_yAnalogValue;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_rightAnalog_1(this: i64, p_xAnalogValue: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_rightAnalog_1__pI(this: i64, p_xAnalogValue: i64) -> i64 {
     var l_xAnalogValue: i64 = p_xAnalogValue;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_leftAnalog_1(this: i64, p_xAnalogValue: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI(this: i64, p_xAnalogValue: i64) -> i64 {
     var l_xAnalogValue: i64 = p_xAnalogValue;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_rightTrigger_3(this: i64, p_layerManager: i64, p_gameKeyEvent: i64, p_xAnalogValue: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI(this: i64, p_layerManager: i64, p_gameKeyEvent: i64, p_xAnalogValue: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     var l_xAnalogValue: i64 = p_xAnalogValue;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_leftTrigger_3(this: i64, p_layerManager: i64, p_gameKeyEvent: i64, p_xAnalogValue: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI(this: i64, p_layerManager: i64, p_gameKeyEvent: i64, p_xAnalogValue: i64) -> i64 {
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     var l_xAnalogValue: i64 = p_xAnalogValue;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_onDestroyed_1(this: i64, p_destroyedEvent: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO(this: i64, p_destroyedEvent: i64) -> i64 {
     var l_destroyedEvent: i64 = p_destroyedEvent;
     return 0;
 }
@@ -243,16 +243,16 @@ recursive fn CollidableDestroyableDamageableLayer__m_getPickupBehavior_0(this: i
         return CollidableDestroyableDamageableLayer__uget_pickupBehavior(this);
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_setPickupBehavior_1(this: i64, p_pickupBehavior: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO(this: i64, p_pickupBehavior: i64) -> i64 {
     var l_pickupBehavior: i64 = p_pickupBehavior;
         CollidableDestroyableDamageableLayer__uset_pickupBehavior(this, l_pickupBehavior);
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_addPart_1(this: i64, p_pickedUpLayerInterfaceFactoryInterface: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_addPart_1__pO(this: i64, p_pickedUpLayerInterfaceFactoryInterface: i64) -> i64 {
     var l_pickedUpLayerInterfaceFactoryInterface: i64 = p_pickedUpLayerInterfaceFactoryInterface;
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1(this: i64, p_partInterfaceArray: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(this: i64, p_partInterfaceArray: i64) -> i64 {
     var l_partInterfaceArray: i64 = p_partInterfaceArray;
         CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP(this, l_partInterfaceArray);
     return 0;
@@ -261,31 +261,31 @@ recursive fn CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0(thi
         return CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP(this);
     return 0;
 }
-recursive fn CollidableDestroyableDamageableLayer__m_toStringAppend_1(this: i64, p_stringBuffer: i64) -> i64 {
+recursive fn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i64) -> i64 {
     var l_stringBuffer: i64 = p_stringBuffer;
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_positionStrings: i64 = PositionStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        CollidableCompositeLayer__m_toStringAppend_1(this, l_stringBuffer);
+        CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
         if jexc != 0 { return 0; }
         var l_groupInterfaceArray: i64 = jm_getGroupInterface_0(this);
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_groupInterfaceArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N77439 = true;
+            var jfirst_N78653 = true;
             loop {
-                if !jfirst_N77439 {
+                if !jfirst_N78653 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77439 = false;
+                jfirst_N78653 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jm_append_1(l_stringBuffer, jm_toString_0(jr_aget(l_groupInterfaceArray, l_index)));
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(l_groupInterfaceArray, l_index)));
             if jexc != 0 { break; }
-            jm_append_1(l_stringBuffer, jgetf_COMMA(l_commonSeps));
+            jm_append_1__hS(l_stringBuffer, jgetf_COMMA(l_commonSeps));
             if jexc != 0 { break; }
             }
         }
@@ -293,41 +293,41 @@ recursive fn CollidableDestroyableDamageableLayer__m_toStringAppend_1(this: i64,
         var l_pickupBehavior: i64 = jm_getPickupBehavior_0(this);
         if jexc != 0 { return 0; }
         if jt(jb(l_pickupBehavior != 0)) {
-            jm_append_1(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+            jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jm_toString_0(l_pickupBehavior));
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_pickupBehavior));
             if jexc != 0 { return 0; }
         }
-        jm_append_1(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, CollidableDestroyableDamageableLayer__sget_READYFOREXPLOSION());
+        jm_append_1__hS(l_stringBuffer, CollidableDestroyableDamageableLayer__sget_READYFOREXPLOSION());
         if jexc != 0 { return 0; }
-        jm_appendboolean_1(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_readyForExplosion(this));
+        jm_appendboolean_1__hZ(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_readyForExplosion(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_INIT(CollidableDestroyableDamageableLayer__uget_commonStrings(this)));
+        jm_append_1__hS(l_stringBuffer, jgetf_INIT(CollidableDestroyableDamageableLayer__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
+        jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initX(this));
+        jm_appendint_1__hI(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initX(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
+        jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initX(this));
+        jm_appendint_1__hI(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initX(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
+        jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initZ(this));
+        jm_appendint_1__hI(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initZ(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CollidableDestroyableDamageableLayer__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_toStringAppend_1(this, l_stringBuffer);
+        jm_toStringAppend_1__hO(this, l_stringBuffer);
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

@@ -50,7 +50,7 @@ recursive fn BasicUserRoles__s_getInstance_0() -> i64 {
         return BasicUserRoles__sget_instance();
     return 0;
 }
-recursive fn BasicUserRoles__m_getRole_1(this: i64, p_role: i64) -> i64 {
+recursive fn BasicUserRoles__m_getRole_1__pS(this: i64, p_role: i64) -> i64 {
     var l_role: i64 = p_role;
         var l_roleVector: i64 = jm_getAll_0(this);
         if jexc != 0 { return 0; }
@@ -58,16 +58,16 @@ recursive fn BasicUserRoles__m_getRole_1(this: i64, p_role: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66300 = true;
+            var jfirst_N66306 = true;
             loop {
-                if !jfirst_N66300 {
+                if !jfirst_N66306 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66300 = false;
+                jfirst_N66306 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            var l_userRole: i64 = jm_get_1(l_roleVector, l_index);
+            var l_userRole: i64 = jm_get_1__hI(l_roleVector, l_index);
             if jexc != 0 { break; }
-            if jt(jb(jm_compareTo_1(l_role, jm_toString_0(l_userRole)) == 0)) {
+            if jt(jb(jm_compareTo_1__hS(l_role, jm_toString_0(l_userRole)) == 0)) {
                 return l_userRole;
             }
             }

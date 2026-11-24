@@ -50,9 +50,9 @@ recursive fn Health__init_1(this: i64, p_maxHealth: i64) -> i64 {
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Health__initFields(this);
-        jm_setMaxHealth_1(this, l_maxHealth);
+        jm_setMaxHealth_1__hI(this, l_maxHealth);
         if jexc != 0 { return 0; }
-        jm_setHealth_1(this, l_maxHealth);
+        jm_setHealth_1__hI(this, l_maxHealth);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -63,21 +63,21 @@ recursive fn Health__new_1(p_maxHealth: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn Health__m_heal_1(this: i64, p_ahealth: i64) -> i64 {
+recursive fn Health__m_heal_1__pI(this: i64, p_ahealth: i64) -> i64 {
     var l_ahealth: i64 = p_ahealth;
         var l_newHealth: i64 = ji(jm_getHealth_0(this) + l_ahealth);
         if jexc != 0 { return 0; }
         if jt(jb(l_newHealth > jm_getMaxHealth_0(this))) {
-            jm_setHealth_1(this, jm_getMaxHealth_0(this));
+            jm_setHealth_1__hI(this, jm_getMaxHealth_0(this));
             if jexc != 0 { return 0; }
         } else {
-            jm_setHealth_1(this, l_newHealth);
+            jm_setHealth_1__hI(this, l_newHealth);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn Health__m_healMax_0(this: i64) -> i64 {
-        jm_setHealth_1(this, jm_getMaxHealth_0(this));
+        jm_setHealth_1__hI(this, jm_getMaxHealth_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -89,26 +89,26 @@ recursive fn Health__m_isDamaged_0(this: i64) -> i64 {
         }
     return 0;
 }
-recursive fn Health__m_damage_1(this: i64, p_ahealth: i64) -> i64 {
+recursive fn Health__m_damage_1__pI(this: i64, p_ahealth: i64) -> i64 {
     var l_ahealth: i64 = p_ahealth;
         if jt(jb(l_ahealth < 0)) {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jr_str("******* Trying to heal when damaging. Damage: "));
+            jm_append_1__hS(l_stringBuffer, jr_str("******* Trying to heal when damaging. Damage: "));
             if jexc != 0 { return 0; }
-            jm_appendint_1(l_stringBuffer, l_ahealth);
+            jm_appendint_1__hI(l_stringBuffer, l_ahealth);
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+            jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, jm_toString_0(this));
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(this));
             if jexc != 0 { return 0; }
-            ForcedLogUtil__s_log_2(jm_toString_0(l_stringBuffer), this);
+            ForcedLogUtil__s_log_2__hSO(jm_toString_0(l_stringBuffer), this);
             if jexc != 0 { return 0; }
             return 0;
         }
         var l_health: i64 = ji(jm_getHealth_0(this) - l_ahealth);
         if jexc != 0 { return 0; }
-        jm_setHealth_1(this, l_health);
+        jm_setHealth_1__hI(this, l_health);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -124,12 +124,12 @@ recursive fn Health__m_getMaxHealth_0(this: i64) -> i64 {
         return Health__uget_maxHealth(this);
     return 0;
 }
-recursive fn Health__m_setMaxHealth_1(this: i64, p_maxHealth: i64) -> i64 {
+recursive fn Health__m_setMaxHealth_1__pI(this: i64, p_maxHealth: i64) -> i64 {
     var l_maxHealth: i64 = p_maxHealth;
         Health__uset_maxHealth(this, l_maxHealth);
     return 0;
 }
-recursive fn Health__m_setHealth_1(this: i64, p_health: i64) -> i64 {
+recursive fn Health__m_setHealth_1__pI(this: i64, p_health: i64) -> i64 {
     var l_health: i64 = p_health;
         if jt(jb(l_health > jm_getMaxHealth_0(this))) {
             Health__uset_health(this, jm_getMaxHealth_0(this));
@@ -149,7 +149,7 @@ recursive fn Health__m_getHealth_0(this: i64) -> i64 {
         return Health__uget_health(this);
     return 0;
 }
-recursive fn Health__m_addListener_1(this: i64, p_healthGraphic: i64) -> i64 {
+recursive fn Health__m_addListener_1__pO(this: i64, p_healthGraphic: i64) -> i64 {
     var l_healthGraphic: i64 = p_healthGraphic;
         Health__uset_healthListenerInterface(this, l_healthGraphic);
     return 0;
@@ -157,13 +157,13 @@ recursive fn Health__m_addListener_1(this: i64, p_healthGraphic: i64) -> i64 {
 recursive fn Health__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, Health__sget_HEALTH_LABEL());
+        jm_append_1__hS(l_stringBuffer, Health__sget_HEALTH_LABEL());
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, Health__uget_health(this));
+        jm_appendint_1__hI(l_stringBuffer, Health__uget_health(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, Health__sget_MAX_HEALTH_LABEL());
+        jm_append_1__hS(l_stringBuffer, Health__sget_MAX_HEALTH_LABEL());
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, Health__uget_maxHealth(this));
+        jm_appendint_1__hI(l_stringBuffer, Health__uget_maxHealth(this));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

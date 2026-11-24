@@ -29,383 +29,383 @@ recursive fn ABKeyEventWrapper__clinit() -> i64 {
     return 0;
 }
 recursive fn ABKeyEventWrapper__initFields(this: i64) -> i64 {
-    ABKeyEventWrapper__uset_VK_ENTER(this, KeyEvent__sget_VK_ENTER());
+    ABKeyEventWrapper__uset_VK_ENTER(this, AwtKeyEvent__sget_VK_ENTER());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_BACK_SPACE(this, KeyEvent__sget_VK_BACK_SPACE());
+    ABKeyEventWrapper__uset_VK_BACK_SPACE(this, AwtKeyEvent__sget_VK_BACK_SPACE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_TAB(this, KeyEvent__sget_VK_TAB());
+    ABKeyEventWrapper__uset_VK_TAB(this, AwtKeyEvent__sget_VK_TAB());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_CANCEL(this, KeyEvent__sget_VK_CANCEL());
+    ABKeyEventWrapper__uset_VK_CANCEL(this, AwtKeyEvent__sget_VK_CANCEL());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_CLEAR(this, KeyEvent__sget_VK_CLEAR());
+    ABKeyEventWrapper__uset_VK_CLEAR(this, AwtKeyEvent__sget_VK_CLEAR());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_SHIFT(this, KeyEvent__sget_VK_SHIFT());
+    ABKeyEventWrapper__uset_VK_SHIFT(this, AwtKeyEvent__sget_VK_SHIFT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_CONTROL(this, KeyEvent__sget_VK_CONTROL());
+    ABKeyEventWrapper__uset_VK_CONTROL(this, AwtKeyEvent__sget_VK_CONTROL());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_ALT(this, KeyEvent__sget_VK_ALT());
+    ABKeyEventWrapper__uset_VK_ALT(this, AwtKeyEvent__sget_VK_ALT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_PAUSE(this, KeyEvent__sget_VK_PAUSE());
+    ABKeyEventWrapper__uset_VK_PAUSE(this, AwtKeyEvent__sget_VK_PAUSE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_CAPS_LOCK(this, KeyEvent__sget_VK_CAPS_LOCK());
+    ABKeyEventWrapper__uset_VK_CAPS_LOCK(this, AwtKeyEvent__sget_VK_CAPS_LOCK());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_ESCAPE(this, KeyEvent__sget_VK_ESCAPE());
+    ABKeyEventWrapper__uset_VK_ESCAPE(this, AwtKeyEvent__sget_VK_ESCAPE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_SPACE(this, KeyEvent__sget_VK_SPACE());
+    ABKeyEventWrapper__uset_VK_SPACE(this, AwtKeyEvent__sget_VK_SPACE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_PAGE_UP(this, KeyEvent__sget_VK_PAGE_UP());
+    ABKeyEventWrapper__uset_VK_PAGE_UP(this, AwtKeyEvent__sget_VK_PAGE_UP());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_PAGE_DOWN(this, KeyEvent__sget_VK_PAGE_DOWN());
+    ABKeyEventWrapper__uset_VK_PAGE_DOWN(this, AwtKeyEvent__sget_VK_PAGE_DOWN());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_END(this, KeyEvent__sget_VK_END());
+    ABKeyEventWrapper__uset_VK_END(this, AwtKeyEvent__sget_VK_END());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_HOME(this, KeyEvent__sget_VK_HOME());
+    ABKeyEventWrapper__uset_VK_HOME(this, AwtKeyEvent__sget_VK_HOME());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_LEFT(this, KeyEvent__sget_VK_LEFT());
+    ABKeyEventWrapper__uset_VK_LEFT(this, AwtKeyEvent__sget_VK_LEFT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_UP(this, KeyEvent__sget_VK_UP());
+    ABKeyEventWrapper__uset_VK_UP(this, AwtKeyEvent__sget_VK_UP());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_RIGHT(this, KeyEvent__sget_VK_RIGHT());
+    ABKeyEventWrapper__uset_VK_RIGHT(this, AwtKeyEvent__sget_VK_RIGHT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DOWN(this, KeyEvent__sget_VK_DOWN());
+    ABKeyEventWrapper__uset_VK_DOWN(this, AwtKeyEvent__sget_VK_DOWN());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_COMMA(this, KeyEvent__sget_VK_COMMA());
+    ABKeyEventWrapper__uset_VK_COMMA(this, AwtKeyEvent__sget_VK_COMMA());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_MINUS(this, KeyEvent__sget_VK_MINUS());
+    ABKeyEventWrapper__uset_VK_MINUS(this, AwtKeyEvent__sget_VK_MINUS());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_PERIOD(this, KeyEvent__sget_VK_PERIOD());
+    ABKeyEventWrapper__uset_VK_PERIOD(this, AwtKeyEvent__sget_VK_PERIOD());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_SLASH(this, KeyEvent__sget_VK_SLASH());
+    ABKeyEventWrapper__uset_VK_SLASH(this, AwtKeyEvent__sget_VK_SLASH());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_0(this, KeyEvent__sget_VK_0());
+    ABKeyEventWrapper__uset_VK_0(this, AwtKeyEvent__sget_VK_0());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_1(this, KeyEvent__sget_VK_1());
+    ABKeyEventWrapper__uset_VK_1(this, AwtKeyEvent__sget_VK_1());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_2(this, KeyEvent__sget_VK_2());
+    ABKeyEventWrapper__uset_VK_2(this, AwtKeyEvent__sget_VK_2());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_3(this, KeyEvent__sget_VK_3());
+    ABKeyEventWrapper__uset_VK_3(this, AwtKeyEvent__sget_VK_3());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_4(this, KeyEvent__sget_VK_4());
+    ABKeyEventWrapper__uset_VK_4(this, AwtKeyEvent__sget_VK_4());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_5(this, KeyEvent__sget_VK_5());
+    ABKeyEventWrapper__uset_VK_5(this, AwtKeyEvent__sget_VK_5());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_6(this, KeyEvent__sget_VK_6());
+    ABKeyEventWrapper__uset_VK_6(this, AwtKeyEvent__sget_VK_6());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_7(this, KeyEvent__sget_VK_7());
+    ABKeyEventWrapper__uset_VK_7(this, AwtKeyEvent__sget_VK_7());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_8(this, KeyEvent__sget_VK_8());
+    ABKeyEventWrapper__uset_VK_8(this, AwtKeyEvent__sget_VK_8());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_9(this, KeyEvent__sget_VK_9());
+    ABKeyEventWrapper__uset_VK_9(this, AwtKeyEvent__sget_VK_9());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_SEMICOLON(this, KeyEvent__sget_VK_SEMICOLON());
+    ABKeyEventWrapper__uset_VK_SEMICOLON(this, AwtKeyEvent__sget_VK_SEMICOLON());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_EQUALS(this, KeyEvent__sget_VK_EQUALS());
+    ABKeyEventWrapper__uset_VK_EQUALS(this, AwtKeyEvent__sget_VK_EQUALS());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_A(this, KeyEvent__sget_VK_A());
+    ABKeyEventWrapper__uset_VK_A(this, AwtKeyEvent__sget_VK_A());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_B(this, KeyEvent__sget_VK_B());
+    ABKeyEventWrapper__uset_VK_B(this, AwtKeyEvent__sget_VK_B());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_C(this, KeyEvent__sget_VK_C());
+    ABKeyEventWrapper__uset_VK_C(this, AwtKeyEvent__sget_VK_C());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_D(this, KeyEvent__sget_VK_D());
+    ABKeyEventWrapper__uset_VK_D(this, AwtKeyEvent__sget_VK_D());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_E(this, KeyEvent__sget_VK_E());
+    ABKeyEventWrapper__uset_VK_E(this, AwtKeyEvent__sget_VK_E());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F(this, KeyEvent__sget_VK_F());
+    ABKeyEventWrapper__uset_VK_F(this, AwtKeyEvent__sget_VK_F());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_G(this, KeyEvent__sget_VK_G());
+    ABKeyEventWrapper__uset_VK_G(this, AwtKeyEvent__sget_VK_G());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_H(this, KeyEvent__sget_VK_H());
+    ABKeyEventWrapper__uset_VK_H(this, AwtKeyEvent__sget_VK_H());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_I(this, KeyEvent__sget_VK_I());
+    ABKeyEventWrapper__uset_VK_I(this, AwtKeyEvent__sget_VK_I());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_J(this, KeyEvent__sget_VK_J());
+    ABKeyEventWrapper__uset_VK_J(this, AwtKeyEvent__sget_VK_J());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_K(this, KeyEvent__sget_VK_K());
+    ABKeyEventWrapper__uset_VK_K(this, AwtKeyEvent__sget_VK_K());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_L(this, KeyEvent__sget_VK_L());
+    ABKeyEventWrapper__uset_VK_L(this, AwtKeyEvent__sget_VK_L());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_M(this, KeyEvent__sget_VK_M());
+    ABKeyEventWrapper__uset_VK_M(this, AwtKeyEvent__sget_VK_M());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_N(this, KeyEvent__sget_VK_N());
+    ABKeyEventWrapper__uset_VK_N(this, AwtKeyEvent__sget_VK_N());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_O(this, KeyEvent__sget_VK_O());
+    ABKeyEventWrapper__uset_VK_O(this, AwtKeyEvent__sget_VK_O());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_P(this, KeyEvent__sget_VK_P());
+    ABKeyEventWrapper__uset_VK_P(this, AwtKeyEvent__sget_VK_P());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_Q(this, KeyEvent__sget_VK_Q());
+    ABKeyEventWrapper__uset_VK_Q(this, AwtKeyEvent__sget_VK_Q());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_R(this, KeyEvent__sget_VK_R());
+    ABKeyEventWrapper__uset_VK_R(this, AwtKeyEvent__sget_VK_R());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_S(this, KeyEvent__sget_VK_S());
+    ABKeyEventWrapper__uset_VK_S(this, AwtKeyEvent__sget_VK_S());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_T(this, KeyEvent__sget_VK_T());
+    ABKeyEventWrapper__uset_VK_T(this, AwtKeyEvent__sget_VK_T());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_U(this, KeyEvent__sget_VK_U());
+    ABKeyEventWrapper__uset_VK_U(this, AwtKeyEvent__sget_VK_U());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_V(this, KeyEvent__sget_VK_V());
+    ABKeyEventWrapper__uset_VK_V(this, AwtKeyEvent__sget_VK_V());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_W(this, KeyEvent__sget_VK_W());
+    ABKeyEventWrapper__uset_VK_W(this, AwtKeyEvent__sget_VK_W());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_X(this, KeyEvent__sget_VK_X());
+    ABKeyEventWrapper__uset_VK_X(this, AwtKeyEvent__sget_VK_X());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_Y(this, KeyEvent__sget_VK_Y());
+    ABKeyEventWrapper__uset_VK_Y(this, AwtKeyEvent__sget_VK_Y());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_Z(this, KeyEvent__sget_VK_Z());
+    ABKeyEventWrapper__uset_VK_Z(this, AwtKeyEvent__sget_VK_Z());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_OPEN_BRACKET(this, KeyEvent__sget_VK_OPEN_BRACKET());
+    ABKeyEventWrapper__uset_VK_OPEN_BRACKET(this, AwtKeyEvent__sget_VK_OPEN_BRACKET());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_BACK_SLASH(this, KeyEvent__sget_VK_BACK_SLASH());
+    ABKeyEventWrapper__uset_VK_BACK_SLASH(this, AwtKeyEvent__sget_VK_BACK_SLASH());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_CLOSE_BRACKET(this, KeyEvent__sget_VK_CLOSE_BRACKET());
+    ABKeyEventWrapper__uset_VK_CLOSE_BRACKET(this, AwtKeyEvent__sget_VK_CLOSE_BRACKET());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_NUMPAD0(this, KeyEvent__sget_VK_NUMPAD0());
+    ABKeyEventWrapper__uset_VK_NUMPAD0(this, AwtKeyEvent__sget_VK_NUMPAD0());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_NUMPAD1(this, KeyEvent__sget_VK_NUMPAD1());
+    ABKeyEventWrapper__uset_VK_NUMPAD1(this, AwtKeyEvent__sget_VK_NUMPAD1());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_NUMPAD2(this, KeyEvent__sget_VK_NUMPAD2());
+    ABKeyEventWrapper__uset_VK_NUMPAD2(this, AwtKeyEvent__sget_VK_NUMPAD2());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_NUMPAD3(this, KeyEvent__sget_VK_NUMPAD3());
+    ABKeyEventWrapper__uset_VK_NUMPAD3(this, AwtKeyEvent__sget_VK_NUMPAD3());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_NUMPAD4(this, KeyEvent__sget_VK_NUMPAD4());
+    ABKeyEventWrapper__uset_VK_NUMPAD4(this, AwtKeyEvent__sget_VK_NUMPAD4());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_NUMPAD5(this, KeyEvent__sget_VK_NUMPAD5());
+    ABKeyEventWrapper__uset_VK_NUMPAD5(this, AwtKeyEvent__sget_VK_NUMPAD5());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_NUMPAD6(this, KeyEvent__sget_VK_NUMPAD6());
+    ABKeyEventWrapper__uset_VK_NUMPAD6(this, AwtKeyEvent__sget_VK_NUMPAD6());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_NUMPAD7(this, KeyEvent__sget_VK_NUMPAD7());
+    ABKeyEventWrapper__uset_VK_NUMPAD7(this, AwtKeyEvent__sget_VK_NUMPAD7());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_NUMPAD8(this, KeyEvent__sget_VK_NUMPAD8());
+    ABKeyEventWrapper__uset_VK_NUMPAD8(this, AwtKeyEvent__sget_VK_NUMPAD8());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_NUMPAD9(this, KeyEvent__sget_VK_NUMPAD9());
+    ABKeyEventWrapper__uset_VK_NUMPAD9(this, AwtKeyEvent__sget_VK_NUMPAD9());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_MULTIPLY(this, KeyEvent__sget_VK_MULTIPLY());
+    ABKeyEventWrapper__uset_VK_MULTIPLY(this, AwtKeyEvent__sget_VK_MULTIPLY());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_ADD(this, KeyEvent__sget_VK_ADD());
+    ABKeyEventWrapper__uset_VK_ADD(this, AwtKeyEvent__sget_VK_ADD());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_SEPARATER(this, KeyEvent__sget_VK_SEPARATER());
+    ABKeyEventWrapper__uset_VK_SEPARATER(this, AwtKeyEvent__sget_VK_SEPARATER());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_SEPARATOR(this, KeyEvent__sget_VK_SEPARATOR());
+    ABKeyEventWrapper__uset_VK_SEPARATOR(this, AwtKeyEvent__sget_VK_SEPARATOR());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_SUBTRACT(this, KeyEvent__sget_VK_SUBTRACT());
+    ABKeyEventWrapper__uset_VK_SUBTRACT(this, AwtKeyEvent__sget_VK_SUBTRACT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DECIMAL(this, KeyEvent__sget_VK_DECIMAL());
+    ABKeyEventWrapper__uset_VK_DECIMAL(this, AwtKeyEvent__sget_VK_DECIMAL());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DIVIDE(this, KeyEvent__sget_VK_DIVIDE());
+    ABKeyEventWrapper__uset_VK_DIVIDE(this, AwtKeyEvent__sget_VK_DIVIDE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DELETE(this, KeyEvent__sget_VK_DELETE());
+    ABKeyEventWrapper__uset_VK_DELETE(this, AwtKeyEvent__sget_VK_DELETE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_NUM_LOCK(this, KeyEvent__sget_VK_NUM_LOCK());
+    ABKeyEventWrapper__uset_VK_NUM_LOCK(this, AwtKeyEvent__sget_VK_NUM_LOCK());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_SCROLL_LOCK(this, KeyEvent__sget_VK_SCROLL_LOCK());
+    ABKeyEventWrapper__uset_VK_SCROLL_LOCK(this, AwtKeyEvent__sget_VK_SCROLL_LOCK());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F1(this, KeyEvent__sget_VK_F1());
+    ABKeyEventWrapper__uset_VK_F1(this, AwtKeyEvent__sget_VK_F1());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F2(this, KeyEvent__sget_VK_F2());
+    ABKeyEventWrapper__uset_VK_F2(this, AwtKeyEvent__sget_VK_F2());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F3(this, KeyEvent__sget_VK_F3());
+    ABKeyEventWrapper__uset_VK_F3(this, AwtKeyEvent__sget_VK_F3());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F4(this, KeyEvent__sget_VK_F4());
+    ABKeyEventWrapper__uset_VK_F4(this, AwtKeyEvent__sget_VK_F4());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F5(this, KeyEvent__sget_VK_F5());
+    ABKeyEventWrapper__uset_VK_F5(this, AwtKeyEvent__sget_VK_F5());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F6(this, KeyEvent__sget_VK_F6());
+    ABKeyEventWrapper__uset_VK_F6(this, AwtKeyEvent__sget_VK_F6());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F7(this, KeyEvent__sget_VK_F7());
+    ABKeyEventWrapper__uset_VK_F7(this, AwtKeyEvent__sget_VK_F7());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F8(this, KeyEvent__sget_VK_F8());
+    ABKeyEventWrapper__uset_VK_F8(this, AwtKeyEvent__sget_VK_F8());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F9(this, KeyEvent__sget_VK_F9());
+    ABKeyEventWrapper__uset_VK_F9(this, AwtKeyEvent__sget_VK_F9());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F10(this, KeyEvent__sget_VK_F10());
+    ABKeyEventWrapper__uset_VK_F10(this, AwtKeyEvent__sget_VK_F10());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F11(this, KeyEvent__sget_VK_F11());
+    ABKeyEventWrapper__uset_VK_F11(this, AwtKeyEvent__sget_VK_F11());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F12(this, KeyEvent__sget_VK_F12());
+    ABKeyEventWrapper__uset_VK_F12(this, AwtKeyEvent__sget_VK_F12());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F13(this, KeyEvent__sget_VK_F13());
+    ABKeyEventWrapper__uset_VK_F13(this, AwtKeyEvent__sget_VK_F13());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F14(this, KeyEvent__sget_VK_F14());
+    ABKeyEventWrapper__uset_VK_F14(this, AwtKeyEvent__sget_VK_F14());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F15(this, KeyEvent__sget_VK_F15());
+    ABKeyEventWrapper__uset_VK_F15(this, AwtKeyEvent__sget_VK_F15());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F16(this, KeyEvent__sget_VK_F16());
+    ABKeyEventWrapper__uset_VK_F16(this, AwtKeyEvent__sget_VK_F16());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F17(this, KeyEvent__sget_VK_F17());
+    ABKeyEventWrapper__uset_VK_F17(this, AwtKeyEvent__sget_VK_F17());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F18(this, KeyEvent__sget_VK_F18());
+    ABKeyEventWrapper__uset_VK_F18(this, AwtKeyEvent__sget_VK_F18());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F19(this, KeyEvent__sget_VK_F19());
+    ABKeyEventWrapper__uset_VK_F19(this, AwtKeyEvent__sget_VK_F19());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F20(this, KeyEvent__sget_VK_F20());
+    ABKeyEventWrapper__uset_VK_F20(this, AwtKeyEvent__sget_VK_F20());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F21(this, KeyEvent__sget_VK_F21());
+    ABKeyEventWrapper__uset_VK_F21(this, AwtKeyEvent__sget_VK_F21());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F22(this, KeyEvent__sget_VK_F22());
+    ABKeyEventWrapper__uset_VK_F22(this, AwtKeyEvent__sget_VK_F22());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F23(this, KeyEvent__sget_VK_F23());
+    ABKeyEventWrapper__uset_VK_F23(this, AwtKeyEvent__sget_VK_F23());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_F24(this, KeyEvent__sget_VK_F24());
+    ABKeyEventWrapper__uset_VK_F24(this, AwtKeyEvent__sget_VK_F24());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_PRINTSCREEN(this, KeyEvent__sget_VK_PRINTSCREEN());
+    ABKeyEventWrapper__uset_VK_PRINTSCREEN(this, AwtKeyEvent__sget_VK_PRINTSCREEN());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_INSERT(this, KeyEvent__sget_VK_INSERT());
+    ABKeyEventWrapper__uset_VK_INSERT(this, AwtKeyEvent__sget_VK_INSERT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_HELP(this, KeyEvent__sget_VK_HELP());
+    ABKeyEventWrapper__uset_VK_HELP(this, AwtKeyEvent__sget_VK_HELP());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_META(this, KeyEvent__sget_VK_META());
+    ABKeyEventWrapper__uset_VK_META(this, AwtKeyEvent__sget_VK_META());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_BACK_QUOTE(this, KeyEvent__sget_VK_BACK_QUOTE());
+    ABKeyEventWrapper__uset_VK_BACK_QUOTE(this, AwtKeyEvent__sget_VK_BACK_QUOTE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_QUOTE(this, KeyEvent__sget_VK_QUOTE());
+    ABKeyEventWrapper__uset_VK_QUOTE(this, AwtKeyEvent__sget_VK_QUOTE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_KP_UP(this, KeyEvent__sget_VK_KP_UP());
+    ABKeyEventWrapper__uset_VK_KP_UP(this, AwtKeyEvent__sget_VK_KP_UP());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_KP_DOWN(this, KeyEvent__sget_VK_KP_DOWN());
+    ABKeyEventWrapper__uset_VK_KP_DOWN(this, AwtKeyEvent__sget_VK_KP_DOWN());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_KP_LEFT(this, KeyEvent__sget_VK_KP_LEFT());
+    ABKeyEventWrapper__uset_VK_KP_LEFT(this, AwtKeyEvent__sget_VK_KP_LEFT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_KP_RIGHT(this, KeyEvent__sget_VK_KP_RIGHT());
+    ABKeyEventWrapper__uset_VK_KP_RIGHT(this, AwtKeyEvent__sget_VK_KP_RIGHT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_GRAVE(this, KeyEvent__sget_VK_DEAD_GRAVE());
+    ABKeyEventWrapper__uset_VK_DEAD_GRAVE(this, AwtKeyEvent__sget_VK_DEAD_GRAVE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_ACUTE(this, KeyEvent__sget_VK_DEAD_ACUTE());
+    ABKeyEventWrapper__uset_VK_DEAD_ACUTE(this, AwtKeyEvent__sget_VK_DEAD_ACUTE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_CIRCUMFLEX(this, KeyEvent__sget_VK_DEAD_CIRCUMFLEX());
+    ABKeyEventWrapper__uset_VK_DEAD_CIRCUMFLEX(this, AwtKeyEvent__sget_VK_DEAD_CIRCUMFLEX());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_TILDE(this, KeyEvent__sget_VK_DEAD_TILDE());
+    ABKeyEventWrapper__uset_VK_DEAD_TILDE(this, AwtKeyEvent__sget_VK_DEAD_TILDE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_MACRON(this, KeyEvent__sget_VK_DEAD_MACRON());
+    ABKeyEventWrapper__uset_VK_DEAD_MACRON(this, AwtKeyEvent__sget_VK_DEAD_MACRON());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_BREVE(this, KeyEvent__sget_VK_DEAD_BREVE());
+    ABKeyEventWrapper__uset_VK_DEAD_BREVE(this, AwtKeyEvent__sget_VK_DEAD_BREVE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_ABOVEDOT(this, KeyEvent__sget_VK_DEAD_ABOVEDOT());
+    ABKeyEventWrapper__uset_VK_DEAD_ABOVEDOT(this, AwtKeyEvent__sget_VK_DEAD_ABOVEDOT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_DIAERESIS(this, KeyEvent__sget_VK_DEAD_DIAERESIS());
+    ABKeyEventWrapper__uset_VK_DEAD_DIAERESIS(this, AwtKeyEvent__sget_VK_DEAD_DIAERESIS());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_ABOVERING(this, KeyEvent__sget_VK_DEAD_ABOVERING());
+    ABKeyEventWrapper__uset_VK_DEAD_ABOVERING(this, AwtKeyEvent__sget_VK_DEAD_ABOVERING());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_DOUBLEACUTE(this, KeyEvent__sget_VK_DEAD_DOUBLEACUTE());
+    ABKeyEventWrapper__uset_VK_DEAD_DOUBLEACUTE(this, AwtKeyEvent__sget_VK_DEAD_DOUBLEACUTE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_CARON(this, KeyEvent__sget_VK_DEAD_CARON());
+    ABKeyEventWrapper__uset_VK_DEAD_CARON(this, AwtKeyEvent__sget_VK_DEAD_CARON());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_CEDILLA(this, KeyEvent__sget_VK_DEAD_CEDILLA());
+    ABKeyEventWrapper__uset_VK_DEAD_CEDILLA(this, AwtKeyEvent__sget_VK_DEAD_CEDILLA());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_OGONEK(this, KeyEvent__sget_VK_DEAD_OGONEK());
+    ABKeyEventWrapper__uset_VK_DEAD_OGONEK(this, AwtKeyEvent__sget_VK_DEAD_OGONEK());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_IOTA(this, KeyEvent__sget_VK_DEAD_IOTA());
+    ABKeyEventWrapper__uset_VK_DEAD_IOTA(this, AwtKeyEvent__sget_VK_DEAD_IOTA());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_VOICED_SOUND(this, KeyEvent__sget_VK_DEAD_VOICED_SOUND());
+    ABKeyEventWrapper__uset_VK_DEAD_VOICED_SOUND(this, AwtKeyEvent__sget_VK_DEAD_VOICED_SOUND());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DEAD_SEMIVOICED_SOUND(this, KeyEvent__sget_VK_DEAD_SEMIVOICED_SOUND());
+    ABKeyEventWrapper__uset_VK_DEAD_SEMIVOICED_SOUND(this, AwtKeyEvent__sget_VK_DEAD_SEMIVOICED_SOUND());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_AMPERSAND(this, KeyEvent__sget_VK_AMPERSAND());
+    ABKeyEventWrapper__uset_VK_AMPERSAND(this, AwtKeyEvent__sget_VK_AMPERSAND());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_ASTERISK(this, KeyEvent__sget_VK_ASTERISK());
+    ABKeyEventWrapper__uset_VK_ASTERISK(this, AwtKeyEvent__sget_VK_ASTERISK());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_QUOTEDBL(this, KeyEvent__sget_VK_QUOTEDBL());
+    ABKeyEventWrapper__uset_VK_QUOTEDBL(this, AwtKeyEvent__sget_VK_QUOTEDBL());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_LESS(this, KeyEvent__sget_VK_LESS());
+    ABKeyEventWrapper__uset_VK_LESS(this, AwtKeyEvent__sget_VK_LESS());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_GREATER(this, KeyEvent__sget_VK_GREATER());
+    ABKeyEventWrapper__uset_VK_GREATER(this, AwtKeyEvent__sget_VK_GREATER());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_BRACELEFT(this, KeyEvent__sget_VK_BRACELEFT());
+    ABKeyEventWrapper__uset_VK_BRACELEFT(this, AwtKeyEvent__sget_VK_BRACELEFT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_BRACERIGHT(this, KeyEvent__sget_VK_BRACERIGHT());
+    ABKeyEventWrapper__uset_VK_BRACERIGHT(this, AwtKeyEvent__sget_VK_BRACERIGHT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_AT(this, KeyEvent__sget_VK_AT());
+    ABKeyEventWrapper__uset_VK_AT(this, AwtKeyEvent__sget_VK_AT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_COLON(this, KeyEvent__sget_VK_COLON());
+    ABKeyEventWrapper__uset_VK_COLON(this, AwtKeyEvent__sget_VK_COLON());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_CIRCUMFLEX(this, KeyEvent__sget_VK_CIRCUMFLEX());
+    ABKeyEventWrapper__uset_VK_CIRCUMFLEX(this, AwtKeyEvent__sget_VK_CIRCUMFLEX());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_DOLLAR(this, KeyEvent__sget_VK_DOLLAR());
+    ABKeyEventWrapper__uset_VK_DOLLAR(this, AwtKeyEvent__sget_VK_DOLLAR());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_EURO_SIGN(this, KeyEvent__sget_VK_EURO_SIGN());
+    ABKeyEventWrapper__uset_VK_EURO_SIGN(this, AwtKeyEvent__sget_VK_EURO_SIGN());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_EXCLAMATION_MARK(this, KeyEvent__sget_VK_EXCLAMATION_MARK());
+    ABKeyEventWrapper__uset_VK_EXCLAMATION_MARK(this, AwtKeyEvent__sget_VK_EXCLAMATION_MARK());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_INVERTED_EXCLAMATION_MARK(this, KeyEvent__sget_VK_INVERTED_EXCLAMATION_MARK());
+    ABKeyEventWrapper__uset_VK_INVERTED_EXCLAMATION_MARK(this, AwtKeyEvent__sget_VK_INVERTED_EXCLAMATION_MARK());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_LEFT_PARENTHESIS(this, KeyEvent__sget_VK_LEFT_PARENTHESIS());
+    ABKeyEventWrapper__uset_VK_LEFT_PARENTHESIS(this, AwtKeyEvent__sget_VK_LEFT_PARENTHESIS());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_NUMBER_SIGN(this, KeyEvent__sget_VK_NUMBER_SIGN());
+    ABKeyEventWrapper__uset_VK_NUMBER_SIGN(this, AwtKeyEvent__sget_VK_NUMBER_SIGN());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_PLUS(this, KeyEvent__sget_VK_PLUS());
+    ABKeyEventWrapper__uset_VK_PLUS(this, AwtKeyEvent__sget_VK_PLUS());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_RIGHT_PARENTHESIS(this, KeyEvent__sget_VK_RIGHT_PARENTHESIS());
+    ABKeyEventWrapper__uset_VK_RIGHT_PARENTHESIS(this, AwtKeyEvent__sget_VK_RIGHT_PARENTHESIS());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_UNDERSCORE(this, KeyEvent__sget_VK_UNDERSCORE());
+    ABKeyEventWrapper__uset_VK_UNDERSCORE(this, AwtKeyEvent__sget_VK_UNDERSCORE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_WINDOWS(this, KeyEvent__sget_VK_WINDOWS());
+    ABKeyEventWrapper__uset_VK_WINDOWS(this, AwtKeyEvent__sget_VK_WINDOWS());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_CONTEXT_MENU(this, KeyEvent__sget_VK_CONTEXT_MENU());
+    ABKeyEventWrapper__uset_VK_CONTEXT_MENU(this, AwtKeyEvent__sget_VK_CONTEXT_MENU());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_FINAL(this, KeyEvent__sget_VK_FINAL());
+    ABKeyEventWrapper__uset_VK_FINAL(this, AwtKeyEvent__sget_VK_FINAL());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_CONVERT(this, KeyEvent__sget_VK_CONVERT());
+    ABKeyEventWrapper__uset_VK_CONVERT(this, AwtKeyEvent__sget_VK_CONVERT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_NONCONVERT(this, KeyEvent__sget_VK_NONCONVERT());
+    ABKeyEventWrapper__uset_VK_NONCONVERT(this, AwtKeyEvent__sget_VK_NONCONVERT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_ACCEPT(this, KeyEvent__sget_VK_ACCEPT());
+    ABKeyEventWrapper__uset_VK_ACCEPT(this, AwtKeyEvent__sget_VK_ACCEPT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_MODECHANGE(this, KeyEvent__sget_VK_MODECHANGE());
+    ABKeyEventWrapper__uset_VK_MODECHANGE(this, AwtKeyEvent__sget_VK_MODECHANGE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_KANA(this, KeyEvent__sget_VK_KANA());
+    ABKeyEventWrapper__uset_VK_KANA(this, AwtKeyEvent__sget_VK_KANA());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_KANJI(this, KeyEvent__sget_VK_KANJI());
+    ABKeyEventWrapper__uset_VK_KANJI(this, AwtKeyEvent__sget_VK_KANJI());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_ALPHANUMERIC(this, KeyEvent__sget_VK_ALPHANUMERIC());
+    ABKeyEventWrapper__uset_VK_ALPHANUMERIC(this, AwtKeyEvent__sget_VK_ALPHANUMERIC());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_KATAKANA(this, KeyEvent__sget_VK_KATAKANA());
+    ABKeyEventWrapper__uset_VK_KATAKANA(this, AwtKeyEvent__sget_VK_KATAKANA());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_HIRAGANA(this, KeyEvent__sget_VK_HIRAGANA());
+    ABKeyEventWrapper__uset_VK_HIRAGANA(this, AwtKeyEvent__sget_VK_HIRAGANA());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_FULL_WIDTH(this, KeyEvent__sget_VK_FULL_WIDTH());
+    ABKeyEventWrapper__uset_VK_FULL_WIDTH(this, AwtKeyEvent__sget_VK_FULL_WIDTH());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_HALF_WIDTH(this, KeyEvent__sget_VK_HALF_WIDTH());
+    ABKeyEventWrapper__uset_VK_HALF_WIDTH(this, AwtKeyEvent__sget_VK_HALF_WIDTH());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_ROMAN_CHARACTERS(this, KeyEvent__sget_VK_ROMAN_CHARACTERS());
+    ABKeyEventWrapper__uset_VK_ROMAN_CHARACTERS(this, AwtKeyEvent__sget_VK_ROMAN_CHARACTERS());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_ALL_CANDIDATES(this, KeyEvent__sget_VK_ALL_CANDIDATES());
+    ABKeyEventWrapper__uset_VK_ALL_CANDIDATES(this, AwtKeyEvent__sget_VK_ALL_CANDIDATES());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_PREVIOUS_CANDIDATE(this, KeyEvent__sget_VK_PREVIOUS_CANDIDATE());
+    ABKeyEventWrapper__uset_VK_PREVIOUS_CANDIDATE(this, AwtKeyEvent__sget_VK_PREVIOUS_CANDIDATE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_CODE_INPUT(this, KeyEvent__sget_VK_CODE_INPUT());
+    ABKeyEventWrapper__uset_VK_CODE_INPUT(this, AwtKeyEvent__sget_VK_CODE_INPUT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_JAPANESE_KATAKANA(this, KeyEvent__sget_VK_JAPANESE_KATAKANA());
+    ABKeyEventWrapper__uset_VK_JAPANESE_KATAKANA(this, AwtKeyEvent__sget_VK_JAPANESE_KATAKANA());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_JAPANESE_HIRAGANA(this, KeyEvent__sget_VK_JAPANESE_HIRAGANA());
+    ABKeyEventWrapper__uset_VK_JAPANESE_HIRAGANA(this, AwtKeyEvent__sget_VK_JAPANESE_HIRAGANA());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_JAPANESE_ROMAN(this, KeyEvent__sget_VK_JAPANESE_ROMAN());
+    ABKeyEventWrapper__uset_VK_JAPANESE_ROMAN(this, AwtKeyEvent__sget_VK_JAPANESE_ROMAN());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_KANA_LOCK(this, KeyEvent__sget_VK_KANA_LOCK());
+    ABKeyEventWrapper__uset_VK_KANA_LOCK(this, AwtKeyEvent__sget_VK_KANA_LOCK());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_INPUT_METHOD_ON_OFF(this, KeyEvent__sget_VK_INPUT_METHOD_ON_OFF());
+    ABKeyEventWrapper__uset_VK_INPUT_METHOD_ON_OFF(this, AwtKeyEvent__sget_VK_INPUT_METHOD_ON_OFF());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_CUT(this, KeyEvent__sget_VK_CUT());
+    ABKeyEventWrapper__uset_VK_CUT(this, AwtKeyEvent__sget_VK_CUT());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_COPY(this, KeyEvent__sget_VK_COPY());
+    ABKeyEventWrapper__uset_VK_COPY(this, AwtKeyEvent__sget_VK_COPY());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_PASTE(this, KeyEvent__sget_VK_PASTE());
+    ABKeyEventWrapper__uset_VK_PASTE(this, AwtKeyEvent__sget_VK_PASTE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_UNDO(this, KeyEvent__sget_VK_UNDO());
+    ABKeyEventWrapper__uset_VK_UNDO(this, AwtKeyEvent__sget_VK_UNDO());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_AGAIN(this, KeyEvent__sget_VK_AGAIN());
+    ABKeyEventWrapper__uset_VK_AGAIN(this, AwtKeyEvent__sget_VK_AGAIN());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_FIND(this, KeyEvent__sget_VK_FIND());
+    ABKeyEventWrapper__uset_VK_FIND(this, AwtKeyEvent__sget_VK_FIND());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_PROPS(this, KeyEvent__sget_VK_PROPS());
+    ABKeyEventWrapper__uset_VK_PROPS(this, AwtKeyEvent__sget_VK_PROPS());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_STOP(this, KeyEvent__sget_VK_STOP());
+    ABKeyEventWrapper__uset_VK_STOP(this, AwtKeyEvent__sget_VK_STOP());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_COMPOSE(this, KeyEvent__sget_VK_COMPOSE());
+    ABKeyEventWrapper__uset_VK_COMPOSE(this, AwtKeyEvent__sget_VK_COMPOSE());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_ALT_GRAPH(this, KeyEvent__sget_VK_ALT_GRAPH());
+    ABKeyEventWrapper__uset_VK_ALT_GRAPH(this, AwtKeyEvent__sget_VK_ALT_GRAPH());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_BEGIN(this, KeyEvent__sget_VK_BEGIN());
+    ABKeyEventWrapper__uset_VK_BEGIN(this, AwtKeyEvent__sget_VK_BEGIN());
     if jexc != 0 { return 0; }
-    ABKeyEventWrapper__uset_VK_UNDEFINED(this, KeyEvent__sget_VK_UNDEFINED());
+    ABKeyEventWrapper__uset_VK_UNDEFINED(this, AwtKeyEvent__sget_VK_UNDEFINED());
     if jexc != 0 { return 0; }
     return 0;
 }

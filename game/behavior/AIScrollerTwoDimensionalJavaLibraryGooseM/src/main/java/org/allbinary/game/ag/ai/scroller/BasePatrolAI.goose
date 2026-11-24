@@ -34,10 +34,10 @@ recursive fn BasePatrolAI__clinit() -> i64 {
     if BasePatrolAI__sinit != 0 { return 0; }
     BasePatrolAI__sinit = 1;
     BasicAI__clinit();
-    BasePatrolAI__sv_MAX_DISTANCE = jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 2);
-    BasePatrolAI__sv_DIRECTION_ARRAY = jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 3);
-    BasePatrolAI__sv_FIRING_DISTANCE = jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 4);
-    BasePatrolAI__sv_SPEED = jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 5);
+    BasePatrolAI__sv_MAX_DISTANCE = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2);
+    BasePatrolAI__sv_DIRECTION_ARRAY = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 3);
+    BasePatrolAI__sv_FIRING_DISTANCE = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 4);
+    BasePatrolAI__sv_SPEED = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 5);
     return 0;
 }
 recursive fn BasePatrolAI__initFields(this: i64) -> i64 {
@@ -54,7 +54,7 @@ recursive fn BasePatrolAI__init_3(this: i64, p_hashtable: i64, p_ownerLayerInter
         BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
         if jexc != 0 { return 0; }
         BasePatrolAI__initFields(this);
-        BasePatrolAI__uset_maxDistance(this, jm_get_1(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE()));
+        BasePatrolAI__uset_maxDistance(this, jm_get_1__hO(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE()));
         if jexc != 0 { return 0; }
         BasePatrolAI__uset_currentDistance(this, jm_intValue_0(BasePatrolAI__uget_maxDistance(this)));
         if jexc != 0 { return 0; }
@@ -86,7 +86,7 @@ recursive fn BasePatrolAI__m_updateTotalDistance_0(this: i64) -> i64 {
 recursive fn BasePatrolAI__m_changeDirectionIfReachedPacingAreaMax_0(this: i64) -> i64 {
         var l_mathUtil: i64 = MathUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_totalDistance: i64 = jm_abs_1(l_mathUtil, BasePatrolAI__uget_xTotalDistance(this));
+        var l_totalDistance: i64 = jm_abs_1__hI(l_mathUtil, BasePatrolAI__uget_xTotalDistance(this));
         if jexc != 0 { return 0; }
         if jt(jb(l_totalDistance > BasePatrolAI__uget_currentDistance(this))) {
             jm_nextDirection_0(this);

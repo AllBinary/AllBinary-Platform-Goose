@@ -26,7 +26,7 @@ recursive fn ImageAnimationFactory__clinit() -> i64 {
 recursive fn ImageAnimationFactory__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn ImageAnimationFactory__s_createFactory_1(p_image: i64) -> i64 {
+recursive fn ImageAnimationFactory__s_createFactory_1__pO(p_image: i64) -> i64 {
     ImageAnimationFactory__clinit();
     var l_image: i64 = p_image;
         return ImageAnimationFactory__new_6(l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, AnimationBehaviorFactory__s_getInstance_0());
@@ -51,16 +51,16 @@ recursive fn ImageAnimationFactory__new_6(p_image: i64, p_width: i64, p_height: 
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ImageAnimationFactory__m_getInstance_1(this: i64, p_instanceId: i64) -> i64 {
+recursive fn ImageAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
     var l_instanceId: i64 = p_instanceId;
-        var l_scaledImage: i64 = jm_createImage_5(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ImageAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageAnimationFactory__uget_scaleProperties(this)));
+        var l_scaledImage: i64 = jm_createImage_5__hUIIII(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ImageAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageAnimationFactory__uget_scaleProperties(this)));
         if jexc != 0 { return 0; }
         var l_openGLUtil: i64 = OpenGLUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        l_scaledImage = jm_addImage_1(l_openGLUtil, l_scaledImage);
+        l_scaledImage = jm_addImage_1__hO(l_openGLUtil, l_scaledImage);
         if jexc != 0 { return 0; }
         if jt(jb(jt(jb(jgetf_dx(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)) || jt(jb(jgetf_dy(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)))) {
-            jm_processAdjust_1(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), this);
+            jm_processAdjust_1__hO(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), this);
             if jexc != 0 { return 0; }
             return AdjustedImageAnimation__new_4(l_scaledImage, jgetf_dx(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(ImageAnimationFactory__uget_animationBehaviorFactory(this)));
         } else {

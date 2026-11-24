@@ -40,27 +40,27 @@ recursive fn CollidableCharacterBehavior__new_1(p_collidable: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CollidableCharacterBehavior__m_collide_2(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+recursive fn CollidableCharacterBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
         var l_collisionTypeFactory: i64 = CollisionTypeFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_collisionType: i64 = jm_getCollisionTypeWith_1(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+        var l_collisionType: i64 = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
         if jexc != 0 { return 0; }
         if jt(jb(l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))) {
             var l_collidableDestroyableDamageableLayer: i64 = l_ownerLayer;
-            jm_doPickupLayer_1(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
+            jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
             if jexc != 0 { return 0; }
         } else {
-            CollidableDestroyableDamageableBehavior__m_collide_2(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+            CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn CollidableCharacterBehavior__m_collideInterface_2(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+recursive fn CollidableCharacterBehavior__m_collideInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
-        ForcedLogUtil__s_log_2(jgetf_NOT_IMPLEMENTED(CollidableCharacterBehavior__uget_commonStrings(this)), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCharacterBehavior__uget_commonStrings(this)), this);
         if jexc != 0 { return 0; }
     return 0;
 }

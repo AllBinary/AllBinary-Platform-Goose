@@ -38,7 +38,7 @@ recursive fn DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0() -> i64
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1(this: i64, p_diveBombAI: i64) -> i64 {
+recursive fn DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO(this: i64, p_diveBombAI: i64) -> i64 {
     var l_diveBombAI: i64 = p_diveBombAI;
         return Visitor__s_getInstance_0();
     return 0;

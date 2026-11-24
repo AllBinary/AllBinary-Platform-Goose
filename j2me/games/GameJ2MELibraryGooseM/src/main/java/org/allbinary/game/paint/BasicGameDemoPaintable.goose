@@ -37,7 +37,7 @@ recursive fn BasicGameDemoPaintable__init_3(this: i64, p_mainDemoStatePaintable:
     if jexc != 0 { return 0; }
     BasicGameDemoPaintable__initFields(this);
         BasicGameDemoPaintable__uset_mainDemoStatePaintable(this, l_mainDemoStatePaintable);
-        jm_setCurrentStatePaintable_1(this, NullPaintable__s_getInstance_0());
+        jm_setCurrentStatePaintable_1__hU(this, NullPaintable__s_getInstance_0());
         if jexc != 0 { return 0; }
         BasicGameDemoPaintable__uset_ownershipPaintable(this, l_ownershipPaintable);
         BasicGameDemoPaintable__uset_helpPaintableInterface(this, l_helpPaintableInterface);
@@ -50,23 +50,23 @@ recursive fn BasicGameDemoPaintable__new_3(p_mainDemoStatePaintable: i64, p_owne
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicGameDemoPaintable__m_setState_1(this: i64, p_state: i64) -> i64 {
+recursive fn BasicGameDemoPaintable__m_setState_1__pI(this: i64, p_state: i64) -> i64 {
     var l_state: i64 = p_state;
         if jt(jb(l_state == 0)) {
-            jm_setCurrentStatePaintable_1(this, jm_getMainDemoStatePaintable_0(this));
+            jm_setCurrentStatePaintable_1__hO(this, jm_getMainDemoStatePaintable_0(this));
             if jexc != 0 { return 0; }
         } else if jt(jb(l_state == 1)) {
-            jm_setCurrentStatePaintable_1(this, BasicGameDemoPaintable__uget_helpPaintableInterface(this));
+            jm_setCurrentStatePaintable_1__hO(this, BasicGameDemoPaintable__uget_helpPaintableInterface(this));
             if jexc != 0 { return 0; }
         } else {
-            jm_setCurrentStatePaintable_1(this, BasicGameDemoPaintable__uget_ownershipPaintable(this));
+            jm_setCurrentStatePaintable_1__hO(this, BasicGameDemoPaintable__uget_ownershipPaintable(this));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn BasicGameDemoPaintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn BasicGameDemoPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paint_1(jm_getCurrentStatePaintable_0(this), l_graphics);
+        jm_paint_1__hO(jm_getCurrentStatePaintable_0(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -74,7 +74,7 @@ recursive fn BasicGameDemoPaintable__m_getHelpPaintableInterface_0(this: i64) ->
         return BasicGameDemoPaintable__uget_helpPaintableInterface(this);
     return 0;
 }
-recursive fn BasicGameDemoPaintable__m_setCurrentStatePaintable_1(this: i64, p_currentStatePaintable: i64) -> i64 {
+recursive fn BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO(this: i64, p_currentStatePaintable: i64) -> i64 {
     var l_currentStatePaintable: i64 = p_currentStatePaintable;
         BasicGameDemoPaintable__uset_currentStatePaintable(this, l_currentStatePaintable);
     return 0;

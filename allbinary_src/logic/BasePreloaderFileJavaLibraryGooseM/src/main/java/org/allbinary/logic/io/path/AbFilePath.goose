@@ -35,11 +35,11 @@ recursive fn AbFilePath__init_1(this: i64, p_aPath: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_abPathUtil: i64 = PathUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        AbFilePath__uset_schema(this, jm_getSchema_1(this, l_aPath));
+        AbFilePath__uset_schema(this, jm_getSchema_1__hS(this, l_aPath));
         if jexc != 0 { return 0; }
-        jm_setName_1(this, jm_getNameFromPath_1(l_pathData, l_aPath));
+        jm_setName_1__hS(this, jm_getNameFromPath_1__hS(l_pathData, l_aPath));
         if jexc != 0 { return 0; }
-        jm_setPath_1(this, jm_adjust_1(l_abPathUtil, jm_getPathFromPath_1(this, jm_toString_0(jm_removeNameFromPath_1(l_abPathUtil, l_aPath)))));
+        jm_setPath_1__hS(this, jm_adjust_1__hU(l_abPathUtil, jm_getPathFromPath_1__hS(this, jm_toString_0(jm_removeNameFromPath_1__hS(l_abPathUtil, l_aPath)))));
         if jexc != 0 { return 0; }
     return 0;
 }

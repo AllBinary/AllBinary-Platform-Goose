@@ -44,11 +44,11 @@ recursive fn GameAdStateBase__new_1(p_adConfiguration: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameAdStateBase__m_initViewArray_1(this: i64, p_viewArray: i64) -> i64 {
+recursive fn GameAdStateBase__m_initViewArray_1__pA(this: i64, p_viewArray: i64) -> i64 {
     var l_viewArray: i64 = p_viewArray;
     return 0;
 }
-recursive fn GameAdStateBase__m_onStart_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn GameAdStateBase__m_onStart_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         jm_init_0(this);
         if jexc != 0 { return 0; }
@@ -57,7 +57,7 @@ recursive fn GameAdStateBase__m_onStart_1(this: i64, p_anyType: i64) -> i64 {
 recursive fn GameAdStateBase__m_init_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn GameAdStateBase__m_isShowingAtLocation_1(this: i64, p_location: i64) -> i64 {
+recursive fn GameAdStateBase__m_isShowingAtLocation_1__pI(this: i64, p_location: i64) -> i64 {
     var l_location: i64 = p_location;
         return 0;
     return 0;
@@ -72,13 +72,13 @@ recursive fn GameAdStateBase__m_show_0(this: i64) -> i64 {
 recursive fn GameAdStateBase__m_hide_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn GameAdStateBase__m_onEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn GameAdStateBase__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
-        ForcedLogUtil__s_log_2(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn GameAdStateBase__m_processAdState_2(this: i64, p_gameState: i64, p_gameType: i64) -> i64 {
+recursive fn GameAdStateBase__m_processAdState_2__pOO(this: i64, p_gameState: i64, p_gameType: i64) -> i64 {
     var l_gameState: i64 = p_gameState;
     var l_gameType: i64 = p_gameType;
     return 0;
@@ -89,7 +89,7 @@ recursive fn GameAdStateBase__m_processPageAdState_0(this: i64) -> i64 {
 recursive fn GameAdStateBase__m_playingAdState_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn GameAdStateBase__m_playingAdStateWH_2(this: i64, p_width: i64, p_height: i64) -> i64 {
+recursive fn GameAdStateBase__m_playingAdStateWH_2__pII(this: i64, p_width: i64, p_height: i64) -> i64 {
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     return 0;
@@ -97,7 +97,7 @@ recursive fn GameAdStateBase__m_playingAdStateWH_2(this: i64, p_width: i64, p_he
 recursive fn GameAdStateBase__m_notPlayingAdState_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn GameAdStateBase__m_setGameIsReady_1(this: i64, p_gameIsReady: i64) -> i64 {
+recursive fn GameAdStateBase__m_setGameIsReady_1__pZ(this: i64, p_gameIsReady: i64) -> i64 {
     var l_gameIsReady: i64 = p_gameIsReady;
     return 0;
 }
@@ -117,7 +117,7 @@ recursive fn GameAdStateBase__m_isOkayToShowPageAd_0(this: i64) -> i64 {
         return 0;
     return 0;
 }
-recursive fn GameAdStateBase__m_setOkayToShowAds_1(this: i64, p_okayToShowAds: i64) -> i64 {
+recursive fn GameAdStateBase__m_setOkayToShowAds_1__pZ(this: i64, p_okayToShowAds: i64) -> i64 {
     var l_okayToShowAds: i64 = p_okayToShowAds;
         GameAdStateBase__uset_okayToShowAdsP(this, l_okayToShowAds);
     return 0;

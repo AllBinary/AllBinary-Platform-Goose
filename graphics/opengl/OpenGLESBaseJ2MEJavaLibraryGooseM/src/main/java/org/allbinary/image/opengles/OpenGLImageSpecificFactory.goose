@@ -52,10 +52,10 @@ recursive fn OpenGLImageSpecificFactory__s_getInstance_0() -> i64 {
         return OpenGLImageSpecificFactory__sget_instance();
     return 0;
 }
-recursive fn OpenGLImageSpecificFactory__m_setImageFactory_1(this: i64, p_imageFactory: i64) -> i64 {
+recursive fn OpenGLImageSpecificFactory__m_setImageFactory_1__pO(this: i64, p_imageFactory: i64) -> i64 {
     var l_imageFactory: i64 = p_imageFactory;
         OpenGLImageSpecificFactory__uset_imageFactory(this, l_imageFactory);
-        PreLogUtil__s_put_3(jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("Selected Image Factory: ")), jm_toString_1(StringUtil__s_getInstance_0(), OpenGLImageSpecificFactory__uget_imageFactory(this)))), this, jr_str("setImageFactory"));
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Selected Image Factory: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), OpenGLImageSpecificFactory__uget_imageFactory(this)))), this, jr_str("setImageFactory"));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -52,7 +52,7 @@ recursive fn ShaderUpdater__s_getInstance_0() -> i64 {
         return ShaderUpdater__sget_instance();
     return 0;
 }
-recursive fn ShaderUpdater__m_onSurfaceCreated_2(this: i64, p_gl: i64, p_eglConfig: i64) -> i64 {
+recursive fn ShaderUpdater__m_onSurfaceCreated_2__pOO(this: i64, p_gl: i64, p_eglConfig: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_eglConfig: i64 = p_eglConfig;
     return 0;

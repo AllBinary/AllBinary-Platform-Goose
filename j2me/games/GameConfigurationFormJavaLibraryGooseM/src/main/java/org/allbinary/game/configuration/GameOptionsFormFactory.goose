@@ -51,7 +51,7 @@ recursive fn GameOptionsFormFactory__s_getInstance_0() -> i64 {
         return GameOptionsFormFactory__sget_instance();
     return 0;
 }
-recursive fn GameOptionsFormFactory__m_init_4(this: i64, p_commandListener: i64, p_title: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
+recursive fn GameOptionsFormFactory__m_init_4__pOSOO(this: i64, p_commandListener: i64, p_title: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
     var l_commandListener: i64 = p_commandListener;
     var l_title: i64 = p_title;
     var l_backgrounBasicColor: i64 = p_backgrounBasicColor;
@@ -65,7 +65,7 @@ recursive fn GameOptionsFormFactory__m_init_4(this: i64, p_commandListener: i64,
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(GameOptionsFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
+            jm_put_4__hSOSU(GameOptionsFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
             return CommandForm__s_getNullCommandForm_0();
         }

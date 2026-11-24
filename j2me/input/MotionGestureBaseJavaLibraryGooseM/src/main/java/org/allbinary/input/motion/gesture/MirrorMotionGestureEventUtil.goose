@@ -35,7 +35,7 @@ recursive fn MirrorMotionGestureEventUtil__init_0(this: i64) -> i64 {
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MirrorMotionGestureEventUtil__initFields(this);
-        MirrorMotionGestureEventUtil__uset_motionEventCircularPool(this, MotionEventCircularPool__s_createPool_1(Integer__sget_MAX_VALUE()));
+        MirrorMotionGestureEventUtil__uset_motionEventCircularPool(this, MotionEventCircularPool__s_createPool_1__hI(Integer__sget_MAX_VALUE()));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -46,29 +46,29 @@ recursive fn MirrorMotionGestureEventUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn MirrorMotionGestureEventUtil__m_mirrorVerticle_2(this: i64, p_motionGestureEvent: i64, p_halfWidth: i64) -> i64 {
+recursive fn MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this: i64, p_motionGestureEvent: i64, p_halfWidth: i64) -> i64 {
     var l_motionGestureEvent: i64 = p_motionGestureEvent;
     var l_halfWidth: i64 = p_halfWidth;
-        var l_event: i64 = jm_getInstance_1(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent));
+        var l_event: i64 = jm_getInstance_1__hU(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent));
         if jexc != 0 { return 0; }
-        var l_previousNewX: i64 = jm_getNewX_2(this, jm_getX_0(jm_getPreviousPoint_0(l_motionGestureEvent)), l_halfWidth);
+        var l_previousNewX: i64 = jm_getNewX_2__hII(this, jm_getX_0(jm_getPreviousPoint_0(l_motionGestureEvent)), l_halfWidth);
         if jexc != 0 { return 0; }
-        var l_currentNewX: i64 = jm_getNewX_2(this, jm_getX_0(jm_getCurrentPoint_0(l_motionGestureEvent)), l_halfWidth);
+        var l_currentNewX: i64 = jm_getNewX_2__hII(this, jm_getX_0(jm_getCurrentPoint_0(l_motionGestureEvent)), l_halfWidth);
         if jexc != 0 { return 0; }
         var l_pointFactory: i64 = PointFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_mirroredPreviousPoint: i64 = jm_createXY_2(l_pointFactory, l_previousNewX, jm_getY_0(jm_getPreviousPoint_0(l_motionGestureEvent)));
+        var l_mirroredPreviousPoint: i64 = jm_createXY_2__hII(l_pointFactory, l_previousNewX, jm_getY_0(jm_getPreviousPoint_0(l_motionGestureEvent)));
         if jexc != 0 { return 0; }
-        var l_mirroredCurrentPoint: i64 = jm_createXY_2(l_pointFactory, l_currentNewX, jm_getY_0(jm_getCurrentPoint_0(l_motionGestureEvent)));
+        var l_mirroredCurrentPoint: i64 = jm_createXY_2__hII(l_pointFactory, l_currentNewX, jm_getY_0(jm_getCurrentPoint_0(l_motionGestureEvent)));
         if jexc != 0 { return 0; }
-        jm_setPreviousPoint_1(l_event, l_mirroredPreviousPoint);
+        jm_setPreviousPoint_1__hO(l_event, l_mirroredPreviousPoint);
         if jexc != 0 { return 0; }
-        jm_setCurrentPoint_1(l_event, l_mirroredCurrentPoint);
+        jm_setCurrentPoint_1__hO(l_event, l_mirroredCurrentPoint);
         if jexc != 0 { return 0; }
         return l_event;
     return 0;
 }
-recursive fn MirrorMotionGestureEventUtil__m_getNewX_2(this: i64, p_x: i64, p_halfWidth: i64) -> i64 {
+recursive fn MirrorMotionGestureEventUtil__m_getNewX_2__pII(this: i64, p_x: i64, p_halfWidth: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_halfWidth: i64 = p_halfWidth;
         var l_newX: i64 = 0;

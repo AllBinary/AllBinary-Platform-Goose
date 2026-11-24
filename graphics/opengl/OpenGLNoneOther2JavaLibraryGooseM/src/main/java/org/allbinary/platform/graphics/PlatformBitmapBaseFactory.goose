@@ -42,7 +42,7 @@ recursive fn PlatformBitmapBaseFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PlatformBitmapBaseFactory__m_createBitmap_1(this: i64, p_image: i64) -> i64 {
+recursive fn PlatformBitmapBaseFactory__m_createBitmap_1__pO(this: i64, p_image: i64) -> i64 {
     var l_image: i64 = p_image;
         return PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE();
     return 0;

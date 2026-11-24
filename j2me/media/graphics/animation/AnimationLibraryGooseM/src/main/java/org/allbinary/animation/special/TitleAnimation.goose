@@ -33,7 +33,7 @@ recursive fn TitleAnimation__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TitleAnimation__s_createAnimation_6(p_animationInterfaceArray: i64, p_basicColorArray: i64, p_dxArray: i64, p_dyArray: i64, p_y: i64, p_width: i64) -> i64 {
+recursive fn TitleAnimation__s_createAnimation_6__pAAAAII(p_animationInterfaceArray: i64, p_basicColorArray: i64, p_dxArray: i64, p_dyArray: i64, p_y: i64, p_width: i64) -> i64 {
     TitleAnimation__clinit();
     var l_animationInterfaceArray: i64 = p_animationInterfaceArray;
     var l_basicColorArray: i64 = p_basicColorArray;
@@ -101,7 +101,7 @@ recursive fn TitleAnimation__m_isComplete_0(this: i64) -> i64 {
         }
     return 0;
 }
-recursive fn TitleAnimation__m_setSequence_1(this: i64, p_sequence: i64) -> i64 {
+recursive fn TitleAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) -> i64 {
     var l_sequence: i64 = p_sequence;
     return 0;
 }
@@ -117,18 +117,18 @@ recursive fn TitleAnimation__m_getFrame_0(this: i64) -> i64 {
         return jm_getFrame_0(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), 0));
     return 0;
 }
-recursive fn TitleAnimation__m_setFrame_1(this: i64, p_frame: i64) -> i64 {
+recursive fn TitleAnimation__m_setFrame_1__pI(this: i64, p_frame: i64) -> i64 {
     var l_frame: i64 = p_frame;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70179 = true;
+            var jfirst_N70716 = true;
             loop {
-                if !jfirst_N70179 {
+                if !jfirst_N70716 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70179 = false;
+                jfirst_N70716 = false;
                 if !jt(jb(l_index < TitleAnimation__uget_sizeP(this))) { break; }
-            jm_setFrame_1(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_frame);
+            jm_setFrame_1__hI(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_frame);
             if jexc != 0 { break; }
             }
         }
@@ -136,7 +136,7 @@ recursive fn TitleAnimation__m_setFrame_1(this: i64, p_frame: i64) -> i64 {
     return 0;
 }
 recursive fn TitleAnimation__m_setLastFrame_0(this: i64) -> i64 {
-        jm_setFrame_1(this, ji(jm_getSize_0(this) - 1));
+        jm_setFrame_1__hI(this, ji(jm_getSize_0(this) - 1));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -152,12 +152,12 @@ recursive fn TitleAnimation__m_reset_0(this: i64) -> i64 {
 recursive fn TitleAnimation__m_previousFrame_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70571 = true;
+            var jfirst_N71108 = true;
             loop {
-                if !jfirst_N70571 {
+                if !jfirst_N71108 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70571 = false;
+                jfirst_N71108 = false;
                 if !jt(jb(l_index < TitleAnimation__uget_sizeP(this))) { break; }
             jm_previousFrame_0(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index));
             if jexc != 0 { break; }
@@ -166,18 +166,18 @@ recursive fn TitleAnimation__m_previousFrame_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TitleAnimation__m_paintFrameXY_4(this: i64, p_graphics: i64, p_frame: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn TitleAnimation__m_paintFrameXY_4__pOIII(this: i64, p_graphics: i64, p_frame: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_frame: i64 = p_frame;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_setFrame_1(this, l_frame);
+        jm_setFrame_1__hI(this, l_frame);
         if jexc != 0 { return 0; }
-        jm_paintXY_3(this, l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII(this, l_graphics, l_x, l_y);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TitleAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_ax: i64, p_ay: i64) -> i64 {
+recursive fn TitleAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_ax: i64, p_ay: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_ax: i64 = p_ax;
     var l_ay: i64 = p_ay;
@@ -190,22 +190,22 @@ recursive fn TitleAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_ax: i64, 
         var l_deltaY: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71154 = true;
+            var jfirst_N71691 = true;
             loop {
-                if !jfirst_N71154 {
+                if !jfirst_N71691 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71154 = false;
+                jfirst_N71691 = false;
                 if !jt(jb(l_index < TitleAnimation__uget_sizeP(this))) { break; }
             l_deltaX = ji(jr_aget(TitleAnimation__uget_dxArray(this), l_index) + l_x);
             if jexc != 0 { break; }
             l_deltaY = ji(jr_aget(TitleAnimation__uget_dyArray(this), l_index) + TitleAnimation__uget_y(this));
             if jexc != 0 { break; }
             if jt(jb(jr_aget(TitleAnimation__uget_basicColorArray(this), l_index) != TitleAnimation__uget_CLEAR_COLOR(this))) {
-                jm_setBasicColorP_2(TitleAnimation__uget_basicSetColorUtil(this), l_graphics, jr_aget(TitleAnimation__uget_basicColorArray(this), l_index));
+                jm_setBasicColorP_2__hOO(TitleAnimation__uget_basicSetColorUtil(this), l_graphics, jr_aget(TitleAnimation__uget_basicColorArray(this), l_index));
                 if jexc != 0 { break; }
             }
-            jm_paintXY_3(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY);
+            jm_paintXY_3__hOII(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY);
             if jexc != 0 { break; }
             }
         }

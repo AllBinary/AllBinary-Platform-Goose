@@ -64,7 +64,7 @@ recursive fn SaveHighScoreRunnable__m_run_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jr_str("run"), l_e);
+            jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jr_str("run"), l_e);
             if jexc != 0 { return 0; }
             jm_end_0(SaveHighScoreRunnable__uget_progressCanvas(this));
             if jexc != 0 { return 0; }

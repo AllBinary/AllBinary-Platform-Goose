@@ -55,7 +55,7 @@ recursive fn TouchScreenFactory__m_isMultiTouch_0(this: i64) -> i64 {
         return TouchScreenFactory__uget_multiTouch(this);
     return 0;
 }
-recursive fn TouchScreenFactory__m_setTouch_1(this: i64, p_touch: i64) -> i64 {
+recursive fn TouchScreenFactory__m_setTouch_1__pZ(this: i64, p_touch: i64) -> i64 {
     var l_touch: i64 = p_touch;
     return 0;
 }

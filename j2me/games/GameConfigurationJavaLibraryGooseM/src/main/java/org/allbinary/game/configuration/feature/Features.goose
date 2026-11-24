@@ -63,46 +63,46 @@ recursive fn Features__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn Features__m_addDefault_1(this: i64, p_gameFeature: i64) -> i64 {
+recursive fn Features__m_addDefault_1__pO(this: i64, p_gameFeature: i64) -> i64 {
     var l_gameFeature: i64 = p_gameFeature;
-        jm_add_1(this, l_gameFeature);
+        jm_add_1__hO(this, l_gameFeature);
         if jexc != 0 { return 0; }
-        if jt(jnot(jm_contains_1(Features__uget_defaultList(this), l_gameFeature))) {
-            jm_add_1(Features__uget_defaultList(this), l_gameFeature);
+        if jt(jnot(jm_contains_1__hO(Features__uget_defaultList(this), l_gameFeature))) {
+            jm_add_1__hO(Features__uget_defaultList(this), l_gameFeature);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn Features__m_add_1(this: i64, p_gameFeature: i64) -> i64 {
+recursive fn Features__m_add_1__pO(this: i64, p_gameFeature: i64) -> i64 {
     var l_gameFeature: i64 = p_gameFeature;
-        if jt(jnot(jm_contains_1(Features__uget_list(this), l_gameFeature))) {
-            jm_putF_3(Features__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jgetf_ADD(Features__uget_commonStrings(this)));
+        if jt(jnot(jm_contains_1__hO(Features__uget_list(this), l_gameFeature))) {
+            jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jgetf_ADD(Features__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            jm_add_1(Features__uget_list(this), l_gameFeature);
+            jm_add_1__hO(Features__uget_list(this), l_gameFeature);
             if jexc != 0 { return 0; }
-            jm_fireEvent_1(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
+            jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn Features__m_removeDefault_1(this: i64, p_gameFeature: i64) -> i64 {
+recursive fn Features__m_removeDefault_1__pO(this: i64, p_gameFeature: i64) -> i64 {
     var l_gameFeature: i64 = p_gameFeature;
-        jm_putF_3(Features__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jr_str("removeDefault"));
+        jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jr_str("removeDefault"));
         if jexc != 0 { return 0; }
-        jm_remove_1(this, l_gameFeature);
+        jm_remove_1__hO(this, l_gameFeature);
         if jexc != 0 { return 0; }
-        jm_remove_1(Features__uget_defaultList(this), l_gameFeature);
+        jm_remove_1__hO(Features__uget_defaultList(this), l_gameFeature);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn Features__m_remove_1(this: i64, p_gameFeature: i64) -> i64 {
+recursive fn Features__m_remove_1__pO(this: i64, p_gameFeature: i64) -> i64 {
     var l_gameFeature: i64 = p_gameFeature;
-        if jt(jm_contains_1(Features__uget_list(this), l_gameFeature)) {
-            jm_putF_3(Features__uget_logUtil(this), jgetf_START(Features__uget_commonStrings(this)), this, jgetf_REMOVE(Features__uget_commonStrings(this)));
+        if jt(jm_contains_1__hO(Features__uget_list(this), l_gameFeature)) {
+            jm_putF_3__hSOS(Features__uget_logUtil(this), jgetf_START(Features__uget_commonStrings(this)), this, jgetf_REMOVE(Features__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            jm_remove_1(Features__uget_list(this), l_gameFeature);
+            jm_remove_1__hO(Features__uget_list(this), l_gameFeature);
             if jexc != 0 { return 0; }
-            jm_fireEvent_1(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
+            jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -117,69 +117,69 @@ recursive fn Features__m_init_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_touchFeatureFactory: i64 = TouchFeatureFactory__s_getInstance_0();
             if jexc != 0 { break; }
-            jm_addDefault_1(this, jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory));
+            jm_addDefault_1__hU(this, jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory));
             if jexc != 0 { break; }
-            jm_addDefault_1(this, jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory));
+            jm_addDefault_1__hU(this, jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory));
             if jexc != 0 { break; }
-            jm_addDefault_1(this, jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory));
+            jm_addDefault_1__hU(this, jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory));
             if jexc != 0 { break; }
-            jm_addDefault_1(this, jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory));
+            jm_addDefault_1__hU(this, jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory));
             if jexc != 0 { break; }
-            jm_addDefault_1(this, jgetf_MULTI_KEY_PRESS(l_inputFeatureFactory));
+            jm_addDefault_1__hU(this, jgetf_MULTI_KEY_PRESS(l_inputFeatureFactory));
             if jexc != 0 { break; }
-            jm_addDefault_1(this, jgetf_REMOVE_DUPLICATE_KEY_PRESSES(l_inputFeatureFactory));
+            jm_addDefault_1__hU(this, jgetf_REMOVE_DUPLICATE_KEY_PRESSES(l_inputFeatureFactory));
             if jexc != 0 { break; }
-            jm_addDefault_1(this, jgetf_SCREEN_SHAKE(l_gameFeatureFactory));
+            jm_addDefault_1__hU(this, jgetf_SCREEN_SHAKE(l_gameFeatureFactory));
             if jexc != 0 { break; }
-            jm_addDefault_1(this, jgetf_POST_IMAGE_LOADING_MODIFICATION(l_gameFeatureFactory));
+            jm_addDefault_1__hU(this, jgetf_POST_IMAGE_LOADING_MODIFICATION(l_gameFeatureFactory));
             if jexc != 0 { break; }
             var l_operatingSystemInterface: i64 = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());
             if jexc != 0 { break; }
             if jt(jm_isOverScan_0(l_operatingSystemInterface)) {
-                jm_addDefault_1(this, jgetf_NO_ORIENTATION(l_sensorFeatureFactory));
+                jm_addDefault_1__hU(this, jgetf_NO_ORIENTATION(l_sensorFeatureFactory));
                 if jexc != 0 { break; }
-                jm_addDefault_1(this, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory));
+                jm_addDefault_1__hU(this, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory));
                 if jexc != 0 { break; }
             } else {
-                jm_addDefault_1(this, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory));
+                jm_addDefault_1__hU(this, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory));
                 if jexc != 0 { break; }
-                jm_addDefault_1(this, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory));
+                jm_addDefault_1__hU(this, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory));
                 if jexc != 0 { break; }
             }
-            jm_addDefault_1(this, jgetf_TOUCH_ENABLED(l_touchFeatureFactory));
+            jm_addDefault_1__hU(this, jgetf_TOUCH_ENABLED(l_touchFeatureFactory));
             if jexc != 0 { break; }
-            jm_addDefault_1(this, jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()));
+            jm_addDefault_1__hU(this, jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            jm_addDefault_1(this, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()));
+            jm_addDefault_1__hU(this, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()));
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4(jgetf_EXCEPTION(Features__uget_commonStrings(this)), this, jgetf_INIT(Features__uget_commonStrings(this)), l_e);
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(Features__uget_commonStrings(this)), this, jgetf_INIT(Features__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn Features__m_isDefault_1(this: i64, p_gameFeature: i64) -> i64 {
+recursive fn Features__m_isDefault_1__pO(this: i64, p_gameFeature: i64) -> i64 {
     var l_gameFeature: i64 = p_gameFeature;
-        return jm_contains_1(Features__uget_defaultList(this), l_gameFeature);
+        return jm_contains_1__hO(Features__uget_defaultList(this), l_gameFeature);
     return 0;
 }
-recursive fn Features__m_isFeature_1(this: i64, p_gameFeature: i64) -> i64 {
+recursive fn Features__m_isFeature_1__pO(this: i64, p_gameFeature: i64) -> i64 {
     var l_gameFeature: i64 = p_gameFeature;
-        return jm_contains_1(Features__uget_list(this), l_gameFeature);
+        return jm_contains_1__hO(Features__uget_list(this), l_gameFeature);
     return 0;
 }
-recursive fn Features__m_toggle_1(this: i64, p_gameFeature: i64) -> i64 {
+recursive fn Features__m_toggle_1__pO(this: i64, p_gameFeature: i64) -> i64 {
     var l_gameFeature: i64 = p_gameFeature;
-        if jt(jm_isFeature_1(this, l_gameFeature)) {
-            jm_remove_1(this, l_gameFeature);
+        if jt(jm_isFeature_1__hO(this, l_gameFeature)) {
+            jm_remove_1__hO(this, l_gameFeature);
             if jexc != 0 { return 0; }
         } else {
-            jm_add_1(this, l_gameFeature);
+            jm_add_1__hO(this, l_gameFeature);
             if jexc != 0 { return 0; }
         }
     return 0;

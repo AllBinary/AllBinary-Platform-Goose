@@ -31,7 +31,7 @@ recursive fn BaseImageAnimationFactory__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BaseImageAnimationFactory__s_createFactoryBase_5(p_image: i64, p_sequenceArray: i64, p_width: i64, p_height: i64, p_animationBehaviorFactory: i64) -> i64 {
+recursive fn BaseImageAnimationFactory__s_createFactoryBase_5__pOAIIO(p_image: i64, p_sequenceArray: i64, p_width: i64, p_height: i64, p_animationBehaviorFactory: i64) -> i64 {
     BaseImageAnimationFactory__clinit();
     var l_image: i64 = p_image;
     var l_sequenceArray: i64 = p_sequenceArray;
@@ -70,9 +70,9 @@ recursive fn BaseImageAnimationFactory__new_7(p_image: i64, p_sequenceArray: i64
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BaseImageAnimationFactory__m_getInstance_1(this: i64, p_instanceId: i64) -> i64 {
+recursive fn BaseImageAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
     var l_instanceId: i64 = p_instanceId;
-        return jm_getInstance_1(NullAnimationFactory__s_getFactoryInstance_0(), l_instanceId);
+        return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), l_instanceId);
     return 0;
 }
 recursive fn BaseImageAnimationFactory__m_getImage_0(this: i64) -> i64 {
@@ -83,7 +83,7 @@ recursive fn BaseImageAnimationFactory__m_getSequenceArray_0(this: i64) -> i64 {
         return BaseImageAnimationFactory__uget_sequenceArray(this);
     return 0;
 }
-recursive fn BaseImageAnimationFactory__m_setInitialScale_1(this: i64, p_scaleProperties: i64) -> i64 {
+recursive fn BaseImageAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
     var l_scaleProperties: i64 = p_scaleProperties;
         BaseImageAnimationFactory__uset_scaleProperties(this, l_scaleProperties);
         if jt(jgetf_shouldScale(BaseImageAnimationFactory__uget_scaleProperties(this))) {
@@ -108,15 +108,15 @@ recursive fn BaseImageAnimationFactory__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, Object__m_toString_0(this));
+        jm_append_1__hS(l_stringBuffer, Object__m_toString_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels));
+        jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, ji(jm_getHeight_0(BaseImageAnimationFactory__uget_image(this))));
+        jm_appendint_1__hI(l_stringBuffer, jm_getHeight_0(BaseImageAnimationFactory__uget_image(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_0(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

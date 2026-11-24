@@ -32,7 +32,7 @@ recursive fn FallingPickupLayer__initFields(this: i64) -> i64 {
 }
 recursive fn FallingPickupLayer__init_1(this: i64, p_remoteInfo: i64) -> i64 {
     var l_remoteInfo: i64 = p_remoteInfo;
-        PickupLayer__init_7(this, FallingPickupLayer__sget_NAME(), l_remoteInfo, 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1(NullAnimationFactory__s_getFactoryInstance_0(), 0), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0());
+        PickupLayer__init_7(this, FallingPickupLayer__sget_NAME(), l_remoteInfo, 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0());
         if jexc != 0 { return 0; }
         FallingPickupLayer__initFields(this);
     return 0;
@@ -44,9 +44,9 @@ recursive fn FallingPickupLayer__new_1(p_remoteInfo: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn FallingPickupLayer__m_processTick_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn FallingPickupLayer__m_processTick_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
-        jm_setPosition_3(this, FallingPickupLayer__uget_x(this), ji(FallingPickupLayer__uget_y(this) + 1), FallingPickupLayer__uget_z(this));
+        jm_setPosition_3__hUUU(this, FallingPickupLayer__uget_x(this), ji(FallingPickupLayer__uget_y(this) + 1), FallingPickupLayer__uget_z(this));
         if jexc != 0 { return 0; }
     return 0;
 }

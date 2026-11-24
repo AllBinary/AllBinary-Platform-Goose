@@ -42,7 +42,7 @@ recursive fn URLGLOBALS__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn URLGLOBALS__s_init_1(p_urlGlobalsInterface: i64) -> i64 {
+recursive fn URLGLOBALS__s_init_1__pO(p_urlGlobalsInterface: i64) -> i64 {
     URLGLOBALS__clinit();
     var l_urlGlobalsInterface: i64 = p_urlGlobalsInterface;
         URLGLOBALS__sset_urlGlobalsInterface(l_urlGlobalsInterface);

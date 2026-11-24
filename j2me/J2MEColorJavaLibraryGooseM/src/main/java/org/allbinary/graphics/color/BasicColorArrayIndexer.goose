@@ -33,7 +33,7 @@ recursive fn BasicColorArrayIndexer__init_1(this: i64, p_basicColorArray: i64) -
     if jexc != 0 { return 0; }
     BasicColorArrayIndexer__initFields(this);
         BasicColorArrayIndexer__uset_basicColorArray(this, l_basicColorArray);
-        BasicColorArrayIndexer__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1(jr_alen(BasicColorArrayIndexer__uget_basicColorArray(this))));
+        BasicColorArrayIndexer__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(BasicColorArrayIndexer__uget_basicColorArray(this))));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -47,7 +47,7 @@ recursive fn ABSystemWrapper__s_getInstance_0() -> i64 {
         return ABSystemWrapper__sget_instance();
     return 0;
 }
-recursive fn ABSystemWrapper__m_arraycopy_5(this: i64, p_src: i64, p_srcPos: i64, p_dest: i64, p_destPos: i64, p_length: i64) -> i64 {
+recursive fn ABSystemWrapper__m_arraycopy_5__pOIOII(this: i64, p_src: i64, p_srcPos: i64, p_dest: i64, p_destPos: i64, p_length: i64) -> i64 {
     var l_src: i64 = p_src;
     var l_srcPos: i64 = p_srcPos;
     var l_dest: i64 = p_dest;

@@ -25,7 +25,7 @@ recursive fn InputProbability__clinit() -> i64 {
     if InputProbability__sinit != 0 { return 0; }
     InputProbability__sinit = 1;
     Object__clinit();
-    InputProbability__sv_INPUT_PROBABILITY = jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 0);
+    InputProbability__sv_INPUT_PROBABILITY = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0);
     return 0;
 }
 recursive fn InputProbability__initFields(this: i64) -> i64 {
@@ -71,7 +71,7 @@ recursive fn InputProbability__m_getTimeDelayHelper_0(this: i64) -> i64 {
 recursive fn InputProbability__m_toHashtable_0(this: i64) -> i64 {
         var l_hashtable: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        jm_put_2(l_hashtable, InputProbability__sget_INPUT_PROBABILITY(), this);
+        jm_put_2__hOO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY(), this);
         if jexc != 0 { return 0; }
         return l_hashtable;
     return 0;

@@ -48,18 +48,18 @@ recursive fn BasicColorSetUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicColorSetUtil__m_setBasicColorP_2(this: i64, p_graphics: i64, p_basicColor: i64) -> i64 {
+recursive fn BasicColorSetUtil__m_setBasicColorP_2__pOO(this: i64, p_graphics: i64, p_basicColor: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_basicColor: i64 = p_basicColor;
-        jm_setColor_1(l_graphics, jm_intValue_0(l_basicColor));
+        jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicColorSetUtil__m_setBasicColorP3_3(this: i64, p_graphics: i64, p_basicColor: i64, p_value: i64) -> i64 {
+recursive fn BasicColorSetUtil__m_setBasicColorP3_3__pOOI(this: i64, p_graphics: i64, p_basicColor: i64, p_value: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_basicColor: i64 = p_basicColor;
     var l_value: i64 = p_value;
-        jm_setColor_1(l_graphics, l_value);
+        jm_setColor_1__hI(l_graphics, l_value);
         if jexc != 0 { return 0; }
     return 0;
 }

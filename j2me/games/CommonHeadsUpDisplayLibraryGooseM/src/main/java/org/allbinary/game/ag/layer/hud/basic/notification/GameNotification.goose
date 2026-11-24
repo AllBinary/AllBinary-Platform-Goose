@@ -49,16 +49,16 @@ recursive fn GameNotification__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameNotification__m_add_3(this: i64, p_string: i64, p_seconds: i64, p_basicColor: i64) -> i64 {
+recursive fn GameNotification__m_add_3__pSOO(this: i64, p_string: i64, p_seconds: i64, p_basicColor: i64) -> i64 {
     var l_string: i64 = p_string;
     var l_seconds: i64 = p_seconds;
     var l_basicColor: i64 = p_basicColor;
-        if jt(jnot(jm_contains_1(GameNotification__uget_stringList(this), l_string))) {
-            jm_add_1(GameNotification__uget_stringList(this), l_string);
+        if jt(jnot(jm_contains_1__hS(GameNotification__uget_stringList(this), l_string))) {
+            jm_add_1__hS(GameNotification__uget_stringList(this), l_string);
             if jexc != 0 { return 0; }
-            jm_add_1(GameNotification__uget_timeList(this), l_seconds);
+            jm_add_1__hO(GameNotification__uget_timeList(this), l_seconds);
             if jexc != 0 { return 0; }
-            jm_add_1(GameNotification__uget_colorList(this), l_basicColor);
+            jm_add_1__hO(GameNotification__uget_colorList(this), l_basicColor);
             if jexc != 0 { return 0; }
         }
     return 0;

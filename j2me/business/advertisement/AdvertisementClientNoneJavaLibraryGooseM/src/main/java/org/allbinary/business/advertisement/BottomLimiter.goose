@@ -49,7 +49,7 @@ recursive fn BottomLimiter__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BottomLimiter__m_init_2(this: i64, p_lower: i64, p_higher: i64) -> i64 {
+recursive fn BottomLimiter__m_init_2__pII(this: i64, p_lower: i64, p_higher: i64) -> i64 {
     var l_lower: i64 = p_lower;
     var l_higher: i64 = p_higher;
         BottomLimiter__uset_lower(this, l_lower);

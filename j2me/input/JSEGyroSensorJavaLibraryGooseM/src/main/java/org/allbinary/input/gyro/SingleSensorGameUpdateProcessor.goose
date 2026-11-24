@@ -43,13 +43,13 @@ recursive fn SingleSensorGameUpdateProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SingleSensorGameUpdateProcessor__m_process_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn SingleSensorGameUpdateProcessor__m_process_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         jm_setNoSensors_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn SingleSensorGameUpdateProcessor__m_sendNotifications_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
     return 0;
 }

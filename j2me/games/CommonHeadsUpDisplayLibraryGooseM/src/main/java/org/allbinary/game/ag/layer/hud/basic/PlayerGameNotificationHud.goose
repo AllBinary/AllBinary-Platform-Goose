@@ -61,13 +61,13 @@ recursive fn PlayerGameNotificationHud__init_4(this: i64, p_location: i64, p_dir
         GameNotificationHud__init_4(this, l_location, l_direction, l_bufferZone, l_basicColor);
         if jexc != 0 { return 0; }
         PlayerGameNotificationHud__initFields(this);
-        PlayerGameNotificationHud__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1(0));
+        PlayerGameNotificationHud__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(0));
         if jexc != 0 { return 0; }
         var l_gameNotificationEventHandler: i64 = GameNotificationEventHandler__s_getInstance_0();
         if jexc != 0 { return 0; }
         jm_removeAllListeners_0(l_gameNotificationEventHandler);
         if jexc != 0 { return 0; }
-        jm_addListenerInterface_1(l_gameNotificationEventHandler, this);
+        jm_addListenerInterface_1__hO(l_gameNotificationEventHandler, this);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -78,14 +78,14 @@ recursive fn PlayerGameNotificationHud__new_4(p_location: i64, p_direction: i64,
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PlayerGameNotificationHud__m_updateMeasurement_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn PlayerGameNotificationHud__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
         loop {
-            GameNotificationHud__m_updateMeasurement_1(this, l_graphics);
+            GameNotificationHud__m_updateMeasurement_1__hO(this, l_graphics);
             if jexc != 0 { break; }
             var l_font: i64 = jm_getFont_0(l_graphics);
             if jexc != 0 { break; }
-            PlayerGameNotificationHud__uset_width(this, jm_stringWidth_1(l_font, PlayerGameNotificationHud__uget_string(this)));
+            PlayerGameNotificationHud__uset_width(this, jm_stringWidth_1__hS(l_font, PlayerGameNotificationHud__uget_string(this)));
             if jexc != 0 { break; }
             jm_process_0(PlayerGameNotificationHud__uget_processor(this));
             if jexc != 0 { break; }
@@ -100,25 +100,25 @@ recursive fn PlayerGameNotificationHud__m_updateMeasurement_1(this: i64, p_graph
             if jexc != 0 { return 0; }
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e);
+            jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PlayerGameNotificationHud__m_getPoint_2(this: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn PlayerGameNotificationHud__m_getPoint_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        PlayerGameNotificationHud__uset_point(this, CustomGPoint__s_getInstance3_2(0, 0));
+        PlayerGameNotificationHud__uset_point(this, CustomGPoint__s_getInstance3_2__hII(0, 0));
         if jexc != 0 { return 0; }
-        jm_setX_1(PlayerGameNotificationHud__uget_point(this), l_x);
+        jm_setX_1__hI(PlayerGameNotificationHud__uget_point(this), l_x);
         if jexc != 0 { return 0; }
-        jm_setY_1(PlayerGameNotificationHud__uget_point(this), l_y);
+        jm_setY_1__hI(PlayerGameNotificationHud__uget_point(this), l_y);
         if jexc != 0 { return 0; }
         return PlayerGameNotificationHud__uget_point(this);
     return 0;
 }
-recursive fn PlayerGameNotificationHud__m_add_4(this: i64, p_string: i64, p_seconds: i64, p_basicColor: i64, p_permanent: i64) -> i64 {
+recursive fn PlayerGameNotificationHud__m_add_4__pSOOO(this: i64, p_string: i64, p_seconds: i64, p_basicColor: i64, p_permanent: i64) -> i64 {
     var l_string: i64 = p_string;
     var l_seconds: i64 = p_seconds;
     var l_basicColor: i64 = p_basicColor;
@@ -126,24 +126,24 @@ recursive fn PlayerGameNotificationHud__m_add_4(this: i64, p_string: i64, p_seco
         if jt(jm_booleanValue_0(l_permanent)) {
             if jt(jb(PlayerGameNotificationHud__uget_lastString(this) != l_string)) {
                 PlayerGameNotificationHud__uset_lastString(this, l_string);
-                jm_putF_3(PlayerGameNotificationHud__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), PlayerGameNotificationHud__uget_PERMANENT_GAME_NOTIFICATION(this)), l_string)), this, jgetf_ADD(PlayerGameNotificationHud__uget_commonStrings(this)));
+                jm_putF_3__hSOS(PlayerGameNotificationHud__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), PlayerGameNotificationHud__uget_PERMANENT_GAME_NOTIFICATION(this)), l_string)), this, jgetf_ADD(PlayerGameNotificationHud__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
             }
-            jm_add_3(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor);
+            jm_add_3__hSOO(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor);
             if jexc != 0 { return 0; }
-            jm_setSize_1(PlayerGameNotificationHud__uget_circularIndexUtil(this), jm_getSize_0(PlayerGameNotificationHud__uget_permanentGameNotification(this)));
+            jm_setSize_1__hI(PlayerGameNotificationHud__uget_circularIndexUtil(this), jm_getSize_0(PlayerGameNotificationHud__uget_permanentGameNotification(this)));
             if jexc != 0 { return 0; }
         } else {
-            jm_add_3(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor);
+            jm_add_3__hSOO(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn PlayerGameNotificationHud__m_processTick_0(this: i64) -> i64 {
-        if jt(jm_isTime_1(PlayerGameNotificationHud__uget_timeDelayHelper(this), jgetf_startTime(PlayerGameNotificationHud__uget_gameTickTimeDelayHelper(this)))) {
+        if jt(jm_isTime_1__hL(PlayerGameNotificationHud__uget_timeDelayHelper(this), jgetf_startTime(PlayerGameNotificationHud__uget_gameTickTimeDelayHelper(this)))) {
             var l_gameAdState: i64 = jm_getCurrentInstance_0(GameAdStateFactory__s_getInstance_0());
             if jexc != 0 { return 0; }
-            if jt(jm_isShowingAtLocation_1(l_gameAdState, jm_getLocation_0(this))) {
+            if jt(jm_isShowingAtLocation_1__hI(l_gameAdState, jm_getLocation_0(this))) {
                 PlayerGameNotificationHud__uset_offsetY(this, (-54));
             } else {
                 PlayerGameNotificationHud__uset_offsetY(this, 0);
@@ -161,19 +161,19 @@ recursive fn PlayerGameNotificationHud__m_processTick_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn PlayerGameNotificationHud__m_setAndRemove_0(this: i64) -> i64 {
-        PlayerGameNotificationHud__uset_string(this, jm_removeAt_1(jgetf_stringList(PlayerGameNotificationHud__uget_gameNotification(this)), 0));
+        PlayerGameNotificationHud__uset_string(this, jm_removeAt_1__hI(jgetf_stringList(PlayerGameNotificationHud__uget_gameNotification(this)), 0));
         if jexc != 0 { return 0; }
         PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_setAndRemoveProcessor(this));
     return 0;
 }
 recursive fn PlayerGameNotificationHud__m_setAndRemoveProcess_0(this: i64) -> i64 {
-        jm_setX_1(this, jishr((ji(jm_getLastWidth_0(PlayerGameNotificationHud__uget_displayInfo(this)) - PlayerGameNotificationHud__uget_width(this))), 1));
+        jm_setX_1__hI(this, jishr((ji(jm_getLastWidth_0(PlayerGameNotificationHud__uget_displayInfo(this)) - PlayerGameNotificationHud__uget_width(this))), 1));
         if jexc != 0 { return 0; }
-        jm_setX_1(PlayerGameNotificationHud__uget_point(this), jm_getX_0(this));
+        jm_setX_1__hI(PlayerGameNotificationHud__uget_point(this), jm_getX_0(this));
         if jexc != 0 { return 0; }
-        jm_setY_1(PlayerGameNotificationHud__uget_point(this), jm_getY_0(this));
+        jm_setY_1__hI(PlayerGameNotificationHud__uget_point(this), jm_getY_0(this));
         if jexc != 0 { return 0; }
-        var l_time: i64 = jm_removeAt_1(jgetf_timeList(PlayerGameNotificationHud__uget_gameNotification(this)), 0);
+        var l_time: i64 = jm_removeAt_1__hI(jgetf_timeList(PlayerGameNotificationHud__uget_gameNotification(this)), 0);
         if jexc != 0 { return 0; }
         var l_iTime: i64 = ji(jm_intValue_0(l_time) * 1000);
         if jexc != 0 { return 0; }
@@ -181,7 +181,7 @@ recursive fn PlayerGameNotificationHud__m_setAndRemoveProcess_0(this: i64) -> i6
             l_iTime = 500;
         }
         jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this), l_iTime);
-        jm_setBasicColorP_1(this, jm_removeAt_1(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0));
+        jm_setBasicColorP_1__hO(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -196,17 +196,17 @@ recursive fn PlayerGameNotificationHud__m_setNextUnremoveable_0(this: i64) -> i6
 recursive fn PlayerGameNotificationHud__m_setNextUnremoveableProcess_0(this: i64) -> i64 {
         var l_index: i64 = jm_getIndex_0(PlayerGameNotificationHud__uget_circularIndexUtil(this));
         if jexc != 0 { return 0; }
-        jm_setX_1(this, jishr((ji(jm_getLastWidth_0(PlayerGameNotificationHud__uget_displayInfo(this)) - PlayerGameNotificationHud__uget_width(this))), 1));
+        jm_setX_1__hI(this, jishr((ji(jm_getLastWidth_0(PlayerGameNotificationHud__uget_displayInfo(this)) - PlayerGameNotificationHud__uget_width(this))), 1));
         if jexc != 0 { return 0; }
-        jm_setX_1(PlayerGameNotificationHud__uget_point(this), jm_getX_0(this));
+        jm_setX_1__hI(PlayerGameNotificationHud__uget_point(this), jm_getX_0(this));
         if jexc != 0 { return 0; }
-        jm_setY_1(PlayerGameNotificationHud__uget_point(this), jm_getY_0(this));
+        jm_setY_1__hI(PlayerGameNotificationHud__uget_point(this), jm_getY_0(this));
         if jexc != 0 { return 0; }
         var l_time: i64 = jr_aget(jgetf_objectArray(jgetf_timeList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index);
         if jexc != 0 { return 0; }
         jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this), ji(jm_intValue_0(l_time) * 1000));
         if jexc != 0 { return 0; }
-        jm_setBasicColorP_1(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index));
+        jm_setBasicColorP_1__hO(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index));
         if jexc != 0 { return 0; }
         jm_next_0(PlayerGameNotificationHud__uget_circularIndexUtil(this));
         if jexc != 0 { return 0; }
@@ -219,11 +219,11 @@ recursive fn PlayerGameNotificationHud__m_clear_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PlayerGameNotificationHud__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn PlayerGameNotificationHud__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_process_1(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
-        GameNotificationHud__m_paintString_2(this, l_graphics, PlayerGameNotificationHud__uget_string(this));
+        GameNotificationHud__m_paintString_2__hOS(this, l_graphics, PlayerGameNotificationHud__uget_string(this));
         if jexc != 0 { return 0; }
     return 0;
 }

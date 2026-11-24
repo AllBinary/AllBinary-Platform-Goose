@@ -53,10 +53,10 @@ recursive fn AppUrlGlobals__m_getWebappPath_0(this: i64) -> i64 {
         return AppUrlGlobals__uget_path(this);
     return 0;
 }
-recursive fn AppUrlGlobals__m_setWebappPath_1(this: i64, p_path: i64) -> i64 {
+recursive fn AppUrlGlobals__m_setWebappPath_1__pS(this: i64, p_path: i64) -> i64 {
     var l_path: i64 = p_path;
         AppUrlGlobals__uset_path(this, l_path);
-        if jt(jnot((jb(jt(jm_endsWith_1(AppUrlGlobals__uget_path(this), jr_str("\\"))) || jt(jm_endsWith_1(AppUrlGlobals__uget_path(this), jr_str("/"))))))) {
+        if jt(jnot((jb(jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this), jr_str("\\"))) || jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this), jr_str("/"))))))) {
             AppUrlGlobals__uset_path(this, jr_concat(AppUrlGlobals__uget_path(this), jr_str("\\")));
         }
     return 0;

@@ -39,7 +39,7 @@ recursive fn CacheInterfaceFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CacheInterfaceFactory__s_getInstance_2(p_cacheType: i64, p_cachePolicy: i64) -> i64 {
+recursive fn CacheInterfaceFactory__s_getInstance_2__pOO(p_cacheType: i64, p_cachePolicy: i64) -> i64 {
     CacheInterfaceFactory__clinit();
     var l_cacheType: i64 = p_cacheType;
     var l_cachePolicy: i64 = p_cachePolicy;

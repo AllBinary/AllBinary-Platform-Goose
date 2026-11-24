@@ -52,9 +52,9 @@ recursive fn BasicEventHandler__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         var l_LISTENER: i64 = jr_str(" Listener: ");
-        jm_append_1(l_stringBuffer, jr_str("Total Listeners: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("Total Listeners: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this)));
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this)));
         if jexc != 0 { return 0; }
         var l_eventListenerInterface: i64 = 0;
         var l_index: i64 = 0;
@@ -62,9 +62,9 @@ recursive fn BasicEventHandler__m_toString_0(this: i64) -> i64 {
             loop {
                 l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index);
                 if jexc != 0 { break; }
-                jm_append_1(l_stringBuffer, l_LISTENER);
+                jm_append_1__hS(l_stringBuffer, l_LISTENER);
                 if jexc != 0 { break; }
-                jm_append_1(l_stringBuffer, jm_toString_1(StringUtil__s_getInstance_0(), l_eventListenerInterface));
+                jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_eventListenerInterface));
                 if jexc != 0 { break; }
                 break;
             }
@@ -73,7 +73,7 @@ recursive fn BasicEventHandler__m_toString_0(this: i64) -> i64 {
                 jexc = 0;
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { break; }
-                jm_put_4(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e);
+                jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
@@ -88,35 +88,35 @@ recursive fn BasicEventHandler__m_removeAllListeners_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicEventHandler__m_addListenerSingleThreaded_1(this: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn BasicEventHandler__m_addListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-        if jt(jnot(jm_contains_1(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) {
-            jm_add_1(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+        if jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) {
+            jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn BasicEventHandler__m_addListenerInterface_1(this: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn BasicEventHandler__m_addListenerInterface_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-        if jt(jnot(jm_contains_1(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) {
-            jm_add_1(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+        if jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) {
+            jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn BasicEventHandler__m_removeListenerSingleThreaded_1(this: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn BasicEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-        jm_remove_1(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+        jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicEventHandler__m_removeListener_1(this: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn BasicEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-        jm_remove_1(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+        jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicEventHandler__m_fireEvent_1(this: i64, p_eventObject: i64) -> i64 {
+recursive fn BasicEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
         var l_index: i64 = 0;
         var l_eventListenerInterface: i64 = 0;
@@ -124,7 +124,7 @@ recursive fn BasicEventHandler__m_fireEvent_1(this: i64, p_eventObject: i64) -> 
             loop {
                 l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index);
                 if jexc != 0 { break; }
-                jm_process_2(this, l_eventObject, l_eventListenerInterface);
+                jm_process_2__hOO(this, l_eventObject, l_eventListenerInterface);
                 if jexc != 0 { break; }
                 break;
             }
@@ -133,7 +133,7 @@ recursive fn BasicEventHandler__m_fireEvent_1(this: i64, p_eventObject: i64) -> 
                 jexc = 0;
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { break; }
-                jm_put_4(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+                jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
@@ -142,10 +142,10 @@ recursive fn BasicEventHandler__m_fireEvent_1(this: i64, p_eventObject: i64) -> 
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicEventHandler__m_process_2(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn BasicEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-        jm_onEvent_1(l_eventListenerInterface, l_eventObject);
+        jm_onEvent_1__hO(l_eventListenerInterface, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -47,7 +47,7 @@ recursive fn DamageFloaters__s_getInstance_0() -> i64 {
         return DamageFloaters__sget_SINGLETON();
     return 0;
 }
-recursive fn DamageFloaters__m_add_1(this: i64, p_damage: i64) -> i64 {
+recursive fn DamageFloaters__m_add_1__pI(this: i64, p_damage: i64) -> i64 {
     var l_damage: i64 = p_damage;
     return 0;
 }

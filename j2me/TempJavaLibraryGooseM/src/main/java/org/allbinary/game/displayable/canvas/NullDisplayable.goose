@@ -34,7 +34,7 @@ recursive fn NullDisplayable__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NullDisplayable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn NullDisplayable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }

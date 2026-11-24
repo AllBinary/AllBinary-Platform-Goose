@@ -47,34 +47,34 @@ recursive fn MIDPUtil__s_getInstance_0() -> i64 {
         return MIDPUtil__sget_instance();
     return 0;
 }
-recursive fn MIDPUtil__m_createImageWH_2(this: i64, p_width: i64, p_height: i64) -> i64 {
+recursive fn MIDPUtil__m_createImageWH_2__pII(this: i64, p_width: i64, p_height: i64) -> i64 {
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
-        return Image__s_createImage_2(l_width, l_height);
+        return Image__s_createImageWH_2(l_width, l_height);
     return 0;
 }
-recursive fn MIDPUtil__m_createImageFromByteArray_3(this: i64, p_imageData: i64, p_imageOffset: i64, p_imageLength: i64) -> i64 {
+recursive fn MIDPUtil__m_createImageFromByteArray_3__pAII(this: i64, p_imageData: i64, p_imageOffset: i64, p_imageLength: i64) -> i64 {
     var l_imageData: i64 = p_imageData;
     var l_imageOffset: i64 = p_imageOffset;
     var l_imageLength: i64 = p_imageLength;
-        return Image__s_createImage_3(l_imageData, l_imageOffset, l_imageLength);
+        return Image__s_createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength);
     return 0;
 }
-recursive fn MIDPUtil__m_createImageFromInputStream_1(this: i64, p_inputStream: i64) -> i64 {
+recursive fn MIDPUtil__m_createImageFromInputStream_1__pO(this: i64, p_inputStream: i64) -> i64 {
     var l_inputStream: i64 = p_inputStream;
-        return Image__s_createImage_1(l_inputStream);
+        return Image__s_createImageFromInputStream_1(l_inputStream);
     return 0;
 }
-recursive fn MIDPUtil__m_createPlayerFromInputStream_2(this: i64, p_inputStream: i64, p_type: i64) -> i64 {
+recursive fn MIDPUtil__m_createPlayerFromInputStream_2__pOS(this: i64, p_inputStream: i64, p_type: i64) -> i64 {
     var l_inputStream: i64 = p_inputStream;
     var l_type: i64 = p_type;
-        return Manager__s_createPlayer_2(l_inputStream, l_type);
+        return Manager__s_createPlayerFromInputStream_2(l_inputStream, l_type);
     return 0;
 }
-recursive fn MIDPUtil__m_appendItem_2(this: i64, p_form: i64, p_item: i64) -> i64 {
+recursive fn MIDPUtil__m_appendItem_2__pOO(this: i64, p_form: i64, p_item: i64) -> i64 {
     var l_form: i64 = p_form;
     var l_item: i64 = p_item;
-        return jm_append_1(l_form, jr_strOf(l_item));
+        return jm_appendItem_1(l_form, l_item);
     return 0;
 }
 

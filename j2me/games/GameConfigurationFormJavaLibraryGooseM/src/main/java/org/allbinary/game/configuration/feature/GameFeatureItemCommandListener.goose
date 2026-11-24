@@ -44,16 +44,16 @@ recursive fn GameFeatureItemCommandListener__new_1(p_gameOptionsForm: i64) -> i6
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameFeatureItemCommandListener__m_commandAction_2(this: i64, p_command: i64, p_item: i64) -> i64 {
+recursive fn GameFeatureItemCommandListener__m_commandAction_2__pOO(this: i64, p_command: i64, p_item: i64) -> i64 {
     var l_command: i64 = p_command;
     var l_item: i64 = p_item;
         loop {
             var l_itemLabel: i64 = jm_getLabel_0(l_item);
             if jexc != 0 { break; }
-            jm_putF_3(GameFeatureItemCommandListener__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()));
+            jm_putF_3__hSOS(GameFeatureItemCommandListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) {
-                jm_change_2(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this), l_item);
+                jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this), l_item);
                 if jexc != 0 { break; }
             }
             break;
@@ -63,7 +63,7 @@ recursive fn GameFeatureItemCommandListener__m_commandAction_2(this: i64, p_comm
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(GameFeatureItemCommandListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()), l_e);
+            jm_put_4__hSOSU(GameFeatureItemCommandListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

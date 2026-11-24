@@ -80,58 +80,58 @@ recursive fn BasicTouchInputFactory__s_getInstance_0() -> i64 {
         return BasicTouchInputFactory__sget_instance();
     return 0;
 }
-recursive fn BasicTouchInputFactory__m_init_1(this: i64, p_inputToGameKeyMapping: i64) -> i64 {
+recursive fn BasicTouchInputFactory__m_init_1__pO(this: i64, p_inputToGameKeyMapping: i64) -> i64 {
     var l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
         if jt(jnot(BasicTouchInputFactory__uget_initialized(this))) {
             BasicTouchInputFactory__uset_initialized(this, 1);
-            jm_add_1(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_UP(this));
+            jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_UP(this));
             if jexc != 0 { return 0; }
-            jm_add_1(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_LEFT(this));
+            jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_LEFT(this));
             if jexc != 0 { return 0; }
-            jm_add_1(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_RIGHT(this));
+            jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_RIGHT(this));
             if jexc != 0 { return 0; }
-            jm_add_1(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_DOWN(this));
+            jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_DOWN(this));
             if jexc != 0 { return 0; }
-            jm_add_1(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this));
+            jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this));
             if jexc != 0 { return 0; }
-            jm_add_1(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this));
+            jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this));
             if jexc != 0 { return 0; }
-            jm_add_1(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this));
+            jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this));
             if jexc != 0 { return 0; }
-            jm_add_1(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this));
+            jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this));
             if jexc != 0 { return 0; }
-            jm_add_1(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this));
+            jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this));
             if jexc != 0 { return 0; }
-            jm_add_1(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this));
+            jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this));
             if jexc != 0 { return 0; }
-            jm_updateAllList_2(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping);
+            jm_updateAllList_2__hOO(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn BasicTouchInputFactory__m_updateAll_1(this: i64, p_inputToGameKeyMapping: i64) -> i64 {
+recursive fn BasicTouchInputFactory__m_updateAll_1__pO(this: i64, p_inputToGameKeyMapping: i64) -> i64 {
     var l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
-        jm_updateAllList_2(this, jm_getList_0(this), l_inputToGameKeyMapping);
+        jm_updateAllList_2__hOO(this, jm_getList_0(this), l_inputToGameKeyMapping);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicTouchInputFactory__m_updateAllList_2(this: i64, p_list: i64, p_inputToGameKeyMapping: i64) -> i64 {
+recursive fn BasicTouchInputFactory__m_updateAllList_2__pOO(this: i64, p_list: i64, p_inputToGameKeyMapping: i64) -> i64 {
     var l_list: i64 = p_list;
     var l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
-        jm_putF_3(BasicTouchInputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1(jm_append_1(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_size_0(l_list))), this, jr_str("updateAll"));
+        jm_putF_3__hSOS(BasicTouchInputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_size_0(l_list))), this, jr_str("updateAll"));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jm_size_0(l_list) - 1);
-            var jfirst_N69714 = true;
+            var jfirst_N69737 = true;
             loop {
-                if !jfirst_N69714 {
+                if !jfirst_N69737 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N69714 = false;
+                jfirst_N69737 = false;
                 if !jt(jb(l_index >= 0)) { break; }
-            var l_touchButtonInput: i64 = jm_get_1(l_list, l_index);
+            var l_touchButtonInput: i64 = jm_get_1__hI(l_list, l_index);
             if jexc != 0 { break; }
-            jm_update_1(l_touchButtonInput, l_inputToGameKeyMapping);
+            jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping);
             if jexc != 0 { break; }
             }
         }

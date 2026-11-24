@@ -60,10 +60,10 @@ recursive fn RegistrationConfiguration__m_write_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn RegistrationConfiguration__m_toString_0(this: i64) -> i64 {
-        return jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("Registration Code: ")), jr_strOf(jm_getRegistrationCode_0(this))));
+        return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str("Registration Code: ")), jr_strOf(jm_getRegistrationCode_0(this))));
     return 0;
 }
-recursive fn RegistrationConfiguration__m_setRegistrationCode_1(this: i64, p_registrationCode: i64) -> i64 {
+recursive fn RegistrationConfiguration__m_setRegistrationCode_1__pS(this: i64, p_registrationCode: i64) -> i64 {
     var l_registrationCode: i64 = p_registrationCode;
         RegistrationConfiguration__uset_registrationCode(this, l_registrationCode);
     return 0;

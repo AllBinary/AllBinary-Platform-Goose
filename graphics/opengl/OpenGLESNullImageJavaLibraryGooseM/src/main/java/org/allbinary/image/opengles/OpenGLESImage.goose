@@ -54,7 +54,7 @@ recursive fn OpenGLESImage__init_3(this: i64, p_image: i64, p_bitmapFactory: i64
     Image__init_0(this);
     if jexc != 0 { return 0; }
     OpenGLESImage__initFields(this);
-        OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1(l_bitmapFactory, l_image));
+        OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image));
         if jexc != 0 { return 0; }
         OpenGLESImage__uset_textureFactory(this, l_textureFactory);
     return 0;
@@ -66,18 +66,18 @@ recursive fn OpenGLESImage__new_3(p_image: i64, p_bitmapFactory: i64, p_textureF
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn OpenGLESImage__m_set_1(this: i64, p_gl: i64) -> i64 {
+recursive fn OpenGLESImage__m_set_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn OpenGLESImage__m_initTexture_1(this: i64, p_gl: i64) -> i64 {
+recursive fn OpenGLESImage__m_initTexture_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
         return 0;
     return 0;
 }
-recursive fn OpenGLESImage__m_drawRegion_9(this: i64, p_gl: i64, p_viewHeight: i64, p_x_src: i64, p_y_src: i64, p_width: i64, p_height: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+recursive fn OpenGLESImage__m_drawRegion_9__pOIDDDDIII(this: i64, p_gl: i64, p_viewHeight: i64, p_x_src: i64, p_y_src: i64, p_width: i64, p_height: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_viewHeight: i64 = p_viewHeight;
     var l_x_src: i64 = p_x_src;
@@ -89,7 +89,7 @@ recursive fn OpenGLESImage__m_drawRegion_9(this: i64, p_gl: i64, p_viewHeight: i
     var l_z: i64 = p_z;
     return 0;
 }
-recursive fn OpenGLESImage__m_draw_4(this: i64, p_gl: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+recursive fn OpenGLESImage__m_draw_4__pOIII(this: i64, p_gl: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

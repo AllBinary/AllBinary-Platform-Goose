@@ -28,8 +28,8 @@ recursive fn BasicAI__clinit() -> i64 {
     if BasicAI__sinit != 0 { return 0; }
     BasicAI__sinit = 1;
     ArtificialIntelligence__clinit();
-    BasicAI__sv_AI_VISITOR = jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 2);
-    BasicAI__sv_ID = jm_getAt_1(SmallIntegerSingletonFactory__s_getInstance_0(), 1);
+    BasicAI__sv_AI_VISITOR = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2);
+    BasicAI__sv_ID = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 1);
     return 0;
 }
 recursive fn BasicAI__initFields(this: i64) -> i64 {
@@ -60,21 +60,21 @@ recursive fn BasicAI__new_2(p_ownerLayerInterface: i64, p_gameInput: i64) -> i64
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn BasicAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicAI__m_processKeyAI_1(this: i64, p_key: i64) -> i64 {
+recursive fn BasicAI__m_processKeyAI_1__pI(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
         if jt(jb(l_key != (-1))) {
-            jm_add_1(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2(BasicAI__uget_gameKeyEventFactory(this), this, l_key));
+            jm_add_1__hU(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this), this, l_key));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
-recursive fn BasicAI__m_setLastKey_1(this: i64, p_lastKey: i64) -> i64 {
+recursive fn BasicAI__m_setLastKey_1__pI(this: i64, p_lastKey: i64) -> i64 {
     var l_lastKey: i64 = p_lastKey;
         BasicAI__uset_lastKey(this, l_lastKey);
     return 0;
@@ -98,13 +98,13 @@ recursive fn BasicAI__m_getName_0(this: i64) -> i64 {
 recursive fn BasicAI__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_getName_0(this));
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" LastKey: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" LastKey: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, CanvasUtil__s_getKeyName_1(jm_getLastKey_0(this)));
+        jm_append_1__hS(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this)));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

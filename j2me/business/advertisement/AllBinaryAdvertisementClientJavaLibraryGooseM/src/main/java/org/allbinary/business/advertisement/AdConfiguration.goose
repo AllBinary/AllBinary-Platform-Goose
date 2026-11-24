@@ -51,18 +51,18 @@ recursive fn AdConfiguration__m_getValidAdSpots_0(this: i64) -> i64 {
         return jr_newArray(0);
     return 0;
 }
-recursive fn AdConfiguration__m_process_1(this: i64, p_gameState: i64) -> i64 {
+recursive fn AdConfiguration__m_process_1__pO(this: i64, p_gameState: i64) -> i64 {
     var l_gameState: i64 = p_gameState;
     return 0;
 }
-recursive fn AdConfiguration__m_processDemo_1(this: i64, p_state: i64) -> i64 {
+recursive fn AdConfiguration__m_processDemo_1__pI(this: i64, p_state: i64) -> i64 {
     var l_state: i64 = p_state;
     return 0;
 }
 recursive fn AdConfiguration__m_setShowAds_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn AdConfiguration__m_setToggleAds_1(this: i64, p_showAds: i64) -> i64 {
+recursive fn AdConfiguration__m_setToggleAds_1__pZ(this: i64, p_showAds: i64) -> i64 {
     var l_showAds: i64 = p_showAds;
     return 0;
 }

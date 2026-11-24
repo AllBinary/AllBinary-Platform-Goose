@@ -60,7 +60,7 @@ recursive fn BooleanFactory__s_getInstance_0() -> i64 {
         return BooleanFactory__sget_instance();
     return 0;
 }
-recursive fn BooleanFactory__m_toStringb_1(this: i64, p_bool: i64) -> i64 {
+recursive fn BooleanFactory__m_toStringb_1__pZ(this: i64, p_bool: i64) -> i64 {
     var l_bool: i64 = p_bool;
         if jt(l_bool) {
             return BooleanFactory__uget_TRUE_STRING(this);

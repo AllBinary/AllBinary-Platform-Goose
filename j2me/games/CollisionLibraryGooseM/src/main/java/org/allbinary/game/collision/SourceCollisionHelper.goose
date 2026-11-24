@@ -40,7 +40,7 @@ recursive fn SourceCollisionHelper__new_1(p_layerInterface: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SourceCollisionHelper__m_isCollidable_1(this: i64, p_layerInterface: i64) -> i64 {
+recursive fn SourceCollisionHelper__m_isCollidable_1__pO(this: i64, p_layerInterface: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
         if jt(jb(SourceCollisionHelper__uget_sourceLayerInterface(this) != l_layerInterface)) {
             return 1;

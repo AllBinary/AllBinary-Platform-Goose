@@ -47,7 +47,7 @@ recursive fn ColorFillPaintableFactory__s_getInstance_0() -> i64 {
         return ColorFillPaintableFactory__sget_instance();
     return 0;
 }
-recursive fn ColorFillPaintableFactory__m_getInstance_2(this: i64, p_basicColor: i64, p_forThreedCanvas: i64) -> i64 {
+recursive fn ColorFillPaintableFactory__m_getInstance_2__pOZ(this: i64, p_basicColor: i64, p_forThreedCanvas: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
     var l_forThreedCanvas: i64 = p_forThreedCanvas;
         var l_operatingSystem: i64 = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());

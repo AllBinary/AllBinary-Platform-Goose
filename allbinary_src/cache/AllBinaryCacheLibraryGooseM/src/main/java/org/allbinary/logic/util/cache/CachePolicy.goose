@@ -35,9 +35,9 @@ recursive fn CachePolicy__init_3(this: i64, p_name: i64, p_maxTime: i64, p_maxSi
     if jexc != 0 { return 0; }
     CachePolicy__initFields(this);
         CachePolicy__uset_name(this, l_name);
-        jm_setMaxTime_1(this, l_maxTime);
+        jm_setMaxTime_1__hL(this, l_maxTime);
         if jexc != 0 { return 0; }
-        jm_setMaxSize_1(this, l_maxSize);
+        jm_setMaxSize_1__hL(this, l_maxSize);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -52,7 +52,7 @@ recursive fn CachePolicy__m_getMaxTime_0(this: i64) -> i64 {
         return CachePolicy__uget_maxTime(this);
     return 0;
 }
-recursive fn CachePolicy__m_setMaxTime_1(this: i64, p_maxTime: i64) -> i64 {
+recursive fn CachePolicy__m_setMaxTime_1__pL(this: i64, p_maxTime: i64) -> i64 {
     var l_maxTime: i64 = p_maxTime;
         CachePolicy__uset_maxTime(this, l_maxTime);
     return 0;
@@ -61,7 +61,7 @@ recursive fn CachePolicy__m_getMaxSize_0(this: i64) -> i64 {
         return CachePolicy__uget_maxSize(this);
     return 0;
 }
-recursive fn CachePolicy__m_setMaxSize_1(this: i64, p_maxSize: i64) -> i64 {
+recursive fn CachePolicy__m_setMaxSize_1__pL(this: i64, p_maxSize: i64) -> i64 {
     var l_maxSize: i64 = p_maxSize;
         CachePolicy__uset_maxSize(this, l_maxSize);
     return 0;

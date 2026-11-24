@@ -60,7 +60,7 @@ recursive fn CombatBaseBehavior__m_isReadyForExplosion_0(this: i64) -> i64 {
         return CombatBaseBehavior__uget_readyForExplosion(this);
     return 0;
 }
-recursive fn CombatBaseBehavior__m_setReadyForExplosion_1(this: i64, p_readyForExplosion: i64) -> i64 {
+recursive fn CombatBaseBehavior__m_setReadyForExplosion_1__pZ(this: i64, p_readyForExplosion: i64) -> i64 {
     var l_readyForExplosion: i64 = p_readyForExplosion;
         CombatBaseBehavior__uset_readyForExplosion(this, l_readyForExplosion);
     return 0;

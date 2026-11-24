@@ -37,7 +37,7 @@ recursive fn VectorAnimationInterfaceFactory__init_3(this: i64, p_currentPoints:
     if jexc != 0 { return 0; }
     VectorAnimationInterfaceFactory__initFields(this);
         VectorAnimationInterfaceFactory__uset_currentPoints(this, l_currentPoints);
-        jm_setBasicColorP_1(this, l_basicColor);
+        jm_setBasicColorP_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }
         VectorAnimationInterfaceFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory);
     return 0;
@@ -49,12 +49,12 @@ recursive fn VectorAnimationInterfaceFactory__new_3(p_currentPoints: i64, p_basi
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn VectorAnimationInterfaceFactory__m_getInstance_1(this: i64, p_instanceId: i64) -> i64 {
+recursive fn VectorAnimationInterfaceFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
     var l_instanceId: i64 = p_instanceId;
         return VectorAnimation__new_3(VectorAnimationInterfaceFactory__uget_currentPoints(this), jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
     return 0;
 }
-recursive fn VectorAnimationInterfaceFactory__m_setBasicColorP_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
         VectorAnimationInterfaceFactory__uset_basicColor(this, l_basicColor);
     return 0;
@@ -63,7 +63,7 @@ recursive fn VectorAnimationInterfaceFactory__m_getBasicColorP_0(this: i64) -> i
         return VectorAnimationInterfaceFactory__uget_basicColor(this);
     return 0;
 }
-recursive fn VectorAnimationInterfaceFactory__m_setInitialScale_1(this: i64, p_scaleProperties: i64) -> i64 {
+recursive fn VectorAnimationInterfaceFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
     var l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }

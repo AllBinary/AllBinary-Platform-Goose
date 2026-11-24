@@ -51,32 +51,32 @@ recursive fn StreamUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn StreamUtil__m_get_3(this: i64, p_inputStream: i64, p_outputStream: i64, p_buffer: i64) -> i64 {
+recursive fn StreamUtil__m_get_3__pOOA(this: i64, p_inputStream: i64, p_outputStream: i64, p_buffer: i64) -> i64 {
     var l_inputStream: i64 = p_inputStream;
     var l_outputStream: i64 = p_outputStream;
     var l_buffer: i64 = p_buffer;
         var l_len: i64 = 0;
         while jt(1) {
-            l_len = jm_read_3(l_inputStream, l_buffer, 0, jr_alen(l_buffer));
+            l_len = jm_read_3__hAII(l_inputStream, l_buffer, 0, jr_alen(l_buffer));
             if jexc != 0 { break; }
             if jt(jb(l_len != (-1))) {
             } else {
                 break;
             }
-            jm_write_3(l_outputStream, l_buffer, 0, l_len);
+            jm_write_3__hAII(l_outputStream, l_buffer, 0, l_len);
             if jexc != 0 { break; }
         }
         if jexc != 0 { return 0; }
         return l_outputStream;
     return 0;
 }
-recursive fn StreamUtil__m_getByteArray_3(this: i64, p_inputStream: i64, p_outputStream2: i64, p_byteArray: i64) -> i64 {
+recursive fn StreamUtil__m_getByteArray_3__pOOA(this: i64, p_inputStream: i64, p_outputStream2: i64, p_byteArray: i64) -> i64 {
     var l_inputStream: i64 = p_inputStream;
     var l_outputStream2: i64 = p_outputStream2;
     var l_byteArray: i64 = p_byteArray;
         var l_outputStream: i64 = l_outputStream2;
         loop {
-            jm_get_3(this, l_inputStream, l_outputStream, l_byteArray);
+            jm_get_3__hOOA(this, l_inputStream, l_outputStream, l_byteArray);
             if jexc != 0 { break; }
             return jm_toByteArray_0(l_outputStream);
             break;
@@ -88,16 +88,16 @@ recursive fn StreamUtil__m_getByteArray_3(this: i64, p_inputStream: i64, p_outpu
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N66765 = jexc;
+            let jsave_N66769 = jexc;
             jexc = 0;
-            jm_close_1(this, l_outputStream);
+            jm_close_1__hO(this, l_outputStream);
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N66765; }
+            if jexc == 0 { jexc = jsave_N66769; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn StreamUtil__m_close_1(this: i64, p_closeable: i64) -> i64 {
+recursive fn StreamUtil__m_close_1__pO(this: i64, p_closeable: i64) -> i64 {
     var l_closeable: i64 = p_closeable;
         loop {
             if jt(jb(l_closeable != 0)) {
@@ -112,7 +112,7 @@ recursive fn StreamUtil__m_close_1(this: i64, p_closeable: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(StreamUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CLOSE(l_commonStrings), l_e);
+            jm_put_4__hSOSU(StreamUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CLOSE(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
             return 0;
         }

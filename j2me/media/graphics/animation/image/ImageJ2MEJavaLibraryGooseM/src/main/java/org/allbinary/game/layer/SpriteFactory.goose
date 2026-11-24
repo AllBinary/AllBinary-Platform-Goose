@@ -50,7 +50,7 @@ recursive fn SpriteFactory__s_getInstance_0() -> i64 {
         return SpriteFactory__sget_instance();
     return 0;
 }
-recursive fn SpriteFactory__m_createSprite_3(this: i64, p_image: i64, p_frameWidth: i64, p_frameHeight: i64) -> i64 {
+recursive fn SpriteFactory__m_createSprite_3__pOII(this: i64, p_image: i64, p_frameWidth: i64, p_frameHeight: i64) -> i64 {
     var l_image: i64 = p_image;
     var l_frameWidth: i64 = p_frameWidth;
     var l_frameHeight: i64 = p_frameHeight;

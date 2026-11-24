@@ -47,11 +47,11 @@ recursive fn DisposalUtil__s_getInstance_0() -> i64 {
         return DisposalUtil__sget_instance();
     return 0;
 }
-recursive fn DisposalUtil__m_disposeImage_1(this: i64, p_image: i64) -> i64 {
+recursive fn DisposalUtil__m_disposeImage_1__pO(this: i64, p_image: i64) -> i64 {
     var l_image: i64 = p_image;
     return 0;
 }
-recursive fn DisposalUtil__m_disposeResource_1(this: i64, p_resource: i64) -> i64 {
+recursive fn DisposalUtil__m_disposeResource_1__pO(this: i64, p_resource: i64) -> i64 {
     var l_resource: i64 = p_resource;
         if jt(jnot(jm_isDisposed_0(l_resource))) {
             jm_dispose_0(l_resource);

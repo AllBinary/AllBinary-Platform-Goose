@@ -47,20 +47,20 @@ recursive fn FileFactory__s_getInstance_0() -> i64 {
         return FileFactory__sget_instance();
     return 0;
 }
-recursive fn FileFactory__m_getInstance_1(this: i64, p_filePath: i64) -> i64 {
+recursive fn FileFactory__m_getInstance_1__pS(this: i64, p_filePath: i64) -> i64 {
     var l_filePath: i64 = p_filePath;
-        return AbFile__s_createAbFileFromRawPath_1(l_filePath);
+        return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath);
     return 0;
 }
-recursive fn FileFactory__m_getInstance_2(this: i64, p_file: i64, p_childFilePath: i64) -> i64 {
+recursive fn FileFactory__m_getInstance_2__pOS(this: i64, p_file: i64, p_childFilePath: i64) -> i64 {
     var l_file: i64 = p_file;
     var l_childFilePath: i64 = p_childFilePath;
-        return AbFile__s_createAbFileWithChild_2(l_file, l_childFilePath);
+        return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath);
     return 0;
 }
-recursive fn FileFactory__m_isFile_1(this: i64, p_path: i64) -> i64 {
+recursive fn FileFactory__m_isFile_1__pS(this: i64, p_path: i64) -> i64 {
     var l_path: i64 = p_path;
-        var l_file: i64 = AbFile__s_createAbFile_1(l_path);
+        var l_file: i64 = AbFile__s_createAbFile_1__hS(l_path);
         if jexc != 0 { return 0; }
         if jt(jm_exists_0(l_file)) {
             return 1;

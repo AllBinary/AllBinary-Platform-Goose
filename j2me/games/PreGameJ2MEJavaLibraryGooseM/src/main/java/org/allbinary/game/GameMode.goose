@@ -46,7 +46,7 @@ recursive fn GameMode__init_1(this: i64, p_name: i64) -> i64 {
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GameMode__initFields(this);
-        jm_setName_1(this, l_name);
+        jm_setName_1__hS(this, l_name);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -57,7 +57,7 @@ recursive fn GameMode__new_1(p_name: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameMode__m_setName_1(this: i64, p_name: i64) -> i64 {
+recursive fn GameMode__m_setName_1__pS(this: i64, p_name: i64) -> i64 {
     var l_name: i64 = p_name;
         GameMode__uset_name(this, l_name);
     return 0;

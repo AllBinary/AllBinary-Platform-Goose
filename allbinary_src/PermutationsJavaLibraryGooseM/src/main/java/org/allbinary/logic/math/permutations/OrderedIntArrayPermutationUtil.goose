@@ -53,7 +53,7 @@ recursive fn OrderedIntArrayPermutationUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn OrderedIntArrayPermutationUtil__m_getNext_1(this: i64, p_data: i64) -> i64 {
+recursive fn OrderedIntArrayPermutationUtil__m_getNext_1__pA(this: i64, p_data: i64) -> i64 {
     var l_data: i64 = p_data;
         var l_length: i64 = jr_alen(l_data);
         var l_i: i64 = ji(l_length - 1);
@@ -66,12 +66,12 @@ recursive fn OrderedIntArrayPermutationUtil__m_getNext_1(this: i64, p_data: i64)
             l_j = ji(l_j - 1);
         }
         if jexc != 0 { return 0; }
-        jm_swap_3(this, l_data, ji(l_i - 1), ji(l_j - 1));
+        jm_swap_3__hAII(this, l_data, ji(l_i - 1), ji(l_j - 1));
         if jexc != 0 { return 0; }
         l_i = ji(l_i + 1);
         l_j = l_length;
         while jt(jb(l_i < l_j)) {
-            jm_swap_3(this, l_data, ji(l_i - 1), ji(l_j - 1));
+            jm_swap_3__hAII(this, l_data, ji(l_i - 1), ji(l_j - 1));
             if jexc != 0 { break; }
             l_i = ji(l_i + 1);
             l_j = ji(l_j - 1);
@@ -79,7 +79,7 @@ recursive fn OrderedIntArrayPermutationUtil__m_getNext_1(this: i64, p_data: i64)
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn OrderedIntArrayPermutationUtil__m_swap_3(this: i64, p_data: i64, p_a: i64, p_b: i64) -> i64 {
+recursive fn OrderedIntArrayPermutationUtil__m_swap_3__pAII(this: i64, p_data: i64, p_a: i64, p_b: i64) -> i64 {
     var l_data: i64 = p_data;
     var l_a: i64 = p_a;
     var l_b: i64 = p_b;
@@ -91,18 +91,18 @@ recursive fn OrderedIntArrayPermutationUtil__m_swap_3(this: i64, p_data: i64, p_
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn OrderedIntArrayPermutationUtil__m_factorial_1(this: i64, p_dataLength: i64) -> i64 {
+recursive fn OrderedIntArrayPermutationUtil__m_factorial_1__pI(this: i64, p_dataLength: i64) -> i64 {
     var l_dataLength: i64 = p_dataLength;
         var l_temp: i64 = 1;
         if jt(jb(l_dataLength > 1)) {
             if true {
                 var l_i: i64 = 1;
-                var jfirst_N67021 = true;
+                var jfirst_N67027 = true;
                 loop {
-                    if !jfirst_N67021 {
+                    if !jfirst_N67027 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N67021 = false;
+                    jfirst_N67027 = false;
                     if !jt(jb(l_i <= l_dataLength)) { break; }
                 l_temp = jlmul(l_temp, l_i);
                 }
@@ -111,10 +111,10 @@ recursive fn OrderedIntArrayPermutationUtil__m_factorial_1(this: i64, p_dataLeng
         return l_temp;
     return 0;
 }
-recursive fn OrderedIntArrayPermutationUtil__m_generate_2(this: i64, p_data: i64, p_visitor: i64) -> i64 {
+recursive fn OrderedIntArrayPermutationUtil__m_generate_2__pAO(this: i64, p_data: i64, p_visitor: i64) -> i64 {
     var l_data: i64 = p_data;
     var l_visitor: i64 = p_visitor;
-        var l_iterations: i64 = jm_factorial_1(this, jr_alen(l_data));
+        var l_iterations: i64 = jm_factorial_1__hI(this, jr_alen(l_data));
         if jexc != 0 { return 0; }
         jr_print(OrderedIntArrayPermutationUtil__uget_TOTAL_ITERATIONS_TABLE(this));
         if jexc != 0 { return 0; }
@@ -122,16 +122,16 @@ recursive fn OrderedIntArrayPermutationUtil__m_generate_2(this: i64, p_data: i64
         if jexc != 0 { return 0; }
         if true {
             var l_count: i64 = 0;
-            var jfirst_N67311 = true;
+            var jfirst_N67317 = true;
             loop {
-                if !jfirst_N67311 {
+                if !jfirst_N67317 {
                     l_count = jladd(l_count, 1);
                 }
-                jfirst_N67311 = false;
+                jfirst_N67317 = false;
                 if !jt(jb(l_count < jlsub(l_iterations, 1))) { break; }
-            jm_getNext_1(this, l_data);
+            jm_getNext_1__hA(this, l_data);
             if jexc != 0 { break; }
-            jm_visit_1(l_visitor, this);
+            jm_visit_1__hO(l_visitor, this);
             if jexc != 0 { break; }
             }
         }
@@ -140,7 +140,7 @@ recursive fn OrderedIntArrayPermutationUtil__m_generate_2(this: i64, p_data: i64
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn OrderedIntArrayPermutationUtil__s_main_1(p_args: i64) -> i64 {
+recursive fn OrderedIntArrayPermutationUtil__s_main_1__pA(p_args: i64) -> i64 {
     OrderedIntArrayPermutationUtil__clinit();
     var l_args: i64 = p_args;
         var l_TOTAL: i64 = 3;
@@ -148,12 +148,12 @@ recursive fn OrderedIntArrayPermutationUtil__s_main_1(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N67647 = true;
+            var jfirst_N67653 = true;
             loop {
-                if !jfirst_N67647 {
+                if !jfirst_N67653 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N67647 = false;
+                jfirst_N67653 = false;
                 if !jt(jb(l_i < l_TOTAL)) { break; }
             jr_aset(l_data, l_i, l_i);
             if jexc != 0 { break; }
@@ -165,9 +165,9 @@ recursive fn OrderedIntArrayPermutationUtil__s_main_1(p_args: i64) -> i64 {
         var l_ORIGINAL_DATA_LABEL: i64 = jr_str("Original Data: ");
         jr_print(l_ORIGINAL_DATA_LABEL);
         if jexc != 0 { return 0; }
-        jm_print_2(l_permutationVisitor, l_data, StringMaker__new_0());
+        jm_print_2__hAO(l_permutationVisitor, l_data, StringMaker__new_0());
         if jexc != 0 { return 0; }
-        jm_generate_2(OrderedIntArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor);
+        jm_generate_2__hAO(OrderedIntArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor);
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -42,11 +42,11 @@ recursive fn NullOutputStream__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NullOutputStream__m_write_1(this: i64, p_b: i64) -> i64 {
+recursive fn NullOutputStream__m_write_1__pI(this: i64, p_b: i64) -> i64 {
     var l_b: i64 = p_b;
     return 0;
 }
-recursive fn NullOutputStream__m_write_3(this: i64, p_b: i64, p_off: i64, p_len: i64) -> i64 {
+recursive fn NullOutputStream__m_write_3__pAII(this: i64, p_b: i64, p_off: i64, p_len: i64) -> i64 {
     var l_b: i64 = p_b;
     var l_off: i64 = p_off;
     var l_len: i64 = p_len;

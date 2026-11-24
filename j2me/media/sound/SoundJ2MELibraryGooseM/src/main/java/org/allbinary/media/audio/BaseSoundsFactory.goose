@@ -46,7 +46,7 @@ recursive fn BaseSoundsFactory__m_getSoundInterfaceArray_0(this: i64) -> i64 {
         return jr_newArray(0);
     return 0;
 }
-recursive fn BaseSoundsFactory__m_setInitialized_1(this: i64, p_initialized: i64) -> i64 {
+recursive fn BaseSoundsFactory__m_setInitialized_1__pZ(this: i64, p_initialized: i64) -> i64 {
     var l_initialized: i64 = p_initialized;
         BaseSoundsFactory__uset_initialized(this, l_initialized);
     return 0;

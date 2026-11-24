@@ -36,7 +36,7 @@ recursive fn PlayerGameInputGameLayer__init_1(this: i64, p_playerInputId: i64) -
         if jexc != 0 { return 0; }
         var l_canvasStrings: i64 = CanvasStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3(PlayerGameInputGameLayer__uget_logUtil(this), jr_str("Danger Danger Danger: Should Not Be Called Except For Testing Input"), this, jgetf_PAINT(l_canvasStrings));
+        jm_putF_3__hSOS(PlayerGameInputGameLayer__uget_logUtil(this), jr_str("Danger Danger Danger: Should Not Be Called Except For Testing Input"), this, jgetf_PAINT(l_canvasStrings));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -54,11 +54,11 @@ recursive fn PlayerGameInputGameLayer__m_getPlayerGameInput_0(this: i64) -> i64 
 recursive fn PlayerGameInputGameLayer__m_initInputProcessors_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn PlayerGameInputGameLayer__m_processInput_1(this: i64, p_myManager: i64) -> i64 {
+recursive fn PlayerGameInputGameLayer__m_processInput_1__pO(this: i64, p_myManager: i64) -> i64 {
     var l_myManager: i64 = p_myManager;
     return 0;
 }
-recursive fn PlayerGameInputGameLayer__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn PlayerGameInputGameLayer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }

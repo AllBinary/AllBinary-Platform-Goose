@@ -53,7 +53,7 @@ recursive fn MotionEventFactory__new_2(p_source: i64, p_id: i64) -> i64 {
 recursive fn MotionEventFactory__m_getInstance_0(this: i64) -> i64 {
         var l_inputFactory: i64 = InputFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_input: i64 = jm_getInstanceById_1(l_inputFactory, ji(MotionEventFactory__sset_index(ji(MotionEventFactory__sget_index() + 1)) - 1));
+        var l_input: i64 = jm_getInstanceById_1__hI(l_inputFactory, ji(MotionEventFactory__sset_index(ji(MotionEventFactory__sget_index() + 1)) - 1));
         if jexc != 0 { return 0; }
         if jt(jb(l_input == jgetf_NO_INPUT(l_inputFactory))) {
             return MotionGestureEvent__new_3(MotionEventFactory__uget_source(this), MotionEventFactory__uget_id(this), jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()));

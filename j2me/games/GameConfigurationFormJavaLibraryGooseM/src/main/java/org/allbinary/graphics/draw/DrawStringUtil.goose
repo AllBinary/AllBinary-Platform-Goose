@@ -52,30 +52,30 @@ recursive fn DrawStringUtil__s_getInstance_0() -> i64 {
         return DrawStringUtil__sget_instance();
     return 0;
 }
-recursive fn DrawStringUtil__m_drawCenterString_6(this: i64, p_graphics: i64, p_string: i64, p_offset: i64, p_length: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn DrawStringUtil__m_drawCenterString_6__pOSIIII(this: i64, p_graphics: i64, p_string: i64, p_offset: i64, p_length: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_string: i64 = p_string;
     var l_offset: i64 = p_offset;
     var l_length: i64 = p_length;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        var l_width: i64 = (jishr(jm_substringWidth_3(jm_getFont_0(l_graphics), l_string, l_offset, l_length), 1));
+        var l_width: i64 = (jishr(jm_substringWidth_3__hSII(jm_getFont_0(l_graphics), l_string, l_offset, l_length), 1));
         if jexc != 0 { return 0; }
         loop {
-            jm_drawSubstring_6(l_graphics, l_string, l_offset, l_length, ji(l_x - l_width), l_y, DrawStringUtil__uget_anchor(this));
+            jm_drawSubstring_6__hSIIIII(l_graphics, l_string, l_offset, l_length, ji(l_x - l_width), l_y, DrawStringUtil__uget_anchor(this));
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_put_3(jm_toString_0(jm_appendint_1(jm_append_1(jm_appendint_1(jm_append_1(jm_appendint_1(jm_append_1(StringMaker__new_0(), jr_str("Exception: stringLength: ")), jm_length_0(l_string)), jr_str(" offset: ")), l_offset), jr_str(" currentLength: ")), l_length)), this, jr_str("drawCenterString"));
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Exception: stringLength: ")), jm_length_0(l_string)), jr_str(" offset: ")), l_offset), jr_str(" currentLength: ")), l_length)), this, jr_str("drawCenterString"));
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn DrawStringUtil__m_drawCenterStrings_6(this: i64, p_graphics: i64, p_stringArray: i64, p_maxWidth: i64, p_charHeight: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this: i64, p_graphics: i64, p_stringArray: i64, p_maxWidth: i64, p_charHeight: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_stringArray: i64 = p_stringArray;
     var l_maxWidth: i64 = p_maxWidth;
@@ -85,17 +85,17 @@ recursive fn DrawStringUtil__m_drawCenterStrings_6(this: i64, p_graphics: i64, p
         var l_extraLines: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67039 = true;
+            var jfirst_N67557 = true;
             loop {
-                if !jfirst_N67039 {
+                if !jfirst_N67557 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67039 = false;
+                jfirst_N67557 = false;
                 if !jt(jb(l_index < jr_alen(l_stringArray))) { break; }
             var l_string: i64 = jr_aget(l_stringArray, l_index);
             if jexc != 0 { break; }
             if jt(jb(l_string != DrawStringUtil__uget_EMPTY_STRING(this))) {
-                var l_width: i64 = jm_stringWidth_1(jm_getFont_0(l_graphics), l_string);
+                var l_width: i64 = jm_stringWidth_1__hS(jm_getFont_0(l_graphics), l_string);
                 if jexc != 0 { break; }
                 var l_minTotalLines: i64 = 1;
                 if jt(jb(l_width > l_maxWidth)) {
@@ -112,7 +112,7 @@ recursive fn DrawStringUtil__m_drawCenterStrings_6(this: i64, p_graphics: i64, p
                         l_currentLength = ji(l_size - l_offset);
                     }
                     if jt(jb(ji(l_offset + l_currentLength) != l_size)) {
-                        while jt(jb(jt(jb(l_currentLength > 0)) && jt(jb(jm_charAt_1(jr_aget(l_stringArray, l_index), ji(l_offset + l_currentLength)) != 32)))) {
+                        while jt(jb(jt(jb(l_currentLength > 0)) && jt(jb(jm_charAt_1__hI(jr_aget(l_stringArray, l_index), ji(l_offset + l_currentLength)) != 32)))) {
                             l_currentLength = ji(l_currentLength - 1);
                         }
                         if jexc != 0 { break; }
@@ -120,7 +120,7 @@ recursive fn DrawStringUtil__m_drawCenterStrings_6(this: i64, p_graphics: i64, p
                             l_currentLength = l_linePortion;
                         }
                     }
-                    jm_drawCenterString_6(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji(l_y + (ji((ji(l_index + jr_postinc(l_extraLines))) * l_charHeight))));
+                    jm_drawCenterString_6__hOSIIII(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji(l_y + (ji((ji(l_index + jr_postinc(l_extraLines))) * l_charHeight))));
                     if jexc != 0 { break; }
                     l_offset = ji(l_offset + l_currentLength);
                     l_currentLength = l_linePortion;

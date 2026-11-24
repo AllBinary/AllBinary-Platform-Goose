@@ -50,17 +50,17 @@ recursive fn LayerDistanceUtil__s_getInstance_0() -> i64 {
         return LayerDistanceUtil__sget_instance();
     return 0;
 }
-recursive fn LayerDistanceUtil__m_getDistance_2(this: i64, p_layerInterface: i64, p_layerInterface2: i64) -> i64 {
+recursive fn LayerDistanceUtil__m_getDistance_2__pOO(this: i64, p_layerInterface: i64, p_layerInterface2: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
     var l_layerInterface2: i64 = p_layerInterface2;
         var l_dx: i64 = ji((ji(jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface))) - (ji(jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))));
         if jexc != 0 { return 0; }
         var l_dy: i64 = ji((ji(jm_getYP_0(l_layerInterface) + jm_getHalfHeight_0(l_layerInterface))) - (ji(jm_getYP_0(l_layerInterface2) + jm_getHalfHeight_0(l_layerInterface2))));
         if jexc != 0 { return 0; }
-        return jm_sqrt_1(LayerDistanceUtil__uget_mathUtil(this), ji((ji(l_dx * l_dx)) + (ji(l_dy * l_dy))));
+        return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), ji((ji(l_dx * l_dx)) + (ji(l_dy * l_dy))));
     return 0;
 }
-recursive fn LayerDistanceUtil__m_getDistance3D_2(this: i64, p_layerInterface: i64, p_layerInterface2: i64) -> i64 {
+recursive fn LayerDistanceUtil__m_getDistance3D_2__pOO(this: i64, p_layerInterface: i64, p_layerInterface2: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
     var l_layerInterface2: i64 = p_layerInterface2;
         var l_dx: i64 = ji((ji(jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface))) - (ji(jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))));
@@ -69,17 +69,17 @@ recursive fn LayerDistanceUtil__m_getDistance3D_2(this: i64, p_layerInterface: i
         if jexc != 0 { return 0; }
         var l_dz: i64 = ji((ji(jm_getZP_0(l_layerInterface) + jm_getHalfDepth_0(l_layerInterface))) - (ji(jm_getZP_0(l_layerInterface2) + jm_getHalfDepth_0(l_layerInterface2))));
         if jexc != 0 { return 0; }
-        return jm_sqrt_1(LayerDistanceUtil__uget_mathUtil(this), ji(ji((ji(l_dx * l_dx)) + (ji(l_dy * l_dy))) + (ji(l_dz * l_dz))));
+        return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), ji(ji((ji(l_dx * l_dx)) + (ji(l_dy * l_dy))) + (ji(l_dz * l_dz))));
     return 0;
 }
-recursive fn LayerDistanceUtil__m_getDistanceAt_2(this: i64, p_layerInterface: i64, p_point: i64) -> i64 {
+recursive fn LayerDistanceUtil__m_getDistanceAt_2__pOO(this: i64, p_layerInterface: i64, p_point: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
     var l_point: i64 = p_point;
         var l_dx: i64 = ji(jm_getXP_0(l_layerInterface) - jm_getX_0(l_point));
         if jexc != 0 { return 0; }
         var l_dy: i64 = ji(jm_getYP_0(l_layerInterface) - jm_getY_0(l_point));
         if jexc != 0 { return 0; }
-        return jm_sqrt_1(LayerDistanceUtil__uget_mathUtil(this), ji((ji(l_dx * l_dx)) + (ji(l_dy * l_dy))));
+        return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), ji((ji(l_dx * l_dx)) + (ji(l_dy * l_dy))));
     return 0;
 }
 

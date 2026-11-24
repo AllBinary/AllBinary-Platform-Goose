@@ -52,7 +52,7 @@ recursive fn FormUtil__m_createFormRectangle_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_pointFactory: i64 = PointFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_rectangle: i64 = Rectangle__new_3(jm_createXY_2(l_pointFactory, 30, 10), ji(jm_getLastWidth_0(l_displayInfo) - 30), ji(jm_getLastHeight_0(l_displayInfo) - 35));
+        var l_rectangle: i64 = Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 30, 10), ji(jm_getLastWidth_0(l_displayInfo) - 30), ji(jm_getLastHeight_0(l_displayInfo) - 35));
         if jexc != 0 { return 0; }
         return l_rectangle;
     return 0;

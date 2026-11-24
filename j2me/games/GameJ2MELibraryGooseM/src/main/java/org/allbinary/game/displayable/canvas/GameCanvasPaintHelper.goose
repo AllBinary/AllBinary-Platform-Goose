@@ -45,9 +45,9 @@ recursive fn GameCanvasPaintHelper__new_1(p_gameCanvas: i64) -> i64 {
 recursive fn GameCanvasPaintHelper__m_process_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn GameCanvasPaintHelper__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn GameCanvasPaintHelper__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_draw_1(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics);
+        jm_draw_1__hO(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }

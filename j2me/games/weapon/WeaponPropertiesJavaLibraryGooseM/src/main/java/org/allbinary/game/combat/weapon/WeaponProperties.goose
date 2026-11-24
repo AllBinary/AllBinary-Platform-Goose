@@ -66,19 +66,19 @@ recursive fn WeaponProperties__init_5(this: i64, p_reloadTime: i64, p_targetingT
             var l_MESSAGE: i64 = jr_str("Danger Danger Danger: Speed probably to slow if using 1 degree calculations as velocity for a single axis could be below 1024: ");
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            PreLogUtil__s_put_3(jm_toString_0(jm_appendlong_1(jm_append_1(StringMaker__new_0(), l_MESSAGE), l_speed)), this, jgetf_CONSTRUCTOR(l_commonStrings));
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), l_MESSAGE), l_speed)), this, jgetf_CONSTRUCTOR(l_commonStrings));
             if jexc != 0 { return 0; }
             WeaponProperties__sset_messageSent(1);
         }
-        jm_setReloadTime_1(this, l_reloadTime);
+        jm_setReloadTime_1__hL(this, l_reloadTime);
         if jexc != 0 { return 0; }
-        jm_setTargetingTime_1(this, l_targetingTime);
+        jm_setTargetingTime_1__hL(this, l_targetingTime);
         if jexc != 0 { return 0; }
-        jm_setDamage_1(this, l_damage);
+        jm_setDamage_1__hI(this, l_damage);
         if jexc != 0 { return 0; }
-        jm_setDissipation_1(this, l_dissipation);
+        jm_setDissipation_1__hI(this, l_dissipation);
         if jexc != 0 { return 0; }
-        jm_setSpeed_1(this, BasicDecimal__new_1(l_speed));
+        jm_setSpeed_1__hO(this, BasicDecimal__new_1(l_speed));
         if jexc != 0 { return 0; }
         if jt(jb(l_dissipation != WeaponProperties__uget_ZERO(this))) {
             var l_unscaledDamage: i64 = jlmul(jm_getUnscaled_0(WeaponProperties__uget_speed(this)), l_damage);
@@ -86,7 +86,7 @@ recursive fn WeaponProperties__init_5(this: i64, p_reloadTime: i64, p_targetingT
             var l_scaledDissipation: i64 = ji(l_dissipation * jm_getScaledFactorValue_0(WeaponProperties__uget_speed(this)));
             if jexc != 0 { return 0; }
             var l_value: i64 = (jldiv(l_unscaledDamage, l_scaledDissipation));
-            jm_setRange_1(this, jidiv(ji((jlmul(l_value, 9))), 10));
+            jm_setRange_1__hI(this, jidiv(ji((jlmul(l_value, 9))), 10));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -98,7 +98,7 @@ recursive fn WeaponProperties__new_5(p_reloadTime: i64, p_targetingTime: i64, p_
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn WeaponProperties__m_setReloadTime_1(this: i64, p_reloadTime: i64) -> i64 {
+recursive fn WeaponProperties__m_setReloadTime_1__pL(this: i64, p_reloadTime: i64) -> i64 {
     var l_reloadTime: i64 = p_reloadTime;
         WeaponProperties__uset_reloadTime(this, l_reloadTime);
     return 0;
@@ -107,7 +107,7 @@ recursive fn WeaponProperties__m_getReloadTime_0(this: i64) -> i64 {
         return WeaponProperties__uget_reloadTime(this);
     return 0;
 }
-recursive fn WeaponProperties__m_setTargetingTime_1(this: i64, p_targetingTime: i64) -> i64 {
+recursive fn WeaponProperties__m_setTargetingTime_1__pL(this: i64, p_targetingTime: i64) -> i64 {
     var l_targetingTime: i64 = p_targetingTime;
         WeaponProperties__uset_targetingTime(this, l_targetingTime);
     return 0;
@@ -120,12 +120,12 @@ recursive fn WeaponProperties__m_getSpeed_0(this: i64) -> i64 {
         return WeaponProperties__uget_speed(this);
     return 0;
 }
-recursive fn WeaponProperties__m_setSpeed_1(this: i64, p_speed: i64) -> i64 {
+recursive fn WeaponProperties__m_setSpeed_1__pO(this: i64, p_speed: i64) -> i64 {
     var l_speed: i64 = p_speed;
         WeaponProperties__uset_speed(this, l_speed);
     return 0;
 }
-recursive fn WeaponProperties__m_getDamageI_1(this: i64, p_range: i64) -> i64 {
+recursive fn WeaponProperties__m_getDamageI_1__pI(this: i64, p_range: i64) -> i64 {
     var l_range: i64 = p_range;
         return ji(jm_getDamage_0(this) - (jidiv((ji(jm_getDissipation_0(this) * l_range)), jm_getScaled_0(WeaponProperties__uget_speed(this)))));
     return 0;
@@ -136,15 +136,15 @@ recursive fn WeaponProperties__m_toStringArray_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jr_aset(l_stringArray, jr_postinc(l_index), jm_toString_0(jm_appendint_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this))));
+        jr_aset(l_stringArray, jr_postinc(l_index), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this))));
         if jexc != 0 { return 0; }
-        jm_delete_2(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
         if jexc != 0 { return 0; }
-        jr_aset(l_stringArray, jr_postinc(l_index), jm_toString_0(jm_appendint_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this))));
+        jr_aset(l_stringArray, jr_postinc(l_index), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this))));
         if jexc != 0 { return 0; }
-        jm_delete_2(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
         if jexc != 0 { return 0; }
-        jr_aset(l_stringArray, jr_postinc(l_index), jm_toString_0(jm_appendlong_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this))));
+        jr_aset(l_stringArray, jr_postinc(l_index), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this))));
         if jexc != 0 { return 0; }
         return l_stringArray;
     return 0;
@@ -152,15 +152,15 @@ recursive fn WeaponProperties__m_toStringArray_0(this: i64) -> i64 {
 recursive fn WeaponProperties__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_appendint_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this));
+        jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_appendint_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this));
+        jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_appendlong_1(jm_append_1(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this));
+        jm_appendlong_1__hL(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

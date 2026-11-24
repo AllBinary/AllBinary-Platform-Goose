@@ -44,14 +44,14 @@ recursive fn PopupCommandFormInputProcessor__new_5(p_gameKeyEventList: i64, p_pl
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PopupCommandFormInputProcessor__m_processInput_1(this: i64, p_key: i64) -> i64 {
+recursive fn PopupCommandFormInputProcessor__m_processInput_1__pI(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
-        return CommandFormInputProcessor__m_processInput_1(this, l_key);
+        return CommandFormInputProcessor__m_processInput_1__hI(this, l_key);
     return 0;
 }
-recursive fn PopupCommandFormInputProcessor__m_processMotionInput_1(this: i64, p_motionGestureEvent: i64) -> i64 {
+recursive fn PopupCommandFormInputProcessor__m_processMotionInput_1__pO(this: i64, p_motionGestureEvent: i64) -> i64 {
     var l_motionGestureEvent: i64 = p_motionGestureEvent;
-        CommandFormInputProcessor__m_processMotionInput_1(this, l_motionGestureEvent);
+        CommandFormInputProcessor__m_processMotionInput_1__hO(this, l_motionGestureEvent);
         if jexc != 0 { return 0; }
     return 0;
 }

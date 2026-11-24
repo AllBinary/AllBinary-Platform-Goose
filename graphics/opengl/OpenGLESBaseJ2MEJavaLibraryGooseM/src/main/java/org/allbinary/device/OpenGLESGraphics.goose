@@ -30,11 +30,11 @@ recursive fn OpenGLESGraphics__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn OpenGLESGraphics__m_updateGL_1(this: i64, p_gl: i64) -> i64 {
+recursive fn OpenGLESGraphics__m_updateGL_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
     return 0;
 }
-recursive fn OpenGLESGraphics__m_set_1(this: i64, p_gl: i64) -> i64 {
+recursive fn OpenGLESGraphics__m_set_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
     return 0;
 }
@@ -54,7 +54,7 @@ recursive fn OpenGLESGraphics__m_getGlP_0(this: i64) -> i64 {
         return OpenGLESGraphics__uget_gl(this);
     return 0;
 }
-recursive fn OpenGLESGraphics__m_setFontDebug_2(this: i64, p_font: i64, p_fontDebug: i64) -> i64 {
+recursive fn OpenGLESGraphics__m_setFontDebug_2__pOO(this: i64, p_font: i64, p_fontDebug: i64) -> i64 {
     var l_font: i64 = p_font;
     var l_fontDebug: i64 = p_fontDebug;
         jthrow(RuntimeException__new_0());

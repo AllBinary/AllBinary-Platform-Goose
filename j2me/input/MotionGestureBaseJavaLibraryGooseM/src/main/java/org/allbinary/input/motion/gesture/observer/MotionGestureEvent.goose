@@ -51,7 +51,7 @@ recursive fn MotionGestureEvent__init_3(this: i64, p_source: i64, p_id: i64, p_m
         if jexc != 0 { return 0; }
         MotionGestureEvent__initFields(this);
         MotionGestureEvent__uset_id(this, l_id);
-        jm_setMotionGesture_1(this, l_motionGesture);
+        jm_setMotionGesture_1__hO(this, l_motionGesture);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -66,7 +66,7 @@ recursive fn MotionGestureEvent__m_getMotionGesture_0(this: i64) -> i64 {
         return MotionGestureEvent__uget_motionGesture(this);
     return 0;
 }
-recursive fn MotionGestureEvent__m_setMotionGesture_1(this: i64, p_motionGesture: i64) -> i64 {
+recursive fn MotionGestureEvent__m_setMotionGesture_1__pO(this: i64, p_motionGesture: i64) -> i64 {
     var l_motionGesture: i64 = p_motionGesture;
         MotionGestureEvent__uset_motionGesture(this, l_motionGesture);
     return 0;
@@ -75,7 +75,7 @@ recursive fn MotionGestureEvent__m_getPreviousPoint_0(this: i64) -> i64 {
         return MotionGestureEvent__uget_previousPoint(this);
     return 0;
 }
-recursive fn MotionGestureEvent__m_setPreviousPoint_1(this: i64, p_previousPoint: i64) -> i64 {
+recursive fn MotionGestureEvent__m_setPreviousPoint_1__pO(this: i64, p_previousPoint: i64) -> i64 {
     var l_previousPoint: i64 = p_previousPoint;
         MotionGestureEvent__uset_previousPoint(this, l_previousPoint);
     return 0;
@@ -84,7 +84,7 @@ recursive fn MotionGestureEvent__m_getCurrentPoint_0(this: i64) -> i64 {
         return MotionGestureEvent__uget_currentPoint(this);
     return 0;
 }
-recursive fn MotionGestureEvent__m_setCurrentPoint_1(this: i64, p_currentPoint: i64) -> i64 {
+recursive fn MotionGestureEvent__m_setCurrentPoint_1__pO(this: i64, p_currentPoint: i64) -> i64 {
     var l_currentPoint: i64 = p_currentPoint;
         MotionGestureEvent__uset_currentPoint(this, l_currentPoint);
     return 0;
@@ -94,19 +94,19 @@ recursive fn MotionGestureEvent__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_1(l_stringUtil, MotionGestureEvent__uget_motionGesture(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, MotionGestureEvent__uget_motionGesture(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_CURRENT(MotionGestureEvent__uget_commonLabels(this)));
+        jm_append_1__hS(l_stringBuffer, jgetf_CURRENT(MotionGestureEvent__uget_commonLabels(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_1(l_stringUtil, MotionGestureEvent__uget_currentPoint(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, MotionGestureEvent__uget_currentPoint(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, MotionGestureEvent__sget_PREVIOUS());
+        jm_append_1__hS(l_stringBuffer, MotionGestureEvent__sget_PREVIOUS());
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_1(l_stringUtil, MotionGestureEvent__uget_previousPoint(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, MotionGestureEvent__uget_previousPoint(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, MotionGestureEvent__sget_HASHCODE());
+        jm_append_1__hS(l_stringBuffer, MotionGestureEvent__sget_HASHCODE());
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, jm_hashCode_1(TsUtil__s_getInstance_0(), this));
+        jm_appendint_1__hI(l_stringBuffer, jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

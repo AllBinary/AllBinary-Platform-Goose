@@ -39,16 +39,16 @@ recursive fn TickableLayerProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TickableLayerProcessor__m_processAt_3(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_index: i64) -> i64 {
+recursive fn TickableLayerProcessor__m_processAt_3__pOOI(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_index: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     var l_layerInterface: i64 = p_layerInterface;
     var l_index: i64 = p_index;
         var l_tickableInterface: i64 = l_layerInterface;
-        jm_processTick_1(l_tickableInterface, l_allBinaryLayerManager);
+        jm_processTick_1__hO(l_tickableInterface, l_allBinaryLayerManager);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TickableLayerProcessor__m_isProcessorLayer_1(this: i64, p_layerInterface: i64) -> i64 {
+recursive fn TickableLayerProcessor__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) -> i64 {
     var l_layerInterface: i64 = p_layerInterface;
         if jt(jm_implmentsTickableInterface_0(l_layerInterface)) {
             return 1;

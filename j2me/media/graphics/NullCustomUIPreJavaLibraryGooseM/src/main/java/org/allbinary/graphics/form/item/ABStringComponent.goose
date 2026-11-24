@@ -39,7 +39,7 @@ recursive fn ABStringComponent__m_getForegroundBasicColor_0(this: i64) -> i64 {
         return jgetf_WHITE(BasicColorFactory__s_getInstance_0());
     return 0;
 }
-recursive fn ABStringComponent__m_setForegroundBasicColor_1(this: i64, p_foregroundBasicColor: i64) -> i64 {
+recursive fn ABStringComponent__m_setForegroundBasicColor_1__pO(this: i64, p_foregroundBasicColor: i64) -> i64 {
     var l_foregroundBasicColor: i64 = p_foregroundBasicColor;
     return 0;
 }

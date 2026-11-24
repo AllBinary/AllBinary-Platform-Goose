@@ -28,7 +28,7 @@ recursive fn OpenGLBitmap__new_1(p_bitmap: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn OpenGLBitmap__m_getPixels_7(this: i64, p_pixels: i64, p_offset: i64, p_stride: i64, p_x: i64, p_y: i64, p_width: i64, p_height: i64) -> i64 {
+recursive fn OpenGLBitmap__m_getPixels_7__pAIIIIII(this: i64, p_pixels: i64, p_offset: i64, p_stride: i64, p_x: i64, p_y: i64, p_width: i64, p_height: i64) -> i64 {
     var l_pixels: i64 = p_pixels;
     var l_offset: i64 = p_offset;
     var l_stride: i64 = p_stride;
@@ -38,7 +38,7 @@ recursive fn OpenGLBitmap__m_getPixels_7(this: i64, p_pixels: i64, p_offset: i64
     var l_height: i64 = p_height;
     return 0;
 }
-recursive fn OpenGLBitmap__m_setPixels_7(this: i64, p_pixels: i64, p_offset: i64, p_stride: i64, p_x: i64, p_y: i64, p_width: i64, p_height: i64) -> i64 {
+recursive fn OpenGLBitmap__m_setPixels_7__pAIIIIII(this: i64, p_pixels: i64, p_offset: i64, p_stride: i64, p_x: i64, p_y: i64, p_width: i64, p_height: i64) -> i64 {
     var l_pixels: i64 = p_pixels;
     var l_offset: i64 = p_offset;
     var l_stride: i64 = p_stride;

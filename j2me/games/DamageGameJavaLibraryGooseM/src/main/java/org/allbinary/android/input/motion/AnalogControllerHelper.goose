@@ -52,7 +52,7 @@ recursive fn AnalogControllerHelper__new_1(p_reduceTimeFactor: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AnalogControllerHelper__m_right_2(this: i64, p_collidableDestroyableDamageableLayer: i64, p_xAnalogValue: i64) -> i64 {
+recursive fn AnalogControllerHelper__m_right_2__pOI(this: i64, p_collidableDestroyableDamageableLayer: i64, p_xAnalogValue: i64) -> i64 {
     var l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
     var l_xAnalogValue: i64 = p_xAnalogValue;
         jsetf_delay(AnalogControllerHelper__uget_rightTimeElapsedHelper(this), (jishr((ji(AnalogControllerHelper__uget_SCALE_VALUE(this) - l_xAnalogValue)), AnalogControllerHelper__uget_reduceTimeFactor(this))));
@@ -62,7 +62,7 @@ recursive fn AnalogControllerHelper__m_right_2(this: i64, p_collidableDestroyabl
         }
     return 0;
 }
-recursive fn AnalogControllerHelper__m_left_2(this: i64, p_collidableDestroyableDamageableLayer: i64, p_xAnalogValue: i64) -> i64 {
+recursive fn AnalogControllerHelper__m_left_2__pOI(this: i64, p_collidableDestroyableDamageableLayer: i64, p_xAnalogValue: i64) -> i64 {
     var l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
     var l_xAnalogValue: i64 = p_xAnalogValue;
         jsetf_delay(AnalogControllerHelper__uget_leftTimeElapsedHelper(this), (jishr((ji(AnalogControllerHelper__uget_SCALE_VALUE(this) + l_xAnalogValue)), AnalogControllerHelper__uget_reduceTimeFactor(this))));
@@ -72,7 +72,7 @@ recursive fn AnalogControllerHelper__m_left_2(this: i64, p_collidableDestroyable
         }
     return 0;
 }
-recursive fn AnalogControllerHelper__m_up_2(this: i64, p_collidableDestroyableDamageableLayer: i64, p_xAnalogValue: i64) -> i64 {
+recursive fn AnalogControllerHelper__m_up_2__pOI(this: i64, p_collidableDestroyableDamageableLayer: i64, p_xAnalogValue: i64) -> i64 {
     var l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
     var l_xAnalogValue: i64 = p_xAnalogValue;
         jsetf_delay(AnalogControllerHelper__uget_upTimeElapsedHelper(this), (jishr((ji(AnalogControllerHelper__uget_SCALE_VALUE(this) - l_xAnalogValue)), AnalogControllerHelper__uget_reduceTimeFactor(this))));
@@ -82,7 +82,7 @@ recursive fn AnalogControllerHelper__m_up_2(this: i64, p_collidableDestroyableDa
         }
     return 0;
 }
-recursive fn AnalogControllerHelper__m_down_2(this: i64, p_collidableDestroyableDamageableLayer: i64, p_xAnalogValue: i64) -> i64 {
+recursive fn AnalogControllerHelper__m_down_2__pOI(this: i64, p_collidableDestroyableDamageableLayer: i64, p_xAnalogValue: i64) -> i64 {
     var l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
     var l_xAnalogValue: i64 = p_xAnalogValue;
         jsetf_delay(AnalogControllerHelper__uget_downTimeElapsedHelper(this), (jishr((ji(AnalogControllerHelper__uget_SCALE_VALUE(this) + l_xAnalogValue)), AnalogControllerHelper__uget_reduceTimeFactor(this))));

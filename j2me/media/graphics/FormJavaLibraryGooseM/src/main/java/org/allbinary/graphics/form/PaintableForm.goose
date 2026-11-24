@@ -40,7 +40,7 @@ recursive fn PaintableForm__init_4(this: i64, p_title: i64, p_items: i64, p_back
         ABCustomForm__init_4(this, l_title, l_items, l_backgroundBasicColor, l_foregroundBasicColor);
         if jexc != 0 { return 0; }
         PaintableForm__initFields(this);
-        jm_setSelectedIndex_1(this, 0);
+        jm_setSelectedIndex_1__hI(this, 0);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -51,7 +51,7 @@ recursive fn PaintableForm__new_4(p_title: i64, p_items: i64, p_backgroundBasicC
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PaintableForm__m_init_2(this: i64, p_rectangle: i64, p_formType: i64) -> i64 {
+recursive fn PaintableForm__m_init_2__pOO(this: i64, p_rectangle: i64, p_formType: i64) -> i64 {
     var l_rectangle: i64 = p_rectangle;
     var l_formType: i64 = p_formType;
         PaintableForm__uset_rectangle(this, l_rectangle);

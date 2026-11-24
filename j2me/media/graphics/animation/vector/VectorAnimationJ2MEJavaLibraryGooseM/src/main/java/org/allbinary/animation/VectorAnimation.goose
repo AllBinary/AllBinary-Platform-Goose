@@ -27,11 +27,11 @@ recursive fn VectorAnimation__clinit() -> i64 {
 recursive fn VectorAnimation__initFields(this: i64) -> i64 {
     VectorAnimation__uset_currentPoints(this, jgetf_NULL_INT_ARRAY_ARRAY_ARRAY(NullUtil__s_getInstance_0()));
     if jexc != 0 { return 0; }
-    VectorAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1(0));
+    VectorAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(0));
     if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn VectorAnimation__s_createVectorAnimation_3(p_currentPoints2: i64, p_basicColor: i64, p_animationBehavior: i64) -> i64 {
+recursive fn VectorAnimation__s_createVectorAnimation_3__pAOO(p_currentPoints2: i64, p_basicColor: i64, p_animationBehavior: i64) -> i64 {
     VectorAnimation__clinit();
     var l_currentPoints2: i64 = p_currentPoints2;
     var l_basicColor: i64 = p_basicColor;
@@ -41,12 +41,12 @@ recursive fn VectorAnimation__s_createVectorAnimation_3(p_currentPoints2: i64, p
         var l_size: i64 = jr_alen(l_currentPoints2);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67139 = true;
+            var jfirst_N67783 = true;
             loop {
-                if !jfirst_N67139 {
+                if !jfirst_N67783 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67139 = false;
+                jfirst_N67783 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(jr_aget(jr_aget(l_currentPoints, 0), l_index), 0, jr_aget(jr_aget(l_currentPoints2, l_index), 0));
             if jexc != 0 { break; }
@@ -65,9 +65,9 @@ recursive fn VectorAnimation__init_3(this: i64, p_currentPoints: i64, p_basicCol
         IndexedAnimation__init_1(this, l_animationBehavior);
         if jexc != 0 { return 0; }
         VectorAnimation__initFields(this);
-        jm_setPoints_1(this, l_currentPoints);
+        jm_setPoints_1__hA(this, l_currentPoints);
         if jexc != 0 { return 0; }
-        jm_setBasicColorP_1(this, l_basicColor);
+        jm_setBasicColorP_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -78,13 +78,13 @@ recursive fn VectorAnimation__new_3(p_currentPoints: i64, p_basicColor: i64, p_a
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn VectorAnimation__m_setBasicColorP_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn VectorAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
         var l_changed: i64 = 0;
         if jt(jb(jt(jb(jm_getBasicColorP_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))))) {
             l_changed = 1;
         }
-        IndexedAnimation__m_setBasicColorP_1(this, l_basicColor);
+        IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }
         if jt(l_changed) {
             jm_updateModifiers_0(this);
@@ -92,13 +92,13 @@ recursive fn VectorAnimation__m_setBasicColorP_1(this: i64, p_basicColor: i64) -
         }
     return 0;
 }
-recursive fn VectorAnimation__m_changeBasicColor_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn VectorAnimation__m_changeBasicColor_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
         var l_changed: i64 = 0;
         if jt(jb(jt(jb(jm_getChangeBasicColor_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor))))) {
             l_changed = 1;
         }
-        IndexedAnimation__m_changeBasicColor_1(this, l_basicColor);
+        IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }
         if jt(l_changed) {
             jm_updateModifiers_0(this);
@@ -106,13 +106,13 @@ recursive fn VectorAnimation__m_changeBasicColor_1(this: i64, p_basicColor: i64)
         }
     return 0;
 }
-recursive fn VectorAnimation__m_setAlpha_1(this: i64, p_alpha: i64) -> i64 {
+recursive fn VectorAnimation__m_setAlpha_1__pI(this: i64, p_alpha: i64) -> i64 {
     var l_alpha: i64 = p_alpha;
         var l_changed: i64 = 0;
         if jt(jb(VectorAnimation__uget_alphaP(this) != l_alpha)) {
             l_changed = 1;
         }
-        IndexedAnimation__m_setAlpha_1(this, l_alpha);
+        IndexedAnimation__m_setAlpha_1__hI(this, l_alpha);
         if jexc != 0 { return 0; }
         if jt(l_changed) {
             jm_updateModifiers_0(this);
@@ -120,12 +120,12 @@ recursive fn VectorAnimation__m_setAlpha_1(this: i64, p_alpha: i64) -> i64 {
         }
     return 0;
 }
-recursive fn VectorAnimation__m_setScale_2(this: i64, p_scaleX: i64, p_scaleY: i64) -> i64 {
+recursive fn VectorAnimation__m_setScale_2__pDD(this: i64, p_scaleX: i64, p_scaleY: i64) -> i64 {
     var l_scaleX: i64 = p_scaleX;
     var l_scaleY: i64 = p_scaleY;
     return 0;
 }
-recursive fn VectorAnimation__m_setMaxScale_2(this: i64, p_maxScaleX: i64, p_maxScaleY: i64) -> i64 {
+recursive fn VectorAnimation__m_setMaxScale_2__pDD(this: i64, p_maxScaleX: i64, p_maxScaleY: i64) -> i64 {
     var l_maxScaleX: i64 = p_maxScaleX;
     var l_maxScaleY: i64 = p_maxScaleY;
     return 0;
@@ -141,7 +141,7 @@ recursive fn VectorAnimation__m_getSize_0(this: i64) -> i64 {
         return jr_alen(VectorAnimation__uget_currentPoints(this));
     return 0;
 }
-recursive fn VectorAnimation__m_setSequence_1(this: i64, p_sequence: i64) -> i64 {
+recursive fn VectorAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) -> i64 {
     var l_sequence: i64 = p_sequence;
     return 0;
 }
@@ -159,7 +159,7 @@ recursive fn VectorAnimation__m_previousFrame_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn VectorAnimation__m_paintVectors_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn VectorAnimation__m_paintVectors_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -182,7 +182,7 @@ recursive fn VectorAnimation__m_paintVectors_3(this: i64, p_graphics: i64, p_x: 
                 l_nextPointY = jr_aget(l_nextPoint, 1);
                 if jexc != 0 { break; }
                 if jt(jb(l_nextPointX != 1000)) {
-                    jm_drawLine_4(l_graphics, ji(jr_aget(l_point, 0) + l_x), ji(jr_aget(l_point, 1) + l_y), ji(l_nextPointX + l_x), ji(l_nextPointY + l_y));
+                    jm_drawLine_4__hIIII(l_graphics, ji(jr_aget(l_point, 0) + l_x), ji(jr_aget(l_point, 1) + l_y), ji(l_nextPointX + l_x), ji(l_nextPointY + l_y));
                     if jexc != 0 { break; }
                 } else {
                     l_index = ji(l_index - 1);
@@ -194,19 +194,19 @@ recursive fn VectorAnimation__m_paintVectors_3(this: i64, p_graphics: i64, p_x: 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(VectorAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorAnimation__uget_commonStrings(this)), this, jr_str("paintVectors"), l_e);
+            jm_put_4__hSOSU(VectorAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorAnimation__uget_commonStrings(this)), this, jr_str("paintVectors"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn VectorAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn VectorAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_setBasicColorP_2(VectorAnimation__uget_basicSetColorUtil(this), l_graphics, VectorAnimation__uget_basicColor(this));
+        jm_setBasicColorP_2__hOU(VectorAnimation__uget_basicSetColorUtil(this), l_graphics, VectorAnimation__uget_basicColor(this));
         if jexc != 0 { return 0; }
-        jm_paintVectors_3(this, l_graphics, l_x, l_y);
+        jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -214,21 +214,21 @@ recursive fn VectorAnimation__m_getFrame_0(this: i64) -> i64 {
         return jm_getIndex_0(VectorAnimation__uget_circularIndexUtil(this));
     return 0;
 }
-recursive fn VectorAnimation__m_setFrame_1(this: i64, p_index: i64) -> i64 {
+recursive fn VectorAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
-        jm_setIndex_1(VectorAnimation__uget_circularIndexUtil(this), l_index);
+        jm_setIndex_1__hI(VectorAnimation__uget_circularIndexUtil(this), l_index);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn VectorAnimation__m_getPoints_1(this: i64, p_frame: i64) -> i64 {
+recursive fn VectorAnimation__m_getPoints_1__pI(this: i64, p_frame: i64) -> i64 {
     var l_frame: i64 = p_frame;
         return jr_aget(VectorAnimation__uget_currentPoints(this), l_frame);
     return 0;
 }
-recursive fn VectorAnimation__m_setPoints_1(this: i64, p_currentPoints: i64) -> i64 {
+recursive fn VectorAnimation__m_setPoints_1__pA(this: i64, p_currentPoints: i64) -> i64 {
     var l_currentPoints: i64 = p_currentPoints;
         VectorAnimation__uset_currentPoints(this, l_currentPoints);
-        VectorAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1(jr_alen(l_currentPoints)));
+        VectorAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(l_currentPoints)));
         if jexc != 0 { return 0; }
     return 0;
 }

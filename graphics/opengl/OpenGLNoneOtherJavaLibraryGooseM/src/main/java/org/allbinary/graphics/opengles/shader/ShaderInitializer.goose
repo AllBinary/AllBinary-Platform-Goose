@@ -50,7 +50,7 @@ recursive fn ShaderInitializer__s_getInstance_0() -> i64 {
         return ShaderInitializer__sget_instance();
     return 0;
 }
-recursive fn ShaderInitializer__m_init_3(this: i64, p_gl: i64, p_shader: i64, p_attributeArray: i64) -> i64 {
+recursive fn ShaderInitializer__m_init_3__pOAA(this: i64, p_gl: i64, p_shader: i64, p_attributeArray: i64) -> i64 {
     var l_gl: i64 = p_gl;
     var l_shader: i64 = p_shader;
     var l_attributeArray: i64 = p_attributeArray;

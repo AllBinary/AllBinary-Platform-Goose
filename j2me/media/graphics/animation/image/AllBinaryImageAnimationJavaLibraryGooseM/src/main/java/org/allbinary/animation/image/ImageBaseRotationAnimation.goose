@@ -34,7 +34,7 @@ recursive fn ImageBaseRotationAnimation__init_4(this: i64, p_image: i64, p_angle
     var l_angleInfo: i64 = p_angleInfo;
     var l_totalAngle: i64 = p_totalAngle;
     var l_animationBehavior: i64 = p_animationBehavior;
-        RotationAnimation__init_3(this, l_angleInfo, CircularIndexUtil__s_createInstance_1(jidiv(l_totalAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior);
+        RotationAnimation__init_3(this, l_angleInfo, CircularIndexUtil__s_createInstance_1__hI(jidiv(l_totalAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior);
         if jexc != 0 { return 0; }
         ImageBaseRotationAnimation__initFields(this);
         ImageBaseRotationAnimation__uset_image(this, l_image);
@@ -51,7 +51,7 @@ recursive fn ImageBaseRotationAnimation__m_getAnimationSize_0(this: i64) -> i64 
         return jm_getSize_0(this);
     return 0;
 }
-recursive fn ImageBaseRotationAnimation__m_setSequence_1(this: i64, p_sequence: i64) -> i64 {
+recursive fn ImageBaseRotationAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) -> i64 {
     var l_sequence: i64 = p_sequence;
     return 0;
 }
@@ -59,11 +59,11 @@ recursive fn ImageBaseRotationAnimation__m_getSequence_0(this: i64) -> i64 {
         return PrimitiveIntUtil__s_getArrayInstance_0();
     return 0;
 }
-recursive fn ImageBaseRotationAnimation__m_paintXY_3(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn ImageBaseRotationAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_drawImage_4(l_graphics, ImageBaseRotationAnimation__uget_image(this), l_x, l_y, ImageBaseRotationAnimation__uget_anchor(this));
+        jm_drawImage_4__hOIII(l_graphics, ImageBaseRotationAnimation__uget_image(this), l_x, l_y, ImageBaseRotationAnimation__uget_anchor(this));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -80,12 +80,12 @@ recursive fn ImageBaseRotationAnimation__m_getHeight_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageBaseRotationAnimation__m_close_0(this: i64) -> i64 {
-        jm_disposeImage_1(DisposalUtil__s_getInstance_0(), ImageBaseRotationAnimation__uget_image(this));
+        jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), ImageBaseRotationAnimation__uget_image(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageBaseRotationAnimation__m_finalize_0(this: i64) -> i64 {
-        jm_disposeImage_1(DisposalUtil__s_getInstance_0(), ImageBaseRotationAnimation__uget_image(this));
+        jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), ImageBaseRotationAnimation__uget_image(this));
         if jexc != 0 { return 0; }
     return 0;
 }

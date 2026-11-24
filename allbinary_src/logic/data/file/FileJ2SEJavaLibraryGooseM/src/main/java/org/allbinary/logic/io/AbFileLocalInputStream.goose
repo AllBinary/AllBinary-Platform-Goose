@@ -28,7 +28,7 @@ recursive fn AbFileLocalInputStream__initFields(this: i64) -> i64 {
 }
 recursive fn AbFileLocalInputStream__init_1(this: i64, p_file: i64) -> i64 {
     var l_file: i64 = p_file;
-        AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1(l_file)));
+        AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
         if jexc != 0 { return 0; }
         AbFileLocalInputStream__initFields(this);
     return 0;

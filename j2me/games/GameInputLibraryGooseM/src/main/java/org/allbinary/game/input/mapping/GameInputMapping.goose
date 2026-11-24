@@ -37,9 +37,9 @@ recursive fn GameInputMapping__init_2(this: i64, p_name: i64, p_gameKey: i64) ->
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GameInputMapping__initFields(this);
-        jm_setName_1(this, l_name);
+        jm_setName_1__hS(this, l_name);
         if jexc != 0 { return 0; }
-        jm_setGameKey_1(this, l_gameKey);
+        jm_setGameKey_1__hO(this, l_gameKey);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -50,7 +50,7 @@ recursive fn GameInputMapping__new_2(p_name: i64, p_gameKey: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameInputMapping__m_setGameKey_1(this: i64, p_gameKey: i64) -> i64 {
+recursive fn GameInputMapping__m_setGameKey_1__pO(this: i64, p_gameKey: i64) -> i64 {
     var l_gameKey: i64 = p_gameKey;
         GameInputMapping__uset_gameKey(this, l_gameKey);
     return 0;
@@ -59,7 +59,7 @@ recursive fn GameInputMapping__m_getGameKey_0(this: i64) -> i64 {
         return GameInputMapping__uget_gameKey(this);
     return 0;
 }
-recursive fn GameInputMapping__m_setName_1(this: i64, p_name: i64) -> i64 {
+recursive fn GameInputMapping__m_setName_1__pS(this: i64, p_name: i64) -> i64 {
     var l_name: i64 = p_name;
         GameInputMapping__uset_name(this, l_name);
     return 0;

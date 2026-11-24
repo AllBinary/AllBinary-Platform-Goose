@@ -31,7 +31,7 @@ recursive fn SpriteIndexedAnimationFactory__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn SpriteIndexedAnimationFactory__s_createCWHDXY_7(p_image: i64, p_basicColorArray: i64, p_width: i64, p_height: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
+recursive fn SpriteIndexedAnimationFactory__s_createCWHDXY_7__pOAIIIIO(p_image: i64, p_basicColorArray: i64, p_width: i64, p_height: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
     SpriteIndexedAnimationFactory__clinit();
     var l_image: i64 = p_image;
     var l_basicColorArray: i64 = p_basicColorArray;
@@ -43,7 +43,7 @@ recursive fn SpriteIndexedAnimationFactory__s_createCWHDXY_7(p_image: i64, p_bas
         return SpriteIndexedAnimationFactory__new_8(l_image, l_basicColorArray, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, l_dx, l_dy, l_animationBehaviorFactory);
     return 0;
 }
-recursive fn SpriteIndexedAnimationFactory__s_createCWH_5(p_image: i64, p_basicColorArray: i64, p_width: i64, p_height: i64, p_animationBehaviorFactory: i64) -> i64 {
+recursive fn SpriteIndexedAnimationFactory__s_createCWH_5__pOAIIO(p_image: i64, p_basicColorArray: i64, p_width: i64, p_height: i64, p_animationBehaviorFactory: i64) -> i64 {
     SpriteIndexedAnimationFactory__clinit();
     var l_image: i64 = p_image;
     var l_basicColorArray: i64 = p_basicColorArray;
@@ -57,7 +57,7 @@ recursive fn SpriteIndexedAnimationFactory__s_createCWH_5(p_image: i64, p_basicC
         return l_spriteIndexedAnimationFactory;
     return 0;
 }
-recursive fn SpriteIndexedAnimationFactory__s_createWH_4(p_image: i64, p_width: i64, p_height: i64, p_animationBehaviorFactory: i64) -> i64 {
+recursive fn SpriteIndexedAnimationFactory__s_createWH_4__pOIIO(p_image: i64, p_width: i64, p_height: i64, p_animationBehaviorFactory: i64) -> i64 {
     SpriteIndexedAnimationFactory__clinit();
     var l_image: i64 = p_image;
     var l_width: i64 = p_width;
@@ -96,9 +96,9 @@ recursive fn SpriteIndexedAnimationFactory__m_initHWH_0(this: i64) -> i64 {
         }
     return 0;
 }
-recursive fn SpriteIndexedAnimationFactory__m_getInstance_1(this: i64, p_instanceId: i64) -> i64 {
+recursive fn SpriteIndexedAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
     var l_instanceId: i64 = p_instanceId;
-        var l_sprite: i64 = jm_createImage_5(SpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(SpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(SpriteIndexedAnimationFactory__uget_scaleProperties(this)));
+        var l_sprite: i64 = jm_createImage_5__hUIIII(SpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(SpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(SpriteIndexedAnimationFactory__uget_scaleProperties(this)));
         if jexc != 0 { return 0; }
         if jt(jb(jt(jb(jgetf_dx(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)) || jt(jb(jgetf_dy(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)))) {
             return AdjustedSpriteIndexedAnimation__new_6(l_sprite, jm_getImage_0(this), SpriteIndexedAnimationFactory__uget_basicColorArray(this), jgetf_dx(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(SpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this)));
@@ -107,9 +107,9 @@ recursive fn SpriteIndexedAnimationFactory__m_getInstance_1(this: i64, p_instanc
         }
     return 0;
 }
-recursive fn SpriteIndexedAnimationFactory__m_getInstanceAnimation_1(this: i64, p_animationInterface: i64) -> i64 {
+recursive fn SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) -> i64 {
     var l_animationInterface: i64 = p_animationInterface;
-        return jm_getInstance_1(this, 0);
+        return jm_getInstance_1__hI(this, 0);
     return 0;
 }
 

@@ -64,29 +64,29 @@ recursive fn FeaturedResourceFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn FeaturedResourceFactory__m_init_1(this: i64, p_level: i64) -> i64 {
+recursive fn FeaturedResourceFactory__m_init_1__pI(this: i64, p_level: i64) -> i64 {
     var l_level: i64 = p_level;
         var l_size: i64 = jm_size_0(FeaturedResourceFactory__uget_list(this));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68052 = true;
+            var jfirst_N68071 = true;
             loop {
-                if !jfirst_N68052 {
+                if !jfirst_N68071 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68052 = false;
+                jfirst_N68071 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_featureInterface: i64 = jr_aget(jgetf_objectArray(FeaturedResourceFactory__uget_list(this)), l_index);
             if jexc != 0 { break; }
-            var l_isLoadingLevel: i64 = jm_isLoadingLevel_1(l_featureInterface, l_level);
+            var l_isLoadingLevel: i64 = jm_isLoadingLevel_1__hI(l_featureInterface, l_level);
             if jexc != 0 { break; }
             var l_isFeature: i64 = jm_isFeature_0(l_featureInterface);
             if jexc != 0 { break; }
-            jm_putF_3(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_appendboolean_1(jm_append_1(jm_appendboolean_1(jm_append_1(jm_append_1(jm_append_1(jm_append_1(jm_append_1(StringMaker__new_0(), FeaturedResourceFactory__uget_GAME_FEATURE_CONTROLLED(this)), jm_toString_0(l_featureInterface)), FeaturedResourceFactory__uget_IS_LOADING_LEVEL_LABEL(this)), jm_getLevelString_1(ResourceLoadingLevelFactory__s_getInstance_0(), l_level)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), l_isLoadingLevel), FeaturedResourceFactory__uget_IS_FEATURE(this)), l_isFeature)), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this)));
+            jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), FeaturedResourceFactory__uget_GAME_FEATURE_CONTROLLED(this)), jm_toString_0(l_featureInterface)), FeaturedResourceFactory__uget_IS_LOADING_LEVEL_LABEL(this)), jm_getLevelString_1__hI(ResourceLoadingLevelFactory__s_getInstance_0(), l_level)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), l_isLoadingLevel), FeaturedResourceFactory__uget_IS_FEATURE(this)), l_isFeature)), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this)));
             if jexc != 0 { break; }
             if jt(jb(jt(l_isLoadingLevel) && jt(l_isFeature))) {
-                jm_init_1(l_featureInterface, l_level);
+                jm_init_1__hI(l_featureInterface, l_level);
                 if jexc != 0 { break; }
             }
             }
@@ -98,36 +98,36 @@ recursive fn FeaturedResourceFactory__m_init_1(this: i64, p_level: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, FeaturedResourceFactory__uget_ANIMATION_FEATURES(this));
+        jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_ANIMATION_FEATURES(this));
         if jexc != 0 { return 0; }
-        jm_appendboolean_1(l_stringBuffer, jm_isFeature_1(l_features, jgetf_VECTOR_GRAPHICS(l_graphicsFeatureFactory)));
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_VECTOR_GRAPHICS(l_graphicsFeatureFactory)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_LABEL(this));
+        jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_LABEL(this));
         if jexc != 0 { return 0; }
-        jm_appendboolean_1(l_stringBuffer, jm_isFeature_1(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory)));
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory)));
         if jexc != 0 { return 0; }
-        jm_putF_3(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this)));
+        jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
-        if jt(jm_isFeature_1(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory))) {
-            jm_delete_2(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+        if jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory))) {
+            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_GRAPHICS_ARRAY(this));
+            jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_GRAPHICS_ARRAY(this));
             if jexc != 0 { return 0; }
-            jm_appendboolean_1(l_stringBuffer, jm_isFeature_1(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)));
+            jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_GRAPHICS_ROTATION(this));
+            jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_GRAPHICS_ROTATION(this));
             if jexc != 0 { return 0; }
-            jm_appendboolean_1(l_stringBuffer, jm_isFeature_1(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)));
+            jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, FeaturedResourceFactory__uget_SPRITE_QUARTER(this));
+            jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_SPRITE_QUARTER(this));
             if jexc != 0 { return 0; }
-            jm_appendboolean_1(l_stringBuffer, jm_isFeature_1(l_features, jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory)));
+            jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory)));
             if jexc != 0 { return 0; }
-            jm_append_1(l_stringBuffer, FeaturedResourceFactory__uget_SPRITE_FULL(this));
+            jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_SPRITE_FULL(this));
             if jexc != 0 { return 0; }
-            jm_appendboolean_1(l_stringBuffer, jm_isFeature_1(l_features, jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory)));
+            jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory)));
             if jexc != 0 { return 0; }
-            jm_putF_3(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this)));
+            jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -137,11 +137,11 @@ recursive fn FeaturedResourceFactory__m_clear_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn FeaturedResourceFactory__m_add_1(this: i64, p_featureInterface: i64) -> i64 {
+recursive fn FeaturedResourceFactory__m_add_1__pO(this: i64, p_featureInterface: i64) -> i64 {
     var l_featureInterface: i64 = p_featureInterface;
-        jm_putF_3(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1(StringUtil__s_getInstance_0(), l_featureInterface))), this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(this)));
+        jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface))), this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
-        jm_add_1(FeaturedResourceFactory__uget_list(this), l_featureInterface);
+        jm_add_1__hO(FeaturedResourceFactory__uget_list(this), l_featureInterface);
         if jexc != 0 { return 0; }
     return 0;
 }

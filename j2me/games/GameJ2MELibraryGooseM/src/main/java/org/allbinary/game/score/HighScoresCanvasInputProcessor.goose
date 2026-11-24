@@ -48,31 +48,31 @@ recursive fn HighScoresCanvasInputProcessor__m_open_0(this: i64) -> i64 {
 recursive fn HighScoresCanvasInputProcessor__m_close_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
-        PlayerGameInput__m_onPressGameKeyEvent_1(this, l_gameKeyEvent);
+        PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent);
         if jexc != 0 { return 0; }
         jm_update_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
-        PlayerGameInput__m_onDownGameKeyEvent_1(this, l_gameKeyEvent);
+        PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent);
         if jexc != 0 { return 0; }
         jm_update_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1(this: i64, p_gameKeyEvent: i64) -> i64 {
+recursive fn HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
-        PlayerGameInput__m_onUpGameKeyEvent_1(this, l_gameKeyEvent);
+        PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent);
         if jexc != 0 { return 0; }
         jm_update_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HighScoresCanvasInputProcessor__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn HighScoresCanvasInputProcessor__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }

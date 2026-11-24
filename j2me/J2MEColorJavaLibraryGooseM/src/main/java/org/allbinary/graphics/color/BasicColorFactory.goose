@@ -29,59 +29,59 @@ recursive fn BasicColorFactory__clinit() -> i64 {
     return 0;
 }
 recursive fn BasicColorFactory__initFields(this: i64) -> i64 {
-    BasicColorFactory__uset_NULL_COLOR(this, jm_createInstanceARGB_5(this, 255, 255, 255, 255, jr_str("null color")));
+    BasicColorFactory__uset_NULL_COLOR(this, jm_createInstanceARGB_5__hIIIIS(this, 255, 255, 255, 255, jr_str("null color")));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_TAN(this, jm_createInstance_1(this, 0xE9D8B5));
+    BasicColorFactory__uset_TAN(this, jm_createInstance_1__hI(this, 0xE9D8B5));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_SKIN_PINK(this, jm_createInstance_1(this, 0xFDCECE));
+    BasicColorFactory__uset_SKIN_PINK(this, jm_createInstance_1__hI(this, 0xFDCECE));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_RED(this, jm_createInstanceAN_3(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0xFF0000, jr_str("red")));
+    BasicColorFactory__uset_RED(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0xFF0000, jr_str("red")));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_LIGHT_RED(this, jm_createInstanceAN_3(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0xFFA0A0, jr_str("light red")));
+    BasicColorFactory__uset_LIGHT_RED(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0xFFA0A0, jr_str("light red")));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_DARK_GREEN(this, jm_createInstance_1(this, 0x00FF00));
+    BasicColorFactory__uset_DARK_GREEN(this, jm_createInstance_1__hI(this, 0x00FF00));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_GREEN(this, jm_createInstanceAN_3(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0x00DD00, jr_str("green")));
+    BasicColorFactory__uset_GREEN(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0x00DD00, jr_str("green")));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_LIGHT_GREEN(this, jm_createInstance_1(this, 0x007700));
+    BasicColorFactory__uset_LIGHT_GREEN(this, jm_createInstance_1__hI(this, 0x007700));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_PURPLE(this, jm_createInstanceAN_3(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0x400040, jr_str("purple")));
+    BasicColorFactory__uset_PURPLE(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0x400040, jr_str("purple")));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_BLUE(this, jm_createInstanceAN_3(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0x0000FF, jr_str("blue")));
+    BasicColorFactory__uset_BLUE(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0x0000FF, jr_str("blue")));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_LIGHT_BLUE(this, jm_createInstance_1(this, 0x00aaff));
+    BasicColorFactory__uset_LIGHT_BLUE(this, jm_createInstance_1__hI(this, 0x00aaff));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_VERY_LIGHT_BLUE(this, jm_createInstance_1(this, 0x000033));
+    BasicColorFactory__uset_VERY_LIGHT_BLUE(this, jm_createInstance_1__hI(this, 0x000033));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_PUCE(this, jm_createInstance_1(this, 0xFF00AA));
+    BasicColorFactory__uset_PUCE(this, jm_createInstance_1__hI(this, 0xFF00AA));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_AQUA(this, jm_createInstance_1(this, 0x00FFFF));
+    BasicColorFactory__uset_AQUA(this, jm_createInstance_1__hI(this, 0x00FFFF));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_YELLOW(this, jm_createInstanceAN_3(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0xFFFF00, jr_str("yellow")));
+    BasicColorFactory__uset_YELLOW(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0xFFFF00, jr_str("yellow")));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_PINK(this, jm_createInstance_1(this, 0xFF00FF));
+    BasicColorFactory__uset_PINK(this, jm_createInstance_1__hI(this, 0xFF00FF));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_BLACK(this, jm_createInstanceAN_3(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0x000000, jr_str("black")));
+    BasicColorFactory__uset_BLACK(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0x000000, jr_str("black")));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_GREY(this, jm_createInstanceAN_3(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0xAAAAAA, jr_str("grey")));
+    BasicColorFactory__uset_GREY(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0xAAAAAA, jr_str("grey")));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_LIGHT_GREY(this, jm_createInstance_1(this, 0xC0C0C0));
+    BasicColorFactory__uset_LIGHT_GREY(this, jm_createInstance_1__hI(this, 0xC0C0C0));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_DARK_GREY(this, jm_createInstance_1(this, 0x404040));
+    BasicColorFactory__uset_DARK_GREY(this, jm_createInstance_1__hI(this, 0x404040));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_ORANGE(this, jm_createInstance_1(this, 0xe07718));
+    BasicColorFactory__uset_ORANGE(this, jm_createInstance_1__hI(this, 0xe07718));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_BROWN(this, jm_createInstance_1(this, 0x956B00));
+    BasicColorFactory__uset_BROWN(this, jm_createInstance_1__hI(this, 0x956B00));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_WHITE(this, jm_createInstance_1(this, 0xFFFFFF));
+    BasicColorFactory__uset_WHITE(this, jm_createInstance_1__hI(this, 0xFFFFFF));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_TRANSPARENT_COLOR(this, jm_createInstanceAN_3(this, 0x00000000, 0x000000, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    BasicColorFactory__uset_TRANSPARENT_COLOR(this, jm_createInstanceAN_3__hIIS(this, 0x00000000, 0x000000, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_TRANSPARENT_GREY(this, jm_createInstanceAN_3(this, 0x52000000, 0xECECEC, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    BasicColorFactory__uset_TRANSPARENT_GREY(this, jm_createInstanceAN_3__hIIS(this, 0x52000000, 0xECECEC, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_TRANSPARENT_BLACK(this, jm_createInstanceAN_3(this, 0x52000000, 0x000000, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    BasicColorFactory__uset_TRANSPARENT_BLACK(this, jm_createInstanceAN_3__hIIS(this, 0x52000000, 0x000000, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
     if jexc != 0 { return 0; }
-    BasicColorFactory__uset_TRANSPARENT_RED(this, jm_createInstanceAN_3(this, 0x52000000, 0xFF0000, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    BasicColorFactory__uset_TRANSPARENT_RED(this, jm_createInstanceAN_3__hIIS(this, 0x52000000, 0xFF0000, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
     if jexc != 0 { return 0; }
     BasicColorFactory__uset_CLEAR_COLOR(this, BasicColorFactory__uget_BLACK(this));
     if jexc != 0 { return 0; }
@@ -106,25 +106,25 @@ recursive fn BasicColorFactory__s_getInstance_0() -> i64 {
         return BasicColorFactory__sget_instance();
     return 0;
 }
-recursive fn BasicColorFactory__m_createInstance_1(this: i64, p_value: i64) -> i64 {
+recursive fn BasicColorFactory__m_createInstance_1__pI(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         return BasicColor__new_3(jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), l_value, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
     return 0;
 }
-recursive fn BasicColorFactory__m_createInstanceA_2(this: i64, p_alphaValue: i64, p_value: i64) -> i64 {
+recursive fn BasicColorFactory__m_createInstanceA_2__pII(this: i64, p_alphaValue: i64, p_value: i64) -> i64 {
     var l_alphaValue: i64 = p_alphaValue;
     var l_value: i64 = p_value;
         return BasicColor__new_3(l_alphaValue, l_value, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
     return 0;
 }
-recursive fn BasicColorFactory__m_createInstanceAN_3(this: i64, p_alphaValue: i64, p_value: i64, p_name: i64) -> i64 {
+recursive fn BasicColorFactory__m_createInstanceAN_3__pIIS(this: i64, p_alphaValue: i64, p_value: i64, p_name: i64) -> i64 {
     var l_alphaValue: i64 = p_alphaValue;
     var l_value: i64 = p_value;
     var l_name: i64 = p_name;
         return BasicColor__new_3(l_alphaValue, l_value, l_name);
     return 0;
 }
-recursive fn BasicColorFactory__m_createInstanceARGB_5(this: i64, p_alphaValue: i64, p_r: i64, p_g: i64, p_b: i64, p_name: i64) -> i64 {
+recursive fn BasicColorFactory__m_createInstanceARGB_5__pIIIIS(this: i64, p_alphaValue: i64, p_r: i64, p_g: i64, p_b: i64, p_name: i64) -> i64 {
     var l_alphaValue: i64 = p_alphaValue;
     var l_r: i64 = p_r;
     var l_g: i64 = p_g;

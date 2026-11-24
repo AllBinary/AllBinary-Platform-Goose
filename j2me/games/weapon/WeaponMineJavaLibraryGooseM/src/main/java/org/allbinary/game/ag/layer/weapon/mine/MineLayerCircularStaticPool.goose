@@ -42,12 +42,12 @@ recursive fn MineLayerCircularStaticPool__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn MineLayerCircularStaticPool__s_init_1(p_viewPositionFactoryInterface: i64) -> i64 {
+recursive fn MineLayerCircularStaticPool__s_init_1__pO(p_viewPositionFactoryInterface: i64) -> i64 {
     MineLayerCircularStaticPool__clinit();
     var l_viewPositionFactoryInterface: i64 = p_viewPositionFactoryInterface;
         MineCountedPickedUpLayerInterfaceFactory__s_init_0();
         if jexc != 0 { return 0; }
-        jm_initAllBinaryLayerCircularPool_2(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20);
+        jm_initAllBinaryLayerCircularPool_2__hOI(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20);
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -64,7 +64,7 @@ recursive fn HighScoreUtil__new_7(p_highScoresFactoryInterface: i64, p_highScore
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn HighScoreUtil__m_setHighScoresArray_1(this: i64, p_highScoresArray: i64) -> i64 {
+recursive fn HighScoreUtil__m_setHighScoresArray_1__pA(this: i64, p_highScoresArray: i64) -> i64 {
     var l_highScoresArray: i64 = p_highScoresArray;
         HighScoreUtil__uset_highScoresArray(this, l_highScoresArray);
         HighScoreUtil__uset_firstTime(this, 0);
@@ -72,22 +72,22 @@ recursive fn HighScoreUtil__m_setHighScoresArray_1(this: i64, p_highScoresArray:
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HighScoreUtil__m_update_1(this: i64, p_name: i64) -> i64 {
+recursive fn HighScoreUtil__m_update_1__pS(this: i64, p_name: i64) -> i64 {
     var l_name: i64 = p_name;
-        jm_save_3(HighScoreNamePersistanceSingleton__s_getInstance_0(), HighScoreUtil__uget_abeClientInformation(this), HighScoreUtil__uget_gameInfo(this), l_name);
+        jm_save_3__hOOS(HighScoreNamePersistanceSingleton__s_getInstance_0(), HighScoreUtil__uget_abeClientInformation(this), HighScoreUtil__uget_gameInfo(this), l_name);
         if jexc != 0 { return 0; }
-        jm_setName_1(HighScoreUtil__uget_highScore(this), l_name);
+        jm_setName_1__hS(HighScoreUtil__uget_highScore(this), l_name);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoreUtil__m_saveHighScore_0(this: i64) -> i64 {
-        jm_putF_3(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this))), jm_toString_1(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this)))), this, jr_str("saveHighScore"));
+        jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this)))), this, jr_str("saveHighScore"));
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(HighScoreUtil__uget_highScoresArray(this));
         if jt(jb(jt(HighScoreUtil__uget_firstTime(this)) && jt(jb(l_size == 0)))) {
-            jm_putF_3(HighScoreUtil__uget_logUtil(this), jr_str("Games canvas did not give us any HighScores"), this, jr_str("saveHighScore"));
+            jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this), jr_str("Games canvas did not give us any HighScores"), this, jr_str("saveHighScore"));
             if jexc != 0 { return 0; }
-            jm_fetchHighScores_2(HighScoreUtil__uget_highScoresFactoryInterface(this), HighScoreUtil__uget_gameInfo(this), this);
+            jm_fetchHighScores_2__hOO(HighScoreUtil__uget_highScoresFactoryInterface(this), HighScoreUtil__uget_gameInfo(this), this);
             if jexc != 0 { return 0; }
             return 0;
         }
@@ -95,33 +95,33 @@ recursive fn HighScoreUtil__m_saveHighScore_0(this: i64) -> i64 {
         var l_highScoresAsString: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70319 = true;
+            var jfirst_N71729 = true;
             loop {
-                if !jfirst_N70319 {
+                if !jfirst_N71729 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70319 = false;
+                jfirst_N71729 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_highScores = jr_aget(HighScoreUtil__uget_highScoresArray(this), l_index);
             if jexc != 0 { break; }
-            jm_addHighScore_1(l_highScores, HighScoreUtil__uget_highScore(this));
+            jm_addHighScore_1__hO(l_highScores, HighScoreUtil__uget_highScore(this));
             if jexc != 0 { break; }
             l_highScoresAsString = jm_toString_0(l_highScores);
             if jexc != 0 { break; }
-            jm_putF_3(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("Added/Adding Score: ")), l_highScoresAsString)), this, jr_str("saveHighScore"));
+            jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Added/Adding Score: ")), l_highScoresAsString)), this, jr_str("saveHighScore"));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        jm_setHighScoresArray_1(HighScoreUtil__uget_highScoresHelper(this), HighScoreUtil__uget_highScoresArray(this));
+        jm_setHighScoresArray_1__hA(HighScoreUtil__uget_highScoresHelper(this), HighScoreUtil__uget_highScoresArray(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HighScoreUtil__m_submit_1(this: i64, p_myCanvas: i64) -> i64 {
+recursive fn HighScoreUtil__m_submit_1__pO(this: i64, p_myCanvas: i64) -> i64 {
     var l_myCanvas: i64 = p_myCanvas;
         var l_commandListener: i64 = jm_getCustomCommandListener_0(l_myCanvas);
         if jexc != 0 { return 0; }
-        jm_commandAction_2(l_commandListener, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND(), l_myCanvas);
+        jm_commandAction_2__hOO(l_commandListener, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND(), l_myCanvas);
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -38,7 +38,7 @@ recursive fn ScreenEmptyListener__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ScreenEmptyListener__m_onFullScreen_1(this: i64, p_isFullScreen: i64) -> i64 {
+recursive fn ScreenEmptyListener__m_onFullScreen_1__pZ(this: i64, p_isFullScreen: i64) -> i64 {
     var l_isFullScreen: i64 = p_isFullScreen;
     return 0;
 }

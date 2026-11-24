@@ -50,22 +50,22 @@ recursive fn AxisMathVectorUtil__s_getInstance_0() -> i64 {
         return AxisMathVectorUtil__sget_instance();
     return 0;
 }
-recursive fn AxisMathVectorUtil__m_calculateX_2(this: i64, p_magnitude: i64, p_angle: i64) -> i64 {
+recursive fn AxisMathVectorUtil__m_calculateX_2__pLI(this: i64, p_magnitude: i64, p_angle: i64) -> i64 {
     var l_magnitude: i64 = p_magnitude;
     var l_angle: i64 = p_angle;
-        return jldiv(jlmul(l_magnitude, jm_cos_1(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10);
+        return jldiv(jlmul(l_magnitude, jm_cos_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10);
     return 0;
 }
-recursive fn AxisMathVectorUtil__m_calculateY_2(this: i64, p_magnitude: i64, p_angle: i64) -> i64 {
+recursive fn AxisMathVectorUtil__m_calculateY_2__pLI(this: i64, p_magnitude: i64, p_angle: i64) -> i64 {
     var l_magnitude: i64 = p_magnitude;
     var l_angle: i64 = p_angle;
-        return jldiv(jlmul(l_magnitude, jm_sin_1(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10);
+        return jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10);
     return 0;
 }
-recursive fn AxisMathVectorUtil__m_calculateZ_2(this: i64, p_magnitude: i64, p_otherAngle: i64) -> i64 {
+recursive fn AxisMathVectorUtil__m_calculateZ_2__pLI(this: i64, p_magnitude: i64, p_otherAngle: i64) -> i64 {
     var l_magnitude: i64 = p_magnitude;
     var l_otherAngle: i64 = p_otherAngle;
-        return jldiv(jlmul(l_magnitude, jm_sin_1(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_otherAngle)), 10);
+        return jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_otherAngle)), 10);
     return 0;
 }
 

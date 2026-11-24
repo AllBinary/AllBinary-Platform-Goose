@@ -50,50 +50,50 @@ recursive fn HashtableUtil__s_getInstance_0() -> i64 {
         return HashtableUtil__sget_instance();
     return 0;
 }
-recursive fn HashtableUtil__m_putAll_2(this: i64, p_fromHashtable: i64, p_hashtable: i64) -> i64 {
+recursive fn HashtableUtil__m_putAll_2__pOO(this: i64, p_fromHashtable: i64, p_hashtable: i64) -> i64 {
     var l_fromHashtable: i64 = p_fromHashtable;
     var l_hashtable: i64 = p_hashtable;
         var l_enumeration: i64 = jm_keys_0(l_fromHashtable);
         if jexc != 0 { return 0; }
         var l_keyCanBeNull: i64 = 0;
         var l_valueCanBeNull: i64 = 0;
-        while jt(jm_hasMoreElements_1(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) {
-            l_keyCanBeNull = jm_nextElement_1(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
+        while jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) {
+            l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
             if jexc != 0 { break; }
-            l_valueCanBeNull = jm_get_1(l_hashtable, l_keyCanBeNull);
+            l_valueCanBeNull = jm_get_1__hO(l_hashtable, l_keyCanBeNull);
             if jexc != 0 { break; }
             if jt(jb(l_valueCanBeNull == 0)) {
             } else {
-                jm_put_2(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
+                jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
                 if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn HashtableUtil__m_getKeysAsArray_1(this: i64, p_hashtable: i64) -> i64 {
+recursive fn HashtableUtil__m_getKeysAsArray_1__pO(this: i64, p_hashtable: i64) -> i64 {
     var l_hashtable: i64 = p_hashtable;
         var l_objectArray: i64 = jr_newArray(jm_size_0(l_hashtable));
         if jexc != 0 { return 0; }
         var l_index: i64 = 0;
         var l_enumeration: i64 = jm_keys_0(l_hashtable);
         if jexc != 0 { return 0; }
-        while jt(jm_hasMoreElements_1(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) {
-            jr_aset(l_objectArray, jr_postinc(l_index), jm_nextElement_1(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+        while jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) {
+            jr_aset(l_objectArray, jr_postinc(l_index), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
             if jexc != 0 { break; }
         }
         if jexc != 0 { return 0; }
         return l_objectArray;
     return 0;
 }
-recursive fn HashtableUtil__m_getKeysAsList_1(this: i64, p_hashtable: i64) -> i64 {
+recursive fn HashtableUtil__m_getKeysAsList_1__pO(this: i64, p_hashtable: i64) -> i64 {
     var l_hashtable: i64 = p_hashtable;
         var l_list: i64 = BasicArrayListS__new_1(jm_size_0(l_hashtable));
         if jexc != 0 { return 0; }
         var l_enumeration: i64 = jm_keys_0(l_hashtable);
         if jexc != 0 { return 0; }
-        while jt(jm_hasMoreElements_1(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) {
-            jm_add_1(l_list, jm_nextElement_1(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+        while jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) {
+            jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
             if jexc != 0 { break; }
         }
         if jexc != 0 { return 0; }

@@ -53,26 +53,26 @@ recursive fn VirtualKeyboardEventHandler__s_getInstance_0() -> i64 {
         return VirtualKeyboardEventHandler__sget_gameKeyEventHandler();
     return 0;
 }
-recursive fn VirtualKeyboardEventHandler__m_process_2(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+recursive fn VirtualKeyboardEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         var l_virtualKeyboardEventListenerInterface: i64 = l_eventListenerInterface;
-        jm_onVirtualKeyboardEvent_1(l_virtualKeyboardEventListenerInterface, l_eventObject);
+        jm_onVirtualKeyboardEvent_1__hO(l_virtualKeyboardEventListenerInterface, l_eventObject);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn VirtualKeyboardEventHandler__m_open_0(this: i64) -> i64 {
         loop {
-            Thread__s_sleep_1(120);
+            Thread__s_sleep_1__hI(120);
             if jexc != 0 { break; }
-            jm_fireEvent_1(this, VirtualKeyboardEventHandler__uget_SHOW_EVENT(this));
+            jm_fireEvent_1__hO(this, VirtualKeyboardEventHandler__uget_SHOW_EVENT(this));
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(VirtualKeyboardEventHandler__uget_logUtil(this), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this)), this, jr_str("open"), l_e);
+            jm_put_4__hSOSU(VirtualKeyboardEventHandler__uget_logUtil(this), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this)), this, jr_str("open"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -80,16 +80,16 @@ recursive fn VirtualKeyboardEventHandler__m_open_0(this: i64) -> i64 {
 }
 recursive fn VirtualKeyboardEventHandler__m_close_0(this: i64) -> i64 {
         loop {
-            Thread__s_sleep_1(120);
+            Thread__s_sleep_1__hI(120);
             if jexc != 0 { break; }
-            jm_fireEvent_1(this, VirtualKeyboardEventHandler__uget_HIDE_EVENT(this));
+            jm_fireEvent_1__hO(this, VirtualKeyboardEventHandler__uget_HIDE_EVENT(this));
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(VirtualKeyboardEventHandler__uget_logUtil(this), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this)), this, jgetf_CLOSE(VirtualKeyboardEventHandler__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSU(VirtualKeyboardEventHandler__uget_logUtil(this), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this)), this, jgetf_CLOSE(VirtualKeyboardEventHandler__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

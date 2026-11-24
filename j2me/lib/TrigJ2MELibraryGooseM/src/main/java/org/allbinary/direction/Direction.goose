@@ -54,7 +54,7 @@ recursive fn Direction__new_4(p_name: i64, p_otherName: i64, p_value: i64, p_fra
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn Direction__s_getInstance_1(p_direction: i64) -> i64 {
+recursive fn Direction__s_getInstance_1__pI(p_direction: i64) -> i64 {
     Direction__clinit();
     var l_direction: i64 = p_direction;
         return jr_aget(Direction__sget_directionArray(), l_direction);
@@ -79,17 +79,17 @@ recursive fn Direction__m_getName_0(this: i64) -> i64 {
 recursive fn Direction__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("Direction: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("Direction: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_getName_0(this));
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" Or: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" Or: "));
         if jexc != 0 { return 0; }
         jm_append_1(l_stringBuffer, jr_strOf(jm_getOtherName_0(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" Value: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" Value: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, Direction__uget_value(this));
+        jm_appendint_1__hI(l_stringBuffer, Direction__uget_value(this));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

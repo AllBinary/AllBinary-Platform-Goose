@@ -42,13 +42,13 @@ recursive fn Memory__s_getInfo_0() -> i64 {
     Memory__clinit();
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("Memory: Free: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("Memory: Free: "));
         if jexc != 0 { return 0; }
-        jm_appendlong_1(l_stringBuffer, jm_freeMemory_0(Runtime__s_getRuntime_0()));
+        jm_appendlong_1__hL(l_stringBuffer, jm_freeMemory_0(Runtime__s_getRuntime_0()));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" Total: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" Total: "));
         if jexc != 0 { return 0; }
-        jm_appendlong_1(l_stringBuffer, jm_totalMemory_0(Runtime__s_getRuntime_0()));
+        jm_appendlong_1__hL(l_stringBuffer, jm_totalMemory_0(Runtime__s_getRuntime_0()));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

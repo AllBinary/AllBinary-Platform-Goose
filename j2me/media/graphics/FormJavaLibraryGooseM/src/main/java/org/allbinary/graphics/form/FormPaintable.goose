@@ -42,9 +42,9 @@ recursive fn FormPaintable__new_1(p_form: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn FormPaintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn FormPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paint_1(FormPaintable__uget_form(this), l_graphics);
+        jm_paint_1__hO(FormPaintable__uget_form(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }

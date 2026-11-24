@@ -44,14 +44,14 @@ recursive fn LastKeyAIVisitor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LastKeyAIVisitor__m_visit_1(this: i64, p_anyType: i64) -> i64 {
+recursive fn LastKeyAIVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -> i64 {
     var l_anyType: i64 = p_anyType;
         loop {
             var l_basicAI: i64 = l_anyType;
             var l_key: i64 = jm_getLastKey_0(l_basicAI);
             if jexc != 0 { break; }
             if jt(jb(l_key != (-1))) {
-                jm_processKeyAI_1(l_basicAI, l_key);
+                jm_processKeyAI_1__hI(l_basicAI, l_key);
                 if jexc != 0 { break; }
             }
             break;
@@ -61,7 +61,7 @@ recursive fn LastKeyAIVisitor__m_visit_1(this: i64, p_anyType: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(LastKeyAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e);
+            jm_put_4__hSOSU(LastKeyAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

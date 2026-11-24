@@ -48,7 +48,7 @@ recursive fn ClientInformation__init_4(this: i64, p_name: i64, p_version: i64, p
         ClientInformation__uset_name(this, l_name);
         ClientInformation__uset_version(this, l_version);
         ClientInformation__uset_specialName(this, l_specialName);
-        ClientInformation__uset_shortName(this, jm_toString_0(jm_append_1(jm_append_1(jm_append_1(StringMaker__new_0(), l_shortName), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), l_version)));
+        ClientInformation__uset_shortName(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), l_version)));
         if jexc != 0 { return 0; }
         jm_init_0(this);
         if jexc != 0 { return 0; }
@@ -88,7 +88,7 @@ recursive fn ClientInformation__m_getLicenseServers_0(this: i64) -> i64 {
         return ClientInformation__uget_licenseServers(this);
     return 0;
 }
-recursive fn ClientInformation__m_getLicenseServer_1(this: i64, p_index: i64) -> i64 {
+recursive fn ClientInformation__m_getLicenseServer_1__pI(this: i64, p_index: i64) -> i64 {
     var l_index: i64 = p_index;
         return jr_aget(jgetf_objectArray(ClientInformation__uget_licenseServers(this)), l_index);
     return 0;
@@ -104,41 +104,41 @@ recursive fn ClientInformation__m_toHashtable_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_clientInfoHashtable: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        jm_put_2(l_clientInfoHashtable, jgetf_NAME(l_abeClientInformationData), ClientInformation__uget_name(this));
+        jm_put_2__hSS(l_clientInfoHashtable, jgetf_NAME(l_abeClientInformationData), ClientInformation__uget_name(this));
         if jexc != 0 { return 0; }
-        jm_put_2(l_clientInfoHashtable, jgetf_VERSION(l_abeClientInformationData), ClientInformation__uget_version(this));
+        jm_put_2__hSS(l_clientInfoHashtable, jgetf_VERSION(l_abeClientInformationData), ClientInformation__uget_version(this));
         if jexc != 0 { return 0; }
-        jm_put_2(l_clientInfoHashtable, jgetf_SPECIALNAME(l_abeClientInformationData), ClientInformation__uget_specialName(this));
+        jm_put_2__hSS(l_clientInfoHashtable, jgetf_SPECIALNAME(l_abeClientInformationData), ClientInformation__uget_specialName(this));
         if jexc != 0 { return 0; }
-        jm_put_2(l_clientInfoHashtable, jgetf_LICENSEID(l_abeClientInformationData), jm_getLicenseId_0(this));
+        jm_put_2__hSO(l_clientInfoHashtable, jgetf_LICENSEID(l_abeClientInformationData), jm_getLicenseId_0(this));
         if jexc != 0 { return 0; }
-        jm_put_2(l_clientInfoHashtable, jgetf_OSNAME(l_abeClientInformationData), jm_getName_0(l_genericOperatingSystem));
+        jm_put_2__hSS(l_clientInfoHashtable, jgetf_OSNAME(l_abeClientInformationData), jm_getName_0(l_genericOperatingSystem));
         if jexc != 0 { return 0; }
-        jm_put_2(l_clientInfoHashtable, jgetf_OSARCH(l_abeClientInformationData), jm_getArch_0(l_genericOperatingSystem));
+        jm_put_2__hSS(l_clientInfoHashtable, jgetf_OSARCH(l_abeClientInformationData), jm_getArch_0(l_genericOperatingSystem));
         if jexc != 0 { return 0; }
-        jm_put_2(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem));
+        jm_put_2__hSU(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem));
         if jexc != 0 { return 0; }
-        jm_put_2(l_clientInfoHashtable, jgetf_OS(l_abeClientInformationData), jm_toString_0(l_genericOperatingSystem));
+        jm_put_2__hSS(l_clientInfoHashtable, jgetf_OS(l_abeClientInformationData), jm_toString_0(l_genericOperatingSystem));
         if jexc != 0 { return 0; }
-        var l_hardwareInterface: i64 = jm_getInstance_1(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
+        var l_hardwareInterface: i64 = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
         if jexc != 0 { return 0; }
         var l_hardwareString: i64 = jm_toString_0(l_hardwareInterface);
         if jexc != 0 { return 0; }
-        jm_put_2(l_clientInfoHashtable, jgetf_HARDWARE(l_abeClientInformationData), l_hardwareString);
+        jm_put_2__hSS(l_clientInfoHashtable, jgetf_HARDWARE(l_abeClientInformationData), l_hardwareString);
         if jexc != 0 { return 0; }
         return l_clientInfoHashtable;
     return 0;
 }
-recursive fn ClientInformation__m_isSameId_1(this: i64, p_alicenseId: i64) -> i64 {
+recursive fn ClientInformation__m_isSameId_1__pS(this: i64, p_alicenseId: i64) -> i64 {
     var l_alicenseId: i64 = p_alicenseId;
-        if jt(jb(jm_compareTo_2(ClientInformation__uget_tsUtil(this), jm_getLicenseId_0(this), l_alicenseId) == 0)) {
+        if jt(jb(jm_compareTo_2__hOS(ClientInformation__uget_tsUtil(this), jm_getLicenseId_0(this), l_alicenseId) == 0)) {
             return 1;
         } else {
             return 0;
         }
     return 0;
 }
-recursive fn ClientInformation__m_isLargerOrDifferentServerList_1(this: i64, p_list: i64) -> i64 {
+recursive fn ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: i64, p_list: i64) -> i64 {
     var l_list: i64 = p_list;
         var l_size: i64 = ji(jm_size_0(l_list) - 1);
         if jexc != 0 { return 0; }
@@ -149,27 +149,27 @@ recursive fn ClientInformation__m_isLargerOrDifferentServerList_1(this: i64, p_l
         }
         if true {
             var l_index: i64 = l_size;
-            var jfirst_N70296 = true;
+            var jfirst_N70321 = true;
             loop {
-                if !jfirst_N70296 {
+                if !jfirst_N70321 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N70296 = false;
+                jfirst_N70321 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_newServerName: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = l_currentSize;
-                var jfirst_N70378 = true;
+                var jfirst_N70403 = true;
                 loop {
-                    if !jfirst_N70378 {
+                    if !jfirst_N70403 {
                         l_index2 = ji(l_index2 - 1);
                     }
-                    jfirst_N70378 = false;
+                    jfirst_N70403 = false;
                     if !jt(jb(l_index2 >= 0)) { break; }
                 var l_nextOldServerName: i64 = jr_aget(jgetf_objectArray(ClientInformation__uget_licenseServers(this)), l_index);
                 if jexc != 0 { break; }
-                if jt(jb(jm_compareTo_2(ClientInformation__uget_tsUtil(this), l_newServerName, l_nextOldServerName) != 0)) {
+                if jt(jb(jm_compareTo_2__hSS(ClientInformation__uget_tsUtil(this), l_newServerName, l_nextOldServerName) != 0)) {
                     return 1;
                 }
                 }
@@ -181,7 +181,7 @@ recursive fn ClientInformation__m_isLargerOrDifferentServerList_1(this: i64, p_l
         return 0;
     return 0;
 }
-recursive fn ClientInformation__m_setHardSale_1(this: i64, p_hardSale: i64) -> i64 {
+recursive fn ClientInformation__m_setHardSale_1__pZ(this: i64, p_hardSale: i64) -> i64 {
     var l_hardSale: i64 = p_hardSale;
         ClientInformation__uset_hardSale(this, l_hardSale);
     return 0;
@@ -190,17 +190,17 @@ recursive fn ClientInformation__m_isHardSale_0(this: i64) -> i64 {
         return ClientInformation__uget_hardSale(this);
     return 0;
 }
-recursive fn ClientInformation__m_setOperatingSystemInterface_1(this: i64, p_operatingSystemInterface: i64) -> i64 {
+recursive fn ClientInformation__m_setOperatingSystemInterface_1__pO(this: i64, p_operatingSystemInterface: i64) -> i64 {
     var l_operatingSystemInterface: i64 = p_operatingSystemInterface;
         ClientInformation__uset_operatingSystemInterface(this, l_operatingSystemInterface);
     return 0;
 }
-recursive fn ClientInformation__m_setLicenseId_1(this: i64, p_licenseId: i64) -> i64 {
+recursive fn ClientInformation__m_setLicenseId_1__pS(this: i64, p_licenseId: i64) -> i64 {
     var l_licenseId: i64 = p_licenseId;
         ClientInformation__uset_licenseId(this, l_licenseId);
     return 0;
 }
-recursive fn ClientInformation__m_setLicenseServers_1(this: i64, p_licenseServers: i64) -> i64 {
+recursive fn ClientInformation__m_setLicenseServers_1__pO(this: i64, p_licenseServers: i64) -> i64 {
     var l_licenseServers: i64 = p_licenseServers;
         ClientInformation__uset_licenseServers(this, l_licenseServers);
     return 0;

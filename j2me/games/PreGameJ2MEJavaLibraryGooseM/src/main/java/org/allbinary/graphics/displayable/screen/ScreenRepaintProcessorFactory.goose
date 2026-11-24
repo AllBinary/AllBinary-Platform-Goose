@@ -48,7 +48,7 @@ recursive fn ScreenRepaintProcessorFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ScreenRepaintProcessorFactory__m_create_1(this: i64, p_displayable: i64) -> i64 {
+recursive fn ScreenRepaintProcessorFactory__m_create_1__pO(this: i64, p_displayable: i64) -> i64 {
     var l_displayable: i64 = p_displayable;
         if jt(jnot(J2MEUtil__s_isJ2ME_0())) {
             return ScreenRepaintProcessor__new_1(l_displayable);

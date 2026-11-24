@@ -53,20 +53,20 @@ recursive fn LivesHudWidget__new_4(p_animationInterface: i64, p_lifeInterface: i
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LivesHudWidget__m_updateMeasurement_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn LivesHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        BasicHud__m_updateMeasurement_1(this, l_graphics);
+        BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
         if jexc != 0 { return 0; }
         var l_maxLives: i64 = jm_getMaxlives_0(jm_getLifeInterface_0(this));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68499 = true;
+            var jfirst_N69030 = true;
             loop {
-                if !jfirst_N68499 {
+                if !jfirst_N69030 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68499 = false;
+                jfirst_N69030 = false;
                 if !jt(jb(l_index < l_maxLives)) { break; }
             jr_aset(LivesHudWidget__uget_xArray(this), l_index, ji(jm_getX_0(this) + (ji(l_index * 16))));
             if jexc != 0 { break; }
@@ -75,38 +75,38 @@ recursive fn LivesHudWidget__m_updateMeasurement_1(this: i64, p_graphics: i64) -
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LivesHudWidget__m_onDisplayChangeEvent_1(this: i64, p_displayChangeEvent: i64) -> i64 {
+recursive fn LivesHudWidget__m_onDisplayChangeEvent_1__pO(this: i64, p_displayChangeEvent: i64) -> i64 {
     var l_displayChangeEvent: i64 = p_displayChangeEvent;
-        BasicHud__m_onDisplayChangeEvent_1(this, l_displayChangeEvent);
+        BasicHud__m_onDisplayChangeEvent_1__hO(this, l_displayChangeEvent);
         if jexc != 0 { return 0; }
         LivesHudWidget__uset_myFontProcessor(this, LivesHudWidget__uget_updateMyFontProcessor(this));
     return 0;
 }
-recursive fn LivesHudWidget__m_setX_1(this: i64, p_x: i64) -> i64 {
+recursive fn LivesHudWidget__m_setX_1__pI(this: i64, p_x: i64) -> i64 {
     var l_x: i64 = p_x;
-        BasicHud__m_setX_1(this, l_x);
+        BasicHud__m_setX_1__hI(this, l_x);
         if jexc != 0 { return 0; }
         LivesHudWidget__uset_myFontProcessor(this, LivesHudWidget__uget_updateMyFontProcessor(this));
     return 0;
 }
-recursive fn LivesHudWidget__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn LivesHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_process_1(LivesHudWidget__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = jm_get_0(jm_getLifeInterface_0(this));
-            var jfirst_N68965 = true;
+            var jfirst_N69496 = true;
             loop {
-                jfirst_N68965 = false;
+                jfirst_N69496 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
-            jm_paintXY_3(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
+            jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn LivesHudWidget__m_paintThreed_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn LivesHudWidget__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }

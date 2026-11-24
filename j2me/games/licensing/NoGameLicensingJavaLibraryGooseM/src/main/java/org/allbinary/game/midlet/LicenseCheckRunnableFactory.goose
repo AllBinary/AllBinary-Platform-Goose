@@ -38,7 +38,7 @@ recursive fn LicenseCheckRunnableFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LicenseCheckRunnableFactory__m_getInstance_1(this: i64, p_specialDemoGameMidlet: i64) -> i64 {
+recursive fn LicenseCheckRunnableFactory__m_getInstance_1__pO(this: i64, p_specialDemoGameMidlet: i64) -> i64 {
     var l_specialDemoGameMidlet: i64 = p_specialDemoGameMidlet;
         return NullABRunnable__s_getInstance_0();
     return 0;

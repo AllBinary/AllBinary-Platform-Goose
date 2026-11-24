@@ -51,7 +51,7 @@ recursive fn TouchButton__init_6(this: i64, p_touchButtonInput: i64, p_animation
         TouchButton__uset_yBorder(this, l_yBorder);
         jm_updateRectangle_0(this);
         if jexc != 0 { return 0; }
-        jm_putF_3(TouchButton__uget_logUtil(this), jm_toString_0(jm_append_1(jm_append_1(StringMaker__new_0(), jr_str("Created: ")), jm_toString_0(this))), this, jgetf_CONSTRUCTOR(TouchButton__uget_commonStrings(this)));
+        jm_putF_3__hSOS(TouchButton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Created: ")), jm_toString_0(this))), this, jgetf_CONSTRUCTOR(TouchButton__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -62,9 +62,9 @@ recursive fn TouchButton__new_6(p_touchButtonInput: i64, p_animationInterface: i
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TouchButton__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn TouchButton__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_paintXY_3(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this));
+        jm_paintXY_3__hOII(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -76,7 +76,7 @@ recursive fn TouchButton__m_updateRectangle_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_pointFactory: i64 = PointFactory__s_getInstance_0();
             if jexc != 0 { break; }
-            TouchButton__uset_rectangle(this, Rectangle__new_3(jm_createXY_2(l_pointFactory, ji(l_x + TouchButton__uget_xBorder(this)), ji(l_y + TouchButton__uget_yBorder(this))), jm_getWidth_0(TouchButton__uget_rawRectangle(this)), jm_getHeight_0(TouchButton__uget_rawRectangle(this))));
+            TouchButton__uset_rectangle(this, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, ji(l_x + TouchButton__uget_xBorder(this)), ji(l_y + TouchButton__uget_yBorder(this))), jm_getWidth_0(TouchButton__uget_rawRectangle(this)), jm_getHeight_0(TouchButton__uget_rawRectangle(this))));
             if jexc != 0 { break; }
             var l_point: i64 = jm_getPoint_0(TouchButton__uget_rectangle(this));
             if jexc != 0 { break; }
@@ -89,7 +89,7 @@ recursive fn TouchButton__m_updateRectangle_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(TouchButton__uget_logUtil(this), jgetf_EXCEPTION(TouchButton__uget_commonStrings(this)), this, jr_str("updateRectangle"), l_e);
+            jm_put_4__hSOSU(TouchButton__uget_logUtil(this), jgetf_EXCEPTION(TouchButton__uget_commonStrings(this)), this, jr_str("updateRectangle"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -112,21 +112,21 @@ recursive fn TouchButton__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("TouchButton: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("TouchButton: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_1(l_stringUtil, TouchButton__uget_rectangle(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, TouchButton__uget_rectangle(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" CellPosition: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" CellPosition: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_1(l_stringUtil, TouchButton__uget_cellPosition(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, TouchButton__uget_cellPosition(this)));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" xBorder: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" xBorder: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, TouchButton__uget_xBorder(this));
+        jm_appendint_1__hI(l_stringBuffer, TouchButton__uget_xBorder(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str(" yBorder: "));
+        jm_append_1__hS(l_stringBuffer, jr_str(" yBorder: "));
         if jexc != 0 { return 0; }
-        jm_appendint_1(l_stringBuffer, TouchButton__uget_yBorder(this));
+        jm_appendint_1__hI(l_stringBuffer, TouchButton__uget_yBorder(this));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

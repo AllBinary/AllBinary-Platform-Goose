@@ -42,17 +42,17 @@ recursive fn MyFontProcessor__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn MyFontProcessor__s_defaultCharWidth_1(p_font: i64) -> i64 {
+recursive fn MyFontProcessor__s_defaultCharWidth_1__pO(p_font: i64) -> i64 {
     MyFontProcessor__clinit();
     var l_font: i64 = p_font;
-        return jm_charWidth_1(l_font, 67);
+        return jm_charWidth_1__hC(l_font, 67);
     return 0;
 }
-recursive fn MyFontProcessor__s_defaultStringWidth_2(p_font: i64, p_size: i64) -> i64 {
+recursive fn MyFontProcessor__s_defaultStringWidth_2__pOI(p_font: i64, p_size: i64) -> i64 {
     MyFontProcessor__clinit();
     var l_font: i64 = p_font;
     var l_size: i64 = p_size;
-        return ji(MyFontProcessor__s_defaultCharWidth_1(l_font) * l_size);
+        return ji(MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * l_size);
     return 0;
 }
 recursive fn MyFontProcessor__s_getInstance_0() -> i64 {
@@ -60,7 +60,7 @@ recursive fn MyFontProcessor__s_getInstance_0() -> i64 {
         return MyFontProcessor__sget_instance();
     return 0;
 }
-recursive fn MyFontProcessor__m_process_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn MyFontProcessor__m_process_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }

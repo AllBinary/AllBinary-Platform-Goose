@@ -42,7 +42,7 @@ recursive fn GameAdStateFactory__m_getCurrentInstance_0(this: i64) -> i64 {
         return GameAdStateFactory__uget_gameAdState(this);
     return 0;
 }
-recursive fn GameAdStateFactory__m_getInstanceForApp_1(this: i64, p_softwareInformation: i64) -> i64 {
+recursive fn GameAdStateFactory__m_getInstanceForApp_1__pO(this: i64, p_softwareInformation: i64) -> i64 {
     var l_softwareInformation: i64 = p_softwareInformation;
         GameAdStateFactory__uset_gameAdState(this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0));
         if jexc != 0 { return 0; }

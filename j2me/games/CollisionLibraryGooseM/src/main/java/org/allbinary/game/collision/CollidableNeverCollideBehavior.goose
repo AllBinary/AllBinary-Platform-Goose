@@ -40,23 +40,23 @@ recursive fn CollidableNeverCollideBehavior__new_1(p_isCollidable: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CollidableNeverCollideBehavior__m_isCollision_2(this: i64, p_ownerLayer: i64, p_allbinaryCollidableLayer: i64) -> i64 {
+recursive fn CollidableNeverCollideBehavior__m_isCollision_2__pOO(this: i64, p_ownerLayer: i64, p_allbinaryCollidableLayer: i64) -> i64 {
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_allbinaryCollidableLayer: i64 = p_allbinaryCollidableLayer;
         return 0;
     return 0;
 }
-recursive fn CollidableNeverCollideBehavior__m_collide_2(this: i64, p_ownerLayer: i64, p_allbinaryCollidableLayer: i64) -> i64 {
+recursive fn CollidableNeverCollideBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i64, p_allbinaryCollidableLayer: i64) -> i64 {
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_allbinaryCollidableLayer: i64 = p_allbinaryCollidableLayer;
     return 0;
 }
-recursive fn CollidableNeverCollideBehavior__m_collideInterface_2(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+recursive fn CollidableNeverCollideBehavior__m_collideInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
     return 0;
 }
-recursive fn CollidableNeverCollideBehavior__m_isCollisionInterface_2(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+recursive fn CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
         return 0;

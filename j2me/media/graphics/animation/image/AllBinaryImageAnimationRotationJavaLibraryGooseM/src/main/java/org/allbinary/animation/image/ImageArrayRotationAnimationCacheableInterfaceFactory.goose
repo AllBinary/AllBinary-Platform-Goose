@@ -38,7 +38,7 @@ recursive fn ImageArrayRotationAnimationCacheableInterfaceFactory__new_0() -> i6
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1(this: i64, p_key: i64) -> i64 {
+recursive fn ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
         return ImageArrayRotationAnimationCacheable__new_2(l_key, AnimationBehavior__s_getInstance_0());
     return 0;

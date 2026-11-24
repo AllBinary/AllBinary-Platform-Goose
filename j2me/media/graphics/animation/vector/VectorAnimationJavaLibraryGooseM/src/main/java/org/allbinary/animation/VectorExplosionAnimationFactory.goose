@@ -38,7 +38,7 @@ recursive fn VectorExplosionAnimationFactory__init_2(this: i64, p_basicColor: i6
     if jexc != 0 { return 0; }
     VectorExplosionAnimationFactory__initFields(this);
         VectorExplosionAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory);
-        jm_setBasicColorP_1(this, l_basicColor);
+        jm_setBasicColorP_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -49,19 +49,19 @@ recursive fn VectorExplosionAnimationFactory__new_2(p_basicColor: i64, p_animati
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn VectorExplosionAnimationFactory__m_getInstanceAnimation_1(this: i64, p_animationInterface: i64) -> i64 {
+recursive fn VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) -> i64 {
     var l_animationInterface: i64 = p_animationInterface;
         var l_vectorRotationAnimationInterface: i64 = l_animationInterface;
         var l_frame: i64 = jm_getFrame_0(l_vectorRotationAnimationInterface);
         if jexc != 0 { return 0; }
-        var l_framePoints: i64 = jm_getPoints_1(l_vectorRotationAnimationInterface, l_frame);
+        var l_framePoints: i64 = jm_getPoints_1__hI(l_vectorRotationAnimationInterface, l_frame);
         if jexc != 0 { return 0; }
-        var l_points: i64 = jm_getInstance_3(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this), l_framePoints, 6, jgetf_ROTATION(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this)));
+        var l_points: i64 = jm_getInstance_3__hAIU(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this), l_framePoints, 6, jgetf_ROTATION(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this)));
         if jexc != 0 { return 0; }
         return VectorRotationAnimation__new_3(l_points, jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorExplosionAnimationFactory__uget_animationBehaviorFactory(this)));
     return 0;
 }
-recursive fn VectorExplosionAnimationFactory__m_setBasicColorP_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn VectorExplosionAnimationFactory__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
         VectorExplosionAnimationFactory__uset_basicColor(this, l_basicColor);
     return 0;

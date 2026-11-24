@@ -29,7 +29,7 @@ recursive fn PointFactory__clinit() -> i64 {
     return 0;
 }
 recursive fn PointFactory__initFields(this: i64) -> i64 {
-    PointFactory__uset_ZERO_ZERO(this, jm_createXYZ_3(this, 0, 0, 0));
+    PointFactory__uset_ZERO_ZERO(this, jm_createXYZ_3__hIII(this, 0, 0, 0));
     if jexc != 0 { return 0; }
     return 0;
 }
@@ -54,13 +54,13 @@ recursive fn PointFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PointFactory__m_createXY_2(this: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn PointFactory__m_createXY_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
         return GPoint__new_3(l_x, l_y, 0);
     return 0;
 }
-recursive fn PointFactory__m_createXYZ_3(this: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+recursive fn PointFactory__m_createXYZ_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;

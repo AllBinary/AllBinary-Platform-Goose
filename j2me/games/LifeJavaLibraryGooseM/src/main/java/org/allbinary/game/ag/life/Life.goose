@@ -72,7 +72,7 @@ recursive fn Life__m_get_0(this: i64) -> i64 {
         return Life__uget_lives(this);
     return 0;
 }
-recursive fn Life__m_set_1(this: i64, p_lives: i64) -> i64 {
+recursive fn Life__m_set_1__pI(this: i64, p_lives: i64) -> i64 {
     var l_lives: i64 = p_lives;
         Life__uset_lives(this, l_lives);
     return 0;
@@ -81,7 +81,7 @@ recursive fn Life__m_reset_0(this: i64) -> i64 {
         Life__uset_lives(this, Life__uget_startLives(this));
     return 0;
 }
-recursive fn Life__m_add_1(this: i64, p_lives: i64) -> i64 {
+recursive fn Life__m_add_1__pI(this: i64, p_lives: i64) -> i64 {
     var l_lives: i64 = p_lives;
         if jt(jnot(jm_reachedLimit_0(this))) {
             if jt(jb(ji(Life__uget_lives(this) + l_lives) <= jm_getMaxlives_0(this))) {
@@ -113,7 +113,7 @@ recursive fn Life__m_reachedLimit_0(this: i64) -> i64 {
         }
     return 0;
 }
-recursive fn Life__m_deaths_1(this: i64, p_lives: i64) -> i64 {
+recursive fn Life__m_deaths_1__pI(this: i64, p_lives: i64) -> i64 {
     var l_lives: i64 = p_lives;
         if jt(jnot(jm_reachedLimit_0(this))) {
             if jt(jb(ji(Life__uget_lives(this) - l_lives) >= 0)) {
@@ -128,7 +128,7 @@ recursive fn Life__m_getStartLives_0(this: i64) -> i64 {
         return Life__uget_startLives(this);
     return 0;
 }
-recursive fn Life__m_setStartLives_1(this: i64, p_startLives: i64) -> i64 {
+recursive fn Life__m_setStartLives_1__pI(this: i64, p_startLives: i64) -> i64 {
     var l_startLives: i64 = p_startLives;
         Life__uset_startLives(this, l_startLives);
     return 0;

@@ -42,9 +42,9 @@ recursive fn UpdateMyFontProcessor__new_1(p_keyValueDrawCharArray: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn UpdateMyFontProcessor__m_process_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn UpdateMyFontProcessor__m_process_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
-        jm_updateMeasurement_1(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics);
+        jm_updateMeasurement_1__hO(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }

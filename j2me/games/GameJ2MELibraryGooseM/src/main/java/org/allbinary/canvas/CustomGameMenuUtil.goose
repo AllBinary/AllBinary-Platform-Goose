@@ -38,15 +38,15 @@ recursive fn CustomGameMenuUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CustomGameMenuUtil__s_add_1(p_canvas: i64) -> i64 {
+recursive fn CustomGameMenuUtil__s_add_1__pO(p_canvas: i64) -> i64 {
     CustomGameMenuUtil__clinit();
     var l_canvas: i64 = p_canvas;
         var l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(AppletUtil__s_isAppletLoader_1(l_canvas)) {
+        if jt(AppletUtil__s_isAppletLoader_1__hO(l_canvas)) {
         } else if jt(J2MEUtil__s_isHTML_0()) {
         } else {
-            jm_addCommand_1(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory));
+            jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory));
             if jexc != 0 { return 0; }
         }
     return 0;

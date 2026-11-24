@@ -41,12 +41,12 @@ recursive fn CompoundIndexedAnimationInterfaceFactory__new_2(p_basicAnimationInt
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CompoundIndexedAnimationInterfaceFactory__m_createArray_1(this: i64, p_size: i64) -> i64 {
+recursive fn CompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI(this: i64, p_size: i64) -> i64 {
     var l_size: i64 = p_size;
         return jr_newArray(l_size);
     return 0;
 }
-recursive fn CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1(this: i64, p_animationArray: i64) -> i64 {
+recursive fn CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(this: i64, p_animationArray: i64) -> i64 {
     var l_animationArray: i64 = p_animationArray;
         return CompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(CompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
     return 0;

@@ -45,18 +45,18 @@ recursive fn BasicWeaponPartCircularPool__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn BasicWeaponPartCircularPool__m_init_1(this: i64, p_basicWeaponPartFactoryInterface: i64) -> i64 {
+recursive fn BasicWeaponPartCircularPool__m_init_1__pO(this: i64, p_basicWeaponPartFactoryInterface: i64) -> i64 {
     var l_basicWeaponPartFactoryInterface: i64 = p_basicWeaponPartFactoryInterface;
         BasicWeaponPartCircularPool__uset_basicWeaponPart(this, jm_getInstance_0(l_basicWeaponPartFactoryInterface));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn BasicWeaponPartCircularPool__m_getInstance_4(this: i64, p_sourceLayerInterface: i64, p_weaponProperties: i64, p_scoreableInterface: i64, p_relativeRelationship: i64) -> i64 {
+recursive fn BasicWeaponPartCircularPool__m_getInstance_4__pOOOO(this: i64, p_sourceLayerInterface: i64, p_weaponProperties: i64, p_scoreableInterface: i64, p_relativeRelationship: i64) -> i64 {
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
     var l_weaponProperties: i64 = p_weaponProperties;
     var l_scoreableInterface: i64 = p_scoreableInterface;
     var l_relativeRelationship: i64 = p_relativeRelationship;
-        jm_init_4(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship);
+        jm_init_4__hOOOO(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship);
         if jexc != 0 { return 0; }
         return BasicWeaponPartCircularPool__uget_basicWeaponPart(this);
     return 0;

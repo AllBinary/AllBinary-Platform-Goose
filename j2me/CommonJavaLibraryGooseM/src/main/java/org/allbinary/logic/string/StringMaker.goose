@@ -28,41 +28,41 @@ recursive fn StringMaker__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn StringMaker__m_append_1(this: i64, p_string: i64) -> i64 {
+recursive fn StringMaker__m_append_1__pS(this: i64, p_string: i64) -> i64 {
     var l_string: i64 = p_string;
         var l_stringLength: i64 = jm_length_0(l_string);
         if jexc != 0 { return 0; }
-        jm_ensureCapacity_1(this, ji(StringMaker__uget_currentLength(this) + l_stringLength));
+        jm_ensureCapacity_1__hI(this, ji(StringMaker__uget_currentLength(this) + l_stringLength));
         if jexc != 0 { return 0; }
-        jm_getChars_4(l_string, 0, l_stringLength, StringMaker__uget_charArray(this), StringMaker__uget_currentLength(this));
+        jm_getChars_4__hIIAI(l_string, 0, l_stringLength, StringMaker__uget_charArray(this), StringMaker__uget_currentLength(this));
         if jexc != 0 { return 0; }
         StringMaker__uset_currentLength(this, ji(StringMaker__uget_currentLength(this) + l_stringLength));
         return this;
     return 0;
 }
-recursive fn StringMaker__m_appendchar_1(this: i64, p_c: i64) -> i64 {
+recursive fn StringMaker__m_appendchar_1__pC(this: i64, p_c: i64) -> i64 {
     var l_c: i64 = p_c;
-        jm_ensureCapacity_1(this, ji(StringMaker__uget_currentLength(this) + 1));
+        jm_ensureCapacity_1__hI(this, ji(StringMaker__uget_currentLength(this) + 1));
         if jexc != 0 { return 0; }
         jr_aset(StringMaker__uget_charArray(this), ji(StringMaker__uset_currentLength(this, ji(StringMaker__uget_currentLength(this) + 1)) - 1), l_c);
         if jexc != 0 { return 0; }
         return this;
     return 0;
 }
-recursive fn StringMaker__m_appendCharArray_3(this: i64, p_charArray: i64, p_start: i64, p_end: i64) -> i64 {
+recursive fn StringMaker__m_appendCharArray_3__pAII(this: i64, p_charArray: i64, p_start: i64, p_end: i64) -> i64 {
     var l_charArray: i64 = p_charArray;
     var l_start: i64 = p_start;
     var l_end: i64 = p_end;
-        jm_ensureCapacity_1(this, ji(StringMaker__uget_currentLength(this) + (ji(l_end - l_start))));
+        jm_ensureCapacity_1__hI(this, ji(StringMaker__uget_currentLength(this) + (ji(l_end - l_start))));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = l_start;
-            var jfirst_N66353 = true;
+            var jfirst_N66354 = true;
             loop {
-                if !jfirst_N66353 {
+                if !jfirst_N66354 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66353 = false;
+                jfirst_N66354 = false;
                 if !jt(jb(l_index < l_end)) { break; }
             jr_aset(StringMaker__uget_charArray(this), ji(StringMaker__uset_currentLength(this, ji(StringMaker__uget_currentLength(this) + 1)) - 1), jr_aget(l_charArray, l_index));
             if jexc != 0 { break; }
@@ -72,45 +72,45 @@ recursive fn StringMaker__m_appendCharArray_3(this: i64, p_charArray: i64, p_sta
         return this;
     return 0;
 }
-recursive fn StringMaker__m_appendbyte_1(this: i64, p_b: i64) -> i64 {
+recursive fn StringMaker__m_appendbyte_1__pI(this: i64, p_b: i64) -> i64 {
     var l_b: i64 = p_b;
-        jm_append_1(this, jr_strOfLong(l_b));
+        jm_append_1__hS(this, jr_strOfLong(l_b));
         if jexc != 0 { return 0; }
         return this;
     return 0;
 }
-recursive fn StringMaker__m_appendshort_1(this: i64, p_b: i64) -> i64 {
+recursive fn StringMaker__m_appendshort_1__pI(this: i64, p_b: i64) -> i64 {
     var l_b: i64 = p_b;
-        jm_append_1(this, jr_strOfLong(l_b));
+        jm_append_1__hS(this, jr_strOfLong(l_b));
         if jexc != 0 { return 0; }
         return this;
     return 0;
 }
-recursive fn StringMaker__m_appendint_1(this: i64, p_i: i64) -> i64 {
+recursive fn StringMaker__m_appendint_1__pI(this: i64, p_i: i64) -> i64 {
     var l_i: i64 = p_i;
-        jm_append_1(this, jr_strOfLong(l_i));
+        jm_append_1__hS(this, jr_strOfLong(l_i));
         if jexc != 0 { return 0; }
         return this;
     return 0;
 }
-recursive fn StringMaker__m_appendlong_1(this: i64, p_l: i64) -> i64 {
+recursive fn StringMaker__m_appendlong_1__pL(this: i64, p_l: i64) -> i64 {
     var l_l: i64 = p_l;
-        jm_append_1(this, jr_strOfLong(l_l));
+        jm_append_1__hS(this, jr_strOfLong(l_l));
         if jexc != 0 { return 0; }
         return this;
     return 0;
 }
-recursive fn StringMaker__m_appendfloat_1(this: i64, p_f: i64) -> i64 {
+recursive fn StringMaker__m_appendfloat_1__pD(this: i64, p_f: i64) -> i64 {
     var l_f: i64 = p_f;
-        jm_append_1(this, jr_strOfFloat(l_f));
+        jm_append_1__hS(this, jr_strOfFloat(l_f));
         if jexc != 0 { return 0; }
         return this;
     return 0;
 }
-recursive fn StringMaker__m_appendboolean_1(this: i64, p_bool: i64) -> i64 {
+recursive fn StringMaker__m_appendboolean_1__pZ(this: i64, p_bool: i64) -> i64 {
     var l_bool: i64 = p_bool;
         if jt(l_bool) {
-            jm_ensureCapacity_1(this, ji(StringMaker__uget_currentLength(this) + 4));
+            jm_ensureCapacity_1__hI(this, ji(StringMaker__uget_currentLength(this) + 4));
             if jexc != 0 { return 0; }
             jr_aset(StringMaker__uget_charArray(this), ji(StringMaker__uset_currentLength(this, ji(StringMaker__uget_currentLength(this) + 1)) - 1), 116);
             if jexc != 0 { return 0; }
@@ -121,7 +121,7 @@ recursive fn StringMaker__m_appendboolean_1(this: i64, p_bool: i64) -> i64 {
             jr_aset(StringMaker__uget_charArray(this), ji(StringMaker__uset_currentLength(this, ji(StringMaker__uget_currentLength(this) + 1)) - 1), 101);
             if jexc != 0 { return 0; }
         } else {
-            jm_ensureCapacity_1(this, ji(StringMaker__uget_currentLength(this) + 5));
+            jm_ensureCapacity_1__hI(this, ji(StringMaker__uget_currentLength(this) + 5));
             if jexc != 0 { return 0; }
             jr_aset(StringMaker__uget_charArray(this), ji(StringMaker__uset_currentLength(this, ji(StringMaker__uget_currentLength(this) + 1)) - 1), 102);
             if jexc != 0 { return 0; }
@@ -137,7 +137,7 @@ recursive fn StringMaker__m_appendboolean_1(this: i64, p_bool: i64) -> i64 {
         return this;
     return 0;
 }
-recursive fn StringMaker__m_ensureCapacity_1(this: i64, p_minSize: i64) -> i64 {
+recursive fn StringMaker__m_ensureCapacity_1__pI(this: i64, p_minSize: i64) -> i64 {
     var l_minSize: i64 = p_minSize;
         var l_oldCapacity: i64 = jr_alen(StringMaker__uget_charArray(this));
         if jt(jb(l_minSize > l_oldCapacity)) {
@@ -147,7 +147,7 @@ recursive fn StringMaker__m_ensureCapacity_1(this: i64, p_minSize: i64) -> i64 {
             }
             var l_copy: i64 = jr_newArray(l_newCapacity);
             if jexc != 0 { return 0; }
-            var l_min: i64 = jm_min_2(this, jr_alen(StringMaker__uget_charArray(this)), l_newCapacity);
+            var l_min: i64 = jm_min_2__hII(this, jr_alen(StringMaker__uget_charArray(this)), l_newCapacity);
             if jexc != 0 { return 0; }
             jr_arraycopy(StringMaker__uget_charArray(this), 0, l_copy, 0, l_min);
             if jexc != 0 { return 0; }
@@ -155,13 +155,13 @@ recursive fn StringMaker__m_ensureCapacity_1(this: i64, p_minSize: i64) -> i64 {
         }
     return 0;
 }
-recursive fn StringMaker__m_min_2(this: i64, p_value: i64, p_value2: i64) -> i64 {
+recursive fn StringMaker__m_min_2__pII(this: i64, p_value: i64, p_value2: i64) -> i64 {
     var l_value: i64 = p_value;
     var l_value2: i64 = p_value2;
         return (if jt((jb(l_value <= l_value2))) { l_value } else { l_value2 });
     return 0;
 }
-recursive fn StringMaker__m_delete_2(this: i64, p_start: i64, p_end: i64) -> i64 {
+recursive fn StringMaker__m_delete_2__pII(this: i64, p_start: i64, p_end: i64) -> i64 {
     var l_start: i64 = p_start;
     var l_end: i64 = p_end;
         StringMaker__uset_currentLength(this, ji(StringMaker__uget_currentLength(this) - (ji(l_end - l_start))));

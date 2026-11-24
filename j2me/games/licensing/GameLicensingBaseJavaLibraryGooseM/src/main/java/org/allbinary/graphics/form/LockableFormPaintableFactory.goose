@@ -42,7 +42,7 @@ recursive fn LockableFormPaintableFactory__new_1(p_lockedIndex: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LockableFormPaintableFactory__m_getInstanceItemPaintable_1(this: i64, p_paintableForm: i64) -> i64 {
+recursive fn LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(this: i64, p_paintableForm: i64) -> i64 {
     var l_paintableForm: i64 = p_paintableForm;
         return LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this));
     return 0;

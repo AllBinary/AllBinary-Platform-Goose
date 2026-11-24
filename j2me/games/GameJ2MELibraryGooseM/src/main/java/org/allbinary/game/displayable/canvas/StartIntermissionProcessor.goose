@@ -49,10 +49,10 @@ recursive fn StartIntermissionProcessor__new_1(p_gameCanvas: i64) -> i64 {
     return this;
 }
 recursive fn StartIntermissionProcessor__m_process_0(this: i64) -> i64 {
-        if jt(jm_isElapsedTNT_1(jm_getTimeDelayHelper_0(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this))), StartIntermissionProcessor__uget_WAIT(this))) {
-            jm_putF_3(StartIntermissionProcessor__uget_logUtil(this), jr_str("Intermission End"), this, jgetf_PROCESS(StartIntermissionProcessor__uget_commonStrings(this)));
+        if jt(jm_isElapsedTNT_1__hL(jm_getTimeDelayHelper_0(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this))), StartIntermissionProcessor__uget_WAIT(this))) {
+            jm_putF_3__hSOS(StartIntermissionProcessor__uget_logUtil(this), jr_str("Intermission End"), this, jgetf_PROCESS(StartIntermissionProcessor__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            jm_setEnabled_1(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this)), 0);
+            jm_setEnabled_1__hZ(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this)), 0);
             if jexc != 0 { return 0; }
         }
     return 0;

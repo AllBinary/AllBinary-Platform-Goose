@@ -51,7 +51,7 @@ recursive fn ImageRotationUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ImageRotationUtil__m_createRotatedImage_2(this: i64, p_originalImage: i64, p_rotationInDegrees: i64) -> i64 {
+recursive fn ImageRotationUtil__m_createRotatedImage_2__pOI(this: i64, p_originalImage: i64, p_rotationInDegrees: i64) -> i64 {
     var l_originalImage: i64 = p_originalImage;
     var l_rotationInDegrees: i64 = p_rotationInDegrees;
         return l_originalImage;

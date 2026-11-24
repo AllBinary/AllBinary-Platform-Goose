@@ -47,11 +47,11 @@ recursive fn AboutCommandProcessor__s_getInstance_0() -> i64 {
         return AboutCommandProcessor__sget_instance();
     return 0;
 }
-recursive fn AboutCommandProcessor__m_process_3(this: i64, p_midletCommandListener: i64, p_command: i64, p_canvas: i64) -> i64 {
+recursive fn AboutCommandProcessor__m_process_3__pOOO(this: i64, p_midletCommandListener: i64, p_command: i64, p_canvas: i64) -> i64 {
     var l_midletCommandListener: i64 = p_midletCommandListener;
     var l_command: i64 = p_command;
     var l_canvas: i64 = p_canvas;
-        jm_commandAction_2(l_midletCommandListener, l_command, l_canvas);
+        jm_commandAction_2__hOO(l_midletCommandListener, l_command, l_canvas);
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -59,11 +59,11 @@ recursive fn TouchButtonFactory__new_0() -> i64 {
 }
 recursive fn TouchButtonFactory__m_defaultList_0(this: i64) -> i64 {
         TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this));
-        jm_toggle_2(this, 0, TouchButtonFactory__uget_LIST(this));
+        jm_toggle_2__hZO(this, 0, TouchButtonFactory__uget_LIST(this));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn TouchButtonFactory__m_toggle_2(this: i64, p_save: i64, p_list: i64) -> i64 {
+recursive fn TouchButtonFactory__m_toggle_2__pZO(this: i64, p_save: i64, p_list: i64) -> i64 {
     var l_save: i64 = p_save;
     var l_list: i64 = p_list;
         if jt(jb(l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))) {
@@ -86,7 +86,7 @@ recursive fn TouchButtonFactory__m_toggle_2(this: i64, p_save: i64, p_list: i64)
         }
     return 0;
 }
-recursive fn TouchButtonFactory__m_setList_1(this: i64, p_list: i64) -> i64 {
+recursive fn TouchButtonFactory__m_setList_1__pO(this: i64, p_list: i64) -> i64 {
     var l_list: i64 = p_list;
         if jt(jb(l_list == 0)) {
             jthrow(Exception__new_1(jr_str("Null List")));

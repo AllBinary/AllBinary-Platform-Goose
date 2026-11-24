@@ -42,12 +42,12 @@ recursive fn ScrollSelectionFormTempHorizontalDx__new_1(p_scrollSelectionForm: i
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ScrollSelectionFormTempHorizontalDx__m_getDx_4(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) -> i64 {
+recursive fn ScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) -> i64 {
     var l_index: i64 = p_index;
     var l_item: i64 = p_item;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
-        return jm_getSelectedIndexForPointTempHorizontalDx_4(ScrollSelectionFormTempHorizontalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy);
+        return jm_getSelectedIndexForPointTempHorizontalDx_4__hIOII(ScrollSelectionFormTempHorizontalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy);
     return 0;
 }
 

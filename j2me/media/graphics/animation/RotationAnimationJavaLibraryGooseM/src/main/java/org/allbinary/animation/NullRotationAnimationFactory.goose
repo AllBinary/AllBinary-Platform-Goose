@@ -53,17 +53,17 @@ recursive fn NullRotationAnimationFactory__s_getFactoryInstance_0() -> i64 {
         return NullRotationAnimationFactory__sget_NULL_ROTATION_ANIMATION_FACTORY();
     return 0;
 }
-recursive fn NullRotationAnimationFactory__m_getInstance_1(this: i64, p_instanceId: i64) -> i64 {
+recursive fn NullRotationAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
     var l_instanceId: i64 = p_instanceId;
         return NullRotationAnimationFactory__uget_NULL_ANIMATION(this);
     return 0;
 }
-recursive fn NullRotationAnimationFactory__m_getInstanceAnimation_1(this: i64, p_animationInterface: i64) -> i64 {
+recursive fn NullRotationAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) -> i64 {
     var l_animationInterface: i64 = p_animationInterface;
         return NullRotationAnimationFactory__uget_NULL_ANIMATION(this);
     return 0;
 }
-recursive fn NullRotationAnimationFactory__m_setInitialScale_1(this: i64, p_scaleProperties: i64) -> i64 {
+recursive fn NullRotationAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
     var l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }

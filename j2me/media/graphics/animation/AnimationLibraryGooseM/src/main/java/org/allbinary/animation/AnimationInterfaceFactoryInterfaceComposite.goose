@@ -42,16 +42,16 @@ recursive fn AnimationInterfaceFactoryInterfaceComposite__new_1(p_basicAnimation
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AnimationInterfaceFactoryInterfaceComposite__m_getInstance_1(this: i64, p_instanceId: i64) -> i64 {
+recursive fn AnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
     var l_instanceId: i64 = p_instanceId;
-        return jm_getInstance_1(NullAnimationFactory__s_getFactoryInstance_0(), 0);
+        return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
     return 0;
 }
 recursive fn AnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFactoryInterfaceArray_0(this: i64) -> i64 {
         return AnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray(this);
     return 0;
 }
-recursive fn AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1(this: i64, p_scaleProperties: i64) -> i64 {
+recursive fn AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
     var l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }

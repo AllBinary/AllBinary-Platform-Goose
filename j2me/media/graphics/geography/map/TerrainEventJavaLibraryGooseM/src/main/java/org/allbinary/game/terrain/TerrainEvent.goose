@@ -34,7 +34,7 @@ recursive fn TerrainEvent__init_1(this: i64, p_basicTerrainInfo: i64) -> i64 {
         AllBinaryEventObject__init_1(this, l_basicTerrainInfo);
         if jexc != 0 { return 0; }
         TerrainEvent__initFields(this);
-        jm_setBasicTerrainInfo_1(this, TerrainEvent__uget_basicTerrainInfo(this));
+        jm_setBasicTerrainInfo_1__hO(this, TerrainEvent__uget_basicTerrainInfo(this));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -48,11 +48,11 @@ recursive fn TerrainEvent__new_1(p_basicTerrainInfo: i64) -> i64 {
 recursive fn TerrainEvent__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("TerrainEvent: \n"));
+        jm_append_1__hS(l_stringBuffer, jr_str("TerrainEvent: \n"));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_str("LayerInterface: "));
+        jm_append_1__hS(l_stringBuffer, jr_str("LayerInterface: "));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_0(TerrainEvent__uget_basicTerrainInfo(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(TerrainEvent__uget_basicTerrainInfo(this)));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;
@@ -61,12 +61,12 @@ recursive fn TerrainEvent__m_getBasicTerrainInfo_0(this: i64) -> i64 {
         return TerrainEvent__uget_basicTerrainInfo(this);
     return 0;
 }
-recursive fn TerrainEvent__m_setBasicTerrainInfo_1(this: i64, p_basicTerrainInfo: i64) -> i64 {
+recursive fn TerrainEvent__m_setBasicTerrainInfo_1__pO(this: i64, p_basicTerrainInfo: i64) -> i64 {
     var l_basicTerrainInfo: i64 = p_basicTerrainInfo;
         TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo);
     return 0;
 }
-recursive fn TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1(this: i64, p_basicTerrainInfo: i64) -> i64 {
+recursive fn TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO(this: i64, p_basicTerrainInfo: i64) -> i64 {
     var l_basicTerrainInfo: i64 = p_basicTerrainInfo;
         TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo);
     return 0;

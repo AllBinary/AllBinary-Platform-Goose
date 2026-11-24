@@ -42,16 +42,16 @@ recursive fn AllBinaryMediaManagerShutdown__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AllBinaryMediaManagerShutdown__s_shutdown_1(p_soundsFactoryInterface: i64) -> i64 {
+recursive fn AllBinaryMediaManagerShutdown__s_shutdown_1__pO(p_soundsFactoryInterface: i64) -> i64 {
     AllBinaryMediaManagerShutdown__clinit();
     var l_soundsFactoryInterface: i64 = p_soundsFactoryInterface;
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str("shutdown"));
+        jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str("shutdown"));
         if jexc != 0 { return 0; }
-        AllBinaryMediaManager__s_shutdown_1(l_soundsFactoryInterface);
+        AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface);
         if jexc != 0 { return 0; }
     return 0;
 }

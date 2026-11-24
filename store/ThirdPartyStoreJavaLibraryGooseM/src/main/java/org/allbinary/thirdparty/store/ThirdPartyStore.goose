@@ -42,7 +42,7 @@ recursive fn ThirdPartyStore__new_1(p_name: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ThirdPartyStore__m_authorize_1(this: i64, p_clientInformationInterface: i64) -> i64 {
+recursive fn ThirdPartyStore__m_authorize_1__pO(this: i64, p_clientInformationInterface: i64) -> i64 {
     var l_clientInformationInterface: i64 = p_clientInformationInterface;
     return 0;
 }
@@ -50,7 +50,7 @@ recursive fn ThirdPartyStore__m_isAuthorized_0(this: i64) -> i64 {
         return ThirdPartyStore__uget_authorized(this);
     return 0;
 }
-recursive fn ThirdPartyStore__m_setAuthorized_1(this: i64, p_authorized: i64) -> i64 {
+recursive fn ThirdPartyStore__m_setAuthorized_1__pZ(this: i64, p_authorized: i64) -> i64 {
     var l_authorized: i64 = p_authorized;
         ThirdPartyStore__uset_authorized(this, l_authorized);
     return 0;

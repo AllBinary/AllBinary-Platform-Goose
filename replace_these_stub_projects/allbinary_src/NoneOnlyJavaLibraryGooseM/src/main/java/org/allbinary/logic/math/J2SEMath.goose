@@ -47,17 +47,17 @@ recursive fn J2SEMath__s_getInstance_0() -> i64 {
         return J2SEMath__sget_instance();
     return 0;
 }
-recursive fn J2SEMath__m_round_1(this: i64, p_value: i64) -> i64 {
+recursive fn J2SEMath__m_round_1__pD(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         return Math__s_roundFloat_1(l_value);
     return 0;
 }
-recursive fn J2SEMath__m_abs_1(this: i64, p_value: i64) -> i64 {
+recursive fn J2SEMath__m_abs_1__pD(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         return (if jt((jb(jf(l_value) < jf(jd(0.0))))) { jd(0.0 - jf(l_value)) } else { l_value });
     return 0;
 }
-recursive fn J2SEMath__m_absdouble_1(this: i64, p_value: i64) -> i64 {
+recursive fn J2SEMath__m_absdouble_1__pD(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         return (if jt((jb(jf(l_value) < jf(jd(0.0))))) { jd(0.0 - jf(l_value)) } else { l_value });
     return 0;

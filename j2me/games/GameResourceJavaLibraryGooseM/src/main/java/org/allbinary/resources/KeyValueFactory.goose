@@ -50,12 +50,12 @@ recursive fn KeyValueFactory__s_getInstance_0() -> i64 {
         return KeyValueFactory__sget_instance();
     return 0;
 }
-recursive fn KeyValueFactory__m_get_1(this: i64, p_key: i64) -> i64 {
+recursive fn KeyValueFactory__m_get_1__pS(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
-        if jt(jnot(jm_containsKey_1(KeyValueFactory__uget_MAP(this), l_key))) {
+        if jt(jnot(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key))) {
             return l_key;
         }
-        return jm_get_1(KeyValueFactory__uget_MAP(this), l_key);
+        return jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key);
     return 0;
 }
 

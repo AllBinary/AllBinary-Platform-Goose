@@ -41,22 +41,22 @@ recursive fn AllBinaryRendererBase3__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AllBinaryRendererBase3__m_update_1(this: i64, p_gl: i64) -> i64 {
+recursive fn AllBinaryRendererBase3__m_update_1__pO(this: i64, p_gl: i64) -> i64 {
     var l_gl: i64 = p_gl;
         while jt(jb(jm_size_0(AllBinaryRendererBase3__uget_list(this)) > 0)) {
-            var l_openGLESImage: i64 = jm_removeAt_1(AllBinaryRendererBase3__uget_list(this), 0);
+            var l_openGLESImage: i64 = jm_removeAt_1__hI(AllBinaryRendererBase3__uget_list(this), 0);
             if jexc != 0 { break; }
             if jt(jb(l_openGLESImage != 0)) {
-                jm_set_1(l_openGLESImage, l_gl);
+                jm_set_1__hO(l_openGLESImage, l_gl);
                 if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AllBinaryRendererBase3__m_add_1(this: i64, p_image: i64) -> i64 {
+recursive fn AllBinaryRendererBase3__m_add_1__pO(this: i64, p_image: i64) -> i64 {
     var l_image: i64 = p_image;
-        jm_add_1(AllBinaryRendererBase3__uget_list(this), l_image);
+        jm_add_1__hO(AllBinaryRendererBase3__uget_list(this), l_image);
         if jexc != 0 { return 0; }
     return 0;
 }

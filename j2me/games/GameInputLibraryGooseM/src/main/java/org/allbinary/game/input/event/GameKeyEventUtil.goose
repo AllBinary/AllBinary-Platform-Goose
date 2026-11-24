@@ -39,7 +39,7 @@ recursive fn GameKeyEventUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn GameKeyEventUtil__s_getKey_1(p_anyType: i64) -> i64 {
+recursive fn GameKeyEventUtil__s_getKey_1__pO(p_anyType: i64) -> i64 {
     GameKeyEventUtil__clinit();
     var l_anyType: i64 = p_anyType;
         var l_gameKeyEvent: i64 = l_anyType;

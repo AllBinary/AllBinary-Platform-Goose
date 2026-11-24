@@ -62,17 +62,17 @@ recursive fn HighScoreRunnable__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_currentTimeMillis: i64 = jm_currentTimeMillis_0(l_systemWrapper);
             if jexc != 0 { break; }
-            jm_putF_3(l_logUtil, jm_toString_0(jm_appendlong_1(jm_append_1(l_stringMaker, jr_str("HighScoresCanvas - Request repaint to be sure: ")), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings));
+            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str("HighScoresCanvas - Request repaint to be sure: ")), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings));
             if jexc != 0 { break; }
-            jm_onChangeRepaint_1(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
+            jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
             if jexc != 0 { break; }
             if jt(jnot(l_isHTML)) {
                 while jt(jnot(jgetf_hasPainted(l_highScoresCanvas))) {
                 }
             }
-            jm_delete_2(l_stringMaker, 0, jm_length_0(l_stringMaker));
+            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
             if jexc != 0 { break; }
-            jm_putF_3(l_logUtil, jm_toString_0(jm_appendlong_1(jm_append_1(l_stringMaker, jr_str("HighScoresCanvas - Now that the canvas has completed repaint go ahead and fetch the scores: ")), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings));
+            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str("HighScoresCanvas - Now that the canvas has completed repaint go ahead and fetch the scores: ")), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings));
             if jexc != 0 { break; }
             jm_executeUpdate_0(l_highScoresCanvas);
             if jexc != 0 { break; }
@@ -81,7 +81,7 @@ recursive fn HighScoreRunnable__m_run_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

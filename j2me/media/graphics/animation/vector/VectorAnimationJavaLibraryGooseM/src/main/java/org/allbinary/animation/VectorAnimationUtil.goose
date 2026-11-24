@@ -48,7 +48,7 @@ recursive fn VectorAnimationUtil__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2(this: i64, p_vector: i64, p_pointsPerFrame: i64) -> i64 {
+recursive fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI(this: i64, p_vector: i64, p_pointsPerFrame: i64) -> i64 {
     var l_vector: i64 = p_vector;
     var l_pointsPerFrame: i64 = p_pointsPerFrame;
         var l_size: i64 = jm_size_0(l_vector);
@@ -59,25 +59,25 @@ recursive fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPoint
         var l_framePoints: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66351 = true;
+            var jfirst_N66355 = true;
             loop {
-                if !jfirst_N66351 {
+                if !jfirst_N66355 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66351 = false;
+                jfirst_N66355 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index);
             if jexc != 0 { break; }
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1(this, l_nextBasicArrayList);
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList);
             if jexc != 0 { break; }
             if true {
                 var l_pointIndex: i64 = 0;
-                var jfirst_N66455 = true;
+                var jfirst_N66459 = true;
                 loop {
-                    if !jfirst_N66455 {
+                    if !jfirst_N66459 {
                         l_pointIndex = ji(l_pointIndex + 1);
                     }
-                    jfirst_N66455 = false;
+                    jfirst_N66459 = false;
                     if !jt(jb(l_pointIndex < jr_alen(l_framePoints))) { break; }
                 jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 0, jr_aget(jr_aget(l_framePoints, l_pointIndex), 0));
                 if jexc != 0 { break; }
@@ -92,7 +92,7 @@ recursive fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPoint
         return l_points;
     return 0;
 }
-recursive fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1(this: i64, p_vector: i64) -> i64 {
+recursive fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this: i64, p_vector: i64) -> i64 {
     var l_vector: i64 = p_vector;
         var l_size: i64 = jm_size_0(l_vector);
         if jexc != 0 { return 0; }
@@ -102,27 +102,27 @@ recursive fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1(this: 
         var l_framePoints: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67047 = true;
+            var jfirst_N67051 = true;
             loop {
-                if !jfirst_N67047 {
+                if !jfirst_N67051 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67047 = false;
+                jfirst_N67051 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index);
             if jexc != 0 { break; }
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1(this, l_nextBasicArrayList);
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList);
             if jexc != 0 { break; }
             jr_aset(l_points, l_index, jr_newArray2(jr_alen(l_framePoints), 2));
             if jexc != 0 { break; }
             if true {
                 var l_pointIndex: i64 = 0;
-                var jfirst_N67219 = true;
+                var jfirst_N67223 = true;
                 loop {
-                    if !jfirst_N67219 {
+                    if !jfirst_N67223 {
                         l_pointIndex = ji(l_pointIndex + 1);
                     }
-                    jfirst_N67219 = false;
+                    jfirst_N67223 = false;
                     if !jt(jb(l_pointIndex < jr_alen(l_framePoints))) { break; }
                 jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 0, jr_aget(jr_aget(l_framePoints, l_pointIndex), 0));
                 if jexc != 0 { break; }
@@ -137,7 +137,7 @@ recursive fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1(this: 
         return l_points;
     return 0;
 }
-recursive fn VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1(this: i64, p_list: i64) -> i64 {
+recursive fn VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(this: i64, p_list: i64) -> i64 {
     var l_list: i64 = p_list;
         var l_points: i64 = jr_newArray2(jm_size_0(l_list), 2);
         if jexc != 0 { return 0; }
@@ -145,12 +145,12 @@ recursive fn VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1(this: 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67716 = true;
+            var jfirst_N67720 = true;
             loop {
-                if !jfirst_N67716 {
+                if !jfirst_N67720 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67716 = false;
+                jfirst_N67720 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_nextPoint: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

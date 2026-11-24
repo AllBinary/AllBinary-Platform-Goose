@@ -53,49 +53,49 @@ recursive fn DemoGameBehavior__s_getInstance_0() -> i64 {
 recursive fn DemoGameBehavior__m_init_0(this: i64) -> i64 {
     return 0;
 }
-recursive fn DemoGameBehavior__m_pause_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn DemoGameBehavior__m_pause_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     return 0;
 }
-recursive fn DemoGameBehavior__m_unPause_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn DemoGameBehavior__m_unPause_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     return 0;
 }
-recursive fn DemoGameBehavior__m_updateTouch_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn DemoGameBehavior__m_updateTouch_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     return 0;
 }
-recursive fn DemoGameBehavior__m_updateScreenButtonPaintable_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn DemoGameBehavior__m_updateScreenButtonPaintable_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
-        jm_setTouchPaintableP_1(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
+        jm_setTouchPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn DemoGameBehavior__m_setGameState_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn DemoGameBehavior__m_setGameState_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     return 0;
 }
-recursive fn DemoGameBehavior__m_removeAllGameKeyInputListeners_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     return 0;
 }
-recursive fn DemoGameBehavior__m_updateEndGameProcessor_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn DemoGameBehavior__m_updateEndGameProcessor_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     return 0;
 }
-recursive fn DemoGameBehavior__m_buildGame_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn DemoGameBehavior__m_buildGame_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     return 0;
 }
-recursive fn DemoGameBehavior__m_run_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+recursive fn DemoGameBehavior__m_run_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_putF_3(DemoGameBehavior__uget_logUtil(this), jm_toString_0(jgetf_BOT(GameTypeFactory__s_getInstance_0())), this, jgetf_RUN(l_commonStrings));
+        jm_putF_3__hSOS(DemoGameBehavior__uget_logUtil(this), jm_toString_0(jgetf_BOT(GameTypeFactory__s_getInstance_0())), this, jgetf_RUN(l_commonStrings));
         if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn DemoGameBehavior__m_setHighScore_6(this: i64, p_abeClientInformation: i64, p_allBinaryGameCanvas: i64, p_name: i64, p_score: i64, p_autoSubmit: i64, p_isLast: i64) -> i64 {
+recursive fn DemoGameBehavior__m_setHighScore_6__pOOSLZZ(this: i64, p_abeClientInformation: i64, p_allBinaryGameCanvas: i64, p_name: i64, p_score: i64, p_autoSubmit: i64, p_isLast: i64) -> i64 {
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     var l_name: i64 = p_name;

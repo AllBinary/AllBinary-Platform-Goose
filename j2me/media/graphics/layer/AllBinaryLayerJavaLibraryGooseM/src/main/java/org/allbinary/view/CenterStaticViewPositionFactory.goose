@@ -39,7 +39,7 @@ recursive fn CenterStaticViewPositionFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn CenterStaticViewPositionFactory__m_getInstance_1(this: i64, p_z: i64) -> i64 {
+recursive fn CenterStaticViewPositionFactory__m_getInstance_1__pI(this: i64, p_z: i64) -> i64 {
     var l_z: i64 = p_z;
         var l_displayInfoSingleton: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }

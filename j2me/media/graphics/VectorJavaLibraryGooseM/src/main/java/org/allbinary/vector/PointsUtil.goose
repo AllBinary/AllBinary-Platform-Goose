@@ -47,7 +47,7 @@ recursive fn PointsUtil__s_getInstance_0() -> i64 {
         return PointsUtil__sget_instance();
     return 0;
 }
-recursive fn PointsUtil__m_adjustXY_3(this: i64, p_points: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn PointsUtil__m_adjustXY_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64) -> i64 {
     var l_points: i64 = p_points;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -56,12 +56,12 @@ recursive fn PointsUtil__m_adjustXY_3(this: i64, p_points: i64, p_x: i64, p_y: i
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N65862 = true;
+            var jfirst_N65863 = true;
             loop {
-                if !jfirst_N65862 {
+                if !jfirst_N65863 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N65862 = false;
+                jfirst_N65863 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_size2: i64 = jr_alen(jr_aget(l_points, l_index));
             if jexc != 0 { break; }
@@ -69,12 +69,12 @@ recursive fn PointsUtil__m_adjustXY_3(this: i64, p_points: i64, p_x: i64, p_y: i
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N65988 = true;
+                var jfirst_N65989 = true;
                 loop {
-                    if !jfirst_N65988 {
+                    if !jfirst_N65989 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N65988 = false;
+                    jfirst_N65989 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 if jt(jb(jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0) != 1000)) {
                     jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 0, ji(jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0) + l_x));
@@ -96,13 +96,13 @@ recursive fn PointsUtil__m_adjustXY_3(this: i64, p_points: i64, p_x: i64, p_y: i
         return l_newPoints;
     return 0;
 }
-recursive fn PointsUtil__m_adjust_2(this: i64, p_points: i64, p_both: i64) -> i64 {
+recursive fn PointsUtil__m_adjust_2__pAI(this: i64, p_points: i64, p_both: i64) -> i64 {
     var l_points: i64 = p_points;
     var l_both: i64 = p_both;
-        return jm_adjust_3(this, l_points, l_both, l_both);
+        return jm_adjust_3__hAII(this, l_points, l_both, l_both);
     return 0;
 }
-recursive fn PointsUtil__m_adjust_3(this: i64, p_points: i64, p_x: i64, p_y: i64) -> i64 {
+recursive fn PointsUtil__m_adjust_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64) -> i64 {
     var l_points: i64 = p_points;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -110,12 +110,12 @@ recursive fn PointsUtil__m_adjust_3(this: i64, p_points: i64, p_x: i64, p_y: i64
         if jexc != 0 { return 0; }
         if true {
             var l_index2: i64 = 0;
-            var jfirst_N66837 = true;
+            var jfirst_N66838 = true;
             loop {
-                if !jfirst_N66837 {
+                if !jfirst_N66838 {
                     l_index2 = ji(l_index2 + 1);
                 }
-                jfirst_N66837 = false;
+                jfirst_N66838 = false;
                 if !jt(jb(l_index2 < jr_alen(l_points))) { break; }
             if jt(jb(jr_aget(jr_aget(l_points, l_index2), 0) != 1000)) {
                 jr_aset(jr_aget(l_newPoints, l_index2), 0, ji(jr_aget(jr_aget(l_points, l_index2), 0) + l_x));

@@ -44,7 +44,7 @@ recursive fn LurchAI__new_2(p_ownerLayerInterface: i64, p_gameInput: i64) -> i64
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn LurchAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+recursive fn LurchAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         if jt(jb(LurchAI__uget_currentSpeed(this) == (-1))) {
             LurchAI__uset_currentSpeed(this, 5);
@@ -74,13 +74,13 @@ recursive fn LurchAI__m_processAI_1(this: i64, p_allBinaryLayerManager: i64) -> 
         } else if jt(jb(LurchAI__uget_currentRelativeAngle(this) == 180)) {
             l_x = ji(l_x - LurchAI__uget_currentSpeed(this));
         }
-        jm_setPosition_3(l_ownerLayerInterface, l_x, jm_getYP_0(l_ownerLayerInterface), jm_getZP_0(l_ownerLayerInterface));
+        jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, jm_getYP_0(l_ownerLayerInterface), jm_getZP_0(l_ownerLayerInterface));
         if jexc != 0 { return 0; }
         if jt(jb(LurchAI__uget_currentRelativeAngle(this) == 0)) {
-            BasicAI__m_processKeyAI_1(this, Canvas__sget_KEY_NUM0());
+            BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM0());
             if jexc != 0 { return 0; }
         } else if jt(jb(LurchAI__uget_currentRelativeAngle(this) == 180)) {
-            BasicAI__m_processKeyAI_1(this, Canvas__sget_KEY_POUND());
+            BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_POUND());
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -110,7 +110,7 @@ recursive fn LurchAI__m_drop_0(this: i64) -> i64 {
             l_y = ji(l_y + ji(jm_getHeight_0(l_ownerLayerInterface) + 1));
             if jexc != 0 { return 0; }
         }
-        jm_setPosition_3(l_ownerLayerInterface, jm_getXP_0(l_ownerLayerInterface), l_y, jm_getZP_0(l_ownerLayerInterface));
+        jm_setPosition_3__hIII(l_ownerLayerInterface, jm_getXP_0(l_ownerLayerInterface), l_y, jm_getZP_0(l_ownerLayerInterface));
         if jexc != 0 { return 0; }
     return 0;
 }

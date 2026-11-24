@@ -34,7 +34,7 @@ recursive fn ColorFillBasePaintable__init_1(this: i64, p_basicColor: i64) -> i64
     Paintable__init_0(this);
     if jexc != 0 { return 0; }
     ColorFillBasePaintable__initFields(this);
-        jm_setBasicColorP_1(this, l_basicColor);
+        jm_setBasicColorP_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -45,10 +45,10 @@ recursive fn ColorFillBasePaintable__new_1(p_basicColor: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ColorFillBasePaintable__m_setBasicColorP_1(this: i64, p_basicColor: i64) -> i64 {
+recursive fn ColorFillBasePaintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
     var l_basicColor: i64 = p_basicColor;
         ColorFillBasePaintable__uset_basicColor(this, l_basicColor);
-        jm_setColor_1(this, jm_intValue_0(jm_getBasicColorP_0(this)));
+        jm_setColor_1__hI(this, jm_intValue_0(jm_getBasicColorP_0(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -60,12 +60,12 @@ recursive fn ColorFillBasePaintable__m_getColor_0(this: i64) -> i64 {
         return ColorFillBasePaintable__uget_colorP(this);
     return 0;
 }
-recursive fn ColorFillBasePaintable__m_setColor_1(this: i64, p_color: i64) -> i64 {
+recursive fn ColorFillBasePaintable__m_setColor_1__pI(this: i64, p_color: i64) -> i64 {
     var l_color: i64 = p_color;
         ColorFillBasePaintable__uset_colorP(this, l_color);
     return 0;
 }
-recursive fn ColorFillBasePaintable__m_paint_1(this: i64, p_graphics: i64) -> i64 {
+recursive fn ColorFillBasePaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     var l_graphics: i64 = p_graphics;
     return 0;
 }

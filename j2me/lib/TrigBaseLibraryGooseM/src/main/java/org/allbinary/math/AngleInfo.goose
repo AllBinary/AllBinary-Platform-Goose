@@ -35,10 +35,10 @@ recursive fn AngleInfo__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn AngleInfo__s_getInstance_1(p_angleIncrement: i64) -> i64 {
+recursive fn AngleInfo__s_getInstance_1__pI(p_angleIncrement: i64) -> i64 {
     AngleInfo__clinit();
     var l_angleIncrement: i64 = p_angleIncrement;
-        return AngleInfo__new_1(jm_getAt_1(AngleIncrementInfoFactory__s_getInstance_0(), l_angleIncrement));
+        return AngleInfo__new_1(jm_getAt_1__hI(AngleIncrementInfoFactory__s_getInstance_0(), l_angleIncrement));
     return 0;
 }
 recursive fn AngleInfo__init_1(this: i64, p_angleIncrementInfo: i64) -> i64 {
@@ -56,11 +56,11 @@ recursive fn AngleInfo__new_1(p_angleIncrementInfo: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn AngleInfo__m_adjustAngle_1(this: i64, p_frame: i64) -> i64 {
+recursive fn AngleInfo__m_adjustAngle_1__pI(this: i64, p_frame: i64) -> i64 {
     var l_frame: i64 = p_frame;
         var l_newAngle: i64 = ji(ji(jm_getAngleIncrement_0(AngleInfo__uget_angleIncrementInfo(this)) * l_frame) - 90);
         if jexc != 0 { return 0; }
-        jm_setAngle_1(this, jr_i16(jm_adjustAngleToFrameAngle_1(AngleInfo__uget_frameUtil(this), l_newAngle)));
+        jm_setAngle_1__hI(this, jr_i16(jm_adjustAngleToFrameAngle_1__hI(AngleInfo__uget_frameUtil(this), l_newAngle)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -68,7 +68,7 @@ recursive fn AngleInfo__m_getAngle_0(this: i64) -> i64 {
         return AngleInfo__uget_angle(this);
     return 0;
 }
-recursive fn AngleInfo__m_setAngle_1(this: i64, p_angle: i64) -> i64 {
+recursive fn AngleInfo__m_setAngle_1__pI(this: i64, p_angle: i64) -> i64 {
     var l_angle: i64 = p_angle;
         AngleInfo__uset_angle(this, l_angle);
     return 0;
@@ -80,13 +80,13 @@ recursive fn AngleInfo__m_getAngleIncrementInfo_0(this: i64) -> i64 {
 recursive fn AngleInfo__m_toString_0(this: i64) -> i64 {
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, AngleInfo__sget_ANGLE());
+        jm_append_1__hS(l_stringBuffer, AngleInfo__sget_ANGLE());
         if jexc != 0 { return 0; }
-        jm_appendshort_1(l_stringBuffer, AngleInfo__uget_angle(this));
+        jm_appendshort_1__hI(l_stringBuffer, AngleInfo__uget_angle(this));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jm_toString_1(StringUtil__s_getInstance_0(), jm_getAngleIncrementInfo_0(this)));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getAngleIncrementInfo_0(this)));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

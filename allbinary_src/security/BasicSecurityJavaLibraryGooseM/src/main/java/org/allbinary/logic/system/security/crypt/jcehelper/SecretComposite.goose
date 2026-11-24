@@ -48,37 +48,37 @@ recursive fn SecretComposite__new_3(p_secretKey: i64, p_cipher: i64, p_key: i64)
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn SecretComposite__m_encrypt_1(this: i64, p_array: i64) -> i64 {
+recursive fn SecretComposite__m_encrypt_1__pA(this: i64, p_array: i64) -> i64 {
     var l_array: i64 = p_array;
-        l_array = jm_mutilate_1(this, l_array);
+        l_array = jm_mutilate_1__hA(this, l_array);
         if jexc != 0 { return 0; }
-        jm_init_2(SecretComposite__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), SecretComposite__uget_secretKey(this));
+        jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), SecretComposite__uget_secretKey(this));
         if jexc != 0 { return 0; }
-        return jm_doFinal_1(SecretComposite__uget_cipher(this), l_array);
+        return jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array);
     return 0;
 }
-recursive fn SecretComposite__m_decrypt_1(this: i64, p_array: i64) -> i64 {
+recursive fn SecretComposite__m_decrypt_1__pA(this: i64, p_array: i64) -> i64 {
     var l_array: i64 = p_array;
-        jm_init_2(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this));
+        jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this));
         if jexc != 0 { return 0; }
-        return jm_mutilate_1(this, jm_doFinal_1(SecretComposite__uget_cipher(this), l_array));
+        return jm_mutilate_1__hU(this, jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array));
     return 0;
 }
-recursive fn SecretComposite__m_mutilate_1(this: i64, p_array: i64) -> i64 {
+recursive fn SecretComposite__m_mutilate_1__pA(this: i64, p_array: i64) -> i64 {
     var l_array: i64 = p_array;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66526 = true;
+            var jfirst_N66529 = true;
             loop {
-                if !jfirst_N66526 {
+                if !jfirst_N66529 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66526 = false;
+                jfirst_N66529 = false;
                 if !jt(jb(l_index < jr_alen(SecretComposite__uget_key(this)))) { break; }
             var l_value: i64 = jr_aget(SecretComposite__uget_key(this), l_index);
             if jexc != 0 { break; }
             if jt(jb(jt(jb(l_value < 8)) && jt(jb(l_value > 0)))) {
-                l_array = jm_xorByte_2(SecretComposite__uget_byteUtil(this), l_array, l_value);
+                l_array = jm_xorByte_2__hAI(SecretComposite__uget_byteUtil(this), l_array, l_value);
                 if jexc != 0 { break; }
             }
             }

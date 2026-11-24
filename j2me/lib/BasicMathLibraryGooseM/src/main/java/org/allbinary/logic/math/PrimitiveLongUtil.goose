@@ -31,7 +31,7 @@ recursive fn PrimitiveLongUtil__initFields(this: i64) -> i64 {
     if jexc != 0 { return 0; }
     return 0;
 }
-recursive fn PrimitiveLongUtil__s_createPowerOfTen_1(p_powerOfTen: i64) -> i64 {
+recursive fn PrimitiveLongUtil__s_createPowerOfTen_1__pI(p_powerOfTen: i64) -> i64 {
     PrimitiveLongUtil__clinit();
     var l_powerOfTen: i64 = p_powerOfTen;
         var l_primitiveLongUtil: i64 = PrimitiveLongUtil__new_2(l_powerOfTen, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
@@ -41,7 +41,7 @@ recursive fn PrimitiveLongUtil__s_createPowerOfTen_1(p_powerOfTen: i64) -> i64 {
             if jexc != 0 { return 0; }
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), Exception__new_1(jr_str("Max must be power of 10")));
+            jm_put_4__hSOSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), Exception__new_1(jr_str("Max must be power of 10")));
             if jexc != 0 { return 0; }
         }
         return l_primitiveLongUtil;
@@ -53,7 +53,7 @@ recursive fn PrimitiveLongUtil__init_2(this: i64, p_powerOfTen: i64, p_unused: i
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PrimitiveLongUtil__initFields(this);
-        PrimitiveLongUtil__uset_maxDigits(this, jm_getTotalDigits_1(MathUtil__s_getInstance_0(), l_powerOfTen));
+        PrimitiveLongUtil__uset_maxDigits(this, jm_getTotalDigits_1__hI(MathUtil__s_getInstance_0(), l_powerOfTen));
         if jexc != 0 { return 0; }
         PrimitiveLongUtil__uset_powerOfTen(this, l_powerOfTen);
         PrimitiveLongUtil__uset_maxValue(this, ji((ji(l_powerOfTen * 10)) - 1));
@@ -68,15 +68,15 @@ recursive fn PrimitiveLongUtil__new_2(p_powerOfTen: i64, p_unused: i64) -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn PrimitiveLongUtil__m_getCharArray_1(this: i64, p_value: i64) -> i64 {
+recursive fn PrimitiveLongUtil__m_getCharArray_1__pI(this: i64, p_value: i64) -> i64 {
     var l_value: i64 = p_value;
         if jt(jb(l_value < 10)) {
-            jm_setCurrentTotalDigits_1(this, 1);
+            jm_setCurrentTotalDigits_1__hI(this, 1);
             if jexc != 0 { return 0; }
             return jr_aget(jgetf_NUMBER_CHAR_ARRAYS(PrimitiveLongUtil__uget_primitiveLongSingleton(this)), l_value);
         }
         if jt(jb(l_value > PrimitiveLongUtil__uget_maxValue(this))) {
-            jm_setCurrentTotalDigits_1(this, 3);
+            jm_setCurrentTotalDigits_1__hI(this, 3);
             if jexc != 0 { return 0; }
             return jgetf_UNK(PrimitiveLongUtil__uget_primitiveLongSingleton(this));
         }
@@ -96,12 +96,12 @@ recursive fn PrimitiveLongUtil__m_getCharArray_1(this: i64, p_value: i64) -> i64
             l_div = jidiv(l_div, 10);
         }
         if jexc != 0 { return 0; }
-        jm_setCurrentTotalDigits_1(this, l_index);
+        jm_setCurrentTotalDigits_1__hI(this, l_index);
         if jexc != 0 { return 0; }
         return PrimitiveLongUtil__uget_charArray(this);
     return 0;
 }
-recursive fn PrimitiveLongUtil__m_setCurrentTotalDigits_1(this: i64, p_currentTotalDigits: i64) -> i64 {
+recursive fn PrimitiveLongUtil__m_setCurrentTotalDigits_1__pI(this: i64, p_currentTotalDigits: i64) -> i64 {
     var l_currentTotalDigits: i64 = p_currentTotalDigits;
         PrimitiveLongUtil__uset_currentTotalDigits(this, l_currentTotalDigits);
     return 0;

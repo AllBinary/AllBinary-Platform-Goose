@@ -69,7 +69,7 @@ recursive fn RelativeRelationship__m_getTypesAllowedList_0(this: i64) -> i64 {
         return RelativeRelationship__uget_typesAllowedList(this);
     return 0;
 }
-recursive fn RelativeRelationship__m_setTypesAllowedList_1(this: i64, p_typesAllowedList: i64) -> i64 {
+recursive fn RelativeRelationship__m_setTypesAllowedList_1__pO(this: i64, p_typesAllowedList: i64) -> i64 {
     var l_typesAllowedList: i64 = p_typesAllowedList;
         RelativeRelationship__uset_typesAllowedList(this, l_typesAllowedList);
     return 0;

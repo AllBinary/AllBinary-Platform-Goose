@@ -38,7 +38,7 @@ recursive fn NumberLayersSequenceAIFactory__new_0() -> i64 {
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn NumberLayersSequenceAIFactory__m_getInstance_4(this: i64, p_numberOfEnemiesLeft: i64, p_artificialIntelligenceInterface: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
+recursive fn NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO(this: i64, p_numberOfEnemiesLeft: i64, p_artificialIntelligenceInterface: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
     var l_numberOfEnemiesLeft: i64 = p_numberOfEnemiesLeft;
     var l_artificialIntelligenceInterface: i64 = p_artificialIntelligenceInterface;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
