@@ -136,12 +136,12 @@ recursive fn BasicTouchInputFactory__m_updateAllFromList_2__pOO(this: i64, p_lis
         var l_touchButtonInput: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(l_list) - 1);
-            var jfirst_N70200 = true;
+            var jfirst_N71622 = true;
             loop {
-                if !jfirst_N70200 {
+                if !jfirst_N71622 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N70200 = false;
+                jfirst_N71622 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_touchButtonInput = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

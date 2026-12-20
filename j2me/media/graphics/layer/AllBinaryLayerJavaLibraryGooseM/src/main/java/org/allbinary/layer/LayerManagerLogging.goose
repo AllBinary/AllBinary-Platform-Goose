@@ -137,19 +137,19 @@ recursive fn LayerManagerLogging__m_log_1__pO(this: i64, p_layerManager: i64) ->
         if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_append_1__hS(jm_append_1__hU(LayerManagerLogging__uget_stringBuilder(this), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_layerManager))), jgetf_COLON_SEP(l_commonSeps));
+        jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(this), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_layerManager))), jgetf_COLON_SEP(l_commonSeps));
         if jexc != 0 { return 0; }
         jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), l_size), jgetf_COLON_SEP(l_commonSeps));
         if jexc != 0 { return 0; }
         var l_allBinaryLayer: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70722 = true;
+            var jfirst_N72946 = true;
             loop {
-                if !jfirst_N70722 {
+                if !jfirst_N72946 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70722 = false;
+                jfirst_N72946 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_allBinaryLayer = (jm_getLayerAt_1__hI(l_layerManager, l_index));
             if jexc != 0 { break; }

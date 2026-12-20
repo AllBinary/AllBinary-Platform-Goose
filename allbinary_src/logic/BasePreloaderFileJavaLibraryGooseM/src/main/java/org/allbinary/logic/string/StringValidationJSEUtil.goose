@@ -46,12 +46,12 @@ recursive fn StringValidationJSEUtil__s_isBlank_1__pS(p_string: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N65663 = true;
+            var jfirst_N66168 = true;
             loop {
-                if !jfirst_N65663 {
+                if !jfirst_N66168 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N65663 = false;
+                jfirst_N66168 = false;
                 if !jt(jb(l_i < l_len)) { break; }
             var l_c: i64 = jm_charAt_1__hI(l_string, l_i);
             if jexc != 0 { break; }

@@ -59,12 +59,12 @@ recursive fn BaseCircularPool__m_init_1__pO(this: i64, p_allBinaryObjectFactoryI
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66262 = true;
+            var jfirst_N66710 = true;
             loop {
-                if !jfirst_N66262 {
+                if !jfirst_N66710 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66262 = false;
+                jfirst_N66710 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(BaseCircularPool__uget_OBJECT_ARRAY(this), l_index, jm_getInstance_0(l_allBinaryObjectFactoryInterface));
             if jexc != 0 { break; }

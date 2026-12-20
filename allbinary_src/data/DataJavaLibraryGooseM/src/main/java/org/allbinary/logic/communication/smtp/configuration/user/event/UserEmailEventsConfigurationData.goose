@@ -1,0 +1,46 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.smtp.configuration.user.event
+
+// jclass UserEmailEventsConfigurationData extends Object
+var UserEmailEventsConfigurationData__sinit: i64 = 0;
+var UserEmailEventsConfigurationData__sv_NAME: i64 = 0;
+recursive fn UserEmailEventsConfigurationData__sget_NAME() -> i64 { UserEmailEventsConfigurationData__clinit(); return UserEmailEventsConfigurationData__sv_NAME; }
+recursive fn UserEmailEventsConfigurationData__sset_NAME(v: i64) -> i64 { UserEmailEventsConfigurationData__clinit(); UserEmailEventsConfigurationData__sv_NAME = v; return v; }
+recursive fn UserEmailEventsConfigurationData__clinit() -> i64 {
+    if UserEmailEventsConfigurationData__sinit != 0 { return 0; }
+    UserEmailEventsConfigurationData__sinit = 1;
+    Object__clinit();
+    UserEmailEventsConfigurationData__sv_NAME = jr_str("EMAIL_EVENTS_CONFIGURATION_NAME");
+    return 0;
+}
+recursive fn UserEmailEventsConfigurationData__initFields(this: i64) -> i64 {
+    return 0;
+}
+recursive fn UserEmailEventsConfigurationData__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if jexc != 0 { return 0; }
+    UserEmailEventsConfigurationData__initFields(this);
+    return 0;
+}
+recursive fn UserEmailEventsConfigurationData__new_0() -> i64 {
+    UserEmailEventsConfigurationData__clinit();
+    let this = jnew(jcid_UserEmailEventsConfigurationData, jsize_UserEmailEventsConfigurationData);
+    UserEmailEventsConfigurationData__init_0(this);
+    if jexc != 0 { return 0; }
+    return this;
+}
+

@@ -74,9 +74,9 @@ recursive fn OnDemandLoader__m_initAll_2__pOS(this: i64, p_imageCache: i64, p_lo
         var l_onDemandResources: i64 = 0;
         if true {
             var l_onDemandIndex: i64 = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-            var jfirst_N68639 = true;
+            var jfirst_N70819 = true;
             loop {
-                jfirst_N68639 = false;
+                jfirst_N70819 = false;
                 if !jt(jb(jr_predec(l_onDemandIndex) >= 0)) { break; }
             l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex);
             if jexc != 0 { break; }
@@ -105,9 +105,9 @@ recursive fn OnDemandLoader__m_initLevel_4__pOOIS(this: i64, p_layerPlacementInt
         var l_onDemandResources: i64 = 0;
         if true {
             var l_onDemandIndex: i64 = jr_alen(l_onDemandArray);
-            var jfirst_N69263 = true;
+            var jfirst_N71443 = true;
             loop {
-                jfirst_N69263 = false;
+                jfirst_N71443 = false;
                 if !jt(jb(jr_predec(l_onDemandIndex) >= 0)) { break; }
             l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex));
             if jexc != 0 { break; }

@@ -1,0 +1,58 @@
+/*
+ * 
+ * AllBinary Open License Version 1 
+ * Copyright (c) 2025 AllBinary 
+ *  
+ * By agreeing to this license you and any business entity you represent are 
+ * legally bound to the AllBinary Open License Version 1 legal agreement. 
+ *  
+ * You may obtain the AllBinary Open License Version 1 legal agreement from 
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+ *  
+ * Created By: Travis Berthelot 
+ *   
+ */
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.opengles
+
+// jclass ColorAttributePointerOpenGLProcessor extends ObjectThreedOpenGLProcessor
+var ColorAttributePointerOpenGLProcessor__sinit: i64 = 0;
+var ColorAttributePointerOpenGLProcessor__sv_instance: i64 = 0;
+recursive fn ColorAttributePointerOpenGLProcessor__sget_instance() -> i64 { ColorAttributePointerOpenGLProcessor__clinit(); return ColorAttributePointerOpenGLProcessor__sv_instance; }
+recursive fn ColorAttributePointerOpenGLProcessor__sset_instance(v: i64) -> i64 { ColorAttributePointerOpenGLProcessor__clinit(); ColorAttributePointerOpenGLProcessor__sv_instance = v; return v; }
+recursive fn ColorAttributePointerOpenGLProcessor__clinit() -> i64 {
+    if ColorAttributePointerOpenGLProcessor__sinit != 0 { return 0; }
+    ColorAttributePointerOpenGLProcessor__sinit = 1;
+    ObjectThreedOpenGLProcessor__clinit();
+    ColorAttributePointerOpenGLProcessor__sv_instance = ColorAttributePointerOpenGLProcessor__new_0();
+    return 0;
+}
+recursive fn ColorAttributePointerOpenGLProcessor__initFields(this: i64) -> i64 {
+    return 0;
+}
+recursive fn ColorAttributePointerOpenGLProcessor__s_getInstance_0() -> i64 {
+    ColorAttributePointerOpenGLProcessor__clinit();
+        return ColorAttributePointerOpenGLProcessor__sget_instance();
+    return 0;
+}
+recursive fn ColorAttributePointerOpenGLProcessor__init_0(this: i64) -> i64 {
+    ObjectThreedOpenGLProcessor__init_0(this);
+    if jexc != 0 { return 0; }
+    ColorAttributePointerOpenGLProcessor__initFields(this);
+    return 0;
+}
+recursive fn ColorAttributePointerOpenGLProcessor__new_0() -> i64 {
+    ColorAttributePointerOpenGLProcessor__clinit();
+    let this = jnew(jcid_ColorAttributePointerOpenGLProcessor, jsize_ColorAttributePointerOpenGLProcessor);
+    ColorAttributePointerOpenGLProcessor__init_0(this);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn ColorAttributePointerOpenGLProcessor__m_process_2__pOO(this: i64, p_gl: i64, p_anyType: i64) -> i64 {
+    var l_gl: i64 = p_gl;
+    var l_anyType: i64 = p_anyType;
+        jthrow(RuntimeException__new_0());
+        if jexc != 0 { return 0; }
+    return 0;
+}
+

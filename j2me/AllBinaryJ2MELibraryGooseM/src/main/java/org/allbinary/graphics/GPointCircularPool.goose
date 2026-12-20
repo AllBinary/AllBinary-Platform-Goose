@@ -37,12 +37,12 @@ recursive fn GPointCircularPool__init_1(this: i64, p_size: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N66048 = true;
+            var jfirst_N66444 = true;
             loop {
-                if !jfirst_N66048 {
+                if !jfirst_N66444 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66048 = false;
+                jfirst_N66444 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jr_aset(GPointCircularPool__uget_OBJECT_ARRAY(this), l_index, CustomGPoint__s_getInstance3_2__hII(0, 0));
             if jexc != 0 { break; }

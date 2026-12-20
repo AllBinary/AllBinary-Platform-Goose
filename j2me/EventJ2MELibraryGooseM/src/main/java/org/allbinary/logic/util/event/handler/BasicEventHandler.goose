@@ -60,12 +60,12 @@ recursive fn BasicEventHandler__m_addListeners_1__pO(this: i64, p_vector: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67451 = true;
+            var jfirst_N68515 = true;
             loop {
-                if !jfirst_N67451 {
+                if !jfirst_N68515 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67451 = false;
+                jfirst_N68515 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_eventListenerInterface = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }
@@ -83,12 +83,12 @@ recursive fn BasicEventHandler__m_removeListeners_1__pO(this: i64, p_vector: i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67751 = true;
+            var jfirst_N68815 = true;
             loop {
-                if !jfirst_N67751 {
+                if !jfirst_N68815 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67751 = false;
+                jfirst_N68815 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_eventListenerInterface = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }

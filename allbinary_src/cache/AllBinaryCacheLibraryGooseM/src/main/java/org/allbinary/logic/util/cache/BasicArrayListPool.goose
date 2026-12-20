@@ -60,9 +60,9 @@ recursive fn BasicArrayListPool__m_addAll_1__pO(this: i64, p_usedList: i64) -> i
     var l_usedList: i64 = p_usedList;
         if true {
             var l_index: i64 = jm_size_0(l_usedList);
-            var jfirst_N66733 = true;
+            var jfirst_N67181 = true;
             loop {
-                jfirst_N66733 = false;
+                jfirst_N67181 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             var l_anyType: i64 = jr_aget(jgetf_objectArray(l_usedList), l_index);
             if jexc != 0 { break; }
@@ -79,9 +79,9 @@ recursive fn BasicArrayListPool__m_releaseUsedBackToPool_1__pO(this: i64, p_used
     var l_usedList: i64 = p_usedList;
         if true {
             var l_index: i64 = jm_size_0(l_usedList);
-            var jfirst_N66973 = true;
+            var jfirst_N67421 = true;
             loop {
-                jfirst_N66973 = false;
+                jfirst_N67421 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             var l_list: i64 = jr_aget(jgetf_objectArray(l_usedList), l_index);
             if jexc != 0 { break; }

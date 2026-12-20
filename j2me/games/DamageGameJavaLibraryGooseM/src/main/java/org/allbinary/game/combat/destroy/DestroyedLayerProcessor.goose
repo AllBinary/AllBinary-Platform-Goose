@@ -68,12 +68,12 @@ recursive fn DestroyedLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLaye
         var l_layerInterface: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71771 = true;
+            var jfirst_N74061 = true;
             loop {
-                if !jfirst_N71771 {
+                if !jfirst_N74061 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71771 = false;
+                jfirst_N74061 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_layerInterfaceCanBeNull: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

@@ -79,12 +79,12 @@ recursive fn GameFeatureUtil__m_setDefault_1__pO(this: i64, p_choiceGroup: i64) 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69984 = true;
+            var jfirst_N75258 = true;
             loop {
-                if !jfirst_N69984 {
+                if !jfirst_N75258 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69984 = false;
+                jfirst_N75258 = false;
                 if !jt(jb(l_index < jr_alen(l_selectedArray_return))) { break; }
             var l_isSelected: i64 = jr_aget(l_selectedArray_return, l_index);
             if jexc != 0 { break; }
@@ -141,12 +141,12 @@ recursive fn GameFeatureUtil__m_updateMultiple_1__pO(this: i64, p_choiceGroup: i
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71086 = true;
+            var jfirst_N76360 = true;
             loop {
-                if !jfirst_N71086 {
+                if !jfirst_N76360 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71086 = false;
+                jfirst_N76360 = false;
                 if !jt(jb(l_index < jr_alen(l_selectedArray_return))) { break; }
             var l_isSelected: i64 = jr_aget(l_selectedArray_return, l_index);
             if jexc != 0 { break; }
@@ -197,12 +197,12 @@ recursive fn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this: i64, p
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72142 = true;
+            var jfirst_N77416 = true;
             loop {
-                if !jfirst_N72142 {
+                if !jfirst_N77416 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72142 = false;
+                jfirst_N77416 = false;
                 if !jt(jb(l_index < jr_alen(l_selectedArray_return))) { break; }
             var l_isSelected: i64 = jr_aget(l_selectedArray_return, l_index);
             if jexc != 0 { break; }
@@ -260,12 +260,12 @@ recursive fn GameFeatureUtil__m_updateExclusive_1__pS(this: i64, p_selectedChoic
         var l_size: i64 = jr_alen(l_objectArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73367 = true;
+            var jfirst_N78641 = true;
             loop {
-                if !jfirst_N73367 {
+                if !jfirst_N78641 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73367 = false;
+                jfirst_N78641 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_anyType = jr_aget(l_objectArray, l_index);
             if jexc != 0 { break; }
@@ -290,12 +290,12 @@ recursive fn GameFeatureUtil__m_updateExclusiveList_2__pOO(this: i64, p_gameFeat
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N73810 = true;
+                var jfirst_N79084 = true;
                 loop {
-                    if !jfirst_N73810 {
+                    if !jfirst_N79084 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N73810 = false;
+                    jfirst_N79084 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 if jt(jb(l_addIndex != l_index)) {
                     jm_remove_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index));

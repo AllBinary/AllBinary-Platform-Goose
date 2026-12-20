@@ -87,12 +87,12 @@ recursive fn LicenseInitInfoUtil__m_write_1__pO(this: i64, p_initData: i64) -> i
             var l_licenseServerCrypted: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N68259 = true;
+                var jfirst_N71648 = true;
                 loop {
-                    if !jfirst_N68259 {
+                    if !jfirst_N71648 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68259 = false;
+                    jfirst_N71648 = false;
                     if !jt(jb(l_index < l_numberOfLicenseServers)) { break; }
                 l_licenseServerCrypted = jm_getByteArray_1__hU(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(3), jm_getServer_1__hI(l_initData, l_index)));
                 if jexc != 0 { break; }
@@ -139,7 +139,7 @@ recursive fn LicenseInitInfoUtil__m_readAgain_1__pI(this: i64, p_initializeCount
                 if jexc != 0 { break; }
                 var l_initInfo: i64 = LicenseInitInfo__new_0();
                 if jexc != 0 { break; }
-                var l_decodedByteArray: i64 = DatabaseEncoder__s_decode_1__hU(jm_readUTF_0(l_iData));
+                var l_decodedByteArray: i64 = DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData));
                 if jexc != 0 { break; }
                 var l_licenseIdDecoded: i64 = jr_newString1(l_decodedByteArray);
                 if jexc != 0 { break; }
@@ -152,14 +152,14 @@ recursive fn LicenseInitInfoUtil__m_readAgain_1__pI(this: i64, p_initializeCount
                 var l_licenseServerDecoded: i64 = 0;
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N69642 = true;
+                    var jfirst_N73031 = true;
                     loop {
-                        if !jfirst_N69642 {
+                        if !jfirst_N73031 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N69642 = false;
+                        jfirst_N73031 = false;
                         if !jt(jb(l_index < l_numberOfLicenseServers)) { break; }
-                    l_decodedByteArray = DatabaseEncoder__s_decode_1__hU(jm_readUTF_0(l_iData));
+                    l_decodedByteArray = DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData));
                     if jexc != 0 { break; }
                     l_licenseServerDecoded = jr_newString1(l_decodedByteArray);
                     if jexc != 0 { break; }

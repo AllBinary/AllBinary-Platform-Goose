@@ -120,12 +120,12 @@ recursive fn Tokenizer__m_getTokens_1__pO(this: i64, p_stringVector: i64) -> i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68042 = true;
+            var jfirst_N70873 = true;
             loop {
-                if !jfirst_N68042 {
+                if !jfirst_N70873 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68042 = false;
+                jfirst_N70873 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_string = jr_aget(jgetf_objectArray(l_stringVector), l_index);
             if jexc != 0 { break; }

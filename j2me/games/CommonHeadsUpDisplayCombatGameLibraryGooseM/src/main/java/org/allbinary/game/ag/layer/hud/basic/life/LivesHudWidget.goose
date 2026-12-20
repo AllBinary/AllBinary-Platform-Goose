@@ -61,12 +61,12 @@ recursive fn LivesHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69030 = true;
+            var jfirst_N69809 = true;
             loop {
-                if !jfirst_N69030 {
+                if !jfirst_N69809 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69030 = false;
+                jfirst_N69809 = false;
                 if !jt(jb(l_index < l_maxLives)) { break; }
             jr_aset(LivesHudWidget__uget_xArray(this), l_index, ji(jm_getX_0(this) + (ji(l_index * 16))));
             if jexc != 0 { break; }
@@ -95,9 +95,9 @@ recursive fn LivesHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = jm_get_0(jm_getLifeInterface_0(this));
-            var jfirst_N69496 = true;
+            var jfirst_N70275 = true;
             loop {
-                jfirst_N69496 = false;
+                jfirst_N70275 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
             if jexc != 0 { break; }

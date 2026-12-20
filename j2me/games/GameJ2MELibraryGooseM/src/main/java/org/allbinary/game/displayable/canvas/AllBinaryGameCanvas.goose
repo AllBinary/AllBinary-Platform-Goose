@@ -414,12 +414,12 @@ recursive fn AllBinaryGameCanvas__m_updateMenu2_0(this: i64) -> i64 {
         var l_size: i64 = jr_alen(l_items);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N97968 = true;
+            var jfirst_N112161 = true;
             loop {
-                if !jfirst_N97968 {
+                if !jfirst_N112161 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N97968 = false;
+                jfirst_N112161 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_append_1(l_scrollSelectionForm, jr_strOf(jr_aget(l_items, l_index)));
             if jexc != 0 { break; }
@@ -932,12 +932,12 @@ recursive fn AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this: i64)
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1);
-            var jfirst_N106809 = true;
+            var jfirst_N121002 = true;
             loop {
-                if !jfirst_N106809 {
+                if !jfirst_N121002 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N106809 = false;
+                jfirst_N121002 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_playerGameInput: i64 = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index);
             if jexc != 0 { break; }
@@ -1088,12 +1088,12 @@ recursive fn AllBinaryGameCanvas__m_buildGame2_0(this: i64) -> i64 {
         var l_playerGameInput: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1);
-            var jfirst_N109405 = true;
+            var jfirst_N123598 = true;
             loop {
-                if !jfirst_N109405 {
+                if !jfirst_N123598 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N109405 = false;
+                jfirst_N123598 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index);
             if jexc != 0 { break; }
@@ -1621,12 +1621,12 @@ recursive fn AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this: i64) -> i64
         var l_playerGameInput: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1);
-            var jfirst_N118804 = true;
+            var jfirst_N132997 = true;
             loop {
-                if !jfirst_N118804 {
+                if !jfirst_N132997 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N118804 = false;
+                jfirst_N132997 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index);
             if jexc != 0 { break; }

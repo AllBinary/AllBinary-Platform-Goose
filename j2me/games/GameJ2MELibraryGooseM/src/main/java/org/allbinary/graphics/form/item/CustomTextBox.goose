@@ -94,7 +94,7 @@ recursive fn CustomTextBox__m_keyPressedByDevice_2__pII(this: i64, p_keyCode: i6
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
         loop {
-            jm_putF_3__hSOS(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)));
+            jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)));
             if jexc != 0 { break; }
             var l_platformKeyFactory: i64 = PlatformKeyFactory__s_getInstance_0();
             if jexc != 0 { break; }
@@ -112,7 +112,7 @@ recursive fn CustomTextBox__m_keyPressedByDevice_2__pII(this: i64, p_keyCode: i6
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(CustomTextBox__uget_logUtil(this), jgetf_EXCEPTION(CustomTextBox__uget_commonStrings(this)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)), l_e);
+            jm_put_4__hSOUU(CustomTextBox__uget_logUtil(this), jgetf_EXCEPTION(CustomTextBox__uget_commonStrings(this)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

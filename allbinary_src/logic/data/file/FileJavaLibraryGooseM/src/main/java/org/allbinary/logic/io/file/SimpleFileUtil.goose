@@ -148,14 +148,14 @@ recursive fn SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this: i64, p
         var l_size: i64 = jr_alen(l_stringArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69204 = true;
+            var jfirst_N73413 = true;
             loop {
-                if !jfirst_N69204 {
+                if !jfirst_N73413 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69204 = false;
+                jfirst_N73413 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jm_append_1(l_stringMaker, jr_strOf(jr_aget(l_stringArray, l_index)));
+            jm_append_1__hS(l_stringMaker, jr_aget(l_stringArray, l_index));
             if jexc != 0 { break; }
             }
         }

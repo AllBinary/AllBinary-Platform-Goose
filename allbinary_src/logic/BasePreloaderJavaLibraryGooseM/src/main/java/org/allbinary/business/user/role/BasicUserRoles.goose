@@ -58,12 +58,12 @@ recursive fn BasicUserRoles__m_getRole_1__pS(this: i64, p_role: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66306 = true;
+            var jfirst_N66691 = true;
             loop {
-                if !jfirst_N66306 {
+                if !jfirst_N66691 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66306 = false;
+                jfirst_N66691 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_userRole: i64 = jm_get_1__hI(l_roleVector, l_index);
             if jexc != 0 { break; }

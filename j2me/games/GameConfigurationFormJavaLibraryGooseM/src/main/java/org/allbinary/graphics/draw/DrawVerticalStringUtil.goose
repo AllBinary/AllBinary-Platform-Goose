@@ -80,12 +80,12 @@ recursive fn DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: i64, p_gra
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N67616 = true;
+            var jfirst_N69181 = true;
             loop {
-                if !jfirst_N67616 {
+                if !jfirst_N69181 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67616 = false;
+                jfirst_N69181 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_aChar = jm_charAt_1__hI(l_string, l_index);
             if jexc != 0 { break; }
@@ -110,12 +110,12 @@ recursive fn DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: i64, p_grap
         var l_aChar: i64 = 0;
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N68008 = true;
+            var jfirst_N69573 = true;
             loop {
-                if !jfirst_N68008 {
+                if !jfirst_N69573 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68008 = false;
+                jfirst_N69573 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_aChar = jm_charAt_1__hI(l_string, l_index);
             if jexc != 0 { break; }
@@ -158,12 +158,12 @@ recursive fn DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: i64, p_
         var l_extraLines: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68952 = true;
+            var jfirst_N70517 = true;
             loop {
-                if !jfirst_N68952 {
+                if !jfirst_N70517 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68952 = false;
+                jfirst_N70517 = false;
                 if !jt(jb(l_index < jr_alen(l_stringArray))) { break; }
             var l_string: i64 = jr_aget(l_stringArray, l_index);
             if jexc != 0 { break; }

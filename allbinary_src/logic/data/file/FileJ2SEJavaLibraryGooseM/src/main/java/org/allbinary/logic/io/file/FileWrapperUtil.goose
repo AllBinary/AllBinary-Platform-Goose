@@ -46,12 +46,12 @@ recursive fn FileWrapperUtil__s_wrapFiles_1__pA(p_files: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = ji(jr_alen(l_files) - 1);
-                var jfirst_N66279 = true;
+                var jfirst_N67319 = true;
                 loop {
-                    if !jfirst_N66279 {
+                    if !jfirst_N67319 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N66279 = false;
+                    jfirst_N67319 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 jr_aset(l_abFileArray, l_index, AbFile__new_1(jr_aget(l_files, l_index)));
                 if jexc != 0 { break; }

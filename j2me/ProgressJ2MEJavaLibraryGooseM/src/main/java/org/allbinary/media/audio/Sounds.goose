@@ -67,12 +67,12 @@ recursive fn Sounds__m_init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N71166 = true;
+            var jfirst_N82586 = true;
             loop {
-                if !jfirst_N71166 {
+                if !jfirst_N82586 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N71166 = false;
+                jfirst_N82586 = false;
                 if !jt(jb(l_i < jr_alen(l_soundInterfaceArray))) { break; }
             var l_soundInterface: i64 = jr_aget(l_soundInterfaceArray, l_i);
             if jexc != 0 { break; }
@@ -117,12 +117,12 @@ recursive fn Sounds__m_stopAll_0(this: i64) -> i64 {
         var l_player: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72123 = true;
+            var jfirst_N83543 = true;
             loop {
-                if !jfirst_N72123 {
+                if !jfirst_N83543 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72123 = false;
+                jfirst_N83543 = false;
                 if !jt(jb(l_index < jr_alen(l_soundInterfaceArray))) { break; }
             if jt(jb(jr_aget(l_soundInterfaceArray, l_index) != 0)) {
                 l_player = jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_index));
@@ -149,12 +149,12 @@ recursive fn Sounds__m_closeAll_0(this: i64) -> i64 {
         var l_player: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72628 = true;
+            var jfirst_N84048 = true;
             loop {
-                if !jfirst_N72628 {
+                if !jfirst_N84048 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72628 = false;
+                jfirst_N84048 = false;
                 if !jt(jb(l_index < jr_alen(l_soundInterfaceArray))) { break; }
             if jt(jb(jr_aget(l_soundInterfaceArray, l_index) != 0)) {
                 l_player = jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_index));

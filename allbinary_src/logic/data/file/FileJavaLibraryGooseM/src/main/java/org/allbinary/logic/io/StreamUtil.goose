@@ -88,11 +88,11 @@ recursive fn StreamUtil__m_getByteArray_3__pOOA(this: i64, p_inputStream: i64, p
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N66769 = jexc;
+            let jsave_N69233 = jexc;
             jexc = 0;
             jm_close_1__hO(this, l_outputStream);
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N66769; }
+            if jexc == 0 { jexc = jsave_N69233; }
         }
         if jexc != 0 { return 0; }
     return 0;

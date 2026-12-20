@@ -68,12 +68,12 @@ recursive fn SecretComposite__m_mutilate_1__pA(this: i64, p_array: i64) -> i64 {
     var l_array: i64 = p_array;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66529 = true;
+            var jfirst_N66844 = true;
             loop {
-                if !jfirst_N66529 {
+                if !jfirst_N66844 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66529 = false;
+                jfirst_N66844 = false;
                 if !jt(jb(l_index < jr_alen(SecretComposite__uget_key(this)))) { break; }
             var l_value: i64 = jr_aget(SecretComposite__uget_key(this), l_index);
             if jexc != 0 { break; }

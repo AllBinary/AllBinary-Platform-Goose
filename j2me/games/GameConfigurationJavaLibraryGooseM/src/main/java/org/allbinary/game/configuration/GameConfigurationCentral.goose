@@ -111,7 +111,7 @@ recursive fn GameConfigurationCentral__m_load_1__pO(this: i64, p_abeClientInform
                 if jexc != 0 { break; }
                 var l_value: i64 = jm_get_1__hO(l_hashtable, l_anyType);
                 if jexc != 0 { break; }
-                jm_setValue_1__hU(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hU(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))));
+                jm_setValue_1__hU(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))));
                 if jexc != 0 { break; }
             } else {
                 jm_putF_3__hSOS(GameConfigurationCentral__uget_logUtil(this), jr_str("No Game Configuration To Load"), this, jgetf_LOAD(l_commonStrings));
@@ -148,7 +148,7 @@ recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SCALE(this)))));
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SCALE(this))));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings));
         if jexc != 0 { return 0; }
@@ -156,7 +156,7 @@ recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_ORIENTATION(this)))));
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_ORIENTATION(this))));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings));
         if jexc != 0 { return 0; }
@@ -164,7 +164,7 @@ recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SENSOR_UPDATE_RATE(this)))));
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SENSOR_UPDATE_RATE(this))));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings));
         if jexc != 0 { return 0; }
@@ -172,7 +172,7 @@ recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_VIBRATION(this)))));
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_VIBRATION(this))));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings));
         if jexc != 0 { return 0; }
@@ -180,7 +180,7 @@ recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_CHALLENGE_LEVEL(this)))));
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_CHALLENGE_LEVEL(this))));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings));
         if jexc != 0 { return 0; }
@@ -188,7 +188,7 @@ recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_COLLIDE_DAMAGE(this)))));
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_COLLIDE_DAMAGE(this))));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings));
         if jexc != 0 { return 0; }
@@ -196,7 +196,7 @@ recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_DURABILITY_CHALLENGE_LEVEL(this)))));
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_DURABILITY_CHALLENGE_LEVEL(this))));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings));
         if jexc != 0 { return 0; }
@@ -204,7 +204,7 @@ recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SPEED_CHALLENGE_LEVEL(this)))));
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SPEED_CHALLENGE_LEVEL(this))));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings));
         if jexc != 0 { return 0; }
@@ -212,7 +212,7 @@ recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_ATTACK_CHALLENGE_LEVEL(this)))));
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_ATTACK_CHALLENGE_LEVEL(this))));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings));
         if jexc != 0 { return 0; }
@@ -220,7 +220,7 @@ recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_CONTROL_LEVEL(this)))));
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_CONTROL_LEVEL(this))));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings));
         if jexc != 0 { return 0; }
@@ -228,7 +228,7 @@ recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SPEED(this)))));
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SPEED(this))));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings));
         if jexc != 0 { return 0; }
@@ -236,7 +236,7 @@ recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_MAX_GAME_OBJECTS(this)))));
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_MAX_GAME_OBJECTS(this))));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings));
         if jexc != 0 { return 0; }
@@ -244,7 +244,7 @@ recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_appendint_1__hU(l_stringBuffer, ji(jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_MAX_LAYERS(this)))));
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_MAX_LAYERS(this))));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

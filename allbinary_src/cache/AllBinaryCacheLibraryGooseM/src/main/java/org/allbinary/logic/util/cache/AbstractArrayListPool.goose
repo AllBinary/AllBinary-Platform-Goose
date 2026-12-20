@@ -67,12 +67,12 @@ recursive fn AbstractArrayListPool__m_addArray_1__pA(this: i64, p_cacheableInter
     var l_cacheableInterfaces: i64 = p_cacheableInterfaces;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66875 = true;
+            var jfirst_N67341 = true;
             loop {
-                if !jfirst_N66875 {
+                if !jfirst_N67341 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66875 = false;
+                jfirst_N67341 = false;
                 if !jt(jb(l_index < jr_alen(l_cacheableInterfaces))) { break; }
             jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), jr_aget(l_cacheableInterfaces, l_index));
             if jexc != 0 { break; }

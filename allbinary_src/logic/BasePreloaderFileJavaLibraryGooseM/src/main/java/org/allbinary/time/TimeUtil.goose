@@ -101,17 +101,17 @@ recursive fn TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(this: i64, p_calendar
     var l_hoursString: i64 = p_hoursString;
     var l_minutesString: i64 = p_minutesString;
     var l_secondsString: i64 = p_secondsString;
-        var l_year: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_YEAR()), jm_intValue_0(Integer__new_1(l_yearsString)));
+        var l_year: i64 = ji(jm_get_1__hI(l_calendar, Calendar__sget_YEAR()) + jm_intValue_0(Integer__new_1(l_yearsString)));
         if jexc != 0 { return 0; }
-        var l_month: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_MONTH()), jm_intValue_0(Integer__new_1(l_monthsString)));
+        var l_month: i64 = ji(jm_get_1__hI(l_calendar, Calendar__sget_MONTH()) + jm_intValue_0(Integer__new_1(l_monthsString)));
         if jexc != 0 { return 0; }
-        var l_day: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_DAY_OF_MONTH()), jm_intValue_0(Integer__new_1(l_daysString)));
+        var l_day: i64 = ji(jm_get_1__hI(l_calendar, Calendar__sget_DAY_OF_MONTH()) + jm_intValue_0(Integer__new_1(l_daysString)));
         if jexc != 0 { return 0; }
-        var l_hour: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_HOUR()), jm_intValue_0(Integer__new_1(l_hoursString)));
+        var l_hour: i64 = ji(jm_get_1__hI(l_calendar, Calendar__sget_HOUR()) + jm_intValue_0(Integer__new_1(l_hoursString)));
         if jexc != 0 { return 0; }
-        var l_minute: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_MINUTE()), jm_intValue_0(Integer__new_1(l_minutesString)));
+        var l_minute: i64 = ji(jm_get_1__hI(l_calendar, Calendar__sget_MINUTE()) + jm_intValue_0(Integer__new_1(l_minutesString)));
         if jexc != 0 { return 0; }
-        var l_second: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_SECOND()), jm_intValue_0(Integer__new_1(l_secondsString)));
+        var l_second: i64 = ji(jm_get_1__hI(l_calendar, Calendar__sget_SECOND()) + jm_intValue_0(Integer__new_1(l_secondsString)));
         if jexc != 0 { return 0; }
         jm_set_6__hIIIIII(l_calendar, l_year, l_month, l_day, l_hour, l_minute, l_second);
         if jexc != 0 { return 0; }

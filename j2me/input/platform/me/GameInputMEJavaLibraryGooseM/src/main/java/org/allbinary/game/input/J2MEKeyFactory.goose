@@ -57,9 +57,9 @@ recursive fn J2MEKeyFactory__m_init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = jr_alen(l_gameKeyArray);
-            var jfirst_N67010 = true;
+            var jfirst_N67387 = true;
             loop {
-                jfirst_N67010 = false;
+                jfirst_N67387 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jm_add_2__hIO(l_inputFactory, jm_getId_0(jr_aget(l_gameKeyArray, l_index)), jr_aget(l_gameKeyArray, l_index));
             if jexc != 0 { break; }

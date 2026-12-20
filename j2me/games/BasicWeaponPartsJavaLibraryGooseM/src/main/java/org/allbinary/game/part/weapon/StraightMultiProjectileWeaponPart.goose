@@ -82,12 +82,12 @@ recursive fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this: i
         var l_next: i64 = ji(0 - l_halfWidth);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72055 = true;
+            var jfirst_N74369 = true;
             loop {
-                if !jfirst_N72055 {
+                if !jfirst_N74369 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72055 = false;
+                jfirst_N74369 = false;
                 if !jt(jb(l_index < StraightMultiProjectileWeaponPart__uget_total(this))) { break; }
             l_sine = (jlmul(l_next, jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle)));
             if jexc != 0 { break; }

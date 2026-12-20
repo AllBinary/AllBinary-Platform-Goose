@@ -73,12 +73,12 @@ recursive fn GameScrollMenuPaintable__m_setColor_1__pO(this: i64, p_basicColor: 
         var l_stringComponent: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(l_scrollSelectionForm) - 1);
-            var jfirst_N68755 = true;
+            var jfirst_N74595 = true;
             loop {
-                if !jfirst_N68755 {
+                if !jfirst_N74595 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68755 = false;
+                jfirst_N74595 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_item = jm_get_1__hI(l_scrollSelectionForm, l_index);
             if jexc != 0 { break; }

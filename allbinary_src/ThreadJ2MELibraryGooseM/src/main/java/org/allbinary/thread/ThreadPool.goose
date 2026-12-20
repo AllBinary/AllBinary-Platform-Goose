@@ -76,12 +76,12 @@ recursive fn ThreadPool__m_init_0(this: i64) -> i64 {
             var l_pooledThread: i64 = 0;
             if true {
                 var l_i: i64 = 0;
-                var jfirst_N67971 = true;
+                var jfirst_N70721 = true;
                 loop {
-                    if !jfirst_N67971 {
+                    if !jfirst_N70721 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N67971 = false;
+                    jfirst_N70721 = false;
                     if !jt(jb(l_i < ThreadPool__uget_numThreads(this))) { break; }
                 l_pooledThread = PooledThread__new_1(this);
                 if jexc != 0 { break; }
@@ -114,12 +114,12 @@ recursive fn ThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) -> 
                 var l_lowerPriorityRunnable: i64 = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this));
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N68417 = true;
+                    var jfirst_N71167 = true;
                     loop {
-                        if !jfirst_N68417 {
+                        if !jfirst_N71167 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N68417 = false;
+                        jfirst_N71167 = false;
                         if !jt(jb(l_index < l_size)) { break; }
                     l_runnable = jm_get_1__hI(ThreadPool__uget_taskQueue(this), l_index);
                     if jexc != 0 { break; }

@@ -1,0 +1,55 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.automation.robot.osgi
+
+// jclass InputAutomationRobotChangeEvent extends Object
+// jfield InputAutomationRobotChangeEvent inputAutomationRobotInterfaceWrapper
+var InputAutomationRobotChangeEvent__sinit: i64 = 0;
+recursive fn InputAutomationRobotChangeEvent__clinit() -> i64 {
+    if InputAutomationRobotChangeEvent__sinit != 0 { return 0; }
+    InputAutomationRobotChangeEvent__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+recursive fn InputAutomationRobotChangeEvent__initFields(this: i64) -> i64 {
+    return 0;
+}
+recursive fn InputAutomationRobotChangeEvent__init_1(this: i64, p_inputAutomationRobotInterfaceWrapper: i64) -> i64 {
+    var l_inputAutomationRobotInterfaceWrapper: i64 = p_inputAutomationRobotInterfaceWrapper;
+    Object__init_0(this);
+    if jexc != 0 { return 0; }
+    InputAutomationRobotChangeEvent__initFields(this);
+        jm_setInputAutomationRobotInterfaceWrapper_1__hO(this, l_inputAutomationRobotInterfaceWrapper);
+        if jexc != 0 { return 0; }
+    return 0;
+}
+recursive fn InputAutomationRobotChangeEvent__new_1(p_inputAutomationRobotInterfaceWrapper: i64) -> i64 {
+    InputAutomationRobotChangeEvent__clinit();
+    let this = jnew(jcid_InputAutomationRobotChangeEvent, jsize_InputAutomationRobotChangeEvent);
+    InputAutomationRobotChangeEvent__init_1(this, p_inputAutomationRobotInterfaceWrapper);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn InputAutomationRobotChangeEvent__m_getInputAutomationRobotInterfaceWrapper_0(this: i64) -> i64 {
+        return InputAutomationRobotChangeEvent__uget_inputAutomationRobotInterfaceWrapper(this);
+    return 0;
+}
+recursive fn InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO(this: i64, p_inputAutomationRobotInterfaceWrapper: i64) -> i64 {
+    var l_inputAutomationRobotInterfaceWrapper: i64 = p_inputAutomationRobotInterfaceWrapper;
+        InputAutomationRobotChangeEvent__uset_inputAutomationRobotInterfaceWrapper(this, l_inputAutomationRobotInterfaceWrapper);
+    return 0;
+}
+

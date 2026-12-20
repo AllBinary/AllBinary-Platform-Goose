@@ -64,9 +64,9 @@ recursive fn GameLevelDisplayChangeEventListenersFactory__m_clear_0(this: i64) -
         var l_displayChangeEventListener: i64 = 0;
         if true {
             var l_index: i64 = jm_size_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this));
-            var jfirst_N67013 = true;
+            var jfirst_N67390 = true;
             loop {
-                jfirst_N67013 = false;
+                jfirst_N67390 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_displayChangeEventListener = jr_aget(jgetf_objectArray(GameLevelDisplayChangeEventListenersFactory__uget_list(this)), l_index);
             if jexc != 0 { break; }

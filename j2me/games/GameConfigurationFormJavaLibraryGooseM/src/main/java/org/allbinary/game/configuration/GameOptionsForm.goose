@@ -99,12 +99,12 @@ recursive fn GameOptionsForm__m_addTextFields_0(this: i64) -> i64 {
         var l_textField: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73455 = true;
+            var jfirst_N83157 = true;
             loop {
-                if !jfirst_N73455 {
+                if !jfirst_N83157 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73455 = false;
+                jfirst_N83157 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameConfigurationTextInput = jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index));
             if jexc != 0 { break; }
@@ -132,12 +132,12 @@ recursive fn GameOptionsForm__m_addConfiguration_0(this: i64) -> i64 {
         var l_gauge: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74093 = true;
+            var jfirst_N83795 = true;
             loop {
-                if !jfirst_N74093 {
+                if !jfirst_N83795 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74093 = false;
+                jfirst_N83795 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameConfiguration = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -179,12 +179,12 @@ recursive fn GameOptionsForm__m_save_1__pO(this: i64, p_abeClientInformation: i6
         var l_item: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74834 = true;
+            var jfirst_N84536 = true;
             loop {
-                if !jfirst_N74834 {
+                if !jfirst_N84536 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74834 = false;
+                jfirst_N84536 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_item = jm_get_1__hI(this, l_index);
             if jexc != 0 { break; }
@@ -221,12 +221,12 @@ recursive fn GameOptionsForm__m_save_1__pO(this: i64, p_abeClientInformation: i6
         var l_integer: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N75611 = true;
+            var jfirst_N85313 = true;
             loop {
-                if !jfirst_N75611 {
+                if !jfirst_N85313 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N75611 = false;
+                jfirst_N85313 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             l_integer = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

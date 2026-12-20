@@ -63,12 +63,12 @@ recursive fn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this: i64, p_all
         var l_weaponLayer: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71548 = true;
+            var jfirst_N73862 = true;
             loop {
-                if !jfirst_N71548 {
+                if !jfirst_N73862 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71548 = false;
+                jfirst_N73862 = false;
                 if !jt(jb(l_index < ArcedMultiBeamWeaponPart__uget_total(this))) { break; }
             l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji(l_minAngle + l_increment)), l_otherAngle, l_weaponProperties, l_scoreableInterface);
             if jexc != 0 { break; }

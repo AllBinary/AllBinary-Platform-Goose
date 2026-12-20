@@ -72,12 +72,12 @@ recursive fn DownKeyEventHandler__m_removeAllListeners_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1);
-            var jfirst_N67136 = true;
+            var jfirst_N67451 = true;
             loop {
-                if !jfirst_N67136 {
+                if !jfirst_N67451 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67136 = false;
+                jfirst_N67451 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_removeAllListeners_0(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index));
             if jexc != 0 { break; }
@@ -92,12 +92,12 @@ recursive fn DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1);
-            var jfirst_N67337 = true;
+            var jfirst_N67652 = true;
             loop {
-                if !jfirst_N67337 {
+                if !jfirst_N67652 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67337 = false;
+                jfirst_N67652 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_removeListenerSingleThreaded_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             if jexc != 0 { break; }
@@ -112,12 +112,12 @@ recursive fn DownKeyEventHandler__m_removeListener_1__pO(this: i64, p_eventListe
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1);
-            var jfirst_N67569 = true;
+            var jfirst_N67884 = true;
             loop {
-                if !jfirst_N67569 {
+                if !jfirst_N67884 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67569 = false;
+                jfirst_N67884 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_removeListener_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             if jexc != 0 { break; }

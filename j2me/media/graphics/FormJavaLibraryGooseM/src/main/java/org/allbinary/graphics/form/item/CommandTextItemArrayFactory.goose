@@ -66,12 +66,12 @@ recursive fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vec
         var l_command: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69184 = true;
+            var jfirst_N73768 = true;
             loop {
-                if !jfirst_N69184 {
+                if !jfirst_N73768 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69184 = false;
+                jfirst_N73768 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index);
             if jexc != 0 { break; }
@@ -93,12 +93,12 @@ recursive fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vec
         var l_size2: i64 = jr_alen(l_textItemArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69719 = true;
+            var jfirst_N74303 = true;
             loop {
-                if !jfirst_N69719 {
+                if !jfirst_N74303 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69719 = false;
+                jfirst_N74303 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             jr_aset(l_textItemArray, l_index, jr_aget(jgetf_objectArray(CommandTextItemArrayFactory__uget_list(this)), l_index));
             if jexc != 0 { break; }

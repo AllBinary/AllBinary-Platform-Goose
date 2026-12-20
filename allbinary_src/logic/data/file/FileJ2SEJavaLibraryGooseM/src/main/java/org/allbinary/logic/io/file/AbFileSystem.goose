@@ -105,11 +105,11 @@ recursive fn AbFileSystem__m_readAsString_2__pSA(this: i64, p_fileName: i64, p_b
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N67284 = jexc;
+            let jsave_N70261 = jexc;
             jexc = 0;
             jm_close_1__hO(this, l_closeable);
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N67284; }
+            if jexc == 0 { jexc = jsave_N70261; }
         }
         if jexc != 0 { return 0; }
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());

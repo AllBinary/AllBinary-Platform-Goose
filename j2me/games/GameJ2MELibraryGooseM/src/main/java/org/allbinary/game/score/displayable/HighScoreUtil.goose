@@ -95,12 +95,12 @@ recursive fn HighScoreUtil__m_saveHighScore_0(this: i64) -> i64 {
         var l_highScoresAsString: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71729 = true;
+            var jfirst_N80167 = true;
             loop {
-                if !jfirst_N71729 {
+                if !jfirst_N80167 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71729 = false;
+                jfirst_N80167 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_highScores = jr_aget(HighScoreUtil__uget_highScoresArray(this), l_index);
             if jexc != 0 { break; }

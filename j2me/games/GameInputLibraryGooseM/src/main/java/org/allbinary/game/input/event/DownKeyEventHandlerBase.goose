@@ -85,9 +85,9 @@ recursive fn DownKeyEventHandlerBase__m_fireEventI_1__pO(this: i64, p_eventObjec
     var l_eventObject: i64 = p_eventObject;
         if true {
             var l_index: i64 = jm_size_0(DownKeyEventHandlerBase__uget_list(this));
-            var jfirst_N67818 = true;
+            var jfirst_N68394 = true;
             loop {
-                jfirst_N67818 = false;
+                jfirst_N68394 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_playerGameInput: i64 = jr_aget(jgetf_objectArray(DownKeyEventHandlerBase__uget_list(this)), l_index);
@@ -134,9 +134,9 @@ recursive fn DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(this: i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = l_size;
-            var jfirst_N68568 = true;
+            var jfirst_N69144 = true;
             loop {
-                jfirst_N68568 = false;
+                jfirst_N69144 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_playerGameInput: i64 = jr_aget(jgetf_objectArray(DownKeyEventHandlerBase__uget_list(this)), l_index);
@@ -205,12 +205,12 @@ recursive fn DownKeyEventHandlerBase__m_toString_0(this: i64) -> i64 {
         var l_eventListenerInterface: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69866 = true;
+            var jfirst_N70442 = true;
             loop {
-                if !jfirst_N69866 {
+                if !jfirst_N70442 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69866 = false;
+                jfirst_N70442 = false;
                 if !jt(jb(l_index < jm_size_0(DownKeyEventHandlerBase__uget_list(this)))) { break; }
             loop {
                 l_eventListenerInterface = jm_get_1__hI(DownKeyEventHandlerBase__uget_list(this), l_index);

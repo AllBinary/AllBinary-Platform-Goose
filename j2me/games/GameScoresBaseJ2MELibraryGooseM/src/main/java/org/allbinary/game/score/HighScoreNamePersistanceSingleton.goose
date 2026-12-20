@@ -74,16 +74,16 @@ recursive fn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this: i64, p_
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69048 = true;
+            var jfirst_N72793 = true;
             loop {
-                if !jfirst_N69048 {
+                if !jfirst_N72793 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69048 = false;
+                jfirst_N72793 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_integer: i64 = jr_aget(jgetf_objectArray(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this)), l_index);
             if jexc != 0 { break; }
-            jm_delete_3__hOOU(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer));
+            jm_delete_3__hOOI(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer));
             if jexc != 0 { break; }
             }
         }
@@ -118,7 +118,7 @@ recursive fn HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this: i64, p_ab
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N69496 = jexc;
+            let jsave_N73241 = jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3__hSOS(jr_str("Closing RecordStore"), this, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(this)));
@@ -126,7 +126,7 @@ recursive fn HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this: i64, p_ab
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N69496; }
+            if jexc == 0 { jexc = jsave_N73241; }
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -183,7 +183,7 @@ recursive fn HighScoreNamePersistanceSingleton__m_load_2__pOO(this: i64, p_abeCl
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N70043 = jexc;
+            let jsave_N73788 = jexc;
             jexc = 0;
             loop {
                 if jt(jb(l_recordStore != 0)) {
@@ -201,7 +201,7 @@ recursive fn HighScoreNamePersistanceSingleton__m_load_2__pOO(this: i64, p_abeCl
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N70043; }
+            if jexc == 0 { jexc = jsave_N73788; }
         }
         if jexc != 0 { return 0; }
         return HighScoreNamePersistanceSingleton__uget_name(this);
@@ -237,7 +237,7 @@ recursive fn HighScoreNamePersistanceSingleton__m_save_3__pOOS(this: i64, p_abeC
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N71452 = jexc;
+            let jsave_N75197 = jexc;
             jexc = 0;
             loop {
                 if jt(jb(l_recordStore != 0)) {
@@ -255,7 +255,7 @@ recursive fn HighScoreNamePersistanceSingleton__m_save_3__pOOS(this: i64, p_abeC
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N71452; }
+            if jexc == 0 { jexc = jsave_N75197; }
         }
         if jexc != 0 { return 0; }
     return 0;

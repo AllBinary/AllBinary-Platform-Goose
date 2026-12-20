@@ -96,7 +96,7 @@ recursive fn InputPersistance__m_loadAll_1__pO(this: i64, p_abeClientInformation
                         l_gameActionInputId = l_value;
                         jm_readUTF_0(l_inputStream);
                         if jexc != 0 { break; }
-                        l_value = Integer__s_parseInt_1__hU(jm_readUTF_0(l_inputStream));
+                        l_value = Integer__s_parseInt_1__hS(jm_readUTF_0(l_inputStream));
                         if jexc != 0 { break; }
                         l_inputId = l_value;
                         l_gameActionInput = jm_getGameKey_1__hI(l_gameKeyFactory, ji(l_gameActionInputId));
@@ -155,7 +155,7 @@ recursive fn InputPersistance__m_loadAll_1__pO(this: i64, p_abeClientInformation
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N68758 = jexc;
+            let jsave_N72892 = jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this)));
@@ -163,7 +163,7 @@ recursive fn InputPersistance__m_loadAll_1__pO(this: i64, p_abeClientInformation
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N68758; }
+            if jexc == 0 { jexc = jsave_N72892; }
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -196,12 +196,12 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
             var l_size: i64 = jr_alen(l_inputObjectArray);
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N72064 = true;
+                var jfirst_N76198 = true;
                 loop {
-                    if !jfirst_N72064 {
+                    if !jfirst_N76198 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72064 = false;
+                    jfirst_N76198 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_gameActionInput = jr_aget(l_inputObjectArray, l_index);
                 if jexc != 0 { break; }
@@ -209,12 +209,12 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
                 if jexc != 0 { break; }
                 if true {
                     var l_index2: i64 = 0;
-                    var jfirst_N72201 = true;
+                    var jfirst_N76335 = true;
                     loop {
-                        if !jfirst_N72201 {
+                        if !jfirst_N76335 {
                             l_index2 = ji(l_index2 + 1);
                         }
-                        jfirst_N72201 = false;
+                        jfirst_N76335 = false;
                         if !jt(jb(l_index2 < jm_size_0(l_list))) { break; }
                     var l_gameActionInputIdAsString: i64 = jm_toString_0(jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_getId_0(l_gameActionInput)));
                     if jexc != 0 { break; }
@@ -247,7 +247,7 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N71276 = jexc;
+            let jsave_N75410 = jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
@@ -255,7 +255,7 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N71276; }
+            if jexc == 0 { jexc = jsave_N75410; }
         }
         if jexc != 0 { return 0; }
     return 0;

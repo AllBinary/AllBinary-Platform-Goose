@@ -97,12 +97,12 @@ recursive fn SmallIntegerSingletonFactory__m_initWithRange_2__pII(this: i64, p_v
     var l_negativeValue: i64 = p_negativeValue;
         if true {
             var l_index: i64 = ji(l_value - 1);
-            var jfirst_N67325 = true;
+            var jfirst_N68466 = true;
             loop {
-                if !jfirst_N67325 {
+                if !jfirst_N68466 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67325 = false;
+                jfirst_N68466 = false;
                 if !jt(jb(l_index >= SmallIntegerSingletonFactory__uget_lastMin(this))) { break; }
             jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), ji(l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this)), Integer__new_1(l_index));
             if jexc != 0 { break; }
@@ -111,12 +111,12 @@ recursive fn SmallIntegerSingletonFactory__m_initWithRange_2__pII(this: i64, p_v
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_negativeValue - 1);
-            var jfirst_N67486 = true;
+            var jfirst_N68627 = true;
             loop {
-                if !jfirst_N67486 {
+                if !jfirst_N68627 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67486 = false;
+                jfirst_N68627 = false;
                 if !jt(jb(l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))) { break; }
             jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), l_index, Integer__new_1(ji(0 - l_index)));
             if jexc != 0 { break; }
@@ -136,12 +136,12 @@ recursive fn SmallIntegerSingletonFactory__m_init_0(this: i64) -> i64 {
         if jt(jb(jt(jb(SmallIntegerSingletonFactory__uget_lastMin(this) < SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this))) || jt(jb(SmallIntegerSingletonFactory__uget_lastNegativeMin(this) < SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))))) {
             if true {
                 var l_index: i64 = ji(SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this) - 1);
-                var jfirst_N67911 = true;
+                var jfirst_N69052 = true;
                 loop {
-                    if !jfirst_N67911 {
+                    if !jfirst_N69052 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N67911 = false;
+                    jfirst_N69052 = false;
                     if !jt(jb(l_index >= SmallIntegerSingletonFactory__uget_lastMin(this))) { break; }
                 jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), ji(l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this)), Integer__new_1(l_index));
                 if jexc != 0 { break; }
@@ -150,12 +150,12 @@ recursive fn SmallIntegerSingletonFactory__m_init_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = ji(SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this) - 1);
-                var jfirst_N68075 = true;
+                var jfirst_N69216 = true;
                 loop {
-                    if !jfirst_N68075 {
+                    if !jfirst_N69216 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N68075 = false;
+                    jfirst_N69216 = false;
                     if !jt(jb(l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))) { break; }
                 jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), l_index, Integer__new_1(ji(0 - l_index)));
                 if jexc != 0 { break; }

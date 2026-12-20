@@ -61,12 +61,12 @@ recursive fn ImageToRotationImageArrayUtil__m_generate_3__pOII(this: i64, p_imag
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 1;
-            var jfirst_N66414 = true;
+            var jfirst_N70842 = true;
             loop {
-                if !jfirst_N66414 {
+                if !jfirst_N70842 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66414 = false;
+                jfirst_N70842 = false;
                 if !jt(jb(l_index < l_totalFrames)) { break; }
             jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji(l_index * l_angleIncrement)));
             if jexc != 0 { break; }

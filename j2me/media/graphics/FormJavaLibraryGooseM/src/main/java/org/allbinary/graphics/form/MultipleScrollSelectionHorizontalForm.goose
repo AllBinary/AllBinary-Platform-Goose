@@ -152,12 +152,12 @@ recursive fn MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this: i64, p_g
             var l_item: i64 = 0;
             if true {
                 var l_index: i64 = l_start;
-                var jfirst_N71358 = true;
+                var jfirst_N77557 = true;
                 loop {
-                    if !jfirst_N71358 {
+                    if !jfirst_N77557 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71358 = false;
+                    jfirst_N77557 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_item = jm_get_1__hI(this, l_index);
                 if jexc != 0 { break; }

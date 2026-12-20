@@ -61,12 +61,12 @@ recursive fn MultiKeyPressesAI__m_update_0(this: i64) -> i64 {
         if jt(jm_isOn_0(this)) {
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N69265 = true;
+                var jfirst_N71843 = true;
                 loop {
-                    if !jfirst_N69265 {
+                    if !jfirst_N71843 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69265 = false;
+                    jfirst_N71843 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_key: i64 = jm_intValue_0(jr_aget(l_keys, l_index));
                 if jexc != 0 { break; }
@@ -80,12 +80,12 @@ recursive fn MultiKeyPressesAI__m_update_0(this: i64) -> i64 {
         } else {
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N69044 = true;
+                var jfirst_N71622 = true;
                 loop {
-                    if !jfirst_N69044 {
+                    if !jfirst_N71622 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69044 = false;
+                    jfirst_N71622 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_key: i64 = jm_intValue_0(jr_aget(l_keys, l_index));
                 if jexc != 0 { break; }

@@ -71,12 +71,12 @@ recursive fn SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(this: i64, p_co
         var l_basicColor: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66558 = true;
+            var jfirst_N66862 = true;
             loop {
-                if !jfirst_N66558 {
+                if !jfirst_N66862 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66558 = false;
+                jfirst_N66862 = false;
                 if !jt(jb(l_index < SmallBasicColorCacheFactory__uget_SIZE(this))) { break; }
             if jt(jb(jr_aget(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this), l_index) == l_colorAsInt)) {
                 return jr_aget(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), l_index);

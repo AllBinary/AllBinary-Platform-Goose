@@ -45,12 +45,12 @@ recursive fn PrimitiveArrayToString__s_toString_1__pA(p_floats: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N65787 = true;
+            var jfirst_N66068 = true;
             loop {
-                if !jfirst_N65787 {
+                if !jfirst_N66068 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N65787 = false;
+                jfirst_N66068 = false;
                 if !jt(jb(l_index < jr_alen(l_floats))) { break; }
             jm_appendfloat_1__hD(l_stringBuffer, jr_aget(l_floats, l_index));
             if jexc != 0 { break; }

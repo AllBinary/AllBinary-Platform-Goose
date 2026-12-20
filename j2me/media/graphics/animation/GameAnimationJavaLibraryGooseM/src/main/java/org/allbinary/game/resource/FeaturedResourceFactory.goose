@@ -70,12 +70,12 @@ recursive fn FeaturedResourceFactory__m_init_1__pI(this: i64, p_level: i64) -> i
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68071 = true;
+            var jfirst_N68986 = true;
             loop {
-                if !jfirst_N68071 {
+                if !jfirst_N68986 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68071 = false;
+                jfirst_N68986 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_featureInterface: i64 = jr_aget(jgetf_objectArray(FeaturedResourceFactory__uget_list(this)), l_index);
             if jexc != 0 { break; }

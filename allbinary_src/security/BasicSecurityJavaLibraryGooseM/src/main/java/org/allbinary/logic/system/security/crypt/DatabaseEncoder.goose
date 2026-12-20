@@ -48,12 +48,12 @@ recursive fn DatabaseEncoder__s_encode_1__pA(p_value: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N67080 = true;
+                var jfirst_N69125 = true;
                 loop {
-                    if !jfirst_N67080 {
+                    if !jfirst_N69125 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N67080 = false;
+                    jfirst_N69125 = false;
                     if !jt(jb(l_index < jr_alen(l_array))) { break; }
                 jm_append_1__hS(l_stringBuffer, jm_toString_0(Byte__new_1(jr_aget(l_array, l_index))));
                 if jexc != 0 { break; }
@@ -94,12 +94,12 @@ recursive fn DatabaseEncoder__s_decode_1__pS(p_value: i64) -> i64 {
             var l_byteOfData: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N67863 = true;
+                var jfirst_N69908 = true;
                 loop {
-                    if !jfirst_N67863 {
+                    if !jfirst_N69908 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N67863 = false;
+                    jfirst_N69908 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_byteOfData = jr_aget(jgetf_objectArray(l_vector), l_index);
                 if jexc != 0 { break; }

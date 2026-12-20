@@ -1,0 +1,137 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+// jpackage org.allbinary.log
+
+// jclass LOGGING extends Object
+// jfield LOGGING name
+var LOGGING__sinit: i64 = 0;
+var LOGGING__sv_logging: i64 = 0;
+recursive fn LOGGING__sget_logging() -> i64 { LOGGING__clinit(); return LOGGING__sv_logging; }
+recursive fn LOGGING__sset_logging(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_logging = v; return v; }
+var LOGGING__sv_GRAPHICSPAINT: i64 = 0;
+recursive fn LOGGING__sget_GRAPHICSPAINT() -> i64 { LOGGING__clinit(); return LOGGING__sv_GRAPHICSPAINT; }
+recursive fn LOGGING__sset_GRAPHICSPAINT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_GRAPHICSPAINT = v; return v; }
+var LOGGING__sv_GRAPHICSCREATION: i64 = 0;
+recursive fn LOGGING__sget_GRAPHICSCREATION() -> i64 { LOGGING__clinit(); return LOGGING__sv_GRAPHICSCREATION; }
+recursive fn LOGGING__sset_GRAPHICSCREATION(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_GRAPHICSCREATION = v; return v; }
+var LOGGING__sv_GRAPHICSDELETION: i64 = 0;
+recursive fn LOGGING__sget_GRAPHICSDELETION() -> i64 { LOGGING__clinit(); return LOGGING__sv_GRAPHICSDELETION; }
+recursive fn LOGGING__sset_GRAPHICSDELETION(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_GRAPHICSDELETION = v; return v; }
+var LOGGING__sv_LOADINGERROR: i64 = 0;
+recursive fn LOGGING__sget_LOADINGERROR() -> i64 { LOGGING__clinit(); return LOGGING__sv_LOADINGERROR; }
+recursive fn LOGGING__sset_LOADINGERROR(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_LOADINGERROR = v; return v; }
+var LOGGING__sv_MENUEVENT: i64 = 0;
+recursive fn LOGGING__sget_MENUEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_MENUEVENT; }
+recursive fn LOGGING__sset_MENUEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_MENUEVENT = v; return v; }
+var LOGGING__sv_MOUSEEVENT: i64 = 0;
+recursive fn LOGGING__sget_MOUSEEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_MOUSEEVENT; }
+recursive fn LOGGING__sset_MOUSEEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_MOUSEEVENT = v; return v; }
+var LOGGING__sv_KEYEVENT: i64 = 0;
+recursive fn LOGGING__sget_KEYEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_KEYEVENT; }
+recursive fn LOGGING__sset_KEYEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_KEYEVENT = v; return v; }
+var LOGGING__sv_ACTIONEVENT: i64 = 0;
+recursive fn LOGGING__sget_ACTIONEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_ACTIONEVENT; }
+recursive fn LOGGING__sset_ACTIONEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_ACTIONEVENT = v; return v; }
+var LOGGING__sv_ADJUSTMENTEVENT: i64 = 0;
+recursive fn LOGGING__sget_ADJUSTMENTEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_ADJUSTMENTEVENT; }
+recursive fn LOGGING__sset_ADJUSTMENTEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_ADJUSTMENTEVENT = v; return v; }
+var LOGGING__sv_COMPONENTEVENT: i64 = 0;
+recursive fn LOGGING__sget_COMPONENTEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_COMPONENTEVENT; }
+recursive fn LOGGING__sset_COMPONENTEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_COMPONENTEVENT = v; return v; }
+var LOGGING__sv_CONTAINEREVENT: i64 = 0;
+recursive fn LOGGING__sget_CONTAINEREVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_CONTAINEREVENT; }
+recursive fn LOGGING__sset_CONTAINEREVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_CONTAINEREVENT = v; return v; }
+var LOGGING__sv_FOCUSEVENT: i64 = 0;
+recursive fn LOGGING__sget_FOCUSEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_FOCUSEVENT; }
+recursive fn LOGGING__sset_FOCUSEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_FOCUSEVENT = v; return v; }
+var LOGGING__sv_HIERARCHYEVENT: i64 = 0;
+recursive fn LOGGING__sget_HIERARCHYEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_HIERARCHYEVENT; }
+recursive fn LOGGING__sset_HIERARCHYEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_HIERARCHYEVENT = v; return v; }
+var LOGGING__sv_INPUTEVENT: i64 = 0;
+recursive fn LOGGING__sget_INPUTEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_INPUTEVENT; }
+recursive fn LOGGING__sset_INPUTEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_INPUTEVENT = v; return v; }
+var LOGGING__sv_INVOCATIONEVENT: i64 = 0;
+recursive fn LOGGING__sget_INVOCATIONEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_INVOCATIONEVENT; }
+recursive fn LOGGING__sset_INVOCATIONEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_INVOCATIONEVENT = v; return v; }
+var LOGGING__sv_ITEMEVENT: i64 = 0;
+recursive fn LOGGING__sget_ITEMEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_ITEMEVENT; }
+recursive fn LOGGING__sset_ITEMEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_ITEMEVENT = v; return v; }
+var LOGGING__sv_PAINTEVENT: i64 = 0;
+recursive fn LOGGING__sget_PAINTEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_PAINTEVENT; }
+recursive fn LOGGING__sset_PAINTEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_PAINTEVENT = v; return v; }
+var LOGGING__sv_TEXTEVENT: i64 = 0;
+recursive fn LOGGING__sget_TEXTEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_TEXTEVENT; }
+recursive fn LOGGING__sset_TEXTEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_TEXTEVENT = v; return v; }
+var LOGGING__sv_WINDOWEVENT: i64 = 0;
+recursive fn LOGGING__sget_WINDOWEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_WINDOWEVENT; }
+recursive fn LOGGING__sset_WINDOWEVENT(v: i64) -> i64 { LOGGING__clinit(); LOGGING__sv_WINDOWEVENT = v; return v; }
+recursive fn LOGGING__clinit() -> i64 {
+    if LOGGING__sinit != 0 { return 0; }
+    LOGGING__sinit = 1;
+    Object__clinit();
+    LOGGING__sv_logging = BasicArrayListD__new_0();
+    LOGGING__sv_GRAPHICSPAINT = LOGGING__new_1(jr_str("Graphics Paint"));
+    LOGGING__sv_GRAPHICSCREATION = LOGGING__new_1(jr_str("Graphics Creation"));
+    LOGGING__sv_GRAPHICSDELETION = LOGGING__new_1(jr_str("Graphics Deletion"));
+    LOGGING__sv_LOADINGERROR = LOGGING__new_1(jr_str("Loading Error"));
+    LOGGING__sv_MENUEVENT = LOGGING__new_1(jr_str("Menu Action Event"));
+    LOGGING__sv_MOUSEEVENT = LOGGING__new_1(jr_str("Mouse Action Event"));
+    LOGGING__sv_KEYEVENT = LOGGING__new_1(jr_str("Keyboard Action Event"));
+    LOGGING__sv_ACTIONEVENT = LOGGING__new_1(jr_str("Action Event"));
+    LOGGING__sv_ADJUSTMENTEVENT = LOGGING__new_1(jr_str("Adjustment Action Event"));
+    LOGGING__sv_COMPONENTEVENT = LOGGING__new_1(jr_str("Component Action Event"));
+    LOGGING__sv_CONTAINEREVENT = LOGGING__new_1(jr_str("Container Action Event"));
+    LOGGING__sv_FOCUSEVENT = LOGGING__new_1(jr_str("Focus Action Event"));
+    LOGGING__sv_HIERARCHYEVENT = LOGGING__new_1(jr_str("Hierarchy Action Event"));
+    LOGGING__sv_INPUTEVENT = LOGGING__new_1(jr_str("Input Action Event"));
+    LOGGING__sv_INVOCATIONEVENT = LOGGING__new_1(jr_str("Invocation Action Event"));
+    LOGGING__sv_ITEMEVENT = LOGGING__new_1(jr_str("Item Action Event"));
+    LOGGING__sv_PAINTEVENT = LOGGING__new_1(jr_str("Paint Action Event"));
+    LOGGING__sv_TEXTEVENT = LOGGING__new_1(jr_str("Text Action Event"));
+    LOGGING__sv_WINDOWEVENT = LOGGING__new_1(jr_str("Window Action Event"));
+    return 0;
+}
+recursive fn LOGGING__initFields(this: i64) -> i64 {
+    return 0;
+}
+recursive fn LOGGING__init_1(this: i64, p_value: i64) -> i64 {
+    var l_value: i64 = p_value;
+    Object__init_0(this);
+    if jexc != 0 { return 0; }
+    LOGGING__initFields(this);
+        LOGGING__uset_name(this, l_value);
+        jm_add_1__hS(LOGGING__sget_logging(), l_value);
+        if jexc != 0 { return 0; }
+    return 0;
+}
+recursive fn LOGGING__new_1(p_value: i64) -> i64 {
+    LOGGING__clinit();
+    let this = jnew(jcid_LOGGING, jsize_LOGGING);
+    LOGGING__init_1(this, p_value);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn LOGGING__s_contains_1__pO(p_logType: i64) -> i64 {
+    LOGGING__clinit();
+    var l_logType: i64 = p_logType;
+        return jm_contains_1__hS(LOGGING__sget_logging(), jm_toString_0(l_logType));
+    return 0;
+}
+recursive fn LOGGING__m_toString_0(this: i64) -> i64 {
+        return LOGGING__uget_name(this);
+    return 0;
+}
+

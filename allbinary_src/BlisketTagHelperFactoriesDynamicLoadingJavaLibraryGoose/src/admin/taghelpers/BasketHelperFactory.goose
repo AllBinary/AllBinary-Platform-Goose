@@ -1,0 +1,56 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+// jpackage admin.taghelpers
+
+// jclass BasketHelperFactory extends Object implements TagHelperFactoryInterface
+var BasketHelperFactory__sinit: i64 = 0;
+var BasketHelperFactory__sv_CLASSNAME: i64 = 0;
+recursive fn BasketHelperFactory__sget_CLASSNAME() -> i64 { BasketHelperFactory__clinit(); return BasketHelperFactory__sv_CLASSNAME; }
+recursive fn BasketHelperFactory__sset_CLASSNAME(v: i64) -> i64 { BasketHelperFactory__clinit(); BasketHelperFactory__sv_CLASSNAME = v; return v; }
+var BasketHelperFactory__sv_FACTORYNAME: i64 = 0;
+recursive fn BasketHelperFactory__sget_FACTORYNAME() -> i64 { BasketHelperFactory__clinit(); return BasketHelperFactory__sv_FACTORYNAME; }
+recursive fn BasketHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BasketHelperFactory__clinit(); BasketHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn BasketHelperFactory__clinit() -> i64 {
+    if BasketHelperFactory__sinit != 0 { return 0; }
+    BasketHelperFactory__sinit = 1;
+    Object__clinit();
+    BasketHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.BasketHelper");
+    BasketHelperFactory__sv_FACTORYNAME = jr_str("BasketHelperFactory");
+    return 0;
+}
+recursive fn BasketHelperFactory__initFields(this: i64) -> i64 {
+    return 0;
+}
+recursive fn BasketHelperFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if jexc != 0 { return 0; }
+    BasketHelperFactory__initFields(this);
+    return 0;
+}
+recursive fn BasketHelperFactory__new_0() -> i64 {
+    BasketHelperFactory__clinit();
+    let this = jnew(jcid_BasketHelperFactory, jsize_BasketHelperFactory);
+    BasketHelperFactory__init_0(this);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn BasketHelperFactory__m_getInstance_2__pOO(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    var l_hashMap: i64 = p_hashMap;
+    var l_pageContext: i64 = p_pageContext;
+        return HelperFactory__s_getInstance_4__hSSOO(BasketHelperFactory__uget_FACTORYNAME(this), BasketHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0;
+}
+

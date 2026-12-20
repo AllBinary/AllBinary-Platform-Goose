@@ -74,7 +74,7 @@ recursive fn LogUtil__m_putF_3__pSOS(this: i64, p_specialMessage: i64, p_anyType
         var l_className: i64 = jgetf_EMPTY(CommonStrings__s_getInstance_0());
         if jexc != 0 { return 0; }
         if jt(jb(jr_classNameOf(l_anyType) != 0)) {
-            l_className = jr_newString1(jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))));
+            l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))));
             if jexc != 0 { return 0; }
         }
         var l_message: i64 = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage);

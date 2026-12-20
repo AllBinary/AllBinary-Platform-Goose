@@ -41,12 +41,12 @@ recursive fn VectorAnimation__s_createVectorAnimation_3__pAOO(p_currentPoints2: 
         var l_size: i64 = jr_alen(l_currentPoints2);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67783 = true;
+            var jfirst_N69151 = true;
             loop {
-                if !jfirst_N67783 {
+                if !jfirst_N69151 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67783 = false;
+                jfirst_N69151 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(jr_aget(jr_aget(l_currentPoints, 0), l_index), 0, jr_aget(jr_aget(l_currentPoints2, l_index), 0));
             if jexc != 0 { break; }

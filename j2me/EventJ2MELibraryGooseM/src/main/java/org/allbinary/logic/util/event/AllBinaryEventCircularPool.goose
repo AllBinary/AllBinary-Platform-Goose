@@ -52,12 +52,12 @@ recursive fn AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66057 = true;
+            var jfirst_N66453 = true;
             loop {
-                if !jfirst_N66057 {
+                if !jfirst_N66453 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66057 = false;
+                jfirst_N66453 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(AllBinaryEventCircularPool__uget_OBJECT_ARRAY(this), l_index, jm_getInstance_0(l_allBinaryEventObjectFactoryInterface));
             if jexc != 0 { break; }

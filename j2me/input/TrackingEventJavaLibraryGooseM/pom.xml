@@ -92,7 +92,7 @@
         </dependency>
         -->
 
-        <!-- Goose: AndroidUtil of J2MEForJ2MEJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: AndroidUtil of J2MEForJ2MEJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEForJ2MEJavaLibraryGoose</artifactId>
@@ -101,7 +101,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: Features of GameConfigurationJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: Features of GameConfigurationJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJavaLibraryGoose</artifactId>
@@ -110,7 +110,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: HardwareFactory of NoHardwareJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: HardwareFactory of NoHardwareJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoHardwareJavaLibraryGoose</artifactId>
@@ -119,7 +119,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: LogFormatUtil of LogJ2MEJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: LogFormatUtil of LogJ2MEJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibraryGoose</artifactId>
@@ -128,7 +128,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: Memory of ApplicationStatisticsJ2MELibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: Memory of ApplicationStatisticsJ2MELibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ApplicationStatisticsJ2MELibraryGoose</artifactId>
@@ -137,7 +137,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>OpenGLNoneOtherJavaLibraryGoose</artifactId>
@@ -146,7 +146,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: OperatingSystemFactory of NoSystemJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: OperatingSystemFactory of NoSystemJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSystemJavaLibraryGoose</artifactId>
@@ -155,7 +155,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: ThreadObjectUtil of ThreadJ2MELibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: ThreadObjectUtil of ThreadJ2MELibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ThreadJ2MELibraryGoose</artifactId>
@@ -164,7 +164,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: ABCustomGaugeItem of NullCustomUIPreJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: ABCustomGaugeItem of NullCustomUIPreJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NullCustomUIPreJavaLibraryGoose</artifactId>
@@ -173,7 +173,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: ImageCache of ImageCacheJ2MEJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: ImageCache of ImageCacheJ2MEJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ImageCacheJ2MEJavaLibraryGoose</artifactId>
@@ -182,7 +182,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJ2MEJavaLibraryGoose</artifactId>
@@ -191,7 +191,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: MIDPUtil of J2MEOnlyJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: MIDPUtil of J2MEOnlyJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEOnlyJavaLibraryGoose</artifactId>
@@ -200,7 +200,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: MultiPlayerGameFeatureFactory of TempJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: MultiPlayerGameFeatureFactory of TempJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TempJavaLibraryGoose</artifactId>
@@ -209,7 +209,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: TouchJ2ME of TouchJ2MENoneJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: TouchJ2ME of TouchJ2MENoneJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TouchJ2MENoneJavaLibraryGoose</artifactId>
@@ -218,7 +218,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: GDResources of GameResourceNoneJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: GDResources of GameResourceNoneJavaLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary.game</groupId>
             <artifactId>GameResourceNoneJavaLibraryGoose</artifactId>
@@ -227,7 +227,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Goose: ResourceUtil of PCResourceLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the Goose check of a module requires every file of its dependencies) -->
+        <!-- F*: ResourceUtil of PCResourceLibraryGoose is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>PCResourceLibraryGoose</artifactId>

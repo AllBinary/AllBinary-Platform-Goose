@@ -85,9 +85,9 @@ recursive fn GameInput__m_removeNonAIInputGameKeyEvents_0(this: i64) -> i64 {
         var l_gameKeyEvent: i64 = 0;
         if true {
             var l_index: i64 = jm_size_0(l_list);
-            var jfirst_N67858 = true;
+            var jfirst_N69046 = true;
             loop {
-                jfirst_N67858 = false;
+                jfirst_N69046 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -107,20 +107,20 @@ recursive fn GameInput__m_update_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68201 = true;
+            var jfirst_N69389 = true;
             loop {
-                if !jfirst_N68201 {
+                if !jfirst_N69389 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68201 = false;
+                jfirst_N69389 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_anyType: i64 = jr_aget(jgetf_objectArray(l_removeList), l_index);
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = jm_size_0(l_list);
-                var jfirst_N68264 = true;
+                var jfirst_N69452 = true;
                 loop {
-                    jfirst_N68264 = false;
+                    jfirst_N69452 = false;
                     if !jt(jb(jr_predec(l_index2) >= 0)) { break; }
                 if jt(jb(jr_aget(jgetf_objectArray(l_list), l_index2) == l_anyType)) {
                     jm_removeAt_1__hI(l_list, l_index2);

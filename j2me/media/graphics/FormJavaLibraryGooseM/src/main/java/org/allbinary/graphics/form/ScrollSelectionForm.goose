@@ -242,12 +242,12 @@ recursive fn ScrollSelectionForm__m_getItemIndex_1__pO(this: i64, p_item: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73962 = true;
+            var jfirst_N84507 = true;
             loop {
-                if !jfirst_N73962 {
+                if !jfirst_N84507 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73962 = false;
+                jfirst_N84507 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_nextItem = jm_get_1__hI(this, l_index);
             if jexc != 0 { break; }
@@ -298,12 +298,12 @@ recursive fn ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this: i64, p_
         var l_diffX: i64 = 0;
         if true {
             var l_index: i64 = l_start;
-            var jfirst_N74924 = true;
+            var jfirst_N85469 = true;
             loop {
-                if !jfirst_N74924 {
+                if !jfirst_N85469 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74924 = false;
+                jfirst_N85469 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_item = jm_get_1__hI(this, l_index);
             if jexc != 0 { break; }

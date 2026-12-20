@@ -97,14 +97,14 @@ recursive fn TextAnimation__m_paintXYNoUpdate_3__pOII(this: i64, p_graphics: i64
         var l_size: i64 = jr_alen(TextAnimation__uget_textArrayP(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69323 = true;
+            var jfirst_N77363 = true;
             loop {
-                if !jfirst_N69323 {
+                if !jfirst_N77363 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69323 = false;
+                jfirst_N77363 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jm_drawString_4__hOIII(l_graphics, jr_aget(TextAnimation__uget_textArrayP(this), l_index), l_x, ji(ji(l_y + TextAnimation__uget_offsetY(this)) + (ji(l_index * TextAnimation__uget_fontHeight(this)))), TextAnimation__uget_anchor(this));
+            jm_drawString_4__hSIII(l_graphics, jr_aget(TextAnimation__uget_textArrayP(this), l_index), l_x, ji(ji(l_y + TextAnimation__uget_offsetY(this)) + (ji(l_index * TextAnimation__uget_fontHeight(this)))), TextAnimation__uget_anchor(this));
             if jexc != 0 { break; }
             }
         }
@@ -152,12 +152,12 @@ recursive fn TextAnimation__m_setText_1__pS(this: i64, p_text: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N70396 = true;
+                var jfirst_N78436 = true;
                 loop {
-                    if !jfirst_N70396 {
+                    if !jfirst_N78436 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70396 = false;
+                    jfirst_N78436 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jr_aset(l_textArray, l_index, jm_get_1__hI(l_list, l_index));
                 if jexc != 0 { break; }

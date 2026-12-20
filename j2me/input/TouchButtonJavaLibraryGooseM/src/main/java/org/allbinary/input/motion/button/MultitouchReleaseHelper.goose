@@ -49,12 +49,12 @@ recursive fn MultitouchReleaseHelper__m_release_2__pOI(this: i64, p_touchButtonI
         var l_gameKeyEvent: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(this))) - 1);
-            var jfirst_N66845 = true;
+            var jfirst_N67291 = true;
             loop {
-                if !jfirst_N66845 {
+                if !jfirst_N67291 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66845 = false;
+                jfirst_N67291 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_nextTouchButtonInput = jm_get_1__hI(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_index);
             if jexc != 0 { break; }

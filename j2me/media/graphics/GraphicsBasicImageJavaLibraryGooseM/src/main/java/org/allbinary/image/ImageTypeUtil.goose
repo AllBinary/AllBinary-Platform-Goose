@@ -64,12 +64,12 @@ recursive fn ImageTypeUtil__m_isSupported_1__pS(this: i64, p_mediaFileType: i64)
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jm_size_0(ImageTypeUtil__uget_list(this)) - 1);
-            var jfirst_N66347 = true;
+            var jfirst_N66672 = true;
             loop {
-                if !jfirst_N66347 {
+                if !jfirst_N66672 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66347 = false;
+                jfirst_N66672 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_name: i64 = jm_get_1__hI(ImageTypeUtil__uget_list(this), l_index);
             if jexc != 0 { break; }

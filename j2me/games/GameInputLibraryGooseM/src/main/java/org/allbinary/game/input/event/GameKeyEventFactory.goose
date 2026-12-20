@@ -70,15 +70,15 @@ recursive fn GameKeyEventFactory__m_init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = GameKeyEventFactory__uget_MAX_SOURCES(this);
-            var jfirst_N67212 = true;
+            var jfirst_N68434 = true;
             loop {
-                jfirst_N67212 = false;
+                jfirst_N68434 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             if true {
                 var l_index2: i64 = l_size;
-                var jfirst_N67220 = true;
+                var jfirst_N68442 = true;
                 loop {
-                    jfirst_N67220 = false;
+                    jfirst_N68442 = false;
                     if !jt(jb(jr_predec(l_index2) >= 0)) { break; }
                 jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3__hUII(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2));
                 if jexc != 0 { break; }

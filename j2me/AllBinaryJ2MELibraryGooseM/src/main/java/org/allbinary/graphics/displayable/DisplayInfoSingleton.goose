@@ -107,12 +107,12 @@ recursive fn DisplayInfoSingleton__init_0(this: i64) -> i64 {
         var l_size: i64 = jr_alen(DisplayInfoSingleton__uget_last(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70356 = true;
+            var jfirst_N78942 = true;
             loop {
-                if !jfirst_N70356 {
+                if !jfirst_N78942 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70356 = false;
+                jfirst_N78942 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(DisplayInfoSingleton__uget_last(this), l_index, 0);
             if jexc != 0 { break; }

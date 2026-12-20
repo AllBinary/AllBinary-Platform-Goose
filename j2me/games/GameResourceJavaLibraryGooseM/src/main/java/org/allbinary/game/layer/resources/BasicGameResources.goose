@@ -57,7 +57,7 @@ recursive fn BasicGameResources__m_init_2__pSA(this: i64, p_ROOT: i64, p_SIZE: i
             var l_scale: i64 = jm_intValue_0(jm_getValue_0(jgetf_SCALE(GameConfigurationCentral__s_getInstance_0())));
             if jexc != 0 { break; }
             if jt(jb(jt(jb(l_scale > 1)) && jt(jb(ji(l_scale - 1) < jr_alen(l_SIZE))))) {
-                jm_append_2__hSO(this, l_ROOT, jr_aget(l_SIZE, ji(l_scale - 1)));
+                jm_append_2__hSS(this, l_ROOT, jr_aget(l_SIZE, ji(l_scale - 1)));
                 if jexc != 0 { break; }
             } else {
                 jthrow(Exception__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Invalid Value: ")), l_scale))));

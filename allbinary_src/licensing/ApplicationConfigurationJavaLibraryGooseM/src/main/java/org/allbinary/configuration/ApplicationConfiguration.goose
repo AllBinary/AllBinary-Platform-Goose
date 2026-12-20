@@ -159,11 +159,11 @@ recursive fn ApplicationConfiguration__m_write_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N68984 = jexc;
+            let jsave_N73196 = jexc;
             jexc = 0;
             jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable);
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N68984; }
+            if jexc == 0 { jexc = jsave_N73196; }
         }
         if jexc != 0 { return 0; }
     return 0;

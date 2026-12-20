@@ -70,12 +70,12 @@ recursive fn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: i64, p_hashtabl
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71181 = true;
+            var jfirst_N80828 = true;
             loop {
-                if !jfirst_N71181 {
+                if !jfirst_N80828 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71181 = false;
+                jfirst_N80828 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_gameFeature: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -110,12 +110,12 @@ recursive fn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: i64, p_form: i6
         var l_name: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71998 = true;
+            var jfirst_N81645 = true;
             loop {
-                if !jfirst_N71998 {
+                if !jfirst_N81645 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71998 = false;
+                jfirst_N81645 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_name = jr_aget(l_objectArray, l_index);
             if jexc != 0 { break; }
@@ -136,12 +136,12 @@ recursive fn GameFeatureFormUtil__m_setDefault_1__pO(this: i64, p_form: i64) -> 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72488 = true;
+            var jfirst_N82135 = true;
             loop {
-                if !jfirst_N72488 {
+                if !jfirst_N82135 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72488 = false;
+                jfirst_N82135 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_item: i64 = jm_get_1__hI(l_form, l_index);
             if jexc != 0 { break; }

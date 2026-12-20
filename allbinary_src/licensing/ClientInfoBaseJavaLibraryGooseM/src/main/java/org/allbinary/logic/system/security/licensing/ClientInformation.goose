@@ -149,23 +149,23 @@ recursive fn ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: i64,
         }
         if true {
             var l_index: i64 = l_size;
-            var jfirst_N70321 = true;
+            var jfirst_N89949 = true;
             loop {
-                if !jfirst_N70321 {
+                if !jfirst_N89949 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N70321 = false;
+                jfirst_N89949 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_newServerName: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = l_currentSize;
-                var jfirst_N70403 = true;
+                var jfirst_N90031 = true;
                 loop {
-                    if !jfirst_N70403 {
+                    if !jfirst_N90031 {
                         l_index2 = ji(l_index2 - 1);
                     }
-                    jfirst_N70403 = false;
+                    jfirst_N90031 = false;
                     if !jt(jb(l_index2 >= 0)) { break; }
                 var l_nextOldServerName: i64 = jr_aget(jgetf_objectArray(ClientInformation__uget_licenseServers(this)), l_index);
                 if jexc != 0 { break; }

@@ -78,9 +78,9 @@ recursive fn CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this: i64
     var l_eventObject: i64 = p_eventObject;
         if true {
             var l_index: i64 = jm_size_0(CompleteMotionGestureInputEventHandler__uget_list(this));
-            var jfirst_N67372 = true;
+            var jfirst_N67801 = true;
             loop {
-                jfirst_N67372 = false;
+                jfirst_N67801 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_completeMotionGestureInputEventListener: i64 = jr_aget(jgetf_objectArray(CompleteMotionGestureInputEventHandler__uget_list(this)), l_index);

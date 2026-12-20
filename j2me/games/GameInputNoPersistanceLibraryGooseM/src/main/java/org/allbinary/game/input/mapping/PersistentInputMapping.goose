@@ -143,12 +143,12 @@ recursive fn PersistentInputMapping__m_init_1__pO(this: i64, p_abeClientInformat
         var l_gameActionInput: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70334 = true;
+            var jfirst_N72090 = true;
             loop {
-                if !jfirst_N70334 {
+                if !jfirst_N72090 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70334 = false;
+                jfirst_N72090 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_hashtable = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

@@ -1,0 +1,50 @@
+/*
+ * 
+ * AllBinary Open License Version 1 
+ * Copyright (c) 2002 AllBinary 
+ *  
+ * By agreeing to this license you and any business entity you represent are 
+ * legally bound to the AllBinary Open License Version 1 legal agreement. 
+ *  
+ * You may obtain the AllBinary Open License Version 1 legal agreement from 
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+ *  
+ * Created By: Travis Berthelot  
+ */
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.audio
+
+// jclass UpgradeSound extends CompositeSound
+var UpgradeSound__sinit: i64 = 0;
+var UpgradeSound__sv_soundInterface: i64 = 0;
+recursive fn UpgradeSound__sget_soundInterface() -> i64 { UpgradeSound__clinit(); return UpgradeSound__sv_soundInterface; }
+recursive fn UpgradeSound__sset_soundInterface(v: i64) -> i64 { UpgradeSound__clinit(); UpgradeSound__sv_soundInterface = v; return v; }
+recursive fn UpgradeSound__clinit() -> i64 {
+    if UpgradeSound__sinit != 0 { return 0; }
+    UpgradeSound__sinit = 1;
+    CompositeSound__clinit();
+    UpgradeSound__sv_soundInterface = UpgradeSound__new_0();
+    return 0;
+}
+recursive fn UpgradeSound__initFields(this: i64) -> i64 {
+    return 0;
+}
+recursive fn UpgradeSound__init_0(this: i64) -> i64 {
+        CompositeSound__init_1(this, jr_str("resource:/wav/upgrade.wav"));
+        if jexc != 0 { return 0; }
+        UpgradeSound__initFields(this);
+    return 0;
+}
+recursive fn UpgradeSound__new_0() -> i64 {
+    UpgradeSound__clinit();
+    let this = jnew(jcid_UpgradeSound, jsize_UpgradeSound);
+    UpgradeSound__init_0(this);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn UpgradeSound__s_getInstance_0() -> i64 {
+    UpgradeSound__clinit();
+        return UpgradeSound__sget_soundInterface();
+    return 0;
+}
+

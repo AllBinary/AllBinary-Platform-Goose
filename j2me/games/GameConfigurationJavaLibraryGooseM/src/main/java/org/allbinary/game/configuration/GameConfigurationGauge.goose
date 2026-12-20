@@ -28,7 +28,7 @@ recursive fn GameConfigurationGauge__initFields(this: i64) -> i64 {
 }
 recursive fn GameConfigurationGauge__init_1(this: i64, p_gameConfiguration: i64) -> i64 {
     var l_gameConfiguration: i64 = p_gameConfiguration;
-        Gauge__init_4(this, jm_getName_0(l_gameConfiguration), jm_booleanValue_0(jm_isModifiable_0(l_gameConfiguration)), jlsub(jm_intValue_0(jm_getMaxValue_0(l_gameConfiguration)), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))), jlsub(jm_intValue_0(jm_getValue_0(l_gameConfiguration)), jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
+        Gauge__init_4(this, jm_getName_0(l_gameConfiguration), jm_booleanValue_0(jm_isModifiable_0(l_gameConfiguration)), ji(jm_intValue_0(jm_getMaxValue_0(l_gameConfiguration)) - jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))), ji(jm_intValue_0(jm_getValue_0(l_gameConfiguration)) - jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))));
         if jexc != 0 { return 0; }
         GameConfigurationGauge__initFields(this);
     return 0;

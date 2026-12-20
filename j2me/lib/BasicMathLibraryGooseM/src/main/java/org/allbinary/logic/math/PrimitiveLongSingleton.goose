@@ -63,12 +63,12 @@ recursive fn PrimitiveLongSingleton__m_getNumberFromChar_1__pC(this: i64, p_numb
         var l_size: i64 = jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66384 = true;
+            var jfirst_N66717 = true;
             loop {
-                if !jfirst_N66384 {
+                if !jfirst_N66717 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66384 = false;
+                jfirst_N66717 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             if jt(jb(jr_aget(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this), l_index) == l_numberAsChar)) {
                 return jr_aget(PrimitiveLongSingleton__uget_NUMBER_ARRAY(this), l_index);

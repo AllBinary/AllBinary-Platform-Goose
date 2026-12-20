@@ -232,12 +232,12 @@ recursive fn StartCanvas__m_initCommands_1__pO(this: i64, p_cmdListener: i64) ->
         var l_size: i64 = jr_alen(l_commandArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N88742 = true;
+            var jfirst_N100342 = true;
             loop {
-                if !jfirst_N88742 {
+                if !jfirst_N100342 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N88742 = false;
+                jfirst_N100342 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_addCommand_1__hO(this, jr_aget(l_commandArray, l_index));
             if jexc != 0 { break; }

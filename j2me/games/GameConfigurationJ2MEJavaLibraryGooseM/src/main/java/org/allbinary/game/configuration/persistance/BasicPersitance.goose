@@ -66,16 +66,16 @@ recursive fn BasicPersitance__m_deleteAll_1__pO(this: i64, p_abeClientInformatio
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68010 = true;
+            var jfirst_N69509 = true;
             loop {
-                if !jfirst_N68010 {
+                if !jfirst_N69509 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68010 = false;
+                jfirst_N69509 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_integer: i64 = jr_aget(jgetf_objectArray(BasicPersitance__uget_idList(this)), l_index);
             if jexc != 0 { break; }
-            jm_delete_2__hOU(this, l_abeClientInformation, jm_intValue_0(l_integer));
+            jm_delete_2__hOI(this, l_abeClientInformation, jm_intValue_0(l_integer));
             if jexc != 0 { break; }
             }
         }
@@ -104,7 +104,7 @@ recursive fn BasicPersitance__m_delete_2__pOI(this: i64, p_abeClientInformation:
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N68321 = jexc;
+            let jsave_N69820 = jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(BasicPersitance__uget_persistanceStrings(this)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)));
@@ -112,7 +112,7 @@ recursive fn BasicPersitance__m_delete_2__pOI(this: i64, p_abeClientInformation:
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N68321; }
+            if jexc == 0 { jexc = jsave_N69820; }
         }
         if jexc != 0 { return 0; }
     return 0;

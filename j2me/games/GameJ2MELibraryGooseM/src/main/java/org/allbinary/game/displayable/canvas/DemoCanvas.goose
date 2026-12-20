@@ -249,12 +249,12 @@ recursive fn DemoCanvas__m_initCommands_1__pO(this: i64, p_cmdListener: i64) -> 
         var l_size: i64 = jr_alen(l_commandArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N92778 = true;
+            var jfirst_N106395 = true;
             loop {
-                if !jfirst_N92778 {
+                if !jfirst_N106395 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N92778 = false;
+                jfirst_N106395 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_addCommand_1__hO(this, jr_aget(l_commandArray, l_index));
             if jexc != 0 { break; }
@@ -798,12 +798,7 @@ recursive fn DemoCanvas__m_run_0(this: i64) -> i64 {
                 jm_setMyCanvas_1__hO(l_currentDisplayableFactory, this);
                 if jexc != 0 { break; }
             } else {
-                while jt(jm_isRunning_0(this)) {
-                    jm_run3_0(this);
-                    if jexc != 0 { break; }
-                }
-                if jexc != 0 { break; }
-                jm_end_0(this);
+                jm_runCanvasLoop_0(this);
                 if jexc != 0 { break; }
             }
             break;
@@ -816,6 +811,16 @@ recursive fn DemoCanvas__m_run_0(this: i64) -> i64 {
         }
         if jexc != 0 { return 0; }
         jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(DemoCanvas__uget_commonStrings(this)), this, jgetf_RUN(DemoCanvas__uget_commonStrings(this)));
+        if jexc != 0 { return 0; }
+    return 0;
+}
+recursive fn DemoCanvas__m_runCanvasLoop_0(this: i64) -> i64 {
+        while jt(jm_isRunning_0(this)) {
+            jm_run3_0(this);
+            if jexc != 0 { break; }
+        }
+        if jexc != 0 { return 0; }
+        jm_end_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }

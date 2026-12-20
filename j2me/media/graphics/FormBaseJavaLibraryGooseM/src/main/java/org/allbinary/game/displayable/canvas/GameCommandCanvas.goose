@@ -239,7 +239,7 @@ recursive fn GameCommandCanvas__m_keyRepeated_1__pI(this: i64, p_keyCode: i64) -
 recursive fn GameCommandCanvas__m_keyPressedByDevice_2__pII(this: i64, p_keyCode: i64, p_deviceId: i64) -> i64 {
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
-        jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(GameCommandCanvas__uget_gameInputStrings(this)));
+        jm_putF_3__hSOU(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(GameCommandCanvas__uget_gameInputStrings(this)));
         if jexc != 0 { return 0; }
         jm_addGameKeyEvent_3__hIIZ(this, l_keyCode, 0, 0);
         if jexc != 0 { return 0; }

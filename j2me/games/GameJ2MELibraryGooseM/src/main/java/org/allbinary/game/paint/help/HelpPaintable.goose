@@ -68,14 +68,14 @@ recursive fn HelpPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64
         var l_size: i64 = jr_alen(HelpPaintable__uget_inputInfo(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68946 = true;
+            var jfirst_N70491 = true;
             loop {
-                if !jfirst_N68946 {
+                if !jfirst_N70491 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68946 = false;
+                jfirst_N70491 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jr_aset(HelpPaintable__uget_beginWidthArray(this), l_index, (jishr(jm_stringWidth_1__hO(l_font, jr_aget(HelpPaintable__uget_inputInfo(this), l_index)), 1)));
+            jr_aset(HelpPaintable__uget_beginWidthArray(this), l_index, (jishr(jm_stringWidth_1__hS(l_font, jr_aget(HelpPaintable__uget_inputInfo(this), l_index)), 1)));
             if jexc != 0 { break; }
             }
         }
@@ -105,14 +105,14 @@ recursive fn HelpPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
         var l_size: i64 = jr_alen(HelpPaintable__uget_inputInfo(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69634 = true;
+            var jfirst_N71179 = true;
             loop {
-                if !jfirst_N69634 {
+                if !jfirst_N71179 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69634 = false;
+                jfirst_N71179 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jm_drawString_4__hOIII(l_graphics, jr_aget(HelpPaintable__uget_inputInfo(this), l_index), ji(l_halfWidth - jr_aget(HelpPaintable__uget_beginWidthArray(this), l_index)), ji((ji(l_index + 3)) * HelpPaintable__uget_charHeight(this)), HelpPaintable__uget_anchor(this));
+            jm_drawString_4__hSIII(l_graphics, jr_aget(HelpPaintable__uget_inputInfo(this), l_index), ji(l_halfWidth - jr_aget(HelpPaintable__uget_beginWidthArray(this), l_index)), ji((ji(l_index + 3)) * HelpPaintable__uget_charHeight(this)), HelpPaintable__uget_anchor(this));
             if jexc != 0 { break; }
             }
         }

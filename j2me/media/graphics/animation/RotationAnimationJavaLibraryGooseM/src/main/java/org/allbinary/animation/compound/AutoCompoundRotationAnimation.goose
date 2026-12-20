@@ -185,9 +185,9 @@ recursive fn AutoCompoundRotationAnimation__m_set_1__pO(this: i64, p_gl: i64) ->
     var l_gl: i64 = p_gl;
         if true {
             var l_index: i64 = jr_alen(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this));
-            var jfirst_N70910 = true;
+            var jfirst_N71643 = true;
             loop {
-                jfirst_N70910 = false;
+                jfirst_N71643 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jm_set_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
             if jexc != 0 { break; }

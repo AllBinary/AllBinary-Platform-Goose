@@ -73,12 +73,12 @@ recursive fn RawKeyEventHandler__m_addListeners_1__pO(this: i64, p_vector: i64) 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67159 = true;
+            var jfirst_N68223 = true;
             loop {
-                if !jfirst_N67159 {
+                if !jfirst_N68223 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67159 = false;
+                jfirst_N68223 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_eventListenerInterface = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }

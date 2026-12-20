@@ -85,12 +85,12 @@ recursive fn DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this: i64, p_graphic
         var l_extraLines: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67557 = true;
+            var jfirst_N69122 = true;
             loop {
-                if !jfirst_N67557 {
+                if !jfirst_N69122 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67557 = false;
+                jfirst_N69122 = false;
                 if !jt(jb(l_index < jr_alen(l_stringArray))) { break; }
             var l_string: i64 = jr_aget(l_stringArray, l_index);
             if jexc != 0 { break; }

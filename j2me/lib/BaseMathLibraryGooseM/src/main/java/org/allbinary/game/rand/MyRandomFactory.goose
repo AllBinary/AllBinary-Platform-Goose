@@ -94,12 +94,12 @@ recursive fn MyRandomFactory__m_shuffleTotal_2__pAI(this: i64, p_intArray: i64, 
         var l_value: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67186 = true;
+            var jfirst_N68038 = true;
             loop {
-                if !jfirst_N67186 {
+                if !jfirst_N68038 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67186 = false;
+                jfirst_N68038 = false;
                 if !jt(jb(l_index < l_shuffleTotal)) { break; }
             l_randomIndex = jm_getAbsoluteNextIntAllowZero_1__hI(this, l_size);
             if jexc != 0 { break; }
@@ -134,12 +134,12 @@ recursive fn MyRandomFactory__m_shuffle2Total_3__pAAI(this: i64, p_intArray: i64
         var l_value2: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67831 = true;
+            var jfirst_N68683 = true;
             loop {
-                if !jfirst_N67831 {
+                if !jfirst_N68683 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67831 = false;
+                jfirst_N68683 = false;
                 if !jt(jb(l_index < l_shuffleTotal)) { break; }
             l_randomIndex = jm_getAbsoluteNextIntAllowZero_1__hI(this, l_size);
             if jexc != 0 { break; }
@@ -174,12 +174,12 @@ recursive fn MyRandomFactory__s_main_1__pA(p_args: i64) -> i64 {
         var l_size2: i64 = 100;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68518 = true;
+            var jfirst_N69370 = true;
             loop {
-                if !jfirst_N68518 {
+                if !jfirst_N69370 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68518 = false;
+                jfirst_N69370 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jm_getAbsoluteNextInt_1__hI(l_randomFactory, 3)), jgetf_COMMA(l_commonSeps));
             if jexc != 0 { break; }
@@ -197,12 +197,12 @@ recursive fn MyRandomFactory__s_main_1__pA(p_args: i64) -> i64 {
         var l_size: i64 = jr_alen(l_intArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68909 = true;
+            var jfirst_N69761 = true;
             loop {
-                if !jfirst_N68909 {
+                if !jfirst_N69761 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68909 = false;
+                jfirst_N69761 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_intArray, l_index, l_index);
             if jexc != 0 { break; }
@@ -215,12 +215,12 @@ recursive fn MyRandomFactory__s_main_1__pA(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69096 = true;
+            var jfirst_N69948 = true;
             loop {
-                if !jfirst_N69096 {
+                if !jfirst_N69948 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69096 = false;
+                jfirst_N69948 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray, l_index)), jgetf_COMMA(l_commonSeps));
             if jexc != 0 { break; }
@@ -233,12 +233,12 @@ recursive fn MyRandomFactory__s_main_1__pA(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69330 = true;
+            var jfirst_N70182 = true;
             loop {
-                if !jfirst_N69330 {
+                if !jfirst_N70182 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69330 = false;
+                jfirst_N70182 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray2, l_index)), jgetf_COMMA(l_commonSeps));
             if jexc != 0 { break; }
@@ -250,22 +250,22 @@ recursive fn MyRandomFactory__s_main_1__pA(p_args: i64) -> i64 {
         var l_found: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69548 = true;
+            var jfirst_N70400 = true;
             loop {
-                if !jfirst_N69548 {
+                if !jfirst_N70400 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69548 = false;
+                jfirst_N70400 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_found = 0;
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N69577 = true;
+                var jfirst_N70429 = true;
                 loop {
-                    if !jfirst_N69577 {
+                    if !jfirst_N70429 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N69577 = false;
+                    jfirst_N70429 = false;
                     if !jt(jb(l_index2 < l_size)) { break; }
                 if jt(jb(jr_aget(l_intArray, l_index2) == l_index)) {
                     l_found = 1;

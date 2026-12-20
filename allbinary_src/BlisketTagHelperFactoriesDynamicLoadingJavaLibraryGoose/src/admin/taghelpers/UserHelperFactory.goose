@@ -1,0 +1,56 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+// jpackage admin.taghelpers
+
+// jclass UserHelperFactory extends Object implements TagHelperFactoryInterface
+var UserHelperFactory__sinit: i64 = 0;
+var UserHelperFactory__sv_CLASSNAME: i64 = 0;
+recursive fn UserHelperFactory__sget_CLASSNAME() -> i64 { UserHelperFactory__clinit(); return UserHelperFactory__sv_CLASSNAME; }
+recursive fn UserHelperFactory__sset_CLASSNAME(v: i64) -> i64 { UserHelperFactory__clinit(); UserHelperFactory__sv_CLASSNAME = v; return v; }
+var UserHelperFactory__sv_FACTORYNAME: i64 = 0;
+recursive fn UserHelperFactory__sget_FACTORYNAME() -> i64 { UserHelperFactory__clinit(); return UserHelperFactory__sv_FACTORYNAME; }
+recursive fn UserHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { UserHelperFactory__clinit(); UserHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn UserHelperFactory__clinit() -> i64 {
+    if UserHelperFactory__sinit != 0 { return 0; }
+    UserHelperFactory__sinit = 1;
+    Object__clinit();
+    UserHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.UserHelper");
+    UserHelperFactory__sv_FACTORYNAME = jr_str("UserHelperFactory");
+    return 0;
+}
+recursive fn UserHelperFactory__initFields(this: i64) -> i64 {
+    return 0;
+}
+recursive fn UserHelperFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if jexc != 0 { return 0; }
+    UserHelperFactory__initFields(this);
+    return 0;
+}
+recursive fn UserHelperFactory__new_0() -> i64 {
+    UserHelperFactory__clinit();
+    let this = jnew(jcid_UserHelperFactory, jsize_UserHelperFactory);
+    UserHelperFactory__init_0(this);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn UserHelperFactory__m_getInstance_2__pOO(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    var l_hashMap: i64 = p_hashMap;
+    var l_pageContext: i64 = p_pageContext;
+        return HelperFactory__s_getInstance_4__hSSOO(UserHelperFactory__uget_FACTORYNAME(this), UserHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0;
+}
+

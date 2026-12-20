@@ -1,0 +1,73 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+// jpackage org.allbinary.data.tables.user.commerce.inventory.item
+
+// jclass InventoryEntityFactory extends Object
+// jfield InventoryEntityFactory logUtil
+var InventoryEntityFactory__sinit: i64 = 0;
+var InventoryEntityFactory__sv_instance: i64 = 0;
+recursive fn InventoryEntityFactory__sget_instance() -> i64 { InventoryEntityFactory__clinit(); return InventoryEntityFactory__sv_instance; }
+recursive fn InventoryEntityFactory__sset_instance(v: i64) -> i64 { InventoryEntityFactory__clinit(); InventoryEntityFactory__sv_instance = v; return v; }
+recursive fn InventoryEntityFactory__clinit() -> i64 {
+    if InventoryEntityFactory__sinit != 0 { return 0; }
+    InventoryEntityFactory__sinit = 1;
+    Object__clinit();
+    InventoryEntityFactory__sv_instance = InventoryEntityFactory__new_0();
+    return 0;
+}
+recursive fn InventoryEntityFactory__initFields(this: i64) -> i64 {
+    InventoryEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    return 0;
+}
+recursive fn InventoryEntityFactory__s_getInstance_0() -> i64 {
+    InventoryEntityFactory__clinit();
+        return InventoryEntityFactory__sget_instance();
+    return 0;
+}
+recursive fn InventoryEntityFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if jexc != 0 { return 0; }
+    InventoryEntityFactory__initFields(this);
+    return 0;
+}
+recursive fn InventoryEntityFactory__new_0() -> i64 {
+    InventoryEntityFactory__clinit();
+    let this = jnew(jcid_InventoryEntityFactory, jsize_InventoryEntityFactory);
+    InventoryEntityFactory__init_0(this);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn InventoryEntityFactory__m_getInventoryEntityInstance_0(this: i64) -> i64 {
+        loop {
+            return InventoryEntity__new_0();
+            break;
+        }
+        if jexc != 0 && (jr_catch(jcid_Exception)) {
+            var l_e: i64 = jexc;
+            jexc = 0;
+            var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+            if jexc != 0 { return 0; }
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_put_4__hSOSU(InventoryEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("getInventoryEntityInstance()"), l_e);
+                if jexc != 0 { return 0; }
+            }
+            return 0;
+        }
+        if jexc != 0 { return 0; }
+    return 0;
+}
+

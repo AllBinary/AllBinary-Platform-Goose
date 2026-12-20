@@ -51,12 +51,12 @@ recursive fn SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67217 = true;
+            var jfirst_N67747 = true;
             loop {
-                if !jfirst_N67217 {
+                if !jfirst_N67747 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67217 = false;
+                jfirst_N67747 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_animationInterfaceArray, l_index, jm_getInstance_1__hI(jr_aget(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this), l_index), l_instanceId));
             if jexc != 0 { break; }

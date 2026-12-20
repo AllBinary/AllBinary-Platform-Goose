@@ -125,12 +125,12 @@ recursive fn GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this: i64, p_list: 
         var l_anyType: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71655 = true;
+            var jfirst_N80178 = true;
             loop {
-                if !jfirst_N71655 {
+                if !jfirst_N80178 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71655 = false;
+                jfirst_N80178 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_anyType = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

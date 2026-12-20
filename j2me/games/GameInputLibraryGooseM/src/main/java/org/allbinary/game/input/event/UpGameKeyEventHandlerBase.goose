@@ -85,9 +85,9 @@ recursive fn UpGameKeyEventHandlerBase__m_fireEvent_1__pO(this: i64, p_eventObje
     var l_eventObject: i64 = p_eventObject;
         if true {
             var l_index: i64 = jm_size_0(UpGameKeyEventHandlerBase__uget_list(this));
-            var jfirst_N67817 = true;
+            var jfirst_N68264 = true;
             loop {
-                jfirst_N67817 = false;
+                jfirst_N68264 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_playerGameInput: i64 = jr_aget(jgetf_objectArray(UpGameKeyEventHandlerBase__uget_list(this)), l_index);
@@ -131,12 +131,12 @@ recursive fn UpGameKeyEventHandlerBase__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68708 = true;
+            var jfirst_N69155 = true;
             loop {
-                if !jfirst_N68708 {
+                if !jfirst_N69155 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68708 = false;
+                jfirst_N69155 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             loop {
                 var l_eventListenerInterface: i64 = jm_get_1__hI(UpGameKeyEventHandlerBase__uget_list(this), l_index);

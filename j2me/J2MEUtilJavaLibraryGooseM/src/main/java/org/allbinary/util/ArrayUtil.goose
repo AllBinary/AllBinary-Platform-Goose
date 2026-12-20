@@ -140,12 +140,12 @@ recursive fn ArrayUtil__m_reverse_1__pA(this: i64, p_intArray: i64) -> i64 {
         var l_size: i64 = jidiv(l_length, 2);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68989 = true;
+            var jfirst_N70021 = true;
             loop {
-                if !jfirst_N68989 {
+                if !jfirst_N70021 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68989 = false;
+                jfirst_N70021 = false;
                 if !jt(jb(l_index <= l_size)) { break; }
             l_temp = jr_aget(l_intArray, l_index);
             if jexc != 0 { break; }
@@ -168,21 +168,21 @@ recursive fn ArrayUtil__m_flip_3__pAII(this: i64, p_intArray: i64, p_width: i64,
         var l_rowIndex: i64 = 0;
         if true {
             var l_y: i64 = 0;
-            var jfirst_N69392 = true;
+            var jfirst_N70424 = true;
             loop {
-                if !jfirst_N69392 {
+                if !jfirst_N70424 {
                     l_y = ji(l_y + 1);
                 }
-                jfirst_N69392 = false;
+                jfirst_N70424 = false;
                 if !jt(jb(l_y <= jidiv(l_length, 2))) { break; }
             if true {
                 var l_x: i64 = 0;
-                var jfirst_N69400 = true;
+                var jfirst_N70432 = true;
                 loop {
-                    if !jfirst_N69400 {
+                    if !jfirst_N70432 {
                         l_x = ji(l_x + 1);
                     }
-                    jfirst_N69400 = false;
+                    jfirst_N70432 = false;
                     if !jt(jb(l_x < l_width)) { break; }
                 l_rowIndex = (ji((ji(l_length - l_y)) * l_width));
                 l_index = ji(l_x + (ji(l_y * l_width)));
@@ -211,23 +211,23 @@ recursive fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: i64, p_twoD
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70112 = true;
+            var jfirst_N71144 = true;
             loop {
-                if !jfirst_N70112 {
+                if !jfirst_N71144 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70112 = false;
+                jfirst_N71144 = false;
                 if !jt(jb(l_index < l_endIndex)) { break; }
             jm_append_1__hS(l_stringBuffer, jgetf_BRACE_OPEN(l_commonSeps));
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N70159 = true;
+                var jfirst_N71191 = true;
                 loop {
-                    if !jfirst_N70159 {
+                    if !jfirst_N71191 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N70159 = false;
+                    jfirst_N71191 = false;
                     if !jt(jb(l_index2 < l_endIndex2)) { break; }
                 jm_appendint_1__hU(l_stringBuffer, ji(jr_aget(jr_aget(l_twoDimensionalIntArray, l_index), l_index2)));
                 if jexc != 0 { break; }
@@ -254,12 +254,12 @@ recursive fn ArrayUtil__m_toStringFromObjectArray_1__pA(this: i64, p_objectArray
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70661 = true;
+            var jfirst_N71693 = true;
             loop {
-                if !jfirst_N70661 {
+                if !jfirst_N71693 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70661 = false;
+                jfirst_N71693 = false;
                 if !jt(jb(l_index < jr_alen(l_objectArray))) { break; }
             jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jr_aget(l_objectArray, l_index)));
             if jexc != 0 { break; }
@@ -279,12 +279,12 @@ recursive fn ArrayUtil__m_toStringFromByteArray_1__pA(this: i64, p_byteArray: i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71041 = true;
+            var jfirst_N72073 = true;
             loop {
-                if !jfirst_N71041 {
+                if !jfirst_N72073 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71041 = false;
+                jfirst_N72073 = false;
                 if !jt(jb(l_index < jr_alen(l_byteArray))) { break; }
             jm_appendbyte_1__hI(l_stringBuffer, jr_aget(l_byteArray, l_index));
             if jexc != 0 { break; }

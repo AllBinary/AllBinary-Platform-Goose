@@ -58,12 +58,12 @@ recursive fn ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1_
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N68348 = true;
+            var jfirst_N69522 = true;
             loop {
-                if !jfirst_N68348 {
+                if !jfirst_N69522 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68348 = false;
+                jfirst_N69522 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_association: i64 = jr_aget(jgetf_objectArray(l_commandActionsList), l_index);
             if jexc != 0 { break; }

@@ -63,12 +63,12 @@ recursive fn GameKeyCompleteMotionGestureInputEventFactory__m_updateAll_0(this: 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jm_size_0(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this)) - 1);
-            var jfirst_N67515 = true;
+            var jfirst_N68532 = true;
             loop {
-                if !jfirst_N67515 {
+                if !jfirst_N68532 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67515 = false;
+                jfirst_N68532 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_gameKeyCompleteMotionGestureInputEvent: i64 = jr_aget(jgetf_objectArray(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this)), l_index);
             if jexc != 0 { break; }

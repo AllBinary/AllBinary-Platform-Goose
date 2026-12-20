@@ -48,7 +48,7 @@ recursive fn RandomPatrolAI__new_3(p_hashtable: i64, p_ownerLayerInterface: i64,
     return this;
 }
 recursive fn RandomPatrolAI__m_updateRandomDistance_0(this: i64) -> i64 {
-        RandomPatrolAI__uset_currentDistance(this, jm_getAbsoluteNextInt_1__hU(MyRandomFactory__s_getInstance_0(), jm_intValue_0(RandomPatrolAI__uget_maxDistance(this))));
+        RandomPatrolAI__uset_currentDistance(this, jm_getAbsoluteNextInt_1__hI(MyRandomFactory__s_getInstance_0(), jm_intValue_0(RandomPatrolAI__uget_maxDistance(this))));
         if jexc != 0 { return 0; }
     return 0;
 }

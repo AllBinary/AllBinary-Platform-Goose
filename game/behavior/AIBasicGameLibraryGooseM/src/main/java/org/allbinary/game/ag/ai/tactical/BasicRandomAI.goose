@@ -72,12 +72,12 @@ recursive fn BasicRandomAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager
                 var l_likelyhoodIntegerKeyArray: i64 = 0;
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N70758 = true;
+                    var jfirst_N78309 = true;
                     loop {
-                        if !jfirst_N70758 {
+                        if !jfirst_N78309 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N70758 = false;
+                        jfirst_N78309 = false;
                         if !jt(jb(l_index < l_size)) { break; }
                     var l_key: i64 = jr_aget(BasicRandomAI__uget_keyArray(this), l_index);
                     if jexc != 0 { break; }

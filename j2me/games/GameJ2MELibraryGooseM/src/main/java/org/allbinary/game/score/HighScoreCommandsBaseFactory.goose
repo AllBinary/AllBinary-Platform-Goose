@@ -48,12 +48,12 @@ recursive fn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this: i64,
     var l_command: i64 = p_command;
         if true {
             var l_index: i64 = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
-            var jfirst_N66586 = true;
+            var jfirst_N69178 = true;
             loop {
-                if !jfirst_N66586 {
+                if !jfirst_N69178 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66586 = false;
+                jfirst_N69178 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if jt(jb(l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index))) {
                 return 1;
@@ -68,12 +68,12 @@ recursive fn HighScoreCommandsBaseFactory__m_getIndex_1__pO(this: i64, p_command
     var l_command: i64 = p_command;
         if true {
             var l_index: i64 = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
-            var jfirst_N66789 = true;
+            var jfirst_N69381 = true;
             loop {
-                if !jfirst_N66789 {
+                if !jfirst_N69381 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66789 = false;
+                jfirst_N69381 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if jt(jb(l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index))) {
                 return l_index;

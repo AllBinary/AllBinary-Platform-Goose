@@ -1,0 +1,52 @@
+/*
+ * 
+ * To change this license header, choose License Headers in Project Properties. 
+ * To change this template file, choose Tools | Templates 
+ * and open the template in the editor.  
+ */
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.automation.actions.script
+
+// jclass JTreeInterfaceFactory extends Object
+// jfield JTreeInterfaceFactory jTreeInterface
+var JTreeInterfaceFactory__sinit: i64 = 0;
+var JTreeInterfaceFactory__sv_instance: i64 = 0;
+recursive fn JTreeInterfaceFactory__sget_instance() -> i64 { JTreeInterfaceFactory__clinit(); return JTreeInterfaceFactory__sv_instance; }
+recursive fn JTreeInterfaceFactory__sset_instance(v: i64) -> i64 { JTreeInterfaceFactory__clinit(); JTreeInterfaceFactory__sv_instance = v; return v; }
+recursive fn JTreeInterfaceFactory__clinit() -> i64 {
+    if JTreeInterfaceFactory__sinit != 0 { return 0; }
+    JTreeInterfaceFactory__sinit = 1;
+    Object__clinit();
+    JTreeInterfaceFactory__sv_instance = JTreeInterfaceFactory__new_0();
+    return 0;
+}
+recursive fn JTreeInterfaceFactory__initFields(this: i64) -> i64 {
+    return 0;
+}
+recursive fn JTreeInterfaceFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if jexc != 0 { return 0; }
+    return JTreeInterfaceFactory__initFields(this);
+}
+recursive fn JTreeInterfaceFactory__new_0() -> i64 {
+    JTreeInterfaceFactory__clinit();
+    let this = jnew(jcid_JTreeInterfaceFactory, jsize_JTreeInterfaceFactory);
+    JTreeInterfaceFactory__init_0(this);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn JTreeInterfaceFactory__s_getInstance_0() -> i64 {
+    JTreeInterfaceFactory__clinit();
+        return JTreeInterfaceFactory__sget_instance();
+    return 0;
+}
+recursive fn JTreeInterfaceFactory__m_set_1__pO(this: i64, p_jTreeInterface: i64) -> i64 {
+    var l_jTreeInterface: i64 = p_jTreeInterface;
+        JTreeInterfaceFactory__uset_jTreeInterface(this, l_jTreeInterface);
+    return 0;
+}
+recursive fn JTreeInterfaceFactory__m_getJTreeInterface_0(this: i64) -> i64 {
+        return JTreeInterfaceFactory__uget_jTreeInterface(this);
+    return 0;
+}
+

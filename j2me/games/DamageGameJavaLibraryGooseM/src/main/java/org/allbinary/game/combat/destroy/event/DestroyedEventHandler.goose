@@ -78,9 +78,9 @@ recursive fn DestroyedEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: 
     var l_eventObject: i64 = p_eventObject;
         if true {
             var l_index: i64 = jm_size_0(DestroyedEventHandler__uget_list(this));
-            var jfirst_N72314 = true;
+            var jfirst_N74345 = true;
             loop {
-                jfirst_N72314 = false;
+                jfirst_N74345 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_collidableDestroyableDamageableLayer: i64 = jr_aget(jgetf_objectArray(DestroyedEventHandler__uget_list(this)), l_index);

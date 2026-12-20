@@ -1,0 +1,62 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+// jpackage org.allbinary
+
+// jclass AndroidUtil extends Object
+var AndroidUtil__sinit: i64 = 0;
+var AndroidUtil__sv_NULL_ACTIVITY: i64 = 0;
+recursive fn AndroidUtil__sget_NULL_ACTIVITY() -> i64 { AndroidUtil__clinit(); return AndroidUtil__sv_NULL_ACTIVITY; }
+recursive fn AndroidUtil__sset_NULL_ACTIVITY(v: i64) -> i64 { AndroidUtil__clinit(); AndroidUtil__sv_NULL_ACTIVITY = v; return v; }
+var AndroidUtil__sv_version: i64 = 0;
+recursive fn AndroidUtil__sget_version() -> i64 { AndroidUtil__clinit(); return AndroidUtil__sv_version; }
+recursive fn AndroidUtil__sset_version(v: i64) -> i64 { AndroidUtil__clinit(); AndroidUtil__sv_version = v; return v; }
+recursive fn AndroidUtil__clinit() -> i64 {
+    if AndroidUtil__sinit != 0 { return 0; }
+    AndroidUtil__sinit = 1;
+    Object__clinit();
+    AndroidUtil__sv_NULL_ACTIVITY = Activity__new_0();
+    AndroidUtil__sv_version = Integer__s_parseInt_1__hU(jgetf_SDK(Build__sget_VERSION()));
+    return 0;
+}
+recursive fn AndroidUtil__initFields(this: i64) -> i64 {
+    return 0;
+}
+recursive fn AndroidUtil__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if jexc != 0 { return 0; }
+    return AndroidUtil__initFields(this);
+}
+recursive fn AndroidUtil__new_0() -> i64 {
+    AndroidUtil__clinit();
+    let this = jnew(jcid_AndroidUtil, jsize_AndroidUtil);
+    AndroidUtil__init_0(this);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn AndroidUtil__s_isMemoryRestrictive_0() -> i64 {
+    AndroidUtil__clinit();
+        if jt(jb(AndroidUtil__sget_version() < 30)) {
+            return 1;
+        }
+        return 0;
+    return 0;
+}
+recursive fn AndroidUtil__s_isAndroid_0() -> i64 {
+    AndroidUtil__clinit();
+        return 1;
+    return 0;
+}
+

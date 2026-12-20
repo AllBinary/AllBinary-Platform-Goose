@@ -61,12 +61,12 @@ recursive fn InputFactory__init_0(this: i64) -> i64 {
         var l_size: i64 = jr_alen(InputFactory__uget_inputIntegerArray(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67233 = true;
+            var jfirst_N68488 = true;
             loop {
-                if !jfirst_N67233 {
+                if !jfirst_N68488 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67233 = false;
+                jfirst_N68488 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(InputFactory__uget_inputIntegerArray(this), l_index, InputFactory__uget_NO_INPUT(this));
             if jexc != 0 { break; }

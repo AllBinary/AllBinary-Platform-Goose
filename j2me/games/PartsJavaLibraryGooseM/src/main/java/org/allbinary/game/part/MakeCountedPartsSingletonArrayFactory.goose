@@ -58,12 +58,12 @@ recursive fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this: i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68476 = true;
+            var jfirst_N69594 = true;
             loop {
-                if !jfirst_N68476 {
+                if !jfirst_N69594 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68476 = false;
+                jfirst_N69594 = false;
                 if !jt(jb(l_index < jr_alen(l_partInterfaceArray))) { break; }
             jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), jr_aget(l_partInterfaceArray, l_index));
             if jexc != 0 { break; }
@@ -77,12 +77,12 @@ recursive fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this: i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68728 = true;
+            var jfirst_N69846 = true;
             loop {
-                if !jfirst_N68728 {
+                if !jfirst_N69846 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68728 = false;
+                jfirst_N69846 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index);
             if jexc != 0 { break; }
@@ -110,12 +110,12 @@ recursive fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this: i64
         var l_newSize: i64 = jr_alen(l_newPartInterfaceArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69331 = true;
+            var jfirst_N70449 = true;
             loop {
-                if !jfirst_N69331 {
+                if !jfirst_N70449 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69331 = false;
+                jfirst_N70449 = false;
                 if !jt(jb(l_index < l_newSize)) { break; }
             jr_aset(l_newPartInterfaceArray, l_index, jm_get_1__hI(MakeCountedPartsSingletonArrayFactory__uget_list(this), l_index));
             if jexc != 0 { break; }

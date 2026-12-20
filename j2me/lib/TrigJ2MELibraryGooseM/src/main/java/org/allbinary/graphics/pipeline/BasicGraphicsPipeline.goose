@@ -64,12 +64,12 @@ recursive fn BasicGraphicsPipeline__m_translate_2__pII(this: i64, p_x: i64, p_y:
         var l_secondPoint: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66748 = true;
+            var jfirst_N67185 = true;
             loop {
-                if !jfirst_N66748 {
+                if !jfirst_N67185 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66748 = false;
+                jfirst_N67185 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index);
             if jexc != 0 { break; }
@@ -109,12 +109,12 @@ recursive fn BasicGraphicsPipeline__m_rotate_1__pI(this: i64, p_angle: i64) -> i
         var l_cos: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67594 = true;
+            var jfirst_N68031 = true;
             loop {
-                if !jfirst_N67594 {
+                if !jfirst_N68031 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67594 = false;
+                jfirst_N68031 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index);
             if jexc != 0 { break; }
@@ -157,12 +157,12 @@ recursive fn BasicGraphicsPipeline__m_mirror_1__pI(this: i64, p_width: i64) -> i
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68575 = true;
+            var jfirst_N69012 = true;
             loop {
-                if !jfirst_N68575 {
+                if !jfirst_N69012 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68575 = false;
+                jfirst_N69012 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index);
             if jexc != 0 { break; }

@@ -55,12 +55,12 @@ recursive fn SmallLongFactory__m_initWithRange_2__pII(this: i64, p_value: i64, p
     var l_negativeValue: i64 = p_negativeValue;
         if true {
             var l_index: i64 = ji(l_value - 1);
-            var jfirst_N66110 = true;
+            var jfirst_N66454 = true;
             loop {
-                if !jfirst_N66110 {
+                if !jfirst_N66454 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66110 = false;
+                jfirst_N66454 = false;
                 if !jt(jb(l_index >= SmallLongFactory__uget_lastMin(this))) { break; }
             jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), ji(l_index + SmallLongFactory__uget_NEGATIVE_MAX(this)), Long__new_1(l_index));
             if jexc != 0 { break; }
@@ -69,12 +69,12 @@ recursive fn SmallLongFactory__m_initWithRange_2__pII(this: i64, p_value: i64, p
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_negativeValue - 1);
-            var jfirst_N66271 = true;
+            var jfirst_N66615 = true;
             loop {
-                if !jfirst_N66271 {
+                if !jfirst_N66615 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66271 = false;
+                jfirst_N66615 = false;
                 if !jt(jb(l_index >= SmallLongFactory__uget_lastNegativeMin(this))) { break; }
             jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index, Long__new_1(ji(0 - l_index)));
             if jexc != 0 { break; }
@@ -95,12 +95,12 @@ recursive fn SmallLongFactory__m_init_0(this: i64) -> i64 {
             if jt(jb(jt(jb(SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this))) || jt(jb(SmallLongFactory__uget_lastNegativeMin(this) < SmallLongFactory__uget_NEGATIVE_MAX(this))))) {
                 if true {
                     var l_index: i64 = ji(SmallLongFactory__uget_POSITIVE_MAX(this) - 1);
-                    var jfirst_N66731 = true;
+                    var jfirst_N67075 = true;
                     loop {
-                        if !jfirst_N66731 {
+                        if !jfirst_N67075 {
                             l_index = ji(l_index - 1);
                         }
-                        jfirst_N66731 = false;
+                        jfirst_N67075 = false;
                         if !jt(jb(l_index >= SmallLongFactory__uget_lastMin(this))) { break; }
                     jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), ji(l_index + SmallLongFactory__uget_NEGATIVE_MAX(this)), Long__new_1(l_index));
                     if jexc != 0 { break; }
@@ -109,12 +109,12 @@ recursive fn SmallLongFactory__m_init_0(this: i64) -> i64 {
                 if jexc != 0 { return 0; }
                 if true {
                     var l_index: i64 = ji(SmallLongFactory__uget_NEGATIVE_MAX(this) - 1);
-                    var jfirst_N66895 = true;
+                    var jfirst_N67239 = true;
                     loop {
-                        if !jfirst_N66895 {
+                        if !jfirst_N67239 {
                             l_index = ji(l_index - 1);
                         }
-                        jfirst_N66895 = false;
+                        jfirst_N67239 = false;
                         if !jt(jb(l_index >= SmallLongFactory__uget_lastNegativeMin(this))) { break; }
                     jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index, Long__new_1(ji(0 - l_index)));
                     if jexc != 0 { break; }

@@ -46,12 +46,12 @@ recursive fn PaintableComposite__m_paint_1__pO(this: i64, p_graphics: i64) -> i6
     var l_graphics: i64 = p_graphics;
         if true {
             var l_index: i64 = ji(jr_alen(PaintableComposite__uget_paintableArray(this)) - 1);
-            var jfirst_N66332 = true;
+            var jfirst_N66519 = true;
             loop {
-                if !jfirst_N66332 {
+                if !jfirst_N66519 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66332 = false;
+                jfirst_N66519 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
             if jexc != 0 { break; }
@@ -64,12 +64,12 @@ recursive fn PaintableComposite__m_paintThreed_1__pO(this: i64, p_graphics: i64)
     var l_graphics: i64 = p_graphics;
         if true {
             var l_index: i64 = ji(jr_alen(PaintableComposite__uget_paintableArray(this)) - 1);
-            var jfirst_N66535 = true;
+            var jfirst_N66722 = true;
             loop {
-                if !jfirst_N66535 {
+                if !jfirst_N66722 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N66535 = false;
+                jfirst_N66722 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
             if jexc != 0 { break; }

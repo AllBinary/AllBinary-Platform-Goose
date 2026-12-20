@@ -66,7 +66,7 @@ recursive fn LevelLayersFinder__m_get_1__pO(this: i64, p_hashtable: i64) -> i64 
             if jexc != 0 { break; }
             l_integerCanBeNull = jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID());
             if jexc != 0 { break; }
-            l_cachedIntegerCanBeNull = jm_getAt_1__hU(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull));
+            l_cachedIntegerCanBeNull = jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull));
             if jexc != 0 { break; }
             if jt(jnot(jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull))) {
                 jm_add_1__hO(l_list, l_cachedIntegerCanBeNull);

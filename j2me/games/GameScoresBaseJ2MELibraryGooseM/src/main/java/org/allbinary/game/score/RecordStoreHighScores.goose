@@ -133,7 +133,7 @@ recursive fn RecordStoreHighScores__m_addHighScore_1__pO(this: i64, p_newHighSco
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N70317 = jexc;
+            let jsave_N74249 = jexc;
             jexc = 0;
             loop {
                 if jt(jb(l_recordStore != 0)) {
@@ -151,7 +151,7 @@ recursive fn RecordStoreHighScores__m_addHighScore_1__pO(this: i64, p_newHighSco
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N70317; }
+            if jexc == 0 { jexc = jsave_N74249; }
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -212,7 +212,7 @@ recursive fn RecordStoreHighScores__m_removeLowestHighScore_0(this: i64) -> i64 
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N71399 = jexc;
+            let jsave_N75331 = jexc;
             jexc = 0;
             loop {
                 if jt(jb(l_recordStore != 0)) {
@@ -230,7 +230,7 @@ recursive fn RecordStoreHighScores__m_removeLowestHighScore_0(this: i64) -> i64 
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N71399; }
+            if jexc == 0 { jexc = jsave_N75331; }
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -271,12 +271,12 @@ recursive fn RecordStoreHighScores__m_load_0(this: i64) -> i64 {
                         var l_lastIndex: i64 = l_size;
                         if true {
                             var l_index: i64 = 0;
-                            var jfirst_N73993 = true;
+                            var jfirst_N77925 = true;
                             loop {
-                                if !jfirst_N73993 {
+                                if !jfirst_N77925 {
                                     l_index = ji(l_index + 1);
                                 }
-                                jfirst_N73993 = false;
+                                jfirst_N77925 = false;
                                 if !jt(jb(l_index < l_size)) { break; }
                             var l_highScore: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
                             if jexc != 0 { break; }
@@ -330,7 +330,7 @@ recursive fn RecordStoreHighScores__m_load_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N72962 = jexc;
+            let jsave_N76894 = jexc;
             jexc = 0;
             loop {
                 if jt(jb(l_recordStore != 0)) {
@@ -348,7 +348,7 @@ recursive fn RecordStoreHighScores__m_load_0(this: i64) -> i64 {
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N72962; }
+            if jexc == 0 { jexc = jsave_N76894; }
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -377,12 +377,12 @@ recursive fn RecordStoreHighScores__m_isBestScore_1__pO(this: i64, p_newHighScor
                 if jexc != 0 { break; }
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N75216 = true;
+                    var jfirst_N79148 = true;
                     loop {
-                        if !jfirst_N75216 {
+                        if !jfirst_N79148 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N75216 = false;
+                        jfirst_N79148 = false;
                         if !jt(jb(l_index < l_size)) { break; }
                     var l_highScore: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
                     if jexc != 0 { break; }
@@ -422,12 +422,12 @@ recursive fn RecordStoreHighScores__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N75967 = true;
+            var jfirst_N79899 = true;
             loop {
-                if !jfirst_N75967 {
+                if !jfirst_N79899 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N75967 = false;
+                jfirst_N79899 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_highScore: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

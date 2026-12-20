@@ -108,12 +108,12 @@ recursive fn ScrollCurrentSelectionForm__m_processHorizontalForm_0(this: i64) ->
         var l_item: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69746 = true;
+            var jfirst_N75104 = true;
             loop {
-                if !jfirst_N69746 {
+                if !jfirst_N75104 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69746 = false;
+                jfirst_N75104 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_item = jm_get_1__hI(this, l_index);
             if jexc != 0 { break; }
@@ -141,12 +141,12 @@ recursive fn ScrollCurrentSelectionForm__m_processVerticalForm_0(this: i64) -> i
         var l_item2: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70303 = true;
+            var jfirst_N75661 = true;
             loop {
-                if !jfirst_N70303 {
+                if !jfirst_N75661 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70303 = false;
+                jfirst_N75661 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_item2 = jm_get_1__hI(this, l_index);
             if jexc != 0 { break; }
@@ -229,12 +229,12 @@ recursive fn ScrollCurrentSelectionForm__m_paint_1__pO(this: i64, p_graphics: i6
             var l_item: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N71759 = true;
+                var jfirst_N77117 = true;
                 loop {
-                    if !jfirst_N71759 {
+                    if !jfirst_N77117 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71759 = false;
+                    jfirst_N77117 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_item = jm_get_1__hI(this, l_index);
                 if jexc != 0 { break; }

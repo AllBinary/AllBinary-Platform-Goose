@@ -51,12 +51,12 @@ recursive fn CompoundAnimationInterfaceFactory__m_getInstance_1__pI(this: i64, p
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66682 = true;
+            var jfirst_N67160 = true;
             loop {
-                if !jfirst_N66682 {
+                if !jfirst_N67160 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66682 = false;
+                jfirst_N67160 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_animationInterfaceArray, l_index, jm_getInstance_1__hI(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_instanceId));
             if jexc != 0 { break; }
@@ -85,12 +85,12 @@ recursive fn CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(this: i6
         var l_size: i64 = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67210 = true;
+            var jfirst_N67688 = true;
             loop {
-                if !jfirst_N67210 {
+                if !jfirst_N67688 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67210 = false;
+                jfirst_N67688 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties);
             if jexc != 0 { break; }

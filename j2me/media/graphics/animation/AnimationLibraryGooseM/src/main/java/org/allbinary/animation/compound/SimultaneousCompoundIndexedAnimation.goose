@@ -48,9 +48,9 @@ recursive fn SimultaneousCompoundIndexedAnimation__m_setFrame_1__pI(this: i64, p
         var l_indexedAnimation: i64 = 0;
         if true {
             var l_index: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
-            var jfirst_N67421 = true;
+            var jfirst_N68138 = true;
             loop {
-                jfirst_N67421 = false;
+                jfirst_N68138 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_indexedAnimation = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index);
             if jexc != 0 { break; }
@@ -77,9 +77,9 @@ recursive fn SimultaneousCompoundIndexedAnimation__m_previousFrame_0(this: i64) 
         var l_indexedAnimation: i64 = 0;
         if true {
             var l_index: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
-            var jfirst_N67908 = true;
+            var jfirst_N68625 = true;
             loop {
-                jfirst_N67908 = false;
+                jfirst_N68625 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_indexedAnimation = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index);
             if jexc != 0 { break; }
@@ -101,9 +101,9 @@ recursive fn SimultaneousCompoundIndexedAnimation__m_getSequence_0(this: i64) ->
 recursive fn SimultaneousCompoundIndexedAnimation__m_nextFrame_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
-            var jfirst_N68212 = true;
+            var jfirst_N68929 = true;
             loop {
-                jfirst_N68212 = false;
+                jfirst_N68929 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jm_nextFrame_0(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index));
             if jexc != 0 { break; }
@@ -119,12 +119,12 @@ recursive fn SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(this: i64, 
         var l_size: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68410 = true;
+            var jfirst_N69127 = true;
             loop {
-                if !jfirst_N68410 {
+                if !jfirst_N69127 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68410 = false;
+                jfirst_N69127 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y);
             if jexc != 0 { break; }
@@ -141,12 +141,12 @@ recursive fn SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(thi
         var l_size: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68691 = true;
+            var jfirst_N69408 = true;
             loop {
-                if !jfirst_N68691 {
+                if !jfirst_N69408 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68691 = false;
+                jfirst_N69408 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z);
             if jexc != 0 { break; }

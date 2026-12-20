@@ -77,12 +77,12 @@ recursive fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_
             var l_size: i64 = jr_alen(l_points);
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N68011 = true;
+                var jfirst_N69311 = true;
                 loop {
-                    if !jfirst_N68011 {
+                    if !jfirst_N69311 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68011 = false;
+                    jfirst_N69311 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
                 if jexc != 0 { break; }

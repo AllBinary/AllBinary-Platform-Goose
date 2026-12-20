@@ -107,7 +107,7 @@ recursive fn NumberTextFieldItemValidator__m_toList_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if jt(jb(jt(jb(l_textLength > 0)) && jt(jb(l_textLength < NumberTextFieldItemValidator__uget_maxChars(this))))) {
             loop {
-                var l_number: i64 = jm_createInstance_1__hU(l_smallIntegerSingletonFactory, Integer__s_parseInt_1__hS(jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this))));
+                var l_number: i64 = jm_createInstance_1__hI(l_smallIntegerSingletonFactory, Integer__s_parseInt_1__hS(jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this))));
                 if jexc != 0 { break; }
                 if jt(jb(jm_intValue_0(l_number) > NumberTextFieldItemValidator__uget_min(this))) {
                     jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));

@@ -55,12 +55,12 @@ recursive fn IntPermutationVisitor__m_print_2__pAO(this: i64, p_data: i64, p_str
         var l_size: i64 = jr_alen(l_data);
         if true {
             var l_i: i64 = 0;
-            var jfirst_N66688 = true;
+            var jfirst_N67422 = true;
             loop {
-                if !jfirst_N66688 {
+                if !jfirst_N67422 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N66688 = false;
+                jfirst_N67422 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             jm_appendint_1__hI(l_stringBuilder, jr_aget(l_data, l_i));
             if jexc != 0 { break; }

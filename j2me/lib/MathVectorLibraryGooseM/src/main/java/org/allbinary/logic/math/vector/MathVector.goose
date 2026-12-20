@@ -1,0 +1,59 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.math.vector
+
+// jclass MathVector extends Object implements MathVectorInterface
+// jfield MathVector magnitudeBasicDecimal direction resultBasicDecimal
+var MathVector__sinit: i64 = 0;
+recursive fn MathVector__clinit() -> i64 {
+    if MathVector__sinit != 0 { return 0; }
+    MathVector__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+recursive fn MathVector__initFields(this: i64) -> i64 {
+    return 0;
+}
+recursive fn MathVector__init_2(this: i64, p_magnitudeBasicDecimal: i64, p_direction: i64) -> i64 {
+    var l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
+    var l_direction: i64 = p_direction;
+    Object__init_0(this);
+    if jexc != 0 { return 0; }
+    MathVector__initFields(this);
+        MathVector__uset_magnitudeBasicDecimal(this, l_magnitudeBasicDecimal);
+        MathVector__uset_direction(this, l_direction);
+    return 0;
+}
+recursive fn MathVector__new_2(p_magnitudeBasicDecimal: i64, p_direction: i64) -> i64 {
+    MathVector__clinit();
+    let this = jnew(jcid_MathVector, jsize_MathVector);
+    MathVector__init_2(this, p_magnitudeBasicDecimal, p_direction);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn MathVector__m_getMagnitude_0(this: i64) -> i64 {
+        return MathVector__uget_magnitudeBasicDecimal(this);
+    return 0;
+}
+recursive fn MathVector__m_getDirection_0(this: i64) -> i64 {
+        return MathVector__uget_direction(this);
+    return 0;
+}
+recursive fn MathVector__m_getResult_0(this: i64) -> i64 {
+        return MathVector__uget_resultBasicDecimal(this);
+    return 0;
+}
+

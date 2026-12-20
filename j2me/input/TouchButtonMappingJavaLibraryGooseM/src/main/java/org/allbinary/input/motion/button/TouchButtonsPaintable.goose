@@ -57,9 +57,9 @@ recursive fn TouchButtonsPaintable__m_paint_1__pO(this: i64, p_graphics: i64) ->
         var l_touchButton: i64 = 0;
         if true {
             var l_index: i64 = jm_size_0(l_list);
-            var jfirst_N68265 = true;
+            var jfirst_N68982 = true;
             loop {
-                jfirst_N68265 = false;
+                jfirst_N68982 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -70,9 +70,9 @@ recursive fn TouchButtonsPaintable__m_paint_1__pO(this: i64, p_graphics: i64) ->
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = jm_size_0(l_list);
-            var jfirst_N68424 = true;
+            var jfirst_N69141 = true;
             loop {
-                jfirst_N68424 = false;
+                jfirst_N69141 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

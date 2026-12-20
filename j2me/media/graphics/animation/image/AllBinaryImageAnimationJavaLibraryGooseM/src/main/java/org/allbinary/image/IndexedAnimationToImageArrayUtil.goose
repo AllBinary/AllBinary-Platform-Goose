@@ -49,12 +49,12 @@ recursive fn IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width: i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67072 = true;
+            var jfirst_N71261 = true;
             loop {
-                if !jfirst_N67072 {
+                if !jfirst_N71261 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67072 = false;
+                jfirst_N71261 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_setFrame_1__hI(l_sequentialAnimationInterface, l_index);
             if jexc != 0 { break; }

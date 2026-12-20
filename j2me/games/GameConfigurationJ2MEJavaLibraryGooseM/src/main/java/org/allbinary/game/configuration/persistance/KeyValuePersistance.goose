@@ -86,12 +86,12 @@ recursive fn KeyValuePersistance__m_loadAllSize_2__pOI(this: i64, p_abeClientInf
                     if jexc != 0 { break; }
                     if true {
                         var l_index: i64 = 0;
-                        var jfirst_N69214 = true;
+                        var jfirst_N72872 = true;
                         loop {
-                            if !jfirst_N69214 {
+                            if !jfirst_N72872 {
                                 l_index = ji(l_index + 1);
                             }
-                            jfirst_N69214 = false;
+                            jfirst_N72872 = false;
                             if !jt(jb(l_index < l_size)) { break; }
                         l_name = jm_readUTF_0(l_inputStream);
                         if jexc != 0 { break; }
@@ -120,7 +120,7 @@ recursive fn KeyValuePersistance__m_loadAllSize_2__pOI(this: i64, p_abeClientInf
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N68242 = jexc;
+            let jsave_N71900 = jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)));
@@ -128,7 +128,7 @@ recursive fn KeyValuePersistance__m_loadAllSize_2__pOI(this: i64, p_abeClientInf
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N68242; }
+            if jexc == 0 { jexc = jsave_N71900; }
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -155,12 +155,12 @@ recursive fn KeyValuePersistance__m_save_2__pOO(this: i64, p_abeClientInformatio
             var l_size: i64 = jr_alen(l_objectArray);
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N70346 = true;
+                var jfirst_N74004 = true;
                 loop {
-                    if !jfirst_N70346 {
+                    if !jfirst_N74004 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70346 = false;
+                    jfirst_N74004 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jm_writeUTF_1__hO(l_outputStream, jr_aget(l_objectArray, l_index));
                 if jexc != 0 { break; }
@@ -190,7 +190,7 @@ recursive fn KeyValuePersistance__m_save_2__pOO(this: i64, p_abeClientInformatio
             if jexc != 0 { return 0; }
         }
         if true {
-            let jsave_N69687 = jexc;
+            let jsave_N73345 = jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)));
@@ -198,7 +198,7 @@ recursive fn KeyValuePersistance__m_save_2__pOO(this: i64, p_abeClientInformatio
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N69687; }
+            if jexc == 0 { jexc = jsave_N73345; }
         }
         if jexc != 0 { return 0; }
     return 0;

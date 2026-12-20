@@ -63,12 +63,12 @@ recursive fn AngleFactory__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 1;
-            var jfirst_N67662 = true;
+            var jfirst_N68529 = true;
             loop {
-                if !jfirst_N67662 {
+                if !jfirst_N68529 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67662 = false;
+                jfirst_N68529 = false;
                 if !jt(jb(l_index < 90)) { break; }
             jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)));
             if jexc != 0 { break; }
@@ -81,12 +81,12 @@ recursive fn AngleFactory__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 91;
-            var jfirst_N67897 = true;
+            var jfirst_N68764 = true;
             loop {
-                if !jfirst_N67897 {
+                if !jfirst_N68764 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67897 = false;
+                jfirst_N68764 = false;
                 if !jt(jb(l_index < 180)) { break; }
             jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)));
             if jexc != 0 { break; }
@@ -99,12 +99,12 @@ recursive fn AngleFactory__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 181;
-            var jfirst_N68132 = true;
+            var jfirst_N68999 = true;
             loop {
-                if !jfirst_N68132 {
+                if !jfirst_N68999 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68132 = false;
+                jfirst_N68999 = false;
                 if !jt(jb(l_index < 270)) { break; }
             jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)));
             if jexc != 0 { break; }
@@ -117,12 +117,12 @@ recursive fn AngleFactory__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 271;
-            var jfirst_N68367 = true;
+            var jfirst_N69234 = true;
             loop {
-                if !jfirst_N68367 {
+                if !jfirst_N69234 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68367 = false;
+                jfirst_N69234 = false;
                 if !jt(jb(l_index < l_total)) { break; }
             jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)));
             if jexc != 0 { break; }
@@ -173,12 +173,12 @@ recursive fn AngleFactory__s_main_1__pA(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69283 = true;
+            var jfirst_N70150 = true;
             loop {
-                if !jfirst_N69283 {
+                if !jfirst_N70150 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69283 = false;
+                jfirst_N70150 = false;
                 if !jt(jb(l_index < 360)) { break; }
             jm_append_1__hS(jm_appendshort_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_index), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_getValue_0(jm_getClosestDirection_1__hI(l_angleFactory, l_index))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
             if jexc != 0 { break; }

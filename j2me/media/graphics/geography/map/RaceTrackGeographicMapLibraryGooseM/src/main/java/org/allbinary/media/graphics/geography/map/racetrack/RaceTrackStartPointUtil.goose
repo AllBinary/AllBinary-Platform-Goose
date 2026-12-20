@@ -1,0 +1,56 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.graphics.geography.map.racetrack
+
+// jclass RaceTrackStartPointUtil extends Object
+var RaceTrackStartPointUtil__sinit: i64 = 0;
+recursive fn RaceTrackStartPointUtil__clinit() -> i64 {
+    if RaceTrackStartPointUtil__sinit != 0 { return 0; }
+    RaceTrackStartPointUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+recursive fn RaceTrackStartPointUtil__initFields(this: i64) -> i64 {
+    return 0;
+}
+recursive fn RaceTrackStartPointUtil__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if jexc != 0 { return 0; }
+    return RaceTrackStartPointUtil__initFields(this);
+}
+recursive fn RaceTrackStartPointUtil__new_0() -> i64 {
+    RaceTrackStartPointUtil__clinit();
+    let this = jnew(jcid_RaceTrackStartPointUtil, jsize_RaceTrackStartPointUtil);
+    RaceTrackStartPointUtil__init_0(this);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn RaceTrackStartPointUtil__s_get_3__pOOI(p_geographicMapInterface: i64, p_pathFindingInfo: i64, p_index: i64) -> i64 {
+    RaceTrackStartPointUtil__clinit();
+    var l_geographicMapInterface: i64 = p_geographicMapInterface;
+    var l_pathFindingInfo: i64 = p_pathFindingInfo;
+    var l_index: i64 = p_index;
+        var l_list: i64 = jm_getStartPathFindingNodeList_0(l_pathFindingInfo);
+        if jexc != 0 { return 0; }
+        var l_startPathFindingNode: i64 = jm_get_1__hI(l_list, l_index);
+        if jexc != 0 { return 0; }
+        var l_geographicMapCellPosition: i64 = jgetf_geographicMapCellPosition(l_startPathFindingNode);
+        var l_point: i64 = jm_getPoint_0(l_geographicMapCellPosition);
+        if jexc != 0 { return 0; }
+        return jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_point), ji(jm_getY_0(l_point) + jm_getHalfCellHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))));
+    return 0;
+}
+

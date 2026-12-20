@@ -116,12 +116,12 @@ recursive fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: i64, p_g
         var l_size2: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71762 = true;
+            var jfirst_N73813 = true;
             loop {
-                if !jfirst_N71762 {
+                if !jfirst_N73813 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71762 = false;
+                jfirst_N73813 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_list = jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index);
             if jexc != 0 { break; }
@@ -129,7 +129,7 @@ recursive fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: i64, p_g
             if jexc != 0 { break; }
             jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
             if jexc != 0 { break; }
-            l_actionString = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1(l_stringMaker, jr_strOf(jr_aget(l_inputInfo, l_index))), jgetf_COLON(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))));
+            l_actionString = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_aget(l_inputInfo, l_index)), jgetf_COLON(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))));
             if jexc != 0 { break; }
             jr_aset(jgetf_actionStringArray(l_updateMyFontProperties), l_index, l_actionString);
             if jexc != 0 { break; }
@@ -149,12 +149,12 @@ recursive fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: i64, p_g
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N72557 = true;
+                var jfirst_N74608 = true;
                 loop {
-                    if !jfirst_N72557 {
+                    if !jfirst_N74608 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N72557 = false;
+                    jfirst_N74608 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 l_input = jr_aget(jgetf_objectArray(l_list), l_index2);
                 if jexc != 0 { break; }
@@ -214,12 +214,12 @@ recursive fn InputMappingHelpPaintable__m_update_2__pOO(this: i64, p_selectedGam
         var l_list: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74244 = true;
+            var jfirst_N76295 = true;
             loop {
-                if !jfirst_N74244 {
+                if !jfirst_N76295 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74244 = false;
+                jfirst_N76295 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameInputMapping = jr_aget(InputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index);
             if jexc != 0 { break; }
@@ -233,12 +233,12 @@ recursive fn InputMappingHelpPaintable__m_update_2__pOO(this: i64, p_selectedGam
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N74472 = true;
+                var jfirst_N76523 = true;
                 loop {
-                    if !jfirst_N74472 {
+                    if !jfirst_N76523 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N74472 = false;
+                    jfirst_N76523 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 jr_aset(jr_aget(l_inputBasicColorArray, l_index), l_index2, InputMappingHelpPaintable__uget_basicColor(this));
                 if jexc != 0 { break; }
@@ -290,12 +290,12 @@ recursive fn InputMappingHelpPaintable__m_get_1__pO(this: i64, p_keyList: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N75661 = true;
+            var jfirst_N77712 = true;
             loop {
-                if !jfirst_N75661 {
+                if !jfirst_N77712 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N75661 = false;
+                jfirst_N77712 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_key = jr_aget(jgetf_objectArray(l_keyList), l_index);
             if jexc != 0 { break; }
@@ -343,12 +343,12 @@ recursive fn InputMappingHelpPaintable__m_paint_1__pO(this: i64, p_graphics: i64
         var l_beginWidth: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N76695 = true;
+            var jfirst_N78746 = true;
             loop {
-                if !jfirst_N76695 {
+                if !jfirst_N78746 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N76695 = false;
+                jfirst_N78746 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_y = ji((ji(l_index + 3)) * jgetf_charHeight(InputMappingHelpPaintable__uget_updateMyFontProperties(this)));
             l_deltaX = 0;
@@ -368,12 +368,12 @@ recursive fn InputMappingHelpPaintable__m_paint_1__pO(this: i64, p_graphics: i64
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N77157 = true;
+                var jfirst_N79208 = true;
                 loop {
-                    if !jfirst_N77157 {
+                    if !jfirst_N79208 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N77157 = false;
+                    jfirst_N79208 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 l_input = jr_aget(jgetf_objectArray(l_list), l_index2);
                 if jexc != 0 { break; }

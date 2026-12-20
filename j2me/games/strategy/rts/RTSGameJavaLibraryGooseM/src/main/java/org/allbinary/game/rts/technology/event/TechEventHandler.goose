@@ -1,0 +1,58 @@
+/*
+ * 
+ * AllBinary Open License Version 1 
+ * Copyright (c) 2002 AllBinary 
+ *  
+ * By agreeing to this license you and any business entity you represent are 
+ * legally bound to the AllBinary Open License Version 1 legal agreement. 
+ *  
+ * You may obtain the AllBinary Open License Version 1 legal agreement from 
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+ *  
+ * Created By: Travis Berthelot  
+ */
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.rts.technology.event
+
+// jclass TechEventHandler extends BasicEventHandler
+var TechEventHandler__sinit: i64 = 0;
+var TechEventHandler__sv_eventHandler: i64 = 0;
+recursive fn TechEventHandler__sget_eventHandler() -> i64 { TechEventHandler__clinit(); return TechEventHandler__sv_eventHandler; }
+recursive fn TechEventHandler__sset_eventHandler(v: i64) -> i64 { TechEventHandler__clinit(); TechEventHandler__sv_eventHandler = v; return v; }
+recursive fn TechEventHandler__clinit() -> i64 {
+    if TechEventHandler__sinit != 0 { return 0; }
+    TechEventHandler__sinit = 1;
+    BasicEventHandler__clinit();
+    TechEventHandler__sv_eventHandler = TechEventHandler__new_0();
+    return 0;
+}
+recursive fn TechEventHandler__initFields(this: i64) -> i64 {
+    return 0;
+}
+recursive fn TechEventHandler__init_0(this: i64) -> i64 {
+    BasicEventHandler__init_0(this);
+    if jexc != 0 { return 0; }
+    TechEventHandler__initFields(this);
+    return 0;
+}
+recursive fn TechEventHandler__new_0() -> i64 {
+    TechEventHandler__clinit();
+    let this = jnew(jcid_TechEventHandler, jsize_TechEventHandler);
+    TechEventHandler__init_0(this);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn TechEventHandler__s_getInstance_0() -> i64 {
+    TechEventHandler__clinit();
+        return TechEventHandler__sget_eventHandler();
+    return 0;
+}
+recursive fn TechEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+    var l_eventObject: i64 = p_eventObject;
+    var l_eventListenerInterface: i64 = p_eventListenerInterface;
+        var l_techEventListenerInterface: i64 = (l_eventListenerInterface);
+        jm_onTechEvent_1__hO(l_techEventListenerInterface, l_eventObject);
+        if jexc != 0 { return 0; }
+    return 0;
+}
+

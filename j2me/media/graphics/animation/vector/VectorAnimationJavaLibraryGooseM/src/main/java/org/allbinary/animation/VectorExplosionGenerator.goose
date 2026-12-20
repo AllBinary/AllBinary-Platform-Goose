@@ -68,12 +68,12 @@ recursive fn VectorExplosionGenerator__m_createList_3__pOIO(this: i64, p_list: i
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66975 = true;
+            var jfirst_N67412 = true;
             loop {
-                if !jfirst_N66975 {
+                if !jfirst_N67412 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66975 = false;
+                jfirst_N67412 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_point = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -170,12 +170,12 @@ recursive fn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this: i64
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N68937 = true;
+                var jfirst_N69374 = true;
                 loop {
-                    if !jfirst_N68937 {
+                    if !jfirst_N69374 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N68937 = false;
+                    jfirst_N69374 = false;
                     if !jt(jb(l_index2 < l_size)) { break; }
                 jm_add_1__hU(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_sectionBasicArrayList), l_index2));
                 if jexc != 0 { break; }
@@ -206,12 +206,12 @@ recursive fn VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA(this: 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69585 = true;
+            var jfirst_N70022 = true;
             loop {
-                if !jfirst_N69585 {
+                if !jfirst_N70022 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69585 = false;
+                jfirst_N70022 = false;
                 if !jt(jb(l_index < jr_alen(l_points))) { break; }
             jm_add_1__hU(l_firstPointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
             if jexc != 0 { break; }

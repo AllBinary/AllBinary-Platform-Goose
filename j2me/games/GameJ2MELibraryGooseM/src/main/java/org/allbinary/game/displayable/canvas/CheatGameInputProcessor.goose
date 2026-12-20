@@ -60,12 +60,12 @@ recursive fn CheatGameInputProcessor__m_update_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N76177 = true;
+                var jfirst_N83214 = true;
                 loop {
-                    if !jfirst_N76177 {
+                    if !jfirst_N83214 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N76177 = false;
+                    jfirst_N83214 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_anyType: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
                 if jexc != 0 { break; }

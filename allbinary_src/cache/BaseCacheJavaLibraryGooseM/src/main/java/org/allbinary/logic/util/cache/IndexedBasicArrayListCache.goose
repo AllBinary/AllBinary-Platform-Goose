@@ -63,12 +63,12 @@ recursive fn IndexedBasicArrayListCache__m_init_1__pI(this: i64, p_size: i64) ->
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = ji(l_size - 1);
-                var jfirst_N66691 = true;
+                var jfirst_N67157 = true;
                 loop {
-                    if !jfirst_N66691 {
+                    if !jfirst_N67157 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N66691 = false;
+                    jfirst_N67157 = false;
                     if !jt(jb(l_index >= IndexedBasicArrayListCache__uget_size(this))) { break; }
                 jm_addDefault_0(this);
                 if jexc != 0 { break; }

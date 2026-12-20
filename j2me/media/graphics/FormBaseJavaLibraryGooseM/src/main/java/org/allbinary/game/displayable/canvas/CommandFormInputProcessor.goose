@@ -115,12 +115,12 @@ recursive fn CommandFormInputProcessor__m_processInputList_0(this: i64) -> i64 {
             var l_gameKeyEvent: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N74935 = true;
+                var jfirst_N83635 = true;
                 loop {
-                    if !jfirst_N74935 {
+                    if !jfirst_N83635 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N74935 = false;
+                    jfirst_N83635 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index);
                 if jexc != 0 { break; }

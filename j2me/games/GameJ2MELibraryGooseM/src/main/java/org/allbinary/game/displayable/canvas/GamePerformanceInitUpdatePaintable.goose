@@ -80,12 +80,12 @@ recursive fn GamePerformanceInitUpdatePaintable__m_paint_1__pO(this: i64, p_grap
         var l_size: i64 = ji(jr_alen(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this)) - 2);
         if true {
             var l_index: i64 = l_size;
-            var jfirst_N69750 = true;
+            var jfirst_N71240 = true;
             loop {
-                if !jfirst_N69750 {
+                if !jfirst_N71240 {
                     l_index = ji(l_index - 2);
                 }
-                jfirst_N69750 = false;
+                jfirst_N71240 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_charArray = jr_aget(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this), l_index);
             if jexc != 0 { break; }

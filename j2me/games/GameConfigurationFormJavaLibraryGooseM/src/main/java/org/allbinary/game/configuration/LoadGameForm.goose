@@ -112,12 +112,12 @@ recursive fn LoadGameForm__m_getChoiceGroup_3__pOSI(this: i64, p_list: i64, p_na
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71977 = true;
+            var jfirst_N80856 = true;
             loop {
-                if !jfirst_N71977 {
+                if !jfirst_N80856 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71977 = false;
+                jfirst_N80856 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_anyType: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

@@ -100,20 +100,20 @@ recursive fn StartIntermissionPaintable__m_paint_1__pO(this: i64, p_graphics: i6
         var l_beginWidth: i64 = 0;
         if true {
             var l_index: i64 = ji(jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1);
-            var jfirst_N76901 = true;
+            var jfirst_N83800 = true;
             loop {
-                if !jfirst_N76901 {
+                if !jfirst_N83800 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N76901 = false;
+                jfirst_N83800 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if jt(StartIntermissionPaintable__uget_hasChanged(this)) {
-                jr_aset(StartIntermissionPaintable__uget_lastWidth(this), l_index, (jishr(jm_stringWidth_1__hO(jm_getFont_0(l_graphics), jr_aget(StartIntermissionPaintable__uget_stringArray(this), l_index)), 1)));
+                jr_aset(StartIntermissionPaintable__uget_lastWidth(this), l_index, (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), jr_aget(StartIntermissionPaintable__uget_stringArray(this), l_index)), 1)));
                 if jexc != 0 { break; }
             }
             l_beginWidth = jr_aget(StartIntermissionPaintable__uget_lastWidth(this), l_index);
             if jexc != 0 { break; }
-            jm_drawString_4__hOIII(l_graphics, jr_aget(StartIntermissionPaintable__uget_stringArray(this), l_index), ji(jm_getLastHalfWidth_0(l_displayInfo) - l_beginWidth), ji(jm_getLastHalfHeight_0(l_displayInfo) - jr_aget(StartIntermissionPaintable__uget_lineYOffsetArray(this), l_index)), StartIntermissionPaintable__uget_anchor(this));
+            jm_drawString_4__hSIII(l_graphics, jr_aget(StartIntermissionPaintable__uget_stringArray(this), l_index), ji(jm_getLastHalfWidth_0(l_displayInfo) - l_beginWidth), ji(jm_getLastHalfHeight_0(l_displayInfo) - jr_aget(StartIntermissionPaintable__uget_lineYOffsetArray(this), l_index)), StartIntermissionPaintable__uget_anchor(this));
             if jexc != 0 { break; }
             }
         }
@@ -130,12 +130,12 @@ recursive fn StartIntermissionPaintable__m_update_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1);
-            var jfirst_N77647 = true;
+            var jfirst_N84546 = true;
             loop {
-                if !jfirst_N77647 {
+                if !jfirst_N84546 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N77647 = false;
+                jfirst_N84546 = false;
                 if !jt(jb(l_index >= 1)) { break; }
             jr_aset(StartIntermissionPaintable__uget_stringArray(this), l_index, StartIntermissionPaintable__uget_EMPTY_STRING(this));
             if jexc != 0 { break; }

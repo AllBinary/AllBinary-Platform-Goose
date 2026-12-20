@@ -55,12 +55,12 @@ recursive fn ObjectPermutationVisitor__m_print_2__pAO(this: i64, p_data: i64, p_
         var l_size: i64 = jr_alen(l_data);
         if true {
             var l_i: i64 = 0;
-            var jfirst_N66835 = true;
+            var jfirst_N67577 = true;
             loop {
-                if !jfirst_N66835 {
+                if !jfirst_N67577 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N66835 = false;
+                jfirst_N67577 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             jm_appendint_1__hI(l_stringBuilder, jm_hashCode_1__hO(l_tsUtil, jr_aget(l_data, l_i)));
             if jexc != 0 { break; }

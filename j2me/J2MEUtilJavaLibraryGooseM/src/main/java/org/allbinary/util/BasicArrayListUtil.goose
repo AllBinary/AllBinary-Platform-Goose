@@ -75,12 +75,12 @@ recursive fn BasicArrayListUtil__m_reverse_1__pO(this: i64, p_list: i64) -> i64 
         var l_secondSwapIndex: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67324 = true;
+            var jfirst_N68114 = true;
             loop {
-                if !jfirst_N67324 {
+                if !jfirst_N68114 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67324 = false;
+                jfirst_N68114 = false;
                 if !jt(jb(l_index <= l_size)) { break; }
             l_secondSwapIndex = ji(l_lastMinusOneIndex - l_index);
             l_temp = jm_removeAt_1__hI(l_list, l_index);
@@ -107,12 +107,12 @@ recursive fn BasicArrayListUtil__m_log_1__pO(this: i64, p_list: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N67850 = true;
+            var jfirst_N68640 = true;
             loop {
-                if !jfirst_N67850 {
+                if !jfirst_N68640 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67850 = false;
+                jfirst_N68640 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_usedList: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

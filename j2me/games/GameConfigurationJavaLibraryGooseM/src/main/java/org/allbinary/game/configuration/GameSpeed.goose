@@ -45,13 +45,13 @@ recursive fn GameSpeed__new_0() -> i64 {
 recursive fn GameSpeed__m_getSpeed_0(this: i64) -> i64 {
         var l_speedGameConfiguration: i64 = jgetf_SPEED(GameConfigurationCentral__s_getInstance_0());
         if jexc != 0 { return 0; }
-        return (ji(jlsub(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)), jm_intValue_0(jm_getValue_0(l_speedGameConfiguration))) + 1));
+        return (ji(ji(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)) - jm_intValue_0(jm_getValue_0(l_speedGameConfiguration))) + 1));
     return 0;
 }
 recursive fn GameSpeed__m_getDelay_0(this: i64) -> i64 {
         var l_speedGameConfiguration: i64 = jgetf_SPEED(GameConfigurationCentral__s_getInstance_0());
         if jexc != 0 { return 0; }
-        return ji(19 * (jlsub(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)), jm_intValue_0(jm_getValue_0(l_speedGameConfiguration)))));
+        return ji(19 * (ji(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)) - jm_intValue_0(jm_getValue_0(l_speedGameConfiguration)))));
     return 0;
 }
 recursive fn GameSpeed__s_getInstance_0() -> i64 {

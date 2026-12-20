@@ -55,12 +55,12 @@ recursive fn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_proc
             var l_collidableBase2: i64 = 0;
             if true {
                 var l_index: i64 = ji(l_startIndex + 1);
-                var jfirst_N68754 = true;
+                var jfirst_N70584 = true;
                 loop {
-                    if !jfirst_N68754 {
+                    if !jfirst_N70584 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68754 = false;
+                    jfirst_N70584 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(l_layerManager, l_index);
                 if jexc != 0 { break; }

@@ -127,13 +127,13 @@ recursive fn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this: 
         if jexc != 0 { return 0; }
         var l_minimumMotionGesture: i64 = jm_getMinimumMotionGesture_0(MotionGestureConfigurationFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture))))) && jt(jb(jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture))))))) {
+        if jt(jb(jt(jb(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this)))) < l_minimumMotionGesture)) && jt(jb(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this)))) < l_minimumMotionGesture)))) {
             MotionGestureRecognizer__uset_intermediate(this, l_current);
             return 0;
         }
         var l_gradient: i64 = jm_getGradient_0(MotionGestureRecognizer__uget_line(this));
         if jexc != 0 { return 0; }
-        var l_absGradient: i64 = jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(l_gradient));
+        var l_absGradient: i64 = jl2d(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(l_gradient)));
         if jexc != 0 { return 0; }
         var l_conf: i64 = MotionGestureConfigurationFactory__s_getInstance_0();
         if jexc != 0 { return 0; }

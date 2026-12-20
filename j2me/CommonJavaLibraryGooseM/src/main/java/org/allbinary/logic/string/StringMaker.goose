@@ -57,12 +57,12 @@ recursive fn StringMaker__m_appendCharArray_3__pAII(this: i64, p_charArray: i64,
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = l_start;
-            var jfirst_N66354 = true;
+            var jfirst_N67312 = true;
             loop {
-                if !jfirst_N66354 {
+                if !jfirst_N67312 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66354 = false;
+                jfirst_N67312 = false;
                 if !jt(jb(l_index < l_end)) { break; }
             jr_aset(StringMaker__uget_charArray(this), ji(StringMaker__uset_currentLength(this, ji(StringMaker__uget_currentLength(this) + 1)) - 1), jr_aget(l_charArray, l_index));
             if jexc != 0 { break; }

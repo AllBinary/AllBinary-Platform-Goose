@@ -1,0 +1,81 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.automation.module.game.skill
+
+// jclass GameSkillType extends Object
+// jfield GameSkillType SPELL_GAME_SKILL_TYPE name
+var GameSkillType__sinit: i64 = 0;
+var GameSkillType__sv_MANA: i64 = 0;
+recursive fn GameSkillType__sget_MANA() -> i64 { GameSkillType__clinit(); return GameSkillType__sv_MANA; }
+recursive fn GameSkillType__sset_MANA(v: i64) -> i64 { GameSkillType__clinit(); GameSkillType__sv_MANA = v; return v; }
+var GameSkillType__sv_REPLENISH: i64 = 0;
+recursive fn GameSkillType__sget_REPLENISH() -> i64 { GameSkillType__clinit(); return GameSkillType__sv_REPLENISH; }
+recursive fn GameSkillType__sset_REPLENISH(v: i64) -> i64 { GameSkillType__clinit(); GameSkillType__sv_REPLENISH = v; return v; }
+var GameSkillType__sv_TIMED: i64 = 0;
+recursive fn GameSkillType__sget_TIMED() -> i64 { GameSkillType__clinit(); return GameSkillType__sv_TIMED; }
+recursive fn GameSkillType__sset_TIMED(v: i64) -> i64 { GameSkillType__clinit(); GameSkillType__sv_TIMED = v; return v; }
+var GameSkillType__sv_ATTACK: i64 = 0;
+recursive fn GameSkillType__sget_ATTACK() -> i64 { GameSkillType__clinit(); return GameSkillType__sv_ATTACK; }
+recursive fn GameSkillType__sset_ATTACK(v: i64) -> i64 { GameSkillType__clinit(); GameSkillType__sv_ATTACK = v; return v; }
+var GameSkillType__sv_TRANSPORT: i64 = 0;
+recursive fn GameSkillType__sget_TRANSPORT() -> i64 { GameSkillType__clinit(); return GameSkillType__sv_TRANSPORT; }
+recursive fn GameSkillType__sset_TRANSPORT(v: i64) -> i64 { GameSkillType__clinit(); GameSkillType__sv_TRANSPORT = v; return v; }
+recursive fn GameSkillType__clinit() -> i64 {
+    if GameSkillType__sinit != 0 { return 0; }
+    GameSkillType__sinit = 1;
+    Object__clinit();
+    GameSkillType__sv_MANA = GameSkillType__new_1(jr_str("Mana"));
+    GameSkillType__sv_REPLENISH = GameSkillType__new_1(jr_str("Replenish"));
+    GameSkillType__sv_TIMED = GameSkillType__new_1(jr_str("Timed"));
+    GameSkillType__sv_ATTACK = GameSkillType__new_1(jr_str("Attack"));
+    GameSkillType__sv_TRANSPORT = GameSkillType__new_1(jr_str("Transport"));
+    return 0;
+}
+recursive fn GameSkillType__initFields(this: i64) -> i64 {
+    GameSkillType__uset_SPELL_GAME_SKILL_TYPE(this, jr_str("SpellGameSkillType: "));
+    if jexc != 0 { return 0; }
+    return 0;
+}
+recursive fn GameSkillType__init_1(this: i64, p_name: i64) -> i64 {
+    var l_name: i64 = p_name;
+    Object__init_0(this);
+    if jexc != 0 { return 0; }
+    GameSkillType__initFields(this);
+        jm_setName_1__hS(this, l_name);
+        if jexc != 0 { return 0; }
+    return 0;
+}
+recursive fn GameSkillType__new_1(p_name: i64) -> i64 {
+    GameSkillType__clinit();
+    let this = jnew(jcid_GameSkillType, jsize_GameSkillType);
+    GameSkillType__init_1(this, p_name);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn GameSkillType__m_getName_0(this: i64) -> i64 {
+        return GameSkillType__uget_name(this);
+    return 0;
+}
+recursive fn GameSkillType__m_setName_1__pS(this: i64, p_name: i64) -> i64 {
+    var l_name: i64 = p_name;
+        GameSkillType__uset_name(this, l_name);
+    return 0;
+}
+recursive fn GameSkillType__m_toString_0(this: i64) -> i64 {
+        return jr_concat(GameSkillType__uget_SPELL_GAME_SKILL_TYPE(this), jm_getName_0(this));
+    return 0;
+}
+

@@ -78,21 +78,21 @@ recursive fn CellPositionFactory__m_init_2__pII(this: i64, p_columns: i64, p_row
         CellPositionFactory__uset_rows(this, l_rows);
         if true {
             var l_column: i64 = 0;
-            var jfirst_N67151 = true;
+            var jfirst_N68153 = true;
             loop {
-                if !jfirst_N67151 {
+                if !jfirst_N68153 {
                     l_column = ji(l_column + 1);
                 }
-                jfirst_N67151 = false;
+                jfirst_N68153 = false;
                 if !jt(jb(l_column < l_columns)) { break; }
             if true {
                 var l_row: i64 = 0;
-                var jfirst_N67159 = true;
+                var jfirst_N68161 = true;
                 loop {
-                    if !jfirst_N67159 {
+                    if !jfirst_N68161 {
                         l_row = ji(l_row + 1);
                     }
-                    jfirst_N67159 = false;
+                    jfirst_N68161 = false;
                     if !jt(jb(l_row < l_rows)) { break; }
                 jm_createInstance_2__hII(this, l_column, l_row);
                 if jexc != 0 { break; }

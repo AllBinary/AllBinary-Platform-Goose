@@ -276,12 +276,12 @@ recursive fn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this: 
         var l_size: i64 = jr_alen(l_groupInterfaceArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78653 = true;
+            var jfirst_N82082 = true;
             loop {
-                if !jfirst_N78653 {
+                if !jfirst_N82082 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78653 = false;
+                jfirst_N82082 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(l_groupInterfaceArray, l_index)));
             if jexc != 0 { break; }

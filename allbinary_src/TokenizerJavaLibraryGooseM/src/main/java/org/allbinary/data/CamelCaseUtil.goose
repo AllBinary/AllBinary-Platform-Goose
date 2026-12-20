@@ -68,16 +68,16 @@ recursive fn CamelCaseUtil__m_getAsCamelCase_2__pSO(this: i64, p_string: i64, p_
         var l_word: i64 = 0;
         if true {
             var l_i: i64 = 0;
-            var jfirst_N67195 = true;
+            var jfirst_N69269 = true;
             loop {
-                if !jfirst_N67195 {
+                if !jfirst_N69269 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N67195 = false;
+                jfirst_N69269 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             l_word = jm_get_1__hI(l_list, l_i);
             if jexc != 0 { break; }
-            l_word = (if jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word)) { l_word } else { jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hU(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1)))) });
+            l_word = (if jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word)) { l_word } else { jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1)))) });
             if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuilder, l_word);
             if jexc != 0 { break; }

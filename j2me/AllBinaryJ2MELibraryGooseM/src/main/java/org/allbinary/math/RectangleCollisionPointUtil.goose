@@ -51,9 +51,9 @@ recursive fn RectangleCollisionPointUtil__s_allPointsInside_5__pIIIIO(p_rectX1: 
         var l_point: i64 = 0;
         if true {
             var l_index: i64 = jm_size_0(l_list);
-            var jfirst_N66155 = true;
+            var jfirst_N66480 = true;
             loop {
-                jfirst_N66155 = false;
+                jfirst_N66480 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_point = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -80,9 +80,9 @@ recursive fn RectangleCollisionPointUtil__s_allPointsInsideCell_7__pIIIIOII(p_re
         var l_point: i64 = 0;
         if true {
             var l_index: i64 = jm_size_0(l_list);
-            var jfirst_N66577 = true;
+            var jfirst_N66902 = true;
             loop {
-                jfirst_N66577 = false;
+                jfirst_N66902 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_point = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

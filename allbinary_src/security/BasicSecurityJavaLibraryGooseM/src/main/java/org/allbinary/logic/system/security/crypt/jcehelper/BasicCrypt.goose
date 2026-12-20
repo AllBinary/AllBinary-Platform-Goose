@@ -97,12 +97,12 @@ recursive fn BasicCrypt__m_mutilate_1__pA(this: i64, p_array: i64) -> i64 {
         var l_value: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67281 = true;
+            var jfirst_N67760 = true;
             loop {
-                if !jfirst_N67281 {
+                if !jfirst_N67760 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67281 = false;
+                jfirst_N67760 = false;
                 if !jt(jb(l_index < jr_alen(BasicCrypt__uget_key(this)))) { break; }
             l_value = jr_aget(BasicCrypt__uget_key(this), l_index);
             if jexc != 0 { break; }

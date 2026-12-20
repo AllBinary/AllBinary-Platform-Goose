@@ -55,12 +55,12 @@ recursive fn BasicPaintablesCanvas__m_paint_1__pO(this: i64, p_graphics: i64) ->
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1);
-            var jfirst_N72619 = true;
+            var jfirst_N79104 = true;
             loop {
-                if !jfirst_N72619 {
+                if !jfirst_N79104 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N72619 = false;
+                jfirst_N79104 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics);
             if jexc != 0 { break; }

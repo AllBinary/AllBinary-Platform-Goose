@@ -84,9 +84,9 @@ recursive fn Advertisements__m_processRandomPage_0(this: i64) -> i64 {
 recursive fn Advertisements__m_stopAllPage_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = jm_size_0(Advertisements__uget_pageList(this));
-            var jfirst_N67095 = true;
+            var jfirst_N67521 = true;
             loop {
-                jfirst_N67095 = false;
+                jfirst_N67521 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             var l_advertisementProcessorInterface: i64 = jr_aget(jgetf_objectArray(Advertisements__uget_pageList(this)), l_index);
             if jexc != 0 { break; }
@@ -108,9 +108,9 @@ recursive fn Advertisements__m_addBanner_1__pO(this: i64, p_advertisementProcess
 recursive fn Advertisements__m_startAll_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = jm_size_0(Advertisements__uget_bannerList(this));
-            var jfirst_N67409 = true;
+            var jfirst_N67835 = true;
             loop {
-                jfirst_N67409 = false;
+                jfirst_N67835 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             var l_advertisementProcessorInterface: i64 = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index);
             if jexc != 0 { break; }
@@ -124,9 +124,9 @@ recursive fn Advertisements__m_startAll_0(this: i64) -> i64 {
 recursive fn Advertisements__m_stopAllBanner_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = jm_size_0(Advertisements__uget_bannerList(this));
-            var jfirst_N67598 = true;
+            var jfirst_N68024 = true;
             loop {
-                jfirst_N67598 = false;
+                jfirst_N68024 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             var l_advertisementProcessorInterface: i64 = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index);
             if jexc != 0 { break; }

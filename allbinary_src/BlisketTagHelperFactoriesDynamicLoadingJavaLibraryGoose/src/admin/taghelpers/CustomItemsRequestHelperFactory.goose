@@ -1,0 +1,56 @@
+/*
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ */
+// Generated Code Do Not Modify
+// jpackage admin.taghelpers
+
+// jclass CustomItemsRequestHelperFactory extends Object implements TagHelperFactoryInterface
+var CustomItemsRequestHelperFactory__sinit: i64 = 0;
+var CustomItemsRequestHelperFactory__sv_CLASSNAME: i64 = 0;
+recursive fn CustomItemsRequestHelperFactory__sget_CLASSNAME() -> i64 { CustomItemsRequestHelperFactory__clinit(); return CustomItemsRequestHelperFactory__sv_CLASSNAME; }
+recursive fn CustomItemsRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { CustomItemsRequestHelperFactory__clinit(); CustomItemsRequestHelperFactory__sv_CLASSNAME = v; return v; }
+var CustomItemsRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
+recursive fn CustomItemsRequestHelperFactory__sget_FACTORYNAME() -> i64 { CustomItemsRequestHelperFactory__clinit(); return CustomItemsRequestHelperFactory__sv_FACTORYNAME; }
+recursive fn CustomItemsRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { CustomItemsRequestHelperFactory__clinit(); CustomItemsRequestHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn CustomItemsRequestHelperFactory__clinit() -> i64 {
+    if CustomItemsRequestHelperFactory__sinit != 0 { return 0; }
+    CustomItemsRequestHelperFactory__sinit = 1;
+    Object__clinit();
+    CustomItemsRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.CustomItemsRequestHelper");
+    CustomItemsRequestHelperFactory__sv_FACTORYNAME = jr_str("CustomItemsRequestHelperFactory");
+    return 0;
+}
+recursive fn CustomItemsRequestHelperFactory__initFields(this: i64) -> i64 {
+    return 0;
+}
+recursive fn CustomItemsRequestHelperFactory__init_0(this: i64) -> i64 {
+    Object__init_0(this);
+    if jexc != 0 { return 0; }
+    CustomItemsRequestHelperFactory__initFields(this);
+    return 0;
+}
+recursive fn CustomItemsRequestHelperFactory__new_0() -> i64 {
+    CustomItemsRequestHelperFactory__clinit();
+    let this = jnew(jcid_CustomItemsRequestHelperFactory, jsize_CustomItemsRequestHelperFactory);
+    CustomItemsRequestHelperFactory__init_0(this);
+    if jexc != 0 { return 0; }
+    return this;
+}
+recursive fn CustomItemsRequestHelperFactory__m_getInstance_2__pOO(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    var l_hashMap: i64 = p_hashMap;
+    var l_pageContext: i64 = p_pageContext;
+        return HelperFactory__s_getInstance_4__hSSOO(CustomItemsRequestHelperFactory__uget_FACTORYNAME(this), CustomItemsRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0;
+}
+

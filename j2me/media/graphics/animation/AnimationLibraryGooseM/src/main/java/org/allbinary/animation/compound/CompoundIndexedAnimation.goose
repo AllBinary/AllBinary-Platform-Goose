@@ -147,9 +147,9 @@ recursive fn CompoundIndexedAnimation__m_set_1__pO(this: i64, p_gl: i64) -> i64 
     var l_gl: i64 = p_gl;
         if true {
             var l_index: i64 = jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this));
-            var jfirst_N69497 = true;
+            var jfirst_N70214 = true;
             loop {
-                jfirst_N69497 = false;
+                jfirst_N70214 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jm_set_1__hO(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
             if jexc != 0 { break; }

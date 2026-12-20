@@ -119,12 +119,12 @@ recursive fn MyCanvas__m_removeAllCommands_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72012 = true;
+            var jfirst_N80708 = true;
             loop {
-                if !jfirst_N72012 {
+                if !jfirst_N80708 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72012 = false;
+                jfirst_N80708 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             Canvas__m_removeCommand_1__hO(this, jm_pop_0(MyCanvas__uget_commandStack(this)));
             if jexc != 0 { break; }

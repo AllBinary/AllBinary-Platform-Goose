@@ -89,12 +89,12 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
         var l_size: i64 = jr_alen(l_inputObjectArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69410 = true;
+            var jfirst_N71338 = true;
             loop {
-                if !jfirst_N69410 {
+                if !jfirst_N71338 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69410 = false;
+                jfirst_N71338 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameActionInput = jr_aget(l_inputObjectArray, l_index);
             if jexc != 0 { break; }
@@ -102,12 +102,12 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N69535 = true;
+                var jfirst_N71463 = true;
                 loop {
-                    if !jfirst_N69535 {
+                    if !jfirst_N71463 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N69535 = false;
+                    jfirst_N71463 = false;
                     if !jt(jb(l_index2 < jm_size_0(l_list))) { break; }
                 l_input = jm_get_1__hI(l_list, l_index2);
                 if jexc != 0 { break; }

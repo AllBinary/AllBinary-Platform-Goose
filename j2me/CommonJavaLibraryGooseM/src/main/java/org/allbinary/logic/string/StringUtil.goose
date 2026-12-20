@@ -78,12 +78,12 @@ recursive fn StringUtil__m_count_2__pSC(this: i64, p_string: i64, p_aChar: i64) 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66477 = true;
+            var jfirst_N66891 = true;
             loop {
-                if !jfirst_N66477 {
+                if !jfirst_N66891 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66477 = false;
+                jfirst_N66891 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             if jt(jb(jm_charAt_1__hI(l_string, l_index) == l_aChar)) {
                 l_count = ji(l_count + 1);
