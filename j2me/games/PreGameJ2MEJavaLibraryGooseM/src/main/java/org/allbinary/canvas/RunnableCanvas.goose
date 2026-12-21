@@ -242,7 +242,7 @@ recursive fn RunnableCanvas__m_processLoopSleep_0(this: i64) -> i64 {
                 if jexc != 0 { return 0; }
                 jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, RunnableCanvas__uget_START_PAUSE(this)), l_currentTimeMillis), RunnableCanvas__uget_PAUSE_SLEEP(this)), RunnableCanvas__uget_pauseWait(this))), this, RunnableCanvas__uget_PROCESS_LOOP_SLEEP(this));
                 if jexc != 0 { return 0; }
-                while jt(jb(jt(jb(jt(jm_isPaused_0(this)) && jt(jm_isRunning_0(this)))) && jt(jnot(jm_isSingleThread_0(this))))) {
+                while jt(jb((jt(jm_isPaused_0(this)) && jt(jm_isRunning_0(this))) && jt(jnot(jm_isSingleThread_0(this))))) {
                     jm_processSleep_0(this);
                     if jexc != 0 { break; }
                     if jt(jnot(jm_isPausable_0(this))) {

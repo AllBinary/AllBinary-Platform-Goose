@@ -78,7 +78,7 @@ recursive fn InterfaceUtil__s_getClass_2__pSA(p_interfaceName: i64, p_interfaces
     InterfaceUtil__clinit();
     var l_interfaceName: i64 = p_interfaceName;
     var l_interfaces: i64 = p_interfaces;
-        if jt(jb(jt(jb(jt(jb(l_interfaceName != 0)) && jt(jb(l_interfaces != 0)))) && jt(jb(jr_alen(l_interfaces) > 0)))) {
+        if jt(jb((jt(jb(l_interfaceName != 0)) && jt(jb(l_interfaces != 0))) && jt(jb(jr_alen(l_interfaces) > 0)))) {
             if true {
                 var l_index: i64 = 0;
                 var jfirst_N67238 = true;

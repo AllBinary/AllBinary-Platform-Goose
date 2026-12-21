@@ -80,9 +80,9 @@ recursive fn RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjace
         var l_raceTrackGeographicMapCellType: i64 = 0;
         if true {
             var l_index: i64 = jr_alen(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this));
-            var jfirst_N75528 = true;
+            var jfirst_N75534 = true;
             loop {
-                jfirst_N75528 = false;
+                jfirst_N75534 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_geographicMapCellPosition = jr_aget(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this), l_index);
             if jexc != 0 { break; }
@@ -150,9 +150,9 @@ recursive fn RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(this: i64
             var l_geographicMapCellType: i64 = 0;
             if true {
                 var l_index2: i64 = jm_size_0(l_list);
-                var jfirst_N77284 = true;
+                var jfirst_N77290 = true;
                 loop {
-                    jfirst_N77284 = false;
+                    jfirst_N77290 = false;
                     if !jt(jb(jr_predec(l_index2) >= 0)) { break; }
                 l_geographicMapCellType = jm_getCellTypeAt_1__hO(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this), jm_get_1__hI(l_list, l_index2));
                 if jexc != 0 { break; }

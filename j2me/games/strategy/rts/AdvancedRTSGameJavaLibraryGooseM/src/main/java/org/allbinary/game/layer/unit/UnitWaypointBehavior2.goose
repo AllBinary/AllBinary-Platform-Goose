@@ -170,12 +170,12 @@ recursive fn UnitWaypointBehavior2__m_processPossibleTarget_2__pOI(this: i64, p_
         if jexc != 0 { return 0; }
         jm_processPossibleTarget_6__hUOOIZZ(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this), this, l_layerInterface, l_anotherTargetDistance, l_isShorterThanCurrentTargetDistance, l_isCurrentTargetDestroyed);
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jt(jm_isWaypointListEmptyOrOnlyTargets_0(this)) && jt(jm_isInSensorRange_2__hOI(this, l_layerInterface, l_anotherTargetDistance)))) && jt((jb(jt(l_isShorterThanCurrentTargetDistance) || jt(l_isCurrentTargetDestroyed)))))) {
+        if jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(this)) && jt(jm_isInSensorRange_2__hOI(this, l_layerInterface, l_anotherTargetDistance))) && (jt(l_isShorterThanCurrentTargetDistance) || jt(l_isCurrentTargetDestroyed)))) {
             jm_processSetTarget_4__hUOOI(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this), this, l_layerInterface, l_anotherTargetDistance);
             if jexc != 0 { return 0; }
             jm_setTarget_2__hOI(this, l_layerInterface, l_anotherTargetDistance);
             if jexc != 0 { return 0; }
-        } else if jt(jb(jt(jm_isCloseRange_2__hOI(this, l_layerInterface, l_anotherTargetDistance)) && jt((jb(jt(l_isShorterThanCurrentTargetDistance) || jt(l_isCurrentTargetDestroyed)))))) {
+        } else if jt(jb(jt(jm_isCloseRange_2__hOI(this, l_layerInterface, l_anotherTargetDistance)) && (jt(l_isShorterThanCurrentTargetDistance) || jt(l_isCurrentTargetDestroyed)))) {
             jm_processPossibleTargetCloser_4__hUOOI(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this), this, l_layerInterface, l_anotherTargetDistance);
             if jexc != 0 { return 0; }
             jm_setTarget_2__hOI(this, l_layerInterface, l_anotherTargetDistance);
@@ -379,12 +379,12 @@ recursive fn UnitWaypointBehavior2__m_processTargetList_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jm_size_0(jm_getPossibleTargetList_0(this)) - 1);
-            var jfirst_N88529 = true;
+            var jfirst_N88535 = true;
             loop {
-                if !jfirst_N88529 {
+                if !jfirst_N88535 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N88529 = false;
+                jfirst_N88535 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_layerInterface: i64 = jm_get_1__hI(jm_getPossibleTargetList_0(this), l_index);
             if jexc != 0 { break; }
@@ -410,7 +410,7 @@ recursive fn UnitWaypointBehavior2__m_processTargetList_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn UnitWaypointBehavior2__m_processTargeting_0(this: i64) -> i64 {
-        if jt(jb(jt(jb(UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this) != CollidableDestroyableDamageableLayer__s_getNullInstance_0())) && jt((jb(jt(jm_isInSensorRange_2__hUI(this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this), jm_getCurrentTargetDistance_0(this))) || jt(jm_isTrackingWaypoint_0(this))))))) {
+        if jt(jb(jt(jb(UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this) != CollidableDestroyableDamageableLayer__s_getNullInstance_0())) && (jt(jm_isInSensorRange_2__hUI(this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this), jm_getCurrentTargetDistance_0(this))) || jt(jm_isTrackingWaypoint_0(this))))) {
             if jt(jm_isDestroyed_0(UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this))) {
                 jm_targetDestroyed_1__hU(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this));
                 if jexc != 0 { return 0; }
@@ -549,12 +549,12 @@ recursive fn UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0(this: i
         }
         if true {
             var l_index: i64 = ji(jm_size_0(l_list) - 1);
-            var jfirst_N91949 = true;
+            var jfirst_N91955 = true;
             loop {
-                if !jfirst_N91949 {
+                if !jfirst_N91955 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N91949 = false;
+                jfirst_N91955 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_layerInterface: i64 = jm_get_1__hI(l_list, l_index);
             if jexc != 0 { break; }

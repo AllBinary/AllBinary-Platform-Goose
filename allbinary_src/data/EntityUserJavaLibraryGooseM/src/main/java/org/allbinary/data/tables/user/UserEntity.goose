@@ -112,7 +112,7 @@ recursive fn UserEntity__m_getStoreManagers_1__pO(this: i64, p_storeFrontInterfa
             var l_userHashMap: i64 = jm_get_1__hI(l_usersHashMapVector, l_i);
             if jexc != 0 { break; }
             if jt(jb(l_userHashMap != 0)) {
-                jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap));
+                jm_add_1__hO(l_usersVector, User__new_b_1(l_userHashMap));
             if jexc != 0 { break; }
             }
             }
@@ -149,7 +149,7 @@ recursive fn UserEntity__m_getUsersWithRole_1__pO(this: i64, p_userRole: i64) ->
             var l_userHashMap: i64 = jm_get_1__hI(l_usersHashMapVector, l_index);
             if jexc != 0 { break; }
             if jt(jb(l_userHashMap != 0)) {
-                jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap));
+                jm_add_1__hO(l_usersVector, User__new_b_1(l_userHashMap));
             if jexc != 0 { break; }
             }
             }
@@ -182,7 +182,7 @@ recursive fn UserEntity__m_getUsers_1__pO(this: i64, p_storeFrontInterface: i64)
             var l_userHashMap: i64 = jm_get_1__hI(l_usersHashMapVector, l_index);
             if jexc != 0 { break; }
             if jt(jb(l_userHashMap != 0)) {
-                jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap));
+                jm_add_1__hO(l_usersVector, User__new_b_1(l_userHashMap));
             if jexc != 0 { break; }
             }
             }

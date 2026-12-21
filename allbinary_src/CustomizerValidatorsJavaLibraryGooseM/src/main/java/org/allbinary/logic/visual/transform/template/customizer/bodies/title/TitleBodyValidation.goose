@@ -123,7 +123,7 @@ recursive fn TitleBodyValidation__m_getFormData_1__pO(this: i64, p_hashMap: i64)
     var l_hashMap: i64 = p_hashMap;
         TitleBodyValidation__uset_body(this, jm_get_1__hS(l_hashMap, jgetf_NAME(BodyData__s_getInstance_0())));
         if jexc != 0 { return 0; }
-        TitleBodyValidation__uset_titleValidation(this, TitleNotRequiredValidation__new_1(l_hashMap));
+        TitleBodyValidation__uset_titleValidation(this, TitleNotRequiredValidation__new_b_1(l_hashMap));
         if jexc != 0 { return 0; }
     return 0;
 }

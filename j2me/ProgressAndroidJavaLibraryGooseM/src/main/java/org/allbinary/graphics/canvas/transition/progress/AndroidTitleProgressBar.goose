@@ -25,13 +25,13 @@ recursive fn AndroidTitleProgressBar__clinit() -> i64 {
     return 0;
 }
 recursive fn AndroidTitleProgressBar__initFields(this: i64) -> i64 {
-    AndroidTitleProgressBar__uset_showTitleProgressBarRunnable(this, ShowTitleProgressBarRunnable__new_2(this, this));
+    AndroidTitleProgressBar__uset_showTitleProgressBarRunnable(this, AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2(this, this));
     if jexc != 0 { return 0; }
-    AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable(this, DismissTitleProgressBarRunnable__new_2(this, this));
+    AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable(this, AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2(this, this));
     if jexc != 0 { return 0; }
-    AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable(this, TitleProgressBarPortionSetProgressRunnable__new_2(this, this));
+    AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable(this, AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2(this, this));
     if jexc != 0 { return 0; }
-    AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable(this, TitleProgressBarSetProgressRunnable__new_2(this, this));
+    AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable(this, AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2(this, this));
     if jexc != 0 { return 0; }
     AndroidTitleProgressBar__uset_progressActivity(this, NullProgressActivity__sget_NULL_PROGRESS_ACTIVITY());
     if jexc != 0 { return 0; }
@@ -173,44 +173,44 @@ recursive fn AndroidTitleProgressBar__m_paint_1__pO(this: i64, p_graphics: i64) 
     return 0;
 }
 
-// jclass TitleProgressBarSetProgressRunnable extends Object implements Runnable
-// jfield TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
-// jouter TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
-var TitleProgressBarSetProgressRunnable__sinit: i64 = 0;
-recursive fn TitleProgressBarSetProgressRunnable__clinit() -> i64 {
-    if TitleProgressBarSetProgressRunnable__sinit != 0 { return 0; }
-    TitleProgressBarSetProgressRunnable__sinit = 1;
+// jclass AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable extends Object implements Runnable
+// jfield AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
+// jouter AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
+var AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit: i64 = 0;
+recursive fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit() -> i64 {
+    if AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit != 0 { return 0; }
+    AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit = 1;
     Object__clinit();
     return 0;
 }
-recursive fn TitleProgressBarSetProgressRunnable__initFields(this: i64) -> i64 {
+recursive fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn TitleProgressBarSetProgressRunnable__init_2(this: i64, p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
-    TitleProgressBarSetProgressRunnable__uset_jouter(this, p_jouter);
+recursive fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2(this: i64, p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
+    AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_jouter(this, p_jouter);
     var l_androidTitleProgressBar: i64 = p_androidTitleProgressBar;
     Object__init_0(this);
     if jexc != 0 { return 0; }
-    TitleProgressBarSetProgressRunnable__initFields(this);
-            TitleProgressBarSetProgressRunnable__uset_androidTitleProgressBar(this, l_androidTitleProgressBar);
+    AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields(this);
+            AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_androidTitleProgressBar(this, l_androidTitleProgressBar);
     return 0;
 }
-recursive fn TitleProgressBarSetProgressRunnable__new_2(p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
-    TitleProgressBarSetProgressRunnable__clinit();
-    let this = jnew(jcid_TitleProgressBarSetProgressRunnable, jsize_TitleProgressBarSetProgressRunnable);
-    TitleProgressBarSetProgressRunnable__init_2(this, p_jouter, p_androidTitleProgressBar);
+recursive fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2(p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
+    AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit();
+    let this = jnew(jcid_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable, jsize_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable);
+    AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2(this, p_jouter, p_androidTitleProgressBar);
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TitleProgressBarSetProgressRunnable__m_run_0(this: i64) -> i64 {
+recursive fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__m_run_0(this: i64) -> i64 {
             var l_logUtil: i64 = LogUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             loop {
-                var l_value: i64 = jr_d2i(jm_getValue_0(TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar(this)));
+                var l_value: i64 = jr_d2i(jm_getValue_0(AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar(this)));
                 if jexc != 0 { break; }
-                jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar(this)), l_value);
+                jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar(this)), l_value);
                 if jexc != 0 { break; }
                 break;
             }
@@ -224,44 +224,44 @@ recursive fn TitleProgressBarSetProgressRunnable__m_run_0(this: i64) -> i64 {
     return 0;
 }
 
-// jclass TitleProgressBarPortionSetProgressRunnable extends Object implements Runnable
-// jfield TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
-// jouter TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
-var TitleProgressBarPortionSetProgressRunnable__sinit: i64 = 0;
-recursive fn TitleProgressBarPortionSetProgressRunnable__clinit() -> i64 {
-    if TitleProgressBarPortionSetProgressRunnable__sinit != 0 { return 0; }
-    TitleProgressBarPortionSetProgressRunnable__sinit = 1;
+// jclass AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable extends Object implements Runnable
+// jfield AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
+// jouter AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
+var AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit: i64 = 0;
+recursive fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit() -> i64 {
+    if AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit != 0 { return 0; }
+    AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit = 1;
     Object__clinit();
     return 0;
 }
-recursive fn TitleProgressBarPortionSetProgressRunnable__initFields(this: i64) -> i64 {
+recursive fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn TitleProgressBarPortionSetProgressRunnable__init_2(this: i64, p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
-    TitleProgressBarPortionSetProgressRunnable__uset_jouter(this, p_jouter);
+recursive fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2(this: i64, p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
+    AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_jouter(this, p_jouter);
     var l_androidTitleProgressBar: i64 = p_androidTitleProgressBar;
     Object__init_0(this);
     if jexc != 0 { return 0; }
-    TitleProgressBarPortionSetProgressRunnable__initFields(this);
-            TitleProgressBarPortionSetProgressRunnable__uset_androidTitleProgressBar(this, l_androidTitleProgressBar);
+    AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields(this);
+            AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_androidTitleProgressBar(this, l_androidTitleProgressBar);
     return 0;
 }
-recursive fn TitleProgressBarPortionSetProgressRunnable__new_2(p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
-    TitleProgressBarPortionSetProgressRunnable__clinit();
-    let this = jnew(jcid_TitleProgressBarPortionSetProgressRunnable, jsize_TitleProgressBarPortionSetProgressRunnable);
-    TitleProgressBarPortionSetProgressRunnable__init_2(this, p_jouter, p_androidTitleProgressBar);
+recursive fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2(p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
+    AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit();
+    let this = jnew(jcid_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable, jsize_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable);
+    AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2(this, p_jouter, p_androidTitleProgressBar);
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn TitleProgressBarPortionSetProgressRunnable__m_run_0(this: i64) -> i64 {
+recursive fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__m_run_0(this: i64) -> i64 {
             var l_logUtil: i64 = LogUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             loop {
-                var l_value: i64 = ji((jd2f(jd(jf(jm_getValue_0(TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this))) + jf(jd2f(jd(jf(jm_getMaxValue_0(TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this))) / jf(jgetf_portion(TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this))))))))));
+                var l_value: i64 = ji((jd2f(jd(jf(jm_getValue_0(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this))) + jf(jd2f(jd(jf(jm_getMaxValue_0(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this))) / jf(jgetf_portion(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this))))))))));
                 if jexc != 0 { break; }
-                jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this)), l_value);
+                jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this)), l_value);
                 if jexc != 0 { break; }
                 break;
             }
@@ -275,44 +275,44 @@ recursive fn TitleProgressBarPortionSetProgressRunnable__m_run_0(this: i64) -> i
     return 0;
 }
 
-// jclass ShowTitleProgressBarRunnable extends Object implements Runnable
-// jfield ShowTitleProgressBarRunnable jouter androidTitleProgressBar
-// jouter ShowTitleProgressBarRunnable AndroidTitleProgressBar
-var ShowTitleProgressBarRunnable__sinit: i64 = 0;
-recursive fn ShowTitleProgressBarRunnable__clinit() -> i64 {
-    if ShowTitleProgressBarRunnable__sinit != 0 { return 0; }
-    ShowTitleProgressBarRunnable__sinit = 1;
+// jclass AndroidTitleProgressBar_ShowTitleProgressBarRunnable extends Object implements Runnable
+// jfield AndroidTitleProgressBar_ShowTitleProgressBarRunnable jouter androidTitleProgressBar
+// jouter AndroidTitleProgressBar_ShowTitleProgressBarRunnable AndroidTitleProgressBar
+var AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit: i64 = 0;
+recursive fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit() -> i64 {
+    if AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit != 0 { return 0; }
+    AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit = 1;
     Object__clinit();
     return 0;
 }
-recursive fn ShowTitleProgressBarRunnable__initFields(this: i64) -> i64 {
+recursive fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn ShowTitleProgressBarRunnable__init_2(this: i64, p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
-    ShowTitleProgressBarRunnable__uset_jouter(this, p_jouter);
+recursive fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2(this: i64, p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
+    AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_jouter(this, p_jouter);
     var l_androidTitleProgressBar: i64 = p_androidTitleProgressBar;
     Object__init_0(this);
     if jexc != 0 { return 0; }
-    ShowTitleProgressBarRunnable__initFields(this);
-            ShowTitleProgressBarRunnable__uset_androidTitleProgressBar(this, l_androidTitleProgressBar);
+    AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields(this);
+            AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_androidTitleProgressBar(this, l_androidTitleProgressBar);
     return 0;
 }
-recursive fn ShowTitleProgressBarRunnable__new_2(p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
-    ShowTitleProgressBarRunnable__clinit();
-    let this = jnew(jcid_ShowTitleProgressBarRunnable, jsize_ShowTitleProgressBarRunnable);
-    ShowTitleProgressBarRunnable__init_2(this, p_jouter, p_androidTitleProgressBar);
+recursive fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2(p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
+    AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit();
+    let this = jnew(jcid_AndroidTitleProgressBar_ShowTitleProgressBarRunnable, jsize_AndroidTitleProgressBar_ShowTitleProgressBarRunnable);
+    AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2(this, p_jouter, p_androidTitleProgressBar);
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn ShowTitleProgressBarRunnable__m_run_0(this: i64) -> i64 {
+recursive fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__m_run_0(this: i64) -> i64 {
             var l_logUtil: i64 = LogUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             loop {
-                var l_maxValue: i64 = jr_d2i(jm_getMaxValue_0(ShowTitleProgressBarRunnable__uget_androidTitleProgressBar(this)));
+                var l_maxValue: i64 = jr_d2i(jm_getMaxValue_0(AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar(this)));
                 if jexc != 0 { break; }
-                jm_onShowTitleProgressBar_2__hIZ(jgetf_progressActivity(ShowTitleProgressBarRunnable__uget_androidTitleProgressBar(this)), l_maxValue, 0);
+                jm_onShowTitleProgressBar_2__hIZ(jgetf_progressActivity(AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar(this)), l_maxValue, 0);
                 if jexc != 0 { break; }
                 break;
             }
@@ -326,42 +326,42 @@ recursive fn ShowTitleProgressBarRunnable__m_run_0(this: i64) -> i64 {
     return 0;
 }
 
-// jclass DismissTitleProgressBarRunnable extends Object implements Runnable
-// jfield DismissTitleProgressBarRunnable jouter androidTitleProgressBar
-// jouter DismissTitleProgressBarRunnable AndroidTitleProgressBar
-var DismissTitleProgressBarRunnable__sinit: i64 = 0;
-recursive fn DismissTitleProgressBarRunnable__clinit() -> i64 {
-    if DismissTitleProgressBarRunnable__sinit != 0 { return 0; }
-    DismissTitleProgressBarRunnable__sinit = 1;
+// jclass AndroidTitleProgressBar_DismissTitleProgressBarRunnable extends Object implements Runnable
+// jfield AndroidTitleProgressBar_DismissTitleProgressBarRunnable jouter androidTitleProgressBar
+// jouter AndroidTitleProgressBar_DismissTitleProgressBarRunnable AndroidTitleProgressBar
+var AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit: i64 = 0;
+recursive fn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit() -> i64 {
+    if AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit != 0 { return 0; }
+    AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit = 1;
     Object__clinit();
     return 0;
 }
-recursive fn DismissTitleProgressBarRunnable__initFields(this: i64) -> i64 {
+recursive fn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn DismissTitleProgressBarRunnable__init_2(this: i64, p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
-    DismissTitleProgressBarRunnable__uset_jouter(this, p_jouter);
+recursive fn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2(this: i64, p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
+    AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_jouter(this, p_jouter);
     var l_androidTitleProgressBar: i64 = p_androidTitleProgressBar;
     Object__init_0(this);
     if jexc != 0 { return 0; }
-    DismissTitleProgressBarRunnable__initFields(this);
-            DismissTitleProgressBarRunnable__uset_androidTitleProgressBar(this, l_androidTitleProgressBar);
+    AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields(this);
+            AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_androidTitleProgressBar(this, l_androidTitleProgressBar);
     return 0;
 }
-recursive fn DismissTitleProgressBarRunnable__new_2(p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
-    DismissTitleProgressBarRunnable__clinit();
-    let this = jnew(jcid_DismissTitleProgressBarRunnable, jsize_DismissTitleProgressBarRunnable);
-    DismissTitleProgressBarRunnable__init_2(this, p_jouter, p_androidTitleProgressBar);
+recursive fn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2(p_jouter: i64, p_androidTitleProgressBar: i64) -> i64 {
+    AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit();
+    let this = jnew(jcid_AndroidTitleProgressBar_DismissTitleProgressBarRunnable, jsize_AndroidTitleProgressBar_DismissTitleProgressBarRunnable);
+    AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2(this, p_jouter, p_androidTitleProgressBar);
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn DismissTitleProgressBarRunnable__m_run_0(this: i64) -> i64 {
+recursive fn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__m_run_0(this: i64) -> i64 {
             var l_logUtil: i64 = LogUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             loop {
-                jm_onDismissTitleProgressBar_0(jgetf_progressActivity(DismissTitleProgressBarRunnable__uget_androidTitleProgressBar(this)));
+                jm_onDismissTitleProgressBar_0(jgetf_progressActivity(AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uget_androidTitleProgressBar(this)));
                 if jexc != 0 { break; }
                 break;
             }

@@ -118,7 +118,7 @@ recursive fn PageValidationView__m_isValid_0(this: i64) -> i64 {
                     jm_put_2__hSS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jr_concat(jr_concat(jm_getStoreName_0(jm_getTransformInfoInterface_0(this)), jr_str(" -")), l_title));
                     if jexc != 0 { break; }
                 }
-                var l_pageValidation: i64 = PageValidation__new_1(l_hashMap);
+                var l_pageValidation: i64 = PageValidation__new_b_1(l_hashMap);
                 if jexc != 0 { break; }
                 if jt(jb(jm_isValid_0(l_pageValidation) == 0)) {
                     l_isValid = 0;
@@ -207,7 +207,7 @@ recursive fn PageValidationView__m_validationInfo_0(this: i64) -> i64 {
                     jm_put_2__hSS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jr_concat(jr_concat(jm_getStoreName_0(jm_getTransformInfoInterface_0(this)), jr_str(" -")), l_title));
                     if jexc != 0 { break; }
                 }
-                var l_pageValidation: i64 = PageValidation__new_1(l_hashMap);
+                var l_pageValidation: i64 = PageValidation__new_b_1(l_hashMap);
                 if jexc != 0 { break; }
                 if jt(jb(jm_isValid_0(l_pageValidation) == 0)) {
                     jm_append_1__hS(l_stringBuffer, jr_concat(jr_str("TransformInfo Name for PageValidation:"), jm_getName_0(l_specifiedTransformInfoInterface)));

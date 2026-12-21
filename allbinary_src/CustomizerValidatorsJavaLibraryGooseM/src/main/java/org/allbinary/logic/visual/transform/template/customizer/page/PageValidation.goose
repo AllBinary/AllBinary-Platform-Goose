@@ -80,7 +80,7 @@ recursive fn PageValidation__new_b_1(p_hashMap: i64) -> i64 {
 }
 recursive fn PageValidation__m_getFormData_1__pO(this: i64, p_hashMap: i64) -> i64 {
     var l_hashMap: i64 = p_hashMap;
-        PageValidation__uset_title(this, TitleValidation__new_1(l_hashMap));
+        PageValidation__uset_title(this, TitleValidation__new_b_1(l_hashMap));
         if jexc != 0 { return 0; }
     return 0;
 }

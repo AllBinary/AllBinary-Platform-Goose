@@ -229,7 +229,7 @@ recursive fn CanvasImageJPanel_1__m_run_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     var l_heightReduction: i64 = Integer__s_valueOf_1__hU(jm_getText_0(CanvasImageJPanel_1__uget_heightReductionTextField(this)));
                     if jexc != 0 { break; }
-                    if jt(jb(jt(jb(jt(jb(jt(jb(l_leftReduction <= 0)) || jt(jb(l_topReduction <= 0)))) || jt(jb(l_widthReduction <= 0)))) || jt(jb(l_heightReduction <= 0)))) {
+                    if jt(jb(((jt(jb(l_leftReduction <= 0)) || jt(jb(l_topReduction <= 0))) || jt(jb(l_widthReduction <= 0))) || jt(jb(l_heightReduction <= 0)))) {
                         jm_process_6__hUIIIIO(l_canvasTrimUtil, jm_getImageProcessorInput_0(CanvasImageJPanel_1__uget_jouter(this)), ji(0 - l_leftReduction), ji(0 - l_topReduction), ji(0 - l_widthReduction), ji(0 - l_heightReduction), CanvasImageJPanel_1__uget_jouter(this));
                         if jexc != 0 { break; }
                     } else {

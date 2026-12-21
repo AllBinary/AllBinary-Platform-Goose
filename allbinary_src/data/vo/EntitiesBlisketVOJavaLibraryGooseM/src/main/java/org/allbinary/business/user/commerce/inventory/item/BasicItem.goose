@@ -84,7 +84,7 @@ recursive fn BasicItem__init_1(this: i64, p_itemHashMap: i64) -> i64 {
         if jexc != 0 { return 0; }
         BasicItem__uset_lastModified(this, jm_get_1__hS(l_itemHashMap, jgetf_LASTMODIFIED(EntryData__s_getInstance_0())));
         if jexc != 0 { return 0; }
-        BasicItem__uset_price(this, Money__new_1(jm_get_1__hS(l_itemHashMap, jgetf_PRICE(BasicItem__uget_basicItemData(this)))));
+        BasicItem__uset_price(this, Money__new_b_1(jm_get_1__hS(l_itemHashMap, jgetf_PRICE(BasicItem__uget_basicItemData(this)))));
         if jexc != 0 { return 0; }
         BasicItem__uset_comment(this, jm_get_1__hS(l_itemHashMap, jgetf_COMMENT(BasicItem__uget_basicItemData(this))));
         if jexc != 0 { return 0; }

@@ -144,12 +144,12 @@ recursive fn LayerManagerLogging__m_log_1__pO(this: i64, p_layerManager: i64) ->
         var l_allBinaryLayer: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72946 = true;
+            var jfirst_N72952 = true;
             loop {
-                if !jfirst_N72946 {
+                if !jfirst_N72952 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72946 = false;
+                jfirst_N72952 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_allBinaryLayer = (jm_getLayerAt_1__hI(l_layerManager, l_index));
             if jexc != 0 { break; }

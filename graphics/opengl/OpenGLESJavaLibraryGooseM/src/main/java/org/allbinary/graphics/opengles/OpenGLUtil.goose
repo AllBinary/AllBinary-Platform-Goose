@@ -158,12 +158,12 @@ recursive fn OpenGLUtil__m_processRunnables_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N88931 = true;
+                var jfirst_N88937 = true;
                 loop {
-                    if !jfirst_N88931 {
+                    if !jfirst_N88937 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N88931 = false;
+                    jfirst_N88937 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_runnable = jm_get_1__hI(OpenGLUtil__uget_runnableList(this), l_index);
                 if jexc != 0 { break; }
@@ -184,12 +184,12 @@ recursive fn OpenGLUtil__m_set_1__pO(this: i64, p_gl: i64) -> i64 {
         var l_image: i64 = 0;
         if true {
             var l_index2: i64 = 0;
-            var jfirst_N89230 = true;
+            var jfirst_N89236 = true;
             loop {
-                if !jfirst_N89230 {
+                if !jfirst_N89236 {
                     l_index2 = ji(l_index2 + 1);
                 }
-                jfirst_N89230 = false;
+                jfirst_N89236 = false;
                 if !jt(jb(l_index2 < l_size)) { break; }
             l_image = jm_get_1__hI(OpenGLUtil__uget_list(this), l_index2);
             if jexc != 0 { break; }

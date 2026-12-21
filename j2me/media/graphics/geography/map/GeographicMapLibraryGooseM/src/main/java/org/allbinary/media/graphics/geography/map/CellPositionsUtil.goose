@@ -66,7 +66,7 @@ recursive fn CellPositionsUtil__m_getAll_5__pOOIIO(this: i64, p_geographicMapInt
         if jexc != 0 { return 0; }
         var l_lastRow: i64 = ji(jm_getRow_0(l_topRightGeographicMapCellPosition) + l_rows);
         if jexc != 0 { return 0; }
-        if jt(jb(jt((jb(jt(jb(l_columns > 1)) && jt(jb(l_lastColumn > jm_getColumns_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))))) || jt((jb(jt(jb(l_rows > 1)) && jt(jb(l_lastRow > jm_getRows_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))))))) {
+        if jt(jb((jt(jb(l_columns > 1)) && jt(jb(l_lastColumn > jm_getColumns_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))) || (jt(jb(l_rows > 1)) && jt(jb(l_lastRow > jm_getRows_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))))) {
             return l_reusableList;
         }
         if true {

@@ -71,12 +71,12 @@ recursive fn NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this: i64,
         if jt(jb(l_startGeographicMapCellPosition == l_endGeographicMapCellPosition)) {
             if true {
                 var l_index: i64 = ji(jm_size_0(l_endList) - 1);
-                var jfirst_N79733 = true;
+                var jfirst_N79739 = true;
                 loop {
-                    if !jfirst_N79733 {
+                    if !jfirst_N79739 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N79733 = false;
+                    jfirst_N79739 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 l_endGeographicMapCellPosition = jm_get_1__hI(l_endList, l_index);
                 if jexc != 0 { break; }

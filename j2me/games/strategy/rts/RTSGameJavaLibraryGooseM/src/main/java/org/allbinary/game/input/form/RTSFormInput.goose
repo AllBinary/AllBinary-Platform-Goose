@@ -47,12 +47,12 @@ recursive fn RTSFormInput__init_1(this: i64, p_groupInterfaceArray: i64) -> i64 
         var l_size: i64 = jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N84405 = true;
+            var jfirst_N84411 = true;
             loop {
-                if !jfirst_N84405 {
+                if !jfirst_N84411 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N84405 = false;
+                jfirst_N84411 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_index, CollidableDestroyableDamageableLayer__s_getNullInstance_0());
             if jexc != 0 { break; }

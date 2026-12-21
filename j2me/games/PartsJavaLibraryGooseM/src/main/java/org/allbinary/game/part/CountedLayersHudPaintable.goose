@@ -92,12 +92,12 @@ recursive fn CountedLayersHudPaintable__m_paint_1__pO(this: i64, p_graphics: i64
         var l_charArray: i64 = 0;
         if true {
             var l_index: i64 = CountedLayersHudPaintable__uget_startIndex(this);
-            var jfirst_N73085 = true;
+            var jfirst_N73091 = true;
             loop {
-                if !jfirst_N73085 {
+                if !jfirst_N73091 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73085 = false;
+                jfirst_N73091 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_countedLayerInterfaceFactory = jr_aget(CountedLayersHudPaintable__uget_partInterfaceArray(this), l_index);
             if jexc != 0 { break; }

@@ -132,7 +132,7 @@ recursive fn PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__p
             if jexc != 0 { break; }
             l_column = jm_getBorderingColumn_2__hIO(l_basicGeographicMapUtil, l_index, l_cellPosition);
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(jt(jb(jt(jb(l_row < jm_getRows_0(l_allBinaryTiledLayer))) && jt(jb(l_column < jm_getColumns_0(l_allBinaryTiledLayer))))) && jt(jb(l_row >= 0)))) && jt(jb(l_column >= 0)))) {
+            if jt(jb(((jt(jb(l_row < jm_getRows_0(l_allBinaryTiledLayer))) && jt(jb(l_column < jm_getColumns_0(l_allBinaryTiledLayer)))) && jt(jb(l_row >= 0))) && jt(jb(l_column >= 0)))) {
                 l_goingToGeographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row);
                 if jexc != 0 { break; }
                 l_costFromStart = jm_getTravelCost_0(l_raceTrackGeographicMapCellType);

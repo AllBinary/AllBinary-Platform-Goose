@@ -42,7 +42,7 @@ recursive fn LineReader__init_1(this: i64, p_fileName: i64) -> i64 {
             var l_bytes: i64 = jr_newArray(100000);
             if jexc != 0 { break; }
             LineReader__uset_fileName(this, l_fileName);
-            LineReader__uset_idFile(this, AbFileInputStream__new_1(l_fileName));
+            LineReader__uset_idFile(this, AbFileInputStream__new_b_1(l_fileName));
             if jexc != 0 { break; }
             jm_read_1__hA(LineReader__uget_idFile(this), l_bytes);
             if jexc != 0 { break; }

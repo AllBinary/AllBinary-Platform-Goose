@@ -68,7 +68,7 @@ recursive fn RootStoreThemeCategoryPropertiesFactory__init_b_2(this: i64, p_tran
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RootStoreThemeCategoryPropertiesFactory__initFields(this);
-        RootStoreThemeCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreThemeCategoryProperties__new_2(l_transformInfoInterface, l_node));
+        RootStoreThemeCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreThemeCategoryProperties__new_b_2(l_transformInfoInterface, l_node));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -85,7 +85,7 @@ recursive fn RootStoreThemeCategoryPropertiesFactory__init_c_2(this: i64, p_tran
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RootStoreThemeCategoryPropertiesFactory__initFields(this);
-        RootStoreThemeCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreThemeCategoryProperties__new_2(l_transformInfoInterface, l_categoryPropertiesHashMap));
+        RootStoreThemeCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreThemeCategoryProperties__new_c_2(l_transformInfoInterface, l_categoryPropertiesHashMap));
         if jexc != 0 { return 0; }
     return 0;
 }

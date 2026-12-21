@@ -100,7 +100,7 @@ recursive fn MusicManager__m_process_0(this: i64) -> i64 {
             if jt(jb(jm_size_0(MusicManager__uget_songList(this)) == 0)) {
                 return 0;
             }
-            if jt(jb(jt((jb(jt(jm_isTime_1__hL(MusicManager__uget_timeDelayHelper(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this)))) && jt(jnot(MusicManager__uget_noDuration(this)))))) || jt(MusicManager__uget_reset(this)))) {
+            if jt(jb((jt(jm_isTime_1__hL(MusicManager__uget_timeDelayHelper(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this)))) && jt(jnot(MusicManager__uget_noDuration(this)))) || jt(MusicManager__uget_reset(this)))) {
                 MusicManager__uset_reset(this, 0);
                 MusicManager__uset_noDuration(this, 0);
                 var l_endingCurrentSongSound: i64 = MusicManager__uget_currentSongSound(this);
@@ -217,8 +217,8 @@ recursive fn MusicManager__m_stop_0(this: i64) -> i64 {
             jexc = 0;
             var l_resource: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
             if jexc != 0 { return 0; }
-            if jt(jb(l_currentSongSound != NoSound__s_getInstance_0())) {
-                l_resource = jm_getResource_0(l_currentSongSound);
+            if jt(jb(MusicManager__uget_currentSongSound(this) != NoSound__s_getInstance_0())) {
+                l_resource = jm_getResource_0(MusicManager__uget_currentSongSound(this));
                 if jexc != 0 { return 0; }
             }
             PreLogUtil__s_putOE_4__hSOSU(jr_concat(jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this)), l_resource), this, jgetf_END(MusicManager__uget_commonStrings(this)), l_e);
@@ -263,7 +263,7 @@ recursive fn MusicManagerPlayerListener__m_playerUpdate_3__pOSO(this: i64, p_pla
     var l_eventData: i64 = p_eventData;
             PreLogUtil__s_put_3__hSOS(l_event, this, jgetf_PROCESS(jgetf_commonStrings(MusicManagerPlayerListener__uget_musicManager(this))));
             if jexc != 0 { return 0; }
-            if jt(jb(jt(jb(jt(jb(l_event == PlayerListener__sget_END_OF_MEDIA())) || jt(jb(l_event == PlayerListener__sget_STOPPED())))) || jt(jb(l_event == PlayerListener__sget_CLOSED())))) {
+            if jt(jb((jt(jb(l_event == PlayerListener__sget_END_OF_MEDIA())) || jt(jb(l_event == PlayerListener__sget_STOPPED()))) || jt(jb(l_event == PlayerListener__sget_CLOSED())))) {
                 jm_reset_0(MusicManagerPlayerListener__uget_musicManager(this));
                 if jexc != 0 { return 0; }
             }

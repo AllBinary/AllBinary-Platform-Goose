@@ -61,12 +61,12 @@ recursive fn CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: i
         var l_size: i64 = jr_alen(CompositeRTSFormInput__uget_rtsFormInputArray(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N81676 = true;
+            var jfirst_N81682 = true;
             loop {
-                if !jfirst_N81676 {
+                if !jfirst_N81682 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N81676 = false;
+                jfirst_N81682 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_setAllBinaryGameLayerManager_1__hO(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), l_index), l_allBinaryGameLayerManager);
             if jexc != 0 { break; }

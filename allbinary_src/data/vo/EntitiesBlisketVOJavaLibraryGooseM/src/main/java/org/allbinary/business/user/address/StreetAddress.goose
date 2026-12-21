@@ -287,7 +287,7 @@ recursive fn StreetAddress__m_isDefault_0(this: i64) -> i64 {
 recursive fn StreetAddress__m_isEmpty_0(this: i64) -> i64 {
         var l_EMPTY_STRING: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jm_getName_0(this) == 0)) && jt(jb(jm_compareTo_1__hS(jm_getName_0(this), l_EMPTY_STRING) == 0)))) && jt(jb(jm_getStreet_0(this) == 0)))) && jt(jb(jm_compareTo_1__hS(jm_getStreet_0(this), l_EMPTY_STRING) == 0)))) && jt(jb(jm_getCity_0(this) == 0)))) && jt(jb(jm_compareTo_1__hS(jm_getCity_0(this), l_EMPTY_STRING) == 0)))) && jt(jb(jm_getState_0(this) == 0)))) && jt(jb(jm_compareTo_1__hS(jm_getState_0(this), l_EMPTY_STRING) == 0)))) && jt(jb(jm_getCode_0(this) == 0)))) && jt(jb(jm_compareTo_1__hS(jm_getCode_0(this), l_EMPTY_STRING) == 0)))) && jt(jb(jm_getCountry_0(this) == 0)))) && jt(jb(jm_compareTo_1__hS(jm_getCountry_0(this), l_EMPTY_STRING) == 0)))) {
+        if jt(jb(((((((((((jt(jb(jm_getName_0(this) == 0)) && jt(jb(jm_compareTo_1__hS(jm_getName_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getStreet_0(this) == 0))) && jt(jb(jm_compareTo_1__hS(jm_getStreet_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getCity_0(this) == 0))) && jt(jb(jm_compareTo_1__hS(jm_getCity_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getState_0(this) == 0))) && jt(jb(jm_compareTo_1__hS(jm_getState_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getCode_0(this) == 0))) && jt(jb(jm_compareTo_1__hS(jm_getCode_0(this), l_EMPTY_STRING) == 0))) && jt(jb(jm_getCountry_0(this) == 0))) && jt(jb(jm_compareTo_1__hS(jm_getCountry_0(this), l_EMPTY_STRING) == 0)))) {
             return 1;
         }
         return 0;
@@ -296,7 +296,7 @@ recursive fn StreetAddress__m_isEmpty_0(this: i64) -> i64 {
 recursive fn StreetAddress__m_isValid_0(this: i64) -> i64 {
         var l_EMPTY_STRING: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jm_getName_0(this) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getName_0(this), l_EMPTY_STRING) == 0)))) || jt(jb(jm_getStreet_0(this) == 0)))) || jt(jb(jm_compareTo_1__hS(jm_getStreet_0(this), l_EMPTY_STRING) == 0)))) || jt(jb(jm_getCity_0(this) == 0)))) || jt(jb(jm_compareTo_1__hS(jm_getCity_0(this), l_EMPTY_STRING) == 0)))) || jt(jb(jm_getState_0(this) == 0)))) || jt(jb(jm_compareTo_1__hS(jm_getState_0(this), l_EMPTY_STRING) == 0)))) || jt(jb(jm_getCode_0(this) == 0)))) || jt(jb(jm_compareTo_1__hS(jm_getCode_0(this), l_EMPTY_STRING) == 0)))) || jt(jb(jm_getCountry_0(this) == 0)))) || jt(jb(jm_compareTo_1__hS(jm_getCountry_0(this), l_EMPTY_STRING) == 0)))) {
+        if jt(jb(((((((((((jt(jb(jm_getName_0(this) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getName_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getStreet_0(this) == 0))) || jt(jb(jm_compareTo_1__hS(jm_getStreet_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getCity_0(this) == 0))) || jt(jb(jm_compareTo_1__hS(jm_getCity_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getState_0(this) == 0))) || jt(jb(jm_compareTo_1__hS(jm_getState_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getCode_0(this) == 0))) || jt(jb(jm_compareTo_1__hS(jm_getCode_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_getCountry_0(this) == 0))) || jt(jb(jm_compareTo_1__hS(jm_getCountry_0(this), l_EMPTY_STRING) == 0)))) {
             return 0;
         }
         return 1;

@@ -79,7 +79,7 @@ recursive fn TextItemUserIdentifierVisitor__m_visit_1__pO(this: i64, p_anyType: 
 recursive fn TextItemUserIdentifierVisitor__m_isLetter_1__pC(this: i64, p_charValue: i64) -> i64 {
     var l_charValue: i64 = p_charValue;
         var l_value: i64 = l_charValue;
-        return jb(jt((jb(jt(jb(l_value > 64)) && jt(jb(l_value < 91))))) || jt((jb(jt(jb(l_value > 96)) && jt(jb(l_value < 123))))));
+        return jb((jt(jb(l_value > 64)) && jt(jb(l_value < 91))) || (jt(jb(l_value > 96)) && jt(jb(l_value < 123))));
     return 0;
 }
 

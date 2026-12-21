@@ -300,7 +300,7 @@ recursive fn DateRangeOrderHistoryView__m_toXmlNode_1__pO(this: i64, p_document:
 recursive fn DateRangeOrderHistoryView__m_isValid_0(this: i64) -> i64 {
         loop {
             var l_isValid: i64 = 1;
-            if jt(jb(jt(jb(DateRangeOrderHistoryView__uget_dateType(this) == 0)) || jt((jb(jt(jb(jm_compareTo_1__hS(DateRangeOrderHistoryView__uget_dateType(this), OrderHistoryData__sget_TYPELONG()) != 0)) && jt(jb(jm_compareTo_1__hS(DateRangeOrderHistoryView__uget_dateType(this), OrderHistoryData__sget_TYPECAESAR()) != 0))))))) {
+            if jt(jb(jt(jb(DateRangeOrderHistoryView__uget_dateType(this) == 0)) || (jt(jb(jm_compareTo_1__hS(DateRangeOrderHistoryView__uget_dateType(this), OrderHistoryData__sget_TYPELONG()) != 0)) && jt(jb(jm_compareTo_1__hS(DateRangeOrderHistoryView__uget_dateType(this), OrderHistoryData__sget_TYPECAESAR()) != 0))))) {
                 l_isValid = 0;
             }
             if jt(jb(DateRangeOrderHistoryView__uget_dateType(this) != 0)) {
@@ -401,7 +401,7 @@ recursive fn DateRangeOrderHistoryView__m_validationInfo_0(this: i64) -> i64 {
         loop {
             var l_result: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(DateRangeOrderHistoryView__uget_dateType(this) == 0)) || jt((jb(jt(jb(jm_compareTo_1__hS(DateRangeOrderHistoryView__uget_dateType(this), OrderHistoryData__sget_TYPELONG()) != 0)) && jt(jb(jm_compareTo_1__hS(DateRangeOrderHistoryView__uget_dateType(this), OrderHistoryData__sget_TYPECAESAR()) != 0))))))) {
+            if jt(jb(jt(jb(DateRangeOrderHistoryView__uget_dateType(this) == 0)) || (jt(jb(jm_compareTo_1__hS(DateRangeOrderHistoryView__uget_dateType(this), OrderHistoryData__sget_TYPELONG()) != 0)) && jt(jb(jm_compareTo_1__hS(DateRangeOrderHistoryView__uget_dateType(this), OrderHistoryData__sget_TYPECAESAR()) != 0))))) {
                 jm_append_1__hS(l_result, jr_str("DATETYPE not recognized"));
                 if jexc != 0 { break; }
             }

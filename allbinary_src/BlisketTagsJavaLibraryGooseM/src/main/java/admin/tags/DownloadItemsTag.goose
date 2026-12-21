@@ -47,7 +47,7 @@ recursive fn DownloadItemsTag__m_doStartTag_0(this: i64) -> i64 {
         loop {
             if jt(jm_isEnabled_0(this)) {
                 if jt(jb(jm_getCommand_0(this) != 0)) {
-                    if jt(jb(jt(jb(jt(jb(jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0)) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0)))) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(DownloadItemsTag__uget_commonStrings(this))) != 0)))) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(DownloadItemsTag__uget_commonStrings(this))) != 0)))) {
+                    if jt(jb(((jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0)) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0))) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(DownloadItemsTag__uget_commonStrings(this))) != 0))) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(DownloadItemsTag__uget_commonStrings(this))) != 0)))) {
                         var l_parentTag: i64 = jm_getParent_0(this);
                         if jexc != 0 { break; }
                         jm_isValid_2__hOO(ParentInventoryTagHelper__s_getInstance_0(), this, l_parentTag);

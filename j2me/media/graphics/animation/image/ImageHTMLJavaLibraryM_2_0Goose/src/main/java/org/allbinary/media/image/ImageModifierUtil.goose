@@ -133,12 +133,12 @@ recursive fn ImageModifierUtil__m_getImageArray_1__pA(this: i64, p_originalImage
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N79977 = true;
+            var jfirst_N79983 = true;
             loop {
-                if !jfirst_N79977 {
+                if !jfirst_N79983 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79977 = false;
+                jfirst_N79983 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_imageArray, l_index, jr_aget(l_originalImageArray, l_index));
             if jexc != 0 { break; }
@@ -157,7 +157,7 @@ recursive fn ImageModifierUtil__m_handleImage_3__pAIO(this: i64, p_imageArray: i
         var l_image3: i64 = jm_getImage_0((l_image));
         if jexc != 0 { return 0; }
         if jt(jb(l_image3 != 0)) {
-            if jt(jb(jt(jb(jt(jm_isReady_0(l_image3)) || jt(jb(jladd(jm_width_0(l_image3), jm_height_0(l_image3)) <= 0)))) || jt(jb(jm_getName_0(l_image) == jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this)))))) {
+            if jt(jb((jt(jm_isReady_0(l_image3)) || jt(jb(jladd(jm_width_0(l_image3), jm_height_0(l_image3)) <= 0))) || jt(jb(jm_getName_0(l_image) == jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this)))))) {
                 jm_copy_4__hAIOO(this, l_imageArray, l_index, l_image, l_image3);
                 if jexc != 0 { return 0; }
             } else {
@@ -201,12 +201,12 @@ recursive fn ImageModifierUtil__m_reset_0(this: i64) -> i64 {
         var l_size: i64 = jr_alen(ImageModifierUtil__uget_alphaArray(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N82489 = true;
+            var jfirst_N82495 = true;
             loop {
-                if !jfirst_N82489 {
+                if !jfirst_N82495 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N82489 = false;
+                jfirst_N82495 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(ImageModifierUtil__uget_alphaArray(this), l_index, 1);
             if jexc != 0 { break; }

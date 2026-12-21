@@ -95,7 +95,7 @@ recursive fn Money__new_c_1(p_units: i64) -> i64 {
     return this;
 }
 recursive fn Money__m_isValid_0(this: i64) -> i64 {
-        if jt(jb(jt(jb(jt(jb(Money__uget_units(this) != 0)) && jt(jb(jm_longValue_0(Money__uget_units(this)) > 0)))) && jt(jb(jm_longValue_0(Money__uget_units(this)) < Long__sget_MAX_VALUE())))) {
+        if jt(jb((jt(jb(Money__uget_units(this) != 0)) && jt(jb(jm_longValue_0(Money__uget_units(this)) > 0))) && jt(jb(jm_longValue_0(Money__uget_units(this)) < Long__sget_MAX_VALUE())))) {
             return 1;
         } else {
             return 0;

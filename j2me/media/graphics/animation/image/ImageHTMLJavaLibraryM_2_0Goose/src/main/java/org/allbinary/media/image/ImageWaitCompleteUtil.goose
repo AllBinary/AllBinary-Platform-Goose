@@ -95,12 +95,12 @@ recursive fn ImageWaitCompleteUtil__m_waitForAll_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73976 = true;
+            var jfirst_N73982 = true;
             loop {
-                if !jfirst_N73976 {
+                if !jfirst_N73982 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73976 = false;
+                jfirst_N73982 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_waitForATime_3__hOOO(this, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)), jr_aget(l_objectArray, l_index), ImageWaitCompleteUtil__uget_allTimeDelayHelper(this));
             if jexc != 0 { break; }

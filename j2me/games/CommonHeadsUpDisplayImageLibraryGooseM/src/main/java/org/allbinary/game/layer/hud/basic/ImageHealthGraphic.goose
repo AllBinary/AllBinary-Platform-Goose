@@ -41,12 +41,12 @@ recursive fn ImageHealthGraphic__init_4(this: i64, p_animationInterface: i64, p_
         if jexc != 0 { return 0; }
         if true {
             var l_numOfHealth: i64 = 0;
-            var jfirst_N71206 = true;
+            var jfirst_N71212 = true;
             loop {
-                if !jfirst_N71206 {
+                if !jfirst_N71212 {
                     l_numOfHealth = ji(l_numOfHealth + 1);
                 }
-                jfirst_N71206 = false;
+                jfirst_N71212 = false;
                 if !jt(jb(l_numOfHealth <= ImageHealthGraphic__uget_max(this))) { break; }
             jr_aset(ImageHealthGraphic__uget_image(this), l_numOfHealth, jm_get_3__hOII(l_imageCacheFactory, this, ji(l_numOfHealth + ji(1 * 10)), 10));
             if jexc != 0 { break; }
@@ -55,21 +55,21 @@ recursive fn ImageHealthGraphic__init_4(this: i64, p_animationInterface: i64, p_
         if jexc != 0 { return 0; }
         if true {
             var l_numOfHealth: i64 = 0;
-            var jfirst_N71364 = true;
+            var jfirst_N71370 = true;
             loop {
-                if !jfirst_N71364 {
+                if !jfirst_N71370 {
                     l_numOfHealth = ji(l_numOfHealth + 1);
                 }
-                jfirst_N71364 = false;
+                jfirst_N71370 = false;
                 if !jt(jb(l_numOfHealth <= ImageHealthGraphic__uget_max(this))) { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N71372 = true;
+                var jfirst_N71378 = true;
                 loop {
-                    if !jfirst_N71372 {
+                    if !jfirst_N71378 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71372 = false;
+                    jfirst_N71378 = false;
                     if !jt(jb(l_index < l_numOfHealth)) { break; }
                 jm_paint_3__hUII(ImageHealthGraphic__uget_animationInterface(this), jm_getGraphics_0(jr_aget(ImageHealthGraphic__uget_image(this), l_numOfHealth)), ji(l_numOfHealth * 10), 0);
                 if jexc != 0 { break; }

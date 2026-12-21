@@ -49,7 +49,7 @@ recursive fn ColorUtil__s_getInstance_0() -> i64 {
 }
 recursive fn ColorUtil__m_isGreyishOrWhiteLike_1__pO(this: i64, p_color: i64) -> i64 {
     var l_color: i64 = p_color;
-        if jt(jb(jt(jb(jt(jb(jr_iabs(ji(jm_getRed_0(l_color) - jm_getGreen_0(l_color))) > 20)) || jt(jb(jr_iabs(ji(jm_getRed_0(l_color) - jm_getBlue_0(l_color))) > 20)))) || jt(jb(jr_iabs(ji(jm_getGreen_0(l_color) - jm_getBlue_0(l_color))) > 20)))) {
+        if jt(jb((jt(jb(jr_iabs(ji(jm_getRed_0(l_color) - jm_getGreen_0(l_color))) > 20)) || jt(jb(jr_iabs(ji(jm_getRed_0(l_color) - jm_getBlue_0(l_color))) > 20))) || jt(jb(jr_iabs(ji(jm_getGreen_0(l_color) - jm_getBlue_0(l_color))) > 20)))) {
             return 0;
         }
         return 1;
@@ -57,7 +57,7 @@ recursive fn ColorUtil__m_isGreyishOrWhiteLike_1__pO(this: i64, p_color: i64) ->
 }
 recursive fn ColorUtil__m_isDark_1__pO(this: i64, p_color: i64) -> i64 {
     var l_color: i64 = p_color;
-        if jt(jb(jt(jb(jt(jb(jm_getRed_0(l_color) < 0x77)) && jt(jb(jm_getRed_0(l_color) < 0x77)))) && jt(jb(jm_getRed_0(l_color) < 0x77)))) {
+        if jt(jb((jt(jb(jm_getRed_0(l_color) < 0x77)) && jt(jb(jm_getRed_0(l_color) < 0x77))) && jt(jb(jm_getRed_0(l_color) < 0x77)))) {
             return 1;
         }
         return 0;

@@ -61,9 +61,9 @@ recursive fn LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(this: i64, p_grap
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this));
-            var jfirst_N76026 = true;
+            var jfirst_N76038 = true;
             loop {
-                jfirst_N76026 = false;
+                jfirst_N76038 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y);
             if jexc != 0 { break; }

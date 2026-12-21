@@ -67,12 +67,12 @@ recursive fn TerrainPatrolAI__m_changeDirectionIfCliffReached_0(this: i64) -> i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71651 = true;
+            var jfirst_N71657 = true;
             loop {
-                if !jfirst_N71651 {
+                if !jfirst_N71657 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71651 = false;
+                jfirst_N71657 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_terrainEvent: i64 = jm_removeAt_1__hI(l_list, l_index);
             if jexc != 0 { break; }

@@ -88,12 +88,12 @@ recursive fn UnitItemArrayFactory__m_indexOf_1__pO(this: i64, p_basicGameResourc
     var l_basicGameResources: i64 = p_basicGameResources;
         if true {
             var l_index: i64 = ji(jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1);
-            var jfirst_N78902 = true;
+            var jfirst_N79045 = true;
             loop {
-                if !jfirst_N78902 {
+                if !jfirst_N79045 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N78902 = false;
+                jfirst_N79045 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if jt(jb(jr_aget(UnitItemArrayFactory__uget_resources(this), l_index) == l_basicGameResources)) {
                 return l_index;

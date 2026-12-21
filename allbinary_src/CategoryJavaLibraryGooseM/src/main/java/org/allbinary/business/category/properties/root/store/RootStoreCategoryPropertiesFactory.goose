@@ -68,7 +68,7 @@ recursive fn RootStoreCategoryPropertiesFactory__init_b_2(this: i64, p_transform
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RootStoreCategoryPropertiesFactory__initFields(this);
-        RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_2(l_transformInfoInterface, l_node));
+        RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_b_2(l_transformInfoInterface, l_node));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -85,7 +85,7 @@ recursive fn RootStoreCategoryPropertiesFactory__init_c_2(this: i64, p_transform
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RootStoreCategoryPropertiesFactory__initFields(this);
-        RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_2(l_transformInfoInterface, l_categoryPropertiesHashMap));
+        RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_c_2(l_transformInfoInterface, l_categoryPropertiesHashMap));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -102,7 +102,7 @@ recursive fn ColorRange__m_setMaxBlue_1__pI(this: i64, p_maxBlue: i64) -> i64 {
 }
 recursive fn ColorRange__m_isInRange_1__pO(this: i64, p_color: i64) -> i64 {
     var l_color: i64 = p_color;
-        if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jm_getRed_0(l_color) >= jm_getMinRed_0(this))) && jt(jb(jm_getRed_0(l_color) <= jm_getMaxRed_0(this))))) && jt(jb(jm_getGreen_0(l_color) >= jm_getMinGreen_0(this))))) && jt(jb(jm_getGreen_0(l_color) <= jm_getMaxGreen_0(this))))) && jt(jb(jm_getBlue_0(l_color) >= jm_getMinBlue_0(this))))) && jt(jb(jm_getBlue_0(l_color) <= jm_getMaxBlue_0(this))))) {
+        if jt(jb(((((jt(jb(jm_getRed_0(l_color) >= jm_getMinRed_0(this))) && jt(jb(jm_getRed_0(l_color) <= jm_getMaxRed_0(this)))) && jt(jb(jm_getGreen_0(l_color) >= jm_getMinGreen_0(this)))) && jt(jb(jm_getGreen_0(l_color) <= jm_getMaxGreen_0(this)))) && jt(jb(jm_getBlue_0(l_color) >= jm_getMinBlue_0(this)))) && jt(jb(jm_getBlue_0(l_color) <= jm_getMaxBlue_0(this))))) {
             return 1;
         } else {
             return 0;

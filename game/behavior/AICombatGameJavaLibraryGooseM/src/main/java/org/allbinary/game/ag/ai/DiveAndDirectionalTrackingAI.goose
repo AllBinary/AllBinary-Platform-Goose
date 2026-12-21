@@ -316,6 +316,8 @@ recursive fn DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this: i64, p_dest
             if jexc != 0 { return 0; }
             jm_removeListener_1__hO(DestroyedEventHandler__s_getInstance_0(), this);
             if jexc != 0 { return 0; }
+            jm_clear_0(DiveAndDirectionalTrackingAI__uget_list(this));
+            if jexc != 0 { return 0; }
         }
     return 0;
 }

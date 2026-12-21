@@ -95,12 +95,12 @@ recursive fn MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this: i64, p
         var l_nextColorCompositeInterface: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73866 = true;
+            var jfirst_N73872 = true;
             loop {
-                if !jfirst_N73866 {
+                if !jfirst_N73872 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73866 = false;
+                jfirst_N73872 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_nextColorCompositeInterface = jm_get_1__hI(MiniMapLayer__uget_list(this), l_index);
             if jexc != 0 { break; }
@@ -142,9 +142,9 @@ recursive fn MiniMapLayer__m_paintDots_1__pO(this: i64, p_graphics: i64) -> i64 
         var l_basicColor: i64 = 0;
         if true {
             var l_index: i64 = l_length;
-            var jfirst_N74722 = true;
+            var jfirst_N74728 = true;
             loop {
-                jfirst_N74722 = false;
+                jfirst_N74728 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_point = jm_get_1__hI(l_localPositionList, l_index);
             if jexc != 0 { break; }

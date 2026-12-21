@@ -108,7 +108,7 @@ recursive fn ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(this: 
                 var l_y2: i64 = ji(jgetf_y(l_rectangle) + jgetf_height(l_rectangle));
                 var l_rightX: i64 = ji(jgetf_x(l_rectangle2) + jgetf_width(l_rectangle2));
                 var l_bottomY: i64 = ji(jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2));
-                if jt(jb(jt(jb(jt(jb(jt(jb(jgetf_x(l_rectangle) <= jgetf_x(l_rectangle2))) && jt(jb(jgetf_y(l_rectangle) <= jgetf_y(l_rectangle2))))) && jt(jb(l_x2 >= l_rightX)))) && jt(jb(l_y2 >= l_bottomY)))) {
+                if jt(jb(((jt(jb(jgetf_x(l_rectangle) <= jgetf_x(l_rectangle2))) && jt(jb(jgetf_y(l_rectangle) <= jgetf_y(l_rectangle2)))) && jt(jb(l_x2 >= l_rightX))) && jt(jb(l_y2 >= l_bottomY)))) {
                     jm_add_1__hO(l_removeVector, l_motionRectangle2);
                     if jexc != 0 { break; }
                 }

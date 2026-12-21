@@ -79,7 +79,7 @@ recursive fn BasicPopupMenuPaintable__m_updateMeasurement_1__pO(this: i64, p_gra
         if jt(jb(jt(J2MEUtil__s_isHTML_0()) || jt(l_isOpenGL))) {
             l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO(l_font), 2);
             if jexc != 0 { return 0; }
-        } else if jt(jb(jt(jb(jt(AndroidUtil__s_isAndroid_0()) || jt(J2MEUtil__s_isJ2SE_0()))) || jt(SWTUtil__sget_isSWT()))) {
+        } else if jt(jb((jt(AndroidUtil__s_isAndroid_0()) || jt(J2MEUtil__s_isJ2SE_0())) || jt(SWTUtil__sget_isSWT()))) {
             l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO(l_font);
             if jexc != 0 { return 0; }
         } else {

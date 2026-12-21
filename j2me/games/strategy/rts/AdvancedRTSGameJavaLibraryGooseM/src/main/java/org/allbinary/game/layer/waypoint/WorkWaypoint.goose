@@ -59,9 +59,9 @@ recursive fn WorkWaypoint__m_visit_1__pO(this: i64, p_unitLayer: i64) -> i64 {
             var l_geologicalResource: i64 = 0;
             if true {
                 var l_index: i64 = jm_size_0(l_occupyList);
-                var jfirst_N79346 = true;
+                var jfirst_N79352 = true;
                 loop {
-                    jfirst_N79346 = false;
+                    jfirst_N79352 = false;
                     if !jt(jb(jr_predec(l_index) >= 0)) { break; }
                 l_geologicalGeographicMapCellPosition = jm_get_1__hI(l_occupyList, l_index);
                 if jexc != 0 { break; }

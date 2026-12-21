@@ -97,7 +97,7 @@ recursive fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__p
             if jt(jnot(l_isValid)) {
                 continue;
             }
-            if jt(jb(jt(jb(jt(jb(jt(jnot(l_isTooSmall)) && jt(jnot(l_isAreaTooSmall)))) && jt(jnot(l_isTooBig)))) && jt(l_isValid))) {
+            if jt(jb(((jt(jnot(l_isTooSmall)) && jt(jnot(l_isAreaTooSmall))) && jt(jnot(l_isTooBig))) && jt(l_isValid))) {
                 jm_add_1__hO(l_vector, l_motionRectangle);
             if jexc != 0 { break; }
             }

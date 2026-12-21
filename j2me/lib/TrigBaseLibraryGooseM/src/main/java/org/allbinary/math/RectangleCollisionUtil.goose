@@ -57,7 +57,7 @@ recursive fn RectangleCollisionUtil__m_isCollision_8__pIIIIIIII(this: i64, p_rec
     var l_rect2Y1: i64 = p_rect2Y1;
     var l_rect2X2: i64 = p_rect2X2;
     var l_rect2Y2: i64 = p_rect2Y2;
-        if jt(jb(jt(jb(jt(jb(jt(jb(l_rect2X1 >= l_rectX2)) || jt(jb(l_rect2Y1 >= l_rectY2)))) || jt(jb(l_rect2X2 <= l_rectX1)))) || jt(jb(l_rect2Y2 <= l_rectY1)))) {
+        if jt(jb(((jt(jb(l_rect2X1 >= l_rectX2)) || jt(jb(l_rect2Y1 >= l_rectY2))) || jt(jb(l_rect2X2 <= l_rectX1))) || jt(jb(l_rect2Y2 <= l_rectY1)))) {
             return 0;
         } else {
             return 1;
@@ -71,7 +71,7 @@ recursive fn RectangleCollisionUtil__m_isInside_6__pIIIIII(this: i64, p_rectX1: 
     var l_rectY2: i64 = p_rectY2;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        if jt(jb(jt(jb(jt(jb(jt(jb(l_x >= l_rectX2)) || jt(jb(l_y >= l_rectY2)))) || jt(jb(l_x <= l_rectX1)))) || jt(jb(l_y <= l_rectY1)))) {
+        if jt(jb(((jt(jb(l_x >= l_rectX2)) || jt(jb(l_y >= l_rectY2))) || jt(jb(l_x <= l_rectX1))) || jt(jb(l_y <= l_rectY1)))) {
             return 0;
         } else {
             return 1;

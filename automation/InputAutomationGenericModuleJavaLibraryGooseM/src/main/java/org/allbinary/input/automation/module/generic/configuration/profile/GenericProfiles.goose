@@ -139,7 +139,7 @@ recursive fn GenericProfiles__m_get_1__pS(this: i64, p_name: i64) -> i64 {
 }
 recursive fn GenericProfiles__m_add_1__pS(this: i64, p_name: i64) -> i64 {
     var l_name: i64 = p_name;
-        jm_put_2__hSO(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_1(l_name));
+        jm_put_2__hSO(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_b_1(l_name));
         if jexc != 0 { return 0; }
         jm_add_1__hS(jm_getDefaultListModelHelper_0(this), l_name);
         if jexc != 0 { return 0; }

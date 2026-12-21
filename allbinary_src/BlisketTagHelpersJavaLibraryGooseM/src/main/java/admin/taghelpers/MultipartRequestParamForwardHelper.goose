@@ -131,7 +131,7 @@ recursive fn MultipartRequestParamForwardHelper__m_shouldForward_0(this: i64) ->
         if jexc != 0 { return 0; }
         var l_requestCommand: i64 = jm_get_1__hS(l_hashMap, GLOBALS2__sget_ADMINCOMMAND());
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), MultipartRequestParamForwardHelper__uget_command(this))) || jt((jb(jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_requestCommand))) && jt(jb(jm_compareTo_1__hS(MultipartRequestParamForwardHelper__uget_command(this), l_requestCommand) == 0))))))) {
+        if jt(jb(jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), MultipartRequestParamForwardHelper__uget_command(this))) || (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_requestCommand))) && jt(jb(jm_compareTo_1__hS(MultipartRequestParamForwardHelper__uget_command(this), l_requestCommand) == 0))))) {
             return 1;
         }
         return 0;

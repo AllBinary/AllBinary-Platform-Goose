@@ -231,7 +231,7 @@ recursive fn UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO(this: i64, p_bui
 recursive fn UnitWaypointBehavior__m_needToMove_0(this: i64) -> i64 {
         jm_needToMove_2__hOO(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), this);
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jt(jm_isTrackingWaypoint_0(this)) || jt(jb(UnitWaypointBehavior__uget_sensorAction(this) == jgetf_EVADE(SensorActionFactory__s_getInstance_0()))))) || jt((jb(jt(jb(UnitWaypointBehavior__uget_currentTargetLayerInterfaceP(this) != CollidableDestroyableDamageableLayer__s_getNullInstance_0())) && jt(jb(jm_getCurrentTargetDistance_0(this) >= ji(UnitWaypointBehavior__uget_longWeaponRange(this) + jm_getHalfHeight_0(UnitWaypointBehavior__uget_currentTargetLayerInterfaceP(this)))))))))) {
+        if jt(jb((jt(jm_isTrackingWaypoint_0(this)) || jt(jb(UnitWaypointBehavior__uget_sensorAction(this) == jgetf_EVADE(SensorActionFactory__s_getInstance_0())))) || (jt(jb(UnitWaypointBehavior__uget_currentTargetLayerInterfaceP(this) != CollidableDestroyableDamageableLayer__s_getNullInstance_0())) && jt(jb(jm_getCurrentTargetDistance_0(this) >= ji(UnitWaypointBehavior__uget_longWeaponRange(this) + jm_getHalfHeight_0(UnitWaypointBehavior__uget_currentTargetLayerInterfaceP(this)))))))) {
             jm_setStartTimeTNT_0(UnitWaypointBehavior__uget_repeatedToLong(this));
             if jexc != 0 { return 0; }
             return 1;

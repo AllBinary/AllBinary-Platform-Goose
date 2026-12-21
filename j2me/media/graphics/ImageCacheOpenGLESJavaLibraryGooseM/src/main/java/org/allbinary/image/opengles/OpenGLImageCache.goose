@@ -63,12 +63,12 @@ recursive fn OpenGLImageCache__m_update_1__pO(this: i64, p_gl: i64) -> i64 {
         if true {
             if true {
                 var l_index: i64 = ji(jm_size_0(OpenGLImageCache__uget_list(this)) - 1);
-                var jfirst_N77576 = true;
+                var jfirst_N77582 = true;
                 loop {
-                    if !jfirst_N77576 {
+                    if !jfirst_N77582 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N77576 = false;
+                    jfirst_N77582 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 var l_openGLESImage: i64 = (jr_aget(jgetf_objectArray(OpenGLImageCache__uget_list(this)), l_index));
                 if jexc != 0 { break; }

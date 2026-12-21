@@ -58,7 +58,7 @@ recursive fn SmallDelete__m_deleteAtStart_2__pSS(this: i64, p_start: i64, p_end:
             if jexc != 0 { break; }
             l_endIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end);
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(l_endIndex > l_beginIndex)) && jt(jb(l_beginIndex >= 0)))) && jt(jb(l_endIndex >= 0)))) && jt(jb(l_beginIndex < 10)))) && jt(jb(l_endIndex < 525)))) {
+            if jt(jb((((jt(jb(l_endIndex > l_beginIndex)) && jt(jb(l_beginIndex >= 0))) && jt(jb(l_endIndex >= 0))) && jt(jb(l_beginIndex < 10))) && jt(jb(l_endIndex < 525)))) {
                 var l_text: i64 = jm_substring_2__hII(SmallDelete__uget_string(this), l_endIndex, jm_length_0(SmallDelete__uget_string(this)));
                 if jexc != 0 { break; }
                 var l_idFile: i64 = FileOutputStream__new_1(SmallDelete__uget_fileName(this));
@@ -95,7 +95,7 @@ recursive fn SmallDelete__m_deleteBetween_3__pSSS(this: i64, p_start: i64, p_end
             if jexc != 0 { break; }
             l_endIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end);
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(l_endIndex > l_beginIndex)) && jt(jb(l_beginIndex >= 0)))) && jt(jb(l_endIndex >= 0)))) && jt(jb(l_beginIndex < 50)))) && jt(jb(l_endIndex < 425)))) {
+            if jt(jb((((jt(jb(l_endIndex > l_beginIndex)) && jt(jb(l_beginIndex >= 0))) && jt(jb(l_endIndex >= 0))) && jt(jb(l_beginIndex < 50))) && jt(jb(l_endIndex < 425)))) {
                 var l_newStart: i64 = jm_substring_2__hII(SmallDelete__uget_string(this), 0, l_beginIndex);
                 if jexc != 0 { break; }
                 var l_text: i64 = jm_substring_2__hII(SmallDelete__uget_string(this), ji(l_endIndex + jm_length_0(l_end)), jm_length_0(SmallDelete__uget_string(this)));

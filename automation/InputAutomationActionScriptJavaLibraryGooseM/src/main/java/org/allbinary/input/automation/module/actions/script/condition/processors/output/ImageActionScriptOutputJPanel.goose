@@ -309,12 +309,12 @@ recursive fn ImageActionScriptOutputJPanel_3__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn ImageActionScriptOutputJPanel_3__m_getSize_0(this: i64) -> i64 {
-                return jr_alen(l_strings);
+                return jr_alen(ImageActionScriptOutputJPanel_3__uget_strings(this));
     return 0;
 }
 recursive fn ImageActionScriptOutputJPanel_3__m_getElementAt_1__pI(this: i64, p_i: i64) -> i64 {
     var l_i: i64 = p_i;
-                return jr_aget(l_strings, l_i);
+                return jr_aget(ImageActionScriptOutputJPanel_3__uget_strings(this), l_i);
     return 0;
 }
 

@@ -246,7 +246,7 @@ recursive fn CategoryLoader__m_addProperties_2__pOO(this: i64, p_loadedCategoryI
                     var l_categoryNode: i64 = jm_item_1__hI(l_categoryNodeList, l_index);
                     if jexc != 0 { break; }
                     if jt(jb(jt(jb(l_categoryNode != 0)) && jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_categoryNode), jgetf_NAME(CategoryData__s_getInstance_0())) == 0)))) {
-                        var l_categoryPropertiesInterface: i64 = CategoryProperties__new_1(l_categoryNode);
+                        var l_categoryPropertiesInterface: i64 = CategoryProperties__new_b_1(l_categoryNode);
                         if jexc != 0 { break; }
                         jm_addChildProperty_1__hO(l_loadedCategoryInterface, l_categoryPropertiesInterface);
                         if jexc != 0 { break; }

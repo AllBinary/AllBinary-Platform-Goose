@@ -471,7 +471,7 @@ recursive fn AuthenticationTag__m_doStartTag_0(this: i64) -> i64 {
                             }
                         }
                     }
-                    if jt(jb(jt(jb(jt(jb(jt((jb(jt(jb(AuthenticationTag__uget_userName(this) == 0)) || jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0))))) && jt((jb(jt(jb(AuthenticationTag__uget_password(this) == 0)) || jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0))))))) && jt(jb(AuthenticationTag__uget_roles(this) != 0)))) && jt(jm_isAuthenticationSessionValid_0(this)))) {
+                    if jt(jb((((jt(jb(AuthenticationTag__uget_userName(this) == 0)) || jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0))) && (jt(jb(AuthenticationTag__uget_password(this) == 0)) || jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))) && jt(jb(AuthenticationTag__uget_roles(this) != 0))) && jt(jm_isAuthenticationSessionValid_0(this)))) {
                         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
                             jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Authenticated session is valid"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                             if jexc != 0 { break; }
@@ -482,7 +482,7 @@ recursive fn AuthenticationTag__m_doStartTag_0(this: i64) -> i64 {
                             return TagSupport__sget_SKIP_BODY();
                         }
                     }
-                    if jt(jb(jt(jb(jt(jb(AuthenticationTag__uget_userName(this) != 0)) && jt(jb(AuthenticationTag__uget_password(this) != 0)))) && jt(jm_processIfNewLogin_0(this)))) {
+                    if jt(jb((jt(jb(AuthenticationTag__uget_userName(this) != 0)) && jt(jb(AuthenticationTag__uget_password(this) != 0))) && jt(jm_processIfNewLogin_0(this)))) {
                         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
                             jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Processing new login."), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                             if jexc != 0 { break; }
@@ -517,7 +517,7 @@ recursive fn AuthenticationTag__m_doStartTag_0(this: i64) -> i64 {
                             jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Invalid Login"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)));
                             if jexc != 0 { break; }
                         }
-                        if jt(jb(jt(jb(jt(jb(jt(jb(AuthenticationTag__uget_userName(this) != 0)) && jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(l_stringUtil)) != 0)))) && jt(jb(AuthenticationTag__uget_password(this) != 0)))) && jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(l_stringUtil)) != 0)))) {
+                        if jt(jb(((jt(jb(AuthenticationTag__uget_userName(this) != 0)) && jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(l_stringUtil)) != 0))) && jt(jb(AuthenticationTag__uget_password(this) != 0))) && jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(l_stringUtil)) != 0)))) {
                             jm_print_1__hS(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_str("Sorry your username and/or password is invalid.<p/>"));
                             if jexc != 0 { break; }
                         }

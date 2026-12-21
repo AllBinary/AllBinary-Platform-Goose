@@ -197,9 +197,9 @@ recursive fn WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: i64, p_rtsPlaye
         var l_geographicMapCellType: i64 = 0;
         if true {
             var l_index: i64 = jm_size_0(l_list);
-            var jfirst_N93658 = true;
+            var jfirst_N93664 = true;
             loop {
-                jfirst_N93658 = false;
+                jfirst_N93664 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_geographicMapCellType = jm_getCellTypeAt_1__hO(l_geographicMapInterface, jm_get_1__hI(l_list, l_index));
             if jexc != 0 { break; }

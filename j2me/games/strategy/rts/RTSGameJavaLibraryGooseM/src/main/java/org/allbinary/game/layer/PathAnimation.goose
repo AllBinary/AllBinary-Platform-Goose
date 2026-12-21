@@ -88,12 +88,12 @@ recursive fn PathAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i
                     var l_start: i64 = ji(l_size - 2);
                     if true {
                         var l_index: i64 = 0;
-                        var jfirst_N76938 = true;
+                        var jfirst_N76944 = true;
                         loop {
-                            if !jfirst_N76938 {
+                            if !jfirst_N76944 {
                                 l_index = ji(l_index + 1);
                             }
-                            jfirst_N76938 = false;
+                            jfirst_N76944 = false;
                             if !jt(jb(l_index < ji(l_size - 1))) { break; }
                         if jt(jb(l_index == l_start)) {
                             jm_setBasicColorP_1__hO(this, PathAnimation__uget_startColor(this));

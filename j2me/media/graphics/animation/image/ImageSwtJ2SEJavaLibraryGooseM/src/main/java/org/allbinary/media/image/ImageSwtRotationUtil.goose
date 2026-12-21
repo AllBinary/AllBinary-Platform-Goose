@@ -111,12 +111,12 @@ recursive fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this: i64, p_buffe
         var l_size: i64 = jr_alen(l_bufferedImageArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N76429 = true;
+            var jfirst_N76660 = true;
             loop {
-                if !jfirst_N76429 {
+                if !jfirst_N76660 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N76429 = false;
+                jfirst_N76660 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_angle = ji((jidiv(l_totalAngle, l_size)) * l_index);
             jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(this, l_bufferedImage, l_angle));
@@ -156,12 +156,12 @@ recursive fn ImageSwtRotationUtil__m_createSpriteImage_1__pA(this: i64, p_buffer
         var l_nextBufferedImage: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N77419 = true;
+            var jfirst_N77650 = true;
             loop {
-                if !jfirst_N77419 {
+                if !jfirst_N77650 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77419 = false;
+                jfirst_N77650 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             if jt(jb(jt(jb(jidiv(l_index, 9) != 0)) && jt(jb(jirem(l_index, 9) == 0)))) {
                 l_rowIndex = ji(l_rowIndex + 1);

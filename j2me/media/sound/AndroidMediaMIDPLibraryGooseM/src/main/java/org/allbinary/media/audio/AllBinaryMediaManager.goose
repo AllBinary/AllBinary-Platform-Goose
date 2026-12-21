@@ -102,12 +102,12 @@ recursive fn AllBinaryMediaManager__s_shutdown_1__pO(p_soundsFactoryInterface: i
             var l_androidMediaPlayerWrapper: i64 = 0;
             if true {
                 var l_i: i64 = 0;
-                var jfirst_N76307 = true;
+                var jfirst_N76318 = true;
                 loop {
-                    if !jfirst_N76307 {
+                    if !jfirst_N76318 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N76307 = false;
+                    jfirst_N76318 = false;
                     if !jt(jb(l_i < jr_alen(l_soundInterfaceArray))) { break; }
                 if jt(jb(jr_aget(l_soundInterfaceArray, l_i) != 0)) {
                     l_player = jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_i));

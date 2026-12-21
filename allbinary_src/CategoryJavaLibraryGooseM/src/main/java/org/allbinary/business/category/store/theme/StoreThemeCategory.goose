@@ -133,7 +133,7 @@ recursive fn StoreThemeCategory__m_addThemes_1__pO(this: i64, p_node: i64) -> i6
             var l_themeNode: i64 = jm_item_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
             if jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_themeNode), jgetf_NAME(ThemeData__s_getInstance_0())) == 0)) {
-                jm_add_1__hO(StoreThemeCategory__uget_themeVector(this), ThemeValidation__new_2(this, l_themeNode));
+                jm_add_1__hO(StoreThemeCategory__uget_themeVector(this), ThemeValidation__new_b_2(this, l_themeNode));
                 if jexc != 0 { break; }
             }
             }

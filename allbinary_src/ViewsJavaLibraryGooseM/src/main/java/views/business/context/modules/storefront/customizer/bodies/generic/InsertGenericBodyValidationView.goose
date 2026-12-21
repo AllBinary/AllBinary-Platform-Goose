@@ -36,7 +36,7 @@ recursive fn InsertGenericBodyValidationView__init_1(this: i64, p_transformInfoI
         InsertGenericBodyValidationView__initFields(this);
         var l_requestHashMap: i64 = jm_toHashMap_0(RequestParams__new_1(jm_getPageContext_0(this)));
         if jexc != 0 { return 0; }
-        InsertGenericBodyValidationView__uset_body(this, GenericBodyValidation__new_1(l_requestHashMap));
+        InsertGenericBodyValidationView__uset_body(this, GenericBodyValidation__new_b_1(l_requestHashMap));
         if jexc != 0 { return 0; }
     return 0;
 }

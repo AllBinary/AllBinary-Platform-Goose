@@ -59,9 +59,9 @@ recursive fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: i64, p_images: i64, 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = jr_alen(l_images);
-            var jfirst_N77188 = true;
+            var jfirst_N77194 = true;
             loop {
-                jfirst_N77188 = false;
+                jfirst_N77194 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jr_aset(l_scaledImages, l_index, jm_scale_3__hOII(this, jr_aget(l_images, l_index), l_width, l_height));
             if jexc != 0 { break; }

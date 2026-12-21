@@ -127,7 +127,7 @@ recursive fn TransactionResultEntity__m_getTransactionResultInterface_1__pS(this
             l_resultHashMap = AbSqlBean__m_getRow_1__hO(this, l_updateKeyAndValue);
             if jexc != 0 { break; }
             if jt(jb(l_resultHashMap != 0)) {
-                var l_transactionResult: i64 = TransactionResult__new_1(l_resultHashMap);
+                var l_transactionResult: i64 = TransactionResult__new_b_1(l_resultHashMap);
                 if jexc != 0 { break; }
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
                     jm_putF_3__hSOS(TransactionResultEntity__uget_logUtil(this), jgetf_SUCCESS(TransactionResultEntity__uget_commonStrings(this)), this, jr_str("getTransactionResultInterface"));

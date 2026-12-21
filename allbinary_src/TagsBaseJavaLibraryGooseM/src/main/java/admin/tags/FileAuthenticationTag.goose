@@ -375,7 +375,7 @@ recursive fn FileAuthenticationTag__m_processIfNewLogin_0(this: i64) -> i64 {
                 jm_putF_3__hSOS(FileAuthenticationTag__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("Starting for User: "), FileAuthenticationTag__uget_userName(this)), jr_str(" Attempt: ")), jr_strOf(jm_getAttempts_0(FileAuthenticationTag__uget_weblisketSession(this)))), this, jr_str("processIfNewLogin()"));
                 if jexc != 0 { break; }
             }
-            if jt(jb(jt(jb(jt(jb(jt(jb(FileAuthenticationTag__uget_userName(this) != 0)) && jt(jb(jm_compareTo_1__hS(FileAuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0)))) && jt(jb(FileAuthenticationTag__uget_password(this) != 0)))) && jt(jb(jm_compareTo_1__hS(FileAuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0)))) {
+            if jt(jb(((jt(jb(FileAuthenticationTag__uget_userName(this) != 0)) && jt(jb(jm_compareTo_1__hS(FileAuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0))) && jt(jb(FileAuthenticationTag__uget_password(this) != 0))) && jt(jb(jm_compareTo_1__hS(FileAuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0)))) {
                 var l_login: i64 = 0;
                 var l_installerInfo: i64 = InstallerInfo__new_0();
                 if jexc != 0 { break; }
@@ -497,7 +497,7 @@ recursive fn FileAuthenticationTag__m_doStartTag_0(this: i64) -> i64 {
                             }
                         }
                     }
-                    if jt(jb(jt(jb(jt(jb(jt((jb(jt(jb(FileAuthenticationTag__uget_userName(this) == 0)) || jt(jb(jm_compareTo_1__hS(FileAuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0))))) && jt((jb(jt(jb(FileAuthenticationTag__uget_password(this) == 0)) || jt(jb(jm_compareTo_1__hS(FileAuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0))))))) && jt(jb(FileAuthenticationTag__uget_roles(this) != 0)))) && jt(jm_isAuthenticationSessionValid_0(this)))) {
+                    if jt(jb((((jt(jb(FileAuthenticationTag__uget_userName(this) == 0)) || jt(jb(jm_compareTo_1__hS(FileAuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0))) && (jt(jb(FileAuthenticationTag__uget_password(this) == 0)) || jt(jb(jm_compareTo_1__hS(FileAuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))) && jt(jb(FileAuthenticationTag__uget_roles(this) != 0))) && jt(jm_isAuthenticationSessionValid_0(this)))) {
                         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
                             jm_putF_3__hSOS(FileAuthenticationTag__uget_logUtil(this), jr_str("Authenticated session is valid"), this, jgetf_DO_START_TAG(FileAuthenticationTag__uget_tagStrings(this)));
                             if jexc != 0 { break; }
@@ -508,7 +508,7 @@ recursive fn FileAuthenticationTag__m_doStartTag_0(this: i64) -> i64 {
                             return TagSupport__sget_SKIP_BODY();
                         }
                     }
-                    if jt(jb(jt(jb(jt(jb(FileAuthenticationTag__uget_userName(this) != 0)) && jt(jb(FileAuthenticationTag__uget_password(this) != 0)))) && jt(jm_processIfNewLogin_0(this)))) {
+                    if jt(jb((jt(jb(FileAuthenticationTag__uget_userName(this) != 0)) && jt(jb(FileAuthenticationTag__uget_password(this) != 0))) && jt(jm_processIfNewLogin_0(this)))) {
                         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
                             jm_putF_3__hSOS(FileAuthenticationTag__uget_logUtil(this), jr_str("Processing new login."), this, jgetf_DO_START_TAG(FileAuthenticationTag__uget_tagStrings(this)));
                             if jexc != 0 { break; }
@@ -543,7 +543,7 @@ recursive fn FileAuthenticationTag__m_doStartTag_0(this: i64) -> i64 {
                             jm_putF_3__hSOS(FileAuthenticationTag__uget_logUtil(this), jr_str("Invalid Login"), this, jgetf_DO_START_TAG(FileAuthenticationTag__uget_tagStrings(this)));
                             if jexc != 0 { break; }
                         }
-                        if jt(jb(jt(jb(jt(jb(jt(jb(FileAuthenticationTag__uget_userName(this) != 0)) && jt(jb(jm_compareTo_1__hS(FileAuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0)))) && jt(jb(FileAuthenticationTag__uget_password(this) != 0)))) && jt(jb(jm_compareTo_1__hS(FileAuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0)))) {
+                        if jt(jb(((jt(jb(FileAuthenticationTag__uget_userName(this) != 0)) && jt(jb(jm_compareTo_1__hS(FileAuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0))) && jt(jb(FileAuthenticationTag__uget_password(this) != 0))) && jt(jb(jm_compareTo_1__hS(FileAuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0)))) {
                             jm_print_1__hS(jm_getOut_0(FileAuthenticationTag__uget_pageContext(this)), jr_str("Sorry your username and/or password is invalid.<p>"));
                             if jexc != 0 { break; }
                         }

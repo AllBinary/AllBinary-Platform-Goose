@@ -120,7 +120,7 @@ recursive fn UserEmailEventsConfigurationView__m_toXmlNode_1__pO(this: i64, p_do
             if jexc != 0 { break; }
             var l_userEmailEventsConfigurationInterface: i64 = jm_get_1__hS(l_emailEventHashMap, l_eventName);
             if jexc != 0 { break; }
-            var l_userEmailEventConfigurationView: i64 = UserEmailEventConfigurationView__new_1(l_userEmailEventsConfigurationInterface);
+            var l_userEmailEventConfigurationView: i64 = UserEmailEventConfigurationView__new_b_1(l_userEmailEventsConfigurationInterface);
             if jexc != 0 { break; }
             jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailEventConfigurationView, l_document));
             if jexc != 0 { break; }

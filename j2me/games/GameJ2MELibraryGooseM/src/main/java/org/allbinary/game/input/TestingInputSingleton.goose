@@ -87,12 +87,12 @@ recursive fn TestingInputSingleton__m_processInputList_2__pOO(this: i64, p_allbi
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N79235 = true;
+            var jfirst_N79241 = true;
             loop {
-                if !jfirst_N79235 {
+                if !jfirst_N79241 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79235 = false;
+                jfirst_N79241 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_gameKeyEvent = (jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }

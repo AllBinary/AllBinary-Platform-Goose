@@ -92,8 +92,8 @@ recursive fn SimpleStateTaxModule__m_getTaxRate_2__pOO(this: i64, p_streetAddres
             if jexc != 0 { break; }
             var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_country))) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress)))))) && jt(jb(jm_compareTo_1__hS(l_country, jm_getCountry_0(l_taxableStreetAddress)) == 0)))) {
-                if jt(jb(jt(jb(jt(jb(l_state != 0)) && jt(jb(jm_getState_0(l_taxableStreetAddress) != 0)))) && jt(jb(jm_compareTo_1__hS(l_state, jm_getState_0(l_taxableStreetAddress)) == 0)))) {
+            if jt(jb((jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_country))) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress))))) && jt(jb(jm_compareTo_1__hS(l_country, jm_getCountry_0(l_taxableStreetAddress)) == 0)))) {
+                if jt(jb((jt(jb(l_state != 0)) && jt(jb(jm_getState_0(l_taxableStreetAddress) != 0))) && jt(jb(jm_compareTo_1__hS(l_state, jm_getState_0(l_taxableStreetAddress)) == 0)))) {
                     var l_rateNode: i64 = DomSearchHelper__s_getNode_2__hSO(TaxData__sget_RATE(), l_taxNodeChildren);
                     if jexc != 0 { break; }
                     var l_taxRate: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_rateNode);
@@ -168,10 +168,10 @@ recursive fn SimpleStateTaxModule__m_isValid_2__pOO(this: i64, p_streetAddress: 
                 if jexc != 0 { break; }
                 var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
                 if jexc != 0 { break; }
-                if jt(jb(jt(jb(jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_country))) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress)))))) && jt(jb(jm_compareTo_1__hS(jm_getCountry_0(l_taxableStreetAddress), SimpleStateTaxModule__uget_ALL(this)) == 0)))) {
+                if jt(jb((jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_country))) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress))))) && jt(jb(jm_compareTo_1__hS(jm_getCountry_0(l_taxableStreetAddress), SimpleStateTaxModule__uget_ALL(this)) == 0)))) {
                     return 1;
                 }
-                if jt(jb(jt(jb(jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_country))) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress)))))) && jt(jb(jm_compareTo_1__hS(l_country, jm_getCountry_0(l_taxableStreetAddress)) == 0)))) {
+                if jt(jb((jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_country))) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress))))) && jt(jb(jm_compareTo_1__hS(l_country, jm_getCountry_0(l_taxableStreetAddress)) == 0)))) {
                     var l_state: i64 = jm_getState_0(SimpleStateTaxModule__uget_streetAddress(this));
                     if jexc != 0 { break; }
                     if jt(jb(l_state != 0)) {

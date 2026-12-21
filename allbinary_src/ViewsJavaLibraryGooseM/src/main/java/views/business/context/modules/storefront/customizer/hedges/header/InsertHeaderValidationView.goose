@@ -44,7 +44,7 @@ recursive fn InsertHeaderValidationView__init_1(this: i64, p_transformInfoInterf
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_multipartRequestHashMap, jgetf_IMAGEPATH(LogoData__s_getInstance_0()), l_fullPath);
         if jexc != 0 { return 0; }
-        InsertHeaderValidationView__uset_heading(this, HeadingValidation__new_1(l_multipartRequestHashMap));
+        InsertHeaderValidationView__uset_heading(this, HeadingValidation__new_b_1(l_multipartRequestHashMap));
         if jexc != 0 { return 0; }
     return 0;
 }

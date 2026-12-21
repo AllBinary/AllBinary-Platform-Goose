@@ -88,7 +88,7 @@ recursive fn AbeClientLicense__s_hasRequiredKeys_1__pO(p_resultHashtable: i64) -
     var l_resultHashtable: i64 = p_resultHashtable;
         var l_abeClientInformationData: i64 = AbeClientInformationData__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jt(jb(jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSEID(l_abeClientInformationData))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSESERVERS(l_abeClientInformationData))))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_KEY(l_abeClientInformationData))))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData))))) {
+        if jt(jb(((jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSEID(l_abeClientInformationData))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSESERVERS(l_abeClientInformationData)))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_KEY(l_abeClientInformationData)))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData))))) {
             return 1;
         } else {
             return 0;

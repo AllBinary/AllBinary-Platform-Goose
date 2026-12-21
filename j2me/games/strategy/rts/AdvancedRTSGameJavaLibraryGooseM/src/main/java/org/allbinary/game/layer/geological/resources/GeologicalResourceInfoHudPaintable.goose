@@ -67,9 +67,9 @@ recursive fn GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this: i
         var l_total: i64 = 0;
         if true {
             var l_index: i64 = jm_size_0(l_list);
-            var jfirst_N77138 = true;
+            var jfirst_N77144 = true;
             loop {
-                jfirst_N77138 = false;
+                jfirst_N77144 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             var l_geographicMapCellPosition: i64 = jm_get_1__hI(l_list, l_index);
             if jexc != 0 { break; }

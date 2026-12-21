@@ -68,12 +68,12 @@ recursive fn DropCellPositionHistory__m_addAll_2__pOO(this: i64, p_list: i64, p_
     var l_layerInterface: i64 = p_layerInterface;
         if true {
             var l_index: i64 = ji(jm_size_0(l_list) - 1);
-            var jfirst_N69163 = true;
+            var jfirst_N69169 = true;
             loop {
-                if !jfirst_N69163 {
+                if !jfirst_N69169 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N69163 = false;
+                jfirst_N69169 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface);
             if jexc != 0 { break; }
@@ -126,12 +126,12 @@ recursive fn DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this: i64,
     var l_list: i64 = p_list;
         if true {
             var l_index: i64 = ji(jm_size_0(l_list) - 1);
-            var jfirst_N70009 = true;
+            var jfirst_N70015 = true;
             loop {
-                if !jfirst_N70009 {
+                if !jfirst_N70015 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N70009 = false;
+                jfirst_N70015 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if jt(jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index))) {
                 return 1;
@@ -147,12 +147,12 @@ recursive fn DropCellPositionHistory__m_getCellPositionWithDrop_1__pO(this: i64,
         var l_cellPosition: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(l_list) - 1);
-            var jfirst_N70260 = true;
+            var jfirst_N70266 = true;
             loop {
-                if !jfirst_N70260 {
+                if !jfirst_N70266 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N70260 = false;
+                jfirst_N70266 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_cellPosition = jm_get_1__hI(l_list, l_index);
             if jexc != 0 { break; }

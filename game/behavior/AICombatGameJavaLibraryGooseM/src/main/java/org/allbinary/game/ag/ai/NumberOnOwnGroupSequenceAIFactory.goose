@@ -52,12 +52,12 @@ recursive fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this: i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71278 = true;
+            var jfirst_N71284 = true;
             loop {
-                if !jfirst_N71278 {
+                if !jfirst_N71284 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71278 = false;
+                jfirst_N71284 = false;
                 if !jt(jb(l_index < jr_alen(l_integerArray))) { break; }
             var l_integerCanBeNull: i64 = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index));
             if jexc != 0 { break; }
@@ -97,12 +97,12 @@ recursive fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this: i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72042 = true;
+            var jfirst_N72048 = true;
             loop {
-                if !jfirst_N72042 {
+                if !jfirst_N72048 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72042 = false;
+                jfirst_N72048 = false;
                 if !jt(jb(l_index < jr_alen(l_numberOnSameTeam))) { break; }
             jr_aset(l_numberOnSameTeam, l_index, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }

@@ -56,7 +56,7 @@ recursive fn AuthenticationRequestHelper__init_b_2(this: i64, p_hashMap: i64, p_
     TagHelper__init_0(this);
     if jexc != 0 { return 0; }
     AuthenticationRequestHelper__initFields(this);
-        AuthenticationRequestHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_httpServletRequest));
+        AuthenticationRequestHelper__uset_weblisketSession(this, WeblisketSession__new_b_2(l_hashMap, l_httpServletRequest));
         if jexc != 0 { return 0; }
         AuthenticationRequestHelper__uset_request(this, l_httpServletRequest);
     return 0;

@@ -153,12 +153,12 @@ recursive fn RTSPlayerGameInput__m_processInput_1__pO(this: i64, p_layerManager:
             var l_key: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N97809 = true;
+                var jfirst_N97815 = true;
                 loop {
-                    if !jfirst_N97809 {
+                    if !jfirst_N97815 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N97809 = false;
+                    jfirst_N97815 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_gameKeyEvent: i64 = jm_get_1__hI(RTSPlayerGameInput__uget_inputList(this), l_index);
                 if jexc != 0 { break; }
@@ -262,12 +262,12 @@ recursive fn RTSPlayerGameInput__m_paint_1__pO(this: i64, p_graphics: i64) -> i6
         if jt(jb(jm_size_0(l_list) > 0)) {
             if true {
                 var l_index: i64 = ji(jm_size_0(l_list) - 1);
-                var jfirst_N100338 = true;
+                var jfirst_N100344 = true;
                 loop {
-                    if !jfirst_N100338 {
+                    if !jfirst_N100344 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N100338 = false;
+                    jfirst_N100344 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 var l_rtsLayer: i64 = jm_get_1__hI(l_list, l_index);
                 if jexc != 0 { break; }

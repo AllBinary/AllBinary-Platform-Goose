@@ -190,12 +190,12 @@ recursive fn AndroidMediaPlayerWrapper__m_update_1__pS(this: i64, p_event: i64) 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N75557 = true;
+            var jfirst_N75568 = true;
             loop {
-                if !jfirst_N75557 {
+                if !jfirst_N75568 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N75557 = false;
+                jfirst_N75568 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_listener: i64 = jr_aget(jgetf_objectArray(AndroidMediaPlayerWrapper__uget_listenersList(this)), l_index);
             if jexc != 0 { break; }

@@ -83,7 +83,7 @@ recursive fn PaymentGatewayTag__m_process_0(this: i64) -> i64 {
 recursive fn PaymentGatewayTag__m_doStartTag_0(this: i64) -> i64 {
         loop {
             if jt(jm_isEnabled_0(this)) {
-                if jt(jb(jt(jb(jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDERANDEVALBODY()) == 0)))) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0)))) {
+                if jt(jb((jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDERANDEVALBODY()) == 0))) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0)))) {
                     var l_output: i64 = jm_process_0(this);
                     if jexc != 0 { break; }
                     if true {

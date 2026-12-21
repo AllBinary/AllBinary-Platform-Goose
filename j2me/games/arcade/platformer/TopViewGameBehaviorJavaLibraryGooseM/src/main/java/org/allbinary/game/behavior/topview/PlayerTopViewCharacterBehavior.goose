@@ -73,7 +73,7 @@ recursive fn PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII(this
     var l_terrainTiledLayer: i64 = p_terrainTiledLayer;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        return jb(jt((jb(jt(jb(ji(jm_getXP_0(l_terrainTiledLayer) + jm_getLastWidth_0(DisplayInfoSingleton__s_getInstance_0())) < jm_getWidth_0(l_terrainTiledLayer))) || jt(jb(l_x < 0))))) && jt((jb(jt(jb(jm_getXP_0(l_terrainTiledLayer) > 0)) || jt(jb(l_x > 0))))));
+        return jb((jt(jb(ji(jm_getXP_0(l_terrainTiledLayer) + jm_getLastWidth_0(DisplayInfoSingleton__s_getInstance_0())) < jm_getWidth_0(l_terrainTiledLayer))) || jt(jb(l_x < 0))) && (jt(jb(jm_getXP_0(l_terrainTiledLayer) > 0)) || jt(jb(l_x > 0))));
     return 0;
 }
 

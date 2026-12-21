@@ -55,12 +55,12 @@ recursive fn SelectAdvancedRTSLayerVisitor__m_visit_1__pO(this: i64, p_anyType: 
             var l_unitLayer: i64 = 0;
             if true {
                 var l_index: i64 = ji(jm_size_0(l_list) - 1);
-                var jfirst_N78937 = true;
+                var jfirst_N78943 = true;
                 loop {
-                    if !jfirst_N78937 {
+                    if !jfirst_N78943 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N78937 = false;
+                    jfirst_N78943 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 l_currentRTSLayer = jm_get_1__hI(l_list, l_index);
                 if jexc != 0 { break; }

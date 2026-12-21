@@ -59,7 +59,7 @@ recursive fn AbstractInputAutomationWorker__m_setRunning_1__pZ(this: i64, p_runn
     return 0;
 }
 recursive fn AbstractInputAutomationWorker__m_isAnyDataWorkerRunning_0(this: i64) -> i64 {
-        if jt(jb(jt(jb(AbstractInputAutomationWorker__uget_captureThread(this) != 0)) && jt((jb(jt(jb(jt(jb(jt(jm_isAlive_0(AbstractInputAutomationWorker__uget_captureThread(this))) || jt(jm_isRunning_0(jm_getCaptureWorker_0(this))))) || jt(jm_isRunning_0(jm_getMotionRectanglesWorker_0(this))))) || jt(jm_isRunning_0(jm_getImageComparisonWorker_0(this)))))))) {
+        if jt(jb(jt(jb(AbstractInputAutomationWorker__uget_captureThread(this) != 0)) && (((jt(jm_isAlive_0(AbstractInputAutomationWorker__uget_captureThread(this))) || jt(jm_isRunning_0(jm_getCaptureWorker_0(this)))) || jt(jm_isRunning_0(jm_getMotionRectanglesWorker_0(this)))) || jt(jm_isRunning_0(jm_getImageComparisonWorker_0(this)))))) {
             return 1;
         }
         return 0;

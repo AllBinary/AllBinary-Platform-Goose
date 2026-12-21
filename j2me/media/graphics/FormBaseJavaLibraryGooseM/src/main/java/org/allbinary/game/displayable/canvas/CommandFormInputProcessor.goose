@@ -65,7 +65,7 @@ recursive fn CommandFormInputProcessor__new_4(p_gameKeyEventList: i64, p_playerI
 }
 recursive fn CommandFormInputProcessor__m_processInput_1__pI(this: i64, p_key: i64) -> i64 {
     var l_key: i64 = p_key;
-        if jt(jb(jt(jb(jt(jb(jt(jb(l_key == Canvas__sget_LEFT())) || jt(jb(l_key == Canvas__sget_RIGHT())))) || jt(jb(l_key == Canvas__sget_UP())))) || jt(jb(l_key == Canvas__sget_DOWN())))) {
+        if jt(jb(((jt(jb(l_key == Canvas__sget_LEFT())) || jt(jb(l_key == Canvas__sget_RIGHT()))) || jt(jb(l_key == Canvas__sget_UP()))) || jt(jb(l_key == Canvas__sget_DOWN())))) {
             jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
             if jexc != 0 { return 0; }
             jm_processInputKey_1__hI(CommandFormInputProcessor__uget_form(this), l_key);
@@ -89,7 +89,7 @@ recursive fn CommandFormInputProcessor__m_processCommand_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_openGLFeatureFactory: i64 = OpenGLFeatureFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jt(SWTUtil__sget_isSWT()) && jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory))))) && jt(jb(l_command != jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0()))))) {
+        if jt(jb((jt(SWTUtil__sget_isSWT()) && jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)))) && jt(jb(l_command != jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0()))))) {
             jm_run_0(CommandRunnable__new_2(this, l_command));
             if jexc != 0 { return 0; }
         } else {

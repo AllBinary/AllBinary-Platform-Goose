@@ -232,12 +232,12 @@ recursive fn StartCanvas__m_initCommands_1__pO(this: i64, p_cmdListener: i64) ->
         var l_size: i64 = jr_alen(l_commandArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N100342 = true;
+            var jfirst_N100746 = true;
             loop {
-                if !jfirst_N100342 {
+                if !jfirst_N100746 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N100342 = false;
+                jfirst_N100746 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_addCommand_1__hO(this, jr_aget(l_commandArray, l_index));
             if jexc != 0 { break; }
@@ -634,7 +634,7 @@ recursive fn StartCanvas__m_setRunning_1__pZ(this: i64, p_running: i64) -> i64 {
         RunnableCanvas__m_setRunning_1__hZ(this, l_running);
         if jexc != 0 { return 0; }
         loop {
-            if jt(jb(jt((jb(jt(jm_isDefault_1__hU(StartCanvas__uget_features(this), jgetf_OPENGL(StartCanvas__uget_openGLFeatureFactory(this)))) || jt(J2MEUtil__s_isHTML_0())))) && jt(jnot(l_running)))) {
+            if jt(jb((jt(jm_isDefault_1__hU(StartCanvas__uget_features(this), jgetf_OPENGL(StartCanvas__uget_openGLFeatureFactory(this)))) || jt(J2MEUtil__s_isHTML_0())) && jt(jnot(l_running)))) {
                 var l_currentDisplayableFactory: i64 = CurrentDisplayableFactory__s_getInstance_0();
                 if jexc != 0 { break; }
                 jm_clearRunnable_0(l_currentDisplayableFactory);

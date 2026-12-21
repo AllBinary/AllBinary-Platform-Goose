@@ -80,9 +80,9 @@ recursive fn RTSLayerUtil__m_downgrade_1__pO(this: i64, p_rtsLayer: i64) -> i64 
         var l_partInterface: i64 = 0;
         if true {
             var l_index: i64 = l_size;
-            var jfirst_N80816 = true;
+            var jfirst_N80822 = true;
             loop {
-                jfirst_N80816 = false;
+                jfirst_N80822 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_partInterface = jr_aget(l_partInterfaceArray, l_index);
             if jexc != 0 { break; }
@@ -105,9 +105,9 @@ recursive fn RTSLayerUtil__m_upgrade_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
         var l_partInterface: i64 = 0;
         if true {
             var l_index: i64 = l_size;
-            var jfirst_N81270 = true;
+            var jfirst_N81276 = true;
             loop {
-                jfirst_N81270 = false;
+                jfirst_N81276 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             l_partInterface = jr_aget(l_partInterfaceArray, l_index);
             if jexc != 0 { break; }
@@ -144,12 +144,12 @@ recursive fn RTSLayerUtil__m_getCost_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
         var l_weaponProperties: i64 = 0;
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N82160 = true;
+            var jfirst_N82166 = true;
             loop {
-                if !jfirst_N82160 {
+                if !jfirst_N82166 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N82160 = false;
+                jfirst_N82166 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_partInterface = jr_aget(l_partInterfaceArray, l_index);
             if jexc != 0 { break; }
@@ -175,12 +175,12 @@ recursive fn RTSLayerUtil__m_getDowngradeCost_1__pO(this: i64, p_rtsLayer: i64) 
         var l_currentWeaponCost: i64 = 0;
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N82650 = true;
+            var jfirst_N82656 = true;
             loop {
-                if !jfirst_N82650 {
+                if !jfirst_N82656 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N82650 = false;
+                jfirst_N82656 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_partInterface = jr_aget(l_partInterfaceArray, l_index);
             if jexc != 0 { break; }
@@ -212,12 +212,12 @@ recursive fn RTSLayerUtil__m_getUpgradeCost_1__pO(this: i64, p_rtsLayer: i64) ->
         var l_currentWeaponCost: i64 = 0;
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N83413 = true;
+            var jfirst_N83419 = true;
             loop {
-                if !jfirst_N83413 {
+                if !jfirst_N83419 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N83413 = false;
+                jfirst_N83419 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_partInterface = jr_aget(l_partInterfaceArray, l_index);
             if jexc != 0 { break; }
@@ -241,12 +241,12 @@ recursive fn RTSLayerUtil__m_destroyAndClear_1__pO(this: i64, p_list: i64) -> i6
         var l_rtsLayer: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(l_list) - 1);
-            var jfirst_N83932 = true;
+            var jfirst_N83938 = true;
             loop {
-                if !jfirst_N83932 {
+                if !jfirst_N83938 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N83932 = false;
+                jfirst_N83938 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_rtsLayer = jm_get_1__hI(l_list, l_index);
             if jexc != 0 { break; }

@@ -114,13 +114,13 @@ recursive fn OrderHistory__init_b_2(this: i64, p_basketInterface: i64, p_orderHi
         if jexc != 0 { return 0; }
         OrderHistory__uset_status(this, jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_STATUS()));
         if jexc != 0 { return 0; }
-        OrderHistory__uset_subTotal(this, Money__new_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_SUBTOTAL())));
+        OrderHistory__uset_subTotal(this, Money__new_b_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_SUBTOTAL())));
         if jexc != 0 { return 0; }
-        OrderHistory__uset_total(this, Money__new_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_TOTAL())));
+        OrderHistory__uset_total(this, Money__new_b_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_TOTAL())));
         if jexc != 0 { return 0; }
-        OrderHistory__uset_shippingCost(this, Money__new_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_SHIPPINGCOST())));
+        OrderHistory__uset_shippingCost(this, Money__new_b_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_SHIPPINGCOST())));
         if jexc != 0 { return 0; }
-        OrderHistory__uset_taxes(this, Money__new_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_TAX())));
+        OrderHistory__uset_taxes(this, Money__new_b_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_TAX())));
         if jexc != 0 { return 0; }
         Order__m_setUserComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCOMMENT()));
         if jexc != 0 { return 0; }

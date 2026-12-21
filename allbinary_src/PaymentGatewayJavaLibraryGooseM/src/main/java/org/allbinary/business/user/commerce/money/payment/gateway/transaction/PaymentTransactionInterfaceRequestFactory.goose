@@ -212,7 +212,7 @@ recursive fn PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1
                 if jexc != 0 { break; }
                 var l_amount: i64 = jm_getParameter_1__hS(l_httpServletRequest, jr_str("amount"));
                 if jexc != 0 { break; }
-                jm_setTotal_1__hO(l_orderReview, Money__new_1(l_amount));
+                jm_setTotal_1__hO(l_orderReview, Money__new_b_1(l_amount));
                 if jexc != 0 { break; }
                 jm_setBillingAddress_1__hO(l_orderReview, l_streetAddress);
                 if jexc != 0 { break; }

@@ -94,13 +94,13 @@ recursive fn StoreThemeCategoryFactory__m_getRootInstance_1__pO(this: i64, p_cat
 recursive fn StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO(this: i64, p_node: i64) -> i64 {
     var l_node: i64 = p_node;
         loop {
-            var l_categoryPropertiesFactoryInterface: i64 = RootStoreThemeCategoryPropertiesFactory__new_2(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node);
+            var l_categoryPropertiesFactoryInterface: i64 = RootStoreThemeCategoryPropertiesFactory__new_b_2(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node);
             if jexc != 0 { break; }
             var l_categoryPath: i64 = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
             if jexc != 0 { break; }
             var l_level: i64 = CategoryUtil__s_getPathLevel_1__hO(l_categoryPath);
             if jexc != 0 { break; }
-            return StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node, l_categoryPropertiesFactoryInterface, l_level);
+            return StoreThemeCategory__new_b_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node, l_categoryPropertiesFactoryInterface, l_level);
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
@@ -162,7 +162,7 @@ recursive fn StoreThemeCategoryFactory__m_getInstance_2__pOI__xNode_int(this: i6
     var l_node: i64 = p_node;
     var l_level: i64 = p_level;
         loop {
-            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_1(l_node);
+            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_b_1(l_node);
             if jexc != 0 { break; }
             return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level);
             break;
@@ -184,7 +184,7 @@ recursive fn StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterfac
     var l_parentCategoryInterface: i64 = p_parentCategoryInterface;
     var l_node: i64 = p_node;
         loop {
-            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_1(l_node);
+            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_b_1(l_node);
             if jexc != 0 { break; }
             return StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
             break;
@@ -205,7 +205,7 @@ recursive fn StoreThemeCategoryFactory__m_getInstance_2__pOI__xHashMap_int(this:
     var l_categoryPropertiesHashMap: i64 = p_categoryPropertiesHashMap;
     var l_level: i64 = p_level;
         loop {
-            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_1(l_categoryPropertiesHashMap);
+            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap);
             if jexc != 0 { break; }
             return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level);
             break;
@@ -227,7 +227,7 @@ recursive fn StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterfac
     var l_parentCategoryInterface: i64 = p_parentCategoryInterface;
     var l_categoryPropertiesHashMap: i64 = p_categoryPropertiesHashMap;
         loop {
-            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_1(l_categoryPropertiesHashMap);
+            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap);
             if jexc != 0 { break; }
             return StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
             break;

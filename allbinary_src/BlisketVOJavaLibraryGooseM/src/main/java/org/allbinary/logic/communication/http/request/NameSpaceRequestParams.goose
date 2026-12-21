@@ -325,7 +325,7 @@ recursive fn NameSpaceRequestParams__m_addChildren_3__pOOO(this: i64, p_document
             }
             var l_isElementValueTextNodeUniqueIndex: i64 = jm_isElementValueTextNodeUnique_2__hOO(this, l_nextPackagePropertiesHashMap, l_elementNodeVector);
             if jexc != 0 { break; }
-            if jt(jb(jt((jb(jt(jb(jm_size_0(l_elementNodeVector) == 0)) || jt(jb(l_isElementValueTextNodeUniqueIndex == (-1)))))) && jt(jnot(jm_endsWith_1__hS(l_nextPackageName, jgetf_BRACKET_CLOSE(CommonSeps__s_getInstance_0())))))) {
+            if jt(jb((jt(jb(jm_size_0(l_elementNodeVector) == 0)) || jt(jb(l_isElementValueTextNodeUniqueIndex == (-1)))) && jt(jnot(jm_endsWith_1__hS(l_nextPackageName, jgetf_BRACKET_CLOSE(CommonSeps__s_getInstance_0())))))) {
                 var l_nextNode: i64 = jm_createPackageNode_3__hOSO(this, l_document, l_nextPackageName, l_nextPackagePropertiesHashMap);
                 if jexc != 0 { break; }
                 jm_appendChild_1__hO(l_node, l_nextNode);
@@ -456,7 +456,7 @@ recursive fn NameSpaceRequestParams__m_toHashMap_0(this: i64) -> i64 {
                     l_document = jm_addNameSpace_3__hOOO(this, jr_newString1(l_key), jr_newString1(l_value), l_document);
                     if jexc != 0 { break; }
                 }
-            } else if jt(jb(jisa(jclass(jm_get_1__hS(jm_getMap_0(this), l_key)), jcid_))) {
+            } else if jt(jb(jisa(jclass(jm_get_1__hS(jm_getMap_0(this), l_key)), jcid_JArray))) {
                 var l_values: i64 = jm_get_1__hS(jm_getMap_0(this), l_key);
                 if jexc != 0 { break; }
                 if jt(jb(jm_indexOf_1__hS(l_key, NameSpaceRequestParamData__sget_NAME()) < 0)) {

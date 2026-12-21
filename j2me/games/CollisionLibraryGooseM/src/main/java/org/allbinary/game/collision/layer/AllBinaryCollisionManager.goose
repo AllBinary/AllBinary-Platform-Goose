@@ -56,12 +56,12 @@ recursive fn AllBinaryCollisionManager__m_process_3__pOOI(this: i64, p_layerMana
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(l_startIndex + 1);
-            var jfirst_N69978 = true;
+            var jfirst_N69984 = true;
             loop {
-                if !jfirst_N69978 {
+                if !jfirst_N69984 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69978 = false;
+                jfirst_N69984 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_collidableInterfaceCompositeInterface2: i64 = jm_getLayerAt_1__hI(l_layerManager, l_index);
             if jexc != 0 { break; }

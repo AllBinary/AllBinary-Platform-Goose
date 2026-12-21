@@ -42,14 +42,14 @@ recursive fn PathParser__s_tokenize_1__pS(p_d: i64) -> i64 {
                 if !jt(jb(l_i < jm_length_0(l_d))) { break; }
             var l_c: i64 = jm_charAt_1__hI(l_d, l_i);
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(l_c == 32)) || jt(jb(l_c == 44)))) || jt(jb(l_c == 9)))) || jt(jb(l_c == 10)))) || jt(jb(l_c == 13)))) {
+            if jt(jb((((jt(jb(l_c == 32)) || jt(jb(l_c == 44))) || jt(jb(l_c == 9))) || jt(jb(l_c == 10))) || jt(jb(l_c == 13)))) {
                 if jt(jb(jm_length_0(l_sb) > 0)) {
                     jm_add_1__hS(l_tokens, jm_toString_0(l_sb));
                     if jexc != 0 { break; }
                     jm_setLength_1__hI(l_sb, 0);
                     if jexc != 0 { break; }
                 }
-            } else if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(l_c == 77)) || jt(jb(l_c == 109)))) || jt(jb(l_c == 76)))) || jt(jb(l_c == 108)))) || jt(jb(l_c == 86)))) || jt(jb(l_c == 118)))) || jt(jb(l_c == 67)))) || jt(jb(l_c == 99)))) || jt(jb(l_c == 90)))) || jt(jb(l_c == 122)))) {
+            } else if jt(jb(((((((((jt(jb(l_c == 77)) || jt(jb(l_c == 109))) || jt(jb(l_c == 76))) || jt(jb(l_c == 108))) || jt(jb(l_c == 86))) || jt(jb(l_c == 118))) || jt(jb(l_c == 67))) || jt(jb(l_c == 99))) || jt(jb(l_c == 90))) || jt(jb(l_c == 122)))) {
                 if jt(jb(jm_length_0(l_sb) > 0)) {
                     jm_add_1__hS(l_tokens, jm_toString_0(l_sb));
                     if jexc != 0 { break; }
@@ -183,7 +183,7 @@ recursive fn PathParser__s_parsePath_4__pSAAI(p_d: i64, p_outX: i64, p_outY: i64
                 if jexc != 0 { break; }
             }
             while jt(jb(jt(jb(l_idx < jr_alen(l_tokens))) && jt(jnot(PathParser__s_isCommand_1__hS(jr_aget(l_tokens, l_idx)))))) {
-                if jt(jb(jt(jb(jt(jb(jt(jb(l_cmd == 77)) || jt(jb(l_cmd == 109)))) || jt(jb(l_cmd == 76)))) || jt(jb(l_cmd == 108)))) {
+                if jt(jb(((jt(jb(l_cmd == 77)) || jt(jb(l_cmd == 109))) || jt(jb(l_cmd == 76))) || jt(jb(l_cmd == 108)))) {
                     var l_x: i64 = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(l_idx))));
                     if jexc != 0 { break; }
                     var l_y: i64 = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(l_idx))));

@@ -29,7 +29,7 @@ recursive fn XslHelper__clinit() -> i64 {
     return 0;
 }
 recursive fn XslHelper__initFields(this: i64) -> i64 {
-    XslHelper__uset_processor(this, Processor__sget_JAXP());
+    XslHelper__uset_processor(this, XslHelper_Processor__sget_JAXP());
     if jexc != 0 { return 0; }
     return 0;
 }
@@ -212,94 +212,94 @@ recursive fn XslHelper__m_export_3__pOSO(this: i64, p_outputFile: i64, p_xsltFil
     return 0;
 }
 
-// jclass Processor extends Object
-// jfield Processor name factory
-// jouter Processor XslHelper
-var Processor__sinit: i64 = 0;
-var Processor__sv_QUIXSLT_FACTORY_PROPERTY: i64 = 0;
-recursive fn Processor__sget_QUIXSLT_FACTORY_PROPERTY() -> i64 { Processor__clinit(); return Processor__sv_QUIXSLT_FACTORY_PROPERTY; }
-recursive fn Processor__sset_QUIXSLT_FACTORY_PROPERTY(v: i64) -> i64 { Processor__clinit(); Processor__sv_QUIXSLT_FACTORY_PROPERTY = v; return v; }
-var Processor__sv_GAE: i64 = 0;
-recursive fn Processor__sget_GAE() -> i64 { Processor__clinit(); return Processor__sv_GAE; }
-recursive fn Processor__sset_GAE(v: i64) -> i64 { Processor__clinit(); Processor__sv_GAE = v; return v; }
-var Processor__sv_JAXP: i64 = 0;
-recursive fn Processor__sget_JAXP() -> i64 { Processor__clinit(); return Processor__sv_JAXP; }
-recursive fn Processor__sset_JAXP(v: i64) -> i64 { Processor__clinit(); Processor__sv_JAXP = v; return v; }
-var Processor__sv_JDK_XSLTC: i64 = 0;
-recursive fn Processor__sget_JDK_XSLTC() -> i64 { Processor__clinit(); return Processor__sv_JDK_XSLTC; }
-recursive fn Processor__sset_JDK_XSLTC(v: i64) -> i64 { Processor__clinit(); Processor__sv_JDK_XSLTC = v; return v; }
-var Processor__sv_SAXON: i64 = 0;
-recursive fn Processor__sget_SAXON() -> i64 { Processor__clinit(); return Processor__sv_SAXON; }
-recursive fn Processor__sset_SAXON(v: i64) -> i64 { Processor__clinit(); Processor__sv_SAXON = v; return v; }
-var Processor__sv_XALAN: i64 = 0;
-recursive fn Processor__sget_XALAN() -> i64 { Processor__clinit(); return Processor__sv_XALAN; }
-recursive fn Processor__sset_XALAN(v: i64) -> i64 { Processor__clinit(); Processor__sv_XALAN = v; return v; }
-var Processor__sv_QUIXSLT: i64 = 0;
-recursive fn Processor__sget_QUIXSLT() -> i64 { Processor__clinit(); return Processor__sv_QUIXSLT; }
-recursive fn Processor__sset_QUIXSLT(v: i64) -> i64 { Processor__clinit(); Processor__sv_QUIXSLT = v; return v; }
-recursive fn Processor__clinit() -> i64 {
-    if Processor__sinit != 0 { return 0; }
-    Processor__sinit = 1;
+// jclass XslHelper_Processor extends Object
+// jfield XslHelper_Processor name factory
+// jouter XslHelper_Processor XslHelper
+var XslHelper_Processor__sinit: i64 = 0;
+var XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY: i64 = 0;
+recursive fn XslHelper_Processor__sget_QUIXSLT_FACTORY_PROPERTY() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY; }
+recursive fn XslHelper_Processor__sset_QUIXSLT_FACTORY_PROPERTY(v: i64) -> i64 { XslHelper_Processor__clinit(); XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY = v; return v; }
+var XslHelper_Processor__sv_GAE: i64 = 0;
+recursive fn XslHelper_Processor__sget_GAE() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_GAE; }
+recursive fn XslHelper_Processor__sset_GAE(v: i64) -> i64 { XslHelper_Processor__clinit(); XslHelper_Processor__sv_GAE = v; return v; }
+var XslHelper_Processor__sv_JAXP: i64 = 0;
+recursive fn XslHelper_Processor__sget_JAXP() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_JAXP; }
+recursive fn XslHelper_Processor__sset_JAXP(v: i64) -> i64 { XslHelper_Processor__clinit(); XslHelper_Processor__sv_JAXP = v; return v; }
+var XslHelper_Processor__sv_JDK_XSLTC: i64 = 0;
+recursive fn XslHelper_Processor__sget_JDK_XSLTC() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_JDK_XSLTC; }
+recursive fn XslHelper_Processor__sset_JDK_XSLTC(v: i64) -> i64 { XslHelper_Processor__clinit(); XslHelper_Processor__sv_JDK_XSLTC = v; return v; }
+var XslHelper_Processor__sv_SAXON: i64 = 0;
+recursive fn XslHelper_Processor__sget_SAXON() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_SAXON; }
+recursive fn XslHelper_Processor__sset_SAXON(v: i64) -> i64 { XslHelper_Processor__clinit(); XslHelper_Processor__sv_SAXON = v; return v; }
+var XslHelper_Processor__sv_XALAN: i64 = 0;
+recursive fn XslHelper_Processor__sget_XALAN() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_XALAN; }
+recursive fn XslHelper_Processor__sset_XALAN(v: i64) -> i64 { XslHelper_Processor__clinit(); XslHelper_Processor__sv_XALAN = v; return v; }
+var XslHelper_Processor__sv_QUIXSLT: i64 = 0;
+recursive fn XslHelper_Processor__sget_QUIXSLT() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_QUIXSLT; }
+recursive fn XslHelper_Processor__sset_QUIXSLT(v: i64) -> i64 { XslHelper_Processor__clinit(); XslHelper_Processor__sv_QUIXSLT = v; return v; }
+recursive fn XslHelper_Processor__clinit() -> i64 {
+    if XslHelper_Processor__sinit != 0 { return 0; }
+    XslHelper_Processor__sinit = 1;
     Object__clinit();
-    Processor__sv_QUIXSLT_FACTORY_PROPERTY = jr_str("allbinary.xslt.quixslt.factory");
-    Processor__sv_GAE = Processor__s_named_2__hSS(jr_str("GAE"), jr_str("org.apache.xalan.processor.TransformerFactoryImpl"));
-    Processor__sv_JAXP = Processor__new_2(jr_str("JAXP"), /* Otherwise - expression - MethodReferenceExpr */);
-    Processor__sv_JDK_XSLTC = Processor__s_named_2__hSS(jr_str("JDK_XSLTC"), jr_str("com.sun.org.apache.xalan.internal.xsltc.trax.TransformerFactoryImpl"));
-    Processor__sv_SAXON = Processor__s_named_2__hSS(jr_str("SAXON"), jr_str("net.sf.saxon.TransformerFactoryImpl"));
-    Processor__sv_XALAN = Processor__s_named_2__hSS(jr_str("XALAN"), jr_str("org.apache.xalan.xsltc.trax.TransformerFactoryImpl"));
-    Processor__sv_QUIXSLT = Processor__new_2(jr_str("QUIXSLT"), /* Otherwise - expression - MethodReferenceExpr */);
+    XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY = jr_str("allbinary.xslt.quixslt.factory");
+    XslHelper_Processor__sv_GAE = XslHelper_Processor__s_named_2__hSS(jr_str("GAE"), jr_str("org.apache.xalan.processor.TransformerFactoryImpl"));
+    XslHelper_Processor__sv_JAXP = XslHelper_Processor__new_2(jr_str("JAXP"), /* Otherwise - expression - MethodReferenceExpr */);
+    XslHelper_Processor__sv_JDK_XSLTC = XslHelper_Processor__s_named_2__hSS(jr_str("JDK_XSLTC"), jr_str("com.sun.org.apache.xalan.internal.xsltc.trax.TransformerFactoryImpl"));
+    XslHelper_Processor__sv_SAXON = XslHelper_Processor__s_named_2__hSS(jr_str("SAXON"), jr_str("net.sf.saxon.TransformerFactoryImpl"));
+    XslHelper_Processor__sv_XALAN = XslHelper_Processor__s_named_2__hSS(jr_str("XALAN"), jr_str("org.apache.xalan.xsltc.trax.TransformerFactoryImpl"));
+    XslHelper_Processor__sv_QUIXSLT = XslHelper_Processor__new_2(jr_str("QUIXSLT"), /* Otherwise - expression - MethodReferenceExpr */);
     return 0;
 }
-recursive fn Processor__initFields(this: i64) -> i64 {
+recursive fn XslHelper_Processor__initFields(this: i64) -> i64 {
     return 0;
 }
-recursive fn Processor__init_2(this: i64, p_name: i64, p_factory: i64) -> i64 {
+recursive fn XslHelper_Processor__init_2(this: i64, p_name: i64, p_factory: i64) -> i64 {
     var l_name: i64 = p_name;
     var l_factory: i64 = p_factory;
     Object__init_0(this);
     if jexc != 0 { return 0; }
-    Processor__initFields(this);
-            Processor__uset_name(this, l_name);
-            Processor__uset_factory(this, l_factory);
+    XslHelper_Processor__initFields(this);
+            XslHelper_Processor__uset_name(this, l_name);
+            XslHelper_Processor__uset_factory(this, l_factory);
     return 0;
 }
-recursive fn Processor__new_2(p_name: i64, p_factory: i64) -> i64 {
-    Processor__clinit();
-    let this = jnew(jcid_Processor, jsize_Processor);
-    Processor__init_2(this, p_name, p_factory);
+recursive fn XslHelper_Processor__new_2(p_name: i64, p_factory: i64) -> i64 {
+    XslHelper_Processor__clinit();
+    let this = jnew(jcid_XslHelper_Processor, jsize_XslHelper_Processor);
+    XslHelper_Processor__init_2(this, p_name, p_factory);
     if jexc != 0 { return 0; }
     return this;
 }
-recursive fn Processor__s_named_2__pSS(p_name: i64, p_factoryClass: i64) -> i64 {
-    Processor__clinit();
+recursive fn XslHelper_Processor__s_named_2__pSS(p_name: i64, p_factoryClass: i64) -> i64 {
+    XslHelper_Processor__clinit();
     var l_name: i64 = p_name;
     var l_factoryClass: i64 = p_factoryClass;
-            return Processor__new_2(l_name, /* Otherwise - expression - LambdaExpr */);
+            return XslHelper_Processor__new_2(l_name, /* Otherwise - expression - LambdaExpr */);
     return 0;
 }
-recursive fn Processor__s_loadFactory_1__pS(p_factoryClass: i64) -> i64 {
-    Processor__clinit();
+recursive fn XslHelper_Processor__s_loadFactory_1__pS(p_factoryClass: i64) -> i64 {
+    XslHelper_Processor__clinit();
     var l_factoryClass: i64 = p_factoryClass;
             return TransformerFactory__s_newInstance_2__hSU(l_factoryClass, jm_getContextClassLoader_0(Thread__s_currentThread_0()));
     return 0;
 }
-recursive fn Processor__s_newQuiXsltFactory_0() -> i64 {
-    Processor__clinit();
-            var l_factoryClass: i64 = jm_trim_0(System__s_getProperty_2__hSS(Processor__uget_QUIXSLT_FACTORY_PROPERTY(0), jr_str("")));
+recursive fn XslHelper_Processor__s_newQuiXsltFactory_0() -> i64 {
+    XslHelper_Processor__clinit();
+            var l_factoryClass: i64 = jm_trim_0(System__s_getProperty_2__hSS(XslHelper_Processor__uget_QUIXSLT_FACTORY_PROPERTY(0), jr_str("")));
             if jexc != 0 { return 0; }
             if jt(jm_isEmpty_0(l_factoryClass)) {
-                jthrow(TransformerFactoryConfigurationError__new_1(jr_concat(jr_concat(jr_str("QuiXSLT requires a JAXP adapter on the classpath. Set "), Processor__uget_QUIXSLT_FACTORY_PROPERTY(0)), jr_str(" to its TransformerFactory class name."))));
+                jthrow(TransformerFactoryConfigurationError__new_1(jr_concat(jr_concat(jr_str("QuiXSLT requires a JAXP adapter on the classpath. Set "), XslHelper_Processor__uget_QUIXSLT_FACTORY_PROPERTY(0)), jr_str(" to its TransformerFactory class name."))));
                 if jexc != 0 { return 0; }
             }
-            return Processor__s_loadFactory_1__hS(l_factoryClass);
+            return XslHelper_Processor__s_loadFactory_1__hS(l_factoryClass);
     return 0;
 }
-recursive fn Processor__m_newTransformerFactory_0(this: i64) -> i64 {
-            return jm_get_0(Processor__uget_factory(this));
+recursive fn XslHelper_Processor__m_newTransformerFactory_0(this: i64) -> i64 {
+            return jm_get_0(XslHelper_Processor__uget_factory(this));
     return 0;
 }
-recursive fn Processor__m_toString_0(this: i64) -> i64 {
-            return Processor__uget_name(this);
+recursive fn XslHelper_Processor__m_toString_0(this: i64) -> i64 {
+            return XslHelper_Processor__uget_name(this);
     return 0;
 }
 

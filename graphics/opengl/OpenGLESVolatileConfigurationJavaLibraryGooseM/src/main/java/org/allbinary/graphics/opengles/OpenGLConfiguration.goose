@@ -143,7 +143,7 @@ recursive fn OpenGLConfiguration__m_update_2__pOZ(this: i64, p_gameFeature: i64,
                 }
             }
         }
-        if jt(jb(jt(jb(jt(jb(l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))) || jt(jb(l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory))))) || jt(jb(l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory))))) {
+        if jt(jb((jt(jb(l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))) || jt(jb(l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory)))) || jt(jb(l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory))))) {
             if jt(jm_isFeature_1__hO(l_features, l_gameFeature)) {
                 if jt(jb(jm_getImageColor_0(this) != l_gameFeature)) {
                     jm_setImageColor_1__hO(this, l_gameFeature);
@@ -164,7 +164,7 @@ recursive fn OpenGLConfiguration__m_update_2__pOZ(this: i64, p_gameFeature: i64,
                 }
             }
         }
-        if jt(jb(jt(jb(jt(jb(l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory))) || jt(jb(l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))))) || jt(jb(l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))))) {
+        if jt(jb((jt(jb(l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory))) || jt(jb(l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory)))) || jt(jb(l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))))) {
             if jt(jm_isFeature_1__hO(l_features, l_gameFeature)) {
                 if jt(jb(jm_getColor_0(this) != l_gameFeature)) {
                     jm_setColor_1__hO(this, l_gameFeature);

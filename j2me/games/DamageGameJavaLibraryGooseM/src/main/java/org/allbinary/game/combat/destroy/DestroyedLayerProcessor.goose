@@ -68,12 +68,12 @@ recursive fn DestroyedLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLaye
         var l_layerInterface: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74061 = true;
+            var jfirst_N74067 = true;
             loop {
-                if !jfirst_N74061 {
+                if !jfirst_N74067 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74061 = false;
+                jfirst_N74067 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_layerInterfaceCanBeNull: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -84,6 +84,8 @@ recursive fn DestroyedLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLaye
                 l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface);
                 if jexc != 0 { break; }
                 jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent);
+                if jexc != 0 { break; }
+                jm_release_0(l_layerInterface);
                 if jexc != 0 { break; }
             } else {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();

@@ -115,12 +115,12 @@ recursive fn ImageJ2SERotationUtil__m_getRotatedImages_3__pOII(this: i64, p_buff
         var l_size: i64 = jr_alen(l_bufferedImageArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72932 = true;
+            var jfirst_N72938 = true;
             loop {
-                if !jfirst_N72932 {
+                if !jfirst_N72938 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72932 = false;
+                jfirst_N72938 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_radians: i64 = jd(jf((jd(jf(l_arc) / jf(jl2d(l_size))))) * jf(jl2d(l_index)));
             jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImageRadians_2__hOD(this, l_bufferedImage, l_radians));
@@ -154,12 +154,12 @@ recursive fn ImageJ2SERotationUtil__m_createSpriteImage_1__pA(this: i64, p_buffe
         var l_nextBufferedImage: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73819 = true;
+            var jfirst_N73825 = true;
             loop {
-                if !jfirst_N73819 {
+                if !jfirst_N73825 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73819 = false;
+                jfirst_N73825 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             if jt(jb(jt(jb(jidiv(l_index, 9) != 0)) && jt(jb(jirem(l_index, 9) == 0)))) {
                 l_rowIndex = ji(l_rowIndex + 1);

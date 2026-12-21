@@ -149,12 +149,12 @@ recursive fn GameConfigurationUtil__m_updateChallange_2__pOO(this: i64, p_gameOp
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N80665 = true;
+                var jfirst_N81035 = true;
                 loop {
-                    if !jfirst_N80665 {
+                    if !jfirst_N81035 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N80665 = false;
+                    jfirst_N81035 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_item: i64 = jm_get_1__hI(l_gameOptionsForm, l_index);
                 if jexc != 0 { break; }

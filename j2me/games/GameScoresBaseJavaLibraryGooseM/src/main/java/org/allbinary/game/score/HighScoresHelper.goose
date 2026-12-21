@@ -55,7 +55,7 @@ recursive fn HighScoresHelper__m_getNextHighScores_0(this: i64) -> i64 {
         var l_highScores: i64 = jr_aget(HighScoresHelper__uget_highScoresArrayP(this), jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(this)));
         if jexc != 0 { return 0; }
         var l_index: i64 = 0;
-        while jt(jb(jt((jb(jt(jb(jm_getTotal_0(l_highScores) < 1)) || jt(jb(HighScoresHelper__uget_lastIndex(this) == jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(this))))))) && jt(jb(l_index < jr_alen(HighScoresHelper__uget_highScoresArrayP(this)))))) {
+        while jt(jb((jt(jb(jm_getTotal_0(l_highScores) < 1)) || jt(jb(HighScoresHelper__uget_lastIndex(this) == jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(this))))) && jt(jb(l_index < jr_alen(HighScoresHelper__uget_highScoresArrayP(this)))))) {
             jm_next_0(HighScoresHelper__uget_circularIndexUtil(this));
             if jexc != 0 { break; }
             l_highScores = jr_aget(HighScoresHelper__uget_highScoresArrayP(this), jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(this)));

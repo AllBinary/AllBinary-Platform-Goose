@@ -83,7 +83,7 @@ recursive fn ConstantVelocityNotifyViewChangeMovement__m_process_1__pO(this: i64
         if jexc != 0 { return 0; }
         jm_moveDXYZ_3__hIII(l_layer, l_x, l_y, l_z);
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jt(jb(l_x != 0)) || jt(jb(l_y != 0)))) || jt(jb(l_z != 0)))) {
+        if jt(jb((jt(jb(l_x != 0)) || jt(jb(l_y != 0))) || jt(jb(l_z != 0)))) {
             jm_onViewPositionChangeEvent_0(l_layer);
             if jexc != 0 { return 0; }
         }

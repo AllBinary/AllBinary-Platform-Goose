@@ -97,12 +97,12 @@ recursive fn SelectedRTSLayersPlayerGameInput__m_upgrade_0(this: i64) -> i64 {
         var l_anyChanged: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1);
-            var jfirst_N90874 = true;
+            var jfirst_N90880 = true;
             loop {
-                if !jfirst_N90874 {
+                if !jfirst_N90880 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N90874 = false;
+                jfirst_N90880 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_rtsLayer: i64 = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_index);
             if jexc != 0 { break; }
@@ -147,9 +147,9 @@ recursive fn SelectedRTSLayersPlayerGameInput__m_downgrade_0(this: i64) -> i64 {
         var l_anyChanged: i64 = 0;
         if true {
             var l_index: i64 = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this));
-            var jfirst_N91689 = true;
+            var jfirst_N91695 = true;
             loop {
-                jfirst_N91689 = false;
+                jfirst_N91695 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             var l_rtsLayer: i64 = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_index);
             if jexc != 0 { break; }
@@ -206,12 +206,12 @@ recursive fn SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(this: i64, p
             var l_key: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N92691 = true;
+                var jfirst_N92697 = true;
                 loop {
-                    if !jfirst_N92691 {
+                    if !jfirst_N92697 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N92691 = false;
+                    jfirst_N92697 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_gameKeyEvent: i64 = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_list(this), l_index);
                 if jexc != 0 { break; }
@@ -316,12 +316,12 @@ recursive fn SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this: i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1);
-            var jfirst_N94467 = true;
+            var jfirst_N94473 = true;
             loop {
-                if !jfirst_N94467 {
+                if !jfirst_N94473 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N94467 = false;
+                jfirst_N94473 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_rtsLayer: i64 = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this), l_index);
             if jexc != 0 { break; }
@@ -343,12 +343,12 @@ recursive fn SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this: 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1);
-            var jfirst_N94839 = true;
+            var jfirst_N94845 = true;
             loop {
-                if !jfirst_N94839 {
+                if !jfirst_N94845 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N94839 = false;
+                jfirst_N94845 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_rtsLayer: i64 = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this), l_index);
             if jexc != 0 { break; }
@@ -364,12 +364,12 @@ recursive fn SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this: 
 recursive fn SelectedRTSLayersPlayerGameInput__m_deselectAll_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = ji(jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1);
-            var jfirst_N95070 = true;
+            var jfirst_N95076 = true;
             loop {
-                if !jfirst_N95070 {
+                if !jfirst_N95076 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N95070 = false;
+                jfirst_N95076 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_rtsLayer: i64 = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_index);
             if jexc != 0 { break; }

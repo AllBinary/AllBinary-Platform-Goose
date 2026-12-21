@@ -220,7 +220,7 @@ recursive fn ImageUnifierJPanel__m_updateImage_1__pA(this: i64, p_tempBufferedIm
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_updateOnPropertiesChange_0(this: i64) -> i64 {
-        if jt(jb(jt(jb(jt(jb(jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_rowsJTextField(this))) > 0)) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_columnsJTextField(this))) > 0)))) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellWidthJTextField(this))) > 0)))) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellHeightJTextField(this))) > 0)))) {
+        if jt(jb(((jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_rowsJTextField(this))) > 0)) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_columnsJTextField(this))) > 0))) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellWidthJTextField(this))) > 0))) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellHeightJTextField(this))) > 0)))) {
             ImageUnifierJPanel__uset_imageUnifierProperties(this, ImageUnifierProperties__new_0());
             if jexc != 0 { return 0; }
             jm_setRows_1__hO(ImageUnifierJPanel__uget_imageUnifierProperties(this), Integer__new_1(jm_getText_0(ImageUnifierJPanel__uget_rowsJTextField(this))));

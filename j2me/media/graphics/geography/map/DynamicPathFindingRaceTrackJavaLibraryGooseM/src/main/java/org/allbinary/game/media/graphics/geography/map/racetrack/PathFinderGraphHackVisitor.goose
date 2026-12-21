@@ -236,7 +236,7 @@ recursive fn PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(this: i64, 
 }
 recursive fn PathFinderGraphHackVisitor__m_isValid_1__pO(this: i64, p_graphPath: i64) -> i64 {
     var l_graphPath: i64 = p_graphPath;
-        if jt(jb(jt(jb(jt(jb(jm_size_0(jm_getEdgeList_0(l_graphPath)) > PathFinderGraphHackVisitor__uget_edgeMinimum(this))) && jt(jb(jm_getWeight_0(l_graphPath) < PathFinderGraphHackVisitor__uget_maxPathWeight(this))))) && jt(jb(jm_getWeight_0(l_graphPath) > PathFinderGraphHackVisitor__uget_minPathWeight(this))))) {
+        if jt(jb((jt(jb(jm_size_0(jm_getEdgeList_0(l_graphPath)) > PathFinderGraphHackVisitor__uget_edgeMinimum(this))) && jt(jb(jm_getWeight_0(l_graphPath) < PathFinderGraphHackVisitor__uget_maxPathWeight(this)))) && jt(jb(jm_getWeight_0(l_graphPath) > PathFinderGraphHackVisitor__uget_minPathWeight(this))))) {
             return 1;
         } else {
             return 0;

@@ -41,7 +41,7 @@ recursive fn FontFamilyView__new_0() -> i64 {
 }
 recursive fn FontFamilyView__init_1(this: i64, p_node: i64) -> i64 {
     var l_node: i64 = p_node;
-        CssPropertyView__init_1(this, CssProperty__new_1(l_node));
+        CssPropertyView__init_1(this, CssProperty__new_b_1(l_node));
         if jexc != 0 { return 0; }
         FontFamilyView__initFields(this);
     return 0;

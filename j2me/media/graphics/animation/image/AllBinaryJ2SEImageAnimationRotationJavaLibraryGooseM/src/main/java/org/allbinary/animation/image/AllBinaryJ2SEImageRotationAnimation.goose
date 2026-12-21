@@ -212,12 +212,12 @@ recursive fn AllBinaryJ2SEImageRotationAnimation__m_close_0(this: i64) -> i64 {
         var l_size2: i64 = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N77895 = true;
+            var jfirst_N77901 = true;
             loop {
-                if !jfirst_N77895 {
+                if !jfirst_N77901 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77895 = false;
+                jfirst_N77901 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), l_index));
             if jexc != 0 { break; }
@@ -227,12 +227,12 @@ recursive fn AllBinaryJ2SEImageRotationAnimation__m_close_0(this: i64) -> i64 {
         var l_size: i64 = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78064 = true;
+            var jfirst_N78070 = true;
             loop {
-                if !jfirst_N78064 {
+                if !jfirst_N78070 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78064 = false;
+                jfirst_N78070 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), l_index));
             if jexc != 0 { break; }
@@ -253,12 +253,12 @@ recursive fn AllBinaryJ2SEImageRotationAnimation__m_finalize_0(this: i64) -> i64
         var l_size2: i64 = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78413 = true;
+            var jfirst_N78419 = true;
             loop {
-                if !jfirst_N78413 {
+                if !jfirst_N78419 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78413 = false;
+                jfirst_N78419 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), l_index));
             if jexc != 0 { break; }
@@ -268,12 +268,12 @@ recursive fn AllBinaryJ2SEImageRotationAnimation__m_finalize_0(this: i64) -> i64
         var l_size: i64 = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78582 = true;
+            var jfirst_N78588 = true;
             loop {
-                if !jfirst_N78582 {
+                if !jfirst_N78588 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78582 = false;
+                jfirst_N78588 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), l_index));
             if jexc != 0 { break; }

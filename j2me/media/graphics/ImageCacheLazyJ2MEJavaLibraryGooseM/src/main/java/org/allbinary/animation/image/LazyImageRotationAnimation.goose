@@ -55,7 +55,7 @@ recursive fn LazyImageRotationAnimation__init_5(this: i64, p_layoutIndex: i64, p
         LazyImageRotationAnimation__uset_NULL_INDEX_ANIMATION(this, jm_getInstance_1__hI(NullRotationAnimationFactory__s_getFactoryInstance_0(), 0));
         if jexc != 0 { return 0; }
         // local class ActualRotationAnimation
-        LazyImageRotationAnimation__uset_animation(this, ActualRotationAnimation__new_1(this));
+        LazyImageRotationAnimation__uset_animation(this, ActualRotationAnimation__initCaptured(ActualRotationAnimation__new_1(this), l_animationBehavior));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -296,7 +296,12 @@ recursive fn LazyImageRotationAnimation__m_toString_0(this: i64) -> i64 {
 }
 
 // jclass ActualRotationAnimation extends RotationAnimation
-// jfield ActualRotationAnimation lazyImageRotationAnimation index
+// jfield ActualRotationAnimation c_animationBehavior lazyImageRotationAnimation index
+recursive fn ActualRotationAnimation__initCaptured(this: i64, p_c_animationBehavior: i64) -> i64 {
+    if this == 0 { return 0; }
+    ActualRotationAnimation__uset_c_animationBehavior(this, p_c_animationBehavior);
+    return this;
+}
 // jouter ActualRotationAnimation LazyImageRotationAnimation
 var ActualRotationAnimation__sinit: i64 = 0;
 recursive fn ActualRotationAnimation__clinit() -> i64 {
@@ -310,7 +315,7 @@ recursive fn ActualRotationAnimation__initFields(this: i64) -> i64 {
 }
 recursive fn ActualRotationAnimation__init_1(this: i64, p_lazyImageRotationAnimation: i64) -> i64 {
     var l_lazyImageRotationAnimation: i64 = p_lazyImageRotationAnimation;
-                RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), ActualRotationAnimation__uget_animationBehavior(this));
+                RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), ActualRotationAnimation__uget_c_animationBehavior(this));
                 if jexc != 0 { return 0; }
                 ActualRotationAnimation__initFields(this);
                 ActualRotationAnimation__uset_lazyImageRotationAnimation(this, l_lazyImageRotationAnimation);

@@ -74,7 +74,7 @@ recursive fn ContextConfigurationView__m_toXmlNode_1__pO(this: i64, p_document: 
     var l_document: i64 = p_document;
         var l_node: i64 = jm_createElement_1__hS(l_document, jgetf_NAME(ContextConfigurationData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        var l_emailServerConfigurationView: i64 = EmailServerConfigurationView__new_1(jm_getEmailServerConfigurationInterface_0(jm_getContextConfigurationInterface_0(this)));
+        var l_emailServerConfigurationView: i64 = EmailServerConfigurationView__new_b_1(jm_getEmailServerConfigurationInterface_0(jm_getContextConfigurationInterface_0(this)));
         if jexc != 0 { return 0; }
         jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_emailServerConfigurationView, l_document));
         if jexc != 0 { return 0; }

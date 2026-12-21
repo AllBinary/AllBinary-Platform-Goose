@@ -60,12 +60,12 @@ recursive fn ChoiceGroupImageUtil__m_init_0(this: i64) -> i64 {
             var l_size: i64 = jr_alen(l_imageArray);
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N71903 = true;
+                var jfirst_N71909 = true;
                 loop {
-                    if !jfirst_N71903 {
+                    if !jfirst_N71909 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71903 = false;
+                    jfirst_N71909 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jr_aset(l_imageArray, l_index, jm_encapsulate_1__hO(l_preResourceImageUtil, jr_aget(l_imageArray, l_index)));
                 if jexc != 0 { break; }
@@ -91,12 +91,12 @@ recursive fn ChoiceGroupImageUtil__m_update_1__pO__xGL(this: i64, p_gl: i64) -> 
             var l_size: i64 = jr_alen(l_imageArray);
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N72406 = true;
+                var jfirst_N72412 = true;
                 loop {
-                    if !jfirst_N72406 {
+                    if !jfirst_N72412 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72406 = false;
+                    jfirst_N72412 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jm_updateGL_2__hOO(l_preResourceImageUtil, l_gl, jr_aget(l_imageArray, l_index));
                 if jexc != 0 { break; }
@@ -122,12 +122,12 @@ recursive fn ChoiceGroupImageUtil__m_update_1__pO__xGraphics(this: i64, p_graphi
             var l_size: i64 = jr_alen(l_imageArray);
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N72912 = true;
+                var jfirst_N72918 = true;
                 loop {
-                    if !jfirst_N72912 {
+                    if !jfirst_N72918 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72912 = false;
+                    jfirst_N72918 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jm_update_2__hOO(l_preResourceImageUtil, l_graphics, jr_aget(l_imageArray, l_index));
                 if jexc != 0 { break; }

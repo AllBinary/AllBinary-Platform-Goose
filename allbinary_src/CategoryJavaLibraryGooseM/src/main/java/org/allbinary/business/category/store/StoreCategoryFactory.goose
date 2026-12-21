@@ -92,7 +92,7 @@ recursive fn StoreCategoryFactory__m_getRootInstance_1__pO(this: i64, p_category
 recursive fn StoreCategoryFactory__m_getRootInstanceFromNode_1__pO(this: i64, p_node: i64) -> i64 {
     var l_node: i64 = p_node;
         loop {
-            var l_categoryPropertiesFactoryInterface: i64 = RootStoreCategoryPropertiesFactory__new_2(StoreCategoryFactory__uget_transformInfoInterface(this), l_node);
+            var l_categoryPropertiesFactoryInterface: i64 = RootStoreCategoryPropertiesFactory__new_b_2(StoreCategoryFactory__uget_transformInfoInterface(this), l_node);
             if jexc != 0 { break; }
             var l_categoryPath: i64 = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
             if jexc != 0 { break; }

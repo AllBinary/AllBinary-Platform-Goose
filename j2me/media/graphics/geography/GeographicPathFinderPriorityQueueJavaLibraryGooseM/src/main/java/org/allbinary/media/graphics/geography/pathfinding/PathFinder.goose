@@ -263,7 +263,7 @@ recursive fn PathFinder__m_findPath_2__pOO(this: i64, p_start: i64, p_target: i6
                         }
                         jfirst_N75398 = false;
                         if !jt(jb(l_row < ji(jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2))) { break; }
-                    if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(l_column > 0)) && jt(jb(l_row > 0)))) && jt(jb(l_column < jm_getColumns_0(l_allBinaryTiledLayer))))) && jt(jb(l_row < jm_getRows_0(l_allBinaryTiledLayer))))) && jt(jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row))))) {
+                    if jt(jb((((jt(jb(l_column > 0)) && jt(jb(l_row > 0))) && jt(jb(l_column < jm_getColumns_0(l_allBinaryTiledLayer)))) && jt(jb(l_row < jm_getRows_0(l_allBinaryTiledLayer)))) && jt(jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row))))) {
                         l_neighbor = jr_aget(jr_aget(PathFinder__uget_costArray(this), l_column), l_row);
                         if jexc != 0 { break; }
                         if jt(jm_contains_1__hO(PathFinder__uget_closedSet(this), l_neighbor)) {
@@ -393,7 +393,7 @@ recursive fn PathFinder__m_findPathEnd_3__pOOO(this: i64, p_start: i64, p_target
                         }
                         jfirst_N77944 = false;
                         if !jt(jb(l_row < ji(jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2))) { break; }
-                    if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(l_column > 0)) && jt(jb(l_row > 0)))) && jt(jb(l_column < jm_getColumns_0(l_allBinaryTiledLayer))))) && jt(jb(l_row < jm_getRows_0(l_allBinaryTiledLayer))))) && jt(jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row))))) {
+                    if jt(jb((((jt(jb(l_column > 0)) && jt(jb(l_row > 0))) && jt(jb(l_column < jm_getColumns_0(l_allBinaryTiledLayer)))) && jt(jb(l_row < jm_getRows_0(l_allBinaryTiledLayer)))) && jt(jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row))))) {
                         l_neighbor = jr_aget(jr_aget(PathFinder__uget_costArray(this), l_column), l_row);
                         if jexc != 0 { break; }
                         if jt(jm_contains_1__hO(PathFinder__uget_closedSet(this), l_neighbor)) {

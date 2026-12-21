@@ -62,7 +62,7 @@ recursive fn WeaponProperties__init_5(this: i64, p_reloadTime: i64, p_targetingT
     SimpleWeaponProperties__init_0(this);
     if jexc != 0 { return 0; }
     WeaponProperties__initFields(this);
-        if jt(jb(jt(jb(jt(jb(l_speed < WeaponProperties__uget_MAX(this))) && jt(jb(l_speed != 0)))) && jt(jnot(WeaponProperties__sget_messageSent())))) {
+        if jt(jb((jt(jb(l_speed < WeaponProperties__uget_MAX(this))) && jt(jb(l_speed != 0))) && jt(jnot(WeaponProperties__sget_messageSent())))) {
             var l_MESSAGE: i64 = jr_str("Danger Danger Danger: Speed probably to slow if using 1 degree calculations as velocity for a single axis could be below 1024: ");
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }

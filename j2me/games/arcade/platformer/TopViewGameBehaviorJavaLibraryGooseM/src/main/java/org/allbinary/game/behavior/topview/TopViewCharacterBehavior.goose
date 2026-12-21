@@ -61,12 +61,12 @@ recursive fn TopViewCharacterBehavior__m_hasSolidBlock_2__pAA(this: i64, p_geogr
         var l_basicTopViewGeographicMapCellTypeFactory: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70390 = true;
+            var jfirst_N70396 = true;
             loop {
-                if !jfirst_N70390 {
+                if !jfirst_N70396 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70390 = false;
+                jfirst_N70396 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index));
             if jexc != 0 { break; }

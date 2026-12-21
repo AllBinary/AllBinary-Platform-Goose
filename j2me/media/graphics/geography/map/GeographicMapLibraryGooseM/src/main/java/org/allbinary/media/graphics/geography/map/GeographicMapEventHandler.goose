@@ -77,9 +77,9 @@ recursive fn GeographicMapEventHandler__m_removeListener_1__pO(this: i64, p_even
 recursive fn GeographicMapEventHandler__m_fireEvent_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = jm_size_0(GeographicMapEventHandler__uget_list(this));
-            var jfirst_N69976 = true;
+            var jfirst_N69982 = true;
             loop {
-                jfirst_N69976 = false;
+                jfirst_N69982 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_gameLayer: i64 = jm_get_1__hI(GeographicMapEventHandler__uget_list(this), l_index);

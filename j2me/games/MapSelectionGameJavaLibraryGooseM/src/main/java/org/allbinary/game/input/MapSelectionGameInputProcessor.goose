@@ -78,7 +78,7 @@ recursive fn MapSelectionGameInputProcessor__m_onInput_1__pO(this: i64, p_list: 
             if jexc != 0 { break; }
             var l_key: i64 = GameKeyEventUtil__s_getKey_1__hO(l_anyType);
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(jt(jb(jt(jb(l_key == Canvas__sget_LEFT())) || jt(jb(l_key == Canvas__sget_RIGHT())))) || jt(jb(l_key == Canvas__sget_UP())))) || jt(jb(l_key == Canvas__sget_DOWN())))) {
+            if jt(jb(((jt(jb(l_key == Canvas__sget_LEFT())) || jt(jb(l_key == Canvas__sget_RIGHT()))) || jt(jb(l_key == Canvas__sget_UP()))) || jt(jb(l_key == Canvas__sget_DOWN())))) {
                 if jt(jm_isTimeTNT_0(MapSelectionGameInputProcessor__uget_inputTimeHelper(this))) {
                     jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
                     if jexc != 0 { break; }

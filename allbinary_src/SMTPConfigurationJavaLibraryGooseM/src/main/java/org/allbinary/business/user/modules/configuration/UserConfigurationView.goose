@@ -46,13 +46,13 @@ recursive fn UserConfigurationView__init_1(this: i64, p_node: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_timeCreatedNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_TIMECREATED(EntryData__s_getInstance_0()), l_childNodeList);
         if jexc != 0 { return 0; }
-        var l_timeCreatedView: i64 = TimeCreatedView__new_1(l_timeCreatedNode);
+        var l_timeCreatedView: i64 = TimeCreatedView__new_b_1(l_timeCreatedNode);
         if jexc != 0 { return 0; }
         jm_setTimeCreated_1__hU(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeCreated_0(l_timeCreatedView));
         if jexc != 0 { return 0; }
         var l_timeLastModifiedNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_childNodeList);
         if jexc != 0 { return 0; }
-        var l_timeLastModifiedView: i64 = TimeLastModifiedView__new_1(l_timeLastModifiedNode);
+        var l_timeLastModifiedView: i64 = TimeLastModifiedView__new_b_1(l_timeLastModifiedNode);
         if jexc != 0 { return 0; }
         jm_setTimeLastModified_1__hU(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeLastModified_0(l_timeLastModifiedView));
         if jexc != 0 { return 0; }
@@ -88,7 +88,7 @@ recursive fn UserConfigurationView__m_toXmlNode_1__pO(this: i64, p_document: i64
     var l_document: i64 = p_document;
         var l_node: i64 = jm_createElement_1__hS(l_document, UserConfigurationData__sget_NAME());
         if jexc != 0 { return 0; }
-        var l_userEmailConfigurationView: i64 = UserEmailConfigurationView__new_1(jm_getUserEmailConfigurationInterface_0(UserConfigurationView__uget_userConfigurationInterface(this)));
+        var l_userEmailConfigurationView: i64 = UserEmailConfigurationView__new_b_1(jm_getUserEmailConfigurationInterface_0(UserConfigurationView__uget_userConfigurationInterface(this)));
         if jexc != 0 { return 0; }
         jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailConfigurationView, l_document));
         if jexc != 0 { return 0; }

@@ -94,7 +94,7 @@ recursive fn TitleAnimation__m_nextFrame_0(this: i64) -> i64 {
 recursive fn TitleAnimation__m_isComplete_0(this: i64) -> i64 {
         var l_indexedAnimationBehavior: i64 = jm_getAnimationBehavior_0(this);
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jt(jb(jgetf_loopTotal(l_indexedAnimationBehavior) == (-1))) || jt(jb(jgetf_loopIndex(l_indexedAnimationBehavior) < jgetf_loopTotal(l_indexedAnimationBehavior))))) || jt(jb(jm_getFrame_0(this) != 0)))) {
+        if jt(jb((jt(jb(jgetf_loopTotal(l_indexedAnimationBehavior) == (-1))) || jt(jb(jgetf_loopIndex(l_indexedAnimationBehavior) < jgetf_loopTotal(l_indexedAnimationBehavior)))) || jt(jb(jm_getFrame_0(this) != 0)))) {
             return 0;
         } else {
             return 1;

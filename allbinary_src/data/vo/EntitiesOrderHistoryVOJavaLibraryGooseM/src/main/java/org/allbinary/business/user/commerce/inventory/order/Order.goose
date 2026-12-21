@@ -71,7 +71,7 @@ recursive fn Order__new_6(p_storeName: i64, p_basket: i64, p_id: i64, p_shipping
     return this;
 }
 recursive fn Order__m_isIdValid_0(this: i64) -> i64 {
-        if jt(jb(jt(jb(jt(jb(jt(jb(jm_getId_0(this) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getId_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0)))) || jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN())))) || jt(jnot(jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))))) {
+        if jt(jb(((jt(jb(jm_getId_0(this) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getId_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0))) || jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN()))) || jt(jnot(jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))))) {
             return 0;
         }
         return 1;
@@ -84,7 +84,7 @@ recursive fn Order__m_isValid_0(this: i64) -> i64 {
 recursive fn Order__m_getIdValidationInfo_0(this: i64) -> i64 {
         var l_EMPTY_STRING: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jt(jb(jt(jb(jm_getId_0(this) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getId_0(this), l_EMPTY_STRING) == 0)))) || jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN())))) || jt(jnot(jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))))) {
+        if jt(jb(((jt(jb(jm_getId_0(this) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getId_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN()))) || jt(jnot(jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))))) {
             return jr_concat(jr_concat(jr_str("Please enter a valid order Id < "), jr_strOfLong(OrderHistoryData__sget_MAXIDLEN())), jr_str(" digits in length.<br>"));
         }
         return l_EMPTY_STRING;

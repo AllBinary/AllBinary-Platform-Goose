@@ -318,7 +318,7 @@ recursive fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_dis
             } else if jt(jb(l_command == jgetf_EXIT_WITHOUT_PROGRESS_COMMAND(l_gameCommandsFactory))) {
                 jm_exitProgress_1__hZ(this, 0);
                 if jexc != 0 { break; }
-            } else if jt(jb(jt(jb(jt(jb(l_command == jgetf_START_COMMAND(l_gameCommandsFactory))) || jt(jb(l_command == jgetf_RESTART_COMMAND(l_gameCommandsFactory))))) || jt(jb(l_command == jgetf_CONTINUE_COMMAND(l_gameCommandsFactory))))) {
+            } else if jt(jb((jt(jb(l_command == jgetf_START_COMMAND(l_gameCommandsFactory))) || jt(jb(l_command == jgetf_RESTART_COMMAND(l_gameCommandsFactory)))) || jt(jb(l_command == jgetf_CONTINUE_COMMAND(l_gameCommandsFactory))))) {
                 if jt(jb(jt(jb(jm_getCurrentGameState_0(GameMidlet__uget_gameMidletStateFactory(this)) != jgetf_PLAYING_GAME_STATE(GameMidlet__uget_gameStateFactory(this)))) || jt(jb(l_command == jgetf_RESTART_COMMAND(l_gameCommandsFactory))))) {
                     if jt(jm_isTimeTNT_0(GameMidlet__uget_gameStartTimeHelper(this))) {
                         if jt(jb(jt(jb(l_command == jgetf_START_COMMAND(l_gameCommandsFactory))) && jt(jm_isDemoLoading_0(this)))) {

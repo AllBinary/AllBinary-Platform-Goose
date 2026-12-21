@@ -46,25 +46,25 @@ recursive fn DownloadableItemValidation__new_1(p_downloadableItem: i64) -> i64 {
 }
 recursive fn DownloadableItemValidation__m_isValid_0(this: i64) -> i64 {
         loop {
-            if jt(jb(jt(jb(jt(jb(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)))) || jt(jb(jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXNUM())))) {
+            if jt(jb((jt(jb(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1))) || jt(jb(jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXNUM())))) {
                 return 0;
             }
             if jt(jb(jt(jb(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) != 0)) && jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))))))) {
                 return 0;
             }
-            if jt(jb(jt(jb(jt(jb(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)))) || jt(jb(jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
+            if jt(jb((jt(jb(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1))) || jt(jb(jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
                 return 0;
             }
-            if jt(jb(jt(jb(jt(jb(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)))) || jt(jb(jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
+            if jt(jb((jt(jb(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1))) || jt(jb(jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
                 return 0;
             }
-            if jt(jb(jt(jb(jt(jb(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) < 0)))) || jt(jb(jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
+            if jt(jb((jt(jb(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) < 0))) || jt(jb(jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
                 return 0;
             }
-            if jt(jb(jt(jb(jt(jb(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)))) || jt(jb(jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
+            if jt(jb((jt(jb(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1))) || jt(jb(jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
                 return 0;
             }
-            if jt(jb(jt(jb(jt(jb(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)))) || jt(jb(jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXBLOB())))) {
+            if jt(jb((jt(jb(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1))) || jt(jb(jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXBLOB())))) {
                 return 0;
             }
             if jt(jb(jm_getSize_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) {
@@ -113,7 +113,7 @@ recursive fn DownloadableItemValidation__m_validationInfo_0(this: i64) -> i64 {
         loop {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(jt(jb(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)))) || jt(jb(jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXNUM())))) {
+            if jt(jb((jt(jb(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1))) || jt(jb(jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXNUM())))) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Id is invalid. Must be number < "));
                 if jexc != 0 { break; }
                 jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXNUM());
@@ -125,7 +125,7 @@ recursive fn DownloadableItemValidation__m_validationInfo_0(this: i64) -> i64 {
                 jm_append_1__hS(l_stringBuffer, jr_str("Id is invalid. Must be > 0.<br/>"));
                 if jexc != 0 { break; }
             }
-            if jt(jb(jt(jb(jt(jb(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)))) || jt(jb(jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
+            if jt(jb((jt(jb(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1))) || jt(jb(jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
                 jm_append_1__hS(l_stringBuffer, jr_str("System value is invalid. Must be < "));
                 if jexc != 0 { break; }
                 jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXSTRING());
@@ -133,7 +133,7 @@ recursive fn DownloadableItemValidation__m_validationInfo_0(this: i64) -> i64 {
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters long.<br/>"));
                 if jexc != 0 { break; }
             }
-            if jt(jb(jt(jb(jt(jb(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)))) || jt(jb(jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
+            if jt(jb((jt(jb(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1))) || jt(jb(jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Platform value is invalid. Must be < "));
                 if jexc != 0 { break; }
                 jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXSTRING());
@@ -141,7 +141,7 @@ recursive fn DownloadableItemValidation__m_validationInfo_0(this: i64) -> i64 {
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters long.<br/>"));
                 if jexc != 0 { break; }
             }
-            if jt(jb(jt(jb(jt(jb(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) < 0)))) || jt(jb(jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
+            if jt(jb((jt(jb(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) < 0))) || jt(jb(jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Special Name value is invalid. Must be < "));
                 if jexc != 0 { break; }
                 jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXSTRING());
@@ -149,7 +149,7 @@ recursive fn DownloadableItemValidation__m_validationInfo_0(this: i64) -> i64 {
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters long.<br/>"));
                 if jexc != 0 { break; }
             }
-            if jt(jb(jt(jb(jt(jb(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)))) || jt(jb(jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
+            if jt(jb((jt(jb(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1))) || jt(jb(jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())))) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Version value is invalid. Must be < "));
                 if jexc != 0 { break; }
                 jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXSTRING());
@@ -157,7 +157,7 @@ recursive fn DownloadableItemValidation__m_validationInfo_0(this: i64) -> i64 {
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters long.<br/>"));
                 if jexc != 0 { break; }
             }
-            if jt(jb(jt(jb(jt(jb(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) < 0)))) || jt(jb(jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXBLOB())))) {
+            if jt(jb((jt(jb(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0)) || jt(jb(jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) < 0))) || jt(jb(jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXBLOB())))) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Changes value is invalid. Must be < "));
                 if jexc != 0 { break; }
                 jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXBLOB());

@@ -98,12 +98,12 @@ recursive fn AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(th
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74418 = true;
+            var jfirst_N74424 = true;
             loop {
-                if !jfirst_N74418 {
+                if !jfirst_N74424 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74418 = false;
+                jfirst_N74424 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))));
             if jexc != 0 { break; }

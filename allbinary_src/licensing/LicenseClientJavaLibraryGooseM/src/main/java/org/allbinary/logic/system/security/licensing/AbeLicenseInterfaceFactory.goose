@@ -112,7 +112,7 @@ recursive fn AbeLicenseInterfaceFactory__m_isTimeToGetKey_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_currentTime: i64 = jm_getTimeInMillis_0(l_calendar);
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) == 0)) || jt(jb(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) == AbeNoLicense__s_getInstance_0())))) || jt(jnot(jm_hasKey_0(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this)))))) || jt(AbeLicenseInterfaceFactory__u_isCheck_0(this)))) || jt(jb(jlsub(l_currentTime, AbeLicenseInterfaceFactory__uget_checkPeriod(this)) > AbeLicenseInterfaceFactory__uget_time(this))))) {
+        if jt(jb((((jt(jb(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) == 0)) || jt(jb(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) == AbeNoLicense__s_getInstance_0()))) || jt(jnot(jm_hasKey_0(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this))))) || jt(AbeLicenseInterfaceFactory__u_isCheck_0(this))) || jt(jb(jlsub(l_currentTime, AbeLicenseInterfaceFactory__uget_checkPeriod(this)) > AbeLicenseInterfaceFactory__uget_time(this))))) {
             AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, 0);
             AbeLicenseInterfaceFactory__uset_time(this, l_currentTime);
             return 1;

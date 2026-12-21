@@ -48,7 +48,7 @@ recursive fn AuthenticationHelper__init_b_2(this: i64, p_hashMap: i64, p_httpSer
     TagHelper__init_0(this);
     if jexc != 0 { return 0; }
     AuthenticationHelper__initFields(this);
-        AuthenticationHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_httpServletRequest));
+        AuthenticationHelper__uset_weblisketSession(this, WeblisketSession__new_b_2(l_hashMap, l_httpServletRequest));
         if jexc != 0 { return 0; }
         jm_getFormData_0(this);
         if jexc != 0 { return 0; }
@@ -311,7 +311,7 @@ recursive fn AuthenticationHelper__m_processIfNewLogin_2__pSS(this: i64, p_userN
                 jm_putF_3__hSOS(AuthenticationHelper__uget_logUtil(this), jr_concat(jr_str("Starting: "), l_userName), this, jr_str("processIfNewLogin()"));
                 if jexc != 0 { break; }
             }
-            if jt(jb(jt(jb(jt(jb(jt(jb(l_userName != 0)) && jt(jb(jm_compareTo_1__hS(l_userName, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0)))) && jt(jb(l_password != 0)))) && jt(jb(jm_compareTo_1__hS(l_password, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0)))) {
+            if jt(jb(((jt(jb(l_userName != 0)) && jt(jb(jm_compareTo_1__hS(l_userName, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0))) && jt(jb(l_password != 0))) && jt(jb(jm_compareTo_1__hS(l_password, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0)))) {
                 var l_login: i64 = 0;
                 var l_userEntityInterface: i64 = UserEntityFactory__s_getInstance_0();
                 if jexc != 0 { break; }

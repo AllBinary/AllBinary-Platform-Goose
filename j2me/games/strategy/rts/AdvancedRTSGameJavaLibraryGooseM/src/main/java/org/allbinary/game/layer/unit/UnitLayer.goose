@@ -244,21 +244,21 @@ recursive fn UnitLayer__m_updateSensorGeographicMapCellPositionList_0(this: i64)
             }
             if true {
                 var l_index: i64 = ji(l_lastColumn - 1);
-                var jfirst_N106235 = true;
+                var jfirst_N106241 = true;
                 loop {
-                    if !jfirst_N106235 {
+                    if !jfirst_N106241 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N106235 = false;
+                    jfirst_N106241 = false;
                     if !jt(jb(l_index >= l_firstColumn)) { break; }
                 if true {
                     var l_index2: i64 = ji(l_lastRow - 1);
-                    var jfirst_N106243 = true;
+                    var jfirst_N106249 = true;
                     loop {
-                        if !jfirst_N106243 {
+                        if !jfirst_N106249 {
                             l_index2 = ji(l_index2 - 1);
                         }
-                        jfirst_N106243 = false;
+                        jfirst_N106249 = false;
                         if !jt(jb(l_index2 >= l_firstRow)) { break; }
                     var l_geographicMapCellPosition: i64 = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_index, l_index2);
                     if jexc != 0 { break; }
@@ -322,12 +322,12 @@ recursive fn UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this: i64, p_
         var l_currentDistance: i64 = Integer__sget_MAX_VALUE();
         if true {
             var l_index: i64 = ji(jm_size_0(l_pathsList) - 1);
-            var jfirst_N107269 = true;
+            var jfirst_N107275 = true;
             loop {
-                if !jfirst_N107269 {
+                if !jfirst_N107275 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N107269 = false;
+                jfirst_N107275 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_geographicMapCellPositionBasicArrayList: i64 = jm_get_1__hI(l_pathsList, l_index);
             if jexc != 0 { break; }
@@ -543,12 +543,12 @@ recursive fn UnitLayer__m_processInput_1__pO(this: i64, p_layerManager: i64) -> 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N111734 = true;
+            var jfirst_N111740 = true;
             loop {
-                if !jfirst_N111734 {
+                if !jfirst_N111740 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N111734 = false;
+                jfirst_N111740 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_anyType: i64 = jm_get_1__hI(l_list, l_index);
             if jexc != 0 { break; }
@@ -769,12 +769,12 @@ recursive fn UnitLayer__m_trackToDXYTargetAngle_3__pIII(this: i64, p_dx: i64, p_
         if jt(jb(jm_size_0(l_list) > 0)) {
             if true {
                 var l_index: i64 = ji(jm_size_0(l_list) - 1);
-                var jfirst_N116699 = true;
+                var jfirst_N116705 = true;
                 loop {
-                    if !jfirst_N116699 {
+                    if !jfirst_N116705 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N116699 = false;
+                    jfirst_N116705 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 var l_steeringVisitor: i64 = jm_get_1__hI(l_list, l_index);
                 if jexc != 0 { break; }

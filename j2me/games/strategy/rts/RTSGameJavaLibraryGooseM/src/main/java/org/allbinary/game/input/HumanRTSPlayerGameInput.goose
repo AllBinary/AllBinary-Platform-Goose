@@ -184,12 +184,12 @@ recursive fn HumanRTSPlayerGameInput__m_makeSelection_0(this: i64) -> i64 {
         var l_rtsLayer: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(l_rtsLayerList) - 1);
-            var jfirst_N101017 = true;
+            var jfirst_N101023 = true;
             loop {
-                if !jfirst_N101017 {
+                if !jfirst_N101023 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N101017 = false;
+                jfirst_N101023 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             l_rtsLayer = jm_get_1__hI(l_rtsLayerList, l_index);
             if jexc != 0 { break; }
@@ -243,12 +243,12 @@ recursive fn HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO(thi
     var l_layerManager: i64 = p_layerManager;
         if true {
             var l_index: i64 = ji(jm_size_0(jm_getMotionGestureInputList_0(this)) - 1);
-            var jfirst_N102233 = true;
+            var jfirst_N102239 = true;
             loop {
-                if !jfirst_N102233 {
+                if !jfirst_N102239 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N102233 = false;
+                jfirst_N102239 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_motionGestureEvent: i64 = jm_get_1__hI(jm_getMotionGestureInputList_0(this), l_index);
             if jexc != 0 { break; }

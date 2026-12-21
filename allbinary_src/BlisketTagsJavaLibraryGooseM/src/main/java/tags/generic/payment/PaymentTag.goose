@@ -46,7 +46,7 @@ recursive fn PaymentTag__m_doStartTag_0(this: i64) -> i64 {
             jm_setObjectFile_1__hS(this, jr_str("views.generic.payment.ValidationView"));
             if jexc != 0 { break; }
             if jt(jb(jm_getCommand_0(this) != 0)) {
-                if jt(jb(jt(jb(jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_VIEW()) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_CHANGE()) == 0)))) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_ADDNEW()) == 0)))) {
+                if jt(jb((jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_VIEW()) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_CHANGE()) == 0))) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_ADDNEW()) == 0)))) {
                 } else if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(PaymentTag__uget_commonStrings(this))) == 0)) {
                 } else if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(PaymentTag__uget_commonStrings(this))) == 0)) {
                     return PaymentTag__uget_EVAL_BODY_INCLUDE(this);

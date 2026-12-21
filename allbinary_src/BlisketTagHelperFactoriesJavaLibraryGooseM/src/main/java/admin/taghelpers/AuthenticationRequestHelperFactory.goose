@@ -65,7 +65,7 @@ recursive fn AuthenticationRequestHelperFactory__m_getInstance_2__pOO__xHashMap_
     var l_hashMap: i64 = p_hashMap;
     var l_httpServletRequest: i64 = p_httpServletRequest;
         loop {
-            return AuthenticationRequestHelper__new_2(l_hashMap, l_httpServletRequest);
+            return AuthenticationRequestHelper__new_b_2(l_hashMap, l_httpServletRequest);
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {

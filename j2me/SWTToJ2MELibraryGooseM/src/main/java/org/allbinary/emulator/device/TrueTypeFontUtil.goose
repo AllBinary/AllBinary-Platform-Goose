@@ -133,12 +133,12 @@ recursive fn TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N81920 = true;
+            var jfirst_N81926 = true;
             loop {
-                if !jfirst_N81920 {
+                if !jfirst_N81926 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N81920 = false;
+                jfirst_N81926 = false;
                 if !jt(jb(l_index < jr_alen(l_pixels))) { break; }
             jr_aset(l_pixels, l_index, (jr_aget(l_pixels, l_index) & 0xFFFFFF));
             if jexc != 0 { break; }
@@ -147,12 +147,12 @@ recursive fn TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_row: i64 = 0;
-            var jfirst_N82035 = true;
+            var jfirst_N82041 = true;
             loop {
-                if !jfirst_N82035 {
+                if !jfirst_N82041 {
                     l_row = ji(l_row + 1);
                 }
-                jfirst_N82035 = false;
+                jfirst_N82041 = false;
                 if !jt(jb(l_row < l_height)) { break; }
             jm_setPixels_5__hIIIAI(l_imageData, 0, l_row, l_width, l_pixels, ji(l_row * l_width));
             if jexc != 0 { break; }
@@ -190,12 +190,12 @@ recursive fn TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this: i64, p_filename: i6
         var l_y: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N83055 = true;
+            var jfirst_N83061 = true;
             loop {
-                if !jfirst_N83055 {
+                if !jfirst_N83061 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N83055 = false;
+                jfirst_N83061 = false;
                 if !jt(jb(l_index < TrueTypeFontUtil__uget_size(this))) { break; }
             jr_aset(TrueTypeFontUtil__uget_characterArray(this), 0, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(this), l_index));
             if jexc != 0 { break; }
@@ -248,12 +248,12 @@ recursive fn TrueTypeFontUtil__m_getFontWidths_2__pSI(this: i64, p_filename: i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N84203 = true;
+            var jfirst_N84209 = true;
             loop {
-                if !jfirst_N84203 {
+                if !jfirst_N84209 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N84203 = false;
+                jfirst_N84209 = false;
                 if !jt(jb(l_index < TrueTypeFontUtil__uget_size(this))) { break; }
             jr_aset(TrueTypeFontUtil__uget_characterArray(this), 0, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(this), l_index));
             if jexc != 0 { break; }

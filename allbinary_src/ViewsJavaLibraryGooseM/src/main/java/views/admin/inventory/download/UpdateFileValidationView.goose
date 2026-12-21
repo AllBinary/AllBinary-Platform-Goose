@@ -183,7 +183,7 @@ recursive fn UpdateFileValidationView__m_isValid_0(this: i64) -> i64 {
                 jm_put_2__hUS(l_hashMap, DownloadItemData__sget_FILE(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
                 if jexc != 0 { break; }
             }
-            UpdateFileValidationView__uset_downloadableItem(this, DownloadableItem__new_1(l_hashMap));
+            UpdateFileValidationView__uset_downloadableItem(this, DownloadableItem__new_b_1(l_hashMap));
             if jexc != 0 { break; }
             var l_downloadableItemValidation: i64 = DownloadableItemValidation__new_1(UpdateFileValidationView__uget_downloadableItem(this));
             if jexc != 0 { break; }

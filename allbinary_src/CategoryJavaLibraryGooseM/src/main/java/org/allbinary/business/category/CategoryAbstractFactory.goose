@@ -118,7 +118,7 @@ recursive fn CategoryAbstractFactory__m_getInstance_1__pO(this: i64, p_node: i64
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str("getInstance(Node)"));
                 if jexc != 0 { break; }
             }
-            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_1(l_node);
+            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_b_1(l_node);
             if jexc != 0 { break; }
             return Category__new_1(l_categoryPropertiesFactoryInterface);
             break;
@@ -144,7 +144,7 @@ recursive fn CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str("getInstance(CategoryInterface, CategoryInterface, Node)"));
                 if jexc != 0 { break; }
             }
-            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_1(l_node);
+            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_b_1(l_node);
             if jexc != 0 { break; }
             return Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
             break;
@@ -170,7 +170,7 @@ recursive fn CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str("getInstance(CategoryInterface, CategoryInterface, HashMap)"));
                 if jexc != 0 { break; }
             }
-            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_1(l_categoryPropertiesHashMap);
+            var l_categoryPropertiesFactoryInterface: i64 = CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap);
             if jexc != 0 { break; }
             return Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
             break;

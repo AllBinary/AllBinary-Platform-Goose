@@ -83,12 +83,12 @@ recursive fn ImageUtil__m_createBufferedImageForResize_3__pAIZ(this: i64, p_buff
         var l_bufferedImage: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72266 = true;
+            var jfirst_N72272 = true;
             loop {
-                if !jfirst_N72266 {
+                if !jfirst_N72272 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72266 = false;
+                jfirst_N72272 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_bufferedImage = jr_aget(l_bufferedImageArray, l_index);
             if jexc != 0 { break; }
@@ -114,12 +114,12 @@ recursive fn ImageUtil__m_createBufferedImage2_3__pADZ(this: i64, p_bufferedImag
         var l_bufferedImage: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72881 = true;
+            var jfirst_N72887 = true;
             loop {
-                if !jfirst_N72881 {
+                if !jfirst_N72887 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72881 = false;
+                jfirst_N72887 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_bufferedImage = jr_aget(l_bufferedImageArray, l_index);
             if jexc != 0 { break; }
@@ -145,12 +145,12 @@ recursive fn ImageUtil__m_createBufferedImage3_4__pAIIZ(this: i64, p_bufferedIma
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73451 = true;
+            var jfirst_N73457 = true;
             loop {
-                if !jfirst_N73451 {
+                if !jfirst_N73457 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73451 = false;
+                jfirst_N73457 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ(this, jr_aget(l_bufferedImageArray, l_index), l_width, l_height, l_scale));
             if jexc != 0 { break; }

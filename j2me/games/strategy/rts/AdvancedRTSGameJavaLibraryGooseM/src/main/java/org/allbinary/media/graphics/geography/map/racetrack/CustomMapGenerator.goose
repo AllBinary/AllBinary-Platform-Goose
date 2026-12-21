@@ -63,21 +63,21 @@ recursive fn CustomMapGenerator__m_copyMapIntoCustomMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jr_alen(l_mapArray) - 1);
-            var jfirst_N77453 = true;
+            var jfirst_N77459 = true;
             loop {
-                if !jfirst_N77453 {
+                if !jfirst_N77459 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N77453 = false;
+                jfirst_N77459 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if true {
                 var l_index2: i64 = l_startIndex2;
-                var jfirst_N77461 = true;
+                var jfirst_N77467 = true;
                 loop {
-                    if !jfirst_N77461 {
+                    if !jfirst_N77467 {
                         l_index2 = ji(l_index2 - 1);
                     }
-                    jfirst_N77461 = false;
+                    jfirst_N77467 = false;
                     if !jt(jb(l_index2 >= 0)) { break; }
                 jr_aset(jr_aget(CustomMapGenerator__uget_customMapArray(this), l_index), l_index2, jm_getCustomType_3__hIIU(this, l_index2, l_index, jr_aget(jr_aget(l_mapArray, l_index), l_index2)));
                 if jexc != 0 { break; }

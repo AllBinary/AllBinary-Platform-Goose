@@ -48,12 +48,12 @@ recursive fn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI
         if jexc != 0 { return 0; }
         if true {
             var l_localIndex: i64 = 0;
-            var jfirst_N66933 = true;
+            var jfirst_N66939 = true;
             loop {
-                if !jfirst_N66933 {
+                if !jfirst_N66939 {
                     l_localIndex = ji(l_localIndex + 1);
                 }
-                jfirst_N66933 = false;
+                jfirst_N66939 = false;
                 if !jt(jb(l_localIndex < l_total)) { break; }
             jr_aset(AllBinaryLayerCircularPool__uget_OBJECT_ARRAY(this), l_localIndex, jm_getInstance_0(l_allbinaryLayerFactoryInterface));
             if jexc != 0 { break; }

@@ -56,7 +56,7 @@ recursive fn TextFieldItemValidator__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_textLength: i64 = jm_length_0(l_string);
         if jexc != 0 { return 0; }
-        if jt(jb(jt((jb(jt(jb(l_textLength == 0)) && jt(TextFieldItemValidator__uget_allowOnEmpty(this))))) || jt(jb(jt(jb(l_textLength > TextFieldItemValidator__uget_min(this))) && jt(jb(l_textLength < TextFieldItemValidator__uget_max(this))))))) {
+        if jt(jb((jt(jb(l_textLength == 0)) && jt(TextFieldItemValidator__uget_allowOnEmpty(this))) || (jt(jb(l_textLength > TextFieldItemValidator__uget_min(this))) && jt(jb(l_textLength < TextFieldItemValidator__uget_max(this)))))) {
         } else {
             if jt(jb(l_textLength < TextFieldItemValidator__uget_min(this))) {
                 l_result = jgetf_FALSE(l_booleanFactory);

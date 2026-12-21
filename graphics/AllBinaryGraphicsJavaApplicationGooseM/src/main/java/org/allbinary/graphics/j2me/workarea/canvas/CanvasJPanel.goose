@@ -582,7 +582,7 @@ recursive fn CanvasJPanel__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
                 if jexc != 0 { break; }
                 jm_fillRect_4__hIIUU(l_graphics, 0, 0, CanvasJPanel__u_getWidth_0(this), CanvasJPanel__u_getHeight_0(this));
                 if jexc != 0 { break; }
-                if jt(jb(jt(jb(jt(jb(jm_getZoom_0(jm_getGrid_0(this)) > 2)) && jt(jgetf_isGridOn(jm_getGrid_0(this))))) && jt(jgetf_isGridPossible(jm_getGrid_0(this))))) {
+                if jt(jb((jt(jb(jm_getZoom_0(jm_getGrid_0(this)) > 2)) && jt(jgetf_isGridOn(jm_getGrid_0(this)))) && jt(jgetf_isGridPossible(jm_getGrid_0(this))))) {
                     jm_setDefaultGrid_0(this);
                     if jexc != 0 { break; }
                     jm_drawGrid_1__hO(this, l_graphics);

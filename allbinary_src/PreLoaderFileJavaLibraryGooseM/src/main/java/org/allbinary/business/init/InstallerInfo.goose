@@ -185,7 +185,7 @@ recursive fn InstallerInfo__m_isValid_2__pSS(this: i64, p_userName: i64, p_passw
     var l_password: i64 = p_password;
         jm_updateIfNeeded_0(this);
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jt(jb(jt(jb(InstallerInfo__uget_userName(this) != 0)) && jt(jb(jm_compareTo_1__hS(InstallerInfo__uget_userName(this), l_userName) == 0)))) && jt(jb(InstallerInfo__uget_password(this) != 0)))) && jt(jb(jm_compareTo_1__hS(InstallerInfo__uget_password(this), l_password) == 0)))) {
+        if jt(jb(((jt(jb(InstallerInfo__uget_userName(this) != 0)) && jt(jb(jm_compareTo_1__hS(InstallerInfo__uget_userName(this), l_userName) == 0))) && jt(jb(InstallerInfo__uget_password(this) != 0))) && jt(jb(jm_compareTo_1__hS(InstallerInfo__uget_password(this), l_password) == 0)))) {
             return 1;
         }
         return 0;

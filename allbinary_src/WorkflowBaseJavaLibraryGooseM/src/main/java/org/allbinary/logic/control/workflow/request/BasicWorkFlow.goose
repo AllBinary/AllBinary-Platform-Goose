@@ -62,7 +62,7 @@ recursive fn BasicWorkFlow__init_2(this: i64, p_hashMap: i64, p_pageContext: i64
         if jexc != 0 { return 0; }
         BasicWorkFlow__uset_storeName(this, jm_getStoreName_0(l_weblisketSession));
         if jexc != 0 { return 0; }
-        var l_requestHashMap: i64 = jm_toHashMap_0(RequestParams__new_1(l_pageContext));
+        var l_requestHashMap: i64 = jm_toHashMap_0(RequestParams__new_b_1(l_pageContext));
         if jexc != 0 { return 0; }
         BasicWorkFlow__uset_workFlowName(this, jm_get_1__hS(l_requestHashMap, jgetf_NAME(WorkFlowData__s_getInstance_0())));
         if jexc != 0 { return 0; }

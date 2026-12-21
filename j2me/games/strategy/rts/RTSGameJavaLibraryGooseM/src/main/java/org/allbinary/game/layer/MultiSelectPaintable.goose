@@ -72,12 +72,12 @@ recursive fn MultiSelectPaintable__m_update_1__pO(this: i64, p_list: i64) -> i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jm_size_0(l_list) - 1);
-            var jfirst_N77819 = true;
+            var jfirst_N77825 = true;
             loop {
-                if !jfirst_N77819 {
+                if !jfirst_N77825 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N77819 = false;
+                jfirst_N77825 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_rtsLayer: i64 = jm_get_1__hI(l_list, l_index);
             if jexc != 0 { break; }
@@ -94,12 +94,12 @@ recursive fn MultiSelectPaintable__m_update_1__pO(this: i64, p_list: i64) -> i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1);
-            var jfirst_N78176 = true;
+            var jfirst_N78182 = true;
             loop {
-                if !jfirst_N78176 {
+                if !jfirst_N78182 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N78176 = false;
+                jfirst_N78182 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_rootName: i64 = jm_get_1__hI(MultiSelectPaintable__uget_rootNameList(this), l_index);
             if jexc != 0 { break; }

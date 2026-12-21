@@ -79,7 +79,7 @@ recursive fn BaseGameInitialization__m_init_3__pOOI(this: i64, p_abeClientInform
     var l_level: i64 = p_level;
         var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jnot(jm_isInitialized_0(this))) && jt((jb(jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))) || jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))))))))) {
+        if jt(jb(jt(jnot(jm_isInitialized_0(this))) && (jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))) || jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))))))) {
             var l_localPortion: i64 = 40;
             if jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)))) {
                 l_localPortion = 8;

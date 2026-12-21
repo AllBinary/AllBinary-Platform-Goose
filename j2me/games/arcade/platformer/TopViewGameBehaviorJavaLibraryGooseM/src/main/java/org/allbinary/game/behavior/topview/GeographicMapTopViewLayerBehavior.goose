@@ -116,12 +116,12 @@ recursive fn GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(this: i64
         var l_basicTopViewGeographicMapCellTypeFactory: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72572 = true;
+            var jfirst_N72578 = true;
             loop {
-                if !jfirst_N72572 {
+                if !jfirst_N72578 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72572 = false;
+                jfirst_N72578 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index));
             if jexc != 0 { break; }
@@ -141,12 +141,12 @@ recursive fn GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA(this: i64, p_g
         var l_basicTopViewGeographicMapCellTypeFactory: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72937 = true;
+            var jfirst_N72943 = true;
             loop {
-                if !jfirst_N72937 {
+                if !jfirst_N72943 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72937 = false;
+                jfirst_N72943 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index));
             if jexc != 0 { break; }

@@ -75,15 +75,15 @@ recursive fn Waypoint__m_setAllBinaryGameLayerManager_1__pO(this: i64, p_allBina
 recursive fn Waypoint__m_releaseCachedPaths_0(this: i64) -> i64 {
         if true {
             var l_columnIndex: i64 = jr_alen(Waypoint__uget_paths(this));
-            var jfirst_N80677 = true;
+            var jfirst_N80683 = true;
             loop {
-                jfirst_N80677 = false;
+                jfirst_N80683 = false;
                 if !jt(jb(jr_predec(l_columnIndex) >= 0)) { break; }
             if true {
                 var l_rowIndex: i64 = jr_alen(Waypoint__uget_paths(this));
-                var jfirst_N80685 = true;
+                var jfirst_N80691 = true;
                 loop {
-                    jfirst_N80685 = false;
+                    jfirst_N80691 = false;
                     if !jt(jb(jr_predec(l_rowIndex) >= 0)) { break; }
                 var l_pathsList: i64 = jr_aget(jr_aget(Waypoint__uget_paths(this), l_columnIndex), l_rowIndex);
                 if jexc != 0 { break; }
@@ -124,12 +124,12 @@ recursive fn Waypoint__m_getEndGeographicMapCellPosition_1__pO(this: i64, p_star
         if jt(jb(l_startGeographicMapCellPosition == l_endGeographicMapCellPosition)) {
             if true {
                 var l_index: i64 = ji(jm_size_0(Waypoint__uget_endList(this)) - 1);
-                var jfirst_N81555 = true;
+                var jfirst_N81561 = true;
                 loop {
-                    if !jfirst_N81555 {
+                    if !jfirst_N81561 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N81555 = false;
+                    jfirst_N81561 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 l_endGeographicMapCellPosition = jm_get_1__hI(Waypoint__uget_endList(this), l_index);
                 if jexc != 0 { break; }
@@ -203,15 +203,15 @@ recursive fn Waypoint__m_onBuildingEvent_1__pO(this: i64, p_event: i64) -> i64 {
 recursive fn Waypoint__m_clearPaths_0(this: i64) -> i64 {
         if true {
             var l_columnIndex: i64 = jr_alen(Waypoint__uget_paths(this));
-            var jfirst_N83176 = true;
+            var jfirst_N83182 = true;
             loop {
-                jfirst_N83176 = false;
+                jfirst_N83182 = false;
                 if !jt(jb(jr_predec(l_columnIndex) >= 0)) { break; }
             if true {
                 var l_rowIndex: i64 = jr_alen(Waypoint__uget_paths(this));
-                var jfirst_N83184 = true;
+                var jfirst_N83190 = true;
                 loop {
-                    jfirst_N83184 = false;
+                    jfirst_N83190 = false;
                     if !jt(jb(jr_predec(l_rowIndex) >= 0)) { break; }
                 jr_aset(jr_aget(Waypoint__uget_paths(this), l_columnIndex), l_rowIndex, jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this)));
                 if jexc != 0 { break; }

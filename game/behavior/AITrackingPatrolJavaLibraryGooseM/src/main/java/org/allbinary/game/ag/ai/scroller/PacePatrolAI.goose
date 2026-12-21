@@ -96,12 +96,12 @@ recursive fn PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N79412 = true;
+            var jfirst_N79418 = true;
             loop {
-                if !jfirst_N79412 {
+                if !jfirst_N79418 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79412 = false;
+                jfirst_N79418 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_lastTrackingEvent = jm_get_1__hI(PacePatrolAI__uget_trackingList(this), 0);
             if jexc != 0 { break; }

@@ -340,7 +340,7 @@ recursive fn OrderHistoryEntity__m_getStoreOrders_1__pO(this: i64, p_storeFrontI
                 if !jt(jb(l_i < l_size)) { break; }
             var l_orderReviewHashMap: i64 = jm_get_1__hI(l_orderHashMapVector, l_i);
             if jexc != 0 { break; }
-            var l_orderReview: i64 = OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap);
+            var l_orderReview: i64 = OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap);
             if jexc != 0 { break; }
             jm_add_1__hO(l_orderReviewVector, l_orderReview);
             if jexc != 0 { break; }
@@ -373,7 +373,7 @@ recursive fn OrderHistoryEntity__m_getOrders_1__pS(this: i64, p_userName: i64) -
                 if !jt(jb(l_index < l_size)) { break; }
             var l_orderReviewHashMap: i64 = jm_get_1__hI(l_orderHashMapVector, l_index);
             if jexc != 0 { break; }
-            var l_orderReview: i64 = OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap);
+            var l_orderReview: i64 = OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap);
             if jexc != 0 { break; }
             jm_add_1__hO(l_orderReviewVector, l_orderReview);
             if jexc != 0 { break; }
@@ -408,7 +408,7 @@ recursive fn OrderHistoryEntity__m_getOrders_3__pSSS(this: i64, p_status: i64, p
                 if !jt(jb(l_index < l_size)) { break; }
             var l_orderReviewHashMap: i64 = jm_get_1__hI(l_orderHashMapVector, l_index);
             if jexc != 0 { break; }
-            var l_orderReview: i64 = OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap);
+            var l_orderReview: i64 = OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap);
             if jexc != 0 { break; }
             jm_add_1__hO(l_orderReviewVector, l_orderReview);
             if jexc != 0 { break; }
@@ -438,7 +438,7 @@ recursive fn OrderHistoryEntity__m_getOrders_2__pSS(this: i64, p_fromDate: i64, 
                 if !jt(jb(l_index < l_size)) { break; }
             var l_orderReviewHashMap: i64 = jm_get_1__hI(l_orderHashMapVector, l_index);
             if jexc != 0 { break; }
-            var l_orderReview: i64 = OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap);
+            var l_orderReview: i64 = OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap);
             if jexc != 0 { break; }
             jm_add_1__hO(l_orderReviewVector, l_orderReview);
             if jexc != 0 { break; }
@@ -457,7 +457,7 @@ recursive fn OrderHistoryEntity__m_getOrder_1__pS(this: i64, p_id: i64) -> i64 {
         var l_orderReviewHashMap: i64 = AbSqlBean__m_getRow_1__hO(this, l_whereHashMap);
         if jexc != 0 { return 0; }
         if jt(jb(l_orderReviewHashMap != 0)) {
-            var l_orderHistory: i64 = OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap);
+            var l_orderHistory: i64 = OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap);
             if jexc != 0 { return 0; }
             return l_orderHistory;
         } else {

@@ -59,7 +59,7 @@ recursive fn GameLayerUtil__s_isInside_8__pIIIIIIII(p_rectX1: i64, p_rectY1: i64
     var l_rect2Y1: i64 = p_rect2Y1;
     var l_rect2X2: i64 = p_rect2X2;
     var l_rect2Y2: i64 = p_rect2Y2;
-        if jt(jb(jt(jb(jt(jb(jt(jb(l_rectX1 > l_rect2X1)) && jt(jb(l_rectX2 < l_rect2X2)))) && jt(jb(l_rectY1 > l_rect2Y1)))) && jt(jb(l_rectY2 < l_rect2Y2)))) {
+        if jt(jb(((jt(jb(l_rectX1 > l_rect2X1)) && jt(jb(l_rectX2 < l_rect2X2))) && jt(jb(l_rectY1 > l_rect2Y1))) && jt(jb(l_rectY2 < l_rect2Y2)))) {
             return 1;
         } else {
             return 0;

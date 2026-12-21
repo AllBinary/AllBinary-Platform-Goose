@@ -229,7 +229,7 @@ recursive fn AllBinaryTiledLayer__m_getHalfCellHeight_0(this: i64) -> i64 {
 recursive fn AllBinaryTiledLayer__m_isOnTileLayer_2__pII(this: i64, p_column: i64, p_row: i64) -> i64 {
     var l_column: i64 = p_column;
     var l_row: i64 = p_row;
-        if jt(jb(jt(jb(jt(jb(jt(jb(jm_getColumns_0(this) > l_column)) && jt(jb(jm_getRows_0(this) > l_row)))) && jt(jb(l_row >= 0)))) && jt(jb(l_column >= 0)))) {
+        if jt(jb(((jt(jb(jm_getColumns_0(this) > l_column)) && jt(jb(jm_getRows_0(this) > l_row))) && jt(jb(l_row >= 0))) && jt(jb(l_column >= 0)))) {
             return 1;
         } else {
             return 0;

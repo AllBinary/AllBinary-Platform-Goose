@@ -86,12 +86,12 @@ recursive fn RTSLayerHudPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> 
         var l_size: i64 = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N77873 = true;
+            var jfirst_N77879 = true;
             loop {
-                if !jfirst_N77873 {
+                if !jfirst_N77879 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77873 = false;
+                jfirst_N77879 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_drawString_4__hSUUI(l_graphics, jr_aget(RTSLayerHudPaintable__uget_weaponProperties(this), l_index), RTSLayerHudPaintable__uget_textX(this), ji(RTSLayerHudPaintable__uget_y(this) + (ji((ji(l_index + 1)) * RTSLayerHudPaintable__uget_fontHeight(this)))), 0);
             if jexc != 0 { break; }

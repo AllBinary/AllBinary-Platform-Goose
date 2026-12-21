@@ -99,7 +99,7 @@ recursive fn StoreFrontsEntity__m_getStoreFrontInterface_1__pS(this: i64, p_name
         var l_storeHashMap: i64 = AbSqlBean__m_getRow_1__hO(this, l_keysAndValues);
         if jexc != 0 { return 0; }
         if jt(jb(l_storeHashMap != 0)) {
-            return StoreFront__new_1(l_storeHashMap);
+            return StoreFront__new_b_1(l_storeHashMap);
         } else {
             return StoreFront__new_0();
         }

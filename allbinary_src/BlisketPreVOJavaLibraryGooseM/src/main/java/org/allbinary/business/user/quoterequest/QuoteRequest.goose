@@ -103,22 +103,22 @@ recursive fn QuoteRequest__new_1(p_hashMap: i64) -> i64 {
 recursive fn QuoteRequest__m_isValid_0(this: i64) -> i64 {
         loop {
             var l_valid: i64 = 1;
-            if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_userName(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_userName(this)) < 4)))) || jt(jb(jm_length_0(QuoteRequest__uget_userName(this)) > 250)))) {
+            if jt(jb((jt(jb(QuoteRequest__uget_userName(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_userName(this)) < 4))) || jt(jb(jm_length_0(QuoteRequest__uget_userName(this)) > 250)))) {
                 l_valid = 0;
             }
-            if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_projectInfo(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_projectInfo(this)) < 0)))) || jt(jb(jm_length_0(QuoteRequest__uget_projectInfo(this)) > AbSqlData__sget_MAXBLOB())))) {
+            if jt(jb((jt(jb(QuoteRequest__uget_projectInfo(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_projectInfo(this)) < 0))) || jt(jb(jm_length_0(QuoteRequest__uget_projectInfo(this)) > AbSqlData__sget_MAXBLOB())))) {
                 l_valid = 0;
             }
-            if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_userComments(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_userComments(this)) < 0)))) || jt(jb(jm_length_0(QuoteRequest__uget_userComments(this)) > AbSqlData__sget_MAXBLOB())))) {
+            if jt(jb((jt(jb(QuoteRequest__uget_userComments(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_userComments(this)) < 0))) || jt(jb(jm_length_0(QuoteRequest__uget_userComments(this)) > AbSqlData__sget_MAXBLOB())))) {
                 l_valid = 0;
             }
-            if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_budget(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_budget(this)) < 0)))) || jt(jb(jm_length_0(QuoteRequest__uget_budget(this)) > AbSqlData__sget_MAXBLOB())))) {
+            if jt(jb((jt(jb(QuoteRequest__uget_budget(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_budget(this)) < 0))) || jt(jb(jm_length_0(QuoteRequest__uget_budget(this)) > AbSqlData__sget_MAXBLOB())))) {
                 l_valid = 0;
             }
-            if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_timeFrame(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_timeFrame(this)) < 0)))) || jt(jb(jm_length_0(QuoteRequest__uget_timeFrame(this)) > AbSqlData__sget_MAXBLOB())))) {
+            if jt(jb((jt(jb(QuoteRequest__uget_timeFrame(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_timeFrame(this)) < 0))) || jt(jb(jm_length_0(QuoteRequest__uget_timeFrame(this)) > AbSqlData__sget_MAXBLOB())))) {
                 l_valid = 0;
             }
-            if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_comments(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_comments(this)) < 0)))) || jt(jb(jm_length_0(QuoteRequest__uget_comments(this)) > AbSqlData__sget_MAXBLOB())))) {
+            if jt(jb((jt(jb(QuoteRequest__uget_comments(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_comments(this)) < 0))) || jt(jb(jm_length_0(QuoteRequest__uget_comments(this)) > AbSqlData__sget_MAXBLOB())))) {
                 l_valid = 0;
             }
             return l_valid;
@@ -140,27 +140,27 @@ recursive fn QuoteRequest__m_validationInfo_0(this: i64) -> i64 {
         loop {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_userName(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_userName(this)) < 4)))) || jt(jb(jm_length_0(QuoteRequest__uget_userName(this)) > 250)))) {
+            if jt(jb((jt(jb(QuoteRequest__uget_userName(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_userName(this)) < 4))) || jt(jb(jm_length_0(QuoteRequest__uget_userName(this)) > 250)))) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Please enter a User Name with more than 4 characters.<br>"));
                 if jexc != 0 { break; }
             }
-            if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_projectInfo(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_projectInfo(this)) < 0)))) || jt(jb(jm_length_0(QuoteRequest__uget_projectInfo(this)) > AbSqlData__sget_MAXBLOB())))) {
+            if jt(jb((jt(jb(QuoteRequest__uget_projectInfo(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_projectInfo(this)) < 0))) || jt(jb(jm_length_0(QuoteRequest__uget_projectInfo(this)) > AbSqlData__sget_MAXBLOB())))) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Please enter Project Info with less than "), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(" characters.<br>")));
                 if jexc != 0 { break; }
             }
-            if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_userComments(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_userComments(this)) < 0)))) || jt(jb(jm_length_0(QuoteRequest__uget_userComments(this)) > AbSqlData__sget_MAXBLOB())))) {
+            if jt(jb((jt(jb(QuoteRequest__uget_userComments(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_userComments(this)) < 0))) || jt(jb(jm_length_0(QuoteRequest__uget_userComments(this)) > AbSqlData__sget_MAXBLOB())))) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Please enter User Comments with less than "), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(" characters.<br>")));
                 if jexc != 0 { break; }
             }
-            if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_budget(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_budget(this)) < 0)))) || jt(jb(jm_length_0(QuoteRequest__uget_budget(this)) > AbSqlData__sget_MAXBLOB())))) {
+            if jt(jb((jt(jb(QuoteRequest__uget_budget(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_budget(this)) < 0))) || jt(jb(jm_length_0(QuoteRequest__uget_budget(this)) > AbSqlData__sget_MAXBLOB())))) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Please enter Budget with less than "), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(" characters.<br>")));
                 if jexc != 0 { break; }
             }
-            if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_timeFrame(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_timeFrame(this)) < 0)))) || jt(jb(jm_length_0(QuoteRequest__uget_timeFrame(this)) > AbSqlData__sget_MAXBLOB())))) {
+            if jt(jb((jt(jb(QuoteRequest__uget_timeFrame(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_timeFrame(this)) < 0))) || jt(jb(jm_length_0(QuoteRequest__uget_timeFrame(this)) > AbSqlData__sget_MAXBLOB())))) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Please enter time frame with less than "), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(" characters.<br>")));
                 if jexc != 0 { break; }
             }
-            if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_comments(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_comments(this)) < 0)))) || jt(jb(jm_length_0(QuoteRequest__uget_comments(this)) > AbSqlData__sget_MAXBLOB())))) {
+            if jt(jb((jt(jb(QuoteRequest__uget_comments(this) == 0)) || jt(jb(jm_length_0(QuoteRequest__uget_comments(this)) < 0))) || jt(jb(jm_length_0(QuoteRequest__uget_comments(this)) > AbSqlData__sget_MAXBLOB())))) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Please enter comments with less than "), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(" characters.<br>")));
                 if jexc != 0 { break; }
             }

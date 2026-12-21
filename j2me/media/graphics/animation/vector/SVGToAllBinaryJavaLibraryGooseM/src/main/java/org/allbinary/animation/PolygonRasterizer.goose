@@ -138,7 +138,7 @@ recursive fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: i64, p_polyX: i6
                 var l_x2: i64 = jr_aget(l_x, l_next);
                 var l_y2: i64 = jr_aget(l_y, l_next);
                 if jexc != 0 { break; }
-                if jt(jb(jt((jb(jt(jb(l_y1 < l_scanY)) && jt(jb(l_y2 >= l_scanY))))) || jt((jb(jt(jb(l_y2 < l_scanY)) && jt(jb(l_y1 >= l_scanY))))))) {
+                if jt(jb((jt(jb(l_y1 < l_scanY)) && jt(jb(l_y2 >= l_scanY))) || (jt(jb(l_y2 < l_scanY)) && jt(jb(l_y1 >= l_scanY))))) {
                     if jt(jb(l_y2 != l_y1)) {
                         var l_interX: i64 = ji(l_x1 + jidiv(ji((ji(l_scanY - l_y1)) * (ji(l_x2 - l_x1))), (ji(l_y2 - l_y1))));
                         jr_aset(l_scanlineX, jr_postinc(l_intersectCount), l_interX);

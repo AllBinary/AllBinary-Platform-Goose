@@ -201,7 +201,7 @@ recursive fn StreetAddressesEntity__m_get_0(this: i64) -> i64 {
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_addressHashMap: i64 = jm_get_1__hI(l_addressList, l_index);
                 if jexc != 0 { break; }
-                var l_streetAddress: i64 = StreetAddress__new_1(l_addressHashMap);
+                var l_streetAddress: i64 = StreetAddress__new_d_1(l_addressHashMap);
                 if jexc != 0 { break; }
                 if jt(jb(l_streetAddress != 0)) {
                     jm_add_1__hO(l_streetAddressVector, l_streetAddress);
@@ -237,7 +237,7 @@ recursive fn StreetAddressesEntity__m_get_1__pO(this: i64, p_index: i64) -> i64 
             var l_addressHashMap: i64 = AbSqlBean__m_getRow_1__hO(this, l_keyAndValue);
             if jexc != 0 { break; }
             if jt(jb(l_addressHashMap != 0)) {
-                return StreetAddress__new_1(l_addressHashMap);
+                return StreetAddress__new_d_1(l_addressHashMap);
             } else {
                 return 0;
             }
@@ -268,7 +268,7 @@ recursive fn StreetAddressesEntity__m_getDefault_0(this: i64) -> i64 {
             l_addressHashMap = AbSqlBean__m_getRow_1__hO(this, l_updateKeyAndValue);
             if jexc != 0 { break; }
             if jt(jb(l_addressHashMap != 0)) {
-                var l_streetAddress: i64 = StreetAddress__new_1(l_addressHashMap);
+                var l_streetAddress: i64 = StreetAddress__new_d_1(l_addressHashMap);
                 if jexc != 0 { break; }
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
                     jm_putF_3__hSOS(StreetAddressesEntity__uget_logUtil(this), jgetf_SUCCESS(StreetAddressesEntity__uget_commonStrings(this)), this, jr_str("getDefault"));

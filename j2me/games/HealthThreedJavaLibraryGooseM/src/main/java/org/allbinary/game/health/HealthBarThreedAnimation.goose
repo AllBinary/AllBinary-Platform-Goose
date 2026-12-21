@@ -64,9 +64,9 @@ recursive fn HealthBarThreedAnimation__m_updateColor_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = l_size;
-            var jfirst_N73510 = true;
+            var jfirst_N73516 = true;
             loop {
-                jfirst_N73510 = false;
+                jfirst_N73516 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jm_set_2__hIU(l_colorBufferList, l_index, HealthBarThreedAnimation__uget_basicColor(this));
             if jexc != 0 { break; }
@@ -91,21 +91,21 @@ recursive fn HealthBarThreedAnimation__m_updateSize_0(this: i64) -> i64 {
         var l_index: i64 = 0;
         if true {
             l_row = 0;
-            var jfirst_N74073 = true;
+            var jfirst_N74079 = true;
             loop {
-                if !jfirst_N74073 {
+                if !jfirst_N74079 {
                     l_row = ji(l_row + 1);
                 }
-                jfirst_N74073 = false;
+                jfirst_N74079 = false;
                 if !jt(jb(l_row <= l_segsH)) { break; }
             if true {
                 l_col = 0;
-                var jfirst_N74081 = true;
+                var jfirst_N74087 = true;
                 loop {
-                    if !jfirst_N74081 {
+                    if !jfirst_N74087 {
                         l_col = ji(l_col + 1);
                     }
-                    jfirst_N74081 = false;
+                    jfirst_N74087 = false;
                     if !jt(jb(l_col <= l_segsW)) { break; }
                 jm_set_4__hIDDD(l_number3dBufferList, jr_postinc(l_index), jd2f(jd(jf(jd2f(jd(jf(jd2f(jl2d(l_col))) * jf(l_w)))) - jf(l_width5))), jd2f(jd(jf(jd2f(jd(jf(jd2f(jl2d(l_row))) * jf(l_h)))) - jf(l_height5))), jd(0.0));
                 if jexc != 0 { break; }

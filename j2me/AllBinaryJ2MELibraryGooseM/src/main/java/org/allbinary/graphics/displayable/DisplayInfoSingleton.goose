@@ -107,12 +107,12 @@ recursive fn DisplayInfoSingleton__init_0(this: i64) -> i64 {
         var l_size: i64 = jr_alen(DisplayInfoSingleton__uget_last(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78942 = true;
+            var jfirst_N78995 = true;
             loop {
-                if !jfirst_N78942 {
+                if !jfirst_N78995 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78942 = false;
+                jfirst_N78995 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(DisplayInfoSingleton__uget_last(this), l_index, 0);
             if jexc != 0 { break; }
@@ -343,7 +343,7 @@ recursive fn DisplayInfoSingleton__m_update_2__pOS(this: i64, p_displayable: i64
             if jexc != 0 { return 0; }
             var l_openGLFeatureFactory: i64 = OpenGLFeatureFactory__s_getInstance_0();
             if jexc != 0 { return 0; }
-            if jt(jb(jt(jb(jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)))) || jt(jb(jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_WIDTH(this)) != l_aLastWidth)))) || jt(jb(jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_HEIGHT(this)) != l_aLastHeight)))) {
+            if jt(jb((jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)))) || jt(jb(jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_WIDTH(this)) != l_aLastWidth))) || jt(jb(jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_HEIGHT(this)) != l_aLastHeight)))) {
                 jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
                 if jexc != 0 { return 0; }
                 jm_putF_3__hSOS(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(l_stringMaker, DisplayInfoSingleton__uget_UPDATE_FROM_ORIENTATION_CHANGE(this))), this, jgetf_UPDATE(DisplayInfoSingleton__uget_commonStrings(this)));

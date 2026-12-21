@@ -121,7 +121,7 @@ recursive fn DownloadItemsEntity__m_getForItem_1__pS(this: i64, p_id: i64) -> i6
                 if !jt(jb(l_index < l_size)) { break; }
             var l_hashMap: i64 = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }
-            jm_add_1__hO(l_returnVector, DownloadableItem__new_1(l_hashMap));
+            jm_add_1__hO(l_returnVector, DownloadableItem__new_b_1(l_hashMap));
             if jexc != 0 { break; }
             }
         }
@@ -159,7 +159,7 @@ recursive fn DownloadItemsEntity__m_getForItem_2__pSS(this: i64, p_id: i64, p_do
                 if !jt(jb(l_index < l_size)) { break; }
             var l_hashMap: i64 = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }
-            jm_add_1__hO(l_returnVector, DownloadableItem__new_1(l_hashMap));
+            jm_add_1__hO(l_returnVector, DownloadableItem__new_b_1(l_hashMap));
             if jexc != 0 { break; }
             }
         }

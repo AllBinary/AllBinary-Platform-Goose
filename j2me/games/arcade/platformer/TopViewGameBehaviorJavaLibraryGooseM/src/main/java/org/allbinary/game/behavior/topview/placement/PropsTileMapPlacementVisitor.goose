@@ -187,7 +187,7 @@ recursive fn PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this: i64, p_mapArr
                     if jexc != 0 { break; }
                     var l_x: i64 = ji(l_index - (jidiv(l_countX, 2)));
                     var l_y: i64 = ji(l_index2 - (jidiv(l_countY, 2)));
-                    if jt(jb(jt(jb(jt(jb(jt(jb(l_x >= 0)) && jt(jb(l_y >= 0)))) && jt(jb(l_x < jr_alen(l_mapData))))) && jt(jb(l_y < jr_alen(jr_aget(l_mapData, 0)))))) {
+                    if jt(jb(((jt(jb(l_x >= 0)) && jt(jb(l_y >= 0))) && jt(jb(l_x < jr_alen(l_mapData)))) && jt(jb(l_y < jr_alen(jr_aget(l_mapData, 0)))))) {
                     }
                 }
                 return 0;

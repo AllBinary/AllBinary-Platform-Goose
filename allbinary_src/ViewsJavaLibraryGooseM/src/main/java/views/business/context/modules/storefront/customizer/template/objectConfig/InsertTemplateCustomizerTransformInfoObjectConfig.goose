@@ -99,7 +99,7 @@ recursive fn InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS(this
                 jm_removeChild_1__hO(l_document, l_componentNode);
                 if jexc != 0 { return 0; }
             }
-            jm_appendChild_1__hU(jm_item_1__hI(l_parentComponentsNodeList, 0), jm_toXmlNode_1__hO(TransformInfoDomNodeView__new_1(l_aParentViewName), l_document));
+            jm_appendChild_1__hU(jm_item_1__hI(l_parentComponentsNodeList, 0), jm_toXmlNode_1__hO(TransformInfoDomNodeView__new_b_1(l_aParentViewName), l_document));
             if jexc != 0 { return 0; }
         } else {
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
@@ -112,7 +112,7 @@ recursive fn InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS(this
             if jexc != 0 { return 0; }
             jm_appendChild_1__hO(l_objectConfigNode, l_parentComponentsNode);
             if jexc != 0 { return 0; }
-            var l_transformInfoDomNodeView: i64 = TransformInfoDomNodeView__new_1(l_aParentViewName);
+            var l_transformInfoDomNodeView: i64 = TransformInfoDomNodeView__new_b_1(l_aParentViewName);
             if jexc != 0 { return 0; }
             jm_appendChild_1__hU(l_parentComponentsNode, jm_toXmlNode_1__hO(l_transformInfoDomNodeView, l_document));
             if jexc != 0 { return 0; }

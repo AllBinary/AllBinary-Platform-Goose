@@ -88,7 +88,7 @@ recursive fn Item__m_setData_1__pO(this: i64, p_itemHashMap: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_COUNTRY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_COUNTRY()));
         if jexc != 0 { return 0; }
-        Item__uset_shippingAddress(this, StreetAddress__new_1(l_itemHashMap));
+        Item__uset_shippingAddress(this, StreetAddress__new_d_1(l_itemHashMap));
         if jexc != 0 { return 0; }
     return 0;
 }

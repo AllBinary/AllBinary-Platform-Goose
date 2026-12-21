@@ -66,12 +66,12 @@ recursive fn WaypointCellPositionHistory__m_addList_2__pOO(this: i64, p_list: i6
     var l_layerInterface: i64 = p_layerInterface;
         if true {
             var l_index: i64 = ji(jm_size_0(l_list) - 1);
-            var jfirst_N68976 = true;
+            var jfirst_N68982 = true;
             loop {
-                if !jfirst_N68976 {
+                if !jfirst_N68982 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68976 = false;
+                jfirst_N68982 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface);
             if jexc != 0 { break; }
@@ -124,12 +124,12 @@ recursive fn WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this: 
     var l_list: i64 = p_list;
         if true {
             var l_index: i64 = ji(jm_size_0(l_list) - 1);
-            var jfirst_N69787 = true;
+            var jfirst_N69793 = true;
             loop {
-                if !jfirst_N69787 {
+                if !jfirst_N69793 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N69787 = false;
+                jfirst_N69793 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if jt(jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index))) {
                 return 1;

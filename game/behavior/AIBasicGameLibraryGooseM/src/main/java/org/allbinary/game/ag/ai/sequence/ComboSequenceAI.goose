@@ -49,12 +49,12 @@ recursive fn ComboSequenceAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManag
         var l_size: i64 = jr_alen(l_artificialIntelligenceInterfaceArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70259 = true;
+            var jfirst_N70265 = true;
             loop {
-                if !jfirst_N70259 {
+                if !jfirst_N70265 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70259 = false;
+                jfirst_N70265 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_setIndex_1__hI(this, l_index);
             if jexc != 0 { break; }

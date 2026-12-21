@@ -61,12 +61,12 @@ recursive fn WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0() -> i64 {
 recursive fn WeaponLayerArrayLayerCircularStaticPool__m_init_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72132 = true;
+            var jfirst_N72138 = true;
             loop {
-                if !jfirst_N72132 {
+                if !jfirst_N72138 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72132 = false;
+                jfirst_N72138 = false;
                 if !jt(jb(l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))) { break; }
             jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(1));
             if jexc != 0 { break; }

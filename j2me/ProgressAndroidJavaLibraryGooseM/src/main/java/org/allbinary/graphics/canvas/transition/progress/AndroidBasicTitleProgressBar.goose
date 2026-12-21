@@ -66,12 +66,12 @@ recursive fn AndroidBasicTitleProgressBar__init_3(this: i64, p_title: i64, p_bac
         var l_size: i64 = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N86668 = true;
+            var jfirst_N86674 = true;
             loop {
-                if !jfirst_N86668 {
+                if !jfirst_N86674 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N86668 = false;
+                jfirst_N86674 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, NullImage__sget_NULL_IMAGE());
             if jexc != 0 { break; }
@@ -397,12 +397,12 @@ recursive fn AndroidBasicTitleProgressBar__m_initOpenGL_1__pO(this: i64, p_graph
         var l_size: i64 = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N91994 = true;
+            var jfirst_N92000 = true;
             loop {
-                if !jfirst_N91994 {
+                if !jfirst_N92000 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N91994 = false;
+                jfirst_N92000 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             if jt(jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) != NullImage__sget_NULL_IMAGE())) {
                 jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, jm_encapsulate_1__hO(l_preResourceImageUtil, jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index)));
@@ -428,12 +428,12 @@ recursive fn AndroidBasicTitleProgressBar__m_update_1__pO(this: i64, p_graphics:
         var l_size: i64 = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this));
         if true {
             var l_index: i64 = 0;
-            var jfirst_N92509 = true;
+            var jfirst_N92515 = true;
             loop {
-                if !jfirst_N92509 {
+                if !jfirst_N92515 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N92509 = false;
+                jfirst_N92515 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             if jt(jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) != NullImage__sget_NULL_IMAGE())) {
                 jm_update_2__hOO(l_preResourceImageUtil, l_graphics, jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index));

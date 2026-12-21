@@ -43,7 +43,7 @@ recursive fn RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint(p_r
     RectangleCollisionUtil__clinit();
     var l_rectangle: i64 = p_rectangle;
     var l_point: i64 = p_point;
-        if jt(jb(jt(jb(jt(jb(jt(jb(jm_getX_0(l_point) > (ji(jgetf_x(l_rectangle) + jm_getWidth_0(l_rectangle))))) || jt(jb(jm_getY_0(l_point) > (ji(jgetf_y(l_rectangle) + jm_getHeight_0(l_rectangle))))))) || jt(jb(jm_getX_0(l_point) < jgetf_x(l_rectangle))))) || jt(jb(jm_getY_0(l_point) < jgetf_y(l_rectangle))))) {
+        if jt(jb(((jt(jb(jm_getX_0(l_point) > (ji(jgetf_x(l_rectangle) + jm_getWidth_0(l_rectangle))))) || jt(jb(jm_getY_0(l_point) > (ji(jgetf_y(l_rectangle) + jm_getHeight_0(l_rectangle)))))) || jt(jb(jm_getX_0(l_point) < jgetf_x(l_rectangle)))) || jt(jb(jm_getY_0(l_point) < jgetf_y(l_rectangle))))) {
             return 0;
         } else {
             return 1;
@@ -67,7 +67,7 @@ recursive fn RectangleCollisionUtil__s_isCollision_8__pIIIIIIII(p_rectX1: i64, p
     var l_rect2Y1: i64 = p_rect2Y1;
     var l_rect2X2: i64 = p_rect2X2;
     var l_rect2Y2: i64 = p_rect2Y2;
-        if jt(jb(jt(jb(jt(jb(jt(jb(l_rect2X1 >= l_rectX2)) || jt(jb(l_rect2Y1 >= l_rectY2)))) || jt(jb(l_rect2X2 <= l_rectX1)))) || jt(jb(l_rect2Y2 <= l_rectY1)))) {
+        if jt(jb(((jt(jb(l_rect2X1 >= l_rectX2)) || jt(jb(l_rect2Y1 >= l_rectY2))) || jt(jb(l_rect2X2 <= l_rectX1))) || jt(jb(l_rect2Y2 <= l_rectY1)))) {
             return 0;
         } else {
             return 1;

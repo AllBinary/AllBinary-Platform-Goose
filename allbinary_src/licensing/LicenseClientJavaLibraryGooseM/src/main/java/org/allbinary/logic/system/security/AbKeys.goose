@@ -57,7 +57,7 @@ recursive fn AbKeys__m_getKey_2__pOS(this: i64, p_abeClientInformation: i64, p_k
         loop {
             jm_putF_3__hSOS(AbKeys__uget_logUtil(this), jr_concat(jr_str("Getting Key: "), l_keyName), this, jr_str("getKey"));
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(jt(jb(jt(jb(jm_compareTo_1__hS(l_keyName, jr_str("DirectX 8")) == 0)) || jt(jb(jm_compareTo_1__hS(l_keyName, jr_str("DirectX")) == 0)))) || jt(jb(jm_compareTo_1__hS(l_keyName, jr_str("Low Level")) == 0)))) || jt(jb(jm_compareTo_1__hS(l_keyName, jr_str("System Drivers")) == 0)))) {
+            if jt(jb(((jt(jb(jm_compareTo_1__hS(l_keyName, jr_str("DirectX 8")) == 0)) || jt(jb(jm_compareTo_1__hS(l_keyName, jr_str("DirectX")) == 0))) || jt(jb(jm_compareTo_1__hS(l_keyName, jr_str("Low Level")) == 0))) || jt(jb(jm_compareTo_1__hS(l_keyName, jr_str("System Drivers")) == 0)))) {
                 return jr_str("Temp For Input Library");
             }
             return jm_getKey_1__hS(jm_getLicenseInstance_1__hO(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName);

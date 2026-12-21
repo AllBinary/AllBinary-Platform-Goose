@@ -62,12 +62,12 @@ recursive fn AssignWaypointsUtil__m_set_2__pOO(this: i64, p_unitLayer: i64, p_ow
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = ji(jm_size_0(l_list) - 1);
-                var jfirst_N79158 = true;
+                var jfirst_N79164 = true;
                 loop {
-                    if !jfirst_N79158 {
+                    if !jfirst_N79164 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N79158 = false;
+                    jfirst_N79164 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 var l_ownedWaypointLayer: i64 = jm_get_1__hI(l_list, l_index);
                 if jexc != 0 { break; }

@@ -61,7 +61,7 @@ recursive fn TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO(this
             jm_putF_3__hSOS(TransformInfoObjectConfigGeneratorFactory__uget_logUtil(this), jr_concat(jr_str("Generating Instance for type: "), l_type), this, jgetf_GET_INSTANCE(l_commonStrings));
             if jexc != 0 { return 0; }
         }
-        if jt(jb(jt(jb(jt(jb(l_type == 0)) || jt(jb(jm_compareTo_1__hS(l_type, jgetf_RESPONSE(InputOutputTypeData__s_getInstance_0())) == 0)))) || jt(jm_isChild_0(l_transformInfoInterface)))) {
+        if jt(jb((jt(jb(l_type == 0)) || jt(jb(jm_compareTo_1__hS(l_type, jgetf_RESPONSE(InputOutputTypeData__s_getInstance_0())) == 0))) || jt(jm_isChild_0(l_transformInfoInterface)))) {
             return BasicGenerator__new_0();
         } else if jt(jb(jm_compareTo_1__hS(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) == 0)) {
             return StoreFileGenerator__new_1(l_transformInfoInterface);

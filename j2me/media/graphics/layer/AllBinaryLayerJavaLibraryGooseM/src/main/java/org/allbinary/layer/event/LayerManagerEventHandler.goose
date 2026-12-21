@@ -82,9 +82,9 @@ recursive fn LayerManagerEventHandler__m_fireEvent_1__pO(this: i64, p_eventObjec
     var l_eventObject: i64 = p_eventObject;
         if true {
             var l_index: i64 = jm_size_0(LayerManagerEventHandler__uget_list(this));
-            var jfirst_N68378 = true;
+            var jfirst_N68384 = true;
             loop {
-                jfirst_N68378 = false;
+                jfirst_N68384 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_layerManagerEventListener: i64 = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index);
@@ -111,9 +111,9 @@ recursive fn LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this: i64, p_even
     var l_eventObject: i64 = p_eventObject;
         if true {
             var l_index: i64 = jm_size_0(LayerManagerEventHandler__uget_list(this));
-            var jfirst_N68870 = true;
+            var jfirst_N68876 = true;
             loop {
-                jfirst_N68870 = false;
+                jfirst_N68876 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_layerManagerEventListener: i64 = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index);

@@ -59,12 +59,12 @@ recursive fn SpriteIndexedAnimation__m_setBasicColorP_1__pO(this: i64, p_basicCo
     var l_basicColor: i64 = p_basicColor;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73789 = true;
+            var jfirst_N73795 = true;
             loop {
-                if !jfirst_N73789 {
+                if !jfirst_N73795 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73789 = false;
+                jfirst_N73795 = false;
                 if !jt(jb(l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))) { break; }
             if jt(jb(l_basicColor == jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), l_index))) {
                 jm_setFrame_1__hI(this, l_index);

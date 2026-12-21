@@ -213,12 +213,12 @@ recursive fn BuildingRTSFormInput__m_attemptBuild_4__pOOOI(this: i64, p_rtsPlaye
         var l_geographicMapCellType: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(l_occupyList) - 1);
-            var jfirst_N93322 = true;
+            var jfirst_N93328 = true;
             loop {
-                if !jfirst_N93322 {
+                if !jfirst_N93328 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N93322 = false;
+                jfirst_N93328 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_geographicMapCompositeInterface: i64 = l_layerManager;
             var l_geographicMapInterface: i64 = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0);

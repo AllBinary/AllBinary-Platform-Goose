@@ -265,12 +265,12 @@ recursive fn BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this: i64) -> i6
         var l_list: i64 = 0;
         if true {
             var l_index2: i64 = ji(jm_size_0(l_occupyList) - 1);
-            var jfirst_N91561 = true;
+            var jfirst_N91567 = true;
             loop {
-                if !jfirst_N91561 {
+                if !jfirst_N91567 {
                     l_index2 = ji(l_index2 - 1);
                 }
-                jfirst_N91561 = false;
+                jfirst_N91567 = false;
                 if !jt(jb(l_index2 >= 0)) { break; }
             l_pathsList = BasicArrayListD__new_0();
             if jexc != 0 { break; }
@@ -278,12 +278,12 @@ recursive fn BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this: i64) -> i6
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = ji(jm_size_0(l_surroundList) - 1);
-                var jfirst_N91654 = true;
+                var jfirst_N91660 = true;
                 loop {
-                    if !jfirst_N91654 {
+                    if !jfirst_N91660 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N91654 = false;
+                    jfirst_N91660 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 l_surroundGeographicMapCellPosition = jm_get_1__hI(l_surroundList, l_index);
                 if jexc != 0 { break; }

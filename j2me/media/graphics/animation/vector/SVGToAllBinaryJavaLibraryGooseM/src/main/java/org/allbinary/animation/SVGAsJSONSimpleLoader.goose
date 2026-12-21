@@ -92,7 +92,7 @@ recursive fn SVGAsJSONSimpleLoader__m_load_1__pS(this: i64, p_svgAsJson: i64) ->
             return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this);
         }
         loop {
-            var l_root: i64 = JSONObject__new_1(l_svgAsJson);
+            var l_root: i64 = JSONObject__new_c_1(l_svgAsJson);
             if jexc != 0 { break; }
             var l_svgValue: i64 = jm_opt_1__hS(l_root, SVGAsJSONSimpleLoader__uget_KEY_SVG(this));
             if jexc != 0 { break; }

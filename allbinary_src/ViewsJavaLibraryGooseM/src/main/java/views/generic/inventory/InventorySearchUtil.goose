@@ -232,7 +232,7 @@ recursive fn InventorySearchUtil__m_search_3__pOOO(this: i64, p_abeClientInforma
                     }
                 }
                 if jexc != 0 { break; }
-                if jt(jb(jt(jb(l_numberOfResultsOnCurrentPage > 0)) && jt((jb(jt(jb(ji(l_currentPage + 1) >= l_startPage)) && jt(jb(ji(l_currentPage + 1) <= l_endPage))))))) {
+                if jt(jb(jt(jb(l_numberOfResultsOnCurrentPage > 0)) && (jt(jb(ji(l_currentPage + 1) >= l_startPage)) && jt(jb(ji(l_currentPage + 1) <= l_endPage))))) {
                     jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(ji(l_numberOfResultsOnCurrentPage - 1)))));
                     if jexc != 0 { break; }
                     jr_aset(l_documents, ji(l_lastPage + 1), jm_getDoc_0(l_viewDocumentInterface));

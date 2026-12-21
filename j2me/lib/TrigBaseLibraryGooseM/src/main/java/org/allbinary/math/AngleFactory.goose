@@ -147,7 +147,7 @@ recursive fn AngleFactory__m_getAt_1__pI(this: i64, p_index: i64) -> i64 {
 }
 recursive fn AngleFactory__m_getClosestDirection_1__pI(this: i64, p_angle: i64) -> i64 {
     var l_angle: i64 = p_angle;
-        if jt(jb(jt((jb(jt(jb(l_angle >= 315)) && jt(jb(l_angle < 360))))) || jt((jb(jt(jb(l_angle >= 0)) && jt(jb(l_angle < 45))))))) {
+        if jt(jb((jt(jb(l_angle >= 315)) && jt(jb(l_angle < 360))) || (jt(jb(l_angle >= 0)) && jt(jb(l_angle < 45))))) {
             return AngleFactory__uget_UP(this);
         } else if jt(jb(jt(jb(l_angle >= 45)) && jt(jb(l_angle < 135)))) {
             return AngleFactory__uget_RIGHT(this);

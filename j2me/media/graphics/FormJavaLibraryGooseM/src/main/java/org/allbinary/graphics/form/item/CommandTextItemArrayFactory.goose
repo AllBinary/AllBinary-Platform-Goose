@@ -58,7 +58,7 @@ recursive fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vec
         var l_priorityLimit: i64 = 7;
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_isLargeEnoughDisplayForBigMenu: i64 = jb(jt((jb(jt(jm_isPortrait_0(l_displayInfo)) && jt(jb(jm_getLastHeight_0(l_displayInfo) >= jgetf_MEDIUM_WIDTH(ScreenInfo__s_getInstance_0())))))) || jt((jb(jt(jnot(jm_isPortrait_0(l_displayInfo))) && jt(jb(jm_getLastWidth_0(l_displayInfo) >= jgetf_MEDIUM_WIDTH(ScreenInfo__s_getInstance_0())))))));
+        var l_isLargeEnoughDisplayForBigMenu: i64 = jb((jt(jm_isPortrait_0(l_displayInfo)) && jt(jb(jm_getLastHeight_0(l_displayInfo) >= jgetf_MEDIUM_WIDTH(ScreenInfo__s_getInstance_0())))) || (jt(jnot(jm_isPortrait_0(l_displayInfo))) && jt(jb(jm_getLastWidth_0(l_displayInfo) >= jgetf_MEDIUM_WIDTH(ScreenInfo__s_getInstance_0())))));
         if jexc != 0 { return 0; }
         if jt(jb(jt(jnot(l_isLargeEnoughDisplayForBigMenu)) && jt(jb(l_size > 3)))) {
             l_priorityLimit = 3;
@@ -66,12 +66,12 @@ recursive fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vec
         var l_command: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73768 = true;
+            var jfirst_N73899 = true;
             loop {
-                if !jfirst_N73768 {
+                if !jfirst_N73899 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73768 = false;
+                jfirst_N73899 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index);
             if jexc != 0 { break; }
@@ -93,12 +93,12 @@ recursive fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vec
         var l_size2: i64 = jr_alen(l_textItemArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74303 = true;
+            var jfirst_N74434 = true;
             loop {
-                if !jfirst_N74303 {
+                if !jfirst_N74434 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74303 = false;
+                jfirst_N74434 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             jr_aset(l_textItemArray, l_index, jr_aget(jgetf_objectArray(CommandTextItemArrayFactory__uget_list(this)), l_index));
             if jexc != 0 { break; }

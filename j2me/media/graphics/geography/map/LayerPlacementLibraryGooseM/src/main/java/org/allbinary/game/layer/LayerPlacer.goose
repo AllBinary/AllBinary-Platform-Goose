@@ -53,12 +53,12 @@ recursive fn LayerPlacer__m_processList_1__pO(this: i64, p_list: i64) -> i64 {
         var l_layerPlacementInterface: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70066 = true;
+            var jfirst_N70072 = true;
             loop {
-                if !jfirst_N70066 {
+                if !jfirst_N70072 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70066 = false;
+                jfirst_N70072 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_layerPlacementInterface = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }

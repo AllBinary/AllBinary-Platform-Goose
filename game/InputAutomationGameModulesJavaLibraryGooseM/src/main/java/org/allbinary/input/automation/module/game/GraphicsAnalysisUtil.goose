@@ -66,7 +66,7 @@ recursive fn GraphicsAnalysisUtil__s_getNominator_4__pOOOO(p_bufferedImage: i64,
             if jexc != 0 { break; }
             var l_color: i64 = jm_getColor_0(l_colorCacheable);
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(jt(jb(jm_getRed_0(l_color) < GraphicsAnalysisUtil__sget_MAX())) && jt(jb(jm_getGreen_0(l_color) < GraphicsAnalysisUtil__sget_MAX())))) && jt(jb(jm_getBlue_0(l_color) < GraphicsAnalysisUtil__sget_MAX())))) {
+            if jt(jb((jt(jb(jm_getRed_0(l_color) < GraphicsAnalysisUtil__sget_MAX())) && jt(jb(jm_getGreen_0(l_color) < GraphicsAnalysisUtil__sget_MAX()))) && jt(jb(jm_getBlue_0(l_color) < GraphicsAnalysisUtil__sget_MAX())))) {
             } else {
                 return jl2d(ji(l_index - jm_intValue_0(l_min_x)));
             }

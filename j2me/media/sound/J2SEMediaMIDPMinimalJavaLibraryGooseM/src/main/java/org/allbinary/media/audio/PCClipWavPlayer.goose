@@ -171,12 +171,12 @@ recursive fn PCClipWavPlayer__m_update_1__pO(this: i64, p_event: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N85747 = true;
+                var jfirst_N85795 = true;
                 loop {
-                    if !jfirst_N85747 {
+                    if !jfirst_N85795 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N85747 = false;
+                    jfirst_N85795 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_listener: i64 = jm_get_1__hI(PCClipWavPlayer__uget_listenersList(this), l_size);
                 if jexc != 0 { break; }

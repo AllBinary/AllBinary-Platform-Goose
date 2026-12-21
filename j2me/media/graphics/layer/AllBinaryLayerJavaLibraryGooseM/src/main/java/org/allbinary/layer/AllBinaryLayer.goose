@@ -130,6 +130,9 @@ recursive fn AllBinaryLayer__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> 
     var l_graphics: i64 = p_graphics;
     return 0;
 }
+recursive fn AllBinaryLayer__m_release_0(this: i64) -> i64 {
+    return 0;
+}
 recursive fn AllBinaryLayer__m_getX2_0(this: i64) -> i64 {
         return ji(jm_getXP_0(this) + jm_getWidth_0(this));
     return 0;

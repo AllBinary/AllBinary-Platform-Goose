@@ -57,12 +57,12 @@ recursive fn LayerManager__m_update_1__pO(this: i64, p_layerInterface: i64) -> i
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N71528 = true;
+                var jfirst_N71534 = true;
                 loop {
-                    if !jfirst_N71528 {
+                    if !jfirst_N71534 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71528 = false;
+                    jfirst_N71534 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 l_nextLayerInterface = jm_get_1__hI(LayerManager__uget_list(this), l_index);
                 if jexc != 0 { break; }
@@ -86,12 +86,12 @@ recursive fn LayerManager__m_insert_1__pO(this: i64, p_layerInterface: i64) -> i
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71930 = true;
+            var jfirst_N71936 = true;
             loop {
-                if !jfirst_N71930 {
+                if !jfirst_N71936 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71930 = false;
+                jfirst_N71936 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_nextLayerInterface = jm_get_1__hI(LayerManager__uget_list(this), l_index);
             if jexc != 0 { break; }
@@ -166,9 +166,9 @@ recursive fn LayerManager__m_paint_3__pOII(this: i64, p_g: i64, p_x: i64, p_y: i
             var l_comp: i64 = 0;
             if true {
                 var l_index: i64 = jm_size_0(LayerManager__uget_list(this));
-                var jfirst_N73101 = true;
+                var jfirst_N73107 = true;
                 loop {
-                    jfirst_N73101 = false;
+                    jfirst_N73107 = false;
                     if !jt(jb(jr_predec(l_index) >= 0)) { break; }
                 l_comp = jr_aget(jgetf_objectArray(LayerManager__uget_list(this)), l_index);
                 if jexc != 0 { break; }

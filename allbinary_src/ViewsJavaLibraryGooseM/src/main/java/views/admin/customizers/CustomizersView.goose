@@ -67,7 +67,7 @@ recursive fn CustomizersView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_viewName: i64 = jm_get_1__hI(CustomizersView__uget_customizersVector(this), l_index);
                 if jexc != 0 { break; }
-                if jt(jb(jt(jb(jt(jb(jt(jb(jm_indexOf_1__hS(l_viewName, CustomizerTransformInfoData__sget_NAME()) > 0)) && jt(jb(jm_indexOf_1__hS(l_viewName, GLOBALS2__sget_EDIT()) > 0)))) && jt(jb(jm_indexOf_1__hS(l_viewName, jgetf_VIEWNAMEKEY(BodyData__s_getInstance_0())) > 0)))) && jt(jb(jm_indexOf_1__hS(l_viewName, jgetf_VIEWNAMEKEY(TitleData__s_getInstance_0())) > 0)))) {
+                if jt(jb(((jt(jb(jm_indexOf_1__hS(l_viewName, CustomizerTransformInfoData__sget_NAME()) > 0)) && jt(jb(jm_indexOf_1__hS(l_viewName, GLOBALS2__sget_EDIT()) > 0))) && jt(jb(jm_indexOf_1__hS(l_viewName, jgetf_VIEWNAMEKEY(BodyData__s_getInstance_0())) > 0))) && jt(jb(jm_indexOf_1__hS(l_viewName, jgetf_VIEWNAMEKEY(TitleData__s_getInstance_0())) > 0)))) {
                     jm_add_1__hS(l_unsortedCustomizerViewVector, l_viewName);
                     if jexc != 0 { break; }
                 }

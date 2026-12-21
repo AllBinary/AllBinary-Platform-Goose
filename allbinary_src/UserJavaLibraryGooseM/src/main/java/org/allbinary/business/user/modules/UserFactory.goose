@@ -41,7 +41,7 @@ recursive fn UserFactory__new_0() -> i64 {
 }
 recursive fn UserFactory__m_getInstance_1__pO(this: i64, p_hashMap: i64) -> i64 {
     var l_hashMap: i64 = p_hashMap;
-        return User__new_1(l_hashMap);
+        return User__new_b_1(l_hashMap);
     return 0;
 }
 

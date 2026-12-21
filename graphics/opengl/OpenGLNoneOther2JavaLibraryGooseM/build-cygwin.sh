@@ -144,6 +144,60 @@ cp jprogram.goose "$object_dir/"
 # The classes the program has, so GoosePomOptionalDependencyAdder adds only classes no file defines
 grep -h -o -E '^// j(class|interface) [A-Za-z0-9_$]+' -r --include='*.goose' . | while IFS= read -r line; do echo "${line##* }"; done | sort -u > "$object_dir/defined.txt"
 
+# Goose integration s4 (SML / Bend check part precedent): goose type checks every top level function, and its memory grows
+# faster than the program (the SWT program passes 3.9 GB). GooseProgramSplitter plan: a program of more than
+# GOOSE_SPLIT_ABOVE body bytes (default 4000000) is split; one at most that size is checked and run whole and unchanged
+# (nothing is written). A split program: every generated function body is type checked by goose check in exactly one check
+# part (the other functions keep their signatures with stub bodies; GOOSE_PART_BYTES, default 3500000, body bytes a part),
+# one part after the other, each must exit 0 and print "typechecked ok" (a failed part fails the module, no retries); then
+# the tree is pruned in place to the run program (the functions main, which runs every static initializer, can reach;
+# dispatcher arms only of classes that can have objects), which goose run compiles and runs with the same checks as a whole
+# program. The generator's findings above are of the whole program.
+splitter="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/goose/GooseProgramSplitter.java"
+java -Xmx2g -Dfile.encoding=UTF-8 "$splitter" . plan > "$object_dir/split.raw" 2>&1 < /dev/null
+split_status=$?
+tr -d '\r' < "$object_dir/split.raw" > "$object_dir/split.out"
+cat "$object_dir/split.out" | head -20
+parts="$(grep -x -E 'Goose program split: [0-9]+ parts' "$object_dir/split.out")"
+if [ "$split_status" != "0" ] || [ "$(echo "$parts" | grep -c .)" != "1" ]; then
+    failed "split plan exit $split_status"
+fi
+parts="${parts#Goose program split: }"
+parts="${parts% parts}"
+if [ "$parts" != "0" ]; then
+    part_tree="${short_tree}_part"
+    trap 'rm -rf "$short_tree" "$part_tree"' EXIT
+    for ((part = 1; part <= parts; part++)); do
+        rm -rf "$part_tree"
+        mkdir -p "$part_tree"
+        # The part folder as a Windows path: java is a Windows program (Cygwin passes /tmp/... unchanged)
+        java -Xmx2g -Dfile.encoding=UTF-8 "$splitter" . part "$part" "$(cygpath -m "$part_tree")" > "$object_dir/part_$part.raw" 2>&1 < /dev/null
+        part_status=$?
+        tr -d '\r' < "$object_dir/part_$part.raw"
+        if [ "$part_status" != "0" ]; then
+            failed "check part $part of $parts: split exit $part_status"
+        fi
+        ( cd "$part_tree" && timeout -k 10 "$run_timeout" "$compiler" check jprogram.goose --stats ) > "$object_dir/check_$part.raw" 2>&1 < /dev/null
+        check_status=$?
+        tr -d '\r' < "$object_dir/check_$part.raw" > "$object_dir/check_$part.out"
+        grep -E 'error' "$object_dir/check_$part.out" | head -50
+        if [ "$check_status" != "0" ] || [ "$(grep -c -E '^typechecked ok' "$object_dir/check_$part.out")" != "1" ]; then
+            grep -v -x -E '[[:space:]]*' "$object_dir/check_$part.out" | tail -20
+            failed "check part $part of $parts: exit $check_status"
+        fi
+        echo "Goose check part $part of $parts: typechecked ok [$artifact]"
+    done
+    rm -rf "$part_tree"
+    java -Xmx2g -Dfile.encoding=UTF-8 "$splitter" . prune > "$object_dir/prune.raw" 2>&1 < /dev/null
+    prune_status=$?
+    tr -d '\r' < "$object_dir/prune.raw" > "$object_dir/prune.out"
+    cat "$object_dir/prune.out" | head -20
+    if [ "$prune_status" != "0" ] || [ "$(grep -c -E '^Goose run program: kept [0-9]+ of [0-9]+ functions' "$object_dir/prune.out")" != "1" ]; then
+        failed "prune exit $prune_status"
+    fi
+    cp jprogram.goose "$object_dir/jprogram.run.goose"
+fi
+
 # The compile and the run (stdin closed): goose run compiles the whole program (a syntax, type or name error fails it
 # before the run), then the global initializers (the runtime set-up) and main, which runs every static initializer
 timeout -k 10 "$run_timeout" "$compiler" run jprogram.goose > "$object_dir/run.raw" 2>&1 < /dev/null

@@ -78,9 +78,9 @@ recursive fn ViewPositionEventHandler__m_fireEvent_1__pO(this: i64, p_eventObjec
     var l_eventObject: i64 = p_eventObject;
         if true {
             var l_index: i64 = jm_size_0(ViewPositionEventHandler__uget_list(this));
-            var jfirst_N69701 = true;
+            var jfirst_N69707 = true;
             loop {
-                jfirst_N69701 = false;
+                jfirst_N69707 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_layerInterface: i64 = jr_aget(jgetf_objectArray(ViewPositionEventHandler__uget_list(this)), l_index);

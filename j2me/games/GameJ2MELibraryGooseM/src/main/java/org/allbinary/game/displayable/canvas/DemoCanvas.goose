@@ -249,12 +249,12 @@ recursive fn DemoCanvas__m_initCommands_1__pO(this: i64, p_cmdListener: i64) -> 
         var l_size: i64 = jr_alen(l_commandArray);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N106395 = true;
+            var jfirst_N106765 = true;
             loop {
-                if !jfirst_N106395 {
+                if !jfirst_N106765 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N106395 = false;
+                jfirst_N106765 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_addCommand_1__hO(this, jr_aget(l_commandArray, l_index));
             if jexc != 0 { break; }
@@ -700,7 +700,7 @@ recursive fn DemoCanvas__m_showGamePaintable_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_isDefault: i64 = J2MEUtil__s_isHTML_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jt(jb(DemoCanvas__uget_gameCanvas(this) != NullGameCanvas__s_getInstance_0())) && jt((jb(jt(jb(jt(jm_isRunning_0(DemoCanvas__uget_gameCanvas(this))) || jt(l_isDefault))) || jt(SWTUtil__sget_isSWT())))))) && jt(jnot((jb(jm_getType_0(DemoCanvas__uget_gameCanvas(this)) == NullGameCanvas__sget_TYPE())))))) {
+        if jt(jb((jt(jb(DemoCanvas__uget_gameCanvas(this) != NullGameCanvas__s_getInstance_0())) && ((jt(jm_isRunning_0(DemoCanvas__uget_gameCanvas(this))) || jt(l_isDefault)) || jt(SWTUtil__sget_isSWT()))) && jt(jnot((jb(jm_getType_0(DemoCanvas__uget_gameCanvas(this)) == NullGameCanvas__sget_TYPE())))))) {
             DemoCanvas__uset_gameRunnable(this, jgetf_gameRunnable(DemoCanvas__uget_gameCanvas(this)));
             PreLogUtil__s_put_3__hSOS(jr_str("Showing Game"), this, l_METHOD_NAME);
             if jexc != 0 { return 0; }
@@ -844,7 +844,7 @@ recursive fn DemoCanvas__m_setRunning_1__pZ(this: i64, p_running: i64) -> i64 {
             if jexc != 0 { break; }
             if jt(l_running) {
             } else {
-                if jt(jb(jt((jb(jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory))) || jt(J2MEUtil__s_isHTML_0())))) || jt(SWTUtil__sget_isSWT()))) {
+                if jt(jb((jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory))) || jt(J2MEUtil__s_isHTML_0())) || jt(SWTUtil__sget_isSWT()))) {
                     var l_currentDisplayableFactory: i64 = CurrentDisplayableFactory__s_getInstance_0();
                     if jexc != 0 { break; }
                     jm_clearRunnable_0(l_currentDisplayableFactory);
