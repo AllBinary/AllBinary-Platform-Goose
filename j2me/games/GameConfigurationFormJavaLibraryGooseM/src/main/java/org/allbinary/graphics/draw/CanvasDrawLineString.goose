@@ -20,12 +20,13 @@
 var CanvasDrawLineString__sinit: i64 = 0;
 var CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING: i64 = 0;
 recursive fn CanvasDrawLineString__sget_NULL_CANVAS_DRAW_LINE_STRING() -> i64 { CanvasDrawLineString__clinit(); return CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING; }
-recursive fn CanvasDrawLineString__sset_NULL_CANVAS_DRAW_LINE_STRING(v: i64) -> i64 { CanvasDrawLineString__clinit(); CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = v; return v; }
+recursive fn CanvasDrawLineString__sset_NULL_CANVAS_DRAW_LINE_STRING(v: i64) -> i64 { CanvasDrawLineString__clinit(); if jexc != 0 { return 0; } CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = v; return v; }
 recursive fn CanvasDrawLineString__clinit() -> i64 {
-    if CanvasDrawLineString__sinit != 0 { return 0; }
+    if jexc != 0 || CanvasDrawLineString__sinit != 0 { return 0; }
     CanvasDrawLineString__sinit = 1;
     Object__clinit();
-    CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = CanvasDrawLineString__new_2(0, 0);
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = CanvasDrawLineString__new_2(0, 0); if jexc != 0 { return 0; } CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = jv; }
     return 0;
 }
 recursive fn CanvasDrawLineString__initFields(this: i64) -> i64 {
@@ -34,27 +35,30 @@ recursive fn CanvasDrawLineString__initFields(this: i64) -> i64 {
     CanvasDrawLineString__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
     if jexc != 0 { return 0; }
     CanvasDrawLineString__uset_fontHeight(this, 0);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CanvasDrawLineString__init_2(this: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CanvasDrawLineString__initFields(this);
+    if jexc != 0 { return 0; }
         CanvasDrawLineString__uset_x(this, l_x);
         CanvasDrawLineString__uset_y(this, l_y);
     return 0;
 }
 recursive fn CanvasDrawLineString__new_2(p_x: i64, p_y: i64) -> i64 {
     CanvasDrawLineString__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CanvasDrawLineString, jsize_CanvasDrawLineString);
     CanvasDrawLineString__init_2(this, p_x, p_y);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CanvasDrawLineString__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -65,6 +69,7 @@ recursive fn CanvasDrawLineString__m_updateMeasurement_1__pO(this: i64, p_graphi
     return 0;
 }
 recursive fn CanvasDrawLineString__m_paint_3__pOSI(this: i64, p_graphics: i64, p_string: i64, p_line: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_string: i64 = p_string;
     var l_line: i64 = p_line;

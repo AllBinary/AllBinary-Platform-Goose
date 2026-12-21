@@ -19,9 +19,10 @@
 // jfield NoTemplateTransformInfoObjectConfig logUtil
 var NoTemplateTransformInfoObjectConfig__sinit: i64 = 0;
 recursive fn NoTemplateTransformInfoObjectConfig__clinit() -> i64 {
-    if NoTemplateTransformInfoObjectConfig__sinit != 0 { return 0; }
+    if jexc != 0 || NoTemplateTransformInfoObjectConfig__sinit != 0 { return 0; }
     NoTemplateTransformInfoObjectConfig__sinit = 1;
     TransformInfoObjectConfig__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoTemplateTransformInfoObjectConfig__initFields(this: i64) -> i64 {
@@ -30,59 +31,71 @@ recursive fn NoTemplateTransformInfoObjectConfig__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NoTemplateTransformInfoObjectConfig__init_1(this: i64, p_transformInfoInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
         TransformInfoObjectConfig__init_1(this, l_transformInfoInterface);
         if jexc != 0 { return 0; }
         NoTemplateTransformInfoObjectConfig__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoTemplateTransformInfoObjectConfig__new_1(p_transformInfoInterface: i64) -> i64 {
     NoTemplateTransformInfoObjectConfig__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoTemplateTransformInfoObjectConfig, jsize_NoTemplateTransformInfoObjectConfig);
     NoTemplateTransformInfoObjectConfig__init_1(this, p_transformInfoInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoTemplateTransformInfoObjectConfig__init_2(this: i64, p_transformInfoInterface: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
     var l_document: i64 = p_document;
         TransformInfoObjectConfig__init_2(this, l_transformInfoInterface, l_document);
         if jexc != 0 { return 0; }
         NoTemplateTransformInfoObjectConfig__initFields(this);
-        jm_setDocument_1__hO(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this)));
+        if jexc != 0 { return 0; }
+        jm_setDocument_1__hO(this, jm_generate_1__hO(this, jm_toXmlDoc_0(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoTemplateTransformInfoObjectConfig__new_2(p_transformInfoInterface: i64, p_document: i64) -> i64 {
     NoTemplateTransformInfoObjectConfig__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoTemplateTransformInfoObjectConfig, jsize_NoTemplateTransformInfoObjectConfig);
     NoTemplateTransformInfoObjectConfig__init_2(this, p_transformInfoInterface, p_document);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoTemplateTransformInfoObjectConfig__init_3(this: i64, p_transformInfoInterface: i64, p_name: i64, p_type: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
     var l_name: i64 = p_name;
     var l_type: i64 = p_type;
         TransformInfoObjectConfig__init_3(this, l_transformInfoInterface, l_name, l_type);
         if jexc != 0 { return 0; }
         NoTemplateTransformInfoObjectConfig__initFields(this);
-        jm_setDocument_1__hO(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this)));
+        if jexc != 0 { return 0; }
+        jm_setDocument_1__hO(this, jm_generate_1__hO(this, jm_toXmlDoc_0(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoTemplateTransformInfoObjectConfig__new_3(p_transformInfoInterface: i64, p_name: i64, p_type: i64) -> i64 {
     NoTemplateTransformInfoObjectConfig__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoTemplateTransformInfoObjectConfig, jsize_NoTemplateTransformInfoObjectConfig);
     NoTemplateTransformInfoObjectConfig__init_3(this, p_transformInfoInterface, p_name, p_type);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoTemplateTransformInfoObjectConfig__m_generate_1__pO(this: i64, p_objectConfigDocument: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_objectConfigDocument: i64 = p_objectConfigDocument;
         var l_docString: i64 = XmlDocumentHelper__s_toString_1__hO(l_objectConfigDocument);
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N72973: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72973) {
             jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str("Initial ObjectConfig: "), l_docString), this, jr_str("generate()"));
             if jexc != 0 { return 0; }
         }
@@ -106,7 +119,9 @@ recursive fn NoTemplateTransformInfoObjectConfig__m_generate_1__pO(this: i64, p_
         if jexc != 0 { return 0; }
         var l_newObjectConfigDocument: i64 = DomDocumentHelper__s_create_1__hS(jm_all_1__hS(l_replace, l_docString));
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N73834: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N73834) {
             jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str("Final ObjectConfig: "), XmlDocumentHelper__s_toString_1__hO(l_newObjectConfigDocument)), this, jr_str("generate()"));
             if jexc != 0 { return 0; }
         }

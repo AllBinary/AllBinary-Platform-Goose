@@ -18,22 +18,26 @@
 // jclass InterfaceUtil extends Object
 var InterfaceUtil__sinit: i64 = 0;
 recursive fn InterfaceUtil__clinit() -> i64 {
-    if InterfaceUtil__sinit != 0 { return 0; }
+    if jexc != 0 || InterfaceUtil__sinit != 0 { return 0; }
     InterfaceUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InterfaceUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InterfaceUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     InterfaceUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InterfaceUtil__new_0() -> i64 {
     InterfaceUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InterfaceUtil, jsize_InterfaceUtil);
     InterfaceUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn InterfaceUtil__new_0() -> i64 {
 }
 recursive fn InterfaceUtil__s_viewAll_2__pOS(p_myClass: i64, p_lineBreak: i64) -> i64 {
     InterfaceUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_myClass: i64 = p_myClass;
     var l_lineBreak: i64 = p_lineBreak;
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -55,13 +60,13 @@ recursive fn InterfaceUtil__s_viewAll_2__pOS(p_myClass: i64, p_lineBreak: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66867 = true;
+            var jfirst_N66893 = true;
             loop {
-                if !jfirst_N66867 {
+                if !jfirst_N66893 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66867 = false;
-                if !jt(jb(l_index < jr_alen(l_interfaces))) { break; }
+                jfirst_N66893 = false;
+                let jcond_N67031: i64 = jb(l_index < jr_alen(l_interfaces)); if jexc != 0 || !jt(jcond_N67031) { break; }
             jm_append_1__hS(l_stringBuffer, jr_str("Interface: "));
             if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_interfaces, l_index)));
@@ -76,19 +81,24 @@ recursive fn InterfaceUtil__s_viewAll_2__pOS(p_myClass: i64, p_lineBreak: i64) -
 }
 recursive fn InterfaceUtil__s_getClass_2__pSA(p_interfaceName: i64, p_interfaces: i64) -> i64 {
     InterfaceUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_interfaceName: i64 = p_interfaceName;
     var l_interfaces: i64 = p_interfaces;
-        if jt(jb((jt(jb(l_interfaceName != 0)) && jt(jb(l_interfaces != 0))) && jt(jb(jr_alen(l_interfaces) > 0)))) {
+        let jcond_N67222: i64 = jb((jt(jb(l_interfaceName != 0)) && jt(jb(l_interfaces != 0))) && jt(jb(jr_alen(l_interfaces) > 0)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67222) {
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N67238 = true;
+                var jfirst_N67314 = true;
                 loop {
-                    if !jfirst_N67238 {
+                    if !jfirst_N67314 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N67238 = false;
-                    if !jt(jb(l_index < jr_alen(l_interfaces))) { break; }
-                if jt(jb(jm_indexOf_1__hS(jm_getName_0(jr_aget(l_interfaces, l_index)), l_interfaceName) >= 0)) {
+                    jfirst_N67314 = false;
+                    let jcond_N67433: i64 = jb(l_index < jr_alen(l_interfaces)); if jexc != 0 || !jt(jcond_N67433) { break; }
+                let jcond_N67322: i64 = jb(jm_indexOf_1__hS(jm_getName_0(jr_aget(l_interfaces, l_index)), l_interfaceName) >= 0);
+                if jexc != 0 { break; }
+                if jt(jcond_N67322) {
                     return jr_aget(l_interfaces, l_index);
                 }
                 }
@@ -100,20 +110,23 @@ recursive fn InterfaceUtil__s_getClass_2__pSA(p_interfaceName: i64, p_interfaces
 }
 recursive fn InterfaceUtil__s_isImplemented_2__pOO(p_clazz: i64, p_anyType: i64) -> i64 {
     InterfaceUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_clazz: i64 = p_clazz;
     var l_anyType: i64 = p_anyType;
         var l_classes: i64 = jm_getInterfaces_0(jr_classNameOf(l_anyType));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67567 = true;
+            var jfirst_N67683 = true;
             loop {
-                if !jfirst_N67567 {
+                if !jfirst_N67683 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67567 = false;
-                if !jt(jb(l_index < jr_alen(l_classes))) { break; }
-            if jt(jb(jm_compareTo_1__hS(jm_getName_0(l_clazz), jm_getName_0(jr_aget(l_classes, l_index))) == 0)) {
+                jfirst_N67683 = false;
+                let jcond_N67786: i64 = jb(l_index < jr_alen(l_classes)); if jexc != 0 || !jt(jcond_N67786) { break; }
+            let jcond_N67691: i64 = jb(jm_compareTo_1__hS(jm_getName_0(l_clazz), jm_getName_0(jr_aget(l_classes, l_index))) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N67691) {
                 return 1;
             }
             }
@@ -124,20 +137,23 @@ recursive fn InterfaceUtil__s_isImplemented_2__pOO(p_clazz: i64, p_anyType: i64)
 }
 recursive fn InterfaceUtil__s_isImplemented_2__pSO(p_className: i64, p_anyType: i64) -> i64 {
     InterfaceUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_className: i64 = p_className;
     var l_anyType: i64 = p_anyType;
         var l_classes: i64 = jm_getInterfaces_0(jr_classNameOf(l_anyType));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67856 = true;
+            var jfirst_N68011 = true;
             loop {
-                if !jfirst_N67856 {
+                if !jfirst_N68011 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67856 = false;
-                if !jt(jb(l_index < jr_alen(l_classes))) { break; }
-            if jt(jb(jm_indexOf_1__hS(jm_getName_0(jr_aget(l_classes, l_index)), l_className) == 0)) {
+                jfirst_N68011 = false;
+                let jcond_N68110: i64 = jb(l_index < jr_alen(l_classes)); if jexc != 0 || !jt(jcond_N68110) { break; }
+            let jcond_N68019: i64 = jb(jm_indexOf_1__hS(jm_getName_0(jr_aget(l_classes, l_index)), l_className) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N68019) {
                 return 1;
             }
             }
@@ -148,6 +164,7 @@ recursive fn InterfaceUtil__s_isImplemented_2__pSO(p_className: i64, p_anyType: 
 }
 recursive fn InterfaceUtil__s_isImplementedView_2__pOO(p_clazz: i64, p_anyType: i64) -> i64 {
     InterfaceUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_clazz: i64 = p_clazz;
     var l_anyType: i64 = p_anyType;
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -158,13 +175,13 @@ recursive fn InterfaceUtil__s_isImplementedView_2__pOO(p_clazz: i64, p_anyType: 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68210 = true;
+            var jfirst_N68411 = true;
             loop {
-                if !jfirst_N68210 {
+                if !jfirst_N68411 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68210 = false;
-                if !jt(jb(l_index < jr_alen(l_classes))) { break; }
+                jfirst_N68411 = false;
+                let jcond_N68677: i64 = jb(l_index < jr_alen(l_classes)); if jexc != 0 || !jt(jcond_N68677) { break; }
             jm_append_1__hS(l_stringBuffer, jm_getName_0(l_clazz));
             if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuffer, jr_str(" should be = "));

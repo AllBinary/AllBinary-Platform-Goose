@@ -20,11 +20,12 @@
 var SelectionTool__sinit: i64 = 0;
 var SelectionTool__sv_NAME: i64 = 0;
 recursive fn SelectionTool__sget_NAME() -> i64 { SelectionTool__clinit(); return SelectionTool__sv_NAME; }
-recursive fn SelectionTool__sset_NAME(v: i64) -> i64 { SelectionTool__clinit(); SelectionTool__sv_NAME = v; return v; }
+recursive fn SelectionTool__sset_NAME(v: i64) -> i64 { SelectionTool__clinit(); if jexc != 0 { return 0; } SelectionTool__sv_NAME = v; return v; }
 recursive fn SelectionTool__clinit() -> i64 {
-    if SelectionTool__sinit != 0 { return 0; }
+    if jexc != 0 || SelectionTool__sinit != 0 { return 0; }
     SelectionTool__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     SelectionTool__sv_NAME = jr_str("Selection Tool");
     return 0;
 }
@@ -34,90 +35,107 @@ recursive fn SelectionTool__initFields(this: i64) -> i64 {
     SelectionTool__uset_commonStrings(this, CommonStrings__s_getInstance_0());
     if jexc != 0 { return 0; }
     SelectionTool__uset_active(this, 1);
-    if jexc != 0 { return 0; }
     SelectionTool__uset_rectColor(this, Color__new_1(jm_intValue_0(jgetf_RED(BasicColorFactory__s_getInstance_0()))));
     if jexc != 0 { return 0; }
     SelectionTool__uset_startPoint(this, jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()));
     if jexc != 0 { return 0; }
     SelectionTool__uset_endPoint(this, SelectionTool__uget_startPoint(this));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SelectionTool__init_1(this: i64, p_canvasJPanel: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_canvasJPanel: i64 = p_canvasJPanel;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     SelectionTool__initFields(this);
+    if jexc != 0 { return 0; }
         SelectionTool__uset_canvasJPanel(this, l_canvasJPanel);
     return 0;
 }
 recursive fn SelectionTool__new_1(p_canvasJPanel: i64) -> i64 {
     SelectionTool__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SelectionTool, jsize_SelectionTool);
     SelectionTool__init_1(this, p_canvasJPanel);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SelectionTool__m_setColor_1__pO(this: i64, p_color: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_color: i64 = p_color;
     return 0;
 }
 recursive fn SelectionTool__m_getTreeNode_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn SelectionTool__m_getPointsInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn SelectionTool__m_setPointsInterface_1__pO(this: i64, p_points: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_points: i64 = p_points;
     return 0;
 }
 recursive fn SelectionTool__m_isValid_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 1;
     return 0;
 }
 recursive fn SelectionTool__m_isActive_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SelectionTool__uget_active(this);
     return 0;
 }
 recursive fn SelectionTool__m_deactivate_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SelectionTool__m_activate_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SelectionTool__m_setFulcrumPoint_1__pO(this: i64, p_point: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_point: i64 = p_point;
     return 0;
 }
 recursive fn SelectionTool__m_translate_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     return 0;
 }
 recursive fn SelectionTool__m_setRotate_1__pD(this: i64, p_theta: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_theta: i64 = p_theta;
     return 0;
 }
 recursive fn SelectionTool__m_addRotate_1__pD(this: i64, p_theta: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_theta: i64 = p_theta;
     return 0;
 }
 recursive fn SelectionTool__m_setAngle_1__pD(this: i64, p_angle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_angle: i64 = p_angle;
     return 0;
 }
 recursive fn SelectionTool__m_addAngle_1__pD(this: i64, p_angle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_angle: i64 = p_angle;
     return 0;
 }
 recursive fn SelectionTool__m_getAngle_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jd(0.0);
     return 0;
 }
 recursive fn SelectionTool__m_makeSelection_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_xRect: i64 = jm_getXRect_0(this);
         if jexc != 0 { return 0; }
         var l_xRect2: i64 = ji(jr_iabs(ji(jm_getX_0(SelectionTool__uget_endPoint(this)) - jm_getX_0(SelectionTool__uget_startPoint(this)))) + l_xRect);
@@ -131,25 +149,30 @@ recursive fn SelectionTool__m_makeSelection_0(this: i64) -> i64 {
         var l_graphicItemArray: i64 = jm_toArray_0(jm_keySet_0(l_hashMap));
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_graphicItemArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78300 = true;
+            var jfirst_N78400 = true;
             loop {
-                if !jfirst_N78300 {
+                if !jfirst_N78400 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78300 = false;
+                jfirst_N78400 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_item: i64 = jm_get_1__hO(l_hashMap, jr_aget(l_graphicItemArray, l_index));
             if jexc != 0 { break; }
-            if jt(jb(jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0())) {
-                if jt(RectangleCollisionPointUtil__s_allPointsInsideCell_7__hIIIIUII(l_xRect, l_yRect, l_xRect2, l_yRect2, jm_getPoints_0(jm_getPointsInterface_0(l_item)), jm_getXPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)), jm_getYPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)))) {
-                    jm_setColor_1__hU(l_item, Color__sget_YELLOW());
+            let jcond_N78501: i64 = jb(jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0());
+            if jexc != 0 { break; }
+            if jt(jcond_N78501) {
+                let jcond_N78553: i64 = RectangleCollisionPointUtil__s_allPointsInsideCell_7__hIIIIOII(l_xRect, l_yRect, l_xRect2, l_yRect2, jm_getPoints_0(jm_getPointsInterface_0(l_item)), jm_getXPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)), jm_getYPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)));
+                if jexc != 0 { break; }
+                if jt(jcond_N78553) {
+                    jm_setColor_1__hO(l_item, Color__sget_YELLOW());
                     if jexc != 0 { break; }
                     jm_activate_0(l_item);
                     if jexc != 0 { break; }
                 } else if jt(jnot(SelectionTool__uget_controlIdDown(this))) {
-                    jm_setColor_1__hU(l_item, Color__sget_WHITE());
+                    jm_setColor_1__hO(l_item, Color__sget_WHITE());
                     if jexc != 0 { break; }
                     jm_deactivate_0(l_item);
                     if jexc != 0 { break; }
@@ -161,30 +184,33 @@ recursive fn SelectionTool__m_makeSelection_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn SelectionTool__m_getXRect_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_xDiff: i64 = ji(jm_getX_0(SelectionTool__uget_endPoint(this)) - jm_getX_0(SelectionTool__uget_startPoint(this)));
         if jexc != 0 { return 0; }
         var l_xRect: i64 = jm_getX_0(SelectionTool__uget_startPoint(this));
         if jexc != 0 { return 0; }
         if jt(jb(l_xDiff < 0)) {
-            l_xRect = jm_getX_0(SelectionTool__uget_endPoint(this));
+            jasg(l_xRect, jm_getX_0(SelectionTool__uget_endPoint(this)));
             if jexc != 0 { return 0; }
         }
         return l_xRect;
     return 0;
 }
 recursive fn SelectionTool__m_getYRect_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_yDiff: i64 = ji(jm_getY_0(SelectionTool__uget_endPoint(this)) - jm_getY_0(SelectionTool__uget_startPoint(this)));
         if jexc != 0 { return 0; }
         var l_yRect: i64 = jm_getY_0(SelectionTool__uget_startPoint(this));
         if jexc != 0 { return 0; }
         if jt(jb(l_yDiff < 0)) {
-            l_yRect = jm_getY_0(SelectionTool__uget_endPoint(this));
+            jasg(l_yRect, jm_getY_0(SelectionTool__uget_endPoint(this)));
             if jexc != 0 { return 0; }
         }
         return l_yRect;
     return 0;
 }
 recursive fn SelectionTool__m_paint_5__pOOOII(this: i64, p_g: i64, p_canvasAngle: i64, p_dimension: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_g: i64 = p_g;
     var l_canvasAngle: i64 = p_canvasAngle;
     var l_dimension: i64 = p_dimension;
@@ -205,48 +231,58 @@ recursive fn SelectionTool__m_paint_5__pOOOII(this: i64, p_g: i64, p_canvasAngle
     return 0;
 }
 recursive fn SelectionTool__m_toDom_1__pO(this: i64, p_canvasDom: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_canvasDom: i64 = p_canvasDom;
         return 0;
     return 0;
 }
 recursive fn SelectionTool__m_removePoint_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn SelectionTool__m_addPoint_1__pO(this: i64, p_point: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_point: i64 = p_point;
     return 0;
 }
 recursive fn SelectionTool__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SelectionTool__sget_NAME();
     return 0;
 }
 recursive fn SelectionTool__s_getStaticName_0() -> i64 {
     SelectionTool__clinit();
+    if jexc != 0 { return 0; }
         return SelectionTool__sget_NAME();
     return 0;
 }
 recursive fn SelectionTool__m_mouseClicked_3__pOII(this: i64, p_mouseEvent: i64, p_xPixelsPerCell: i64, p_yPixelsPerCell: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mouseEvent: i64 = p_mouseEvent;
     var l_xPixelsPerCell: i64 = p_xPixelsPerCell;
     var l_yPixelsPerCell: i64 = p_yPixelsPerCell;
     return 0;
 }
 recursive fn SelectionTool__m_mouseMoved_3__pOII(this: i64, p_mouseEvent: i64, p_xPixelsPerCell: i64, p_yPixelsPerCell: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mouseEvent: i64 = p_mouseEvent;
     var l_xPixelsPerCell: i64 = p_xPixelsPerCell;
     var l_yPixelsPerCell: i64 = p_yPixelsPerCell;
     return 0;
 }
 recursive fn SelectionTool__m_mouseEntered_1__pO(this: i64, p_mouseEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mouseEvent: i64 = p_mouseEvent;
     return 0;
 }
 recursive fn SelectionTool__m_mouseExited_1__pO(this: i64, p_mouseEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mouseEvent: i64 = p_mouseEvent;
     return 0;
 }
 recursive fn SelectionTool__m_mousePressed_3__pOII(this: i64, p_mouseEvent: i64, p_xPixelsPerCell: i64, p_yPixelsPerCell: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mouseEvent: i64 = p_mouseEvent;
     var l_xPixelsPerCell: i64 = p_xPixelsPerCell;
     var l_yPixelsPerCell: i64 = p_yPixelsPerCell;
@@ -258,6 +294,7 @@ recursive fn SelectionTool__m_mousePressed_3__pOII(this: i64, p_mouseEvent: i64,
     return 0;
 }
 recursive fn SelectionTool__m_mouseReleased_3__pOII(this: i64, p_mouseEvent: i64, p_xPixelsPerCell: i64, p_yPixelsPerCell: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mouseEvent: i64 = p_mouseEvent;
     var l_xPixelsPerCell: i64 = p_xPixelsPerCell;
     var l_yPixelsPerCell: i64 = p_yPixelsPerCell;
@@ -271,6 +308,7 @@ recursive fn SelectionTool__m_mouseReleased_3__pOII(this: i64, p_mouseEvent: i64
     return 0;
 }
 recursive fn SelectionTool__m_mouseDragged_3__pOII(this: i64, p_mouseEvent: i64, p_xPixelsPerCell: i64, p_yPixelsPerCell: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mouseEvent: i64 = p_mouseEvent;
     var l_xPixelsPerCell: i64 = p_xPixelsPerCell;
     var l_yPixelsPerCell: i64 = p_yPixelsPerCell;
@@ -279,24 +317,32 @@ recursive fn SelectionTool__m_mouseDragged_3__pOII(this: i64, p_mouseEvent: i64,
     return 0;
 }
 recursive fn SelectionTool__m_keyPressed_1__pO(this: i64, p_keyEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyEvent: i64 = p_keyEvent;
-        if jt(jb(jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent))) {
+        let jcond_N81407: i64 = jb(jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N81407) {
             SelectionTool__uset_controlIdDown(this, 1);
         }
     return 0;
 }
 recursive fn SelectionTool__m_keyReleased_1__pO(this: i64, p_keyEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyEvent: i64 = p_keyEvent;
-        if jt(jb(jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent))) {
+        let jcond_N81536: i64 = jb(jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N81536) {
             SelectionTool__uset_controlIdDown(this, 0);
         }
     return 0;
 }
 recursive fn SelectionTool__m_keyTyped_1__pO(this: i64, p_keyEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyEvent: i64 = p_keyEvent;
     return 0;
 }
 recursive fn SelectionTool__m_duplicate_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }

@@ -19,9 +19,10 @@
 // jfield GlobalsView logUtil globalsValidation
 var GlobalsView__sinit: i64 = 0;
 recursive fn GlobalsView__clinit() -> i64 {
-    if GlobalsView__sinit != 0 { return 0; }
+    if jexc != 0 || GlobalsView__sinit != 0 { return 0; }
     GlobalsView__sinit = 1;
     HttpStoreComponentView__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GlobalsView__initFields(this: i64) -> i64 {
@@ -30,37 +31,44 @@ recursive fn GlobalsView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GlobalsView__init_1(this: i64, p_transformInfoInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
         HttpStoreComponentView__init_1(this, l_transformInfoInterface);
         if jexc != 0 { return 0; }
         GlobalsView__initFields(this);
+        if jexc != 0 { return 0; }
         GlobalsView__uset_globalsValidation(this, GlobalsValidation__new_1(jm_getStoreName_0(jm_getWeblisketSession_0(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GlobalsView__new_1(p_transformInfoInterface: i64) -> i64 {
     GlobalsView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GlobalsView, jsize_GlobalsView);
     GlobalsView__init_1(this, p_transformInfoInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GlobalsView__m_addDomNodeInterfaces_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_addDomNodeInterface_1__hO(this, GlobalsView__uget_globalsValidation(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GlobalsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         loop {
-            return jm_toXmlNode_1__hO(GlobalsView__uget_globalsValidation(this), l_document);
+            if true { let jrv: i64 = jm_toXmlNode_1__hO(GlobalsView__uget_globalsValidation(this), l_document); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(GlobalsView__uget_logUtil(this), jgetf_FAILURE(GlobalsView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
+            let jcond_N71987: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71987) {
+                jm_put_4__hSOSO(GlobalsView__uget_logUtil(this), jgetf_FAILURE(GlobalsView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);
@@ -70,17 +78,20 @@ recursive fn GlobalsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     return 0;
 }
 recursive fn GlobalsView__m_view_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_addDomNodeInterfaces_0(this);
             if jexc != 0 { break; }
-            return HttpStoreComponentView__m_view_0(this);
+            if true { let jrv: i64 = HttpStoreComponentView__m_view_0(this); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(GlobalsView__uget_logUtil(this), jgetf_EXCEPTION(GlobalsView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
+            let jcond_N72282: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N72282) {
+                jm_put_4__hSOSO(GlobalsView__uget_logUtil(this), jgetf_EXCEPTION(GlobalsView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);

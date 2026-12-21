@@ -19,19 +19,22 @@
 // jfield CollidableDamageWeaponBehavior collided collisionHelper
 var CollidableDamageWeaponBehavior__sinit: i64 = 0;
 recursive fn CollidableDamageWeaponBehavior__clinit() -> i64 {
-    if CollidableDamageWeaponBehavior__sinit != 0 { return 0; }
+    if jexc != 0 || CollidableDamageWeaponBehavior__sinit != 0 { return 0; }
     CollidableDamageWeaponBehavior__sinit = 1;
     CollidableDestroyableDamageableBehavior__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CollidableDamageWeaponBehavior__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CollidableDamageWeaponBehavior__init_1(this: i64, p_collidable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_collidable: i64 = p_collidable;
         CollidableDestroyableDamageableBehavior__init_1(this, l_collidable);
         if jexc != 0 { return 0; }
         CollidableDamageWeaponBehavior__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setCollided_1__hZ(this, 0);
         if jexc != 0 { return 0; }
         jm_setCollidable_1__hZ(this, 1);
@@ -42,12 +45,14 @@ recursive fn CollidableDamageWeaponBehavior__init_1(this: i64, p_collidable: i64
 }
 recursive fn CollidableDamageWeaponBehavior__new_1(p_collidable: i64) -> i64 {
     CollidableDamageWeaponBehavior__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CollidableDamageWeaponBehavior, jsize_CollidableDamageWeaponBehavior);
     CollidableDamageWeaponBehavior__init_1(this, p_collidable);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CollidableDamageWeaponBehavior__m_init_1__pO(this: i64, p_sourceLayerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
         jm_setCollided_1__hZ(this, 0);
         if jexc != 0 { return 0; }
@@ -56,10 +61,15 @@ recursive fn CollidableDamageWeaponBehavior__m_init_1__pO(this: i64, p_sourceLay
     return 0;
 }
 recursive fn CollidableDamageWeaponBehavior__m_isCollision_2__pOO(this: i64, p_ownerLayer: i64, p_collisionLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collisionLayer: i64 = p_collisionLayer;
-        if jt(jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collisionLayer)) {
-            if jt(jb(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0))) {
+        let jcond_N70075: i64 = jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collisionLayer);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70075) {
+            let jcond_N70118: i64 = jb(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70118) {
                 return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer);
             }
         }
@@ -67,6 +77,7 @@ recursive fn CollidableDamageWeaponBehavior__m_isCollision_2__pOO(this: i64, p_o
     return 0;
 }
 recursive fn CollidableDamageWeaponBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i64, p_collisionLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collisionLayer: i64 = p_collisionLayer;
         CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collisionLayer);
@@ -75,12 +86,19 @@ recursive fn CollidableDamageWeaponBehavior__m_collide_2__pOO(this: i64, p_owner
     return 0;
 }
 recursive fn CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
-        if jt(jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface)) {
+        let jcond_N70504: i64 = jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70504) {
             var l_layerInterface: i64 = l_collidableInterfaceCompositeInterface;
-            if jt(jb(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_layerInterface), 0))) {
-                if jt(jm_isCollision_2__hOO(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface)) {
+            let jcond_N70617: i64 = jb(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_layerInterface), 0));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70617) {
+                let jcond_N70694: i64 = jm_isCollision_2__hOO(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface);
+                if jexc != 0 { return 0; }
+                if jt(jcond_N70694) {
                     return 1;
                 }
             }
@@ -89,6 +107,7 @@ recursive fn CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO(this:
     return 0;
 }
 recursive fn CollidableDamageWeaponBehavior__m_collideInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
         jm_process_2__hOO(CollidableDamageWeaponBehavior__uget_damageUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
@@ -97,15 +116,18 @@ recursive fn CollidableDamageWeaponBehavior__m_collideInterface_2__pOO(this: i64
     return 0;
 }
 recursive fn CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO(this: i64, p_layerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerInterface: i64 = p_layerInterface;
         return jgetf_COLLISION(CollisionTypeFactory__s_getInstance_0());
     return 0;
 }
 recursive fn CollidableDamageWeaponBehavior__m_isCollided_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CollidableDamageWeaponBehavior__uget_collided(this);
     return 0;
 }
 recursive fn CollidableDamageWeaponBehavior__m_setCollided_1__pZ(this: i64, p_collided: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_collided: i64 = p_collided;
         CollidableDamageWeaponBehavior__uset_collided(this, l_collided);
     return 0;

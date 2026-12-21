@@ -19,28 +19,31 @@
 var TimeUtil__sinit: i64 = 0;
 var TimeUtil__sv_instance: i64 = 0;
 recursive fn TimeUtil__sget_instance() -> i64 { TimeUtil__clinit(); return TimeUtil__sv_instance; }
-recursive fn TimeUtil__sset_instance(v: i64) -> i64 { TimeUtil__clinit(); TimeUtil__sv_instance = v; return v; }
+recursive fn TimeUtil__sset_instance(v: i64) -> i64 { TimeUtil__clinit(); if jexc != 0 { return 0; } TimeUtil__sv_instance = v; return v; }
 var TimeUtil__sv_calendar: i64 = 0;
 recursive fn TimeUtil__sget_calendar() -> i64 { TimeUtil__clinit(); return TimeUtil__sv_calendar; }
-recursive fn TimeUtil__sset_calendar(v: i64) -> i64 { TimeUtil__clinit(); TimeUtil__sv_calendar = v; return v; }
+recursive fn TimeUtil__sset_calendar(v: i64) -> i64 { TimeUtil__clinit(); if jexc != 0 { return 0; } TimeUtil__sv_calendar = v; return v; }
 recursive fn TimeUtil__clinit() -> i64 {
-    if TimeUtil__sinit != 0 { return 0; }
+    if jexc != 0 || TimeUtil__sinit != 0 { return 0; }
     TimeUtil__sinit = 1;
     Object__clinit();
-    TimeUtil__sv_instance = TimeUtil__new_0();
-    TimeUtil__sv_calendar = Calendar__s_getInstance_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = TimeUtil__new_0(); if jexc != 0 { return 0; } TimeUtil__sv_instance = jv; }
+    if true { let jv: i64 = Calendar__s_getInstance_0(); if jexc != 0 { return 0; } TimeUtil__sv_calendar = jv; }
     return 0;
 }
 recursive fn TimeUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TimeUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return TimeUtil__initFields(this);
 }
 recursive fn TimeUtil__new_0() -> i64 {
     TimeUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TimeUtil, jsize_TimeUtil);
     TimeUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -48,10 +51,12 @@ recursive fn TimeUtil__new_0() -> i64 {
 }
 recursive fn TimeUtil__s_getInstance_0() -> i64 {
     TimeUtil__clinit();
+    if jexc != 0 { return 0; }
         return TimeUtil__sget_instance();
     return 0;
 }
 recursive fn TimeUtil__m_setCalendar_5__pOSSSS(this: i64, p_calendar: i64, p_yearString: i64, p_monthString: i64, p_dayString: i64, p_hourString: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_calendar: i64 = p_calendar;
     var l_yearString: i64 = p_yearString;
     var l_monthString: i64 = p_monthString;
@@ -70,6 +75,7 @@ recursive fn TimeUtil__m_setCalendar_5__pOSSSS(this: i64, p_calendar: i64, p_yea
     return 0;
 }
 recursive fn TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this: i64, p_calendar: i64, p_yearString: i64, p_monthString: i64, p_dayString: i64, p_hourString: i64, p_minuteString: i64, p_secondString: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_calendar: i64 = p_calendar;
     var l_yearString: i64 = p_yearString;
     var l_monthString: i64 = p_monthString;
@@ -94,6 +100,7 @@ recursive fn TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this: i64, p_calendar: 
     return 0;
 }
 recursive fn TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(this: i64, p_calendar: i64, p_yearsString: i64, p_monthsString: i64, p_daysString: i64, p_hoursString: i64, p_minutesString: i64, p_secondsString: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_calendar: i64 = p_calendar;
     var l_yearsString: i64 = p_yearsString;
     var l_monthsString: i64 = p_monthsString;
@@ -118,6 +125,7 @@ recursive fn TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(this: i64, p_calendar
     return 0;
 }
 recursive fn TimeUtil__m_getTotalTime_6__pSSSSSS(this: i64, p_yearString: i64, p_monthString: i64, p_dayString: i64, p_hourString: i64, p_minuteString: i64, p_secondString: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_yearString: i64 = p_yearString;
     var l_monthString: i64 = p_monthString;
     var l_dayString: i64 = p_dayString;

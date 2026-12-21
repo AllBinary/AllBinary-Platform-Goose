@@ -21,7 +21,7 @@
 // jabstract PermissionItemsEntityInterface update_1
 var PermissionItemsEntityInterface__sinit: i64 = 0;
 recursive fn PermissionItemsEntityInterface__clinit() -> i64 {
-    if PermissionItemsEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PermissionItemsEntityInterface__sinit != 0 { return 0; }
     PermissionItemsEntityInterface__sinit = 1;
     return 0;
 }

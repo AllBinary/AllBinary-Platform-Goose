@@ -5,12 +5,13 @@
 var AndroidAPI12KeyFactory__sinit: i64 = 0;
 var AndroidAPI12KeyFactory__sv_instance12: i64 = 0;
 recursive fn AndroidAPI12KeyFactory__sget_instance12() -> i64 { AndroidAPI12KeyFactory__clinit(); return AndroidAPI12KeyFactory__sv_instance12; }
-recursive fn AndroidAPI12KeyFactory__sset_instance12(v: i64) -> i64 { AndroidAPI12KeyFactory__clinit(); AndroidAPI12KeyFactory__sv_instance12 = v; return v; }
+recursive fn AndroidAPI12KeyFactory__sset_instance12(v: i64) -> i64 { AndroidAPI12KeyFactory__clinit(); if jexc != 0 { return 0; } AndroidAPI12KeyFactory__sv_instance12 = v; return v; }
 recursive fn AndroidAPI12KeyFactory__clinit() -> i64 {
-    if AndroidAPI12KeyFactory__sinit != 0 { return 0; }
+    if jexc != 0 || AndroidAPI12KeyFactory__sinit != 0 { return 0; }
     AndroidAPI12KeyFactory__sinit = 1;
     AndroidAPI9KeyFactory__clinit();
-    AndroidAPI12KeyFactory__sv_instance12 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } AndroidAPI12KeyFactory__sv_instance12 = jv; }
     return 0;
 }
 recursive fn AndroidAPI12KeyFactory__initFields(this: i64) -> i64 {
@@ -18,7 +19,10 @@ recursive fn AndroidAPI12KeyFactory__initFields(this: i64) -> i64 {
 }
 recursive fn AndroidAPI12KeyFactory__s_getAPI12Instance_0() -> i64 {
     AndroidAPI12KeyFactory__clinit();
-        if jt(jb(AndroidAPI12KeyFactory__sget_instance12() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N70796: i64 = jb(AndroidAPI12KeyFactory__sget_instance12() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70796) {
             AndroidAPI12KeyFactory__sset_instance12(AndroidAPI12KeyFactory__new_0());
             if jexc != 0 { return 0; }
         }
@@ -26,45 +30,48 @@ recursive fn AndroidAPI12KeyFactory__s_getAPI12Instance_0() -> i64 {
     return 0;
 }
 recursive fn AndroidAPI12KeyFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     AndroidAPI9KeyFactory__init_0(this);
     if jexc != 0 { return 0; }
     AndroidAPI12KeyFactory__initFields(this);
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_1(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_1(), jr_str("BUTTON 1")));
+    if jexc != 0 { return 0; }
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_1(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_1(), jr_str("BUTTON 1")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_10(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_10(), jr_str("BUTTON 10")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_10(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_10(), jr_str("BUTTON 10")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_11(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_11(), jr_str("BUTTON 11")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_11(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_11(), jr_str("BUTTON 11")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_12(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_12(), jr_str("BUTTON 12")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_12(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_12(), jr_str("BUTTON 12")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_13(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_13(), jr_str("BUTTON 13")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_13(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_13(), jr_str("BUTTON 13")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_14(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_14(), jr_str("BUTTON 14")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_14(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_14(), jr_str("BUTTON 14")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_15(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_15(), jr_str("BUTTON 15")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_15(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_15(), jr_str("BUTTON 15")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_16(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_16(), jr_str("BUTTON 16")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_16(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_16(), jr_str("BUTTON 16")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_2(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_2(), jr_str("BUTTON 2")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_2(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_2(), jr_str("BUTTON 2")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_3(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_3(), jr_str("BUTTON 3")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_3(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_3(), jr_str("BUTTON 3")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_4(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_4(), jr_str("BUTTON 4")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_4(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_4(), jr_str("BUTTON 4")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_5(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_5(), jr_str("BUTTON 5")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_5(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_5(), jr_str("BUTTON 5")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_6(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_6(), jr_str("BUTTON 6")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_6(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_6(), jr_str("BUTTON 6")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_7(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_7(), jr_str("BUTTON 7")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_7(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_7(), jr_str("BUTTON 7")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_8(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_8(), jr_str("BUTTON 8")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_8(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_8(), jr_str("BUTTON 8")));
         if jexc != 0 { return 0; }
-        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_9(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_9(), jr_str("BUTTON 9")));
+        AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_9(this, AndroidGameKey__new_2(/* junknown CONVERT */ KeyEvent__sget_KEYCODE_BUTTON_9(), jr_str("BUTTON 9")));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidAPI12KeyFactory__new_0() -> i64 {
     AndroidAPI12KeyFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AndroidAPI12KeyFactory, jsize_AndroidAPI12KeyFactory);
     AndroidAPI12KeyFactory__init_0(this);
     if jexc != 0 { return 0; }

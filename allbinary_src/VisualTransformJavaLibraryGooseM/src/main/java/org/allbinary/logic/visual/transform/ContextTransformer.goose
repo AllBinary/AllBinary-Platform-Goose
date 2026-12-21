@@ -18,26 +18,30 @@
 // jclass ContextTransformer extends BasicTransformer
 var ContextTransformer__sinit: i64 = 0;
 recursive fn ContextTransformer__clinit() -> i64 {
-    if ContextTransformer__sinit != 0 { return 0; }
+    if jexc != 0 || ContextTransformer__sinit != 0 { return 0; }
     ContextTransformer__sinit = 1;
     BasicTransformer__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ContextTransformer__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ContextTransformer__init_2(this: i64, p_abeClientInformation: i64, p_transformInfoInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
         BasicTransformer__init_2(this, l_abeClientInformation, l_transformInfoInterface);
         if jexc != 0 { return 0; }
         ContextTransformer__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setURIResolver_1__hO(this, ContextUriResolver__new_1(jm_getURIResolver_0(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ContextTransformer__new_2(p_abeClientInformation: i64, p_transformInfoInterface: i64) -> i64 {
     ContextTransformer__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ContextTransformer, jsize_ContextTransformer);
     ContextTransformer__init_2(this, p_abeClientInformation, p_transformInfoInterface);
     if jexc != 0 { return 0; }

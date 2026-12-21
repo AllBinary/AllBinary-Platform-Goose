@@ -19,9 +19,10 @@
 // jfield LoadGameForm meUtil areChoices
 var LoadGameForm__sinit: i64 = 0;
 recursive fn LoadGameForm__clinit() -> i64 {
-    if LoadGameForm__sinit != 0 { return 0; }
+    if jexc != 0 || LoadGameForm__sinit != 0 { return 0; }
     LoadGameForm__sinit = 1;
     CommandForm__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LoadGameForm__initFields(this: i64) -> i64 {
@@ -30,6 +31,7 @@ recursive fn LoadGameForm__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LoadGameForm__init_4(this: i64, p_commandListener: i64, p_title: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_commandListener: i64 = p_commandListener;
     var l_title: i64 = p_title;
     var l_backgrounBasicColor: i64 = p_backgrounBasicColor;
@@ -37,6 +39,7 @@ recursive fn LoadGameForm__init_4(this: i64, p_commandListener: i64, p_title: i6
         CommandForm__init_4(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
         if jexc != 0 { return 0; }
         LoadGameForm__initFields(this);
+        if jexc != 0 { return 0; }
         jm_putF_3__hSOS(LoadGameForm__uget_logUtil(this), jgetf_START(LoadGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LoadGameForm__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         jm_update_0(this);
@@ -47,33 +50,38 @@ recursive fn LoadGameForm__init_4(this: i64, p_commandListener: i64, p_title: i6
 }
 recursive fn LoadGameForm__new_4(p_commandListener: i64, p_title: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
     LoadGameForm__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LoadGameForm, jsize_LoadGameForm);
     LoadGameForm__init_4(this, p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LoadGameForm__m_initCommands_1__pO(this: i64, p_cmdListener: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cmdListener: i64 = p_cmdListener;
         var l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         jm_removeAllCommands_0(this);
         if jexc != 0 { return 0; }
-        jm_addCommand_1__hU(this, jgetf_LOAD_FILE(l_gameCommandsFactory));
+        jm_addCommand_1__hO(this, jgetf_LOAD_FILE(l_gameCommandsFactory));
         if jexc != 0 { return 0; }
-        jm_addCommand_1__hU(this, jgetf_DELETE_FILE(l_gameCommandsFactory));
+        jm_addCommand_1__hO(this, jgetf_DELETE_FILE(l_gameCommandsFactory));
         if jexc != 0 { return 0; }
-        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory));
+        jm_addCommand_1__hO(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory));
         if jexc != 0 { return 0; }
         jm_setCommandListener_1__hO(this, l_cmdListener);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LoadGameForm__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_list: i64 = jm_getIds_0(GamePersistanceSingleton__s_getInstance_0());
         if jexc != 0 { return 0; }
         jm_deleteAll_0(this);
         if jexc != 0 { return 0; }
-        if jt(jb(jm_size_0(l_list) > 0)) {
+        let jcond_N80521: i64 = jb(jm_size_0(l_list) > 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N80521) {
             jm_add_3__hOSI(this, l_list, jr_str("Select A Saved Game"), Choice__sget_EXCLUSIVE());
             if jexc != 0 { return 0; }
             LoadGameForm__uset_areChoices(this, 1);
@@ -87,12 +95,15 @@ recursive fn LoadGameForm__m_update_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn LoadGameForm__m_add_3__pOSI(this: i64, p_list: i64, p_name: i64, p_option: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_list: i64 = p_list;
     var l_name: i64 = p_name;
     var l_option: i64 = p_option;
         var l_choiceGroup: i64 = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option);
         if jexc != 0 { return 0; }
-        if jt(jb(jm_size_0(l_list) > 0)) {
+        let jcond_N80921: i64 = jb(jm_size_0(l_list) > 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N80921) {
             jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1);
             if jexc != 0 { return 0; }
         }
@@ -101,6 +112,7 @@ recursive fn LoadGameForm__m_add_3__pOSI(this: i64, p_list: i64, p_name: i64, p_
     return 0;
 }
 recursive fn LoadGameForm__m_getChoiceGroup_3__pOSI(this: i64, p_list: i64, p_name: i64, p_option: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_list: i64 = p_list;
     var l_name: i64 = p_name;
     var l_option: i64 = p_option;
@@ -112,18 +124,18 @@ recursive fn LoadGameForm__m_getChoiceGroup_3__pOSI(this: i64, p_list: i64, p_na
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N81226 = true;
+            var jfirst_N81393 = true;
             loop {
-                if !jfirst_N81226 {
+                if !jfirst_N81393 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N81226 = false;
+                jfirst_N81393 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_anyType: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
             jm_putF_3__hSOS(LoadGameForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_ADDING_CHOICE), jm_toString_0(l_anyType))), this, l_METHOD_NAME);
             if jexc != 0 { break; }
-            jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE());
+            jm_append_2__hSO(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE());
             if jexc != 0 { break; }
             }
         }
@@ -132,6 +144,7 @@ recursive fn LoadGameForm__m_getChoiceGroup_3__pOSI(this: i64, p_list: i64, p_na
     return 0;
 }
 recursive fn LoadGameForm__m_getSelectedId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if jt(LoadGameForm__uget_areChoices(this)) {
             var l_choiceGroup: i64 = jm_get_1__hI(this, 0);
             if jexc != 0 { return 0; }
@@ -142,6 +155,7 @@ recursive fn LoadGameForm__m_getSelectedId_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn LoadGameForm__m_getSelectedText_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if jt(LoadGameForm__uget_areChoices(this)) {
             var l_choiceGroup: i64 = jm_get_1__hI(this, 0);
             if jexc != 0 { return 0; }

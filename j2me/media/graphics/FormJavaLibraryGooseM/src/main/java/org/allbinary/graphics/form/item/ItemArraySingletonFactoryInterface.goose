@@ -19,7 +19,7 @@
 // jabstract ItemArraySingletonFactoryInterface getItems_0
 var ItemArraySingletonFactoryInterface__sinit: i64 = 0;
 recursive fn ItemArraySingletonFactoryInterface__clinit() -> i64 {
-    if ItemArraySingletonFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ItemArraySingletonFactoryInterface__sinit != 0 { return 0; }
     ItemArraySingletonFactoryInterface__sinit = 1;
     return 0;
 }

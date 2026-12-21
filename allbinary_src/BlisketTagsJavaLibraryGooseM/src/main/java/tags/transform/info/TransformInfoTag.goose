@@ -19,9 +19,10 @@
 // jfield TransformInfoTag logUtil name storeName objectFile anyType objectConfigFile objectConfig templateFile template dataFile data type
 var TransformInfoTag__sinit: i64 = 0;
 recursive fn TransformInfoTag__clinit() -> i64 {
-    if TransformInfoTag__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInfoTag__sinit != 0 { return 0; }
     TransformInfoTag__sinit = 1;
     ModifyTag__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformInfoTag__initFields(this: i64) -> i64 {
@@ -30,33 +31,40 @@ recursive fn TransformInfoTag__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TransformInfoTag__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ModifyTag__init_1(this, TransformInfoRequestHelperFactory__new_0());
         if jexc != 0 { return 0; }
         TransformInfoTag__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformInfoTag__new_0() -> i64 {
     TransformInfoTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TransformInfoTag, jsize_TransformInfoTag);
     TransformInfoTag__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TransformInfoTag__init_1(this: i64, p_tagHelperFactoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_tagHelperFactoryInterface: i64 = p_tagHelperFactoryInterface;
         ModifyTag__init_1(this, l_tagHelperFactoryInterface);
         if jexc != 0 { return 0; }
         TransformInfoTag__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformInfoTag__new_1(p_tagHelperFactoryInterface: i64) -> i64 {
     TransformInfoTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TransformInfoTag, jsize_TransformInfoTag);
     TransformInfoTag__init_1(this, p_tagHelperFactoryInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TransformInfoTag__m_setName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         TransformInfoTag__uset_name(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_NAME(TransformInfoData__s_getInstance_0()), TransformInfoTag__uget_name(this));
@@ -64,6 +72,7 @@ recursive fn TransformInfoTag__m_setName_1__pS(this: i64, p_value: i64) -> i64 {
     return 0;
 }
 recursive fn TransformInfoTag__m_setStoreName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         TransformInfoTag__uset_storeName(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), TransformInfoTag__uget_storeName(this));
@@ -71,6 +80,7 @@ recursive fn TransformInfoTag__m_setStoreName_1__pS(this: i64, p_value: i64) -> 
     return 0;
 }
 recursive fn TransformInfoTag__m_setObjectFile_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         TransformInfoTag__uset_objectFile(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_OBJECTFILENAME(TransformInfoData__s_getInstance_0()), TransformInfoTag__uget_objectFile(this));
@@ -78,6 +88,7 @@ recursive fn TransformInfoTag__m_setObjectFile_1__pS(this: i64, p_value: i64) ->
     return 0;
 }
 recursive fn TransformInfoTag__m_setObject_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         TransformInfoTag__uset_anyType(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_OBJECT(TransformInfoData__s_getInstance_0()), TransformInfoTag__uget_anyType(this));
@@ -85,6 +96,7 @@ recursive fn TransformInfoTag__m_setObject_1__pS(this: i64, p_value: i64) -> i64
     return 0;
 }
 recursive fn TransformInfoTag__m_setTemplateFile_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         TransformInfoTag__uset_templateFile(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_TEMPLATEFILENAME(TransformInfoData__s_getInstance_0()), TransformInfoTag__uget_templateFile(this));
@@ -92,6 +104,7 @@ recursive fn TransformInfoTag__m_setTemplateFile_1__pS(this: i64, p_value: i64) 
     return 0;
 }
 recursive fn TransformInfoTag__m_setTemplate_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         TransformInfoTag__uset_template(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_TEMPLATE(TransformInfoData__s_getInstance_0()), TransformInfoTag__uget_template(this));
@@ -99,6 +112,7 @@ recursive fn TransformInfoTag__m_setTemplate_1__pS(this: i64, p_value: i64) -> i
     return 0;
 }
 recursive fn TransformInfoTag__m_setDataFile_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         TransformInfoTag__uset_dataFile(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_DATAFILENAME(TransformInfoData__s_getInstance_0()), TransformInfoTag__uget_dataFile(this));
@@ -106,6 +120,7 @@ recursive fn TransformInfoTag__m_setDataFile_1__pS(this: i64, p_value: i64) -> i
     return 0;
 }
 recursive fn TransformInfoTag__m_setData_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         TransformInfoTag__uset_data(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_DATA(TransformInfoData__s_getInstance_0()), TransformInfoTag__uget_data(this));
@@ -113,6 +128,7 @@ recursive fn TransformInfoTag__m_setData_1__pS(this: i64, p_value: i64) -> i64 {
     return 0;
 }
 recursive fn TransformInfoTag__m_setObjectConfigFile_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         TransformInfoTag__uset_objectConfigFile(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_OBJECTCONFIGFILENAME(TransformInfoData__s_getInstance_0()), TransformInfoTag__uget_objectConfigFile(this));
@@ -120,6 +136,7 @@ recursive fn TransformInfoTag__m_setObjectConfigFile_1__pS(this: i64, p_value: i
     return 0;
 }
 recursive fn TransformInfoTag__m_setObjectConfig_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         TransformInfoTag__uset_objectConfig(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_OBJECTCONFIG(TransformInfoData__s_getInstance_0()), TransformInfoTag__uget_objectConfig(this));
@@ -127,35 +144,41 @@ recursive fn TransformInfoTag__m_setObjectConfig_1__pS(this: i64, p_value: i64) 
     return 0;
 }
 recursive fn TransformInfoTag__m_setType_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         TransformInfoTag__uset_type(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_NAME(OutputTypeData__s_getInstance_0()), TransformInfoTag__uget_type(this));
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N71224: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71224) {
             jm_putF_3__hSOS(TransformInfoTag__uget_logUtil(this), jr_concat(jr_str("TransformInfoTag type set: "), TransformInfoTag__uget_type(this)), this, jr_str("setType"));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn TransformInfoTag__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TransformInfoTag__uget_name(this);
     return 0;
 }
 recursive fn TransformInfoTag__m_getObjectFile_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TransformInfoTag__uget_objectFile(this);
     return 0;
 }
 recursive fn TransformInfoTag__m_doStartTag_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            return ModifyTag__m_doStartTag_0(this);
+            if true { let jrv: i64 = ModifyTag__m_doStartTag_0(this); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            AbResponseHandler__s_sendJspTagRedirect_2__hUU(TransformInfoTag__uget_pageContext(this), l_e);
+            AbResponseHandler__s_sendJspTagRedirect_2__hUO(TransformInfoTag__uget_pageContext(this), l_e);
             if jexc != 0 { return 0; }
-            return TransformInfoTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ TransformInfoTag__uget_SKIP_BODY(this);
         }
         if jexc != 0 { return 0; }
     return 0;

@@ -19,9 +19,10 @@
 // jfield HighScoreTextBox virtualKeyboardEventHandler highScoreUtil pleaseWait paintable submitted
 var HighScoreTextBox__sinit: i64 = 0;
 recursive fn HighScoreTextBox__clinit() -> i64 {
-    if HighScoreTextBox__sinit != 0 { return 0; }
+    if jexc != 0 || HighScoreTextBox__sinit != 0 { return 0; }
     HighScoreTextBox__sinit = 1;
     CustomTextBox__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoreTextBox__initFields(this: i64) -> i64 {
@@ -32,10 +33,10 @@ recursive fn HighScoreTextBox__initFields(this: i64) -> i64 {
     HighScoreTextBox__uset_paintable(this, NullPaintable__s_getInstance_0());
     if jexc != 0 { return 0; }
     HighScoreTextBox__uset_submitted(this, 0);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoreTextBox__init_9(this: i64, p_highScoresFactoryInterface: i64, p_highScoresHelper: i64, p_abeClientInformation: i64, p_gameInfo: i64, p_cmdListener: i64, p_name: i64, p_highScore: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_highScoresFactoryInterface: i64 = p_highScoresFactoryInterface;
     var l_highScoresHelper: i64 = p_highScoresHelper;
     var l_abeClientInformation: i64 = p_abeClientInformation;
@@ -48,11 +49,14 @@ recursive fn HighScoreTextBox__init_9(this: i64, p_highScoresFactoryInterface: i
         CustomTextBox__init_8(this, l_cmdListener, jr_str("New High Score Enter Name:"), l_name, 12, TextField__sget_ANY(), Font__s_getDefaultFont_0(), l_backgrounBasicColor, l_foregroundBasicColor);
         if jexc != 0 { return 0; }
         HighScoreTextBox__initFields(this);
+        if jexc != 0 { return 0; }
         HighScoreTextBox__uset_highScoreUtil(this, HighScoreUtil__new_7(l_highScoresFactoryInterface, l_highScoresHelper, l_abeClientInformation, l_gameInfo, l_cmdListener, l_name, l_highScore));
         if jexc != 0 { return 0; }
         var l_operatingSystemInterface: i64 = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jm_isOverScan_0(l_operatingSystemInterface)) {
+        let jcond_N85318: i64 = jm_isOverScan_0(l_operatingSystemInterface);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N85318) {
             var l_username: i64 = jm_getUserName_0(InApplicationPurchaseFactory__s_getInstance_0());
             if jexc != 0 { return 0; }
             jm_setString_1__hS(jm_getTextFieldItem_0(this), l_username);
@@ -62,24 +66,27 @@ recursive fn HighScoreTextBox__init_9(this: i64, p_highScoresFactoryInterface: i
 }
 recursive fn HighScoreTextBox__new_9(p_highScoresFactoryInterface: i64, p_highScoresHelper: i64, p_abeClientInformation: i64, p_gameInfo: i64, p_cmdListener: i64, p_name: i64, p_highScore: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
     HighScoreTextBox__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HighScoreTextBox, jsize_HighScoreTextBox);
     HighScoreTextBox__init_9(this, p_highScoresFactoryInterface, p_highScoresHelper, p_abeClientInformation, p_gameInfo, p_cmdListener, p_name, p_highScore, p_backgrounBasicColor, p_foregroundBasicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HighScoreTextBox__m_initCommands_1__pO(this: i64, p_cmdListener: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cmdListener: i64 = p_cmdListener;
         jm_removeAllCommands_0(this);
         if jexc != 0 { return 0; }
         jm_addCommands_1__hO(PostGameCommandFactory__s_getInstance_0(), this);
         if jexc != 0 { return 0; }
-        jm_addCommand_1__hU(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND());
+        jm_addCommand_1__hO(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND());
         if jexc != 0 { return 0; }
         jm_setCommandListener_1__hO(this, l_cmdListener);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoreTextBox__m_open_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_open_0(HighScoreTextBox__uget_virtualKeyboardEventHandler(this));
         if jexc != 0 { return 0; }
         HighScoreTextBox__uset_paintable(this, NullPaintable__s_getInstance_0());
@@ -89,6 +96,7 @@ recursive fn HighScoreTextBox__m_open_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn HighScoreTextBox__m_close_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_close_0(HighScoreTextBox__uget_virtualKeyboardEventHandler(this));
         if jexc != 0 { return 0; }
         HighScoreTextBox__uset_paintable(this, HighScoreTextBox__uget_pleaseWait(this));
@@ -96,7 +104,7 @@ recursive fn HighScoreTextBox__m_close_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         CustomTextBox__m_close_0(this);
         if jexc != 0 { return 0; }
-        jm_removeCommand_1__hU(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND());
+        jm_removeCommand_1__hO(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND());
         if jexc != 0 { return 0; }
         jm_update_0(this);
         if jexc != 0 { return 0; }
@@ -112,6 +120,7 @@ recursive fn HighScoreTextBox__m_close_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn HighScoreTextBox__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_name: i64 = jm_getString_0(jm_getTextFieldItem_0(this));
         if jexc != 0 { return 0; }
         jm_update_1__hS(HighScoreTextBox__uget_highScoreUtil(this), l_name);
@@ -121,6 +130,7 @@ recursive fn HighScoreTextBox__m_update_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn HighScoreTextBox__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         CustomTextBox__m_paint_1__hO(this, l_graphics);
         if jexc != 0 { return 0; }
@@ -129,11 +139,13 @@ recursive fn HighScoreTextBox__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 
     return 0;
 }
 recursive fn HighScoreTextBox__m_saveHighScore_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_saveHighScore_0(HighScoreTextBox__uget_highScoreUtil(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoreTextBox__m_submit_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_submit_1__hO(HighScoreTextBox__uget_highScoreUtil(this), this);
         if jexc != 0 { return 0; }
     return 0;

@@ -20,12 +20,13 @@
 var ImageModifierUtil__sinit: i64 = 0;
 var ImageModifierUtil__sv_instance: i64 = 0;
 recursive fn ImageModifierUtil__sget_instance() -> i64 { ImageModifierUtil__clinit(); return ImageModifierUtil__sv_instance; }
-recursive fn ImageModifierUtil__sset_instance(v: i64) -> i64 { ImageModifierUtil__clinit(); ImageModifierUtil__sv_instance = v; return v; }
+recursive fn ImageModifierUtil__sset_instance(v: i64) -> i64 { ImageModifierUtil__clinit(); if jexc != 0 { return 0; } ImageModifierUtil__sv_instance = v; return v; }
 recursive fn ImageModifierUtil__clinit() -> i64 {
-    if ImageModifierUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ImageModifierUtil__sinit != 0 { return 0; }
     ImageModifierUtil__sinit = 1;
     Object__clinit();
-    ImageModifierUtil__sv_instance = ImageModifierUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ImageModifierUtil__new_0(); if jexc != 0 { return 0; } ImageModifierUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn ImageModifierUtil__initFields(this: i64) -> i64 {
@@ -36,12 +37,14 @@ recursive fn ImageModifierUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageModifierUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ImageModifierUtil__initFields(this);
 }
 recursive fn ImageModifierUtil__new_0() -> i64 {
     ImageModifierUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageModifierUtil, jsize_ImageModifierUtil);
     ImageModifierUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -49,14 +52,17 @@ recursive fn ImageModifierUtil__new_0() -> i64 {
 }
 recursive fn ImageModifierUtil__s_getInstanceOrCreate_0() -> i64 {
     ImageModifierUtil__clinit();
+    if jexc != 0 { return 0; }
         return ImageModifierUtil__sget_instance();
     return 0;
 }
 recursive fn ImageModifierUtil__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
     return 0;
 }
 recursive fn ImageModifierUtil__m_setColor_4__pOOIO(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_unusedOriginalImage: i64 = p_unusedOriginalImage;
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
@@ -64,8 +70,11 @@ recursive fn ImageModifierUtil__m_setColor_4__pOOIO(this: i64, p_unusedOriginalI
         var l_newBufferedImage: i64 = jm_getBufferedImage_1__hO(ImageModifierUtil__uget_imageUtil(this), l_image);
         if jexc != 0 { return 0; }
         var l_r: i64 = jgetf_red(l_basicColor);
+        if jexc != 0 { return 0; }
         var l_g: i64 = jgetf_green(l_basicColor);
+        if jexc != 0 { return 0; }
         var l_b: i64 = jgetf_blue(l_basicColor);
+        if jexc != 0 { return 0; }
         var l_width: i64 = jm_getWidth_0(l_image);
         if jexc != 0 { return 0; }
         var l_height: i64 = jm_getHeight_0(l_image);
@@ -78,33 +87,33 @@ recursive fn ImageModifierUtil__m_setColor_4__pOOIO(this: i64, p_unusedOriginalI
         var l_bx: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72315 = true;
+            var jfirst_N72416 = true;
             loop {
-                if !jfirst_N72315 {
+                if !jfirst_N72416 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72315 = false;
+                jfirst_N72416 = false;
                 if !jt(jb(l_index < l_width)) { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N72323 = true;
+                var jfirst_N72424 = true;
                 loop {
-                    if !jfirst_N72323 {
+                    if !jfirst_N72424 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N72323 = false;
+                    jfirst_N72424 = false;
                     if !jt(jb(l_index2 < l_height)) { break; }
-                l_colorModel = jm_getColorModel_0(l_newBufferedImage);
+                jasg(l_colorModel, jm_getColorModel_0(l_newBufferedImage));
                 if jexc != 0 { break; }
-                l_dataElements = jm_getDataElements_3__hIIN(jm_getRaster_0(l_newBufferedImage), l_index, l_index2, 0);
+                jasg(l_dataElements, jm_getDataElements_3__hIIN(jm_getRaster_0(l_newBufferedImage), l_index, l_index2, 0));
                 if jexc != 0 { break; }
-                l_ax = jm_getAlpha_1__hO(l_colorModel, l_dataElements);
+                jasg(l_ax, jm_getAlpha_1__hO(l_colorModel, l_dataElements));
                 if jexc != 0 { break; }
-                l_rx = jm_getRed_1__hO(l_colorModel, l_dataElements);
+                jasg(l_rx, jm_getRed_1__hO(l_colorModel, l_dataElements));
                 if jexc != 0 { break; }
-                l_gx = jm_getGreen_1__hO(l_colorModel, l_dataElements);
+                jasg(l_gx, jm_getGreen_1__hO(l_colorModel, l_dataElements));
                 if jexc != 0 { break; }
-                l_bx = jm_getBlue_1__hO(l_colorModel, l_dataElements);
+                jasg(l_bx, jm_getBlue_1__hO(l_colorModel, l_dataElements));
                 if jexc != 0 { break; }
                 if jt(jb((jt(jb(l_rx != 0)) || jt(jb(l_gx != 0))) || jt(jb(l_bx != 0)))) {
                     jm_setRGB_3__hIII(l_newBufferedImage, l_index, l_index2, ((((jishl(l_ax, 24)) | (jishl(l_r, 16))) | (jishl(l_g, 8))) | (l_b)));
@@ -119,6 +128,7 @@ recursive fn ImageModifierUtil__m_setColor_4__pOOIO(this: i64, p_unusedOriginalI
     return 0;
 }
 recursive fn ImageModifierUtil__m_changeColor_4__pOOIO(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_unusedOriginalImage: i64 = p_unusedOriginalImage;
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
@@ -127,8 +137,11 @@ recursive fn ImageModifierUtil__m_changeColor_4__pOOIO(this: i64, p_unusedOrigin
         if jexc != 0 { return 0; }
         var l_MAX: i64 = jd(255.0);
         var l_r: i64 = jd2f(jd(jf((jd2f(jl2d(jgetf_red(l_basicColor))))) / jf(l_MAX)));
+        if jexc != 0 { return 0; }
         var l_g: i64 = jd2f(jd(jf((jd2f(jl2d(jgetf_green(l_basicColor))))) / jf(l_MAX)));
+        if jexc != 0 { return 0; }
         var l_b: i64 = jd2f(jd(jf((jd2f(jl2d(jgetf_blue(l_basicColor))))) / jf(l_MAX)));
+        if jexc != 0 { return 0; }
         var l_width: i64 = jm_getWidth_0(l_image);
         if jexc != 0 { return 0; }
         var l_height: i64 = jm_getHeight_0(l_image);
@@ -141,37 +154,37 @@ recursive fn ImageModifierUtil__m_changeColor_4__pOOIO(this: i64, p_unusedOrigin
         var l_bx: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73609 = true;
+            var jfirst_N73876 = true;
             loop {
-                if !jfirst_N73609 {
+                if !jfirst_N73876 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73609 = false;
+                jfirst_N73876 = false;
                 if !jt(jb(l_index < l_width)) { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N73617 = true;
+                var jfirst_N73884 = true;
                 loop {
-                    if !jfirst_N73617 {
+                    if !jfirst_N73884 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N73617 = false;
+                    jfirst_N73884 = false;
                     if !jt(jb(l_index2 < l_height)) { break; }
-                l_colorModel = jm_getColorModel_0(l_newBufferedImage);
+                jasg(l_colorModel, jm_getColorModel_0(l_newBufferedImage));
                 if jexc != 0 { break; }
-                l_dataElements = jm_getDataElements_3__hIIN(jm_getRaster_0(l_newBufferedImage), l_index, l_index2, 0);
+                jasg(l_dataElements, jm_getDataElements_3__hIIN(jm_getRaster_0(l_newBufferedImage), l_index, l_index2, 0));
                 if jexc != 0 { break; }
-                l_ax = jm_getAlpha_1__hO(l_colorModel, l_dataElements);
+                jasg(l_ax, jm_getAlpha_1__hO(l_colorModel, l_dataElements));
                 if jexc != 0 { break; }
-                l_rx = jm_getRed_1__hO(l_colorModel, l_dataElements);
+                jasg(l_rx, jm_getRed_1__hO(l_colorModel, l_dataElements));
                 if jexc != 0 { break; }
-                l_gx = jm_getGreen_1__hO(l_colorModel, l_dataElements);
+                jasg(l_gx, jm_getGreen_1__hO(l_colorModel, l_dataElements));
                 if jexc != 0 { break; }
-                l_bx = jm_getBlue_1__hO(l_colorModel, l_dataElements);
+                jasg(l_bx, jm_getBlue_1__hO(l_colorModel, l_dataElements));
                 if jexc != 0 { break; }
-                l_rx = jr_d2i(jd2f(jd(jf(l_rx) * jf(l_r))));
-                l_gx = jr_d2i(jd2f(jd(jf(l_gx) * jf(l_g))));
-                l_bx = jr_d2i(jd2f(jd(jf(l_bx) * jf(l_b))));
+                l_rx = jr_d2i(jd2f(jd(jf(jd2f(jl2d(l_rx))) * jf(l_r))));
+                l_gx = jr_d2i(jd2f(jd(jf(jd2f(jl2d(l_gx))) * jf(l_g))));
+                l_bx = jr_d2i(jd2f(jd(jf(jd2f(jl2d(l_bx))) * jf(l_b))));
                 jm_setRGB_3__hIII(l_newBufferedImage, l_index, l_index2, ((((jishl(l_ax, 24)) | (jishl(l_rx, 16))) | (jishl(l_gx, 8))) | (l_bx)));
                 if jexc != 0 { break; }
                 }
@@ -183,6 +196,7 @@ recursive fn ImageModifierUtil__m_changeColor_4__pOOIO(this: i64, p_unusedOrigin
     return 0;
 }
 recursive fn ImageModifierUtil__m_setAlpha_4__pOOII(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_alphaInt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_unusedOriginalImage: i64 = p_unusedOriginalImage;
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
@@ -198,21 +212,21 @@ recursive fn ImageModifierUtil__m_setAlpha_4__pOOII(this: i64, p_unusedOriginalI
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74606 = true;
+            var jfirst_N74996 = true;
             loop {
-                if !jfirst_N74606 {
+                if !jfirst_N74996 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74606 = false;
+                jfirst_N74996 = false;
                 if !jt(jb(l_index < l_width)) { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N74614 = true;
+                var jfirst_N75004 = true;
                 loop {
-                    if !jfirst_N74614 {
+                    if !jfirst_N75004 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N74614 = false;
+                    jfirst_N75004 = false;
                     if !jt(jb(l_index2 < l_height)) { break; }
                 jm_getPixel_3__hIIA(l_raster, l_index, l_index2, ImageModifierUtil__uget_colorArray(this));
                 if jexc != 0 { break; }
@@ -229,22 +243,24 @@ recursive fn ImageModifierUtil__m_setAlpha_4__pOOII(this: i64, p_unusedOriginalI
     return 0;
 }
 recursive fn ImageModifierUtil__m_getImageArray_1__pA(this: i64, p_originalImageArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_originalImageArray: i64 = p_originalImageArray;
         loop {
             var l_newImageArray: i64 = jr_newArray(jr_alen(l_originalImageArray));
             if jexc != 0 { break; }
             var l_size: i64 = jr_alen(l_newImageArray);
+            if jexc != 0 { break; }
             var l_originalImage: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N75189 = true;
+                var jfirst_N75649 = true;
                 loop {
-                    if !jfirst_N75189 {
+                    if !jfirst_N75649 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N75189 = false;
+                    jfirst_N75649 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                l_originalImage = jr_aget(l_originalImageArray, l_index);
+                jasg(l_originalImage, jr_aget(l_originalImageArray, l_index));
                 if jexc != 0 { break; }
                 var l_image: i64 = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage));
                 if jexc != 0 { break; }
@@ -263,7 +279,7 @@ recursive fn ImageModifierUtil__m_getImageArray_1__pA(this: i64, p_originalImage
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_str("getImageArray"), l_e);
+            PreLogUtil__s_putOE_4__hSOSO(jgetf_EXCEPTION(l_commonStrings), this, jr_str("getImageArray"), l_e);
             if jexc != 0 { return 0; }
             return l_originalImageArray;
         }
@@ -271,12 +287,14 @@ recursive fn ImageModifierUtil__m_getImageArray_1__pA(this: i64, p_originalImage
     return 0;
 }
 recursive fn ImageModifierUtil__m_handleImage_3__pAIO(this: i64, p_imageArray: i64, p_index: i64, p_image: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageArray: i64 = p_imageArray;
     var l_index: i64 = p_index;
     var l_image: i64 = p_image;
     return 0;
 }
 recursive fn ImageModifierUtil__m_reset_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

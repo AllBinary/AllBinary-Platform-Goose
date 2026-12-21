@@ -18,22 +18,26 @@
 // jclass ShakeEvent extends Object
 var ShakeEvent__sinit: i64 = 0;
 recursive fn ShakeEvent__clinit() -> i64 {
-    if ShakeEvent__sinit != 0 { return 0; }
+    if jexc != 0 || ShakeEvent__sinit != 0 { return 0; }
     ShakeEvent__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ShakeEvent__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ShakeEvent__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ShakeEvent__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ShakeEvent__new_0() -> i64 {
     ShakeEvent__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ShakeEvent, jsize_ShakeEvent);
     ShakeEvent__init_0(this);
     if jexc != 0 { return 0; }

@@ -19,30 +19,35 @@
 // jfield RunnableCanvasRefreshHelper runnableCanvas
 var RunnableCanvasRefreshHelper__sinit: i64 = 0;
 recursive fn RunnableCanvasRefreshHelper__clinit() -> i64 {
-    if RunnableCanvasRefreshHelper__sinit != 0 { return 0; }
+    if jexc != 0 || RunnableCanvasRefreshHelper__sinit != 0 { return 0; }
     RunnableCanvasRefreshHelper__sinit = 1;
     Processor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RunnableCanvasRefreshHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RunnableCanvasRefreshHelper__init_1(this: i64, p_runnableCanvas: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_runnableCanvas: i64 = p_runnableCanvas;
     Processor__init_0(this);
     if jexc != 0 { return 0; }
     RunnableCanvasRefreshHelper__initFields(this);
+    if jexc != 0 { return 0; }
         RunnableCanvasRefreshHelper__uset_runnableCanvas(this, l_runnableCanvas);
     return 0;
 }
 recursive fn RunnableCanvasRefreshHelper__new_1(p_runnableCanvas: i64) -> i64 {
     RunnableCanvasRefreshHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RunnableCanvasRefreshHelper, jsize_RunnableCanvasRefreshHelper);
     RunnableCanvasRefreshHelper__init_1(this, p_runnableCanvas);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RunnableCanvasRefreshHelper__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_repaint_0(RunnableCanvasRefreshHelper__uget_runnableCanvas(this));
         if jexc != 0 { return 0; }
     return 0;

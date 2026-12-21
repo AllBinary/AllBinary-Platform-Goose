@@ -19,48 +19,54 @@
 // jfield CustomTextBoxIndexedAnimation customTextBox lastText hasChanged textChangeListener
 var CustomTextBoxIndexedAnimation__sinit: i64 = 0;
 recursive fn CustomTextBoxIndexedAnimation__clinit() -> i64 {
-    if CustomTextBoxIndexedAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || CustomTextBoxIndexedAnimation__sinit != 0 { return 0; }
     CustomTextBoxIndexedAnimation__sinit = 1;
     IndexedAnimation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimation__initFields(this: i64) -> i64 {
     CustomTextBoxIndexedAnimation__uset_lastText(this, jgetf_INIT_STRING(StringUtil__s_getInstance_0()));
     if jexc != 0 { return 0; }
     CustomTextBoxIndexedAnimation__uset_hasChanged(this, 1);
-    if jexc != 0 { return 0; }
     CustomTextBoxIndexedAnimation__uset_textChangeListener(this, TextChangeListener__s_getInstance_0());
     if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimation__init_1(this: i64, p_customTextBox: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_customTextBox: i64 = p_customTextBox;
         IndexedAnimation__init_1(this, AnimationBehavior__s_getInstance_0());
         if jexc != 0 { return 0; }
         CustomTextBoxIndexedAnimation__initFields(this);
+        if jexc != 0 { return 0; }
         CustomTextBoxIndexedAnimation__uset_customTextBox(this, l_customTextBox);
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimation__new_1(p_customTextBox: i64) -> i64 {
     CustomTextBoxIndexedAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CustomTextBoxIndexedAnimation, jsize_CustomTextBoxIndexedAnimation);
     CustomTextBoxIndexedAnimation__init_1(this, p_customTextBox);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         jm_setForegroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         jm_setBackgroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO(this: i64, p_text: i64, p_textChangeListener: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_text: i64 = p_text;
     var l_textChangeListener: i64 = p_textChangeListener;
         jm_setText_1__hS(this, l_text);
@@ -69,6 +75,7 @@ recursive fn CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO(this: 
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -79,6 +86,7 @@ recursive fn CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO(this: i64,
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimation__m_setText_1__pS(this: i64, p_text: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_text: i64 = p_text;
         if jt(jb(CustomTextBoxIndexedAnimation__uget_lastText(this) != l_text)) {
             CustomTextBoxIndexedAnimation__uset_hasChanged(this, 1);
@@ -89,10 +97,12 @@ recursive fn CustomTextBoxIndexedAnimation__m_setText_1__pS(this: i64, p_text: i
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimation__m_getText_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getString_0(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)));
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimation__m_onEventRaw_3__pIIZ(this: i64, p_keyCode: i64, p_deviceId: i64, p_repeated: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
     var l_repeated: i64 = p_repeated;
@@ -101,10 +111,12 @@ recursive fn CustomTextBoxIndexedAnimation__m_onEventRaw_3__pIIZ(this: i64, p_ke
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimation__m_getFontHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getFontHeight_0(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)));
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -113,6 +125,7 @@ recursive fn CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graph
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -120,6 +133,7 @@ recursive fn CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: i64,
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimation__m_getWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return IndexedAnimation__m_getWidth_0(this);
     return 0;
 }

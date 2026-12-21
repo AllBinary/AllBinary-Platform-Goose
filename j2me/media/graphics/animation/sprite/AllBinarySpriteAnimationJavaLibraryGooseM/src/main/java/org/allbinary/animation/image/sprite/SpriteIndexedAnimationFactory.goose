@@ -19,9 +19,10 @@
 // jfield SpriteIndexedAnimationFactory animationFactorySpriteScaleUtil basicColorArray
 var SpriteIndexedAnimationFactory__sinit: i64 = 0;
 recursive fn SpriteIndexedAnimationFactory__clinit() -> i64 {
-    if SpriteIndexedAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || SpriteIndexedAnimationFactory__sinit != 0 { return 0; }
     SpriteIndexedAnimationFactory__sinit = 1;
     BaseImageAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SpriteIndexedAnimationFactory__initFields(this: i64) -> i64 {
@@ -33,6 +34,7 @@ recursive fn SpriteIndexedAnimationFactory__initFields(this: i64) -> i64 {
 }
 recursive fn SpriteIndexedAnimationFactory__s_createCWHDXY_7__pOAIIIIO(p_image: i64, p_basicColorArray: i64, p_width: i64, p_height: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
     SpriteIndexedAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_basicColorArray: i64 = p_basicColorArray;
     var l_width: i64 = p_width;
@@ -45,6 +47,7 @@ recursive fn SpriteIndexedAnimationFactory__s_createCWHDXY_7__pOAIIIIO(p_image: 
 }
 recursive fn SpriteIndexedAnimationFactory__s_createCWH_5__pOAIIO(p_image: i64, p_basicColorArray: i64, p_width: i64, p_height: i64, p_animationBehaviorFactory: i64) -> i64 {
     SpriteIndexedAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_basicColorArray: i64 = p_basicColorArray;
     var l_width: i64 = p_width;
@@ -59,6 +62,7 @@ recursive fn SpriteIndexedAnimationFactory__s_createCWH_5__pOAIIO(p_image: i64, 
 }
 recursive fn SpriteIndexedAnimationFactory__s_createWH_4__pOIIO(p_image: i64, p_width: i64, p_height: i64, p_animationBehaviorFactory: i64) -> i64 {
     SpriteIndexedAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -67,6 +71,7 @@ recursive fn SpriteIndexedAnimationFactory__s_createWH_4__pOIIO(p_image: i64, p_
     return 0;
 }
 recursive fn SpriteIndexedAnimationFactory__init_8(this: i64, p_image: i64, p_basicColorArray: i64, p_sequenceArray: i64, p_width: i64, p_height: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_basicColorArray: i64 = p_basicColorArray;
     var l_sequenceArray: i64 = p_sequenceArray;
@@ -78,29 +83,40 @@ recursive fn SpriteIndexedAnimationFactory__init_8(this: i64, p_image: i64, p_ba
         BaseImageAnimationFactory__init_7(this, l_image, l_sequenceArray, l_width, l_height, l_dx, l_dy, l_animationBehaviorFactory);
         if jexc != 0 { return 0; }
         SpriteIndexedAnimationFactory__initFields(this);
+        if jexc != 0 { return 0; }
         SpriteIndexedAnimationFactory__uset_basicColorArray(this, l_basicColorArray);
     return 0;
 }
 recursive fn SpriteIndexedAnimationFactory__new_8(p_image: i64, p_basicColorArray: i64, p_sequenceArray: i64, p_width: i64, p_height: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
     SpriteIndexedAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SpriteIndexedAnimationFactory, jsize_SpriteIndexedAnimationFactory);
     SpriteIndexedAnimationFactory__init_8(this, p_image, p_basicColorArray, p_sequenceArray, p_width, p_height, p_dx, p_dy, p_animationBehaviorFactory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SpriteIndexedAnimationFactory__m_initHWH_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jsetf_dx(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this), ji(0 - (jishr(jgetf_width(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), 2))));
+        if jexc != 0 { return 0; }
         jsetf_dy(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this), ji(0 - (jishr(jgetf_height(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), 2))));
-        if jt(AndroidUtil__s_isAndroid_0()) {
+        if jexc != 0 { return 0; }
+        let jcond_N75229: i64 = AndroidUtil__s_isAndroid_0();
+        if jexc != 0 { return 0; }
+        if jt(jcond_N75229) {
             jsetf_dx(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this), ji(jgetf_dx(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)) + 3));
+            if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn SpriteIndexedAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_instanceId: i64 = p_instanceId;
-        var l_sprite: i64 = jm_createImage_5__hUIIII(SpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(SpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(SpriteIndexedAnimationFactory__uget_scaleProperties(this)));
+        var l_sprite: i64 = jm_createImage_5__hOIIII(SpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(SpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(SpriteIndexedAnimationFactory__uget_scaleProperties(this)));
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jgetf_dx(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)) || jt(jb(jgetf_dy(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)))) {
+        let jcond_N75493: i64 = jb(jt(jb(jgetf_dx(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)) || jt(jb(jgetf_dy(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N75493) {
             return AdjustedSpriteIndexedAnimation__new_6(l_sprite, jm_getImage_0(this), SpriteIndexedAnimationFactory__uget_basicColorArray(this), jgetf_dx(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(SpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this)));
         } else {
             return SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(this), SpriteIndexedAnimationFactory__uget_basicColorArray(this), jm_getOrCreateInstance_0(SpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this)));
@@ -108,6 +124,7 @@ recursive fn SpriteIndexedAnimationFactory__m_getInstance_1__pI(this: i64, p_ins
     return 0;
 }
 recursive fn SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
         return jm_getInstance_1__hI(this, 0);
     return 0;

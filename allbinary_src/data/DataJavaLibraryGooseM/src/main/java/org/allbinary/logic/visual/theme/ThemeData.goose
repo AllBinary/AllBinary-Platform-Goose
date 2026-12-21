@@ -20,38 +20,39 @@
 var ThemeData__sinit: i64 = 0;
 var ThemeData__sv_instance: i64 = 0;
 recursive fn ThemeData__sget_instance() -> i64 { ThemeData__clinit(); return ThemeData__sv_instance; }
-recursive fn ThemeData__sset_instance(v: i64) -> i64 { ThemeData__clinit(); ThemeData__sv_instance = v; return v; }
+recursive fn ThemeData__sset_instance(v: i64) -> i64 { ThemeData__clinit(); if jexc != 0 { return 0; } ThemeData__sv_instance = v; return v; }
 recursive fn ThemeData__clinit() -> i64 {
-    if ThemeData__sinit != 0 { return 0; }
+    if jexc != 0 || ThemeData__sinit != 0 { return 0; }
     ThemeData__sinit = 1;
     Object__clinit();
-    ThemeData__sv_instance = ThemeData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ThemeData__new_0(); if jexc != 0 { return 0; } ThemeData__sv_instance = jv; }
     return 0;
 }
 recursive fn ThemeData__initFields(this: i64) -> i64 {
     ThemeData__uset_NAME(this, jr_str("THEME_NAME"));
-    if jexc != 0 { return 0; }
     ThemeData__uset_PATH(this, jr_str("THEME_PATH"));
-    if jexc != 0 { return 0; }
     ThemeData__uset_PREVIEW_IMAGE_NAME(this, jr_str("THEME_PREVIEW_IMAGE_NAME"));
-    if jexc != 0 { return 0; }
     ThemeData__uset_PREVIEW_IMAGE_PATH(this, jr_str("THEME_PREVIEW_IMAGE_PATH"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ThemeData__s_getInstance_0() -> i64 {
     ThemeData__clinit();
+    if jexc != 0 { return 0; }
         return ThemeData__sget_instance();
     return 0;
 }
 recursive fn ThemeData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ThemeData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ThemeData__new_0() -> i64 {
     ThemeData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ThemeData, jsize_ThemeData);
     ThemeData__init_0(this);
     if jexc != 0 { return 0; }

@@ -4,21 +4,24 @@
 // jclass PathParser extends Object
 var PathParser__sinit: i64 = 0;
 recursive fn PathParser__clinit() -> i64 {
-    if PathParser__sinit != 0 { return 0; }
+    if jexc != 0 || PathParser__sinit != 0 { return 0; }
     PathParser__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PathParser__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PathParser__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return PathParser__initFields(this);
 }
 recursive fn PathParser__new_0() -> i64 {
     PathParser__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PathParser, jsize_PathParser);
     PathParser__init_0(this);
     if jexc != 0 { return 0; }
@@ -26,6 +29,7 @@ recursive fn PathParser__new_0() -> i64 {
 }
 recursive fn PathParser__s_tokenize_1__pS(p_d: i64) -> i64 {
     PathParser__clinit();
+    if jexc != 0 { return 0; }
     var l_d: i64 = p_d;
         var l_tokens: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
@@ -33,24 +37,28 @@ recursive fn PathParser__s_tokenize_1__pS(p_d: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N67749 = true;
+            var jfirst_N67761 = true;
             loop {
-                if !jfirst_N67749 {
+                if !jfirst_N67761 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N67749 = false;
-                if !jt(jb(l_i < jm_length_0(l_d))) { break; }
+                jfirst_N67761 = false;
+                let jcond_N68566: i64 = jb(l_i < jm_length_0(l_d)); if jexc != 0 || !jt(jcond_N68566) { break; }
             var l_c: i64 = jm_charAt_1__hI(l_d, l_i);
             if jexc != 0 { break; }
             if jt(jb((((jt(jb(l_c == 32)) || jt(jb(l_c == 44))) || jt(jb(l_c == 9))) || jt(jb(l_c == 10))) || jt(jb(l_c == 13)))) {
-                if jt(jb(jm_length_0(l_sb) > 0)) {
+                let jcond_N68442: i64 = jb(jm_length_0(l_sb) > 0);
+                if jexc != 0 { break; }
+                if jt(jcond_N68442) {
                     jm_add_1__hS(l_tokens, jm_toString_0(l_sb));
                     if jexc != 0 { break; }
                     jm_setLength_1__hI(l_sb, 0);
                     if jexc != 0 { break; }
                 }
             } else if jt(jb(((((((((jt(jb(l_c == 77)) || jt(jb(l_c == 109))) || jt(jb(l_c == 76))) || jt(jb(l_c == 108))) || jt(jb(l_c == 86))) || jt(jb(l_c == 118))) || jt(jb(l_c == 67))) || jt(jb(l_c == 99))) || jt(jb(l_c == 90))) || jt(jb(l_c == 122)))) {
-                if jt(jb(jm_length_0(l_sb) > 0)) {
+                let jcond_N68258: i64 = jb(jm_length_0(l_sb) > 0);
+                if jexc != 0 { break; }
+                if jt(jcond_N68258) {
                     jm_add_1__hS(l_tokens, jm_toString_0(l_sb));
                     if jexc != 0 { break; }
                     jm_setLength_1__hI(l_sb, 0);
@@ -65,7 +73,9 @@ recursive fn PathParser__s_tokenize_1__pS(p_d: i64) -> i64 {
             }
         }
         if jexc != 0 { return 0; }
-        if jt(jb(jm_length_0(l_sb) > 0)) {
+        let jcond_N68648: i64 = jb(jm_length_0(l_sb) > 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68648) {
             jm_add_1__hS(l_tokens, jm_toString_0(l_sb));
         if jexc != 0 { return 0; }
         }
@@ -78,6 +88,7 @@ recursive fn PathParser__s_tokenize_1__pS(p_d: i64) -> i64 {
 }
 recursive fn PathParser__s_parsePath_4__pSAAI(p_d: i64, p_outX: i64, p_outY: i64, p_maxPoints: i64) -> i64 {
     PathParser__clinit();
+    if jexc != 0 { return 0; }
     var l_d: i64 = p_d;
     var l_outX: i64 = p_outX;
     var l_outY: i64 = p_outY;
@@ -85,7 +96,6 @@ recursive fn PathParser__s_parsePath_4__pSAAI(p_d: i64, p_outX: i64, p_outY: i64
         var l_tokens: i64 = PathParser__s_tokenize_1__hS(l_d);
         if jexc != 0 { return 0; }
         var l_count: i64 = jr_arrayOf([0]);
-        if jexc != 0 { return 0; }
         var l_fixedPoint: i64 = FixedPoint__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_curX: i64 = 0;
@@ -93,7 +103,8 @@ recursive fn PathParser__s_parsePath_4__pSAAI(p_d: i64, p_outX: i64, p_outY: i64
         var l_startX: i64 = 0;
         var l_startY: i64 = 0;
         var l_idx: i64 = 0;
-        while jt(jb(l_idx < jr_alen(l_tokens))) {
+        loop {
+            let jcond_N73369: i64 = jb(l_idx < jr_alen(l_tokens)); if jexc != 0 || !jt(jcond_N73369) { break; }
             var l_tok: i64 = jr_aget(l_tokens, jr_postinc(l_idx));
             if jexc != 0 { break; }
             var l_cmd: i64 = jm_charAt_1__hI(l_tok, 0);
@@ -182,7 +193,8 @@ recursive fn PathParser__s_parsePath_4__pSAAI(p_d: i64, p_outX: i64, p_outY: i64
                 jr_aset(l_count, 0, ji(jr_aget(l_count, 0) + 1));
                 if jexc != 0 { break; }
             }
-            while jt(jb(jt(jb(l_idx < jr_alen(l_tokens))) && jt(jnot(PathParser__s_isCommand_1__hS(jr_aget(l_tokens, l_idx)))))) {
+            loop {
+                let jcond_N73273: i64 = jb(jt(jb(l_idx < jr_alen(l_tokens))) && jt(jnot(PathParser__s_isCommand_1__hS(jr_aget(l_tokens, l_idx))))); if jexc != 0 || !jt(jcond_N73273) { break; }
                 if jt(jb(((jt(jb(l_cmd == 77)) || jt(jb(l_cmd == 109))) || jt(jb(l_cmd == 76))) || jt(jb(l_cmd == 108)))) {
                     var l_x: i64 = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, jr_postinc(l_idx))));
                     if jexc != 0 { break; }
@@ -223,6 +235,7 @@ recursive fn PathParser__s_parsePath_4__pSAAI(p_d: i64, p_outX: i64, p_outY: i64
 }
 recursive fn PathParser__s_isCommand_1__pS(p_tok: i64) -> i64 {
     PathParser__clinit();
+    if jexc != 0 { return 0; }
     var l_tok: i64 = p_tok;
         var l_c: i64 = jm_charAt_1__hI(l_tok, 0);
         if jexc != 0 { return 0; }

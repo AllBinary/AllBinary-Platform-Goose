@@ -19,9 +19,10 @@
 // jfield CustomTextAnimation fontDebugFactory fontSize font lastText hasChanged textWidth
 var CustomTextAnimation__sinit: i64 = 0;
 recursive fn CustomTextAnimation__clinit() -> i64 {
-    if CustomTextAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || CustomTextAnimation__sinit != 0 { return 0; }
     CustomTextAnimation__sinit = 1;
     TextAnimation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTextAnimation__initFields(this: i64) -> i64 {
@@ -30,16 +31,17 @@ recursive fn CustomTextAnimation__initFields(this: i64) -> i64 {
     CustomTextAnimation__uset_lastText(this, jgetf_INIT_STRING(StringUtil__s_getInstance_0()));
     if jexc != 0 { return 0; }
     CustomTextAnimation__uset_hasChanged(this, 1);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTextAnimation__init_3(this: i64, p_text: i64, p_fontSize: i64, p_animationBehavior: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_text: i64 = p_text;
     var l_fontSize: i64 = p_fontSize;
     var l_animationBehavior: i64 = p_animationBehavior;
         TextAnimation__init_2(this, l_text, l_animationBehavior);
         if jexc != 0 { return 0; }
         CustomTextAnimation__initFields(this);
+        if jexc != 0 { return 0; }
         CustomTextAnimation__uset_fontSize(this, l_fontSize);
         CustomTextAnimation__uset_font(this, Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), l_fontSize));
         if jexc != 0 { return 0; }
@@ -47,12 +49,14 @@ recursive fn CustomTextAnimation__init_3(this: i64, p_text: i64, p_fontSize: i64
 }
 recursive fn CustomTextAnimation__new_3(p_text: i64, p_fontSize: i64, p_animationBehavior: i64) -> i64 {
     CustomTextAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CustomTextAnimation, jsize_CustomTextAnimation);
     CustomTextAnimation__init_3(this, p_text, p_fontSize, p_animationBehavior);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CustomTextAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -69,6 +73,7 @@ recursive fn CustomTextAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, 
     return 0;
 }
 recursive fn CustomTextAnimation__m_setScale_2__pDD(this: i64, p_scaleX: i64, p_scaleY: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_scaleX: i64 = p_scaleX;
     var l_scaleY: i64 = p_scaleY;
         if jt(jb(jf(l_scaleX) != jf(l_scaleY))) {
@@ -81,6 +86,7 @@ recursive fn CustomTextAnimation__m_setScale_2__pDD(this: i64, p_scaleX: i64, p_
     return 0;
 }
 recursive fn CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(this: i64, p_text: i64, p_textChangeListener: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_text: i64 = p_text;
     var l_textChangeListener: i64 = p_textChangeListener;
         TextAnimation__m_setTextWithOnMeasure_2__hSO(this, l_text, l_textChangeListener);
@@ -88,6 +94,7 @@ recursive fn CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(this: i64, p_tex
     return 0;
 }
 recursive fn CustomTextAnimation__m_setText_1__pS(this: i64, p_text: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_text: i64 = p_text;
         if jt(jb(CustomTextAnimation__uget_lastText(this) != l_text)) {
             CustomTextAnimation__uset_hasChanged(this, 1);
@@ -98,12 +105,14 @@ recursive fn CustomTextAnimation__m_setText_1__pS(this: i64, p_text: i64) -> i64
     return 0;
 }
 recursive fn CustomTextAnimation__m_getText_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CustomTextAnimation__uget_lastText(this);
     return 0;
 }
 recursive fn CustomTextAnimation__m_getWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if jt(CustomTextAnimation__uget_hasChanged(this)) {
-            CustomTextAnimation__uset_textWidth(this, jm_stringWidth_1__hU(CustomTextAnimation__uget_font(this), jr_aget(CustomTextAnimation__uget_textArrayP(this), 0)));
+            CustomTextAnimation__uset_textWidth(this, jm_stringWidth_1__hS(CustomTextAnimation__uget_font(this), jr_aget(CustomTextAnimation__uget_textArrayP(this), 0)));
             if jexc != 0 { return 0; }
             CustomTextAnimation__uset_hasChanged(this, 0);
         }
@@ -111,6 +120,7 @@ recursive fn CustomTextAnimation__m_getWidth_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn CustomTextAnimation__m_getFontHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getHeight_0(CustomTextAnimation__uget_font(this));
     return 0;
 }

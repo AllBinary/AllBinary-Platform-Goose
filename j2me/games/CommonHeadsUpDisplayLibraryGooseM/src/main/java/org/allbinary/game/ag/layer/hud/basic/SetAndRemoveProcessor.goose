@@ -19,30 +19,35 @@
 // jfield SetAndRemoveProcessor updateMeasurementProcessor
 var SetAndRemoveProcessor__sinit: i64 = 0;
 recursive fn SetAndRemoveProcessor__clinit() -> i64 {
-    if SetAndRemoveProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || SetAndRemoveProcessor__sinit != 0 { return 0; }
     SetAndRemoveProcessor__sinit = 1;
     Processor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SetAndRemoveProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SetAndRemoveProcessor__init_1(this: i64, p_updateMeasurementProcessor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_updateMeasurementProcessor: i64 = p_updateMeasurementProcessor;
     Processor__init_0(this);
     if jexc != 0 { return 0; }
     SetAndRemoveProcessor__initFields(this);
+    if jexc != 0 { return 0; }
         SetAndRemoveProcessor__uset_updateMeasurementProcessor(this, l_updateMeasurementProcessor);
     return 0;
 }
 recursive fn SetAndRemoveProcessor__new_1(p_updateMeasurementProcessor: i64) -> i64 {
     SetAndRemoveProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SetAndRemoveProcessor, jsize_SetAndRemoveProcessor);
     SetAndRemoveProcessor__init_1(this, p_updateMeasurementProcessor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SetAndRemoveProcessor__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_setAndRemoveProcess_0(SetAndRemoveProcessor__uget_updateMeasurementProcessor(this));
         if jexc != 0 { return 0; }
     return 0;

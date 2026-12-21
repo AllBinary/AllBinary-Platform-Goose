@@ -20,7 +20,7 @@
 // jabstract GroupInterface getGroupId_0
 var GroupInterface__sinit: i64 = 0;
 recursive fn GroupInterface__clinit() -> i64 {
-    if GroupInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GroupInterface__sinit != 0 { return 0; }
     GroupInterface__sinit = 1;
     return 0;
 }

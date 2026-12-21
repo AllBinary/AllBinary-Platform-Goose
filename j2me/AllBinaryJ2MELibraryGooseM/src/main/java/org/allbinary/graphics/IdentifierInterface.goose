@@ -19,7 +19,7 @@
 // jabstract IdentifierInterface getId_0
 var IdentifierInterface__sinit: i64 = 0;
 recursive fn IdentifierInterface__clinit() -> i64 {
-    if IdentifierInterface__sinit != 0 { return 0; }
+    if jexc != 0 || IdentifierInterface__sinit != 0 { return 0; }
     IdentifierInterface__sinit = 1;
     return 0;
 }

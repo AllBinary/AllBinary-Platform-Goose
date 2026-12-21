@@ -19,41 +19,46 @@
 // jfield UpsShippingModule name description
 var UpsShippingModule__sinit: i64 = 0;
 recursive fn UpsShippingModule__clinit() -> i64 {
-    if UpsShippingModule__sinit != 0 { return 0; }
+    if jexc != 0 || UpsShippingModule__sinit != 0 { return 0; }
     UpsShippingModule__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpsShippingModule__initFields(this: i64) -> i64 {
     UpsShippingModule__uset_name(this, jr_str("UPS"));
-    if jexc != 0 { return 0; }
     UpsShippingModule__uset_description(this, jr_str("Brown Mail"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpsShippingModule__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     UpsShippingModule__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpsShippingModule__new_0() -> i64 {
     UpsShippingModule__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UpsShippingModule, jsize_UpsShippingModule);
     UpsShippingModule__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UpsShippingModule__m_getCost_1__pO(this: i64, p_order: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_order: i64 = p_order;
         return Money__new_0();
     return 0;
 }
 recursive fn UpsShippingModule__m_getDescription_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return UpsShippingModule__uget_description(this);
     return 0;
 }
 recursive fn UpsShippingModule__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return UpsShippingModule__uget_name(this);
     return 0;
 }

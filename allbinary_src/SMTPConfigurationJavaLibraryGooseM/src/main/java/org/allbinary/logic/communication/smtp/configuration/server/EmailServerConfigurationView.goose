@@ -19,19 +19,22 @@
 // jfield EmailServerConfigurationView emailServerConfigurationInterface
 var EmailServerConfigurationView__sinit: i64 = 0;
 recursive fn EmailServerConfigurationView__clinit() -> i64 {
-    if EmailServerConfigurationView__sinit != 0 { return 0; }
+    if jexc != 0 || EmailServerConfigurationView__sinit != 0 { return 0; }
     EmailServerConfigurationView__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn EmailServerConfigurationView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn EmailServerConfigurationView__init_1(this: i64, p_node: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_node: i64 = p_node;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     EmailServerConfigurationView__initFields(this);
+    if jexc != 0 { return 0; }
         var l_childNodeList: i64 = jm_getChildNodes_0(l_node);
         if jexc != 0 { return 0; }
         var l_server: i64 = DomNodeHelper__s_getTextNodeValue_2__hSO(EmailServerConfigurationData__sget_SERVER(), l_childNodeList);
@@ -46,31 +49,37 @@ recursive fn EmailServerConfigurationView__init_1(this: i64, p_node: i64) -> i64
 }
 recursive fn EmailServerConfigurationView__new_1(p_node: i64) -> i64 {
     EmailServerConfigurationView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_EmailServerConfigurationView, jsize_EmailServerConfigurationView);
     EmailServerConfigurationView__init_1(this, p_node);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn EmailServerConfigurationView__init_b_1(this: i64, p_emailServerConfigurationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_emailServerConfigurationInterface: i64 = p_emailServerConfigurationInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     EmailServerConfigurationView__initFields(this);
+    if jexc != 0 { return 0; }
         EmailServerConfigurationView__uset_emailServerConfigurationInterface(this, l_emailServerConfigurationInterface);
     return 0;
 }
 recursive fn EmailServerConfigurationView__new_b_1(p_emailServerConfigurationInterface: i64) -> i64 {
     EmailServerConfigurationView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_EmailServerConfigurationView, jsize_EmailServerConfigurationView);
     EmailServerConfigurationView__init_b_1(this, p_emailServerConfigurationInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn EmailServerConfigurationView__m_getEmailConfigurationInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return EmailServerConfigurationView__uget_emailServerConfigurationInterface(this);
     return 0;
 }
 recursive fn EmailServerConfigurationView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_emailConfigurationMapping: i64 = EmailServerConfigurationMapping__new_1(EmailServerConfigurationView__uget_emailServerConfigurationInterface(this));
         if jexc != 0 { return 0; }

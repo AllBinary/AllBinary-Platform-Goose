@@ -18,37 +18,43 @@
 // jclass YAxisMathVector extends MathVector
 var YAxisMathVector__sinit: i64 = 0;
 recursive fn YAxisMathVector__clinit() -> i64 {
-    if YAxisMathVector__sinit != 0 { return 0; }
+    if jexc != 0 || YAxisMathVector__sinit != 0 { return 0; }
     YAxisMathVector__sinit = 1;
     MathVector__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn YAxisMathVector__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn YAxisMathVector__init_2(this: i64, p_magnitudeBasicDecimal: i64, p_direction: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
     var l_direction: i64 = p_direction;
         MathVector__init_2(this, l_magnitudeBasicDecimal, l_direction);
         if jexc != 0 { return 0; }
         YAxisMathVector__initFields(this);
+        if jexc != 0 { return 0; }
         jm_calculate_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn YAxisMathVector__new_2(p_magnitudeBasicDecimal: i64, p_direction: i64) -> i64 {
     YAxisMathVector__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_YAxisMathVector, jsize_YAxisMathVector);
     YAxisMathVector__init_2(this, p_magnitudeBasicDecimal, p_direction);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn YAxisMathVector__m_getResult_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return YAxisMathVector__uget_resultBasicDecimal(this);
     return 0;
 }
 recursive fn YAxisMathVector__m_calculate_0(this: i64) -> i64 {
-        var l_result: i64 = YAxisMathVectorUtil__s_calculate_2__hLI(jm_getUnscaled_0(jm_getMagnitude_0(this)), jm_getDirection_0(this));
+    if jexc != 0 { return 0; }
+        var l_result: i64 = /* junknown CONVERT */ YAxisMathVectorUtil__s_calculate_2__hLI(jm_getUnscaled_0(jm_getMagnitude_0(this)), jm_getDirection_0(this));
         if jexc != 0 { return 0; }
         YAxisMathVector__uset_resultBasicDecimal(this, BasicDecimal__new_1(l_result));
         if jexc != 0 { return 0; }

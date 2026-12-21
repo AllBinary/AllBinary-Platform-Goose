@@ -19,9 +19,10 @@
 // jfield LicenseInitInfo id serverList
 var LicenseInitInfo__sinit: i64 = 0;
 recursive fn LicenseInitInfo__clinit() -> i64 {
-    if LicenseInitInfo__sinit != 0 { return 0; }
+    if jexc != 0 || LicenseInitInfo__sinit != 0 { return 0; }
     LicenseInitInfo__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LicenseInitInfo__initFields(this: i64) -> i64 {
@@ -32,42 +33,51 @@ recursive fn LicenseInitInfo__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LicenseInitInfo__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LicenseInitInfo__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LicenseInitInfo__new_0() -> i64 {
     LicenseInitInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LicenseInitInfo, jsize_LicenseInitInfo);
     LicenseInitInfo__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LicenseInitInfo__m_getLicenseId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return LicenseInitInfo__uget_id(this);
     return 0;
 }
 recursive fn LicenseInitInfo__m_getServer_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(LicenseInitInfo__uget_serverList(this), l_index);
     return 0;
 }
 recursive fn LicenseInitInfo__m_getNumberOfServers_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_size_0(LicenseInitInfo__uget_serverList(this));
     return 0;
 }
 recursive fn LicenseInitInfo__m_setLicenseId_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         LicenseInitInfo__uset_id(this, l_value);
     return 0;
 }
 recursive fn LicenseInitInfo__m_clearServers_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_clear_0(LicenseInitInfo__uget_serverList(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LicenseInitInfo__m_setServer_2__pSI(this: i64, p_value: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
     var l_index: i64 = p_index;
         jm_addAt_2__hIS(LicenseInitInfo__uget_serverList(this), l_index, l_value);
@@ -75,18 +85,23 @@ recursive fn LicenseInitInfo__m_setServer_2__pSI(this: i64, p_value: i64, p_inde
     return 0;
 }
 recursive fn LicenseInitInfo__m_addServer_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         jm_add_1__hS(LicenseInitInfo__uget_serverList(this), l_value);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LicenseInitInfo__m_getServerList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return LicenseInitInfo__uget_serverList(this);
     return 0;
 }
 recursive fn LicenseInitInfo__m_setServerList_1__pO(this: i64, p_servers: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_servers: i64 = p_servers;
-        if jt(jb(DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0())) {
+        let jcond_N67346: i64 = jb(DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67346) {
             LicenseInitInfo__uset_serverList(this, l_servers);
         }
     return 0;

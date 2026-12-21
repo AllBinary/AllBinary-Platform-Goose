@@ -19,24 +19,27 @@
 var ModifierOpenGLESImageProcessor__sinit: i64 = 0;
 var ModifierOpenGLESImageProcessor__sv_instanceC: i64 = 0;
 recursive fn ModifierOpenGLESImageProcessor__sget_instanceC() -> i64 { ModifierOpenGLESImageProcessor__clinit(); return ModifierOpenGLESImageProcessor__sv_instanceC; }
-recursive fn ModifierOpenGLESImageProcessor__sset_instanceC(v: i64) -> i64 { ModifierOpenGLESImageProcessor__clinit(); ModifierOpenGLESImageProcessor__sv_instanceC = v; return v; }
+recursive fn ModifierOpenGLESImageProcessor__sset_instanceC(v: i64) -> i64 { ModifierOpenGLESImageProcessor__clinit(); if jexc != 0 { return 0; } ModifierOpenGLESImageProcessor__sv_instanceC = v; return v; }
 recursive fn ModifierOpenGLESImageProcessor__clinit() -> i64 {
-    if ModifierOpenGLESImageProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || ModifierOpenGLESImageProcessor__sinit != 0 { return 0; }
     ModifierOpenGLESImageProcessor__sinit = 1;
     OpenGLESImageProcessor__clinit();
-    ModifierOpenGLESImageProcessor__sv_instanceC = ModifierOpenGLESImageProcessor__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ModifierOpenGLESImageProcessor__new_0(); if jexc != 0 { return 0; } ModifierOpenGLESImageProcessor__sv_instanceC = jv; }
     return 0;
 }
 recursive fn ModifierOpenGLESImageProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ModifierOpenGLESImageProcessor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     OpenGLESImageProcessor__init_0(this);
     if jexc != 0 { return 0; }
     return ModifierOpenGLESImageProcessor__initFields(this);
 }
 recursive fn ModifierOpenGLESImageProcessor__new_0() -> i64 {
     ModifierOpenGLESImageProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ModifierOpenGLESImageProcessor, jsize_ModifierOpenGLESImageProcessor);
     ModifierOpenGLESImageProcessor__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,10 +47,12 @@ recursive fn ModifierOpenGLESImageProcessor__new_0() -> i64 {
 }
 recursive fn ModifierOpenGLESImageProcessor__s_getInstance_0() -> i64 {
     ModifierOpenGLESImageProcessor__clinit();
+    if jexc != 0 { return 0; }
         return ModifierOpenGLESImageProcessor__sget_instanceC();
     return 0;
 }
 recursive fn ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD(this: i64, p_gl: i64, p_red: i64, p_green: i64, p_blue: i64, p_alpha: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_red: i64 = p_red;
     var l_green: i64 = p_green;

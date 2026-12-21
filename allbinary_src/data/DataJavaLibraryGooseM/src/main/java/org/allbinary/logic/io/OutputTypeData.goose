@@ -20,27 +20,30 @@
 var OutputTypeData__sinit: i64 = 0;
 var OutputTypeData__sv_instance: i64 = 0;
 recursive fn OutputTypeData__sget_instance() -> i64 { OutputTypeData__clinit(); return OutputTypeData__sv_instance; }
-recursive fn OutputTypeData__sset_instance(v: i64) -> i64 { OutputTypeData__clinit(); OutputTypeData__sv_instance = v; return v; }
+recursive fn OutputTypeData__sset_instance(v: i64) -> i64 { OutputTypeData__clinit(); if jexc != 0 { return 0; } OutputTypeData__sv_instance = v; return v; }
 recursive fn OutputTypeData__clinit() -> i64 {
-    if OutputTypeData__sinit != 0 { return 0; }
+    if jexc != 0 || OutputTypeData__sinit != 0 { return 0; }
     OutputTypeData__sinit = 1;
     Object__clinit();
-    OutputTypeData__sv_instance = OutputTypeData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = OutputTypeData__new_0(); if jexc != 0 { return 0; } OutputTypeData__sv_instance = jv; }
     return 0;
 }
 recursive fn OutputTypeData__initFields(this: i64) -> i64 {
     OutputTypeData__uset_NAME(this, jr_str("OUTPUT_TYPE_NAME"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OutputTypeData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     OutputTypeData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OutputTypeData__new_0() -> i64 {
     OutputTypeData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OutputTypeData, jsize_OutputTypeData);
     OutputTypeData__init_0(this);
     if jexc != 0 { return 0; }
@@ -48,6 +51,7 @@ recursive fn OutputTypeData__new_0() -> i64 {
 }
 recursive fn OutputTypeData__s_getInstance_0() -> i64 {
     OutputTypeData__clinit();
+    if jexc != 0 { return 0; }
         return OutputTypeData__sget_instance();
     return 0;
 }

@@ -19,9 +19,10 @@
 // jfield UsersView logUtil userVector
 var UsersView__sinit: i64 = 0;
 recursive fn UsersView__clinit() -> i64 {
-    if UsersView__sinit != 0 { return 0; }
+    if jexc != 0 || UsersView__sinit != 0 { return 0; }
     UsersView__sinit = 1;
     HttpStoreComponentView__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UsersView__initFields(this: i64) -> i64 {
@@ -30,20 +31,24 @@ recursive fn UsersView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UsersView__init_1(this: i64, p_transformInfoInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
         HttpStoreComponentView__init_1(this, l_transformInfoInterface);
         if jexc != 0 { return 0; }
         UsersView__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UsersView__new_1(p_transformInfoInterface: i64) -> i64 {
     UsersView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UsersView, jsize_UsersView);
     UsersView__init_1(this, p_transformInfoInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UsersView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         loop {
             var l_usersNode: i64 = jm_createElement_1__hS(l_document, UsersData__sget_NAME());
@@ -52,12 +57,12 @@ recursive fn UsersView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N73468 = true;
+                var jfirst_N73489 = true;
                 loop {
-                    if !jfirst_N73468 {
+                    if !jfirst_N73489 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N73468 = false;
+                    jfirst_N73489 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_userInterface: i64 = jm_get_1__hI(UsersView__uget_userVector(this), l_index);
                 if jexc != 0 { break; }
@@ -79,8 +84,10 @@ recursive fn UsersView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(UsersView__uget_logUtil(this), jgetf_FAILURE(UsersView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
+            let jcond_N73874: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73874) {
+                jm_put_4__hSOSO(UsersView__uget_logUtil(this), jgetf_FAILURE(UsersView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -89,22 +96,26 @@ recursive fn UsersView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     return 0;
 }
 recursive fn UsersView__m_addDomNodeInterfaces_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_addDomNodeInterface_1__hO(this, this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UsersView__m_view_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_addDomNodeInterfaces_0(this);
             if jexc != 0 { break; }
-            return HttpStoreComponentView__m_view_0(this);
+            if true { let jrv: i64 = HttpStoreComponentView__m_view_0(this); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(UsersView__uget_logUtil(this), jgetf_EXCEPTION(UsersView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
+            let jcond_N74216: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N74216) {
+                jm_put_4__hSOSO(UsersView__uget_logUtil(this), jgetf_EXCEPTION(UsersView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);

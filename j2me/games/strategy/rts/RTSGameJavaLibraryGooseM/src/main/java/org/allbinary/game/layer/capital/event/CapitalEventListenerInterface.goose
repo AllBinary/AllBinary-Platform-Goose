@@ -18,7 +18,7 @@
 // jabstract CapitalEventListenerInterface onCapitalChangeEvent_1
 var CapitalEventListenerInterface__sinit: i64 = 0;
 recursive fn CapitalEventListenerInterface__clinit() -> i64 {
-    if CapitalEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CapitalEventListenerInterface__sinit != 0 { return 0; }
     CapitalEventListenerInterface__sinit = 1;
     return 0;
 }

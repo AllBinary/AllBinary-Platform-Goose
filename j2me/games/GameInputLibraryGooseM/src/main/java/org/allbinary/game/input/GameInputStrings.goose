@@ -20,56 +20,43 @@
 var GameInputStrings__sinit: i64 = 0;
 var GameInputStrings__sv_instance: i64 = 0;
 recursive fn GameInputStrings__sget_instance() -> i64 { GameInputStrings__clinit(); return GameInputStrings__sv_instance; }
-recursive fn GameInputStrings__sset_instance(v: i64) -> i64 { GameInputStrings__clinit(); GameInputStrings__sv_instance = v; return v; }
+recursive fn GameInputStrings__sset_instance(v: i64) -> i64 { GameInputStrings__clinit(); if jexc != 0 { return 0; } GameInputStrings__sv_instance = v; return v; }
 recursive fn GameInputStrings__clinit() -> i64 {
-    if GameInputStrings__sinit != 0 { return 0; }
+    if jexc != 0 || GameInputStrings__sinit != 0 { return 0; }
     GameInputStrings__sinit = 1;
     Object__clinit();
-    GameInputStrings__sv_instance = GameInputStrings__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = GameInputStrings__new_0(); if jexc != 0 { return 0; } GameInputStrings__sv_instance = jv; }
     return 0;
 }
 recursive fn GameInputStrings__initFields(this: i64) -> i64 {
     GameInputStrings__uset_PROCESS_INPUT(this, jr_str("processInput"));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_KEY_PRESSED(this, jr_str("keyPressed"));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_KEY_RELEASED(this, jr_str("keyReleased"));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_KEY_REPEATED(this, jr_str("keyRepeated"));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_ON_PRESS_GAME_KEY(this, jr_str("onPressGameKeyEvent"));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_ON_DOWN_GAME_KEY(this, jr_str("onDownGameKeyEvent"));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_ON_UP_GAME_KEY(this, jr_str("onUpGameKeyEvent"));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_NO_KEY(this, jr_str("Key Code Not Mapped For Game: "));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_ADD_KEY_EVENT(this, jr_str("addGameKeyEvent"));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_REMOVE_KEY_EVENT(this, jr_str("removeGameKeyEvent"));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_STRAFE_LEFT(this, jr_str("strafeLeft"));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_STRAFE_RIGHT(this, jr_str("strafeRight"));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_PROCESS_MOTION_INPUT(this, jr_str("processMotionInput"));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_UDPATE_CURRENT_TOUCH_INPUT_FACTORY(this, jr_str("updateCurrentTouchInputFactory"));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_ENABLE_PLAYER_GAME_INPUTS(this, jr_str("Enabling PlayerGameInputs: "));
-    if jexc != 0 { return 0; }
     GameInputStrings__uset_ENABLE_PLAYER_GAME_INPUT(this, jr_str("Enabling PlayerGameInput: "));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameInputStrings__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return GameInputStrings__initFields(this);
 }
 recursive fn GameInputStrings__new_0() -> i64 {
     GameInputStrings__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameInputStrings, jsize_GameInputStrings);
     GameInputStrings__init_0(this);
     if jexc != 0 { return 0; }
@@ -77,6 +64,7 @@ recursive fn GameInputStrings__new_0() -> i64 {
 }
 recursive fn GameInputStrings__s_getInstance_0() -> i64 {
     GameInputStrings__clinit();
+    if jexc != 0 { return 0; }
         return GameInputStrings__sget_instance();
     return 0;
 }

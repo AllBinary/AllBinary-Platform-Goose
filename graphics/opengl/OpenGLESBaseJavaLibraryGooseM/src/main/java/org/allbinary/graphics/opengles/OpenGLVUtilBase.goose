@@ -18,27 +18,31 @@
 // jclass OpenGLVUtilBase extends Object
 var OpenGLVUtilBase__sinit: i64 = 0;
 recursive fn OpenGLVUtilBase__clinit() -> i64 {
-    if OpenGLVUtilBase__sinit != 0 { return 0; }
+    if jexc != 0 || OpenGLVUtilBase__sinit != 0 { return 0; }
     OpenGLVUtilBase__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLVUtilBase__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OpenGLVUtilBase__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return OpenGLVUtilBase__initFields(this);
 }
 recursive fn OpenGLVUtilBase__new_0() -> i64 {
     OpenGLVUtilBase__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OpenGLVUtilBase, jsize_OpenGLVUtilBase);
     OpenGLVUtilBase__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OpenGLVUtilBase__m_glTexEnvix_4__pOIII(this: i64, p_gl: i64, p_target: i64, p_pname: i64, p_param: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
@@ -46,6 +50,7 @@ recursive fn OpenGLVUtilBase__m_glTexEnvix_4__pOIII(this: i64, p_gl: i64, p_targ
     return 0;
 }
 recursive fn OpenGLVUtilBase__m_glTexParameterix_4__pOIII(this: i64, p_gl: i64, p_target: i64, p_pname: i64, p_param: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
@@ -53,6 +58,7 @@ recursive fn OpenGLVUtilBase__m_glTexParameterix_4__pOIII(this: i64, p_gl: i64, 
     return 0;
 }
 recursive fn OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ(this: i64, p_gl: i64, p_textureId: i64, p_target: i64, p_generateMipMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_textureId: i64 = p_textureId;
     var l_target: i64 = p_target;

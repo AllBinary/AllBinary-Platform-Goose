@@ -19,15 +19,17 @@
 // jfield VectorInfo width height points totalFrames
 var VectorInfo__sinit: i64 = 0;
 recursive fn VectorInfo__clinit() -> i64 {
-    if VectorInfo__sinit != 0 { return 0; }
+    if jexc != 0 || VectorInfo__sinit != 0 { return 0; }
     VectorInfo__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn VectorInfo__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn VectorInfo__init_4(this: i64, p_width: i64, p_height: i64, p_points: i64, p_totalFrames: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_points: i64 = p_points;
@@ -35,6 +37,7 @@ recursive fn VectorInfo__init_4(this: i64, p_width: i64, p_height: i64, p_points
     Object__init_0(this);
     if jexc != 0 { return 0; }
     VectorInfo__initFields(this);
+    if jexc != 0 { return 0; }
         VectorInfo__uset_width(this, l_width);
         VectorInfo__uset_height(this, l_height);
         VectorInfo__uset_points(this, l_points);
@@ -43,43 +46,52 @@ recursive fn VectorInfo__init_4(this: i64, p_width: i64, p_height: i64, p_points
 }
 recursive fn VectorInfo__new_4(p_width: i64, p_height: i64, p_points: i64, p_totalFrames: i64) -> i64 {
     VectorInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_VectorInfo, jsize_VectorInfo);
     VectorInfo__init_4(this, p_width, p_height, p_points, p_totalFrames);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn VectorInfo__m_getWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return VectorInfo__uget_width(this);
     return 0;
 }
 recursive fn VectorInfo__m_setWidth_1__pI(this: i64, p_width: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
         VectorInfo__uset_width(this, l_width);
     return 0;
 }
 recursive fn VectorInfo__m_getHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return VectorInfo__uget_height(this);
     return 0;
 }
 recursive fn VectorInfo__m_setHeight_1__pI(this: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_height: i64 = p_height;
         VectorInfo__uset_height(this, l_height);
     return 0;
 }
 recursive fn VectorInfo__m_getPoints_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return VectorInfo__uget_points(this);
     return 0;
 }
 recursive fn VectorInfo__m_setPoints_1__pA(this: i64, p_points: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_points: i64 = p_points;
         VectorInfo__uset_points(this, l_points);
     return 0;
 }
 recursive fn VectorInfo__m_getTotalFrames_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return VectorInfo__uget_totalFrames(this);
     return 0;
 }
 recursive fn VectorInfo__m_setTotalFrames_1__pI(this: i64, p_totalFrames: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_totalFrames: i64 = p_totalFrames;
         VectorInfo__uset_totalFrames(this, l_totalFrames);
     return 0;

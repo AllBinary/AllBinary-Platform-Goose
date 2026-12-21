@@ -21,7 +21,7 @@
 // jabstract CustomItemsEntityInterface update_1
 var CustomItemsEntityInterface__sinit: i64 = 0;
 recursive fn CustomItemsEntityInterface__clinit() -> i64 {
-    if CustomItemsEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CustomItemsEntityInterface__sinit != 0 { return 0; }
     CustomItemsEntityInterface__sinit = 1;
     return 0;
 }

@@ -18,27 +18,31 @@
 // jclass BasicGeographicMapFactory extends Object
 var BasicGeographicMapFactory__sinit: i64 = 0;
 recursive fn BasicGeographicMapFactory__clinit() -> i64 {
-    if BasicGeographicMapFactory__sinit != 0 { return 0; }
+    if jexc != 0 || BasicGeographicMapFactory__sinit != 0 { return 0; }
     BasicGeographicMapFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicGeographicMapFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicGeographicMapFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return BasicGeographicMapFactory__initFields(this);
 }
 recursive fn BasicGeographicMapFactory__new_0() -> i64 {
     BasicGeographicMapFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicGeographicMapFactory, jsize_BasicGeographicMapFactory);
     BasicGeographicMapFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicGeographicMapFactory__m_getInstance_5__pOOOOO(this: i64, p_raceTrackInfo: i64, p_raceTrackData: i64, p_tiledLayerFactoryInterface: i64, p_geographicMapCellPositionFactoryInterface: i64, p_geographicMapCellTypeFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_raceTrackInfo: i64 = p_raceTrackInfo;
     var l_raceTrackData: i64 = p_raceTrackData;
     var l_tiledLayerFactoryInterface: i64 = p_tiledLayerFactoryInterface;

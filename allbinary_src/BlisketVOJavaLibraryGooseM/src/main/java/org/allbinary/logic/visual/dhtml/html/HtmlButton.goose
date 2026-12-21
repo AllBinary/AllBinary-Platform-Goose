@@ -18,22 +18,26 @@
 // jclass HtmlButton extends Object
 var HtmlButton__sinit: i64 = 0;
 recursive fn HtmlButton__clinit() -> i64 {
-    if HtmlButton__sinit != 0 { return 0; }
+    if jexc != 0 || HtmlButton__sinit != 0 { return 0; }
     HtmlButton__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlButton__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HtmlButton__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HtmlButton__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlButton__new_0() -> i64 {
     HtmlButton__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HtmlButton, jsize_HtmlButton);
     HtmlButton__init_0(this);
     if jexc != 0 { return 0; }

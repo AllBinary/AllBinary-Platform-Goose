@@ -18,22 +18,26 @@
 // jclass RequestWorkFlowFactory extends Object
 var RequestWorkFlowFactory__sinit: i64 = 0;
 recursive fn RequestWorkFlowFactory__clinit() -> i64 {
-    if RequestWorkFlowFactory__sinit != 0 { return 0; }
+    if jexc != 0 || RequestWorkFlowFactory__sinit != 0 { return 0; }
     RequestWorkFlowFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RequestWorkFlowFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RequestWorkFlowFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RequestWorkFlowFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RequestWorkFlowFactory__new_0() -> i64 {
     RequestWorkFlowFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RequestWorkFlowFactory, jsize_RequestWorkFlowFactory);
     RequestWorkFlowFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn RequestWorkFlowFactory__new_0() -> i64 {
 }
 recursive fn RequestWorkFlowFactory__s_getInstance_4__pOOOO(p_request: i64, p_response: i64, p_servletConfig: i64, p_servletContext: i64) -> i64 {
     RequestWorkFlowFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_request: i64 = p_request;
     var l_response: i64 = p_response;
     var l_servletConfig: i64 = p_servletConfig;
@@ -59,6 +64,7 @@ recursive fn RequestWorkFlowFactory__s_getInstance_4__pOOOO(p_request: i64, p_re
 }
 recursive fn RequestWorkFlowFactory__s_getInstance_2__pOO(p_hashMap: i64, p_pageContext: i64) -> i64 {
     RequestWorkFlowFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
         var l_workFlowName: i64 = jm_getParameter_1__hS(jm_getRequest_0(l_pageContext), jgetf_NAME(WorkFlowData__s_getInstance_0()));

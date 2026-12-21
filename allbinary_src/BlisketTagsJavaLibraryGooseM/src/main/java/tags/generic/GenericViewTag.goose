@@ -19,9 +19,10 @@
 // jfield GenericViewTag logUtil output file
 var GenericViewTag__sinit: i64 = 0;
 recursive fn GenericViewTag__clinit() -> i64 {
-    if GenericViewTag__sinit != 0 { return 0; }
+    if jexc != 0 || GenericViewTag__sinit != 0 { return 0; }
     GenericViewTag__sinit = 1;
     TransformTag__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GenericViewTag__initFields(this: i64) -> i64 {
@@ -30,10 +31,14 @@ recursive fn GenericViewTag__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GenericViewTag__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     TransformTag__init_0(this);
     if jexc != 0 { return 0; }
     GenericViewTag__initFields(this);
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N68713: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68713) {
             jm_putF_3__hSOS(GenericViewTag__uget_logUtil(this), jgetf_START(GenericViewTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GenericViewTag__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
@@ -41,12 +46,14 @@ recursive fn GenericViewTag__init_0(this: i64) -> i64 {
 }
 recursive fn GenericViewTag__new_0() -> i64 {
     GenericViewTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GenericViewTag, jsize_GenericViewTag);
     GenericViewTag__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GenericViewTag__m_setOutput_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         GenericViewTag__uset_output(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_NAME(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_output(this));
@@ -54,6 +61,7 @@ recursive fn GenericViewTag__m_setOutput_1__pS(this: i64, p_value: i64) -> i64 {
     return 0;
 }
 recursive fn GenericViewTag__m_setFile_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         GenericViewTag__uset_file(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this));

@@ -22,7 +22,7 @@
 // jabstract ProgressActivityInterface onTitleProgressBarSetProgress_1
 var ProgressActivityInterface__sinit: i64 = 0;
 recursive fn ProgressActivityInterface__clinit() -> i64 {
-    if ProgressActivityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ProgressActivityInterface__sinit != 0 { return 0; }
     ProgressActivityInterface__sinit = 1;
     return 0;
 }

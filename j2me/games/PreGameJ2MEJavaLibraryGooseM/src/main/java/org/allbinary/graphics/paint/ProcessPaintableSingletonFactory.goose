@@ -19,25 +19,29 @@
 var ProcessPaintableSingletonFactory__sinit: i64 = 0;
 var ProcessPaintableSingletonFactory__sv_SINGLETON: i64 = 0;
 recursive fn ProcessPaintableSingletonFactory__sget_SINGLETON() -> i64 { ProcessPaintableSingletonFactory__clinit(); return ProcessPaintableSingletonFactory__sv_SINGLETON; }
-recursive fn ProcessPaintableSingletonFactory__sset_SINGLETON(v: i64) -> i64 { ProcessPaintableSingletonFactory__clinit(); ProcessPaintableSingletonFactory__sv_SINGLETON = v; return v; }
+recursive fn ProcessPaintableSingletonFactory__sset_SINGLETON(v: i64) -> i64 { ProcessPaintableSingletonFactory__clinit(); if jexc != 0 { return 0; } ProcessPaintableSingletonFactory__sv_SINGLETON = v; return v; }
 recursive fn ProcessPaintableSingletonFactory__clinit() -> i64 {
-    if ProcessPaintableSingletonFactory__sinit != 0 { return 0; }
+    if jexc != 0 || ProcessPaintableSingletonFactory__sinit != 0 { return 0; }
     ProcessPaintableSingletonFactory__sinit = 1;
     Object__clinit();
-    ProcessPaintableSingletonFactory__sv_SINGLETON = ProcessPaintable__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ProcessPaintable__new_0(); if jexc != 0 { return 0; } ProcessPaintableSingletonFactory__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn ProcessPaintableSingletonFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ProcessPaintableSingletonFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ProcessPaintableSingletonFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ProcessPaintableSingletonFactory__new_0() -> i64 {
     ProcessPaintableSingletonFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ProcessPaintableSingletonFactory, jsize_ProcessPaintableSingletonFactory);
     ProcessPaintableSingletonFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -45,6 +49,7 @@ recursive fn ProcessPaintableSingletonFactory__new_0() -> i64 {
 }
 recursive fn ProcessPaintableSingletonFactory__s_getInstance_0() -> i64 {
     ProcessPaintableSingletonFactory__clinit();
+    if jexc != 0 { return 0; }
         return ProcessPaintableSingletonFactory__sget_SINGLETON();
     return 0;
 }

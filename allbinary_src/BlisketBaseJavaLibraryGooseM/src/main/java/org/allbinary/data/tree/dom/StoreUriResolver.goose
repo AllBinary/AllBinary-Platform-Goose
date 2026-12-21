@@ -19,9 +19,10 @@
 // jfield StoreUriResolver logUtil uriResolverStrings basicURIResolver parentTransformInfoInterface
 var StoreUriResolver__sinit: i64 = 0;
 recursive fn StoreUriResolver__clinit() -> i64 {
-    if StoreUriResolver__sinit != 0 { return 0; }
+    if jexc != 0 || StoreUriResolver__sinit != 0 { return 0; }
     StoreUriResolver__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreUriResolver__initFields(this: i64) -> i64 {
@@ -32,23 +33,27 @@ recursive fn StoreUriResolver__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreUriResolver__init_2(this: i64, p_parentTransformInfoInterface: i64, p_basicURIResolver: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_parentTransformInfoInterface: i64 = p_parentTransformInfoInterface;
     var l_basicURIResolver: i64 = p_basicURIResolver;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     StoreUriResolver__initFields(this);
+    if jexc != 0 { return 0; }
         StoreUriResolver__uset_parentTransformInfoInterface(this, l_parentTransformInfoInterface);
         StoreUriResolver__uset_basicURIResolver(this, l_basicURIResolver);
     return 0;
 }
 recursive fn StoreUriResolver__new_2(p_parentTransformInfoInterface: i64, p_basicURIResolver: i64) -> i64 {
     StoreUriResolver__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreUriResolver, jsize_StoreUriResolver);
     StoreUriResolver__init_2(this, p_parentTransformInfoInterface, p_basicURIResolver);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StoreUriResolver__m_resolve_2__pSS(this: i64, p_href: i64, p_base: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_href: i64 = p_href;
     var l_base: i64 = p_base;
         loop {
@@ -59,7 +64,9 @@ recursive fn StoreUriResolver__m_resolve_2__pSS(this: i64, p_href: i64, p_base: 
             if jexc != 0 { break; }
             var l_fileAbPath: i64 = AbFilePath__new_1(jm_toString_0(l_stringBuffer));
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N71137: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N71137) {
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jgetf_ATTEMPT(StoreUriResolver__uget_uriResolverStrings(this)));
@@ -87,7 +94,7 @@ recursive fn StoreUriResolver__m_resolve_2__pSS(this: i64, p_href: i64, p_base: 
                 jm_putF_3__hSOS(StoreUriResolver__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_RESOLVE(StoreUriResolver__uget_uriResolverStrings(this)));
                 if jexc != 0 { break; }
             }
-            return StreamSource__new_1(jm_getInputStream_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath));
+            if true { let jrv: i64 = StreamSource__new_1(jm_getInputStream_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath)); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_TransformerException)) {
@@ -106,8 +113,9 @@ recursive fn StoreUriResolver__m_resolve_2__pSS(this: i64, p_href: i64, p_base: 
     return 0;
 }
 recursive fn StoreUriResolver__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            return jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jr_str("{Store Name if Any}/{import url}"));
+            if true { let jrv: i64 = jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jr_str("{Store Name if Any}/{import url}")); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {

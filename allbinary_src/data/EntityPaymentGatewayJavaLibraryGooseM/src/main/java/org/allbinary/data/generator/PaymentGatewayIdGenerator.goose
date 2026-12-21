@@ -19,20 +19,22 @@
 // jfield PaymentGatewayIdGenerator IDFILE
 var PaymentGatewayIdGenerator__sinit: i64 = 0;
 recursive fn PaymentGatewayIdGenerator__clinit() -> i64 {
-    if PaymentGatewayIdGenerator__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentGatewayIdGenerator__sinit != 0 { return 0; }
     PaymentGatewayIdGenerator__sinit = 1;
     UniqueIdGenerator__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PaymentGatewayIdGenerator__initFields(this: i64) -> i64 {
     PaymentGatewayIdGenerator__uset_IDFILE(this, jr_str("paymentgatewayId"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PaymentGatewayIdGenerator__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     UniqueIdGenerator__init_0(this);
     if jexc != 0 { return 0; }
     PaymentGatewayIdGenerator__initFields(this);
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0());
@@ -49,6 +51,7 @@ recursive fn PaymentGatewayIdGenerator__init_0(this: i64) -> i64 {
 }
 recursive fn PaymentGatewayIdGenerator__new_0() -> i64 {
     PaymentGatewayIdGenerator__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PaymentGatewayIdGenerator, jsize_PaymentGatewayIdGenerator);
     PaymentGatewayIdGenerator__init_0(this);
     if jexc != 0 { return 0; }

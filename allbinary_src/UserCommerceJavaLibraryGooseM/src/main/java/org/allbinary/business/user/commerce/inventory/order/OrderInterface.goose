@@ -36,7 +36,7 @@
 // jabstract OrderInterface getStoreCancelComments_0
 var OrderInterface__sinit: i64 = 0;
 recursive fn OrderInterface__clinit() -> i64 {
-    if OrderInterface__sinit != 0 { return 0; }
+    if jexc != 0 || OrderInterface__sinit != 0 { return 0; }
     OrderInterface__sinit = 1;
     return 0;
 }

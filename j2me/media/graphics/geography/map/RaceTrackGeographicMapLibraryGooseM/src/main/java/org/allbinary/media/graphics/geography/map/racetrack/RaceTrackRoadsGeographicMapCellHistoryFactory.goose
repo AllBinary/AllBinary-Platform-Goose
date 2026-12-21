@@ -19,25 +19,29 @@
 var RaceTrackRoadsGeographicMapCellHistoryFactory__sinit: i64 = 0;
 var RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory: i64 = 0;
 recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__sget_geographicMapCellHistory() -> i64 { RaceTrackRoadsGeographicMapCellHistoryFactory__clinit(); return RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory; }
-recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__sset_geographicMapCellHistory(v: i64) -> i64 { RaceTrackRoadsGeographicMapCellHistoryFactory__clinit(); RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = v; return v; }
+recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__sset_geographicMapCellHistory(v: i64) -> i64 { RaceTrackRoadsGeographicMapCellHistoryFactory__clinit(); if jexc != 0 { return 0; } RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = v; return v; }
 recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__clinit() -> i64 {
-    if RaceTrackRoadsGeographicMapCellHistoryFactory__sinit != 0 { return 0; }
+    if jexc != 0 || RaceTrackRoadsGeographicMapCellHistoryFactory__sinit != 0 { return 0; }
     RaceTrackRoadsGeographicMapCellHistoryFactory__sinit = 1;
     Object__clinit();
-    RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = GeographicMapCellHistory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = GeographicMapCellHistory__new_0(); if jexc != 0 { return 0; } RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = jv; }
     return 0;
 }
 recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RaceTrackRoadsGeographicMapCellHistoryFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__new_0() -> i64 {
     RaceTrackRoadsGeographicMapCellHistoryFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RaceTrackRoadsGeographicMapCellHistoryFactory, jsize_RaceTrackRoadsGeographicMapCellHistoryFactory);
     RaceTrackRoadsGeographicMapCellHistoryFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -45,6 +49,7 @@ recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__new_0() -> i64 {
 }
 recursive fn RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0() -> i64 {
     RaceTrackRoadsGeographicMapCellHistoryFactory__clinit();
+    if jexc != 0 { return 0; }
         return RaceTrackRoadsGeographicMapCellHistoryFactory__sget_geographicMapCellHistory();
     return 0;
 }

@@ -19,44 +19,52 @@
 // jfield JOGL11 gl11
 var JOGL11__sinit: i64 = 0;
 recursive fn JOGL11__clinit() -> i64 {
-    if JOGL11__sinit != 0 { return 0; }
+    if jexc != 0 || JOGL11__sinit != 0 { return 0; }
     JOGL11__sinit = 1;
     JOGL10__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn JOGL11__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn JOGL11__init_1(this: i64, p_gl: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
         JOGL11__init_2(this, l_gl, l_gl);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn JOGL11__new_1(p_gl: i64) -> i64 {
     JOGL11__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_JOGL11, jsize_JOGL11);
     JOGL11__init_1(this, p_gl);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn JOGL11__init_2(this: i64, p_gl: i64, p_gl2: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_gl2: i64 = p_gl2;
         JOGL10__init_2(this, l_gl, l_gl2);
         if jexc != 0 { return 0; }
         JOGL11__initFields(this);
+        if jexc != 0 { return 0; }
         JOGL11__uset_gl11(this, JOGL11__u_getJOGLGL_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn JOGL11__new_2(p_gl: i64, p_gl2: i64) -> i64 {
     JOGL11__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_JOGL11, jsize_JOGL11);
     JOGL11__init_2(this, p_gl, p_gl2);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn JOGL11__m_glBindBuffer_2__pII(this: i64, p_target: i64, p_buffer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_buffer: i64 = p_buffer;
         jm_glBindBuffer_2__hII(JOGL11__uget_gl11(this), l_target, l_buffer);
@@ -64,6 +72,7 @@ recursive fn JOGL11__m_glBindBuffer_2__pII(this: i64, p_target: i64, p_buffer: i
     return 0;
 }
 recursive fn JOGL11__m_glBufferData_4__pIIOI(this: i64, p_target: i64, p_size: i64, p_data: i64, p_usage: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_size: i64 = p_size;
     var l_data: i64 = p_data;
@@ -73,6 +82,7 @@ recursive fn JOGL11__m_glBufferData_4__pIIOI(this: i64, p_target: i64, p_size: i
     return 0;
 }
 recursive fn JOGL11__m_glBufferSubData_4__pIIIO(this: i64, p_target: i64, p_offset: i64, p_size: i64, p_data: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_offset: i64 = p_offset;
     var l_size: i64 = p_size;
@@ -82,6 +92,7 @@ recursive fn JOGL11__m_glBufferSubData_4__pIIIO(this: i64, p_target: i64, p_offs
     return 0;
 }
 recursive fn JOGL11__m_glClipPlanef_3__pIAI(this: i64, p_plane: i64, p_equation: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_plane: i64 = p_plane;
     var l_equation: i64 = p_equation;
     var l_offset: i64 = p_offset;
@@ -90,6 +101,7 @@ recursive fn JOGL11__m_glClipPlanef_3__pIAI(this: i64, p_plane: i64, p_equation:
     return 0;
 }
 recursive fn JOGL11__m_glClipPlanef_2__pIO(this: i64, p_plane: i64, p_equation: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_plane: i64 = p_plane;
     var l_equation: i64 = p_equation;
         jm_glClipPlanef_2__hIO(JOGL11__uget_gl11(this), l_plane, l_equation);
@@ -97,6 +109,7 @@ recursive fn JOGL11__m_glClipPlanef_2__pIO(this: i64, p_plane: i64, p_equation: 
     return 0;
 }
 recursive fn JOGL11__m_glColor4ub_4__pIIII(this: i64, p_red: i64, p_green: i64, p_blue: i64, p_alpha: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_red: i64 = p_red;
     var l_green: i64 = p_green;
     var l_blue: i64 = p_blue;
@@ -106,6 +119,7 @@ recursive fn JOGL11__m_glColor4ub_4__pIIII(this: i64, p_red: i64, p_green: i64, 
     return 0;
 }
 recursive fn JOGL11__m_glColorPointer_4__pIIII(this: i64, p_size: i64, p_type: i64, p_stride: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_size: i64 = p_size;
     var l_type: i64 = p_type;
     var l_stride: i64 = p_stride;
@@ -115,6 +129,7 @@ recursive fn JOGL11__m_glColorPointer_4__pIIII(this: i64, p_size: i64, p_type: i
     return 0;
 }
 recursive fn JOGL11__m_glDeleteBuffers_3__pIAI(this: i64, p_n: i64, p_buffers: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_n: i64 = p_n;
     var l_buffers: i64 = p_buffers;
     var l_offset: i64 = p_offset;
@@ -123,6 +138,7 @@ recursive fn JOGL11__m_glDeleteBuffers_3__pIAI(this: i64, p_n: i64, p_buffers: i
     return 0;
 }
 recursive fn JOGL11__m_glDeleteBuffers_2__pIO(this: i64, p_n: i64, p_buffers: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_n: i64 = p_n;
     var l_buffers: i64 = p_buffers;
         jm_glDeleteBuffers_2__hIO(JOGL11__uget_gl11(this), l_n, l_buffers);
@@ -130,6 +146,7 @@ recursive fn JOGL11__m_glDeleteBuffers_2__pIO(this: i64, p_n: i64, p_buffers: i6
     return 0;
 }
 recursive fn JOGL11__m_glDrawElements_4__pIIII(this: i64, p_mode: i64, p_count: i64, p_type: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mode: i64 = p_mode;
     var l_count: i64 = p_count;
     var l_type: i64 = p_type;
@@ -139,6 +156,7 @@ recursive fn JOGL11__m_glDrawElements_4__pIIII(this: i64, p_mode: i64, p_count: 
     return 0;
 }
 recursive fn JOGL11__m_glGenBuffers_3__pIAI(this: i64, p_n: i64, p_buffers: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_n: i64 = p_n;
     var l_buffers: i64 = p_buffers;
     var l_offset: i64 = p_offset;
@@ -147,6 +165,7 @@ recursive fn JOGL11__m_glGenBuffers_3__pIAI(this: i64, p_n: i64, p_buffers: i64,
     return 0;
 }
 recursive fn JOGL11__m_glGenBuffers_2__pIO(this: i64, p_n: i64, p_buffers: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_n: i64 = p_n;
     var l_buffers: i64 = p_buffers;
         jm_glGenBuffers_2__hIO(JOGL11__uget_gl11(this), l_n, l_buffers);
@@ -154,6 +173,7 @@ recursive fn JOGL11__m_glGenBuffers_2__pIO(this: i64, p_n: i64, p_buffers: i64) 
     return 0;
 }
 recursive fn JOGL11__m_glGetBufferParameteriv_4__pIIAI(this: i64, p_target: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -163,6 +183,7 @@ recursive fn JOGL11__m_glGetBufferParameteriv_4__pIIAI(this: i64, p_target: i64,
     return 0;
 }
 recursive fn JOGL11__m_glGetBufferParameteriv_3__pIIO(this: i64, p_target: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -171,6 +192,7 @@ recursive fn JOGL11__m_glGetBufferParameteriv_3__pIIO(this: i64, p_target: i64, 
     return 0;
 }
 recursive fn JOGL11__m_glGetClipPlanef_3__pIAI(this: i64, p_pname: i64, p_eqn: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_eqn: i64 = p_eqn;
     var l_offset: i64 = p_offset;
@@ -179,6 +201,7 @@ recursive fn JOGL11__m_glGetClipPlanef_3__pIAI(this: i64, p_pname: i64, p_eqn: i
     return 0;
 }
 recursive fn JOGL11__m_glGetClipPlanef_2__pIO(this: i64, p_pname: i64, p_eqn: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_eqn: i64 = p_eqn;
         jm_glGetClipPlanef_2__hIO(JOGL11__uget_gl11(this), l_pname, l_eqn);
@@ -186,6 +209,7 @@ recursive fn JOGL11__m_glGetClipPlanef_2__pIO(this: i64, p_pname: i64, p_eqn: i6
     return 0;
 }
 recursive fn JOGL11__m_glGetFloatv_3__pIAI(this: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
     var l_offset: i64 = p_offset;
@@ -194,6 +218,7 @@ recursive fn JOGL11__m_glGetFloatv_3__pIAI(this: i64, p_pname: i64, p_params: i6
     return 0;
 }
 recursive fn JOGL11__m_glGetFloatv_2__pIO(this: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
         jm_glGetFloatv_2__hIO(JOGL11__uget_gl11(this), l_pname, l_params);
@@ -201,6 +226,7 @@ recursive fn JOGL11__m_glGetFloatv_2__pIO(this: i64, p_pname: i64, p_params: i64
     return 0;
 }
 recursive fn JOGL11__m_glGetLightfv_4__pIIAI(this: i64, p_light: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_light: i64 = p_light;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -210,6 +236,7 @@ recursive fn JOGL11__m_glGetLightfv_4__pIIAI(this: i64, p_light: i64, p_pname: i
     return 0;
 }
 recursive fn JOGL11__m_glGetLightfv_3__pIIO(this: i64, p_light: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_light: i64 = p_light;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -218,6 +245,7 @@ recursive fn JOGL11__m_glGetLightfv_3__pIIO(this: i64, p_light: i64, p_pname: i6
     return 0;
 }
 recursive fn JOGL11__m_glGetMaterialfv_4__pIIAI(this: i64, p_face: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_face: i64 = p_face;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -227,6 +255,7 @@ recursive fn JOGL11__m_glGetMaterialfv_4__pIIAI(this: i64, p_face: i64, p_pname:
     return 0;
 }
 recursive fn JOGL11__m_glGetMaterialfv_3__pIIO(this: i64, p_face: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_face: i64 = p_face;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -235,6 +264,7 @@ recursive fn JOGL11__m_glGetMaterialfv_3__pIIO(this: i64, p_face: i64, p_pname: 
     return 0;
 }
 recursive fn JOGL11__m_glGetTexEnviv_4__pIIAI(this: i64, p_env: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_env: i64 = p_env;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -244,6 +274,7 @@ recursive fn JOGL11__m_glGetTexEnviv_4__pIIAI(this: i64, p_env: i64, p_pname: i6
     return 0;
 }
 recursive fn JOGL11__m_glGetTexEnviv_3__pIIO(this: i64, p_env: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_env: i64 = p_env;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -252,6 +283,7 @@ recursive fn JOGL11__m_glGetTexEnviv_3__pIIO(this: i64, p_env: i64, p_pname: i64
     return 0;
 }
 recursive fn JOGL11__m_glGetTexParameterfv_4__pIIAI(this: i64, p_target: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -261,6 +293,7 @@ recursive fn JOGL11__m_glGetTexParameterfv_4__pIIAI(this: i64, p_target: i64, p_
     return 0;
 }
 recursive fn JOGL11__m_glGetTexParameterfv_3__pIIO(this: i64, p_target: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -269,6 +302,7 @@ recursive fn JOGL11__m_glGetTexParameterfv_3__pIIO(this: i64, p_target: i64, p_p
     return 0;
 }
 recursive fn JOGL11__m_glGetTexParameteriv_4__pIIAI(this: i64, p_target: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -278,6 +312,7 @@ recursive fn JOGL11__m_glGetTexParameteriv_4__pIIAI(this: i64, p_target: i64, p_
     return 0;
 }
 recursive fn JOGL11__m_glGetTexParameteriv_3__pIIO(this: i64, p_target: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -286,21 +321,25 @@ recursive fn JOGL11__m_glGetTexParameteriv_3__pIIO(this: i64, p_target: i64, p_p
     return 0;
 }
 recursive fn JOGL11__m_glIsBuffer_1__pI(this: i64, p_buffer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_buffer: i64 = p_buffer;
-        return jm_glIsBuffer_1__hI(JOGL11__uget_gl11(this), l_buffer);
+        return /* junknown CONVERT */ jm_glIsBuffer_1__hI(JOGL11__uget_gl11(this), l_buffer);
     return 0;
 }
 recursive fn JOGL11__m_glIsEnabled_1__pI(this: i64, p_cap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cap: i64 = p_cap;
-        return jm_glIsEnabled_1__hI(JOGL11__uget_gl11(this), l_cap);
+        return /* junknown CONVERT */ jm_glIsEnabled_1__hI(JOGL11__uget_gl11(this), l_cap);
     return 0;
 }
 recursive fn JOGL11__m_glIsTexture_1__pI(this: i64, p_texture: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_texture: i64 = p_texture;
-        return jm_glIsTexture_1__hI(JOGL11__uget_gl11(this), l_texture);
+        return /* junknown CONVERT */ jm_glIsTexture_1__hI(JOGL11__uget_gl11(this), l_texture);
     return 0;
 }
 recursive fn JOGL11__m_glNormalPointer_3__pIII(this: i64, p_type: i64, p_stride: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_type: i64 = p_type;
     var l_stride: i64 = p_stride;
     var l_offset: i64 = p_offset;
@@ -309,6 +348,7 @@ recursive fn JOGL11__m_glNormalPointer_3__pIII(this: i64, p_type: i64, p_stride:
     return 0;
 }
 recursive fn JOGL11__m_glPointParameterf_2__pID(this: i64, p_pname: i64, p_param: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_param: i64 = p_param;
         jm_glPointParameterf_2__hID(JOGL11__uget_gl11(this), l_pname, l_param);
@@ -316,6 +356,7 @@ recursive fn JOGL11__m_glPointParameterf_2__pID(this: i64, p_pname: i64, p_param
     return 0;
 }
 recursive fn JOGL11__m_glPointParameterfv_3__pIAI(this: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
     var l_offset: i64 = p_offset;
@@ -324,6 +365,7 @@ recursive fn JOGL11__m_glPointParameterfv_3__pIAI(this: i64, p_pname: i64, p_par
     return 0;
 }
 recursive fn JOGL11__m_glPointParameterfv_2__pIO(this: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
         jm_glPointParameterfv_2__hIO(JOGL11__uget_gl11(this), l_pname, l_params);
@@ -331,6 +373,7 @@ recursive fn JOGL11__m_glPointParameterfv_2__pIO(this: i64, p_pname: i64, p_para
     return 0;
 }
 recursive fn JOGL11__m_glTexCoordPointer_4__pIIII(this: i64, p_size: i64, p_type: i64, p_stride: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_size: i64 = p_size;
     var l_type: i64 = p_type;
     var l_stride: i64 = p_stride;
@@ -340,6 +383,7 @@ recursive fn JOGL11__m_glTexCoordPointer_4__pIIII(this: i64, p_size: i64, p_type
     return 0;
 }
 recursive fn JOGL11__m_glTexEnvi_3__pIII(this: i64, p_target: i64, p_pname: i64, p_param: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_param: i64 = p_param;
@@ -348,6 +392,7 @@ recursive fn JOGL11__m_glTexEnvi_3__pIII(this: i64, p_target: i64, p_pname: i64,
     return 0;
 }
 recursive fn JOGL11__m_glTexEnviv_4__pIIAI(this: i64, p_target: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -357,6 +402,7 @@ recursive fn JOGL11__m_glTexEnviv_4__pIIAI(this: i64, p_target: i64, p_pname: i6
     return 0;
 }
 recursive fn JOGL11__m_glTexEnviv_3__pIIO(this: i64, p_target: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -365,6 +411,7 @@ recursive fn JOGL11__m_glTexEnviv_3__pIIO(this: i64, p_target: i64, p_pname: i64
     return 0;
 }
 recursive fn JOGL11__m_glTexParameterfv_4__pIIAI(this: i64, p_target: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -374,6 +421,7 @@ recursive fn JOGL11__m_glTexParameterfv_4__pIIAI(this: i64, p_target: i64, p_pna
     return 0;
 }
 recursive fn JOGL11__m_glTexParameterfv_3__pIIO(this: i64, p_target: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -382,6 +430,7 @@ recursive fn JOGL11__m_glTexParameterfv_3__pIIO(this: i64, p_target: i64, p_pnam
     return 0;
 }
 recursive fn JOGL11__m_glTexParameteri_3__pIII(this: i64, p_target: i64, p_pname: i64, p_param: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_param: i64 = p_param;
@@ -390,6 +439,7 @@ recursive fn JOGL11__m_glTexParameteri_3__pIII(this: i64, p_target: i64, p_pname
     return 0;
 }
 recursive fn JOGL11__m_glTexParameteriv_4__pIIAI(this: i64, p_target: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -399,6 +449,7 @@ recursive fn JOGL11__m_glTexParameteriv_4__pIIAI(this: i64, p_target: i64, p_pna
     return 0;
 }
 recursive fn JOGL11__m_glTexParameteriv_3__pIIO(this: i64, p_target: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -407,6 +458,7 @@ recursive fn JOGL11__m_glTexParameteriv_3__pIIO(this: i64, p_target: i64, p_pnam
     return 0;
 }
 recursive fn JOGL11__m_glTexParameterxv_4__pIIAI(this: i64, p_target: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -416,6 +468,7 @@ recursive fn JOGL11__m_glTexParameterxv_4__pIIAI(this: i64, p_target: i64, p_pna
     return 0;
 }
 recursive fn JOGL11__m_glVertexPointer_4__pIIII(this: i64, p_size: i64, p_type: i64, p_stride: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_size: i64 = p_size;
     var l_type: i64 = p_type;
     var l_stride: i64 = p_stride;

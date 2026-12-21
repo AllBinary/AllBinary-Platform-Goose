@@ -20,7 +20,7 @@
 // jabstract GameInputInterface initInputProcessors_0
 var GameInputInterface__sinit: i64 = 0;
 recursive fn GameInputInterface__clinit() -> i64 {
-    if GameInputInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GameInputInterface__sinit != 0 { return 0; }
     GameInputInterface__sinit = 1;
     return 0;
 }

@@ -19,30 +19,35 @@
 // jfield EndGamePaintable gameCanvas
 var EndGamePaintable__sinit: i64 = 0;
 recursive fn EndGamePaintable__clinit() -> i64 {
-    if EndGamePaintable__sinit != 0 { return 0; }
+    if jexc != 0 || EndGamePaintable__sinit != 0 { return 0; }
     EndGamePaintable__sinit = 1;
     Paintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn EndGamePaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn EndGamePaintable__init_1(this: i64, p_gameCanvas: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameCanvas: i64 = p_gameCanvas;
     Paintable__init_0(this);
     if jexc != 0 { return 0; }
     EndGamePaintable__initFields(this);
+    if jexc != 0 { return 0; }
         EndGamePaintable__uset_gameCanvas(this, l_gameCanvas);
     return 0;
 }
 recursive fn EndGamePaintable__new_1(p_gameCanvas: i64) -> i64 {
     EndGamePaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_EndGamePaintable, jsize_EndGamePaintable);
     EndGamePaintable__init_1(this, p_gameCanvas);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn EndGamePaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_paintGameOver_1__hO(EndGamePaintable__uget_gameCanvas(this), l_graphics);
         if jexc != 0 { return 0; }

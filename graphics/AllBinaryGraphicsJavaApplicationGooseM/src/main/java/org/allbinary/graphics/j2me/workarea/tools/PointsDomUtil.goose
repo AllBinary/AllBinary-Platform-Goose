@@ -20,36 +20,33 @@
 var PointsDomUtil__sinit: i64 = 0;
 var PointsDomUtil__sv_instance: i64 = 0;
 recursive fn PointsDomUtil__sget_instance() -> i64 { PointsDomUtil__clinit(); return PointsDomUtil__sv_instance; }
-recursive fn PointsDomUtil__sset_instance(v: i64) -> i64 { PointsDomUtil__clinit(); PointsDomUtil__sv_instance = v; return v; }
+recursive fn PointsDomUtil__sset_instance(v: i64) -> i64 { PointsDomUtil__clinit(); if jexc != 0 { return 0; } PointsDomUtil__sv_instance = v; return v; }
 recursive fn PointsDomUtil__clinit() -> i64 {
-    if PointsDomUtil__sinit != 0 { return 0; }
+    if jexc != 0 || PointsDomUtil__sinit != 0 { return 0; }
     PointsDomUtil__sinit = 1;
     Object__clinit();
-    PointsDomUtil__sv_instance = PointsDomUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = PointsDomUtil__new_0(); if jexc != 0 { return 0; } PointsDomUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn PointsDomUtil__initFields(this: i64) -> i64 {
     PointsDomUtil__uset_LINES(this, jr_str("lines"));
-    if jexc != 0 { return 0; }
     PointsDomUtil__uset_POINTONE(this, jr_str("pointOne"));
-    if jexc != 0 { return 0; }
     PointsDomUtil__uset_POINTTWO(this, jr_str("pointTwo"));
-    if jexc != 0 { return 0; }
     PointsDomUtil__uset_ROTATEDPOINTONE(this, jr_str("rotatedPointOne"));
-    if jexc != 0 { return 0; }
     PointsDomUtil__uset_ROTATEDPOINTTWO(this, jr_str("rotatedPointTwo"));
-    if jexc != 0 { return 0; }
     PointsDomUtil__uset_LINE(this, jr_str("line"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PointsDomUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return PointsDomUtil__initFields(this);
 }
 recursive fn PointsDomUtil__new_0() -> i64 {
     PointsDomUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PointsDomUtil, jsize_PointsDomUtil);
     PointsDomUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -57,13 +54,15 @@ recursive fn PointsDomUtil__new_0() -> i64 {
 }
 recursive fn PointsDomUtil__s_getInstance_0() -> i64 {
     PointsDomUtil__clinit();
+    if jexc != 0 { return 0; }
         return PointsDomUtil__sget_instance();
     return 0;
 }
 recursive fn PointsDomUtil__m_toDom_2__pOO(this: i64, p_canvasDom: i64, p_pointVector: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_canvasDom: i64 = p_canvasDom;
     var l_pointVector: i64 = p_pointVector;
-        var l_tempPointVector: i64 = jm_doTransforms_3__hOOU(PointsUtil__s_getInstance_0(), l_pointVector, Double__new_1(jm_getAngle_0(l_canvasDom)), jm_createXY_2__hUU(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(l_canvasDom)), jm_getHeight_0(jm_getDimension_0(l_canvasDom))));
+        var l_tempPointVector: i64 = jm_doTransforms_3__hOOO(PointsUtil__s_getInstance_0(), l_pointVector, Double__new_1(jm_getAngle_0(l_canvasDom)), jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(l_canvasDom)), jm_getHeight_0(jm_getDimension_0(l_canvasDom))));
         if jexc != 0 { return 0; }
         var l_document: i64 = WorkAreaJPanel__s_getDocument_0();
         if jexc != 0 { return 0; }
@@ -77,9 +76,9 @@ recursive fn PointsDomUtil__m_toDom_2__pOO(this: i64, p_canvasDom: i64, p_pointV
         var l_rotatedFirstPoint: i64 = 0;
         var l_index: i64 = 0;
         if jt(jb(jt(jb(l_index < l_size)) && jt(jb(l_index < l_size2)))) {
-            l_rotatedFirstPoint = jm_get_1__hI(l_tempPointVector, l_index);
+            jasg(l_rotatedFirstPoint, jm_get_1__hI(l_tempPointVector, l_index));
             if jexc != 0 { return 0; }
-            l_firstPoint = jm_get_1__hI(l_pointVector, l_index);
+            jasg(l_firstPoint, jm_get_1__hI(l_pointVector, l_index));
             if jexc != 0 { return 0; }
             l_index = ji(l_index + 1);
         }
@@ -117,6 +116,7 @@ recursive fn PointsDomUtil__m_toDom_2__pOO(this: i64, p_canvasDom: i64, p_pointV
     return 0;
 }
 recursive fn PointsDomUtil__m_getPointNode_2__pOS(this: i64, p_point: i64, p_pointName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_point: i64 = p_point;
     var l_pointName: i64 = p_pointName;
         var l_document: i64 = WorkAreaJPanel__s_getDocument_0();

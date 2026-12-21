@@ -20,7 +20,7 @@
 // jabstract GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory size_0
 var GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit: i64 = 0;
 recursive fn GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__clinit() -> i64 {
-    if GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 || GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit != 0 { return 0; }
     GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory__sinit = 1;
     return 0;
 }

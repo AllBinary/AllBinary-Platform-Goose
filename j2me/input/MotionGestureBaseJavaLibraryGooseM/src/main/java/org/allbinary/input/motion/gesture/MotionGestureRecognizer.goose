@@ -19,9 +19,10 @@
 // jfield MotionGestureRecognizer logUtil j2seMath origin previous intermediate line motionGesturesHandler movedMotionGesturesHandler scrolledMotionGesturesHandler motionEventCircularPool
 var MotionGestureRecognizer__sinit: i64 = 0;
 recursive fn MotionGestureRecognizer__clinit() -> i64 {
-    if MotionGestureRecognizer__sinit != 0 { return 0; }
+    if jexc != 0 || MotionGestureRecognizer__sinit != 0 { return 0; }
     MotionGestureRecognizer__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MotionGestureRecognizer__initFields(this: i64) -> i64 {
@@ -32,18 +33,18 @@ recursive fn MotionGestureRecognizer__initFields(this: i64) -> i64 {
     MotionGestureRecognizer__uset_origin(this, jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()));
     if jexc != 0 { return 0; }
     MotionGestureRecognizer__uset_previous(this, MotionGestureRecognizer__uget_origin(this));
-    if jexc != 0 { return 0; }
     MotionGestureRecognizer__uset_intermediate(this, MotionGestureRecognizer__uget_origin(this));
-    if jexc != 0 { return 0; }
     MotionGestureRecognizer__uset_line(this, Line__new_2(MotionGestureRecognizer__uget_origin(this), MotionGestureRecognizer__uget_origin(this)));
     if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MotionGestureRecognizer__init_1(this: i64, p_id: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_id: i64 = p_id;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MotionGestureRecognizer__initFields(this);
+    if jexc != 0 { return 0; }
         MotionGestureRecognizer__uset_motionEventCircularPool(this, MotionEventCircularPool__s_createPool_1__hI(l_id));
         if jexc != 0 { return 0; }
         var l_motionGesturesHandler: i64 = BasicEventHandler__new_0();
@@ -51,11 +52,11 @@ recursive fn MotionGestureRecognizer__init_1(this: i64, p_id: i64) -> i64 {
         var l_movedMotionGesturesHandler: i64 = l_motionGesturesHandler;
         var l_scrolledMotionGesturesHandler: i64 = l_motionGesturesHandler;
         loop {
-            l_motionGesturesHandler = BasicMotionGesturesHandler__s_getInstance_0();
+            jasg(l_motionGesturesHandler, BasicMotionGesturesHandler__s_getInstance_0());
             if jexc != 0 { break; }
-            l_movedMotionGesturesHandler = MovedMotionGesturesHandler__s_getInstance_0();
+            jasg(l_movedMotionGesturesHandler, MovedMotionGesturesHandler__s_getInstance_0());
             if jexc != 0 { break; }
-            l_scrolledMotionGesturesHandler = ScrolledMotionGesturesHandler__s_getInstance_0();
+            jasg(l_scrolledMotionGesturesHandler, ScrolledMotionGesturesHandler__s_getInstance_0());
             if jexc != 0 { break; }
             break;
         }
@@ -64,7 +65,7 @@ recursive fn MotionGestureRecognizer__init_1(this: i64, p_id: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(MotionGestureRecognizer__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+            jm_put_4__hSOSO(MotionGestureRecognizer__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -75,18 +76,20 @@ recursive fn MotionGestureRecognizer__init_1(this: i64, p_id: i64) -> i64 {
 }
 recursive fn MotionGestureRecognizer__new_1(p_id: i64) -> i64 {
     MotionGestureRecognizer__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MotionGestureRecognizer, jsize_MotionGestureRecognizer);
     MotionGestureRecognizer__init_1(this, p_id);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(this: i64, p_current: i64, p_deviceId: i64, p_button: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_current: i64 = p_current;
     var l_deviceId: i64 = p_deviceId;
     var l_button: i64 = p_button;
         MotionGestureRecognizer__uset_intermediate(this, MotionGestureRecognizer__uget_origin(this));
         MotionGestureRecognizer__uset_previous(this, MotionGestureRecognizer__uget_origin(this));
-        var l_event: i64 = jm_getInstance_1__hU(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0()));
+        var l_event: i64 = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         jm_setPreviousPoint_1__hO(l_event, MotionGestureRecognizer__uget_previous(this));
         if jexc != 0 { return 0; }
@@ -98,10 +101,11 @@ recursive fn MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(this: 
     return 0;
 }
 recursive fn MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(this: i64, p_current: i64, p_deviceId: i64, p_button: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_current: i64 = p_current;
     var l_deviceId: i64 = p_deviceId;
     var l_button: i64 = p_button;
-        var l_event: i64 = jm_getInstance_1__hU(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()));
+        var l_event: i64 = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         jm_setPreviousPoint_1__hO(l_event, MotionGestureRecognizer__uget_previous(this));
         if jexc != 0 { return 0; }
@@ -113,6 +117,7 @@ recursive fn MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(this:
     return 0;
 }
 recursive fn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this: i64, p_current: i64, p_deviceId: i64, p_buttonMask: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_current: i64 = p_current;
     var l_deviceId: i64 = p_deviceId;
     var l_buttonMask: i64 = p_buttonMask;
@@ -127,52 +132,77 @@ recursive fn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this: 
         if jexc != 0 { return 0; }
         var l_minimumMotionGesture: i64 = jm_getMinimumMotionGesture_0(MotionGestureConfigurationFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this)))) < l_minimumMotionGesture)) && jt(jb(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this)))) < l_minimumMotionGesture)))) {
+        let jcond_N72779: i64 = jb(jt(jb(jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture))))) && jt(jb(jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture))))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72779) {
             MotionGestureRecognizer__uset_intermediate(this, l_current);
             return 0;
         }
         var l_gradient: i64 = jm_getGradient_0(MotionGestureRecognizer__uget_line(this));
         if jexc != 0 { return 0; }
-        var l_absGradient: i64 = jl2d(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(l_gradient)));
+        var l_absGradient: i64 = jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(l_gradient));
         if jexc != 0 { return 0; }
         var l_conf: i64 = MotionGestureConfigurationFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_touchMotionGestureFactory: i64 = TouchMotionGestureFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_newMotionGesture: i64 = jgetf_NO_MOTION(l_touchMotionGestureFactory);
+        if jexc != 0 { return 0; }
         var l_diagonalToleranceHigher: i64 = jd(12.0);
         var l_diagonalToleranceLower: i64 = jd(12.0);
-        if jt(jm_isDiagonalMotionGestureAllowed_0(l_conf)) {
-            l_diagonalToleranceHigher = jl2d((ji(90 - jm_getDiagonalTolerance_0(l_conf))));
+        let jcond_N73337: i64 = jm_isDiagonalMotionGestureAllowed_0(l_conf);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N73337) {
+            jasg(l_diagonalToleranceHigher, jl2d((ji(90 - jm_getDiagonalTolerance_0(l_conf)))));
             if jexc != 0 { return 0; }
-            l_diagonalToleranceLower = jl2d(jm_getDiagonalTolerance_0(l_conf));
+            jasg(l_diagonalToleranceLower, jl2d(jm_getDiagonalTolerance_0(l_conf)));
             if jexc != 0 { return 0; }
         }
-        if jt(jb(jf(l_absGradient) > jf(Math__s_tan_1(Math__s_toRadians_1(l_diagonalToleranceHigher))))) {
-            if jt(jb(jf(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this))) > jf(jd(0.0)))) {
-                l_newMotionGesture = jgetf_UP(l_touchMotionGestureFactory);
+        let jcond_N73483: i64 = jb(jf(l_absGradient) > jf(Math__s_tan_1(Math__s_toRadians_1(l_diagonalToleranceHigher))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N73483) {
+            let jcond_N74111: i64 = jb(jf(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this))) > jf(jd(0.0)));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N74111) {
+                jasg(l_newMotionGesture, jgetf_UP(l_touchMotionGestureFactory));
+                if jexc != 0 { return 0; }
             } else {
-                l_newMotionGesture = jgetf_DOWN(l_touchMotionGestureFactory);
+                jasg(l_newMotionGesture, jgetf_DOWN(l_touchMotionGestureFactory));
+                if jexc != 0 { return 0; }
             }
         } else {
-            if jt(jb(jf(l_absGradient) < jf(Math__s_tan_1(Math__s_toRadians_1(l_diagonalToleranceLower))))) {
-                if jt(jb(jf(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))) > jf(jd(0.0)))) {
-                    l_newMotionGesture = jgetf_LEFT(l_touchMotionGestureFactory);
+            let jcond_N73559: i64 = jb(jf(l_absGradient) < jf(Math__s_tan_1(Math__s_toRadians_1(l_diagonalToleranceLower))));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73559) {
+                let jcond_N73965: i64 = jb(jf(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))) > jf(jd(0.0)));
+                if jexc != 0 { return 0; }
+                if jt(jcond_N73965) {
+                    jasg(l_newMotionGesture, jgetf_LEFT(l_touchMotionGestureFactory));
+                    if jexc != 0 { return 0; }
                 } else {
-                    l_newMotionGesture = jgetf_RIGHT(l_touchMotionGestureFactory);
+                    jasg(l_newMotionGesture, jgetf_RIGHT(l_touchMotionGestureFactory));
+                    if jexc != 0 { return 0; }
                 }
             } else {
                 if jt(jb(jf(l_gradient) > jf(jd(0.0)))) {
-                    if jt(jb(jf(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))) > jf(jd(0.0)))) {
-                        l_newMotionGesture = jgetf_DIAGONAL_UP_LEFT(l_touchMotionGestureFactory);
+                    let jcond_N73811: i64 = jb(jf(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))) > jf(jd(0.0)));
+                    if jexc != 0 { return 0; }
+                    if jt(jcond_N73811) {
+                        jasg(l_newMotionGesture, jgetf_DIAGONAL_UP_LEFT(l_touchMotionGestureFactory));
+                        if jexc != 0 { return 0; }
                     } else {
-                        l_newMotionGesture = jgetf_DIAGONAL_DOWN_RIGHT(l_touchMotionGestureFactory);
+                        jasg(l_newMotionGesture, jgetf_DIAGONAL_DOWN_RIGHT(l_touchMotionGestureFactory));
+                        if jexc != 0 { return 0; }
                     }
                 } else {
-                    if jt(jb(jf(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))) > jf(jd(0.0)))) {
-                        l_newMotionGesture = jgetf_DIAGONAL_DOWN_LEFT(l_touchMotionGestureFactory);
+                    let jcond_N73664: i64 = jb(jf(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))) > jf(jd(0.0)));
+                    if jexc != 0 { return 0; }
+                    if jt(jcond_N73664) {
+                        jasg(l_newMotionGesture, jgetf_DIAGONAL_DOWN_LEFT(l_touchMotionGestureFactory));
+                        if jexc != 0 { return 0; }
                     } else {
-                        l_newMotionGesture = jgetf_DIAGONAL_UP_RIGHT(l_touchMotionGestureFactory);
+                        jasg(l_newMotionGesture, jgetf_DIAGONAL_UP_RIGHT(l_touchMotionGestureFactory));
+                        if jexc != 0 { return 0; }
                     }
                 }
             }
@@ -191,10 +221,11 @@ recursive fn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this: 
     return 0;
 }
 recursive fn MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(this: i64, p_current: i64, p_deviceId: i64, p_button: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_current: i64 = p_current;
     var l_deviceId: i64 = p_deviceId;
     var l_button: i64 = p_button;
-        var l_event: i64 = jm_getInstance_1__hU(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()));
+        var l_event: i64 = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         jm_setPreviousPoint_1__hO(l_event, MotionGestureRecognizer__uget_previous(this));
         if jexc != 0 { return 0; }
@@ -206,16 +237,20 @@ recursive fn MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(this: i6
     return 0;
 }
 recursive fn MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII(this: i64, p_current: i64, p_deviceId: i64, p_button: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_current: i64 = p_current;
     var l_deviceId: i64 = p_deviceId;
     var l_button: i64 = p_button;
         var l_touchMotionGestureFactory: i64 = TouchMotionGestureFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_newMotionGesture: i64 = jgetf_NO_MOTION(l_touchMotionGestureFactory);
+        if jexc != 0 { return 0; }
         if jt(jb(l_button > 0)) {
-            l_newMotionGesture = jgetf_SCROLL_UP(l_touchMotionGestureFactory);
+            jasg(l_newMotionGesture, jgetf_SCROLL_UP(l_touchMotionGestureFactory));
+            if jexc != 0 { return 0; }
         } else if jt(jb(l_button < 0)) {
-            l_newMotionGesture = jgetf_SCROLL_DOWN(l_touchMotionGestureFactory);
+            jasg(l_newMotionGesture, jgetf_SCROLL_DOWN(l_touchMotionGestureFactory));
+            if jexc != 0 { return 0; }
         }
         var l_event: i64 = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture);
         if jexc != 0 { return 0; }
@@ -229,6 +264,7 @@ recursive fn MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII(this:
     return 0;
 }
 recursive fn MotionGestureRecognizer__m_getMotionGesturesHandler_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return MotionGestureRecognizer__uget_motionGesturesHandler(this);
     return 0;
 }

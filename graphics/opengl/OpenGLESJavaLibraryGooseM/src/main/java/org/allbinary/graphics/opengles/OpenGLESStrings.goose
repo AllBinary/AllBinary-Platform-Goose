@@ -18,33 +18,38 @@
 // jclass OpenGLESStrings extends Object
 var OpenGLESStrings__sinit: i64 = 0;
 recursive fn OpenGLESStrings__clinit() -> i64 {
-    if OpenGLESStrings__sinit != 0 { return 0; }
+    if jexc != 0 || OpenGLESStrings__sinit != 0 { return 0; }
     OpenGLESStrings__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESStrings__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OpenGLESStrings__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return OpenGLESStrings__initFields(this);
 }
 recursive fn OpenGLESStrings__new_0() -> i64 {
     OpenGLESStrings__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OpenGLESStrings, jsize_OpenGLESStrings);
     OpenGLESStrings__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OpenGLESStrings__m_set_1__pO(this: i64, p_gl: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESStrings__m_initFont_3__pOII(this: i64, p_gl: i64, p_width: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -53,6 +58,7 @@ recursive fn OpenGLESStrings__m_initFont_3__pOII(this: i64, p_gl: i64, p_width: 
     return 0;
 }
 recursive fn OpenGLESStrings__m_update_3__pOII(this: i64, p_gl: i64, p_width: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -61,6 +67,7 @@ recursive fn OpenGLESStrings__m_update_3__pOII(this: i64, p_gl: i64, p_width: i6
     return 0;
 }
 recursive fn OpenGLESStrings__m_drawChar_6__pOOCIII(this: i64, p_gl: i64, p_graphics: i64, p_character: i64, p_x: i64, p_y: i64, p_anchor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_graphics: i64 = p_graphics;
     var l_character: i64 = p_character;
@@ -72,6 +79,7 @@ recursive fn OpenGLESStrings__m_drawChar_6__pOOCIII(this: i64, p_gl: i64, p_grap
     return 0;
 }
 recursive fn OpenGLESStrings__m_drawChars_8__pOOAIIIII(this: i64, p_gl: i64, p_graphics: i64, p_data: i64, p_offset: i64, p_length: i64, p_x: i64, p_y: i64, p_anchor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_graphics: i64 = p_graphics;
     var l_data: i64 = p_data;
@@ -85,6 +93,7 @@ recursive fn OpenGLESStrings__m_drawChars_8__pOOAIIIII(this: i64, p_gl: i64, p_g
     return 0;
 }
 recursive fn OpenGLESStrings__m_drawString_6__pOOSIII(this: i64, p_gl: i64, p_graphics: i64, p_string: i64, p_x: i64, p_y: i64, p_anchor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_graphics: i64 = p_graphics;
     var l_string: i64 = p_string;
@@ -96,6 +105,7 @@ recursive fn OpenGLESStrings__m_drawString_6__pOOSIII(this: i64, p_gl: i64, p_gr
     return 0;
 }
 recursive fn OpenGLESStrings__m_drawSubstring_8__pOOSIIIII(this: i64, p_gl: i64, p_graphics: i64, p_string: i64, p_offset: i64, p_len: i64, p_x: i64, p_y: i64, p_anchor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_graphics: i64 = p_graphics;
     var l_string: i64 = p_string;
@@ -109,12 +119,14 @@ recursive fn OpenGLESStrings__m_drawSubstring_8__pOOSIIIII(this: i64, p_gl: i64,
     return 0;
 }
 recursive fn OpenGLESStrings__m_charWidth_1__pC(this: i64, p_ch: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ch: i64 = p_ch;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESStrings__m_charsWidth_3__pAII(this: i64, p_ch: i64, p_offset: i64, p_length: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ch: i64 = p_ch;
     var l_offset: i64 = p_offset;
     var l_length: i64 = p_length;
@@ -123,12 +135,14 @@ recursive fn OpenGLESStrings__m_charsWidth_3__pAII(this: i64, p_ch: i64, p_offse
     return 0;
 }
 recursive fn OpenGLESStrings__m_stringWidth_1__pS(this: i64, p_string: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_string: i64 = p_string;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESStrings__m_stringWidth_3__pSII(this: i64, p_string: i64, p_offset: i64, p_len: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_string: i64 = p_string;
     var l_offset: i64 = p_offset;
     var l_len: i64 = p_len;

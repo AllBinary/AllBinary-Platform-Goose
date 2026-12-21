@@ -19,7 +19,7 @@
 // jabstract InputAutomationRobotServiceInterface getInputRobotInterfaceArray_0
 var InputAutomationRobotServiceInterface__sinit: i64 = 0;
 recursive fn InputAutomationRobotServiceInterface__clinit() -> i64 {
-    if InputAutomationRobotServiceInterface__sinit != 0 { return 0; }
+    if jexc != 0 || InputAutomationRobotServiceInterface__sinit != 0 { return 0; }
     InputAutomationRobotServiceInterface__sinit = 1;
     return 0;
 }

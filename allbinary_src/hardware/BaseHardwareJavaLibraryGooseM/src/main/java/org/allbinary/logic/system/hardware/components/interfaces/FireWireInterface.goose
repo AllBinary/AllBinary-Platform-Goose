@@ -18,7 +18,7 @@
 // jinterface FireWireInterface
 var FireWireInterface__sinit: i64 = 0;
 recursive fn FireWireInterface__clinit() -> i64 {
-    if FireWireInterface__sinit != 0 { return 0; }
+    if jexc != 0 || FireWireInterface__sinit != 0 { return 0; }
     FireWireInterface__sinit = 1;
     return 0;
 }

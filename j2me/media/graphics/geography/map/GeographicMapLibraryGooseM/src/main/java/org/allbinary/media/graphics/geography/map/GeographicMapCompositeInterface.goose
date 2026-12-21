@@ -21,7 +21,7 @@
 // jabstract GeographicMapCompositeInterface setGeographicMapInterface_1
 var GeographicMapCompositeInterface__sinit: i64 = 0;
 recursive fn GeographicMapCompositeInterface__clinit() -> i64 {
-    if GeographicMapCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GeographicMapCompositeInterface__sinit != 0 { return 0; }
     GeographicMapCompositeInterface__sinit = 1;
     return 0;
 }

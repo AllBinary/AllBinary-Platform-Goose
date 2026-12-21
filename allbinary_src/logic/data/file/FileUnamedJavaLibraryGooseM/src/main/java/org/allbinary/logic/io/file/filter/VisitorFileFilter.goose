@@ -19,30 +19,35 @@
 // jfield VisitorFileFilter booleanVisitorInterface
 var VisitorFileFilter__sinit: i64 = 0;
 recursive fn VisitorFileFilter__clinit() -> i64 {
-    if VisitorFileFilter__sinit != 0 { return 0; }
+    if jexc != 0 || VisitorFileFilter__sinit != 0 { return 0; }
     VisitorFileFilter__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn VisitorFileFilter__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn VisitorFileFilter__init_1(this: i64, p_booleanVisitorInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_booleanVisitorInterface: i64 = p_booleanVisitorInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     VisitorFileFilter__initFields(this);
+    if jexc != 0 { return 0; }
         VisitorFileFilter__uset_booleanVisitorInterface(this, l_booleanVisitorInterface);
     return 0;
 }
 recursive fn VisitorFileFilter__new_1(p_booleanVisitorInterface: i64) -> i64 {
     VisitorFileFilter__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_VisitorFileFilter, jsize_VisitorFileFilter);
     VisitorFileFilter__init_1(this, p_booleanVisitorInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn VisitorFileFilter__m_accept_1__pO__xFile(this: i64, p_file: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_file: i64 = p_file;
         var l_abFile: i64 = FileWrapperUtil__s_wrapFile_1__hO(l_file);
         if jexc != 0 { return 0; }
@@ -52,6 +57,7 @@ recursive fn VisitorFileFilter__m_accept_1__pO__xFile(this: i64, p_file: i64) ->
     return 0;
 }
 recursive fn VisitorFileFilter__m_accept_1__pO__xAbFile(this: i64, p_file: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_file: i64 = p_file;
         var l_isFileAcceptable: i64 = jm_booleanValue_0((jm_visit_1__hO(VisitorFileFilter__uget_booleanVisitorInterface(this), l_file)));
         if jexc != 0 { return 0; }

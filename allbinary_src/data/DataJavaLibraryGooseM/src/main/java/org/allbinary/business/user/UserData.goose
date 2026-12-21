@@ -19,74 +19,75 @@
 var UserData__sinit: i64 = 0;
 var UserData__sv_MAXLEN: i64 = 0;
 recursive fn UserData__sget_MAXLEN() -> i64 { UserData__clinit(); return UserData__sv_MAXLEN; }
-recursive fn UserData__sset_MAXLEN(v: i64) -> i64 { UserData__clinit(); UserData__sv_MAXLEN = v; return v; }
+recursive fn UserData__sset_MAXLEN(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_MAXLEN = v; return v; }
 var UserData__sv_NAME: i64 = 0;
 recursive fn UserData__sget_NAME() -> i64 { UserData__clinit(); return UserData__sv_NAME; }
-recursive fn UserData__sset_NAME(v: i64) -> i64 { UserData__clinit(); UserData__sv_NAME = v; return v; }
+recursive fn UserData__sset_NAME(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_NAME = v; return v; }
 var UserData__sv_USERNAME: i64 = 0;
 recursive fn UserData__sget_USERNAME() -> i64 { UserData__clinit(); return UserData__sv_USERNAME; }
-recursive fn UserData__sset_USERNAME(v: i64) -> i64 { UserData__clinit(); UserData__sv_USERNAME = v; return v; }
+recursive fn UserData__sset_USERNAME(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_USERNAME = v; return v; }
 var UserData__sv_PASSWORD: i64 = 0;
 recursive fn UserData__sget_PASSWORD() -> i64 { UserData__clinit(); return UserData__sv_PASSWORD; }
-recursive fn UserData__sset_PASSWORD(v: i64) -> i64 { UserData__clinit(); UserData__sv_PASSWORD = v; return v; }
+recursive fn UserData__sset_PASSWORD(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_PASSWORD = v; return v; }
 var UserData__sv_PREFIXNAME: i64 = 0;
 recursive fn UserData__sget_PREFIXNAME() -> i64 { UserData__clinit(); return UserData__sv_PREFIXNAME; }
-recursive fn UserData__sset_PREFIXNAME(v: i64) -> i64 { UserData__clinit(); UserData__sv_PREFIXNAME = v; return v; }
+recursive fn UserData__sset_PREFIXNAME(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_PREFIXNAME = v; return v; }
 var UserData__sv_FIRSTNAME: i64 = 0;
 recursive fn UserData__sget_FIRSTNAME() -> i64 { UserData__clinit(); return UserData__sv_FIRSTNAME; }
-recursive fn UserData__sset_FIRSTNAME(v: i64) -> i64 { UserData__clinit(); UserData__sv_FIRSTNAME = v; return v; }
+recursive fn UserData__sset_FIRSTNAME(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_FIRSTNAME = v; return v; }
 var UserData__sv_LASTNAME: i64 = 0;
 recursive fn UserData__sget_LASTNAME() -> i64 { UserData__clinit(); return UserData__sv_LASTNAME; }
-recursive fn UserData__sset_LASTNAME(v: i64) -> i64 { UserData__clinit(); UserData__sv_LASTNAME = v; return v; }
+recursive fn UserData__sset_LASTNAME(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_LASTNAME = v; return v; }
 var UserData__sv_MIDDLENAME: i64 = 0;
 recursive fn UserData__sget_MIDDLENAME() -> i64 { UserData__clinit(); return UserData__sv_MIDDLENAME; }
-recursive fn UserData__sset_MIDDLENAME(v: i64) -> i64 { UserData__clinit(); UserData__sv_MIDDLENAME = v; return v; }
+recursive fn UserData__sset_MIDDLENAME(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_MIDDLENAME = v; return v; }
 var UserData__sv_SUFFIXNAME: i64 = 0;
 recursive fn UserData__sget_SUFFIXNAME() -> i64 { UserData__clinit(); return UserData__sv_SUFFIXNAME; }
-recursive fn UserData__sset_SUFFIXNAME(v: i64) -> i64 { UserData__clinit(); UserData__sv_SUFFIXNAME = v; return v; }
+recursive fn UserData__sset_SUFFIXNAME(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_SUFFIXNAME = v; return v; }
 var UserData__sv_COMPANY: i64 = 0;
 recursive fn UserData__sget_COMPANY() -> i64 { UserData__clinit(); return UserData__sv_COMPANY; }
-recursive fn UserData__sset_COMPANY(v: i64) -> i64 { UserData__clinit(); UserData__sv_COMPANY = v; return v; }
+recursive fn UserData__sset_COMPANY(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_COMPANY = v; return v; }
 var UserData__sv_POSITIONATCOMPANY: i64 = 0;
 recursive fn UserData__sget_POSITIONATCOMPANY() -> i64 { UserData__clinit(); return UserData__sv_POSITIONATCOMPANY; }
-recursive fn UserData__sset_POSITIONATCOMPANY(v: i64) -> i64 { UserData__clinit(); UserData__sv_POSITIONATCOMPANY = v; return v; }
+recursive fn UserData__sset_POSITIONATCOMPANY(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_POSITIONATCOMPANY = v; return v; }
 var UserData__sv_MAINEMAIL: i64 = 0;
 recursive fn UserData__sget_MAINEMAIL() -> i64 { UserData__clinit(); return UserData__sv_MAINEMAIL; }
-recursive fn UserData__sset_MAINEMAIL(v: i64) -> i64 { UserData__clinit(); UserData__sv_MAINEMAIL = v; return v; }
+recursive fn UserData__sset_MAINEMAIL(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_MAINEMAIL = v; return v; }
 var UserData__sv_SECONDARYEMAIL: i64 = 0;
 recursive fn UserData__sget_SECONDARYEMAIL() -> i64 { UserData__clinit(); return UserData__sv_SECONDARYEMAIL; }
-recursive fn UserData__sset_SECONDARYEMAIL(v: i64) -> i64 { UserData__clinit(); UserData__sv_SECONDARYEMAIL = v; return v; }
+recursive fn UserData__sset_SECONDARYEMAIL(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_SECONDARYEMAIL = v; return v; }
 var UserData__sv_HOMEPHONE: i64 = 0;
 recursive fn UserData__sget_HOMEPHONE() -> i64 { UserData__clinit(); return UserData__sv_HOMEPHONE; }
-recursive fn UserData__sset_HOMEPHONE(v: i64) -> i64 { UserData__clinit(); UserData__sv_HOMEPHONE = v; return v; }
+recursive fn UserData__sset_HOMEPHONE(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_HOMEPHONE = v; return v; }
 var UserData__sv_CELLPHONE: i64 = 0;
 recursive fn UserData__sget_CELLPHONE() -> i64 { UserData__clinit(); return UserData__sv_CELLPHONE; }
-recursive fn UserData__sset_CELLPHONE(v: i64) -> i64 { UserData__clinit(); UserData__sv_CELLPHONE = v; return v; }
+recursive fn UserData__sset_CELLPHONE(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_CELLPHONE = v; return v; }
 var UserData__sv_WORKPHONE: i64 = 0;
 recursive fn UserData__sget_WORKPHONE() -> i64 { UserData__clinit(); return UserData__sv_WORKPHONE; }
-recursive fn UserData__sset_WORKPHONE(v: i64) -> i64 { UserData__clinit(); UserData__sv_WORKPHONE = v; return v; }
+recursive fn UserData__sset_WORKPHONE(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_WORKPHONE = v; return v; }
 var UserData__sv_OTHERCONTACT: i64 = 0;
 recursive fn UserData__sget_OTHERCONTACT() -> i64 { UserData__clinit(); return UserData__sv_OTHERCONTACT; }
-recursive fn UserData__sset_OTHERCONTACT(v: i64) -> i64 { UserData__clinit(); UserData__sv_OTHERCONTACT = v; return v; }
+recursive fn UserData__sset_OTHERCONTACT(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_OTHERCONTACT = v; return v; }
 var UserData__sv_ELECTRONICDEVICE: i64 = 0;
 recursive fn UserData__sget_ELECTRONICDEVICE() -> i64 { UserData__clinit(); return UserData__sv_ELECTRONICDEVICE; }
-recursive fn UserData__sset_ELECTRONICDEVICE(v: i64) -> i64 { UserData__clinit(); UserData__sv_ELECTRONICDEVICE = v; return v; }
+recursive fn UserData__sset_ELECTRONICDEVICE(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_ELECTRONICDEVICE = v; return v; }
 var UserData__sv_FAX: i64 = 0;
 recursive fn UserData__sget_FAX() -> i64 { UserData__clinit(); return UserData__sv_FAX; }
-recursive fn UserData__sset_FAX(v: i64) -> i64 { UserData__clinit(); UserData__sv_FAX = v; return v; }
+recursive fn UserData__sset_FAX(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_FAX = v; return v; }
 var UserData__sv_SECRET: i64 = 0;
 recursive fn UserData__sget_SECRET() -> i64 { UserData__clinit(); return UserData__sv_SECRET; }
-recursive fn UserData__sset_SECRET(v: i64) -> i64 { UserData__clinit(); UserData__sv_SECRET = v; return v; }
+recursive fn UserData__sset_SECRET(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_SECRET = v; return v; }
 var UserData__sv_PERMISSIONS: i64 = 0;
 recursive fn UserData__sget_PERMISSIONS() -> i64 { UserData__clinit(); return UserData__sv_PERMISSIONS; }
-recursive fn UserData__sset_PERMISSIONS(v: i64) -> i64 { UserData__clinit(); UserData__sv_PERMISSIONS = v; return v; }
+recursive fn UserData__sset_PERMISSIONS(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_PERMISSIONS = v; return v; }
 var UserData__sv_CONFIGURATION: i64 = 0;
 recursive fn UserData__sget_CONFIGURATION() -> i64 { UserData__clinit(); return UserData__sv_CONFIGURATION; }
-recursive fn UserData__sset_CONFIGURATION(v: i64) -> i64 { UserData__clinit(); UserData__sv_CONFIGURATION = v; return v; }
+recursive fn UserData__sset_CONFIGURATION(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_CONFIGURATION = v; return v; }
 recursive fn UserData__clinit() -> i64 {
-    if UserData__sinit != 0 { return 0; }
+    if jexc != 0 || UserData__sinit != 0 { return 0; }
     UserData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     UserData__sv_MAXLEN = 250;
     UserData__sv_NAME = jr_str("USER_NAME");
     UserData__sv_USERNAME = jr_str("CUSTOMER_USER_NAME");
@@ -115,13 +116,16 @@ recursive fn UserData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UserData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     UserData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserData__new_0() -> i64 {
     UserData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UserData, jsize_UserData);
     UserData__init_0(this);
     if jexc != 0 { return 0; }

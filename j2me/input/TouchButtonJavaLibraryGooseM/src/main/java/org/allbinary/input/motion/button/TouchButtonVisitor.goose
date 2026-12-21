@@ -18,27 +18,31 @@
 // jclass TouchButtonVisitor extends Object
 var TouchButtonVisitor__sinit: i64 = 0;
 recursive fn TouchButtonVisitor__clinit() -> i64 {
-    if TouchButtonVisitor__sinit != 0 { return 0; }
+    if jexc != 0 || TouchButtonVisitor__sinit != 0 { return 0; }
     TouchButtonVisitor__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButtonVisitor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TouchButtonVisitor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return TouchButtonVisitor__initFields(this);
 }
 recursive fn TouchButtonVisitor__new_0() -> i64 {
     TouchButtonVisitor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TouchButtonVisitor, jsize_TouchButtonVisitor);
     TouchButtonVisitor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TouchButtonVisitor__m_process_2__pOS(this: i64, p_touchButtonInput: i64, p_string: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_touchButtonInput: i64 = p_touchButtonInput;
     var l_string: i64 = p_string;
     return 0;

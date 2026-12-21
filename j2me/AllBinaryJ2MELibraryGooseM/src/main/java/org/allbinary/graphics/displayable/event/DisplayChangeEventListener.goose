@@ -19,7 +19,7 @@
 // jabstract DisplayChangeEventListener onDisplayChangeEvent_1
 var DisplayChangeEventListener__sinit: i64 = 0;
 recursive fn DisplayChangeEventListener__clinit() -> i64 {
-    if DisplayChangeEventListener__sinit != 0 { return 0; }
+    if jexc != 0 || DisplayChangeEventListener__sinit != 0 { return 0; }
     DisplayChangeEventListener__sinit = 1;
     return 0;
 }

@@ -19,15 +19,17 @@
 // jfield CaptionIndexedAnimation animationInterface movieIndexedAnimationInterface captionDx captionDy dx dy time END_EVENT timeDelayHelper player
 var CaptionIndexedAnimation__sinit: i64 = 0;
 recursive fn CaptionIndexedAnimation__clinit() -> i64 {
-    if CaptionIndexedAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || CaptionIndexedAnimation__sinit != 0 { return 0; }
     CaptionIndexedAnimation__sinit = 1;
     IndexedAnimation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CaptionIndexedAnimation__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CaptionIndexedAnimation__init_9(this: i64, p_animationInterface: i64, p_movieIndexedAnimationInterface: i64, p_player: i64, p_captionDx: i64, p_captionDy: i64, p_dx: i64, p_dy: i64, p_time: i64, p_animationBehavior: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
     var l_movieIndexedAnimationInterface: i64 = p_movieIndexedAnimationInterface;
     var l_player: i64 = p_player;
@@ -40,6 +42,7 @@ recursive fn CaptionIndexedAnimation__init_9(this: i64, p_animationInterface: i6
         IndexedAnimation__init_1(this, l_animationBehavior);
         if jexc != 0 { return 0; }
         CaptionIndexedAnimation__initFields(this);
+        if jexc != 0 { return 0; }
         CaptionIndexedAnimation__uset_animationInterface(this, l_animationInterface);
         CaptionIndexedAnimation__uset_movieIndexedAnimationInterface(this, l_movieIndexedAnimationInterface);
         CaptionIndexedAnimation__uset_captionDx(this, l_captionDx);
@@ -60,24 +63,33 @@ recursive fn CaptionIndexedAnimation__init_9(this: i64, p_animationInterface: i6
 }
 recursive fn CaptionIndexedAnimation__new_9(p_animationInterface: i64, p_movieIndexedAnimationInterface: i64, p_player: i64, p_captionDx: i64, p_captionDy: i64, p_dx: i64, p_dy: i64, p_time: i64, p_animationBehavior: i64) -> i64 {
     CaptionIndexedAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CaptionIndexedAnimation, jsize_CaptionIndexedAnimation);
     CaptionIndexedAnimation__init_9(this, p_animationInterface, p_movieIndexedAnimationInterface, p_player, p_captionDx, p_captionDy, p_dx, p_dy, p_time, p_animationBehavior);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CaptionIndexedAnimation__m_nextFrame_0(this: i64) -> i64 {
-        if jt(jm_isTime_1__hL(CaptionIndexedAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N72602: i64 = jm_isTime_1__hL(CaptionIndexedAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72602) {
             jm_nextFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this));
             if jexc != 0 { return 0; }
         }
-        if jt(jm_isLastFrame_0(this)) {
+        let jcond_N72695: i64 = jm_isLastFrame_0(this);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72695) {
             jm_fireEvent_1__hO(AnimationEventHandler__s_getInstance_0(), CaptionIndexedAnimation__uget_END_EVENT(this));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn CaptionIndexedAnimation__m_isLastFrame_0(this: i64) -> i64 {
-        if jt(jb(jm_getFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this)) == ji(jm_getSize_0(this) - 1))) {
+    if jexc != 0 { return 0; }
+        let jcond_N72815: i64 = jb(jm_getFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this)) == ji(jm_getSize_0(this) - 1));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72815) {
             return 1;
         } else {
             return 0;
@@ -85,33 +97,40 @@ recursive fn CaptionIndexedAnimation__m_isLastFrame_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn CaptionIndexedAnimation__m_previousFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_previousFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CaptionIndexedAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         jm_setFrame_1__hI(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_index);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CaptionIndexedAnimation__m_getFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this));
     return 0;
 }
 recursive fn CaptionIndexedAnimation__m_getSize_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getSize_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this));
     return 0;
 }
 recursive fn CaptionIndexedAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sequence: i64 = p_sequence;
     return 0;
 }
 recursive fn CaptionIndexedAnimation__m_getSequence_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PrimitiveIntUtil__s_getArrayInstance_0();
     return 0;
 }
 recursive fn CaptionIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -122,6 +141,7 @@ recursive fn CaptionIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i
     return 0;
 }
 recursive fn CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

@@ -19,32 +19,36 @@
 // jfield LogTableEntity tableName
 var LogTableEntity__sinit: i64 = 0;
 recursive fn LogTableEntity__clinit() -> i64 {
-    if LogTableEntity__sinit != 0 { return 0; }
+    if jexc != 0 || LogTableEntity__sinit != 0 { return 0; }
     LogTableEntity__sinit = 1;
     AbSqlBean__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogTableEntity__initFields(this: i64) -> i64 {
     LogTableEntity__uset_tableName(this, jr_str("log"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogTableEntity__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         AbSqlBean__init_1(this, LogDbInitInfo__new_0());
         if jexc != 0 { return 0; }
         LogTableEntity__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setTableName_1__hS(this, LogTableEntity__uget_tableName(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogTableEntity__new_0() -> i64 {
     LogTableEntity__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LogTableEntity, jsize_LogTableEntity);
     LogTableEntity__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LogTableEntity__m_createTableStatement_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_abeHttpRequestInfoData: i64 = AbeHttpRequestInfoData__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -55,10 +59,12 @@ recursive fn LogTableEntity__m_createTableStatement_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn LogTableEntity__m_createTable_0(this: i64) -> i64 {
-        return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
+    if jexc != 0 { return 0; }
+        return AbSqlBean__m_createTable_1__hS(this, jm_createTableStatement_0(this));
     return 0;
 }
 recursive fn LogTableEntity__m_deleteWhere_2__pSS(this: i64, p_key: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
     var l_value: i64 = p_value;
         AbSqlBean__m_deleteWhere_2__hSS(this, l_key, l_value);
@@ -66,12 +72,14 @@ recursive fn LogTableEntity__m_deleteWhere_2__pSS(this: i64, p_key: i64, p_value
     return 0;
 }
 recursive fn LogTableEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_values: i64 = p_values;
         AbSqlBean__m_insert_1__hO(this, l_values);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogTableEntity__m_dropTable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AbSqlBean__m_dropTable_0(this);
     return 0;
 }

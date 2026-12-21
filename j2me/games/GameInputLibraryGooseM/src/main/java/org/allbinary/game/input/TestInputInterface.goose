@@ -24,7 +24,7 @@
 // jabstract TestInputInterface strafeRight_0
 var TestInputInterface__sinit: i64 = 0;
 recursive fn TestInputInterface__clinit() -> i64 {
-    if TestInputInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TestInputInterface__sinit != 0 { return 0; }
     TestInputInterface__sinit = 1;
     return 0;
 }

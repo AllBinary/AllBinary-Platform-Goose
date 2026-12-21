@@ -20,12 +20,13 @@
 var InputFeatureFactory__sinit: i64 = 0;
 var InputFeatureFactory__sv_instance: i64 = 0;
 recursive fn InputFeatureFactory__sget_instance() -> i64 { InputFeatureFactory__clinit(); return InputFeatureFactory__sv_instance; }
-recursive fn InputFeatureFactory__sset_instance(v: i64) -> i64 { InputFeatureFactory__clinit(); InputFeatureFactory__sv_instance = v; return v; }
+recursive fn InputFeatureFactory__sset_instance(v: i64) -> i64 { InputFeatureFactory__clinit(); if jexc != 0 { return 0; } InputFeatureFactory__sv_instance = v; return v; }
 recursive fn InputFeatureFactory__clinit() -> i64 {
-    if InputFeatureFactory__sinit != 0 { return 0; }
+    if jexc != 0 || InputFeatureFactory__sinit != 0 { return 0; }
     InputFeatureFactory__sinit = 1;
     Object__clinit();
-    InputFeatureFactory__sv_instance = InputFeatureFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = InputFeatureFactory__new_0(); if jexc != 0 { return 0; } InputFeatureFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn InputFeatureFactory__initFields(this: i64) -> i64 {
@@ -43,26 +44,33 @@ recursive fn InputFeatureFactory__initFields(this: i64) -> i64 {
 }
 recursive fn InputFeatureFactory__s_getInstance_0() -> i64 {
     InputFeatureFactory__clinit();
+    if jexc != 0 { return 0; }
         return InputFeatureFactory__sget_instance();
     return 0;
 }
 recursive fn InputFeatureFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     InputFeatureFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputFeatureFactory__new_0() -> i64 {
     InputFeatureFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InputFeatureFactory, jsize_InputFeatureFactory);
     InputFeatureFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InputFeatureFactory__m_isSingleKeyProcessing_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_features: i64 = Features__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_REPEAT_PRESS(this))) || jt(jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_PRESS(this))))) {
+        let jcond_N67489: i64 = jb(jt(jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_REPEAT_PRESS(this))) || jt(jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_PRESS(this))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67489) {
             return 1;
         } else {
             return 0;

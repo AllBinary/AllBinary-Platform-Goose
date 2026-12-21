@@ -18,28 +18,33 @@
 // jclass CharacterSet extends Object
 var CharacterSet__sinit: i64 = 0;
 recursive fn CharacterSet__clinit() -> i64 {
-    if CharacterSet__sinit != 0 { return 0; }
+    if jexc != 0 || CharacterSet__sinit != 0 { return 0; }
     CharacterSet__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CharacterSet__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CharacterSet__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CharacterSet__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CharacterSet__new_0() -> i64 {
     CharacterSet__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CharacterSet, jsize_CharacterSet);
     CharacterSet__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CharacterSet__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jr_str("Default Character Set: Empty Implementation");
     return 0;
 }

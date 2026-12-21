@@ -22,7 +22,7 @@
 // jabstract StaticPagesEntityInterface update_1
 var StaticPagesEntityInterface__sinit: i64 = 0;
 recursive fn StaticPagesEntityInterface__clinit() -> i64 {
-    if StaticPagesEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || StaticPagesEntityInterface__sinit != 0 { return 0; }
     StaticPagesEntityInterface__sinit = 1;
     return 0;
 }

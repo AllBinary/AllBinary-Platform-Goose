@@ -19,9 +19,10 @@
 // jfield BaseImageAnimationFactory animationFactoryImageScaleUtil image animationBehaviorFactory sequenceArray animationFactoryInitializationVisitor scaleProperties
 var BaseImageAnimationFactory__sinit: i64 = 0;
 recursive fn BaseImageAnimationFactory__clinit() -> i64 {
-    if BaseImageAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || BaseImageAnimationFactory__sinit != 0 { return 0; }
     BaseImageAnimationFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BaseImageAnimationFactory__initFields(this: i64) -> i64 {
@@ -33,6 +34,7 @@ recursive fn BaseImageAnimationFactory__initFields(this: i64) -> i64 {
 }
 recursive fn BaseImageAnimationFactory__s_createFactoryBase_5__pOAIIO(p_image: i64, p_sequenceArray: i64, p_width: i64, p_height: i64, p_animationBehaviorFactory: i64) -> i64 {
     BaseImageAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_sequenceArray: i64 = p_sequenceArray;
     var l_width: i64 = p_width;
@@ -42,6 +44,7 @@ recursive fn BaseImageAnimationFactory__s_createFactoryBase_5__pOAIIO(p_image: i
     return 0;
 }
 recursive fn BaseImageAnimationFactory__init_7(this: i64, p_image: i64, p_sequenceArray: i64, p_width: i64, p_height: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_sequenceArray: i64 = p_sequenceArray;
     var l_width: i64 = p_width;
@@ -52,56 +55,73 @@ recursive fn BaseImageAnimationFactory__init_7(this: i64, p_image: i64, p_sequen
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BaseImageAnimationFactory__initFields(this);
+    if jexc != 0 { return 0; }
         BaseImageAnimationFactory__uset_animationFactoryInitializationVisitor(this, AnimationFactoryInitializationVisitor__new_0());
         if jexc != 0 { return 0; }
         BaseImageAnimationFactory__uset_image(this, l_image);
         jsetf_width(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_width);
+        if jexc != 0 { return 0; }
         jsetf_height(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_height);
+        if jexc != 0 { return 0; }
         BaseImageAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory);
         BaseImageAnimationFactory__uset_sequenceArray(this, l_sequenceArray);
         jsetf_dx(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dx);
+        if jexc != 0 { return 0; }
         jsetf_dy(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dy);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BaseImageAnimationFactory__new_7(p_image: i64, p_sequenceArray: i64, p_width: i64, p_height: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
     BaseImageAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BaseImageAnimationFactory, jsize_BaseImageAnimationFactory);
     BaseImageAnimationFactory__init_7(this, p_image, p_sequenceArray, p_width, p_height, p_dx, p_dy, p_animationBehaviorFactory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BaseImageAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_instanceId: i64 = p_instanceId;
         return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), l_instanceId);
     return 0;
 }
 recursive fn BaseImageAnimationFactory__m_getImage_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BaseImageAnimationFactory__uget_image(this);
     return 0;
 }
 recursive fn BaseImageAnimationFactory__m_getSequenceArray_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BaseImageAnimationFactory__uget_sequenceArray(this);
     return 0;
 }
 recursive fn BaseImageAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_scaleProperties: i64 = p_scaleProperties;
         BaseImageAnimationFactory__uset_scaleProperties(this, l_scaleProperties);
-        if jt(jgetf_shouldScale(BaseImageAnimationFactory__uget_scaleProperties(this))) {
+        let jcond_N72832: i64 = jgetf_shouldScale(BaseImageAnimationFactory__uget_scaleProperties(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72832) {
             jsetf_scaleWidth(BaseImageAnimationFactory__uget_scaleProperties(this), jr_d2i((jd2f(jd(jf(jd2f(jl2d(jgetf_width(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this))))) * jf(jgetf_scaleX(BaseImageAnimationFactory__uget_scaleProperties(this))))))));
+            if jexc != 0 { return 0; }
             jsetf_scaleHeight(BaseImageAnimationFactory__uget_scaleProperties(this), jr_d2i((jd2f(jd(jf(jd2f(jl2d(jgetf_height(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this))))) * jf(jgetf_scaleY(BaseImageAnimationFactory__uget_scaleProperties(this))))))));
+            if jexc != 0 { return 0; }
         } else {
         }
     return 0;
 }
 recursive fn BaseImageAnimationFactory__m_getAnimationFactoryInitializationVisitorP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this);
     return 0;
 }
 recursive fn BaseImageAnimationFactory__m_getScalePropertiesP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BaseImageAnimationFactory__uget_scaleProperties(this);
     return 0;
 }
 recursive fn BaseImageAnimationFactory__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_commonLabels: i64 = CommonLabels__s_getInstance_0();

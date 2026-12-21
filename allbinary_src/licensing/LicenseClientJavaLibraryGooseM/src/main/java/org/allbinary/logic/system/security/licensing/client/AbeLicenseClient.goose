@@ -19,9 +19,10 @@
 // jfield AbeLicenseClient logUtil commonStrings MINSERVERS
 var AbeLicenseClient__sinit: i64 = 0;
 recursive fn AbeLicenseClient__clinit() -> i64 {
-    if AbeLicenseClient__sinit != 0 { return 0; }
+    if jexc != 0 || AbeLicenseClient__sinit != 0 { return 0; }
     AbeLicenseClient__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbeLicenseClient__initFields(this: i64) -> i64 {
@@ -30,23 +31,26 @@ recursive fn AbeLicenseClient__initFields(this: i64) -> i64 {
     AbeLicenseClient__uset_commonStrings(this, CommonStrings__s_getInstance_0());
     if jexc != 0 { return 0; }
     AbeLicenseClient__uset_MINSERVERS(this, 3);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbeLicenseClient__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AbeLicenseClient__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbeLicenseClient__new_0() -> i64 {
     AbeLicenseClient__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AbeLicenseClient, jsize_AbeLicenseClient);
     AbeLicenseClient__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AbeLicenseClient__m_get_1__pO(this: i64, p_abeClientInformation: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
         loop {
             jm_putF_3__hSOS(AbeLicenseClient__uget_logUtil(this), jgetf_START(AbeLicenseClient__uget_commonStrings(this)), this, jgetf_GET(AbeLicenseClient__uget_commonStrings(this)));
@@ -63,10 +67,14 @@ recursive fn AbeLicenseClient__m_get_1__pO(this: i64, p_abeClientInformation: i6
             var l_isBetterServerList: i64 = 0;
             var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            if jt(jb(jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getLicenseId_0(l_abeClientInformation))) && jt(jnot(jm_isSameId_1__hS(l_abeClientInformation, l_licenseId))))) {
+            let jcond_N69831: i64 = jb(jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getLicenseId_0(l_abeClientInformation))) && jt(jnot(jm_isSameId_1__hS(l_abeClientInformation, l_licenseId))));
+            if jexc != 0 { break; }
+            if jt(jcond_N69831) {
                 l_isNewLicenseId = 1;
             }
-            if jt(jb(jt(jb(jm_size_0(l_servers) >= AbeLicenseClient__uget_MINSERVERS(this))) && jt(jm_isLargerOrDifferentServerList_1__hO(l_abeClientInformation, l_servers)))) {
+            let jcond_N69953: i64 = jb(jt(jb(jm_size_0(l_servers) >= AbeLicenseClient__uget_MINSERVERS(this))) && jt(jm_isLargerOrDifferentServerList_1__hO(l_abeClientInformation, l_servers)));
+            if jexc != 0 { break; }
+            if jt(jcond_N69953) {
                 l_isBetterServerList = 1;
             }
             if jt(jb(jt(l_isBetterServerList) || jt(l_isNewLicenseId))) {

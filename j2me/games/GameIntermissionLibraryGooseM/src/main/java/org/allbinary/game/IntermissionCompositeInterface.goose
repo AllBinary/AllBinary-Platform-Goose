@@ -20,7 +20,7 @@
 // jabstract IntermissionCompositeInterface getEndLevelIntermissionInterface_0
 var IntermissionCompositeInterface__sinit: i64 = 0;
 recursive fn IntermissionCompositeInterface__clinit() -> i64 {
-    if IntermissionCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || IntermissionCompositeInterface__sinit != 0 { return 0; }
     IntermissionCompositeInterface__sinit = 1;
     return 0;
 }

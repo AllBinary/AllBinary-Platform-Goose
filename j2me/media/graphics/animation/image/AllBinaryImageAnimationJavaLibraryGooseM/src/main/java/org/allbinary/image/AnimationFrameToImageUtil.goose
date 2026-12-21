@@ -19,24 +19,27 @@
 var AnimationFrameToImageUtil__sinit: i64 = 0;
 var AnimationFrameToImageUtil__sv_instance: i64 = 0;
 recursive fn AnimationFrameToImageUtil__sget_instance() -> i64 { AnimationFrameToImageUtil__clinit(); return AnimationFrameToImageUtil__sv_instance; }
-recursive fn AnimationFrameToImageUtil__sset_instance(v: i64) -> i64 { AnimationFrameToImageUtil__clinit(); AnimationFrameToImageUtil__sv_instance = v; return v; }
+recursive fn AnimationFrameToImageUtil__sset_instance(v: i64) -> i64 { AnimationFrameToImageUtil__clinit(); if jexc != 0 { return 0; } AnimationFrameToImageUtil__sv_instance = v; return v; }
 recursive fn AnimationFrameToImageUtil__clinit() -> i64 {
-    if AnimationFrameToImageUtil__sinit != 0 { return 0; }
+    if jexc != 0 || AnimationFrameToImageUtil__sinit != 0 { return 0; }
     AnimationFrameToImageUtil__sinit = 1;
     Object__clinit();
-    AnimationFrameToImageUtil__sv_instance = AnimationFrameToImageUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = AnimationFrameToImageUtil__new_0(); if jexc != 0 { return 0; } AnimationFrameToImageUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn AnimationFrameToImageUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AnimationFrameToImageUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return AnimationFrameToImageUtil__initFields(this);
 }
 recursive fn AnimationFrameToImageUtil__new_0() -> i64 {
     AnimationFrameToImageUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AnimationFrameToImageUtil, jsize_AnimationFrameToImageUtil);
     AnimationFrameToImageUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,10 +47,12 @@ recursive fn AnimationFrameToImageUtil__new_0() -> i64 {
 }
 recursive fn AnimationFrameToImageUtil__s_getInstance_0() -> i64 {
     AnimationFrameToImageUtil__clinit();
+    if jexc != 0 { return 0; }
         return AnimationFrameToImageUtil__sget_instance();
     return 0;
 }
 recursive fn AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this: i64, p_width: i64, p_height: i64, p_animationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_animationInterface: i64 = p_animationInterface;
@@ -67,6 +72,7 @@ recursive fn AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this: i64
     return 0;
 }
 recursive fn AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this: i64, p_width: i64, p_height: i64, p_animationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_animationInterface: i64 = p_animationInterface;

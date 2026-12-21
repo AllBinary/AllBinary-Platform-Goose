@@ -20,12 +20,13 @@
 var GameCommandsFactory__sinit: i64 = 0;
 var GameCommandsFactory__sv_instance: i64 = 0;
 recursive fn GameCommandsFactory__sget_instance() -> i64 { GameCommandsFactory__clinit(); return GameCommandsFactory__sv_instance; }
-recursive fn GameCommandsFactory__sset_instance(v: i64) -> i64 { GameCommandsFactory__clinit(); GameCommandsFactory__sv_instance = v; return v; }
+recursive fn GameCommandsFactory__sset_instance(v: i64) -> i64 { GameCommandsFactory__clinit(); if jexc != 0 { return 0; } GameCommandsFactory__sv_instance = v; return v; }
 recursive fn GameCommandsFactory__clinit() -> i64 {
-    if GameCommandsFactory__sinit != 0 { return 0; }
+    if jexc != 0 || GameCommandsFactory__sinit != 0 { return 0; }
     GameCommandsFactory__sinit = 1;
     Object__clinit();
-    GameCommandsFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameCommandsFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn GameCommandsFactory__initFields(this: i64) -> i64 {
@@ -87,7 +88,10 @@ recursive fn GameCommandsFactory__initFields(this: i64) -> i64 {
 }
 recursive fn GameCommandsFactory__s_getInstance_0() -> i64 {
     GameCommandsFactory__clinit();
-        if jt(jb(GameCommandsFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N69072: i64 = jb(GameCommandsFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69072) {
             GameCommandsFactory__sset_instance(GameCommandsFactory__new_0());
             if jexc != 0 { return 0; }
         }
@@ -95,13 +99,16 @@ recursive fn GameCommandsFactory__s_getInstance_0() -> i64 {
     return 0;
 }
 recursive fn GameCommandsFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GameCommandsFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameCommandsFactory__new_0() -> i64 {
     GameCommandsFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameCommandsFactory, jsize_GameCommandsFactory);
     GameCommandsFactory__init_0(this);
     if jexc != 0 { return 0; }

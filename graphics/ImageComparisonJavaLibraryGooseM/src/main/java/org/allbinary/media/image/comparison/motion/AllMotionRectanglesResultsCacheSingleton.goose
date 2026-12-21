@@ -20,11 +20,12 @@
 var AllMotionRectanglesResultsCacheSingleton__sinit: i64 = 0;
 var AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface: i64 = 0;
 recursive fn AllMotionRectanglesResultsCacheSingleton__sget_cacheInterface() -> i64 { AllMotionRectanglesResultsCacheSingleton__clinit(); return AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface; }
-recursive fn AllMotionRectanglesResultsCacheSingleton__sset_cacheInterface(v: i64) -> i64 { AllMotionRectanglesResultsCacheSingleton__clinit(); AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface = v; return v; }
+recursive fn AllMotionRectanglesResultsCacheSingleton__sset_cacheInterface(v: i64) -> i64 { AllMotionRectanglesResultsCacheSingleton__clinit(); if jexc != 0 { return 0; } AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface = v; return v; }
 recursive fn AllMotionRectanglesResultsCacheSingleton__clinit() -> i64 {
-    if AllMotionRectanglesResultsCacheSingleton__sinit != 0 { return 0; }
+    if jexc != 0 || AllMotionRectanglesResultsCacheSingleton__sinit != 0 { return 0; }
     AllMotionRectanglesResultsCacheSingleton__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface = 0;
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -35,7 +36,7 @@ recursive fn AllMotionRectanglesResultsCacheSingleton__clinit() -> i64 {
         loop {
             jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK);
             if jexc != 0 { break; }
-            AllMotionRectanglesResultsCacheSingleton__sset_cacheInterface(CacheInterfaceFactory__s_getInstance_2__hUU(jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_ONE_MINUTE_FIVE_MAX(CachePolicyFactory__s_getInstance_0())));
+            AllMotionRectanglesResultsCacheSingleton__sset_cacheInterface(CacheInterfaceFactory__s_getInstance_2__hOO(jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_ONE_MINUTE_FIVE_MAX(CachePolicyFactory__s_getInstance_0())));
             if jexc != 0 { break; }
             jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK);
             if jexc != 0 { break; }
@@ -44,7 +45,7 @@ recursive fn AllMotionRectanglesResultsCacheSingleton__clinit() -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e);
+            jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -56,13 +57,16 @@ recursive fn AllMotionRectanglesResultsCacheSingleton__initFields(this: i64) -> 
     return 0;
 }
 recursive fn AllMotionRectanglesResultsCacheSingleton__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AllMotionRectanglesResultsCacheSingleton__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllMotionRectanglesResultsCacheSingleton__new_0() -> i64 {
     AllMotionRectanglesResultsCacheSingleton__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AllMotionRectanglesResultsCacheSingleton, jsize_AllMotionRectanglesResultsCacheSingleton);
     AllMotionRectanglesResultsCacheSingleton__init_0(this);
     if jexc != 0 { return 0; }
@@ -70,6 +74,7 @@ recursive fn AllMotionRectanglesResultsCacheSingleton__new_0() -> i64 {
 }
 recursive fn AllMotionRectanglesResultsCacheSingleton__s_getInstance_0() -> i64 {
     AllMotionRectanglesResultsCacheSingleton__clinit();
+    if jexc != 0 { return 0; }
         return AllMotionRectanglesResultsCacheSingleton__sget_cacheInterface();
     return 0;
 }

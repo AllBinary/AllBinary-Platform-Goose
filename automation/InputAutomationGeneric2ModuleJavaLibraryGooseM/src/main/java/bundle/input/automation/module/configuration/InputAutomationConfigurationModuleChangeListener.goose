@@ -20,7 +20,7 @@
 // jabstract InputAutomationConfigurationModuleChangeListener onRemove_1
 var InputAutomationConfigurationModuleChangeListener__sinit: i64 = 0;
 recursive fn InputAutomationConfigurationModuleChangeListener__clinit() -> i64 {
-    if InputAutomationConfigurationModuleChangeListener__sinit != 0 { return 0; }
+    if jexc != 0 || InputAutomationConfigurationModuleChangeListener__sinit != 0 { return 0; }
     InputAutomationConfigurationModuleChangeListener__sinit = 1;
     return 0;
 }

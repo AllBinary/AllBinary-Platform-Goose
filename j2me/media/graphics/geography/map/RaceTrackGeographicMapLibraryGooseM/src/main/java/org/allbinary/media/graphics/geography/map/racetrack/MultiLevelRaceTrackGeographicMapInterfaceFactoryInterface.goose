@@ -21,7 +21,7 @@
 // jabstract MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface getTotalLevels_0
 var MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__clinit() -> i64 {
-    if MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit != 0 { return 0; }
     MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit = 1;
     return 0;
 }

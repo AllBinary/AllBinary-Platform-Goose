@@ -18,7 +18,7 @@
 // jinterface PriceConstraintInterface extends MinMaxDoubleConstraintInterface
 var PriceConstraintInterface__sinit: i64 = 0;
 recursive fn PriceConstraintInterface__clinit() -> i64 {
-    if PriceConstraintInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PriceConstraintInterface__sinit != 0 { return 0; }
     PriceConstraintInterface__sinit = 1;
     return 0;
 }

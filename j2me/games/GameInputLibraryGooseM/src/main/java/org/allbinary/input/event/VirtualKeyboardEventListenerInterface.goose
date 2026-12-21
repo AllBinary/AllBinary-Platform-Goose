@@ -19,7 +19,7 @@
 // jabstract VirtualKeyboardEventListenerInterface onVirtualKeyboardEvent_1
 var VirtualKeyboardEventListenerInterface__sinit: i64 = 0;
 recursive fn VirtualKeyboardEventListenerInterface__clinit() -> i64 {
-    if VirtualKeyboardEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || VirtualKeyboardEventListenerInterface__sinit != 0 { return 0; }
     VirtualKeyboardEventListenerInterface__sinit = 1;
     return 0;
 }

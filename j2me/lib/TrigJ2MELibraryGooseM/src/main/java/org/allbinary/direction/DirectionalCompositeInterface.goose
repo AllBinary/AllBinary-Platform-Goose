@@ -19,7 +19,7 @@
 // jabstract DirectionalCompositeInterface getDirectionalInterface_0
 var DirectionalCompositeInterface__sinit: i64 = 0;
 recursive fn DirectionalCompositeInterface__clinit() -> i64 {
-    if DirectionalCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || DirectionalCompositeInterface__sinit != 0 { return 0; }
     DirectionalCompositeInterface__sinit = 1;
     return 0;
 }

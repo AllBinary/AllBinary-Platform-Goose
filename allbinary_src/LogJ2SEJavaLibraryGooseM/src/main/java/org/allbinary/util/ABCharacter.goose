@@ -18,21 +18,24 @@
 // jclass ABCharacter extends Object
 var ABCharacter__sinit: i64 = 0;
 recursive fn ABCharacter__clinit() -> i64 {
-    if ABCharacter__sinit != 0 { return 0; }
+    if jexc != 0 || ABCharacter__sinit != 0 { return 0; }
     ABCharacter__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ABCharacter__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ABCharacter__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ABCharacter__initFields(this);
 }
 recursive fn ABCharacter__new_0() -> i64 {
     ABCharacter__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ABCharacter, jsize_ABCharacter);
     ABCharacter__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn ABCharacter__new_0() -> i64 {
 }
 recursive fn ABCharacter__s_toString_1__pC(p_ch: i64) -> i64 {
     ABCharacter__clinit();
+    if jexc != 0 { return 0; }
     var l_ch: i64 = p_ch;
         return jr_strOfChar(l_ch);
     return 0;

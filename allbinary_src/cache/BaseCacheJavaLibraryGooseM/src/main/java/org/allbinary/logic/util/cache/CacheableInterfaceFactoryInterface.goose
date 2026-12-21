@@ -19,7 +19,7 @@
 // jabstract CacheableInterfaceFactoryInterface getInstance_1
 var CacheableInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn CacheableInterfaceFactoryInterface__clinit() -> i64 {
-    if CacheableInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CacheableInterfaceFactoryInterface__sinit != 0 { return 0; }
     CacheableInterfaceFactoryInterface__sinit = 1;
     return 0;
 }

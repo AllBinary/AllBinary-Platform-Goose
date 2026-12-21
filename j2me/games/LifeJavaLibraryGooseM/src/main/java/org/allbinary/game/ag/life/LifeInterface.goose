@@ -25,7 +25,7 @@
 // jabstract LifeInterface isAlive_0
 var LifeInterface__sinit: i64 = 0;
 recursive fn LifeInterface__clinit() -> i64 {
-    if LifeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || LifeInterface__sinit != 0 { return 0; }
     LifeInterface__sinit = 1;
     return 0;
 }

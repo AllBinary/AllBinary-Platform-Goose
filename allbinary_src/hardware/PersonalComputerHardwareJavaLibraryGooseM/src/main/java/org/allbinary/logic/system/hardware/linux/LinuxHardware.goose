@@ -20,11 +20,12 @@
 var LinuxHardware__sinit: i64 = 0;
 var LinuxHardware__sv_PCIFILE: i64 = 0;
 recursive fn LinuxHardware__sget_PCIFILE() -> i64 { LinuxHardware__clinit(); return LinuxHardware__sv_PCIFILE; }
-recursive fn LinuxHardware__sset_PCIFILE(v: i64) -> i64 { LinuxHardware__clinit(); LinuxHardware__sv_PCIFILE = v; return v; }
+recursive fn LinuxHardware__sset_PCIFILE(v: i64) -> i64 { LinuxHardware__clinit(); if jexc != 0 { return 0; } LinuxHardware__sv_PCIFILE = v; return v; }
 recursive fn LinuxHardware__clinit() -> i64 {
-    if LinuxHardware__sinit != 0 { return 0; }
+    if jexc != 0 || LinuxHardware__sinit != 0 { return 0; }
     LinuxHardware__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     LinuxHardware__sv_PCIFILE = jr_str("/proc/pci");
     return 0;
 }
@@ -34,34 +35,39 @@ recursive fn LinuxHardware__initFields(this: i64) -> i64 {
     LinuxHardware__uset_commonStrings(this, CommonStrings__s_getInstance_0());
     if jexc != 0 { return 0; }
     LinuxHardware__uset_NAME(this, jr_str("Linux Hardware Profile"));
-    if jexc != 0 { return 0; }
     LinuxHardware__uset_MINHARDWARE(this, 5);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LinuxHardware__init_1(this: i64, p_path: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_path: i64 = p_path;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LinuxHardware__initFields(this);
+    if jexc != 0 { return 0; }
         jm_init_1__hS(this, l_path);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LinuxHardware__new_1(p_path: i64) -> i64 {
     LinuxHardware__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LinuxHardware, jsize_LinuxHardware);
     LinuxHardware__init_1(this, p_path);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LinuxHardware__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LinuxHardware__initFields(this);
+    if jexc != 0 { return 0; }
         jm_init_1__hS(this, LinuxHardware__uget_PCIFILE(this));
         if jexc != 0 { return 0; }
-        if jt(jb(jm_size_0(LinuxHardware__uget_componentInterfaceVector(this)) < LinuxHardware__uget_MINHARDWARE(this))) {
+        let jcond_N90686: i64 = jb(jm_size_0(LinuxHardware__uget_componentInterfaceVector(this)) < LinuxHardware__uget_MINHARDWARE(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N90686) {
             jthrow(Exception__new_1(jr_str("Not Enough Data For A Valid License On Linux")));
             if jexc != 0 { return 0; }
         }
@@ -73,7 +79,9 @@ recursive fn LinuxHardware__init_0(this: i64) -> i64 {
             jm_add_1__hO(LinuxHardware__uget_componentInterfaceVector(this), l_cpu);
             if jexc != 0 { return 0; }
         }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N90919: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N90919) {
             jm_putF_3__hSOS(LinuxHardware__uget_logUtil(this), jr_concat(jr_str("Hardware Data: "), jm_toString_0(this)), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
@@ -81,12 +89,14 @@ recursive fn LinuxHardware__init_0(this: i64) -> i64 {
 }
 recursive fn LinuxHardware__new_0() -> i64 {
     LinuxHardware__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LinuxHardware, jsize_LinuxHardware);
     LinuxHardware__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LinuxHardware__m_init_1__pS(this: i64, p_filePath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_filePath: i64 = p_filePath;
         var l_lineNumberReader: i64 = 0;
         loop {
@@ -97,8 +107,10 @@ recursive fn LinuxHardware__m_init_1__pS(this: i64, p_filePath: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(LinuxHardware__uget_logUtil(this), jr_concat(jr_str("Hardware Data: "), jm_toString_0(this)), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)), l_e);
+            let jcond_N91198: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N91198) {
+                jm_put_4__hSOSO(LinuxHardware__uget_logUtil(this), jr_concat(jr_str("Hardware Data: "), jm_toString_0(this)), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);
@@ -108,6 +120,7 @@ recursive fn LinuxHardware__m_init_1__pS(this: i64, p_filePath: i64) -> i64 {
     return 0;
 }
 recursive fn LinuxHardware__m_init_2__pOS(this: i64, p_lineNumberReader: i64, p_filePath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_lineNumberReader: i64 = p_lineNumberReader;
     var l_filePath: i64 = p_filePath;
         loop {
@@ -137,15 +150,17 @@ recursive fn LinuxHardware__m_init_2__pOS(this: i64, p_lineNumberReader: i64, p_
             if jexc != 0 { break; }
             var l_pciFile: i64 = FileReader__new_1(l_filePath);
             if jexc != 0 { break; }
-            l_lineNumberReader = LineNumberReader__new_1(l_pciFile);
+            jasg(l_lineNumberReader, LineNumberReader__new_1(l_pciFile));
             if jexc != 0 { break; }
             if jt(jb(l_lineNumberReader == 0)) {
-                var l_fileVector: i64 = jm_search_2__hSU(SubDirectory__s_getInstance_0(), l_filePath, AbFile__s_createAbFile_1__hS(jgetf_PATH_START(FilePathData__s_getInstance_0())));
+                var l_fileVector: i64 = jm_search_2__hSO(SubDirectory__s_getInstance_0(), l_filePath, AbFile__s_createAbFile_1__hS(jgetf_PATH_START(FilePathData__s_getInstance_0())));
                 if jexc != 0 { break; }
-                if jt(jnot(jm_isEmpty_0(l_fileVector))) {
+                let jcond_N92233: i64 = jnot(jm_isEmpty_0(l_fileVector));
+                if jexc != 0 { break; }
+                if jt(jcond_N92233) {
                     var l_file: i64 = jm_get_1__hI(l_fileVector, 0);
                     if jexc != 0 { break; }
-                    l_lineNumberReader = LineNumberReader__new_1(FileReader__new_1(jm_getPath_0(l_file)));
+                    jasg(l_lineNumberReader, LineNumberReader__new_1(FileReader__new_1(jm_getPath_0(l_file))));
                     if jexc != 0 { break; }
                 }
                 if jt(jb(l_lineNumberReader == 0)) {
@@ -154,24 +169,31 @@ recursive fn LinuxHardware__m_init_2__pOS(this: i64, p_lineNumberReader: i64, p_
                 }
             }
             if jt(jb(l_lineNumberReader != 0)) {
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()))) {
+                let jcond_N92655: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { break; }
+                if jt(jcond_N92655) {
                     jm_putF_3__hSOS(LinuxHardware__uget_logUtil(this), jr_str("PCI File Found"), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
                 var l_nextLine: i64 = jm_readLine_0(l_lineNumberReader);
                 if jexc != 0 { break; }
                 while jt(jb(l_nextLine != 0)) {
-                    if jt(jm_isNextHardware_1__hS(this, l_nextLine)) {
+                    let jcond_N92847: i64 = jm_isNextHardware_1__hS(this, l_nextLine);
+                    if jexc != 0 { break; }
+                    if jt(jcond_N92847) {
                         break;
                     }
-                    l_nextLine = jm_readLine_0(l_lineNumberReader);
+                    jasg(l_nextLine, jm_readLine_0(l_lineNumberReader));
                     if jexc != 0 { break; }
                 }
                 if jexc != 0 { break; }
-                while jt(jm_isNextHardware_1__hS(this, l_nextLine)) {
+                loop {
+                    let jcond_N93758: i64 = jm_isNextHardware_1__hS(this, l_nextLine); if jexc != 0 || !jt(jcond_N93758) { break; }
                     var l_componentData: i64 = StringMaker__new_0();
                     if jexc != 0 { break; }
-                    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()))) {
+                    let jcond_N93009: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
+                    if jexc != 0 { break; }
+                    if jt(jcond_N93009) {
                         jm_putF_3__hSOS(LinuxHardware__uget_logUtil(this), jr_concat(jr_str("Found Hardware Device: "), jr_strOfLong(jm_size_0(LinuxHardware__uget_componentInterfaceVector(this)))), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                     }
@@ -179,7 +201,7 @@ recursive fn LinuxHardware__m_init_2__pOS(this: i64, p_lineNumberReader: i64, p_
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_componentData, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    l_nextLine = jm_readLine_0(l_lineNumberReader);
+                    jasg(l_nextLine, jm_readLine_0(l_lineNumberReader));
                     if jexc != 0 { break; }
                     var l_componentType: i64 = jm_getComponentType_1__hS(PCComponentFactory__s_getInstance_0(), l_nextLine);
                     if jexc != 0 { break; }
@@ -188,9 +210,11 @@ recursive fn LinuxHardware__m_init_2__pOS(this: i64, p_lineNumberReader: i64, p_
                         if jexc != 0 { break; }
                         jm_append_1__hS(l_componentData, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        l_nextLine = jm_readLine_0(l_lineNumberReader);
+                        jasg(l_nextLine, jm_readLine_0(l_lineNumberReader));
                         if jexc != 0 { break; }
-                        if jt(jb(jt(jb(l_nextLine == 0)) || jt(jm_isNextHardware_1__hS(this, l_nextLine)))) {
+                        let jcond_N93514: i64 = jb(jt(jb(l_nextLine == 0)) || jt(jm_isNextHardware_1__hS(this, l_nextLine)));
+                        if jexc != 0 { break; }
+                        if jt(jcond_N93514) {
                             break;
                         }
                     }
@@ -204,7 +228,9 @@ recursive fn LinuxHardware__m_init_2__pOS(this: i64, p_lineNumberReader: i64, p_
                 }
                 if jexc != 0 { break; }
             } else {
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()))) {
+                let jcond_N92514: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { break; }
+                if jt(jcond_N92514) {
                     jm_putF_3__hSOS(LinuxHardware__uget_logUtil(this), jr_str("Could not load PCI File"), this, jgetf_CONSTRUCTOR(LinuxHardware__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
@@ -214,90 +240,103 @@ recursive fn LinuxHardware__m_init_2__pOS(this: i64, p_lineNumberReader: i64, p_
             break;
         }
         if true {
-            let jsave_N91345 = jexc;
+            let jsave_N91453 = jexc;
             jexc = 0;
             if jt(jb(l_lineNumberReader != 0)) {
                 jm_close_0(l_lineNumberReader);
             if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N91345; }
+            if jexc == 0 { jexc = jsave_N91453; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LinuxHardware__m_getMultimedia_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(LinuxHardware__uget_multimediaInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn LinuxHardware__m_getBridge_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(LinuxHardware__uget_bridgeInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn LinuxHardware__m_getCpu_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(LinuxHardware__uget_cpuInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn LinuxHardware__m_getEthernet_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(LinuxHardware__uget_ethernetInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn LinuxHardware__m_getFireWire_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(LinuxHardware__uget_fireWireInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn LinuxHardware__m_getHardDriveController_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(LinuxHardware__uget_hardDriveControllerInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn LinuxHardware__m_getHardDrive_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(LinuxHardware__uget_hardDriveInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn LinuxHardware__m_getMachineAccessControlAddress_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(LinuxHardware__uget_macInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn LinuxHardware__m_getMonitor_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(LinuxHardware__uget_monitorInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn LinuxHardware__m_getUsb_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(LinuxHardware__uget_usbInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn LinuxHardware__m_getVideo_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(LinuxHardware__uget_videoInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn LinuxHardware__m_getComponent_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(LinuxHardware__uget_componentInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn LinuxHardware__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_hardwareBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         var l_size: i64 = jm_size_0(LinuxHardware__uget_componentInterfaceVector(this));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N94667 = true;
+            var jfirst_N95195 = true;
             loop {
-                if !jfirst_N94667 {
+                if !jfirst_N95195 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N94667 = false;
+                jfirst_N95195 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_componentInterface: i64 = jm_get_1__hI(LinuxHardware__uget_componentInterfaceVector(this), l_index);
             if jexc != 0 { break; }
@@ -318,16 +357,19 @@ recursive fn LinuxHardware__m_toString_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn LinuxHardware__m_compareTo_1__pO(this: i64, p_hardwareInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hardwareInterface: i64 = p_hardwareInterface;
         return 1;
     return 0;
 }
 recursive fn LinuxHardware__m_difference_1__pO(this: i64, p_hardwareInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hardwareInterface: i64 = p_hardwareInterface;
         return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
     return 0;
 }
 recursive fn LinuxHardware__m_isNextHardware_1__pS(this: i64, p_nextLine: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_nextLine: i64 = p_nextLine;
         if jt(jb(l_nextLine != 0)) {
             var l_index: i64 = jm_indexOf_1__hS(l_nextLine, jr_str("Bus"));

@@ -19,9 +19,10 @@
 // jfield GeographicMapTopViewGameLayerBehavior1 logUtil gravityUtil geographicMapBehavior autoStepBlocks offsetY previousGeographicMapCellPosition
 var GeographicMapTopViewGameLayerBehavior1__sinit: i64 = 0;
 recursive fn GeographicMapTopViewGameLayerBehavior1__clinit() -> i64 {
-    if GeographicMapTopViewGameLayerBehavior1__sinit != 0 { return 0; }
+    if jexc != 0 || GeographicMapTopViewGameLayerBehavior1__sinit != 0 { return 0; }
     GeographicMapTopViewGameLayerBehavior1__sinit = 1;
     GeographicMapTopViewLayerBehavior__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GeographicMapTopViewGameLayerBehavior1__initFields(this: i64) -> i64 {
@@ -36,29 +37,35 @@ recursive fn GeographicMapTopViewGameLayerBehavior1__initFields(this: i64) -> i6
     return 0;
 }
 recursive fn GeographicMapTopViewGameLayerBehavior1__init_3(this: i64, p_maxGravityActionIndex: i64, p_autoStepBlocks: i64, p_offsetY: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_maxGravityActionIndex: i64 = p_maxGravityActionIndex;
     var l_autoStepBlocks: i64 = p_autoStepBlocks;
     var l_offsetY: i64 = p_offsetY;
         GeographicMapTopViewLayerBehavior__init_1(this, l_maxGravityActionIndex);
         if jexc != 0 { return 0; }
         GeographicMapTopViewGameLayerBehavior1__initFields(this);
+        if jexc != 0 { return 0; }
         GeographicMapTopViewGameLayerBehavior1__uset_autoStepBlocks(this, l_autoStepBlocks);
         GeographicMapTopViewGameLayerBehavior1__uset_offsetY(this, l_offsetY);
     return 0;
 }
 recursive fn GeographicMapTopViewGameLayerBehavior1__new_3(p_maxGravityActionIndex: i64, p_autoStepBlocks: i64, p_offsetY: i64) -> i64 {
     GeographicMapTopViewGameLayerBehavior1__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GeographicMapTopViewGameLayerBehavior1, jsize_GeographicMapTopViewGameLayerBehavior1);
     GeographicMapTopViewGameLayerBehavior1__init_3(this, p_maxGravityActionIndex, p_autoStepBlocks, p_offsetY);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO(this: i64, p_velocityProperties: i64, p_geographicMapInterfaceArray: i64, p_geographicMapCellTypeArray: i64, p_geographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
     var l_geographicMapCellTypeArray: i64 = p_geographicMapCellTypeArray;
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
-        if jt(jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())) {
+        let jcond_N72252: i64 = jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72252) {
             jm_getCellTypeAt_3__hAAO(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition);
             if jexc != 0 { return 0; }
             var l_hasSolidBlock: i64 = jm_hasSolidBlock_2__hAA(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray);
@@ -76,6 +83,7 @@ recursive fn GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO(this: i6
     return 0;
 }
 recursive fn GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII(this: i64, p_geographicMapInterfaceArray: i64, p_layer: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
     var l_layer: i64 = p_layer;
     var l_x: i64 = p_x;
@@ -88,6 +96,7 @@ recursive fn GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII(this
     return 0;
 }
 recursive fn GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO(this: i64, p_geographicMapInterfaceArray: i64, p_layer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
     var l_layer: i64 = p_layer;
         var l_xCellPosition: i64 = jm_getXP_0(l_layer);
@@ -98,6 +107,7 @@ recursive fn GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO(th
     return 0;
 }
 recursive fn GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO(this: i64, p_geographicMapInterfaceArray: i64, p_layer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
     var l_layer: i64 = p_layer;
         var l_xCellPosition: i64 = ji(jm_getXP_0(l_layer) + jm_getWidth_0(l_layer));
@@ -108,6 +118,7 @@ recursive fn GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO(t
     return 0;
 }
 recursive fn GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII(this: i64, p_geographicMapInterfaceArray: i64, p_geographicMapCellTypeArray: i64, p_velocityProperties: i64, p_layer: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
     var l_geographicMapCellTypeArray: i64 = p_geographicMapCellTypeArray;
     var l_velocityProperties: i64 = p_velocityProperties;
@@ -116,11 +127,15 @@ recursive fn GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPosit
     var l_y: i64 = p_y;
         var l_geographicMapCellPosition: i64 = jm_getPosition_4__hAOII(this, l_geographicMapInterfaceArray, l_layer, l_x, l_y);
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(GeographicMapTopViewGameLayerBehavior1__uget_previousGeographicMapCellPosition(this) != l_geographicMapCellPosition)) && jt(jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())))) {
+        let jcond_N73808: i64 = jb(jt(jb(GeographicMapTopViewGameLayerBehavior1__uget_previousGeographicMapCellPosition(this) != l_geographicMapCellPosition)) && jt(jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N73808) {
             var l_possibleStepGeographicMapCellPosition: i64 = l_geographicMapCellPosition;
             var l_tiledLayer: i64 = jm_getAllBinaryTiledLayer_0(jr_aget(l_geographicMapInterfaceArray, 0));
             if jexc != 0 { return 0; }
-            if jt(jb(((jt(jb(jm_getColumn_0(l_possibleStepGeographicMapCellPosition) > 0)) && jt(jb(jm_getRow_0(l_possibleStepGeographicMapCellPosition) > 0))) && jt(jb(jm_getColumn_0(l_possibleStepGeographicMapCellPosition) < jm_getColumns_0(l_tiledLayer)))) && jt(jb(jm_getRow_0(l_possibleStepGeographicMapCellPosition) < jm_getRows_0(l_tiledLayer))))) {
+            let jcond_N74002: i64 = jb(((jt(jb(jm_getColumn_0(l_possibleStepGeographicMapCellPosition) > 0)) && jt(jb(jm_getRow_0(l_possibleStepGeographicMapCellPosition) > 0))) && jt(jb(jm_getColumn_0(l_possibleStepGeographicMapCellPosition) < jm_getColumns_0(l_tiledLayer)))) && jt(jb(jm_getRow_0(l_possibleStepGeographicMapCellPosition) < jm_getRows_0(l_tiledLayer))));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N74002) {
                 jm_getCellTypeAt_3__hAAO(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition);
                 if jexc != 0 { return 0; }
                 var l_hasSolidBlock: i64 = jm_hasSolidBlock_2__hAA(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray);
@@ -129,6 +144,7 @@ recursive fn GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPosit
                     jm_setint_1__hI(jm_getVelocityXBasicDecimalP_0(l_velocityProperties), 0);
                     if jexc != 0 { return 0; }
                     GeographicMapTopViewGameLayerBehavior1__uset_previousGeographicMapCellPosition(this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+                    if jexc != 0 { return 0; }
                     return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION();
                 } else {
                     GeographicMapTopViewGameLayerBehavior1__uset_previousGeographicMapCellPosition(this, l_possibleStepGeographicMapCellPosition);
@@ -137,10 +153,12 @@ recursive fn GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPosit
             }
         }
         GeographicMapTopViewGameLayerBehavior1__uset_previousGeographicMapCellPosition(this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+        if jexc != 0 { return 0; }
         return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION();
     return 0;
 }
 recursive fn GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII(this: i64, p_geographicMapInterfaceArray: i64, p_geographicMapCellTypeArray: i64, p_geographicMapCellPosition: i64, p_velocityProperties: i64, p_layer: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
     var l_geographicMapCellTypeArray: i64 = p_geographicMapCellTypeArray;
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
@@ -148,7 +166,9 @@ recursive fn GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII(t
     var l_layer: i64 = p_layer;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        if jt(jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())) {
+        let jcond_N74783: i64 = jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N74783) {
             var l_topViewCharacterInterface: i64 = (l_layer);
             jm_terrainMove_4__hAAII(l_topViewCharacterInterface, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_x, l_y);
             if jexc != 0 { return 0; }
@@ -157,6 +177,7 @@ recursive fn GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII(t
     return 0;
 }
 recursive fn GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII(this: i64, p_geographicMapInterfaceArray: i64, p_geographicMapCellTypeArray: i64, p_velocityProperties: i64, p_layer: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
     var l_geographicMapCellTypeArray: i64 = p_geographicMapCellTypeArray;
     var l_velocityProperties: i64 = p_velocityProperties;
@@ -167,7 +188,9 @@ recursive fn GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII(this: i64
         if jexc != 0 { return 0; }
         jm_moveAndLand_7__hAAOOOII(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition, l_velocityProperties, l_layer, l_x, l_y);
         if jexc != 0 { return 0; }
-        if jt(jb(l_geographicMapCellPosition == SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())) {
+        let jcond_N75382: i64 = jb(l_geographicMapCellPosition == SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N75382) {
             return 0;
         } else {
             return 1;
@@ -175,13 +198,16 @@ recursive fn GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII(this: i64
     return 0;
 }
 recursive fn GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO(this: i64, p_geographicMapInterfaceArray: i64, p_geographicMapCellTypeArray: i64, p_velocityProperties: i64, p_layer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
     var l_geographicMapCellTypeArray: i64 = p_geographicMapCellTypeArray;
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_layer: i64 = p_layer;
         var l_geographicMapCellPosition: i64 = jm_getLeftPosition_2__hAO(this, l_geographicMapInterfaceArray, l_layer);
         if jexc != 0 { return 0; }
-        if jt(jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())) {
+        let jcond_N75723: i64 = jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N75723) {
             var l_possibleStepGeographicMapCellPosition: i64 = jm_getAt_2__hII(jm_getGeographicMapCellPositionFactory_0(jr_aget(l_geographicMapInterfaceArray, 0)), jm_getColumn_0(l_geographicMapCellPosition), ji(jm_getRow_0(l_geographicMapCellPosition) - 1));
             if jexc != 0 { return 0; }
             jm_getCellTypeAt_3__hAAO(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition);
@@ -206,13 +232,16 @@ recursive fn GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO(this: i64, 
     return 0;
 }
 recursive fn GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO(this: i64, p_geographicMapInterfaceArray: i64, p_geographicMapCellTypeArray: i64, p_velocityProperties: i64, p_layer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
     var l_geographicMapCellTypeArray: i64 = p_geographicMapCellTypeArray;
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_layer: i64 = p_layer;
         var l_geographicMapCellPosition: i64 = jm_getRightPosition_2__hAO(this, l_geographicMapInterfaceArray, l_layer);
         if jexc != 0 { return 0; }
-        if jt(jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())) {
+        let jcond_N76531: i64 = jb(l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N76531) {
             var l_possibleStepGeographicMapCellPosition: i64 = jm_getAt_2__hII(jm_getGeographicMapCellPositionFactory_0(jr_aget(l_geographicMapInterfaceArray, 0)), jm_getColumn_0(l_geographicMapCellPosition), ji(jm_getRow_0(l_geographicMapCellPosition) - 1));
             if jexc != 0 { return 0; }
             jm_getCellTypeAt_3__hAAO(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition);

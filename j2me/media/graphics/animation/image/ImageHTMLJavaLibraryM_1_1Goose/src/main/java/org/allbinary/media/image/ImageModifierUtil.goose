@@ -19,9 +19,10 @@
 // jfield ImageModifierUtil logUtil commonStrings resourceCallbackStrings alphaArray
 var ImageModifierUtil__sinit: i64 = 0;
 recursive fn ImageModifierUtil__clinit() -> i64 {
-    if ImageModifierUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ImageModifierUtil__sinit != 0 { return 0; }
     ImageModifierUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageModifierUtil__initFields(this: i64) -> i64 {
@@ -34,12 +35,14 @@ recursive fn ImageModifierUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageModifierUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ImageModifierUtil__initFields(this);
 }
 recursive fn ImageModifierUtil__new_0() -> i64 {
     ImageModifierUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageModifierUtil, jsize_ImageModifierUtil);
     ImageModifierUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -47,10 +50,12 @@ recursive fn ImageModifierUtil__new_0() -> i64 {
 }
 recursive fn ImageModifierUtil__s_getInstanceOrCreate_0() -> i64 {
     ImageModifierUtil__clinit();
+    if jexc != 0 { return 0; }
         return ImageModifierUtil__new_0();
     return 0;
 }
 recursive fn ImageModifierUtil__m_setColor_4__pOOIO(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_unusedOriginalImage: i64 = p_unusedOriginalImage;
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
@@ -58,6 +63,7 @@ recursive fn ImageModifierUtil__m_setColor_4__pOOIO(this: i64, p_unusedOriginalI
     return 0;
 }
 recursive fn ImageModifierUtil__m_changeColor_4__pOOIO(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_unusedOriginalImage: i64 = p_unusedOriginalImage;
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
@@ -65,6 +71,7 @@ recursive fn ImageModifierUtil__m_changeColor_4__pOOIO(this: i64, p_unusedOrigin
     return 0;
 }
 recursive fn ImageModifierUtil__m_setAlpha_4__pOOII(this: i64, p_originalImage: i64, p_image: i64, p_imageIndex: i64, p_alpha: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_originalImage: i64 = p_originalImage;
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
@@ -76,11 +83,14 @@ recursive fn ImageModifierUtil__m_setAlpha_4__pOOII(this: i64, p_originalImage: 
     return 0;
 }
 recursive fn ImageModifierUtil__m_setAlphaF_4__pOOID(this: i64, p_originalImage: i64, p_image: i64, p_imageIndex: i64, p_alpha: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_originalImage: i64 = p_originalImage;
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
     var l_alpha: i64 = p_alpha;
-        if jt(jr_aget(ImageModifierUtil__uget_alphaArray(this), l_imageIndex)) {
+        let jcond_N78675: i64 = jr_aget(ImageModifierUtil__uget_alphaArray(this), l_imageIndex);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N78675) {
             jr_aset(ImageModifierUtil__uget_alphaArray(this), l_imageIndex, 0);
             if jexc != 0 { return 0; }
             jm_setAlpha2_4__hOOID(this, l_originalImage, l_image, l_imageIndex, l_alpha);
@@ -89,6 +99,7 @@ recursive fn ImageModifierUtil__m_setAlphaF_4__pOOID(this: i64, p_originalImage:
     return 0;
 }
 recursive fn ImageModifierUtil__m_setAlpha2_4__pOOID(this: i64, p_originalImage: i64, p_image: i64, p_imageIndex: i64, p_alpha: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_originalImage: i64 = p_originalImage;
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
@@ -109,6 +120,7 @@ recursive fn ImageModifierUtil__m_setAlpha2_4__pOOID(this: i64, p_originalImage:
     return 0;
 }
 recursive fn ImageModifierUtil__m_setAlpha3_2__pOD(this: i64, p_image: i64, p_alpha: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_alpha: i64 = p_alpha;
         var l_alphaF: i64 = l_alpha;
@@ -123,20 +135,22 @@ recursive fn ImageModifierUtil__m_setAlpha3_2__pOD(this: i64, p_image: i64, p_al
     return 0;
 }
 recursive fn ImageModifierUtil__m_getImageArray_1__pA(this: i64, p_originalImageArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_originalImageArray: i64 = p_originalImageArray;
         var l_size: i64 = jr_alen(l_originalImageArray);
+        if jexc != 0 { return 0; }
         ImageModifierUtil__uset_alphaArray(this, jr_newArray(l_size));
         if jexc != 0 { return 0; }
         var l_imageArray: i64 = jr_newArray(l_size);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N79854 = true;
+            var jfirst_N80039 = true;
             loop {
-                if !jfirst_N79854 {
+                if !jfirst_N80039 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79854 = false;
+                jfirst_N80039 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_imageArray, l_index, jr_aget(l_originalImageArray, l_index));
             if jexc != 0 { break; }
@@ -149,13 +163,16 @@ recursive fn ImageModifierUtil__m_getImageArray_1__pA(this: i64, p_originalImage
     return 0;
 }
 recursive fn ImageModifierUtil__m_handleImage_3__pAIO(this: i64, p_imageArray: i64, p_index: i64, p_image: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageArray: i64 = p_imageArray;
     var l_index: i64 = p_index;
     var l_image: i64 = p_image;
         var l_image3: i64 = jm_getImage_0((l_image));
         if jexc != 0 { return 0; }
         if jt(jb(l_image3 != 0)) {
-            if jt(jb((jt(jm_isReady_0(l_image3)) || jt(jb(jladd(jm_width_0(l_image3), jm_height_0(l_image3)) <= 0))) || jt(jb(jm_getName_0(l_image) == jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this)))))) {
+            let jcond_N80590: i64 = jb((jt(jm_isReady_0(l_image3)) || jt(/* junknown LESS_EQUALS */ jb(/* junknown PLUS */ jladd(jm_width_0(l_image3), jm_height_0(l_image3)) <= 0))) || jt(jb(jm_getName_0(l_image) == jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this)))));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N80590) {
                 jm_copy_4__hAIOO(this, l_imageArray, l_index, l_image, l_image3);
                 if jexc != 0 { return 0; }
             } else {
@@ -171,12 +188,13 @@ recursive fn ImageModifierUtil__m_handleImage_3__pAIO(this: i64, p_imageArray: i
     return 0;
 }
 recursive fn ImageModifierUtil__m_copy_4__pAIOO(this: i64, p_imageArray: i64, p_index: i64, p_image: i64, p_image3: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageArray: i64 = p_imageArray;
     var l_index: i64 = p_index;
     var l_image: i64 = p_image;
     var l_image3: i64 = p_image3;
         loop {
-            var l_image2: i64 = Image__s_createImageWH_2(jm_width_0(l_image3), jm_height_0(l_image3));
+            var l_image2: i64 = Image__s_createImageWH_2(/* junknown CONVERT */ jm_width_0(l_image3), /* junknown CONVERT */ jm_height_0(l_image3));
             if jexc != 0 { break; }
             var l_graphics: i64 = jm_getGraphics_0(l_image2);
             if jexc != 0 { break; }
@@ -196,15 +214,17 @@ recursive fn ImageModifierUtil__m_copy_4__pAIOO(this: i64, p_imageArray: i64, p_
     return 0;
 }
 recursive fn ImageModifierUtil__m_reset_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(ImageModifierUtil__uget_alphaArray(this));
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N81732 = true;
+            var jfirst_N82161 = true;
             loop {
-                if !jfirst_N81732 {
+                if !jfirst_N82161 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N81732 = false;
+                jfirst_N82161 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(ImageModifierUtil__uget_alphaArray(this), l_index, 1);
             if jexc != 0 { break; }
@@ -222,6 +242,7 @@ recursive fn ImageModifierUtil_1__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageModifierUtil_1__new_5(p_jouter: i64, p_c_image: i64, p_c_imageArray: i64, p_c_index: i64, p_c_image3: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageModifierUtil_1, jsize_ImageModifierUtil_1);
     ImageModifierUtil_1__uset_jouter(this, p_jouter);
     ImageModifierUtil_1__uset_c_image(this, p_c_image);
@@ -235,6 +256,7 @@ recursive fn ImageModifierUtil_1__new_5(p_jouter: i64, p_c_image: i64, p_c_image
     return this;
 }
 recursive fn ImageModifierUtil_1__m_onSuccess_1__pO(this: i64, p_resource: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_resource: i64 = p_resource;
                         var l_logUtil: i64 = LogUtil__s_getInstance_0();
                         if jexc != 0 { return 0; }
@@ -245,6 +267,7 @@ recursive fn ImageModifierUtil_1__m_onSuccess_1__pO(this: i64, p_resource: i64) 
     return 0;
 }
 recursive fn ImageModifierUtil_1__m_onFailure_1__pO(this: i64, p_e: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_e: i64 = p_e;
                         var l_logUtil: i64 = LogUtil__s_getInstance_0();
                         if jexc != 0 { return 0; }

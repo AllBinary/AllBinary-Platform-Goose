@@ -20,36 +20,41 @@
 var MirrorMotionGestureEventUtil__sinit: i64 = 0;
 var MirrorMotionGestureEventUtil__sv_instance: i64 = 0;
 recursive fn MirrorMotionGestureEventUtil__sget_instance() -> i64 { MirrorMotionGestureEventUtil__clinit(); return MirrorMotionGestureEventUtil__sv_instance; }
-recursive fn MirrorMotionGestureEventUtil__sset_instance(v: i64) -> i64 { MirrorMotionGestureEventUtil__clinit(); MirrorMotionGestureEventUtil__sv_instance = v; return v; }
+recursive fn MirrorMotionGestureEventUtil__sset_instance(v: i64) -> i64 { MirrorMotionGestureEventUtil__clinit(); if jexc != 0 { return 0; } MirrorMotionGestureEventUtil__sv_instance = v; return v; }
 recursive fn MirrorMotionGestureEventUtil__clinit() -> i64 {
-    if MirrorMotionGestureEventUtil__sinit != 0 { return 0; }
+    if jexc != 0 || MirrorMotionGestureEventUtil__sinit != 0 { return 0; }
     MirrorMotionGestureEventUtil__sinit = 1;
     Object__clinit();
-    MirrorMotionGestureEventUtil__sv_instance = MirrorMotionGestureEventUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = MirrorMotionGestureEventUtil__new_0(); if jexc != 0 { return 0; } MirrorMotionGestureEventUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn MirrorMotionGestureEventUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MirrorMotionGestureEventUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MirrorMotionGestureEventUtil__initFields(this);
+    if jexc != 0 { return 0; }
         MirrorMotionGestureEventUtil__uset_motionEventCircularPool(this, MotionEventCircularPool__s_createPool_1__hI(Integer__sget_MAX_VALUE()));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MirrorMotionGestureEventUtil__new_0() -> i64 {
     MirrorMotionGestureEventUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MirrorMotionGestureEventUtil, jsize_MirrorMotionGestureEventUtil);
     MirrorMotionGestureEventUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this: i64, p_motionGestureEvent: i64, p_halfWidth: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_motionGestureEvent: i64 = p_motionGestureEvent;
     var l_halfWidth: i64 = p_halfWidth;
-        var l_event: i64 = jm_getInstance_1__hU(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent));
+        var l_event: i64 = jm_getInstance_1__hO(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent));
         if jexc != 0 { return 0; }
         var l_previousNewX: i64 = jm_getNewX_2__hII(this, jm_getX_0(jm_getPreviousPoint_0(l_motionGestureEvent)), l_halfWidth);
         if jexc != 0 { return 0; }
@@ -69,6 +74,7 @@ recursive fn MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this: i64, p_
     return 0;
 }
 recursive fn MirrorMotionGestureEventUtil__m_getNewX_2__pII(this: i64, p_x: i64, p_halfWidth: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_halfWidth: i64 = p_halfWidth;
         var l_newX: i64 = 0;
@@ -82,6 +88,7 @@ recursive fn MirrorMotionGestureEventUtil__m_getNewX_2__pII(this: i64, p_x: i64,
 }
 recursive fn MirrorMotionGestureEventUtil__s_getInstance_0() -> i64 {
     MirrorMotionGestureEventUtil__clinit();
+    if jexc != 0 { return 0; }
         return MirrorMotionGestureEventUtil__sget_instance();
     return 0;
 }

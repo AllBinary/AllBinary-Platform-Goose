@@ -22,7 +22,7 @@
 // jabstract TwoDimensionalConstraintInterface setWidth_1
 var TwoDimensionalConstraintInterface__sinit: i64 = 0;
 recursive fn TwoDimensionalConstraintInterface__clinit() -> i64 {
-    if TwoDimensionalConstraintInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TwoDimensionalConstraintInterface__sinit != 0 { return 0; }
     TwoDimensionalConstraintInterface__sinit = 1;
     return 0;
 }

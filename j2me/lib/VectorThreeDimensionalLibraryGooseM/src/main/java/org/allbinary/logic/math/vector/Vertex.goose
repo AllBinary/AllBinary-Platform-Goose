@@ -19,9 +19,10 @@
 // jfield Vertex x y z
 var Vertex__sinit: i64 = 0;
 recursive fn Vertex__clinit() -> i64 {
-    if Vertex__sinit != 0 { return 0; }
+    if jexc != 0 || Vertex__sinit != 0 { return 0; }
     Vertex__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Vertex__initFields(this: i64) -> i64 {
@@ -34,19 +35,23 @@ recursive fn Vertex__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Vertex__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Vertex__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Vertex__new_0() -> i64 {
     Vertex__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Vertex, jsize_Vertex);
     Vertex__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Vertex__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         var l_positionStrings: i64 = PositionStrings__s_getInstance_0();

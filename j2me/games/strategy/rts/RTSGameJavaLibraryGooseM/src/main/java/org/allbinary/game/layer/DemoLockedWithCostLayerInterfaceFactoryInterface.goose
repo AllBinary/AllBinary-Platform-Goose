@@ -19,7 +19,7 @@
 // jabstract DemoLockedWithCostLayerInterfaceFactoryInterface isDemoLocked_0
 var DemoLockedWithCostLayerInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn DemoLockedWithCostLayerInterfaceFactoryInterface__clinit() -> i64 {
-    if DemoLockedWithCostLayerInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || DemoLockedWithCostLayerInterfaceFactoryInterface__sinit != 0 { return 0; }
     DemoLockedWithCostLayerInterfaceFactoryInterface__sinit = 1;
     return 0;
 }

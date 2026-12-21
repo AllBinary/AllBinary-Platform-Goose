@@ -19,15 +19,17 @@
 // jfield VehicleFrictionProperties TIRE_FRICTION_NOMINATOR BRAKE_FRICTION_NOMINATOR AIR_FRICTION_NOMINATOR CRASH_FRICTION_NOMINATOR
 var VehicleFrictionProperties__sinit: i64 = 0;
 recursive fn VehicleFrictionProperties__clinit() -> i64 {
-    if VehicleFrictionProperties__sinit != 0 { return 0; }
+    if jexc != 0 || VehicleFrictionProperties__sinit != 0 { return 0; }
     VehicleFrictionProperties__sinit = 1;
     FrictionProperties__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn VehicleFrictionProperties__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn VehicleFrictionProperties__init_4(this: i64, p_tireFriction: i64, p_brakeFriction: i64, p_airFriction: i64, p_crashFriction: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_tireFriction: i64 = p_tireFriction;
     var l_brakeFriction: i64 = p_brakeFriction;
     var l_airFriction: i64 = p_airFriction;
@@ -35,6 +37,7 @@ recursive fn VehicleFrictionProperties__init_4(this: i64, p_tireFriction: i64, p
     FrictionProperties__init_0(this);
     if jexc != 0 { return 0; }
     VehicleFrictionProperties__initFields(this);
+    if jexc != 0 { return 0; }
         VehicleFrictionProperties__uset_TIRE_FRICTION_NOMINATOR(this, ji(FrictionData__s_getFrictionDenominator_0() - l_tireFriction));
         if jexc != 0 { return 0; }
         VehicleFrictionProperties__uset_BRAKE_FRICTION_NOMINATOR(this, ji(FrictionData__s_getFrictionDenominator_0() - l_brakeFriction));
@@ -47,24 +50,29 @@ recursive fn VehicleFrictionProperties__init_4(this: i64, p_tireFriction: i64, p
 }
 recursive fn VehicleFrictionProperties__new_4(p_tireFriction: i64, p_brakeFriction: i64, p_airFriction: i64, p_crashFriction: i64) -> i64 {
     VehicleFrictionProperties__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_VehicleFrictionProperties, jsize_VehicleFrictionProperties);
     VehicleFrictionProperties__init_4(this, p_tireFriction, p_brakeFriction, p_airFriction, p_crashFriction);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn VehicleFrictionProperties__m_getTireFrictionNominator_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return VehicleFrictionProperties__uget_TIRE_FRICTION_NOMINATOR(this);
     return 0;
 }
 recursive fn VehicleFrictionProperties__m_getBrakeFrictionNominator_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return VehicleFrictionProperties__uget_BRAKE_FRICTION_NOMINATOR(this);
     return 0;
 }
 recursive fn VehicleFrictionProperties__m_getAirFrictionNominator_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return VehicleFrictionProperties__uget_AIR_FRICTION_NOMINATOR(this);
     return 0;
 }
 recursive fn VehicleFrictionProperties__m_getCrashFrictionNominator_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return VehicleFrictionProperties__uget_CRASH_FRICTION_NOMINATOR(this);
     return 0;
 }

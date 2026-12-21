@@ -23,7 +23,7 @@
 // jabstract DisplayableInterface setCommandListener_1
 var DisplayableInterface__sinit: i64 = 0;
 recursive fn DisplayableInterface__clinit() -> i64 {
-    if DisplayableInterface__sinit != 0 { return 0; }
+    if jexc != 0 || DisplayableInterface__sinit != 0 { return 0; }
     DisplayableInterface__sinit = 1;
     return 0;
 }

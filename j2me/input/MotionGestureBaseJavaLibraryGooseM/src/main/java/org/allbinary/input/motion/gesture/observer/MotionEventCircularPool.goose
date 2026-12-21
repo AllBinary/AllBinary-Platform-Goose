@@ -19,9 +19,10 @@
 // jfield MotionEventCircularPool MIN eventPool
 var MotionEventCircularPool__sinit: i64 = 0;
 recursive fn MotionEventCircularPool__clinit() -> i64 {
-    if MotionEventCircularPool__sinit != 0 { return 0; }
+    if jexc != 0 || MotionEventCircularPool__sinit != 0 { return 0; }
     MotionEventCircularPool__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MotionEventCircularPool__initFields(this: i64) -> i64 {
@@ -33,27 +34,32 @@ recursive fn MotionEventCircularPool__initFields(this: i64) -> i64 {
 }
 recursive fn MotionEventCircularPool__s_createPool_1__pI(p_id: i64) -> i64 {
     MotionEventCircularPool__clinit();
+    if jexc != 0 { return 0; }
     var l_id: i64 = p_id;
         return MotionEventCircularPool__new_1(l_id);
     return 0;
 }
 recursive fn MotionEventCircularPool__init_1(this: i64, p_id: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_id: i64 = p_id;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MotionEventCircularPool__initFields(this);
+    if jexc != 0 { return 0; }
         jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MotionEventCircularPool__new_1(p_id: i64) -> i64 {
     MotionEventCircularPool__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MotionEventCircularPool, jsize_MotionEventCircularPool);
     MotionEventCircularPool__init_1(this, p_id);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MotionEventCircularPool__m_getInstance_1__pO(this: i64, p_motionGestureInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_motionGestureInput: i64 = p_motionGestureInput;
         return jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(this), ji(jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(this)));
     return 0;

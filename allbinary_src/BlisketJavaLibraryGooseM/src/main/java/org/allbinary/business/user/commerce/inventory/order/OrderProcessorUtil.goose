@@ -20,26 +20,28 @@
 var OrderProcessorUtil__sinit: i64 = 0;
 var OrderProcessorUtil__sv_instance: i64 = 0;
 recursive fn OrderProcessorUtil__sget_instance() -> i64 { OrderProcessorUtil__clinit(); return OrderProcessorUtil__sv_instance; }
-recursive fn OrderProcessorUtil__sset_instance(v: i64) -> i64 { OrderProcessorUtil__clinit(); OrderProcessorUtil__sv_instance = v; return v; }
+recursive fn OrderProcessorUtil__sset_instance(v: i64) -> i64 { OrderProcessorUtil__clinit(); if jexc != 0 { return 0; } OrderProcessorUtil__sv_instance = v; return v; }
 recursive fn OrderProcessorUtil__clinit() -> i64 {
-    if OrderProcessorUtil__sinit != 0 { return 0; }
+    if jexc != 0 || OrderProcessorUtil__sinit != 0 { return 0; }
     OrderProcessorUtil__sinit = 1;
     Object__clinit();
-    OrderProcessorUtil__sv_instance = OrderProcessorUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = OrderProcessorUtil__new_0(); if jexc != 0 { return 0; } OrderProcessorUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn OrderProcessorUtil__initFields(this: i64) -> i64 {
     OrderProcessorUtil__uset_ORDER_PROCESSED(this, jr_str("Order Processed"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrderProcessorUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return OrderProcessorUtil__initFields(this);
 }
 recursive fn OrderProcessorUtil__new_0() -> i64 {
     OrderProcessorUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OrderProcessorUtil, jsize_OrderProcessorUtil);
     OrderProcessorUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -47,10 +49,12 @@ recursive fn OrderProcessorUtil__new_0() -> i64 {
 }
 recursive fn OrderProcessorUtil__s_getInstance_0() -> i64 {
     OrderProcessorUtil__clinit();
+    if jexc != 0 { return 0; }
         return OrderProcessorUtil__sget_instance();
     return 0;
 }
 recursive fn OrderProcessorUtil__m_process_2__pSO(this: i64, p_userName: i64, p_order: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userName: i64 = p_userName;
     var l_order: i64 = p_order;
         var l_orderItems: i64 = OrderItemsEntity__new_0();

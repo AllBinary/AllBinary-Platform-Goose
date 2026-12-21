@@ -19,9 +19,10 @@
 // jfield Table commonStrings
 var Table__sinit: i64 = 0;
 recursive fn Table__clinit() -> i64 {
-    if Table__sinit != 0 { return 0; }
+    if jexc != 0 || Table__sinit != 0 { return 0; }
     Table__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Table__initFields(this: i64) -> i64 {
@@ -30,48 +31,57 @@ recursive fn Table__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Table__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return Table__initFields(this);
 }
 recursive fn Table__new_0() -> i64 {
     Table__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Table, jsize_Table);
     Table__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Table__m_drop_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Table__m_create_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Table__m_restore_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Table__m_backup_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Table__m_insert_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Table__m_delete_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Table__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;

@@ -19,40 +19,47 @@
 // jfield SingletonAnimationInterfaceFactory animationInterface
 var SingletonAnimationInterfaceFactory__sinit: i64 = 0;
 recursive fn SingletonAnimationInterfaceFactory__clinit() -> i64 {
-    if SingletonAnimationInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 || SingletonAnimationInterfaceFactory__sinit != 0 { return 0; }
     SingletonAnimationInterfaceFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SingletonAnimationInterfaceFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SingletonAnimationInterfaceFactory__init_1(this: i64, p_animationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     SingletonAnimationInterfaceFactory__initFields(this);
+    if jexc != 0 { return 0; }
         SingletonAnimationInterfaceFactory__uset_animationInterface(this, l_animationInterface);
     return 0;
 }
 recursive fn SingletonAnimationInterfaceFactory__new_1(p_animationInterface: i64) -> i64 {
     SingletonAnimationInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SingletonAnimationInterfaceFactory, jsize_SingletonAnimationInterfaceFactory);
     SingletonAnimationInterfaceFactory__init_1(this, p_animationInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SingletonAnimationInterfaceFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_instanceId: i64 = p_instanceId;
         return SingletonAnimationInterfaceFactory__uget_animationInterface(this);
     return 0;
 }
 recursive fn SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
         return SingletonAnimationInterfaceFactory__uget_animationInterface(this);
     return 0;
 }
 recursive fn SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }

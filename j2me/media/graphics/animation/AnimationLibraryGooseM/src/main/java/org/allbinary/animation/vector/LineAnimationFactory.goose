@@ -19,35 +19,41 @@
 // jfield LineAnimationFactory basicColor
 var LineAnimationFactory__sinit: i64 = 0;
 recursive fn LineAnimationFactory__clinit() -> i64 {
-    if LineAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || LineAnimationFactory__sinit != 0 { return 0; }
     LineAnimationFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LineAnimationFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LineAnimationFactory__init_1(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LineAnimationFactory__initFields(this);
+    if jexc != 0 { return 0; }
         LineAnimationFactory__uset_basicColor(this, l_basicColor);
     return 0;
 }
 recursive fn LineAnimationFactory__new_1(p_basicColor: i64) -> i64 {
     LineAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LineAnimationFactory, jsize_LineAnimationFactory);
     LineAnimationFactory__init_1(this, p_basicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LineAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_instanceId: i64 = p_instanceId;
         return LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this));
     return 0;
 }
 recursive fn LineAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }

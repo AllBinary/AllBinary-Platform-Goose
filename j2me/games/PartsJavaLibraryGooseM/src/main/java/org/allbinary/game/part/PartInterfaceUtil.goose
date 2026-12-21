@@ -19,24 +19,27 @@
 var PartInterfaceUtil__sinit: i64 = 0;
 var PartInterfaceUtil__sv_SINGLETON: i64 = 0;
 recursive fn PartInterfaceUtil__sget_SINGLETON() -> i64 { PartInterfaceUtil__clinit(); return PartInterfaceUtil__sv_SINGLETON; }
-recursive fn PartInterfaceUtil__sset_SINGLETON(v: i64) -> i64 { PartInterfaceUtil__clinit(); PartInterfaceUtil__sv_SINGLETON = v; return v; }
+recursive fn PartInterfaceUtil__sset_SINGLETON(v: i64) -> i64 { PartInterfaceUtil__clinit(); if jexc != 0 { return 0; } PartInterfaceUtil__sv_SINGLETON = v; return v; }
 recursive fn PartInterfaceUtil__clinit() -> i64 {
-    if PartInterfaceUtil__sinit != 0 { return 0; }
+    if jexc != 0 || PartInterfaceUtil__sinit != 0 { return 0; }
     PartInterfaceUtil__sinit = 1;
     Object__clinit();
-    PartInterfaceUtil__sv_SINGLETON = jr_newArray(0);
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jr_newArray(0); if jexc != 0 { return 0; } PartInterfaceUtil__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn PartInterfaceUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PartInterfaceUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return PartInterfaceUtil__initFields(this);
 }
 recursive fn PartInterfaceUtil__new_0() -> i64 {
     PartInterfaceUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PartInterfaceUtil, jsize_PartInterfaceUtil);
     PartInterfaceUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,6 +47,7 @@ recursive fn PartInterfaceUtil__new_0() -> i64 {
 }
 recursive fn PartInterfaceUtil__s_getZeroArray_0() -> i64 {
     PartInterfaceUtil__clinit();
+    if jexc != 0 { return 0; }
         return PartInterfaceUtil__sget_SINGLETON();
     return 0;
 }

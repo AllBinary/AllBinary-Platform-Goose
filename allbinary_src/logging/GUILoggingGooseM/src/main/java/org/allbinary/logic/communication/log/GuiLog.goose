@@ -20,12 +20,13 @@
 var GuiLog__sinit: i64 = 0;
 var GuiLog__sv_instance: i64 = 0;
 recursive fn GuiLog__sget_instance() -> i64 { GuiLog__clinit(); return GuiLog__sv_instance; }
-recursive fn GuiLog__sset_instance(v: i64) -> i64 { GuiLog__clinit(); GuiLog__sv_instance = v; return v; }
+recursive fn GuiLog__sset_instance(v: i64) -> i64 { GuiLog__clinit(); if jexc != 0 { return 0; } GuiLog__sv_instance = v; return v; }
 recursive fn GuiLog__clinit() -> i64 {
-    if GuiLog__sinit != 0 { return 0; }
+    if jexc != 0 || GuiLog__sinit != 0 { return 0; }
     GuiLog__sinit = 1;
     Object__clinit();
-    GuiLog__sv_instance = GuiLog__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = GuiLog__new_0(); if jexc != 0 { return 0; } GuiLog__sv_instance = jv; }
     return 0;
 }
 recursive fn GuiLog__initFields(this: i64) -> i64 {
@@ -37,23 +38,28 @@ recursive fn GuiLog__initFields(this: i64) -> i64 {
 }
 recursive fn GuiLog__s_getInstance_0() -> i64 {
     GuiLog__clinit();
+    if jexc != 0 { return 0; }
         return GuiLog__sget_instance();
     return 0;
 }
 recursive fn GuiLog__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GuiLog__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GuiLog__new_0() -> i64 {
     GuiLog__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GuiLog, jsize_GuiLog);
     GuiLog__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GuiLog__m_showDialog_1__pS(this: i64, p_msg: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_msg: i64 = p_msg;
         var l_error: i64 = JDialog__new_0();
         if jexc != 0 { return 0; }
@@ -83,6 +89,7 @@ recursive fn GuiLog__m_showDialog_1__pS(this: i64, p_msg: i64) -> i64 {
     return 0;
 }
 recursive fn GuiLog__m_put_3__pSOS(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
@@ -90,6 +97,7 @@ recursive fn GuiLog__m_put_3__pSOS(this: i64, p_specialMessage: i64, p_anyType: 
     return 0;
 }
 recursive fn GuiLog__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
@@ -107,7 +115,7 @@ recursive fn GuiLog__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType:
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_str("put"), l_e);
+            PreLogUtil__s_putOE_4__hSOSO(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_str("put"), l_e);
             if jexc != 0 { return 0; }
             return jr_str("Logging Error");
         }
@@ -115,6 +123,7 @@ recursive fn GuiLog__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType:
     return 0;
 }
 recursive fn GuiLog__m_put_3__pSSS(this: i64, p_specialMessage: i64, p_className: i64, p_functionName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
@@ -122,6 +131,7 @@ recursive fn GuiLog__m_put_3__pSSS(this: i64, p_specialMessage: i64, p_className
     return 0;
 }
 recursive fn GuiLog__m_put_4__pSSSO(this: i64, p_specialMessage: i64, p_className: i64, p_functionName: i64, p_exception: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
@@ -139,7 +149,7 @@ recursive fn GuiLog__m_put_4__pSSSO(this: i64, p_specialMessage: i64, p_classNam
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_str("put"), l_e);
+            PreLogUtil__s_putOE_4__hSOSO(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_str("put"), l_e);
             if jexc != 0 { return 0; }
             return jr_str("Logging Error");
         }

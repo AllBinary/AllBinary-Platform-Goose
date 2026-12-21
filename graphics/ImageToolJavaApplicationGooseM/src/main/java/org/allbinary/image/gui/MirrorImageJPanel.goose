@@ -19,9 +19,10 @@
 // jfield MirrorImageJPanel logUtil commonStrings imageStrings imageProcessorInput result buttonGroup generateJButton horizontalJCheckBox jLabel2 jLayeredPane1 jPanel1 jPanel2 jPanel3 renameJRadioButton verticleJCheckBox writeOverOriginalJRadioButton
 var MirrorImageJPanel__sinit: i64 = 0;
 recursive fn MirrorImageJPanel__clinit() -> i64 {
-    if MirrorImageJPanel__sinit != 0 { return 0; }
+    if jexc != 0 || MirrorImageJPanel__sinit != 0 { return 0; }
     MirrorImageJPanel__sinit = 1;
     JPanel__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MirrorImageJPanel__initFields(this: i64) -> i64 {
@@ -34,10 +35,12 @@ recursive fn MirrorImageJPanel__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MirrorImageJPanel__init_1(this: i64, p_imageProcessorInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageProcessorInput: i64 = p_imageProcessorInput;
         JPanel__init_0(this);
         if jexc != 0 { return 0; }
         MirrorImageJPanel__initFields(this);
+        if jexc != 0 { return 0; }
         jm_putF_3__hSOS(MirrorImageJPanel__uget_logUtil(this), jr_str("Starting"), this, jgetf_CONSTRUCTOR(MirrorImageJPanel__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         jm_initComponents_0(this);
@@ -47,17 +50,20 @@ recursive fn MirrorImageJPanel__init_1(this: i64, p_imageProcessorInput: i64) ->
 }
 recursive fn MirrorImageJPanel__new_1(p_imageProcessorInput: i64) -> i64 {
     MirrorImageJPanel__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MirrorImageJPanel, jsize_MirrorImageJPanel);
     MirrorImageJPanel__init_1(this, p_imageProcessorInput);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MirrorImageJPanel__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_start_0(MirrorImageJPanel_1__new_1(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MirrorImageJPanel__m_initComponents_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         MirrorImageJPanel__uset_jLayeredPane1(this, JLayeredPane__new_0());
         if jexc != 0 { return 0; }
         MirrorImageJPanel__uset_buttonGroup(this, ButtonGroup__new_0());
@@ -114,7 +120,7 @@ recursive fn MirrorImageJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_3__hIII(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_jPanel2Layout), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()), MirrorImageJPanel__uget_verticleJCheckBox(this)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_horizontalJCheckBox(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_renameJRadioButton(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_generateJButton(this)), 37, 37, 37)));
         if jexc != 0 { return 0; }
-        jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_createSequentialGroup_0(l_jPanel2Layout), jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_horizontalJCheckBox(this)), MirrorImageJPanel__uget_verticleJCheckBox(this)), MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this)), MirrorImageJPanel__uget_renameJRadioButton(this)), MirrorImageJPanel__uget_generateJButton(this))))));
+        jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_createSequentialGroup_0(l_jPanel2Layout), jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_horizontalJCheckBox(this)), MirrorImageJPanel__uget_verticleJCheckBox(this)), MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this)), MirrorImageJPanel__uget_renameJRadioButton(this)), MirrorImageJPanel__uget_generateJButton(this))))));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MirrorImageJPanel__uget_jLabel2(this), jr_str("Results:"));
         if jexc != 0 { return 0; }
@@ -137,20 +143,24 @@ recursive fn MirrorImageJPanel__m_initComponents_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         jm_process_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
     return 0;
 }
 recursive fn MirrorImageJPanel__m_getImageProcessorInput_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return MirrorImageJPanel__uget_imageProcessorInput(this);
     return 0;
 }
 recursive fn MirrorImageJPanel__m_setImageProcessorInput_1__pO(this: i64, p_imageProcessorInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageProcessorInput: i64 = p_imageProcessorInput;
         MirrorImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput);
     return 0;
@@ -164,6 +174,7 @@ recursive fn MirrorImageJPanel_1__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MirrorImageJPanel_1__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MirrorImageJPanel_1, jsize_MirrorImageJPanel_1);
     MirrorImageJPanel_1__uset_jouter(this, p_jouter);
     Thread__init_0(this);
@@ -173,6 +184,7 @@ recursive fn MirrorImageJPanel_1__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn MirrorImageJPanel_1__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
                 var l_logUtil: i64 = LogUtil__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 loop {
@@ -182,29 +194,35 @@ recursive fn MirrorImageJPanel_1__m_run_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     if true {
                         var l_index: i64 = 0;
-                        var jfirst_N71588 = true;
+                        var jfirst_N71643 = true;
                         loop {
-                            if !jfirst_N71588 {
+                            if !jfirst_N71643 {
                                 l_index = ji(l_index + 1);
                             }
-                            jfirst_N71588 = false;
-                            if !jt(jb(l_index < jr_alen(l_bufferedImageArray))) { break; }
-                        MirrorImageJPanel_1__uset_result(this, jm_getImage_3__hOUU(MirrorImageUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_isSelected_0(MirrorImageJPanel_1__uget_verticleJCheckBox(this)), jm_isSelected_0(MirrorImageJPanel_1__uget_horizontalJCheckBox(this))));
+                            jfirst_N71643 = false;
+                            let jcond_N72509: i64 = jb(l_index < jr_alen(l_bufferedImageArray)); if jexc != 0 || !jt(jcond_N72509) { break; }
+                        MirrorImageJPanel_1__uset_result(this, jm_getImage_3__hOZZ(MirrorImageUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_isSelected_0(MirrorImageJPanel_1__uget_verticleJCheckBox(this)), jm_isSelected_0(MirrorImageJPanel_1__uget_horizontalJCheckBox(this))));
                         if jexc != 0 { break; }
                         var l_file: i64 = jr_aget(jm_getFiles_0(l_imageProcessorInput), l_index);
                         if jexc != 0 { break; }
-                        if jt(jm_isSelected_0(MirrorImageJPanel_1__uget_writeOverOriginalJRadioButton(this))) {
-                        } else if jt(jm_isSelected_0(MirrorImageJPanel_1__uget_renameJRadioButton(this))) {
+                        let jcond_N71863: i64 = jm_isSelected_0(MirrorImageJPanel_1__uget_writeOverOriginalJRadioButton(this));
+                        if jexc != 0 { break; }
+                        if jt(jcond_N71863) {
+                        } else {
+                        let jcond_N71894: i64 = jm_isSelected_0(MirrorImageJPanel_1__uget_renameJRadioButton(this));
+                        if jexc != 0 { break; }
+                        if jt(jcond_N71894) {
                             var l_filePath: i64 = jm_getAbsolutePath_0(l_file);
                             if jexc != 0 { break; }
                             var l_extensionIndex: i64 = jm_indexOf_1__hS(l_filePath, jgetf_PNG_EXTENSION(MirrorImageJPanel_1__uget_imageStrings(this)));
                             if jexc != 0 { break; }
-                            l_filePath = jr_concat(jr_concat(jm_substring_2__hII(l_filePath, 0, l_extensionIndex), jr_str("_mirror")), jgetf_PNG_EXTENSION(MirrorImageJPanel_1__uget_imageStrings(this)));
+                            jasg(l_filePath, jr_concat(jr_concat(jm_substring_2__hII(l_filePath, 0, l_extensionIndex), jr_str("_mirror")), jgetf_PNG_EXTENSION(MirrorImageJPanel_1__uget_imageStrings(this))));
                             if jexc != 0 { break; }
                             jm_putF_3__hSOS(l_logUtil, jr_concat(jr_str("Renamed File: "), l_filePath), this, jgetf_RUN(MirrorImageJPanel_1__uget_commonStrings(this)));
                             if jexc != 0 { break; }
-                            l_file = File__new_1(l_filePath);
+                            jasg(l_file, File__new_1(l_filePath));
                             if jexc != 0 { break; }
+                        }
                         }
                         var l_isWritten: i64 = ImageIO__s_write_3__hOSO(MirrorImageJPanel_1__uget_result(this), jgetf_PNG(MirrorImageJPanel_1__uget_imageStrings(this)), l_file);
                         if jexc != 0 { break; }
@@ -220,7 +238,7 @@ recursive fn MirrorImageJPanel_1__m_run_0(this: i64) -> i64 {
                 if jexc != 0 && (jr_catch(jcid_Exception)) {
                     var l_e: i64 = jexc;
                     jexc = 0;
-                    jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(MirrorImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(MirrorImageJPanel_1__uget_commonStrings(this)), l_e);
+                    jm_put_4__hSOSO(l_logUtil, jgetf_EXCEPTION(MirrorImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(MirrorImageJPanel_1__uget_commonStrings(this)), l_e);
                     if jexc != 0 { return 0; }
                 }
                 if jexc != 0 { return 0; }
@@ -235,6 +253,7 @@ recursive fn MirrorImageJPanel_2__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MirrorImageJPanel_2__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MirrorImageJPanel_2, jsize_MirrorImageJPanel_2);
     MirrorImageJPanel_2__uset_jouter(this, p_jouter);
     JPanel__init_0(this);
@@ -244,9 +263,10 @@ recursive fn MirrorImageJPanel_2__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn MirrorImageJPanel_2__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
                 if jt(jb(MirrorImageJPanel_2__uget_result(this) != 0)) {
-                    jm_drawImage_6__hUIIUUN(l_graphics, MirrorImageJPanel_2__uget_result(this), 0, 0, jm_getWidth_1__hN(MirrorImageJPanel_2__uget_result(this), 0), jm_getHeight_1__hN(MirrorImageJPanel_2__uget_result(this), 0), 0);
+                    jm_drawImage_6__hOIIIIN(l_graphics, MirrorImageJPanel_2__uget_result(this), 0, 0, jm_getWidth_1__hN(MirrorImageJPanel_2__uget_result(this), 0), jm_getHeight_1__hN(MirrorImageJPanel_2__uget_result(this), 0), 0);
                     if jexc != 0 { return 0; }
                 }
     return 0;
@@ -260,6 +280,7 @@ recursive fn MirrorImageJPanel_3__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MirrorImageJPanel_3__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MirrorImageJPanel_3, jsize_MirrorImageJPanel_3);
     MirrorImageJPanel_3__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -269,8 +290,9 @@ recursive fn MirrorImageJPanel_3__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn MirrorImageJPanel_3__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hU(this, l_evt);
+                MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -283,6 +305,7 @@ recursive fn MirrorImageJPanel_4__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MirrorImageJPanel_4__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MirrorImageJPanel_4, jsize_MirrorImageJPanel_4);
     MirrorImageJPanel_4__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -292,8 +315,9 @@ recursive fn MirrorImageJPanel_4__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn MirrorImageJPanel_4__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hU(this, l_evt);
+                MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }

@@ -19,7 +19,7 @@
 // jabstract PaymentTransactionInterface getOrderHistory_0
 var PaymentTransactionInterface__sinit: i64 = 0;
 recursive fn PaymentTransactionInterface__clinit() -> i64 {
-    if PaymentTransactionInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentTransactionInterface__sinit != 0 { return 0; }
     PaymentTransactionInterface__sinit = 1;
     return 0;
 }

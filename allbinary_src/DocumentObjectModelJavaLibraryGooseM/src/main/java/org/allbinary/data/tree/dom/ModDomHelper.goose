@@ -18,22 +18,26 @@
 // jclass ModDomHelper extends Object
 var ModDomHelper__sinit: i64 = 0;
 recursive fn ModDomHelper__clinit() -> i64 {
-    if ModDomHelper__sinit != 0 { return 0; }
+    if jexc != 0 || ModDomHelper__sinit != 0 { return 0; }
     ModDomHelper__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ModDomHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ModDomHelper__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ModDomHelper__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ModDomHelper__new_0() -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ModDomHelper, jsize_ModDomHelper);
     ModDomHelper__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn ModDomHelper__new_0() -> i64 {
 }
 recursive fn ModDomHelper__s_createTextNode_3__pOSS(p_document: i64, p_name: i64, p_text: i64) -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_name: i64 = p_name;
     var l_text: i64 = p_text;
@@ -55,6 +60,7 @@ recursive fn ModDomHelper__s_createTextNode_3__pOSS(p_document: i64, p_name: i64
 }
 recursive fn ModDomHelper__s_createValueNode_2__pOS(p_document: i64, p_text: i64) -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_text: i64 = p_text;
         return ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_VALUE(), l_text);
@@ -62,6 +68,7 @@ recursive fn ModDomHelper__s_createValueNode_2__pOS(p_document: i64, p_text: i64
 }
 recursive fn ModDomHelper__s_createNameNode_2__pOS(p_document: i64, p_text: i64) -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_text: i64 = p_text;
         return ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_NAME(), l_text);
@@ -69,6 +76,7 @@ recursive fn ModDomHelper__s_createNameNode_2__pOS(p_document: i64, p_text: i64)
 }
 recursive fn ModDomHelper__s_createIndexNode_2__pOI(p_document: i64, p_index: i64) -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_index: i64 = p_index;
         return ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_INDEX(), jm_toString_0(Integer__new_1(l_index)));
@@ -76,21 +84,23 @@ recursive fn ModDomHelper__s_createIndexNode_2__pOI(p_document: i64, p_index: i6
 }
 recursive fn ModDomHelper__s_createNameValueNodes_4__pOSSS(p_document: i64, p_elementName: i64, p_nameText: i64, p_valueText: i64) -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_elementName: i64 = p_elementName;
     var l_nameText: i64 = p_nameText;
     var l_valueText: i64 = p_valueText;
         var l_newNode: i64 = jm_createElement_1__hS(l_document, l_elementName);
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createNameNode_2__hOS(l_document, l_nameText));
+        jm_appendChild_1__hO(l_newNode, ModDomHelper__s_createNameNode_2__hOS(l_document, l_nameText));
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createValueNode_2__hOS(l_document, l_valueText));
+        jm_appendChild_1__hO(l_newNode, ModDomHelper__s_createValueNode_2__hOS(l_document, l_valueText));
         if jexc != 0 { return 0; }
         return l_newNode;
     return 0;
 }
 recursive fn ModDomHelper__s_createNameValueNodes_3__pOSS(p_document: i64, p_elementNameAndNameText: i64, p_valueText: i64) -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_elementNameAndNameText: i64 = p_elementNameAndNameText;
     var l_valueText: i64 = p_valueText;
@@ -101,19 +111,21 @@ recursive fn ModDomHelper__s_createNameValueNodes_3__pOSS(p_document: i64, p_ele
 }
 recursive fn ModDomHelper__s_createNameValueIndexNodes_4__pOSIS(p_document: i64, p_elementNameAndNameText: i64, p_index: i64, p_valueText: i64) -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_elementNameAndNameText: i64 = p_elementNameAndNameText;
     var l_index: i64 = p_index;
     var l_valueText: i64 = p_valueText;
         var l_newNode: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_elementNameAndNameText, l_valueText);
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createIndexNode_2__hOI(l_document, l_index));
+        jm_appendChild_1__hO(l_newNode, ModDomHelper__s_createIndexNode_2__hOI(l_document, l_index));
         if jexc != 0 { return 0; }
         return l_newNode;
     return 0;
 }
 recursive fn ModDomHelper__s_createNameValueNodes_3__pOSO(p_document: i64, p_rootNode: i64, p_hashMap: i64) -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_rootNode: i64 = p_rootNode;
     var l_hashMap: i64 = p_hashMap;
@@ -124,6 +136,7 @@ recursive fn ModDomHelper__s_createNameValueNodes_3__pOSO(p_document: i64, p_roo
 }
 recursive fn ModDomHelper__s_createNameValueNodes_3__pOOO(p_document: i64, p_node: i64, p_hashMap: i64) -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_node: i64 = p_node;
     var l_hashMap: i64 = p_hashMap;
@@ -134,14 +147,15 @@ recursive fn ModDomHelper__s_createNameValueNodes_3__pOOO(p_document: i64, p_nod
         var l_keyArray: i64 = jm_toArray_0(l_keySet);
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_keyArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N70728 = true;
+            var jfirst_N70865 = true;
             loop {
-                if !jfirst_N70728 {
+                if !jfirst_N70865 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N70728 = false;
+                jfirst_N70865 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_objectKey: i64 = jr_aget(l_keyArray, l_i);
             if jexc != 0 { break; }
@@ -150,18 +164,19 @@ recursive fn ModDomHelper__s_createNameValueNodes_3__pOOO(p_document: i64, p_nod
             if jexc != 0 { break; }
             if jt(jb(l_anyType == 0)) {
                 var l_value: i64 = jgetf_EMPTY_STRING(l_stringUtil);
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+                if jexc != 0 { break; }
+                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
                 if jexc != 0 { break; }
             } else if jt(jb(jisa(jclass(l_anyType), jcid_String))) {
-                var l_value: i64 = jm_getNonNull_1__hO(l_stringUtil, l_anyType);
+                var l_value: i64 = jm_getNonNull_1__hS(l_stringUtil, l_anyType);
                 if jexc != 0 { break; }
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
                 if jexc != 0 { break; }
             } else if jt(jb(jisa(jclass(l_anyType), jcid_HashMap))) {
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, l_name, l_hashMap));
+                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, l_name, l_hashMap));
                 if jexc != 0 { break; }
             } else {
-                jthrow(Exception__new_1(jr_concat(jr_str("HashMap value is the wrong instance and is: "), ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))));
+                jthrow(Exception__new_1(/* junknown CONCAT */ jr_concat(jr_str("HashMap value is the wrong instance and is: "), jr_strOf(ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))))));
                 if jexc != 0 { break; }
             }
             }
@@ -172,6 +187,7 @@ recursive fn ModDomHelper__s_createNameValueNodes_3__pOOO(p_document: i64, p_nod
 }
 recursive fn ModDomHelper__s_createNameValueNodes_4__pOSSO(p_document: i64, p_rootNodeName: i64, p_duplicateNodeName: i64, p_valueVector: i64) -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_rootNodeName: i64 = p_rootNodeName;
     var l_duplicateNodeName: i64 = p_duplicateNodeName;
@@ -184,16 +200,16 @@ recursive fn ModDomHelper__s_createNameValueNodes_4__pOSSO(p_document: i64, p_ro
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N71707 = true;
+            var jfirst_N71960 = true;
             loop {
-                if !jfirst_N71707 {
+                if !jfirst_N71960 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N71707 = false;
+                jfirst_N71960 = false;
                 if !jt(jb(l_i < l_size)) { break; }
-            var l_value: i64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hI(l_valueVector, l_i));
+            var l_value: i64 = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hI(l_valueVector, l_i));
             if jexc != 0 { break; }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_duplicateNodeName, l_value));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_duplicateNodeName, l_value));
             if jexc != 0 { break; }
             }
         }
@@ -203,6 +219,7 @@ recursive fn ModDomHelper__s_createNameValueNodes_4__pOSSO(p_document: i64, p_ro
 }
 recursive fn ModDomHelper__s_createNameValueIndexNodes_4__pOSSO(p_document: i64, p_rootNodeName: i64, p_duplicateNodeName: i64, p_valueVector: i64) -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_rootNodeName: i64 = p_rootNodeName;
     var l_duplicateNodeName: i64 = p_duplicateNodeName;
@@ -215,16 +232,16 @@ recursive fn ModDomHelper__s_createNameValueIndexNodes_4__pOSSO(p_document: i64,
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72200 = true;
+            var jfirst_N72505 = true;
             loop {
-                if !jfirst_N72200 {
+                if !jfirst_N72505 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72200 = false;
+                jfirst_N72505 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            var l_value: i64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hI(l_valueVector, l_index));
+            var l_value: i64 = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hI(l_valueVector, l_index));
             if jexc != 0 { break; }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS(l_document, l_duplicateNodeName, l_index, l_value));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS(l_document, l_duplicateNodeName, l_index, l_value));
             if jexc != 0 { break; }
             }
         }
@@ -234,6 +251,7 @@ recursive fn ModDomHelper__s_createNameValueIndexNodes_4__pOSSO(p_document: i64,
 }
 recursive fn ModDomHelper__s_createNodeWithValueNodes_3__pOSO(p_document: i64, p_rootNode: i64, p_hashMap: i64) -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_rootNode: i64 = p_rootNode;
     var l_hashMap: i64 = p_hashMap;
@@ -244,6 +262,7 @@ recursive fn ModDomHelper__s_createNodeWithValueNodes_3__pOSO(p_document: i64, p
 }
 recursive fn ModDomHelper__s_createNodeWithValueNodes_3__pOOO(p_document: i64, p_node: i64, p_hashMap: i64) -> i64 {
     ModDomHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_node: i64 = p_node;
     var l_hashMap: i64 = p_hashMap;
@@ -254,22 +273,23 @@ recursive fn ModDomHelper__s_createNodeWithValueNodes_3__pOOO(p_document: i64, p
         var l_keyArray: i64 = jm_toArray_0(l_keySet);
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_keyArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N72938 = true;
+            var jfirst_N73317 = true;
             loop {
-                if !jfirst_N72938 {
+                if !jfirst_N73317 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N72938 = false;
+                jfirst_N73317 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_name: i64 = jr_aget(l_keyArray, l_i);
             if jexc != 0 { break; }
             var l_anyType: i64 = jm_get_1__hS(l_hashMap, l_name);
             if jexc != 0 { break; }
-            var l_value: i64 = jm_getNonNull_1__hO(l_stringUtil, l_anyType);
+            var l_value: i64 = jm_getNonNull_1__hS(l_stringUtil, l_anyType);
             if jexc != 0 { break; }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createTextNode_3__hOSS(l_document, l_name, l_value));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createTextNode_3__hOSS(l_document, l_name, l_value));
             if jexc != 0 { break; }
             }
         }

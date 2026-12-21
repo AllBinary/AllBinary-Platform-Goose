@@ -18,22 +18,26 @@
 // jclass DemoGameMidletState extends Object
 var DemoGameMidletState__sinit: i64 = 0;
 recursive fn DemoGameMidletState__clinit() -> i64 {
-    if DemoGameMidletState__sinit != 0 { return 0; }
+    if jexc != 0 || DemoGameMidletState__sinit != 0 { return 0; }
     DemoGameMidletState__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DemoGameMidletState__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DemoGameMidletState__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     DemoGameMidletState__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DemoGameMidletState__new_0() -> i64 {
     DemoGameMidletState__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DemoGameMidletState, jsize_DemoGameMidletState);
     DemoGameMidletState__init_0(this);
     if jexc != 0 { return 0; }

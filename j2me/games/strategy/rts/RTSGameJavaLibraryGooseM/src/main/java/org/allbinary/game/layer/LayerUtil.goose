@@ -19,11 +19,12 @@
 var LayerUtil__sinit: i64 = 0;
 var LayerUtil__sv_HASHTABLE: i64 = 0;
 recursive fn LayerUtil__sget_HASHTABLE() -> i64 { LayerUtil__clinit(); return LayerUtil__sv_HASHTABLE; }
-recursive fn LayerUtil__sset_HASHTABLE(v: i64) -> i64 { LayerUtil__clinit(); LayerUtil__sv_HASHTABLE = v; return v; }
+recursive fn LayerUtil__sset_HASHTABLE(v: i64) -> i64 { LayerUtil__clinit(); if jexc != 0 { return 0; } LayerUtil__sv_HASHTABLE = v; return v; }
 recursive fn LayerUtil__clinit() -> i64 {
-    if LayerUtil__sinit != 0 { return 0; }
+    if jexc != 0 || LayerUtil__sinit != 0 { return 0; }
     LayerUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     LayerUtil__sv_HASHTABLE = jr_str("Hashtable: ");
     return 0;
 }
@@ -31,12 +32,14 @@ recursive fn LayerUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LayerUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return LayerUtil__initFields(this);
 }
 recursive fn LayerUtil__new_0() -> i64 {
     LayerUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LayerUtil, jsize_LayerUtil);
     LayerUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,6 +47,7 @@ recursive fn LayerUtil__new_0() -> i64 {
 }
 recursive fn LayerUtil__s_toString_4__pOIII(p_hashtable: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
     LayerUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_hashtable: i64 = p_hashtable;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

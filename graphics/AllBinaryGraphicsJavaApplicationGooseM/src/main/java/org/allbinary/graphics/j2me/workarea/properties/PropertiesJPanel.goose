@@ -19,30 +19,35 @@
 // jfield PropertiesJPanel rotateJButton copyVerticalJButton leftJButton rotateJPanel angleJTextField workAreaPropertiesJPanel modifierJPanel upJButton jPanel8 downJButton jPanel7 rightJButton copyHorizontalJButton
 var PropertiesJPanel__sinit: i64 = 0;
 recursive fn PropertiesJPanel__clinit() -> i64 {
-    if PropertiesJPanel__sinit != 0 { return 0; }
+    if jexc != 0 || PropertiesJPanel__sinit != 0 { return 0; }
     PropertiesJPanel__sinit = 1;
     JPanel__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PropertiesJPanel__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PropertiesJPanel__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     JPanel__init_0(this);
     if jexc != 0 { return 0; }
     PropertiesJPanel__initFields(this);
+    if jexc != 0 { return 0; }
         jm_initComponents_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PropertiesJPanel__new_0() -> i64 {
     PropertiesJPanel__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PropertiesJPanel, jsize_PropertiesJPanel);
     PropertiesJPanel__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PropertiesJPanel__m_set_1__pO(this: i64, p_panel: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_panel: i64 = p_panel;
         jm_add_1__hO(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), l_panel);
         if jexc != 0 { return 0; }
@@ -51,6 +56,7 @@ recursive fn PropertiesJPanel__m_set_1__pO(this: i64, p_panel: i64) -> i64 {
     return 0;
 }
 recursive fn PropertiesJPanel__m_initComponents_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         PropertiesJPanel__uset_workAreaPropertiesJPanel(this, JPanel__new_0());
         if jexc != 0 { return 0; }
         PropertiesJPanel__uset_modifierJPanel(this, JPanel__new_0());

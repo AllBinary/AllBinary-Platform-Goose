@@ -18,27 +18,31 @@
 // jclass VectorAnimationFactory extends Object implements VectorAnimationFactoryInterface
 var VectorAnimationFactory__sinit: i64 = 0;
 recursive fn VectorAnimationFactory__clinit() -> i64 {
-    if VectorAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || VectorAnimationFactory__sinit != 0 { return 0; }
     VectorAnimationFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn VectorAnimationFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn VectorAnimationFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return VectorAnimationFactory__initFields(this);
 }
 recursive fn VectorAnimationFactory__new_0() -> i64 {
     VectorAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_VectorAnimationFactory, jsize_VectorAnimationFactory);
     VectorAnimationFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn VectorAnimationFactory__m_getInstance_2__pAO(this: i64, p_points: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_points: i64 = p_points;
     var l_basicColor: i64 = p_basicColor;
         return VectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0());

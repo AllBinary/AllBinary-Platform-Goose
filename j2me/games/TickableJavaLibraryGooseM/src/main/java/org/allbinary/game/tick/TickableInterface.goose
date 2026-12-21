@@ -19,7 +19,7 @@
 // jabstract TickableInterface processTick_1
 var TickableInterface__sinit: i64 = 0;
 recursive fn TickableInterface__clinit() -> i64 {
-    if TickableInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TickableInterface__sinit != 0 { return 0; }
     TickableInterface__sinit = 1;
     return 0;
 }

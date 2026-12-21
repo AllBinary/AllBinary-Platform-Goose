@@ -24,7 +24,7 @@
 // jabstract BasicTransformerInterface translate_1
 var BasicTransformerInterface__sinit: i64 = 0;
 recursive fn BasicTransformerInterface__clinit() -> i64 {
-    if BasicTransformerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BasicTransformerInterface__sinit != 0 { return 0; }
     BasicTransformerInterface__sinit = 1;
     return 0;
 }

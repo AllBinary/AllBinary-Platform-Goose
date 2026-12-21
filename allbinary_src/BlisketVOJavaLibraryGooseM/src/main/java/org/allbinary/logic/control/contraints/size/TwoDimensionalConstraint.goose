@@ -19,42 +19,50 @@
 // jfield TwoDimensionalConstraint widthSizeConstraintInterface heightSizeConstraintInterface
 var TwoDimensionalConstraint__sinit: i64 = 0;
 recursive fn TwoDimensionalConstraint__clinit() -> i64 {
-    if TwoDimensionalConstraint__sinit != 0 { return 0; }
+    if jexc != 0 || TwoDimensionalConstraint__sinit != 0 { return 0; }
     TwoDimensionalConstraint__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TwoDimensionalConstraint__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TwoDimensionalConstraint__init_1(this: i64, p_node: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_node: i64 = p_node;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TwoDimensionalConstraint__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TwoDimensionalConstraint__new_1(p_node: i64) -> i64 {
     TwoDimensionalConstraint__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TwoDimensionalConstraint, jsize_TwoDimensionalConstraint);
     TwoDimensionalConstraint__init_1(this, p_node);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TwoDimensionalConstraint__m_getHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TwoDimensionalConstraint__uget_heightSizeConstraintInterface(this);
     return 0;
 }
 recursive fn TwoDimensionalConstraint__m_getWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TwoDimensionalConstraint__uget_widthSizeConstraintInterface(this);
     return 0;
 }
 recursive fn TwoDimensionalConstraint__m_setHeight_1__pO(this: i64, p_heightSizeConstraintInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_heightSizeConstraintInterface: i64 = p_heightSizeConstraintInterface;
         TwoDimensionalConstraint__uset_heightSizeConstraintInterface(this, l_heightSizeConstraintInterface);
     return 0;
 }
 recursive fn TwoDimensionalConstraint__m_setWidth_1__pO(this: i64, p_widthSizeConstraintInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_widthSizeConstraintInterface: i64 = p_widthSizeConstraintInterface;
         TwoDimensionalConstraint__uset_widthSizeConstraintInterface(this, l_widthSizeConstraintInterface);
     return 0;

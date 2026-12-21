@@ -19,32 +19,37 @@
 // jfield SimpleTransform xsltFilePath dataFilePath
 var SimpleTransform__sinit: i64 = 0;
 recursive fn SimpleTransform__clinit() -> i64 {
-    if SimpleTransform__sinit != 0 { return 0; }
+    if jexc != 0 || SimpleTransform__sinit != 0 { return 0; }
     SimpleTransform__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SimpleTransform__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SimpleTransform__init_2(this: i64, p_xsltFilePath: i64, p_dataFilePath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_xsltFilePath: i64 = p_xsltFilePath;
     var l_dataFilePath: i64 = p_dataFilePath;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     SimpleTransform__initFields(this);
+    if jexc != 0 { return 0; }
         SimpleTransform__uset_xsltFilePath(this, l_xsltFilePath);
         SimpleTransform__uset_dataFilePath(this, l_dataFilePath);
     return 0;
 }
 recursive fn SimpleTransform__new_2(p_xsltFilePath: i64, p_dataFilePath: i64) -> i64 {
     SimpleTransform__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SimpleTransform, jsize_SimpleTransform);
     SimpleTransform__init_2(this, p_xsltFilePath, p_dataFilePath);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SimpleTransform__m_transform_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_inputStream: i64 = AbFileLocalInputStream__new_1(AbFile__s_createAbFileFromAbPath_1__hO(SimpleTransform__uget_xsltFilePath(this)));
         if jexc != 0 { return 0; }
         var l_document: i64 = DomDocumentHelper__s_create_1__hO(AbFileLocalInputStream__new_1(AbFile__s_createAbFileFromAbPath_1__hO(SimpleTransform__uget_dataFilePath(this))));

@@ -19,33 +19,38 @@
 // jfield XYOscillateVelocityMovement oscillateMin oscillateMax oscillate oscillatePositive
 var XYOscillateVelocityMovement__sinit: i64 = 0;
 recursive fn XYOscillateVelocityMovement__clinit() -> i64 {
-    if XYOscillateVelocityMovement__sinit != 0 { return 0; }
+    if jexc != 0 || XYOscillateVelocityMovement__sinit != 0 { return 0; }
     XYOscillateVelocityMovement__sinit = 1;
     BasicConstantVelocityMovement__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn XYOscillateVelocityMovement__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn XYOscillateVelocityMovement__init_3(this: i64, p_speedBasicDecimal: i64, p_oscillateMin: i64, p_oscillateMax: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_speedBasicDecimal: i64 = p_speedBasicDecimal;
     var l_oscillateMin: i64 = p_oscillateMin;
     var l_oscillateMax: i64 = p_oscillateMax;
         BasicConstantVelocityMovement__init_2(this, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))));
         if jexc != 0 { return 0; }
         XYOscillateVelocityMovement__initFields(this);
+        if jexc != 0 { return 0; }
         XYOscillateVelocityMovement__uset_oscillateMin(this, l_oscillateMin);
         XYOscillateVelocityMovement__uset_oscillateMax(this, l_oscillateMax);
     return 0;
 }
 recursive fn XYOscillateVelocityMovement__new_3(p_speedBasicDecimal: i64, p_oscillateMin: i64, p_oscillateMax: i64) -> i64 {
     XYOscillateVelocityMovement__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_XYOscillateVelocityMovement, jsize_XYOscillateVelocityMovement);
     XYOscillateVelocityMovement__init_3(this, p_speedBasicDecimal, p_oscillateMin, p_oscillateMax);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn XYOscillateVelocityMovement__m_process_1__pO(this: i64, p_layer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layer: i64 = p_layer;
         BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
         if jexc != 0 { return 0; }

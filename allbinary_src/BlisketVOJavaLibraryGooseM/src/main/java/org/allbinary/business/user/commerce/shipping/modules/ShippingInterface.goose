@@ -21,7 +21,7 @@
 // jabstract ShippingInterface getDescription_0
 var ShippingInterface__sinit: i64 = 0;
 recursive fn ShippingInterface__clinit() -> i64 {
-    if ShippingInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ShippingInterface__sinit != 0 { return 0; }
     ShippingInterface__sinit = 1;
     return 0;
 }

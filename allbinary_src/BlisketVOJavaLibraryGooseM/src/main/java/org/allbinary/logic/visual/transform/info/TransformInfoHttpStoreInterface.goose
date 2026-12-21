@@ -20,7 +20,7 @@
 // jabstract TransformInfoHttpStoreInterface getStoreName_0
 var TransformInfoHttpStoreInterface__sinit: i64 = 0;
 recursive fn TransformInfoHttpStoreInterface__clinit() -> i64 {
-    if TransformInfoHttpStoreInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInfoHttpStoreInterface__sinit != 0 { return 0; }
     TransformInfoHttpStoreInterface__sinit = 1;
     return 0;
 }

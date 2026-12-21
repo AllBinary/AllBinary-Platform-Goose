@@ -20,21 +20,20 @@
 var LocalPlayerInputIdFactory__sinit: i64 = 0;
 var LocalPlayerInputIdFactory__sv_instance: i64 = 0;
 recursive fn LocalPlayerInputIdFactory__sget_instance() -> i64 { LocalPlayerInputIdFactory__clinit(); return LocalPlayerInputIdFactory__sv_instance; }
-recursive fn LocalPlayerInputIdFactory__sset_instance(v: i64) -> i64 { LocalPlayerInputIdFactory__clinit(); LocalPlayerInputIdFactory__sv_instance = v; return v; }
+recursive fn LocalPlayerInputIdFactory__sset_instance(v: i64) -> i64 { LocalPlayerInputIdFactory__clinit(); if jexc != 0 { return 0; } LocalPlayerInputIdFactory__sv_instance = v; return v; }
 recursive fn LocalPlayerInputIdFactory__clinit() -> i64 {
-    if LocalPlayerInputIdFactory__sinit != 0 { return 0; }
+    if jexc != 0 || LocalPlayerInputIdFactory__sinit != 0 { return 0; }
     LocalPlayerInputIdFactory__sinit = 1;
     Object__clinit();
-    LocalPlayerInputIdFactory__sv_instance = LocalPlayerInputIdFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = LocalPlayerInputIdFactory__new_0(); if jexc != 0 { return 0; } LocalPlayerInputIdFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn LocalPlayerInputIdFactory__initFields(this: i64) -> i64 {
     LocalPlayerInputIdFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     LocalPlayerInputIdFactory__uset_MAX_NUMBER_OF_PLAYERS(this, 6);
-    if jexc != 0 { return 0; }
     LocalPlayerInputIdFactory__uset_MAX_FAST_DEVICEID(this, 65);
-    if jexc != 0 { return 0; }
     LocalPlayerInputIdFactory__uset_deviceIdToplayerId(this, jr_newArray(LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(this)));
     if jexc != 0 { return 0; }
     LocalPlayerInputIdFactory__uset_playerIdToDeviceId(this, jr_newArray(LocalPlayerInputIdFactory__uget_MAX_NUMBER_OF_PLAYERS(this)));
@@ -42,21 +41,23 @@ recursive fn LocalPlayerInputIdFactory__initFields(this: i64) -> i64 {
     LocalPlayerInputIdFactory__uset_playersInPlay(this, jr_newArray(LocalPlayerInputIdFactory__uget_MAX_NUMBER_OF_PLAYERS(this)));
     if jexc != 0 { return 0; }
     LocalPlayerInputIdFactory__uset_totalDevicesMapped(this, 0);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LocalPlayerInputIdFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LocalPlayerInputIdFactory__initFields(this);
+    if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jr_alen(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this)) - 1);
-            var jfirst_N67697 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N67729 = true;
             loop {
-                if !jfirst_N67697 {
+                if !jfirst_N67729 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67697 = false;
+                jfirst_N67729 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this), l_index, (-1));
             if jexc != 0 { break; }
@@ -67,6 +68,7 @@ recursive fn LocalPlayerInputIdFactory__init_0(this: i64) -> i64 {
 }
 recursive fn LocalPlayerInputIdFactory__new_0() -> i64 {
     LocalPlayerInputIdFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LocalPlayerInputIdFactory, jsize_LocalPlayerInputIdFactory);
     LocalPlayerInputIdFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -74,15 +76,18 @@ recursive fn LocalPlayerInputIdFactory__new_0() -> i64 {
 }
 recursive fn LocalPlayerInputIdFactory__s_getInstance_0() -> i64 {
     LocalPlayerInputIdFactory__clinit();
+    if jexc != 0 { return 0; }
         return LocalPlayerInputIdFactory__sget_instance();
     return 0;
 }
 recursive fn LocalPlayerInputIdFactory__m_getDeviceId_1__pI(this: i64, p_playerInputId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_playerInputId: i64 = p_playerInputId;
         return jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this), l_playerInputId);
     return 0;
 }
 recursive fn LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this: i64, p_deviceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_deviceId: i64 = p_deviceId;
         var l_index: i64 = 0;
         if jt(jb(l_deviceId < LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(this))) {
@@ -94,14 +99,16 @@ recursive fn LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this: i64, p_
         } else {
             if true {
                 l_index = ji(LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1);
-                var jfirst_N68032 = true;
+                var jfirst_N68105 = true;
                 loop {
-                    if !jfirst_N68032 {
+                    if !jfirst_N68105 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N68032 = false;
+                    jfirst_N68105 = false;
                     if !jt(jb(l_index >= 0)) { break; }
-                if jt(jb(jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this), l_index) == l_deviceId)) {
+                let jcond_N68113: i64 = jb(jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this), l_index) == l_deviceId);
+                if jexc != 0 { break; }
+                if jt(jcond_N68113) {
                     return l_index;
                 }
                 }
@@ -127,17 +134,20 @@ recursive fn LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this: i64, p_
     return 0;
 }
 recursive fn LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_total: i64 = 0;
         if true {
             var l_index: i64 = ji(LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1);
-            var jfirst_N68841 = true;
+            var jfirst_N69038 = true;
             loop {
-                if !jfirst_N68841 {
+                if !jfirst_N69038 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68841 = false;
+                jfirst_N69038 = false;
                 if !jt(jb(l_index >= 0)) { break; }
-            if jt(jb(jr_aget(LocalPlayerInputIdFactory__uget_playersInPlay(this), l_index) == 1)) {
+            let jcond_N69046: i64 = jb(jr_aget(LocalPlayerInputIdFactory__uget_playersInPlay(this), l_index) == 1);
+            if jexc != 0 { break; }
+            if jt(jcond_N69046) {
                 l_total = ji(l_total + 1);
             }
             }
@@ -147,11 +157,13 @@ recursive fn LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0(this: i64) -> 
     return 0;
 }
 recursive fn LocalPlayerInputIdFactory__m_isPlayerInPlay_1__pI(this: i64, p_playerInputId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_playerInputId: i64 = p_playerInputId;
         return jr_aget(LocalPlayerInputIdFactory__uget_playersInPlay(this), l_playerInputId);
     return 0;
 }
 recursive fn LocalPlayerInputIdFactory__m_setPlayerInPlay_1__pI(this: i64, p_playerInputId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_playerInputId: i64 = p_playerInputId;
         jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Setting PlayerInPlay with playerInputId: ")), l_playerInputId)), this, jr_str("setPlayerInPlay"));
         if jexc != 0 { return 0; }
@@ -160,6 +172,7 @@ recursive fn LocalPlayerInputIdFactory__m_setPlayerInPlay_1__pI(this: i64, p_pla
     return 0;
 }
 recursive fn LocalPlayerInputIdFactory__m_setPlayerOutOfPlay_1__pI(this: i64, p_playerInputId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_playerInputId: i64 = p_playerInputId;
         jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Setting PlayerOutOfPlay with playerInputId: ")), l_playerInputId)), this, jr_str("setPlayerOutOfPlay"));
         if jexc != 0 { return 0; }
@@ -168,6 +181,7 @@ recursive fn LocalPlayerInputIdFactory__m_setPlayerOutOfPlay_1__pI(this: i64, p_
     return 0;
 }
 recursive fn LocalPlayerInputIdFactory__m_getPlayersInPlay_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return LocalPlayerInputIdFactory__uget_playersInPlay(this);
     return 0;
 }

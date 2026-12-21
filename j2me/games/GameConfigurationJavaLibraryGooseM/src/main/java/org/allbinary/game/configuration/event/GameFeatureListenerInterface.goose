@@ -19,7 +19,7 @@
 // jabstract GameFeatureListenerInterface onGameFeatureChange_1
 var GameFeatureListenerInterface__sinit: i64 = 0;
 recursive fn GameFeatureListenerInterface__clinit() -> i64 {
-    if GameFeatureListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GameFeatureListenerInterface__sinit != 0 { return 0; }
     GameFeatureListenerInterface__sinit = 1;
     return 0;
 }

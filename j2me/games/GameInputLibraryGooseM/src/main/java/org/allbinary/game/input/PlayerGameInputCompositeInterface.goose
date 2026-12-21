@@ -19,7 +19,7 @@
 // jabstract PlayerGameInputCompositeInterface getPlayerGameInput_0
 var PlayerGameInputCompositeInterface__sinit: i64 = 0;
 recursive fn PlayerGameInputCompositeInterface__clinit() -> i64 {
-    if PlayerGameInputCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PlayerGameInputCompositeInterface__sinit != 0 { return 0; }
     PlayerGameInputCompositeInterface__sinit = 1;
     return 0;
 }

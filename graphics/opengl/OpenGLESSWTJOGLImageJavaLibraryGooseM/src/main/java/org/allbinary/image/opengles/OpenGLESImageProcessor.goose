@@ -19,24 +19,27 @@
 var OpenGLESImageProcessor__sinit: i64 = 0;
 var OpenGLESImageProcessor__sv_instance: i64 = 0;
 recursive fn OpenGLESImageProcessor__sget_instance() -> i64 { OpenGLESImageProcessor__clinit(); return OpenGLESImageProcessor__sv_instance; }
-recursive fn OpenGLESImageProcessor__sset_instance(v: i64) -> i64 { OpenGLESImageProcessor__clinit(); OpenGLESImageProcessor__sv_instance = v; return v; }
+recursive fn OpenGLESImageProcessor__sset_instance(v: i64) -> i64 { OpenGLESImageProcessor__clinit(); if jexc != 0 { return 0; } OpenGLESImageProcessor__sv_instance = v; return v; }
 recursive fn OpenGLESImageProcessor__clinit() -> i64 {
-    if OpenGLESImageProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || OpenGLESImageProcessor__sinit != 0 { return 0; }
     OpenGLESImageProcessor__sinit = 1;
     Object__clinit();
-    OpenGLESImageProcessor__sv_instance = OpenGLESImageProcessor__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = OpenGLESImageProcessor__new_0(); if jexc != 0 { return 0; } OpenGLESImageProcessor__sv_instance = jv; }
     return 0;
 }
 recursive fn OpenGLESImageProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OpenGLESImageProcessor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return OpenGLESImageProcessor__initFields(this);
 }
 recursive fn OpenGLESImageProcessor__new_0() -> i64 {
     OpenGLESImageProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OpenGLESImageProcessor, jsize_OpenGLESImageProcessor);
     OpenGLESImageProcessor__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,33 +47,38 @@ recursive fn OpenGLESImageProcessor__new_0() -> i64 {
 }
 recursive fn OpenGLESImageProcessor__s_getInstance_0() -> i64 {
     OpenGLESImageProcessor__clinit();
+    if jexc != 0 { return 0; }
         return OpenGLESImageProcessor__sget_instance();
     return 0;
 }
 recursive fn OpenGLESImageProcessor__m_translate_3__pODD(this: i64, p_gl: i64, p_translateX: i64, p_translateY: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_translateX: i64 = p_translateX;
     var l_translateY: i64 = p_translateY;
-        jm_glTranslatef_3__hDDI(l_gl, l_translateX, l_translateY, 0);
+        jm_glTranslatef_3__hDDD(l_gl, l_translateX, l_translateY, jd(0.0));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESImageProcessor__m_rotate_2__pOD(this: i64, p_gl: i64, p_angle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_angle: i64 = p_angle;
-        jm_glRotatef_4__hDIII(l_gl, jd(0.0 - jf(l_angle)), 0, 0, 1);
+        jm_glRotatef_4__hDDDD(l_gl, jd(-jf(l_angle)), jd(0.0), jd(0.0), jd(1.0));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESImageProcessor__m_scale_3__pODD(this: i64, p_gl: i64, p_scaleX: i64, p_scaleY: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_scaleX: i64 = p_scaleX;
     var l_scaleY: i64 = p_scaleY;
-        jm_glScalef_3__hDDI(l_gl, l_scaleX, l_scaleY, 1);
+        jm_glScalef_3__hDDD(l_gl, l_scaleX, l_scaleY, jd(1.0));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESImageProcessor__m_colorMask_5__pODDDD(this: i64, p_gl: i64, p_red: i64, p_green: i64, p_blue: i64, p_alpha: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_red: i64 = p_red;
     var l_green: i64 = p_green;

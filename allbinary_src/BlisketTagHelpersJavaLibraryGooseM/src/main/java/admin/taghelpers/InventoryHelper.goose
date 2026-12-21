@@ -19,9 +19,10 @@
 // jfield InventoryHelper logUtil portion
 var InventoryHelper__sinit: i64 = 0;
 recursive fn InventoryHelper__clinit() -> i64 {
-    if InventoryHelper__sinit != 0 { return 0; }
+    if jexc != 0 || InventoryHelper__sinit != 0 { return 0; }
     InventoryHelper__sinit = 1;
     BasicTable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InventoryHelper__initFields(this: i64) -> i64 {
@@ -30,27 +31,33 @@ recursive fn InventoryHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
     BasicTable__init_0(this);
     if jexc != 0 { return 0; }
     InventoryHelper__initFields(this);
+    if jexc != 0 { return 0; }
         InventoryHelper__uset_portion(this, Portion__new_1(l_hashMap));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InventoryHelper__new_2(p_hashMap: i64, p_pageContext: i64) -> i64 {
     InventoryHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InventoryHelper, jsize_InventoryHelper);
     InventoryHelper__init_2(this, p_hashMap, p_pageContext);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InventoryHelper__m_drop_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_success: i64 = jm_dropTable_0(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N70811: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N70811) {
                 jm_putF_3__hSOS(InventoryHelper__uget_logUtil(this), l_success, this, jgetf_DROP(InventoryHelper__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
@@ -61,8 +68,10 @@ recursive fn InventoryHelper__m_drop_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to drop inventory table");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(InventoryHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryHelper__uget_commonStrings(this)), this, jgetf_DROP(InventoryHelper__uget_commonStrings(this)), l_e);
+            let jcond_N71007: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71007) {
+                jm_put_4__hSOSO(InventoryHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryHelper__uget_commonStrings(this)), this, jgetf_DROP(InventoryHelper__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -71,10 +80,13 @@ recursive fn InventoryHelper__m_drop_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryHelper__m_create_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_success: i64 = jm_createTable_0(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N71310: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N71310) {
                 jm_putF_3__hSOS(InventoryHelper__uget_logUtil(this), l_success, this, jr_str("create()"));
                 if jexc != 0 { break; }
             }
@@ -85,8 +97,10 @@ recursive fn InventoryHelper__m_create_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to create new inventory table");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(InventoryHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryHelper__uget_commonStrings(this)), this, jr_str("create()"), l_e);
+            let jcond_N71487: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71487) {
+                jm_put_4__hSOSO(InventoryHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryHelper__uget_commonStrings(this)), this, jr_str("create()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -95,11 +109,14 @@ recursive fn InventoryHelper__m_create_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryHelper__m_restore_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_success: i64 = jr_str("Restore Successful");
-            var l_result: i64 = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), InventoryHelper__uget_portion(this));
+            var l_result: i64 = jm_restoreTable_2__hOO(AbSqlTableUtil__s_getInstance_0(), jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), InventoryHelper__uget_portion(this));
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N71854: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N71854) {
                 jm_putF_3__hSOS(InventoryHelper__uget_logUtil(this), l_success, this, jr_str("restore()"));
                 if jexc != 0 { break; }
             }
@@ -110,8 +127,10 @@ recursive fn InventoryHelper__m_restore_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to restore backup");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(InventoryHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryHelper__uget_commonStrings(this)), this, jr_str("restore()"), l_e);
+            let jcond_N72031: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N72031) {
+                jm_put_4__hSOSO(InventoryHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryHelper__uget_commonStrings(this)), this, jr_str("restore()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -120,11 +139,14 @@ recursive fn InventoryHelper__m_restore_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryHelper__m_backup_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_success: i64 = jr_str("Backup Successful");
-            var l_result: i64 = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()));
+            var l_result: i64 = jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N72385: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N72385) {
                 jm_putF_3__hSOS(InventoryHelper__uget_logUtil(this), l_success, this, jr_str("backup()"));
                 if jexc != 0 { break; }
             }
@@ -135,8 +157,10 @@ recursive fn InventoryHelper__m_backup_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to make backup");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(InventoryHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryHelper__uget_commonStrings(this)), this, jr_str("backup()"), l_e);
+            let jcond_N72562: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N72562) {
+                jm_put_4__hSOSO(InventoryHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryHelper__uget_commonStrings(this)), this, jr_str("backup()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;

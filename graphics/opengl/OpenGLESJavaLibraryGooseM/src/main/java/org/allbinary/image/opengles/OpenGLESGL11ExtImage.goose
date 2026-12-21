@@ -19,9 +19,10 @@
 // jfield OpenGLESGL11ExtImage logUtil a rectangle
 var OpenGLESGL11ExtImage__sinit: i64 = 0;
 recursive fn OpenGLESGL11ExtImage__clinit() -> i64 {
-    if OpenGLESGL11ExtImage__sinit != 0 { return 0; }
+    if jexc != 0 || OpenGLESGL11ExtImage__sinit != 0 { return 0; }
     OpenGLESGL11ExtImage__sinit = 1;
     OpenGLESImage__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESGL11ExtImage__initFields(this: i64) -> i64 {
@@ -30,13 +31,15 @@ recursive fn OpenGLESGL11ExtImage__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OpenGLESGL11ExtImage__init_3(this: i64, p_image: i64, p_bitmapFactory: i64, p_textureFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_bitmapFactory: i64 = p_bitmapFactory;
     var l_textureFactory: i64 = p_textureFactory;
         OpenGLESImage__init_3(this, l_image, l_bitmapFactory, l_textureFactory);
         if jexc != 0 { return 0; }
         OpenGLESGL11ExtImage__initFields(this);
-        jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        jm_onDisplayChangeEvent_1__hO(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()));
         if jexc != 0 { return 0; }
         OpenGLESGL11ExtImage__uset_rectangle(this, jr_arrayOf([0, jm_getHeight_0(this), jm_getWidth_0(this), ji(0 - jm_getHeight_0(this))]));
         if jexc != 0 { return 0; }
@@ -44,12 +47,14 @@ recursive fn OpenGLESGL11ExtImage__init_3(this: i64, p_image: i64, p_bitmapFacto
 }
 recursive fn OpenGLESGL11ExtImage__new_3(p_image: i64, p_bitmapFactory: i64, p_textureFactory: i64) -> i64 {
     OpenGLESGL11ExtImage__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OpenGLESGL11ExtImage, jsize_OpenGLESGL11ExtImage);
     OpenGLESGL11ExtImage__init_3(this, p_image, p_bitmapFactory, p_textureFactory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this: i64, p_displayChangeEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_displayChangeEvent: i64 = p_displayChangeEvent;
         loop {
             jm_putF_3__hSOS(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_START(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str("onResize"));
@@ -61,18 +66,21 @@ recursive fn OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this: i64, p_dis
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_EXCEPTION(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str("onResize"), l_e);
+            jm_put_4__hSOSO(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_EXCEPTION(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str("onResize"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESGL11ExtImage__m_set_1__pO(this: i64, p_gl: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
-        jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()));
+        jm_onDisplayChangeEvent_1__hO(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()));
         if jexc != 0 { return 0; }
         var l_gl11: i64 = l_gl;
-        if jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl11)) {
+        let jcond_N76549: i64 = OpenGLESImage__m_initTexture_1__hO(this, l_gl11);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N76549) {
             jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1);
             if jexc != 0 { return 0; }
             jm_glTexParameteriv_4__hIIAI(l_gl11, GL10__sget_GL_TEXTURE_2D(), GL11Ext__sget_GL_TEXTURE_CROP_RECT_OES(), OpenGLESGL11ExtImage__uget_rectangle(this), 0);
@@ -85,6 +93,7 @@ recursive fn OpenGLESGL11ExtImage__m_set_1__pO(this: i64, p_gl: i64) -> i64 {
     return 0;
 }
 recursive fn OpenGLESGL11ExtImage__m_draw_4__pOIII(this: i64, p_gl: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

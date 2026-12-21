@@ -19,9 +19,10 @@
 // jfield ColorCompositeSpriteIndexedAnimationFactory animationFactorySpriteScaleUtil basicColorArray
 var ColorCompositeSpriteIndexedAnimationFactory__sinit: i64 = 0;
 recursive fn ColorCompositeSpriteIndexedAnimationFactory__clinit() -> i64 {
-    if ColorCompositeSpriteIndexedAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || ColorCompositeSpriteIndexedAnimationFactory__sinit != 0 { return 0; }
     ColorCompositeSpriteIndexedAnimationFactory__sinit = 1;
     BaseImageAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ColorCompositeSpriteIndexedAnimationFactory__initFields(this: i64) -> i64 {
@@ -30,6 +31,7 @@ recursive fn ColorCompositeSpriteIndexedAnimationFactory__initFields(this: i64) 
     return 0;
 }
 recursive fn ColorCompositeSpriteIndexedAnimationFactory__init_5(this: i64, p_image: i64, p_basicColorArray: i64, p_width: i64, p_height: i64, p_animationBehaviorFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_basicColorArray: i64 = p_basicColorArray;
     var l_width: i64 = p_width;
@@ -38,24 +40,28 @@ recursive fn ColorCompositeSpriteIndexedAnimationFactory__init_5(this: i64, p_im
         BaseImageAnimationFactory__init_7(this, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory);
         if jexc != 0 { return 0; }
         ColorCompositeSpriteIndexedAnimationFactory__initFields(this);
+        if jexc != 0 { return 0; }
         ColorCompositeSpriteIndexedAnimationFactory__uset_basicColorArray(this, l_basicColorArray);
     return 0;
 }
 recursive fn ColorCompositeSpriteIndexedAnimationFactory__new_5(p_image: i64, p_basicColorArray: i64, p_width: i64, p_height: i64, p_animationBehaviorFactory: i64) -> i64 {
     ColorCompositeSpriteIndexedAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ColorCompositeSpriteIndexedAnimationFactory, jsize_ColorCompositeSpriteIndexedAnimationFactory);
     ColorCompositeSpriteIndexedAnimationFactory__init_5(this, p_image, p_basicColorArray, p_width, p_height, p_animationBehaviorFactory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_instanceId: i64 = p_instanceId;
-        var l_sprite: i64 = jm_createImage_5__hUIIII(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)));
+        var l_sprite: i64 = jm_createImage_5__hOIIII(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)));
         if jexc != 0 { return 0; }
         return SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(this), ColorCompositeSpriteIndexedAnimationFactory__uget_basicColorArray(this), jm_getOrCreateInstance_0(ColorCompositeSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this)));
     return 0;
 }
 recursive fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
         return jm_getInstance_1__hI(this, 0);
     return 0;

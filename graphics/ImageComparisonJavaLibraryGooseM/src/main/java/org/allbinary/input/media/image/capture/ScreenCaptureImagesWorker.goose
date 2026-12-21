@@ -20,11 +20,12 @@
 var ScreenCaptureImagesWorker__sinit: i64 = 0;
 var ScreenCaptureImagesWorker__sv_index: i64 = 0;
 recursive fn ScreenCaptureImagesWorker__sget_index() -> i64 { ScreenCaptureImagesWorker__clinit(); return ScreenCaptureImagesWorker__sv_index; }
-recursive fn ScreenCaptureImagesWorker__sset_index(v: i64) -> i64 { ScreenCaptureImagesWorker__clinit(); ScreenCaptureImagesWorker__sv_index = v; return v; }
+recursive fn ScreenCaptureImagesWorker__sset_index(v: i64) -> i64 { ScreenCaptureImagesWorker__clinit(); if jexc != 0 { return 0; } ScreenCaptureImagesWorker__sv_index = v; return v; }
 recursive fn ScreenCaptureImagesWorker__clinit() -> i64 {
-    if ScreenCaptureImagesWorker__sinit != 0 { return 0; }
+    if jexc != 0 || ScreenCaptureImagesWorker__sinit != 0 { return 0; }
     ScreenCaptureImagesWorker__sinit = 1;
     BasicEventHandler__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScreenCaptureImagesWorker__initFields(this: i64) -> i64 {
@@ -35,9 +36,11 @@ recursive fn ScreenCaptureImagesWorker__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ScreenCaptureImagesWorker__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BasicEventHandler__init_0(this);
     if jexc != 0 { return 0; }
     ScreenCaptureImagesWorker__initFields(this);
+    if jexc != 0 { return 0; }
         ScreenCaptureImagesWorker__uset_screenScavangerRobot(this, ScreenScavangerRobot__new_0());
         if jexc != 0 { return 0; }
         ScreenCaptureImagesWorker__sset_index(ProcessingFrameIndexFactory__s_next_0());
@@ -46,25 +49,30 @@ recursive fn ScreenCaptureImagesWorker__init_0(this: i64) -> i64 {
 }
 recursive fn ScreenCaptureImagesWorker__new_0() -> i64 {
     ScreenCaptureImagesWorker__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ScreenCaptureImagesWorker, jsize_ScreenCaptureImagesWorker);
     ScreenCaptureImagesWorker__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ScreenCaptureImagesWorker__m_isRunning_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ScreenCaptureImagesWorker__uget_running(this);
     return 0;
 }
 recursive fn ScreenCaptureImagesWorker__m_setRunning_1__pZ(this: i64, p_running: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_running: i64 = p_running;
         ScreenCaptureImagesWorker__uset_running(this, l_running);
     return 0;
 }
 recursive fn ScreenCaptureImagesWorker__m_setThread_1__pO(this: i64, p_thread: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_thread: i64 = p_thread;
     return 0;
 }
 recursive fn ScreenCaptureImagesWorker__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_putF_3__hSOS(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_START(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this)));
             if jexc != 0 { break; }
@@ -72,7 +80,8 @@ recursive fn ScreenCaptureImagesWorker__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_timeHelper: i64 = TimeDelayHelper__new_1(1000);
             if jexc != 0 { break; }
-            while jt(ScreenCaptureImagesWorker__u_isRunning_0(this)) {
+            loop {
+                let jcond_N71114: i64 = ScreenCaptureImagesWorker__u_isRunning_0(this); if jexc != 0 || !jt(jcond_N71114) { break; }
                 jm_setStartTimeTNT_0(l_timeHelper);
                 if jexc != 0 { break; }
                 var l_bufferedImage: i64 = jr_aget(jm_getScreenAsBufferedImages_0(ScreenCaptureImagesWorker__uget_screenScavangerRobot(this)), 0);
@@ -80,6 +89,7 @@ recursive fn ScreenCaptureImagesWorker__m_run_0(this: i64) -> i64 {
                 var l_frame: i64 = Long__new_1(ScreenCaptureImagesWorker__uget_index(this));
                 if jexc != 0 { break; }
                 ScreenCaptureImagesWorker__sset_index(jladd(ScreenCaptureImagesWorker__sget_index(), 1));
+                if jexc != 0 { break; }
                 jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame));
                 if jexc != 0 { break; }
                 var l_capturedImageEvent: i64 = CapturedImageWorkerResultsEvent__new_3(this, l_frame, l_bufferedImage);
@@ -99,7 +109,7 @@ recursive fn ScreenCaptureImagesWorker__m_run_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_EXCEPTION(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_EXCEPTION(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

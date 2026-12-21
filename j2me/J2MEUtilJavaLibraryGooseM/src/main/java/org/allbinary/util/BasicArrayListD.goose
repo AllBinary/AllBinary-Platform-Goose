@@ -18,22 +18,26 @@
 // jclass BasicArrayListD extends BasicArrayListS
 var BasicArrayListD__sinit: i64 = 0;
 recursive fn BasicArrayListD__clinit() -> i64 {
-    if BasicArrayListD__sinit != 0 { return 0; }
+    if jexc != 0 || BasicArrayListD__sinit != 0 { return 0; }
     BasicArrayListD__sinit = 1;
     BasicArrayListS__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicArrayListD__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicArrayListD__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         BasicArrayListS__init_1(this, 7);
         if jexc != 0 { return 0; }
         BasicArrayListD__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicArrayListD__new_0() -> i64 {
     BasicArrayListD__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicArrayListD, jsize_BasicArrayListD);
     BasicArrayListD__init_0(this);
     if jexc != 0 { return 0; }

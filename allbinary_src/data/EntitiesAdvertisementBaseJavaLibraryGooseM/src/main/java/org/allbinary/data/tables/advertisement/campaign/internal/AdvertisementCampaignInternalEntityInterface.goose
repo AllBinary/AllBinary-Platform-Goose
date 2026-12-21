@@ -21,7 +21,7 @@
 // jabstract AdvertisementCampaignInternalEntityInterface update_1
 var AdvertisementCampaignInternalEntityInterface__sinit: i64 = 0;
 recursive fn AdvertisementCampaignInternalEntityInterface__clinit() -> i64 {
-    if AdvertisementCampaignInternalEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementCampaignInternalEntityInterface__sinit != 0 { return 0; }
     AdvertisementCampaignInternalEntityInterface__sinit = 1;
     return 0;
 }

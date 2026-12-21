@@ -19,12 +19,13 @@
 var LeftOrientationInputToGameKeyEventAction__sinit: i64 = 0;
 var LeftOrientationInputToGameKeyEventAction__sv_instance: i64 = 0;
 recursive fn LeftOrientationInputToGameKeyEventAction__sget_instance() -> i64 { LeftOrientationInputToGameKeyEventAction__clinit(); return LeftOrientationInputToGameKeyEventAction__sv_instance; }
-recursive fn LeftOrientationInputToGameKeyEventAction__sset_instance(v: i64) -> i64 { LeftOrientationInputToGameKeyEventAction__clinit(); LeftOrientationInputToGameKeyEventAction__sv_instance = v; return v; }
+recursive fn LeftOrientationInputToGameKeyEventAction__sset_instance(v: i64) -> i64 { LeftOrientationInputToGameKeyEventAction__clinit(); if jexc != 0 { return 0; } LeftOrientationInputToGameKeyEventAction__sv_instance = v; return v; }
 recursive fn LeftOrientationInputToGameKeyEventAction__clinit() -> i64 {
-    if LeftOrientationInputToGameKeyEventAction__sinit != 0 { return 0; }
+    if jexc != 0 || LeftOrientationInputToGameKeyEventAction__sinit != 0 { return 0; }
     LeftOrientationInputToGameKeyEventAction__sinit = 1;
     GameKeyCompleteMotionGestureInputEvent__clinit();
-    LeftOrientationInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } LeftOrientationInputToGameKeyEventAction__sv_instance = jv; }
     return 0;
 }
 recursive fn LeftOrientationInputToGameKeyEventAction__initFields(this: i64) -> i64 {
@@ -32,7 +33,10 @@ recursive fn LeftOrientationInputToGameKeyEventAction__initFields(this: i64) -> 
 }
 recursive fn LeftOrientationInputToGameKeyEventAction__s_getInstance_0() -> i64 {
     LeftOrientationInputToGameKeyEventAction__clinit();
-        if jt(jb(LeftOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N67293: i64 = jb(LeftOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67293) {
             LeftOrientationInputToGameKeyEventAction__sset_instance(LeftOrientationInputToGameKeyEventAction__new_0());
             if jexc != 0 { return 0; }
         }
@@ -40,13 +44,16 @@ recursive fn LeftOrientationInputToGameKeyEventAction__s_getInstance_0() -> i64 
     return 0;
 }
 recursive fn LeftOrientationInputToGameKeyEventAction__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str("Left Action"), jgetf_LEFT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
         LeftOrientationInputToGameKeyEventAction__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LeftOrientationInputToGameKeyEventAction__new_0() -> i64 {
     LeftOrientationInputToGameKeyEventAction__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LeftOrientationInputToGameKeyEventAction, jsize_LeftOrientationInputToGameKeyEventAction);
     LeftOrientationInputToGameKeyEventAction__init_0(this);
     if jexc != 0 { return 0; }

@@ -5,7 +5,7 @@
 // jabstract Annotation annotationType_0
 var Annotation__sinit: i64 = 0;
 recursive fn Annotation__clinit() -> i64 {
-    if Annotation__sinit != 0 { return 0; }
+    if jexc != 0 || Annotation__sinit != 0 { return 0; }
     Annotation__sinit = 1;
     return 0;
 }

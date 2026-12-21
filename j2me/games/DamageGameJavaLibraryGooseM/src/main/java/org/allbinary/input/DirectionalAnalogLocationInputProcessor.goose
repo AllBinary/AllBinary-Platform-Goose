@@ -19,9 +19,10 @@
 // jfield DirectionalAnalogLocationInputProcessor logUtil inputProcessorArray gameKeyFactory leftGameKeyEvent rightGameKeyEvent upGameKeyEvent downGameKeyEvent leftTriggerGameKeyEvent rightTriggerGameKeyEvent
 var DirectionalAnalogLocationInputProcessor__sinit: i64 = 0;
 recursive fn DirectionalAnalogLocationInputProcessor__clinit() -> i64 {
-    if DirectionalAnalogLocationInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || DirectionalAnalogLocationInputProcessor__sinit != 0 { return 0; }
     DirectionalAnalogLocationInputProcessor__sinit = 1;
     AnalogLocationInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DirectionalAnalogLocationInputProcessor__initFields(this: i64) -> i64 {
@@ -44,23 +45,25 @@ recursive fn DirectionalAnalogLocationInputProcessor__initFields(this: i64) -> i
     return 0;
 }
 recursive fn DirectionalAnalogLocationInputProcessor__init_1(this: i64, p_inputProcessorArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_inputProcessorArray: i64 = p_inputProcessorArray;
     AnalogLocationInputProcessor__init_0(this);
     if jexc != 0 { return 0; }
     DirectionalAnalogLocationInputProcessor__initFields(this);
+    if jexc != 0 { return 0; }
         DirectionalAnalogLocationInputProcessor__uset_inputProcessorArray(this, l_inputProcessorArray);
         loop {
-            DirectionalAnalogLocationInputProcessor__uset_leftGameKeyEvent(this, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this, jgetf_LEFT(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this))));
+            DirectionalAnalogLocationInputProcessor__uset_leftGameKeyEvent(this, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), this, jgetf_LEFT(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this))));
             if jexc != 0 { break; }
-            DirectionalAnalogLocationInputProcessor__uset_rightGameKeyEvent(this, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this, jgetf_RIGHT(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this))));
+            DirectionalAnalogLocationInputProcessor__uset_rightGameKeyEvent(this, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), this, jgetf_RIGHT(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this))));
             if jexc != 0 { break; }
-            DirectionalAnalogLocationInputProcessor__uset_upGameKeyEvent(this, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this, jgetf_UP(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this))));
+            DirectionalAnalogLocationInputProcessor__uset_upGameKeyEvent(this, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), this, jgetf_UP(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this))));
             if jexc != 0 { break; }
-            DirectionalAnalogLocationInputProcessor__uset_downGameKeyEvent(this, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this, jgetf_DOWN(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this))));
+            DirectionalAnalogLocationInputProcessor__uset_downGameKeyEvent(this, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), this, jgetf_DOWN(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this))));
             if jexc != 0 { break; }
-            DirectionalAnalogLocationInputProcessor__uset_leftTriggerGameKeyEvent(this, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this, jgetf_KEY_NUM0(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this))));
+            DirectionalAnalogLocationInputProcessor__uset_leftTriggerGameKeyEvent(this, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), this, jgetf_KEY_NUM0(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this))));
             if jexc != 0 { break; }
-            DirectionalAnalogLocationInputProcessor__uset_rightTriggerGameKeyEvent(this, jm_getInstanceForInput_2__hOU(GameKeyEventFactory__s_getInstance_0(), this, jgetf_KEY_NUM5(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this))));
+            DirectionalAnalogLocationInputProcessor__uset_rightTriggerGameKeyEvent(this, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), this, jgetf_KEY_NUM5(DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory(this))));
             if jexc != 0 { break; }
             break;
         }
@@ -69,7 +72,7 @@ recursive fn DirectionalAnalogLocationInputProcessor__init_1(this: i64, p_inputP
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(DirectionalAnalogLocationInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+            jm_put_4__hSOSO(DirectionalAnalogLocationInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -77,17 +80,19 @@ recursive fn DirectionalAnalogLocationInputProcessor__init_1(this: i64, p_inputP
 }
 recursive fn DirectionalAnalogLocationInputProcessor__new_1(p_inputProcessorArray: i64) -> i64 {
     DirectionalAnalogLocationInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DirectionalAnalogLocationInputProcessor, jsize_DirectionalAnalogLocationInputProcessor);
     DirectionalAnalogLocationInputProcessor__init_1(this, p_inputProcessorArray);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn DirectionalAnalogLocationInputProcessor__m_process_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_analogLocationInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_analogLocationInput: i64 = p_analogLocationInput;
         loop {
             var l_customGPoint: i64 = 0;
-            l_customGPoint = jm_getCustomGPoint_0(l_analogLocationInput);
+            jasg(l_customGPoint, jm_getCustomGPoint_0(l_analogLocationInput));
             if jexc != 0 { break; }
             var l_x: i64 = jm_getX_0(l_customGPoint);
             if jexc != 0 { break; }
@@ -126,13 +131,14 @@ recursive fn DirectionalAnalogLocationInputProcessor__m_process_2__pOO(this: i64
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(DirectionalAnalogLocationInputProcessor__uget_logUtil(this), jr_str("Unable to process analog input"), this, jgetf_PROCESS(l_commonStrings), l_e);
+            jm_put_4__hSOSO(DirectionalAnalogLocationInputProcessor__uget_logUtil(this), jr_str("Unable to process analog input"), this, jgetf_PROCESS(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DirectionalAnalogLocationInputProcessor__m_getSourceId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }

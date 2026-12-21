@@ -18,15 +18,17 @@
 // jclass AllBinaryPlatformImageRotationAnimationFactory extends AllBinaryJ2SEImageRotationAnimationFactory
 var AllBinaryPlatformImageRotationAnimationFactory__sinit: i64 = 0;
 recursive fn AllBinaryPlatformImageRotationAnimationFactory__clinit() -> i64 {
-    if AllBinaryPlatformImageRotationAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || AllBinaryPlatformImageRotationAnimationFactory__sinit != 0 { return 0; }
     AllBinaryPlatformImageRotationAnimationFactory__sinit = 1;
     AllBinaryJ2SEImageRotationAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryPlatformImageRotationAnimationFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AllBinaryPlatformImageRotationAnimationFactory__init_6(this: i64, p_image: i64, p_width: i64, p_height: i64, p_angleIncrement: i64, p_animationBehaviorFactory: i64, p_resizeCanvasForRotation: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -36,10 +38,12 @@ recursive fn AllBinaryPlatformImageRotationAnimationFactory__init_6(this: i64, p
         AllBinaryJ2SEImageRotationAnimationFactory__init_6(this, l_image, l_width, l_height, l_angleIncrement, l_animationBehaviorFactory, l_resizeCanvasForRotation);
         if jexc != 0 { return 0; }
         AllBinaryPlatformImageRotationAnimationFactory__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryPlatformImageRotationAnimationFactory__new_6(p_image: i64, p_width: i64, p_height: i64, p_angleIncrement: i64, p_animationBehaviorFactory: i64, p_resizeCanvasForRotation: i64) -> i64 {
     AllBinaryPlatformImageRotationAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AllBinaryPlatformImageRotationAnimationFactory, jsize_AllBinaryPlatformImageRotationAnimationFactory);
     AllBinaryPlatformImageRotationAnimationFactory__init_6(this, p_image, p_width, p_height, p_angleIncrement, p_animationBehaviorFactory, p_resizeCanvasForRotation);
     if jexc != 0 { return 0; }

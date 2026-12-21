@@ -20,11 +20,12 @@
 var ComparisonImageInputOutput__sinit: i64 = 0;
 var ComparisonImageInputOutput__sv_ROOT_NAME: i64 = 0;
 recursive fn ComparisonImageInputOutput__sget_ROOT_NAME() -> i64 { ComparisonImageInputOutput__clinit(); return ComparisonImageInputOutput__sv_ROOT_NAME; }
-recursive fn ComparisonImageInputOutput__sset_ROOT_NAME(v: i64) -> i64 { ComparisonImageInputOutput__clinit(); ComparisonImageInputOutput__sv_ROOT_NAME = v; return v; }
+recursive fn ComparisonImageInputOutput__sset_ROOT_NAME(v: i64) -> i64 { ComparisonImageInputOutput__clinit(); if jexc != 0 { return 0; } ComparisonImageInputOutput__sv_ROOT_NAME = v; return v; }
 recursive fn ComparisonImageInputOutput__clinit() -> i64 {
-    if ComparisonImageInputOutput__sinit != 0 { return 0; }
+    if jexc != 0 || ComparisonImageInputOutput__sinit != 0 { return 0; }
     ComparisonImageInputOutput__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     ComparisonImageInputOutput__sv_ROOT_NAME = jr_str("_Changed_");
     return 0;
 }
@@ -34,29 +35,35 @@ recursive fn ComparisonImageInputOutput__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ComparisonImageInputOutput__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ComparisonImageInputOutput__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ComparisonImageInputOutput__new_0() -> i64 {
     ComparisonImageInputOutput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ComparisonImageInputOutput, jsize_ComparisonImageInputOutput);
     ComparisonImageInputOutput__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ComparisonImageInputOutput__m_save_1__pO(this: i64, p_frame: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_frame: i64 = p_frame;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(l_frame > 0)) {
+        let jcond_N68752: i64 = jb(jm_longValue_0(l_frame) > 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68752) {
             var l_imageComparisonResultFrameCacheable: i64 = jm_get_1__hO((ImageComparisonResultCacheSingleton__s_getInstance_0()), l_frame);
             if jexc != 0 { return 0; }
             if jt(jb(l_imageComparisonResultFrameCacheable != 0)) {
                 var l_imageComparisonResult: i64 = jm_getImageComparisonResult_0(l_imageComparisonResultFrameCacheable);
                 if jexc != 0 { return 0; }
-                jm_save_2__hOU(this, l_imageComparisonResult, jm_getFrame_0(l_imageComparisonResultFrameCacheable));
+                jm_save_2__hOO(this, l_imageComparisonResult, jm_getFrame_0(l_imageComparisonResultFrameCacheable));
                 if jexc != 0 { return 0; }
             } else {
                 jm_putF_3__hSOS(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str("Comparison Results Not Available for Output: "), jr_strOf(l_frame)), this, jgetf_SAVE(l_commonStrings));
@@ -69,6 +76,7 @@ recursive fn ComparisonImageInputOutput__m_save_1__pO(this: i64, p_frame: i64) -
     return 0;
 }
 recursive fn ComparisonImageInputOutput__m_save_2__pOO(this: i64, p_imageComparisonResult: i64, p_frame: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageComparisonResult: i64 = p_imageComparisonResult;
     var l_frame: i64 = p_frame;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();

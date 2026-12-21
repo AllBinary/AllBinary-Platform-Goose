@@ -19,7 +19,7 @@
 // jabstract GameNotificationHudCompositeInterface getGameNotificationHud_0
 var GameNotificationHudCompositeInterface__sinit: i64 = 0;
 recursive fn GameNotificationHudCompositeInterface__clinit() -> i64 {
-    if GameNotificationHudCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GameNotificationHudCompositeInterface__sinit != 0 { return 0; }
     GameNotificationHudCompositeInterface__sinit = 1;
     return 0;
 }

@@ -23,7 +23,7 @@
 // jabstract MouseActionScriptInputInterface log_0
 var MouseActionScriptInputInterface__sinit: i64 = 0;
 recursive fn MouseActionScriptInputInterface__clinit() -> i64 {
-    if MouseActionScriptInputInterface__sinit != 0 { return 0; }
+    if jexc != 0 || MouseActionScriptInputInterface__sinit != 0 { return 0; }
     MouseActionScriptInputInterface__sinit = 1;
     return 0;
 }

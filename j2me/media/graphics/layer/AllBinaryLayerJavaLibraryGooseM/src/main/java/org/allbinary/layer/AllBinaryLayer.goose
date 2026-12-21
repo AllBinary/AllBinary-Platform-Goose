@@ -20,15 +20,16 @@
 var AllBinaryLayer__sinit: i64 = 0;
 var AllBinaryLayer__sv_NULL_ALLBINARY_LAYER: i64 = 0;
 recursive fn AllBinaryLayer__sget_NULL_ALLBINARY_LAYER() -> i64 { AllBinaryLayer__clinit(); return AllBinaryLayer__sv_NULL_ALLBINARY_LAYER; }
-recursive fn AllBinaryLayer__sset_NULL_ALLBINARY_LAYER(v: i64) -> i64 { AllBinaryLayer__clinit(); AllBinaryLayer__sv_NULL_ALLBINARY_LAYER = v; return v; }
+recursive fn AllBinaryLayer__sset_NULL_ALLBINARY_LAYER(v: i64) -> i64 { AllBinaryLayer__clinit(); if jexc != 0 { return 0; } AllBinaryLayer__sv_NULL_ALLBINARY_LAYER = v; return v; }
 var AllBinaryLayer__sv_TYPE: i64 = 0;
 recursive fn AllBinaryLayer__sget_TYPE() -> i64 { AllBinaryLayer__clinit(); return AllBinaryLayer__sv_TYPE; }
-recursive fn AllBinaryLayer__sset_TYPE(v: i64) -> i64 { AllBinaryLayer__clinit(); AllBinaryLayer__sv_TYPE = v; return v; }
+recursive fn AllBinaryLayer__sset_TYPE(v: i64) -> i64 { AllBinaryLayer__clinit(); if jexc != 0 { return 0; } AllBinaryLayer__sv_TYPE = v; return v; }
 recursive fn AllBinaryLayer__clinit() -> i64 {
-    if AllBinaryLayer__sinit != 0 { return 0; }
+    if jexc != 0 || AllBinaryLayer__sinit != 0 { return 0; }
     AllBinaryLayer__sinit = 1;
     Layer__clinit();
-    AllBinaryLayer__sv_NULL_ALLBINARY_LAYER = AllBinaryLayer__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), ViewPositionBase__sget_NULL_VIEW_POSITION());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = AllBinaryLayer__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), ViewPositionBase__sget_NULL_VIEW_POSITION()); if jexc != 0 { return 0; } AllBinaryLayer__sv_NULL_ALLBINARY_LAYER = jv; }
     AllBinaryLayer__sv_TYPE = jr_str("Type: ");
     return 0;
 }
@@ -40,14 +41,16 @@ recursive fn AllBinaryLayer__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AllBinaryLayer__init_3(this: i64, p_name: i64, p_rectangle: i64, p_viewPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     var l_rectangle: i64 = p_rectangle;
     var l_viewPosition: i64 = p_viewPosition;
         Layer__init_2(this, jm_getWidth_0(l_rectangle), jm_getHeight_0(l_rectangle));
         if jexc != 0 { return 0; }
         AllBinaryLayer__initFields(this);
+        if jexc != 0 { return 0; }
         var l_localName: i64 = 0;
-        l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))));
+        jasg(l_localName, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)))));
         if jexc != 0 { return 0; }
         AllBinaryLayer__uset_name(this, l_localName);
         var l_point: i64 = jm_getPoint_0(l_rectangle);
@@ -65,12 +68,14 @@ recursive fn AllBinaryLayer__init_3(this: i64, p_name: i64, p_rectangle: i64, p_
 }
 recursive fn AllBinaryLayer__new_3(p_name: i64, p_rectangle: i64, p_viewPosition: i64) -> i64 {
     AllBinaryLayer__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AllBinaryLayer, jsize_AllBinaryLayer);
     AllBinaryLayer__init_3(this, p_name, p_rectangle, p_viewPosition);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AllBinaryLayer__m_setPosition_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;
@@ -79,6 +84,7 @@ recursive fn AllBinaryLayer__m_setPosition_3__pIII(this: i64, p_x: i64, p_y: i64
     return 0;
 }
 recursive fn AllBinaryLayer__m_moveDXYZ_3__pIII(this: i64, p_dx: i64, p_dy: i64, p_dz: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
     var l_dz: i64 = p_dz;
@@ -87,132 +93,163 @@ recursive fn AllBinaryLayer__m_moveDXYZ_3__pIII(this: i64, p_dx: i64, p_dy: i64,
     return 0;
 }
 recursive fn AllBinaryLayer__m_getXP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Layer__m_getXP_0(this);
     return 0;
 }
 recursive fn AllBinaryLayer__m_getYP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Layer__m_getYP_0(this);
     return 0;
 }
 recursive fn AllBinaryLayer__m_getZP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Layer__m_getZP_0(this);
     return 0;
 }
 recursive fn AllBinaryLayer__m_getWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Layer__m_getWidth_0(this);
     return 0;
 }
 recursive fn AllBinaryLayer__m_getHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Layer__m_getHeight_0(this);
     return 0;
 }
 recursive fn AllBinaryLayer__m_setVisible_1__pZ(this: i64, p_visible: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_visible: i64 = p_visible;
         Layer__m_setVisible_1__hZ(this, l_visible);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryLayer__m_isVisible_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Layer__m_isVisible_0(this);
     return 0;
 }
 recursive fn AllBinaryLayer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         Layer__m_paint_1__hO(this, l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryLayer__m_onChangeEvent_1__pO(this: i64, p_layerManagerEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerManagerEvent: i64 = p_layerManagerEvent;
     return 0;
 }
 recursive fn AllBinaryLayer__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     return 0;
 }
 recursive fn AllBinaryLayer__m_release_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryLayer__m_getX2_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ji(jm_getXP_0(this) + jm_getWidth_0(this));
     return 0;
 }
 recursive fn AllBinaryLayer__m_getY2_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ji(jm_getYP_0(this) + jm_getHeight_0(this));
     return 0;
 }
 recursive fn AllBinaryLayer__m_getZ2_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ji((jladd(jm_getZP_0(this), jm_getDepth_0(this))));
     return 0;
 }
 recursive fn AllBinaryLayer__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AllBinaryLayer__uget_name(this);
     return 0;
 }
 recursive fn AllBinaryLayer__m_setHalfWidth_1__pI(this: i64, p_halfWidth: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_halfWidth: i64 = p_halfWidth;
         AllBinaryLayer__uset_halfWidth(this, l_halfWidth);
     return 0;
 }
 recursive fn AllBinaryLayer__m_getHalfWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AllBinaryLayer__uget_halfWidth(this);
     return 0;
 }
 recursive fn AllBinaryLayer__m_setHalfHeight_1__pI(this: i64, p_halfHeight: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_halfHeight: i64 = p_halfHeight;
         AllBinaryLayer__uset_halfHeight(this, l_halfHeight);
     return 0;
 }
 recursive fn AllBinaryLayer__m_getHalfHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AllBinaryLayer__uget_halfHeight(this);
     return 0;
 }
 recursive fn AllBinaryLayer__m_getHalfDepth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jidiv(ji(jm_getDepth_0(this)), 2);
     return 0;
 }
 recursive fn AllBinaryLayer__m_getViewPosition_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AllBinaryLayer__uget_viewPosition(this);
     return 0;
 }
 recursive fn AllBinaryLayer__m_setViewPosition_1__pO(this: i64, p_viewPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_viewPosition: i64 = p_viewPosition;
         AllBinaryLayer__uset_viewPosition(this, l_viewPosition);
     return 0;
 }
 recursive fn AllBinaryLayer__m_getGroupInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0());
     return 0;
 }
 recursive fn AllBinaryLayer__m_implmentsTickableInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn AllBinaryLayer__m_implmentsGameInputInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn AllBinaryLayer__m_implmentsArtificialIntelligenceCompositeInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn AllBinaryLayer__m_implmentsCollidableInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn AllBinaryLayer__m_implementsThreedInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0());
     return 0;
 }
 recursive fn AllBinaryLayer__m_getType_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return (-1);
     return 0;
 }
 recursive fn AllBinaryLayer__m_getMultiPlayerType_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return (-1);
     return 0;
 }
 recursive fn AllBinaryLayer__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_stringBuffer: i64 = p_stringBuffer;
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -224,7 +261,7 @@ recursive fn AllBinaryLayer__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_COLON(l_commonSeps));
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()));
+        jm_append_1__hS(l_stringBuffer, AllBinaryLayer__sget_TYPE());
         if jexc != 0 { return 0; }
         jm_appendint_1__hI(l_stringBuffer, jm_getType_0(this));
         if jexc != 0 { return 0; }
@@ -261,6 +298,7 @@ recursive fn AllBinaryLayer__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i
     return 0;
 }
 recursive fn AllBinaryLayer__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_toStringAppend_1__hO(this, l_stringBuffer);

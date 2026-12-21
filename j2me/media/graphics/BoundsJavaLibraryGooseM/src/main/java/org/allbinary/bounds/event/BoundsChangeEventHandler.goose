@@ -19,25 +19,29 @@
 var BoundsChangeEventHandler__sinit: i64 = 0;
 var BoundsChangeEventHandler__sv_SINGLETON: i64 = 0;
 recursive fn BoundsChangeEventHandler__sget_SINGLETON() -> i64 { BoundsChangeEventHandler__clinit(); return BoundsChangeEventHandler__sv_SINGLETON; }
-recursive fn BoundsChangeEventHandler__sset_SINGLETON(v: i64) -> i64 { BoundsChangeEventHandler__clinit(); BoundsChangeEventHandler__sv_SINGLETON = v; return v; }
+recursive fn BoundsChangeEventHandler__sset_SINGLETON(v: i64) -> i64 { BoundsChangeEventHandler__clinit(); if jexc != 0 { return 0; } BoundsChangeEventHandler__sv_SINGLETON = v; return v; }
 recursive fn BoundsChangeEventHandler__clinit() -> i64 {
-    if BoundsChangeEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 || BoundsChangeEventHandler__sinit != 0 { return 0; }
     BoundsChangeEventHandler__sinit = 1;
     BasicEventHandler__clinit();
-    BoundsChangeEventHandler__sv_SINGLETON = BoundsChangeEventHandler__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = BoundsChangeEventHandler__new_0(); if jexc != 0 { return 0; } BoundsChangeEventHandler__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn BoundsChangeEventHandler__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BoundsChangeEventHandler__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BasicEventHandler__init_0(this);
     if jexc != 0 { return 0; }
     BoundsChangeEventHandler__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BoundsChangeEventHandler__new_0() -> i64 {
     BoundsChangeEventHandler__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BoundsChangeEventHandler, jsize_BoundsChangeEventHandler);
     BoundsChangeEventHandler__init_0(this);
     if jexc != 0 { return 0; }
@@ -45,10 +49,12 @@ recursive fn BoundsChangeEventHandler__new_0() -> i64 {
 }
 recursive fn BoundsChangeEventHandler__s_getInstance_0() -> i64 {
     BoundsChangeEventHandler__clinit();
+    if jexc != 0 { return 0; }
         return BoundsChangeEventHandler__sget_SINGLETON();
     return 0;
 }
 recursive fn BoundsChangeEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         var l_boundsChangeEventListener: i64 = l_eventListenerInterface;

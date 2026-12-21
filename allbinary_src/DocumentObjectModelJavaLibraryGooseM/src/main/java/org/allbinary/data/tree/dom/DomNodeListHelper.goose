@@ -18,21 +18,24 @@
 // jclass DomNodeListHelper extends Object
 var DomNodeListHelper__sinit: i64 = 0;
 recursive fn DomNodeListHelper__clinit() -> i64 {
-    if DomNodeListHelper__sinit != 0 { return 0; }
+    if jexc != 0 || DomNodeListHelper__sinit != 0 { return 0; }
     DomNodeListHelper__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DomNodeListHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DomNodeListHelper__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return DomNodeListHelper__initFields(this);
 }
 recursive fn DomNodeListHelper__new_0() -> i64 {
     DomNodeListHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DomNodeListHelper, jsize_DomNodeListHelper);
     DomNodeListHelper__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn DomNodeListHelper__new_0() -> i64 {
 }
 recursive fn DomNodeListHelper__s_getVector_1__pO(p_nodeList: i64) -> i64 {
     DomNodeListHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_nodeList: i64 = p_nodeList;
         var l_vector: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
@@ -47,14 +51,14 @@ recursive fn DomNodeListHelper__s_getVector_1__pO(p_nodeList: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67641 = true;
+            var jfirst_N67654 = true;
             loop {
-                if !jfirst_N67641 {
+                if !jfirst_N67654 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67641 = false;
+                jfirst_N67654 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            jm_add_1__hS(l_vector, DomNodeHelper__s_getTextNodeValue_1__hU(jm_item_1__hI(l_nodeList, l_index)));
+            jm_add_1__hS(l_vector, DomNodeHelper__s_getTextNodeValue_1__hO(jm_item_1__hI(l_nodeList, l_index)));
             if jexc != 0 { break; }
             }
         }

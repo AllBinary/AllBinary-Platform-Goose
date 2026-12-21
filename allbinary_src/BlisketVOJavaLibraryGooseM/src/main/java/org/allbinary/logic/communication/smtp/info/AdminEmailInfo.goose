@@ -19,9 +19,10 @@
 // jfield AdminEmailInfo logUtil
 var AdminEmailInfo__sinit: i64 = 0;
 recursive fn AdminEmailInfo__clinit() -> i64 {
-    if AdminEmailInfo__sinit != 0 { return 0; }
+    if jexc != 0 || AdminEmailInfo__sinit != 0 { return 0; }
     AdminEmailInfo__sinit = 1;
     BasicEmailInfo__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdminEmailInfo__initFields(this: i64) -> i64 {
@@ -30,12 +31,16 @@ recursive fn AdminEmailInfo__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AdminEmailInfo__init_2(this: i64, p_subject: i64, p_textBody: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_subject: i64 = p_subject;
     var l_textBody: i64 = p_textBody;
         BasicEmailInfo__init_2(this, l_subject, l_textBody);
         if jexc != 0 { return 0; }
         AdminEmailInfo__initFields(this);
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        if jexc != 0 { return 0; }
+        let jcond_N68590: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68590) {
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(AdminEmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings));
@@ -47,12 +52,14 @@ recursive fn AdminEmailInfo__init_2(this: i64, p_subject: i64, p_textBody: i64) 
 }
 recursive fn AdminEmailInfo__new_2(p_subject: i64, p_textBody: i64) -> i64 {
     AdminEmailInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdminEmailInfo, jsize_AdminEmailInfo);
     AdminEmailInfo__init_2(this, p_subject, p_textBody);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdminEmailInfo__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_adminConfigurationInterface: i64 = AdminConfiguration__new_0();
         if jexc != 0 { return 0; }
         var l_contextConfigurationInterface: i64 = jm_getContextConfigurationInterface_0(l_adminConfigurationInterface);

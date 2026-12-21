@@ -19,7 +19,7 @@
 // jabstract BasicColorCompositeSetterInterface setBasicColorP_1
 var BasicColorCompositeSetterInterface__sinit: i64 = 0;
 recursive fn BasicColorCompositeSetterInterface__clinit() -> i64 {
-    if BasicColorCompositeSetterInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BasicColorCompositeSetterInterface__sinit != 0 { return 0; }
     BasicColorCompositeSetterInterface__sinit = 1;
     return 0;
 }

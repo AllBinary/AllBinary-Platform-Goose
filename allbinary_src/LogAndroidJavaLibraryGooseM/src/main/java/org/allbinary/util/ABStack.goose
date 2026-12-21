@@ -18,21 +18,24 @@
 // jclass ABStack extends Stack
 var ABStack__sinit: i64 = 0;
 recursive fn ABStack__clinit() -> i64 {
-    if ABStack__sinit != 0 { return 0; }
+    if jexc != 0 || ABStack__sinit != 0 { return 0; }
     ABStack__sinit = 1;
     Stack__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ABStack__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ABStack__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Stack__init_0(this);
     if jexc != 0 { return 0; }
     return ABStack__initFields(this);
 }
 recursive fn ABStack__new_0() -> i64 {
     ABStack__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ABStack, jsize_ABStack);
     ABStack__init_0(this);
     if jexc != 0 { return 0; }

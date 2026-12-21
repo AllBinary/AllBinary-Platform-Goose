@@ -21,7 +21,7 @@
 // jabstract PriorityRunnable reset_0
 var PriorityRunnable__sinit: i64 = 0;
 recursive fn PriorityRunnable__clinit() -> i64 {
-    if PriorityRunnable__sinit != 0 { return 0; }
+    if jexc != 0 || PriorityRunnable__sinit != 0 { return 0; }
     PriorityRunnable__sinit = 1;
     return 0;
 }

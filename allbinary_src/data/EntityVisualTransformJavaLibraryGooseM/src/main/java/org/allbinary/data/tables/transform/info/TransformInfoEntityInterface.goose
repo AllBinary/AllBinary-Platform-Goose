@@ -24,7 +24,7 @@
 // jabstract TransformInfoEntityInterface update_1
 var TransformInfoEntityInterface__sinit: i64 = 0;
 recursive fn TransformInfoEntityInterface__clinit() -> i64 {
-    if TransformInfoEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInfoEntityInterface__sinit != 0 { return 0; }
     TransformInfoEntityInterface__sinit = 1;
     return 0;
 }

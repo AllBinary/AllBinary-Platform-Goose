@@ -19,131 +19,132 @@
 var OrderHistoryData__sinit: i64 = 0;
 var OrderHistoryData__sv_MAXIDLEN: i64 = 0;
 recursive fn OrderHistoryData__sget_MAXIDLEN() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_MAXIDLEN; }
-recursive fn OrderHistoryData__sset_MAXIDLEN(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_MAXIDLEN = v; return v; }
+recursive fn OrderHistoryData__sset_MAXIDLEN(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_MAXIDLEN = v; return v; }
 var OrderHistoryData__sv_DATEDELTA: i64 = 0;
 recursive fn OrderHistoryData__sget_DATEDELTA() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_DATEDELTA; }
-recursive fn OrderHistoryData__sset_DATEDELTA(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_DATEDELTA = v; return v; }
+recursive fn OrderHistoryData__sset_DATEDELTA(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_DATEDELTA = v; return v; }
 var OrderHistoryData__sv_DATETYPE: i64 = 0;
 recursive fn OrderHistoryData__sget_DATETYPE() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_DATETYPE; }
-recursive fn OrderHistoryData__sset_DATETYPE(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_DATETYPE = v; return v; }
+recursive fn OrderHistoryData__sset_DATETYPE(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_DATETYPE = v; return v; }
 var OrderHistoryData__sv_TYPELONG: i64 = 0;
 recursive fn OrderHistoryData__sget_TYPELONG() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_TYPELONG; }
-recursive fn OrderHistoryData__sset_TYPELONG(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_TYPELONG = v; return v; }
+recursive fn OrderHistoryData__sset_TYPELONG(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_TYPELONG = v; return v; }
 var OrderHistoryData__sv_TYPECAESAR: i64 = 0;
 recursive fn OrderHistoryData__sget_TYPECAESAR() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_TYPECAESAR; }
-recursive fn OrderHistoryData__sset_TYPECAESAR(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_TYPECAESAR = v; return v; }
+recursive fn OrderHistoryData__sset_TYPECAESAR(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_TYPECAESAR = v; return v; }
 var OrderHistoryData__sv_TODATE: i64 = 0;
 recursive fn OrderHistoryData__sget_TODATE() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_TODATE; }
-recursive fn OrderHistoryData__sset_TODATE(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_TODATE = v; return v; }
+recursive fn OrderHistoryData__sset_TODATE(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_TODATE = v; return v; }
 var OrderHistoryData__sv_FROMHOUR: i64 = 0;
 recursive fn OrderHistoryData__sget_FROMHOUR() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_FROMHOUR; }
-recursive fn OrderHistoryData__sset_FROMHOUR(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_FROMHOUR = v; return v; }
+recursive fn OrderHistoryData__sset_FROMHOUR(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_FROMHOUR = v; return v; }
 var OrderHistoryData__sv_FROMDAY: i64 = 0;
 recursive fn OrderHistoryData__sget_FROMDAY() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_FROMDAY; }
-recursive fn OrderHistoryData__sset_FROMDAY(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_FROMDAY = v; return v; }
+recursive fn OrderHistoryData__sset_FROMDAY(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_FROMDAY = v; return v; }
 var OrderHistoryData__sv_FROMMONTH: i64 = 0;
 recursive fn OrderHistoryData__sget_FROMMONTH() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_FROMMONTH; }
-recursive fn OrderHistoryData__sset_FROMMONTH(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_FROMMONTH = v; return v; }
+recursive fn OrderHistoryData__sset_FROMMONTH(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_FROMMONTH = v; return v; }
 var OrderHistoryData__sv_FROMYEAR: i64 = 0;
 recursive fn OrderHistoryData__sget_FROMYEAR() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_FROMYEAR; }
-recursive fn OrderHistoryData__sset_FROMYEAR(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_FROMYEAR = v; return v; }
+recursive fn OrderHistoryData__sset_FROMYEAR(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_FROMYEAR = v; return v; }
 var OrderHistoryData__sv_TOHOUR: i64 = 0;
 recursive fn OrderHistoryData__sget_TOHOUR() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_TOHOUR; }
-recursive fn OrderHistoryData__sset_TOHOUR(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_TOHOUR = v; return v; }
+recursive fn OrderHistoryData__sset_TOHOUR(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_TOHOUR = v; return v; }
 var OrderHistoryData__sv_TODAY: i64 = 0;
 recursive fn OrderHistoryData__sget_TODAY() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_TODAY; }
-recursive fn OrderHistoryData__sset_TODAY(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_TODAY = v; return v; }
+recursive fn OrderHistoryData__sset_TODAY(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_TODAY = v; return v; }
 var OrderHistoryData__sv_TOMONTH: i64 = 0;
 recursive fn OrderHistoryData__sget_TOMONTH() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_TOMONTH; }
-recursive fn OrderHistoryData__sset_TOMONTH(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_TOMONTH = v; return v; }
+recursive fn OrderHistoryData__sset_TOMONTH(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_TOMONTH = v; return v; }
 var OrderHistoryData__sv_TOYEAR: i64 = 0;
 recursive fn OrderHistoryData__sget_TOYEAR() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_TOYEAR; }
-recursive fn OrderHistoryData__sset_TOYEAR(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_TOYEAR = v; return v; }
+recursive fn OrderHistoryData__sset_TOYEAR(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_TOYEAR = v; return v; }
 var OrderHistoryData__sv_ORDERHISTORY: i64 = 0;
 recursive fn OrderHistoryData__sget_ORDERHISTORY() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_ORDERHISTORY; }
-recursive fn OrderHistoryData__sset_ORDERHISTORY(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_ORDERHISTORY = v; return v; }
+recursive fn OrderHistoryData__sset_ORDERHISTORY(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_ORDERHISTORY = v; return v; }
 var OrderHistoryData__sv_SHIPPEDDATE: i64 = 0;
 recursive fn OrderHistoryData__sget_SHIPPEDDATE() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_SHIPPEDDATE; }
-recursive fn OrderHistoryData__sset_SHIPPEDDATE(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_SHIPPEDDATE = v; return v; }
+recursive fn OrderHistoryData__sset_SHIPPEDDATE(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_SHIPPEDDATE = v; return v; }
 var OrderHistoryData__sv_ORDERDATE: i64 = 0;
 recursive fn OrderHistoryData__sget_ORDERDATE() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_ORDERDATE; }
-recursive fn OrderHistoryData__sset_ORDERDATE(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_ORDERDATE = v; return v; }
+recursive fn OrderHistoryData__sset_ORDERDATE(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_ORDERDATE = v; return v; }
 var OrderHistoryData__sv_TRANSDATE: i64 = 0;
 recursive fn OrderHistoryData__sget_TRANSDATE() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_TRANSDATE; }
-recursive fn OrderHistoryData__sset_TRANSDATE(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_TRANSDATE = v; return v; }
+recursive fn OrderHistoryData__sset_TRANSDATE(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_TRANSDATE = v; return v; }
 var OrderHistoryData__sv_CANCELDATE: i64 = 0;
 recursive fn OrderHistoryData__sget_CANCELDATE() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_CANCELDATE; }
-recursive fn OrderHistoryData__sset_CANCELDATE(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_CANCELDATE = v; return v; }
+recursive fn OrderHistoryData__sset_CANCELDATE(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_CANCELDATE = v; return v; }
 var OrderHistoryData__sv_SHIPPEDDATEFORMATTED: i64 = 0;
 recursive fn OrderHistoryData__sget_SHIPPEDDATEFORMATTED() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_SHIPPEDDATEFORMATTED; }
-recursive fn OrderHistoryData__sset_SHIPPEDDATEFORMATTED(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_SHIPPEDDATEFORMATTED = v; return v; }
+recursive fn OrderHistoryData__sset_SHIPPEDDATEFORMATTED(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_SHIPPEDDATEFORMATTED = v; return v; }
 var OrderHistoryData__sv_ORDERDATEFORMATTED: i64 = 0;
 recursive fn OrderHistoryData__sget_ORDERDATEFORMATTED() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_ORDERDATEFORMATTED; }
-recursive fn OrderHistoryData__sset_ORDERDATEFORMATTED(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_ORDERDATEFORMATTED = v; return v; }
+recursive fn OrderHistoryData__sset_ORDERDATEFORMATTED(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_ORDERDATEFORMATTED = v; return v; }
 var OrderHistoryData__sv_TRANSDATEFORMATTED: i64 = 0;
 recursive fn OrderHistoryData__sget_TRANSDATEFORMATTED() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_TRANSDATEFORMATTED; }
-recursive fn OrderHistoryData__sset_TRANSDATEFORMATTED(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_TRANSDATEFORMATTED = v; return v; }
+recursive fn OrderHistoryData__sset_TRANSDATEFORMATTED(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_TRANSDATEFORMATTED = v; return v; }
 var OrderHistoryData__sv_CANCELDATEFORMATTED: i64 = 0;
 recursive fn OrderHistoryData__sget_CANCELDATEFORMATTED() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_CANCELDATEFORMATTED; }
-recursive fn OrderHistoryData__sset_CANCELDATEFORMATTED(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_CANCELDATEFORMATTED = v; return v; }
+recursive fn OrderHistoryData__sset_CANCELDATEFORMATTED(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_CANCELDATEFORMATTED = v; return v; }
 var OrderHistoryData__sv_SUBTOTAL: i64 = 0;
 recursive fn OrderHistoryData__sget_SUBTOTAL() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_SUBTOTAL; }
-recursive fn OrderHistoryData__sset_SUBTOTAL(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_SUBTOTAL = v; return v; }
+recursive fn OrderHistoryData__sset_SUBTOTAL(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_SUBTOTAL = v; return v; }
 var OrderHistoryData__sv_SHIPPINGCOST: i64 = 0;
 recursive fn OrderHistoryData__sget_SHIPPINGCOST() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_SHIPPINGCOST; }
-recursive fn OrderHistoryData__sset_SHIPPINGCOST(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_SHIPPINGCOST = v; return v; }
+recursive fn OrderHistoryData__sset_SHIPPINGCOST(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_SHIPPINGCOST = v; return v; }
 var OrderHistoryData__sv_TAX: i64 = 0;
 recursive fn OrderHistoryData__sget_TAX() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_TAX; }
-recursive fn OrderHistoryData__sset_TAX(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_TAX = v; return v; }
+recursive fn OrderHistoryData__sset_TAX(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_TAX = v; return v; }
 var OrderHistoryData__sv_TOTAL: i64 = 0;
 recursive fn OrderHistoryData__sget_TOTAL() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_TOTAL; }
-recursive fn OrderHistoryData__sset_TOTAL(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_TOTAL = v; return v; }
+recursive fn OrderHistoryData__sset_TOTAL(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_TOTAL = v; return v; }
 var OrderHistoryData__sv_CANCELINFO: i64 = 0;
 recursive fn OrderHistoryData__sget_CANCELINFO() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_CANCELINFO; }
-recursive fn OrderHistoryData__sset_CANCELINFO(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_CANCELINFO = v; return v; }
+recursive fn OrderHistoryData__sset_CANCELINFO(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_CANCELINFO = v; return v; }
 var OrderHistoryData__sv_CANCELTYPE: i64 = 0;
 recursive fn OrderHistoryData__sget_CANCELTYPE() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_CANCELTYPE; }
-recursive fn OrderHistoryData__sset_CANCELTYPE(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_CANCELTYPE = v; return v; }
+recursive fn OrderHistoryData__sset_CANCELTYPE(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_CANCELTYPE = v; return v; }
 var OrderHistoryData__sv_STATUS: i64 = 0;
 recursive fn OrderHistoryData__sget_STATUS() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_STATUS; }
-recursive fn OrderHistoryData__sset_STATUS(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_STATUS = v; return v; }
+recursive fn OrderHistoryData__sset_STATUS(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_STATUS = v; return v; }
 var OrderHistoryData__sv_PREPROCESSINGNAME: i64 = 0;
 recursive fn OrderHistoryData__sget_PREPROCESSINGNAME() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_PREPROCESSINGNAME; }
-recursive fn OrderHistoryData__sset_PREPROCESSINGNAME(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_PREPROCESSINGNAME = v; return v; }
+recursive fn OrderHistoryData__sset_PREPROCESSINGNAME(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_PREPROCESSINGNAME = v; return v; }
 var OrderHistoryData__sv_PROCESSINGNAME: i64 = 0;
 recursive fn OrderHistoryData__sget_PROCESSINGNAME() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_PROCESSINGNAME; }
-recursive fn OrderHistoryData__sset_PROCESSINGNAME(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_PROCESSINGNAME = v; return v; }
+recursive fn OrderHistoryData__sset_PROCESSINGNAME(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_PROCESSINGNAME = v; return v; }
 var OrderHistoryData__sv_CANCELLEDNAME: i64 = 0;
 recursive fn OrderHistoryData__sget_CANCELLEDNAME() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_CANCELLEDNAME; }
-recursive fn OrderHistoryData__sset_CANCELLEDNAME(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_CANCELLEDNAME = v; return v; }
+recursive fn OrderHistoryData__sset_CANCELLEDNAME(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_CANCELLEDNAME = v; return v; }
 var OrderHistoryData__sv_PARTIALLYSHIPPEDNAME: i64 = 0;
 recursive fn OrderHistoryData__sget_PARTIALLYSHIPPEDNAME() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_PARTIALLYSHIPPEDNAME; }
-recursive fn OrderHistoryData__sset_PARTIALLYSHIPPEDNAME(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_PARTIALLYSHIPPEDNAME = v; return v; }
+recursive fn OrderHistoryData__sset_PARTIALLYSHIPPEDNAME(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_PARTIALLYSHIPPEDNAME = v; return v; }
 var OrderHistoryData__sv_SHIPPEDNAME: i64 = 0;
 recursive fn OrderHistoryData__sget_SHIPPEDNAME() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_SHIPPEDNAME; }
-recursive fn OrderHistoryData__sset_SHIPPEDNAME(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_SHIPPEDNAME = v; return v; }
+recursive fn OrderHistoryData__sset_SHIPPEDNAME(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_SHIPPEDNAME = v; return v; }
 var OrderHistoryData__sv_PREPROCESSING: i64 = 0;
 recursive fn OrderHistoryData__sget_PREPROCESSING() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_PREPROCESSING; }
-recursive fn OrderHistoryData__sset_PREPROCESSING(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_PREPROCESSING = v; return v; }
+recursive fn OrderHistoryData__sset_PREPROCESSING(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_PREPROCESSING = v; return v; }
 var OrderHistoryData__sv_PROCESSING: i64 = 0;
 recursive fn OrderHistoryData__sget_PROCESSING() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_PROCESSING; }
-recursive fn OrderHistoryData__sset_PROCESSING(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_PROCESSING = v; return v; }
+recursive fn OrderHistoryData__sset_PROCESSING(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_PROCESSING = v; return v; }
 var OrderHistoryData__sv_CANCELLED: i64 = 0;
 recursive fn OrderHistoryData__sget_CANCELLED() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_CANCELLED; }
-recursive fn OrderHistoryData__sset_CANCELLED(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_CANCELLED = v; return v; }
+recursive fn OrderHistoryData__sset_CANCELLED(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_CANCELLED = v; return v; }
 var OrderHistoryData__sv_PARTIALLYSHIPPED: i64 = 0;
 recursive fn OrderHistoryData__sget_PARTIALLYSHIPPED() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_PARTIALLYSHIPPED; }
-recursive fn OrderHistoryData__sset_PARTIALLYSHIPPED(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_PARTIALLYSHIPPED = v; return v; }
+recursive fn OrderHistoryData__sset_PARTIALLYSHIPPED(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_PARTIALLYSHIPPED = v; return v; }
 var OrderHistoryData__sv_SHIPPED: i64 = 0;
 recursive fn OrderHistoryData__sget_SHIPPED() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_SHIPPED; }
-recursive fn OrderHistoryData__sset_SHIPPED(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_SHIPPED = v; return v; }
+recursive fn OrderHistoryData__sset_SHIPPED(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_SHIPPED = v; return v; }
 var OrderHistoryData__sv_SETSTATUS: i64 = 0;
 recursive fn OrderHistoryData__sget_SETSTATUS() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_SETSTATUS; }
-recursive fn OrderHistoryData__sset_SETSTATUS(v: i64) -> i64 { OrderHistoryData__clinit(); OrderHistoryData__sv_SETSTATUS = v; return v; }
+recursive fn OrderHistoryData__sset_SETSTATUS(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_SETSTATUS = v; return v; }
 recursive fn OrderHistoryData__clinit() -> i64 {
-    if OrderHistoryData__sinit != 0 { return 0; }
+    if jexc != 0 || OrderHistoryData__sinit != 0 { return 0; }
     OrderHistoryData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     OrderHistoryData__sv_MAXIDLEN = 19;
     OrderHistoryData__sv_DATEDELTA = jr_str("DATE_DELTA");
     OrderHistoryData__sv_DATETYPE = jr_str("DATE_TYPE");
@@ -191,12 +192,14 @@ recursive fn OrderHistoryData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OrderHistoryData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return OrderHistoryData__initFields(this);
 }
 recursive fn OrderHistoryData__new_0() -> i64 {
     OrderHistoryData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OrderHistoryData, jsize_OrderHistoryData);
     OrderHistoryData__init_0(this);
     if jexc != 0 { return 0; }

@@ -19,9 +19,10 @@
 // jfield BasicNeededTouchButtonsBuilder logUtil
 var BasicNeededTouchButtonsBuilder__sinit: i64 = 0;
 recursive fn BasicNeededTouchButtonsBuilder__clinit() -> i64 {
-    if BasicNeededTouchButtonsBuilder__sinit != 0 { return 0; }
+    if jexc != 0 || BasicNeededTouchButtonsBuilder__sinit != 0 { return 0; }
     BasicNeededTouchButtonsBuilder__sinit = 1;
     BaseTouchInput__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicNeededTouchButtonsBuilder__initFields(this: i64) -> i64 {
@@ -30,18 +31,21 @@ recursive fn BasicNeededTouchButtonsBuilder__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicNeededTouchButtonsBuilder__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BaseTouchInput__init_0(this);
     if jexc != 0 { return 0; }
     return BasicNeededTouchButtonsBuilder__initFields(this);
 }
 recursive fn BasicNeededTouchButtonsBuilder__new_0() -> i64 {
     BasicNeededTouchButtonsBuilder__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicNeededTouchButtonsBuilder, jsize_BasicNeededTouchButtonsBuilder);
     BasicNeededTouchButtonsBuilder__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicNeededTouchButtonsBuilder__m_getList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_putF_3__hSOS(BasicNeededTouchButtonsBuilder__uget_logUtil(this), jgetf_START(BasicNeededTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicNeededTouchButtonsBuilder__uget_commonStrings(this)));
             if jexc != 0 { break; }
@@ -77,7 +81,7 @@ recursive fn BasicNeededTouchButtonsBuilder__m_getList_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(BasicNeededTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(BasicNeededTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_GET_LIST(BasicNeededTouchButtonsBuilder__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(BasicNeededTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(BasicNeededTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_GET_LIST(BasicNeededTouchButtonsBuilder__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
             return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
         }

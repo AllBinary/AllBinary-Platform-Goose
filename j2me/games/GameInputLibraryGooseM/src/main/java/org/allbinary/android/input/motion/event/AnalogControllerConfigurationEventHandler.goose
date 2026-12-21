@@ -20,12 +20,13 @@
 var AnalogControllerConfigurationEventHandler__sinit: i64 = 0;
 var AnalogControllerConfigurationEventHandler__sv_instance: i64 = 0;
 recursive fn AnalogControllerConfigurationEventHandler__sget_instance() -> i64 { AnalogControllerConfigurationEventHandler__clinit(); return AnalogControllerConfigurationEventHandler__sv_instance; }
-recursive fn AnalogControllerConfigurationEventHandler__sset_instance(v: i64) -> i64 { AnalogControllerConfigurationEventHandler__clinit(); AnalogControllerConfigurationEventHandler__sv_instance = v; return v; }
+recursive fn AnalogControllerConfigurationEventHandler__sset_instance(v: i64) -> i64 { AnalogControllerConfigurationEventHandler__clinit(); if jexc != 0 { return 0; } AnalogControllerConfigurationEventHandler__sv_instance = v; return v; }
 recursive fn AnalogControllerConfigurationEventHandler__clinit() -> i64 {
-    if AnalogControllerConfigurationEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 || AnalogControllerConfigurationEventHandler__sinit != 0 { return 0; }
     AnalogControllerConfigurationEventHandler__sinit = 1;
     BasicEventHandler__clinit();
-    AnalogControllerConfigurationEventHandler__sv_instance = AnalogControllerConfigurationEventHandler__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = AnalogControllerConfigurationEventHandler__new_0(); if jexc != 0 { return 0; } AnalogControllerConfigurationEventHandler__sv_instance = jv; }
     return 0;
 }
 recursive fn AnalogControllerConfigurationEventHandler__initFields(this: i64) -> i64 {
@@ -35,31 +36,39 @@ recursive fn AnalogControllerConfigurationEventHandler__initFields(this: i64) ->
 }
 recursive fn AnalogControllerConfigurationEventHandler__s_getInstance_0() -> i64 {
     AnalogControllerConfigurationEventHandler__clinit();
+    if jexc != 0 { return 0; }
         return AnalogControllerConfigurationEventHandler__sget_instance();
     return 0;
 }
 recursive fn AnalogControllerConfigurationEventHandler__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BasicEventHandler__init_0(this);
     if jexc != 0 { return 0; }
     AnalogControllerConfigurationEventHandler__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AnalogControllerConfigurationEventHandler__new_0() -> i64 {
     AnalogControllerConfigurationEventHandler__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AnalogControllerConfigurationEventHandler, jsize_AnalogControllerConfigurationEventHandler);
     AnalogControllerConfigurationEventHandler__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AnalogControllerConfigurationEventHandler__m_addListener_1__pO(this: i64, p_analogControllerConfigurationEventListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_analogControllerConfigurationEventListenerInterface: i64 = p_analogControllerConfigurationEventListenerInterface;
-        if jt(jnot(jm_contains_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface))) {
+        let jcond_N67363: i64 = jnot(jm_contains_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67363) {
             jm_add_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn AnalogControllerConfigurationEventHandler__m_removeAllListeners_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_clear_0(AnalogControllerConfigurationEventHandler__uget_list(this));
         if jexc != 0 { return 0; }
         BasicEventHandler__m_removeAllListeners_0(this);
@@ -67,6 +76,7 @@ recursive fn AnalogControllerConfigurationEventHandler__m_removeAllListeners_0(t
     return 0;
 }
 recursive fn AnalogControllerConfigurationEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         jm_remove_1__hO(AnalogControllerConfigurationEventHandler__uget_list(this), l_eventListenerInterface);
         if jexc != 0 { return 0; }
@@ -75,12 +85,14 @@ recursive fn AnalogControllerConfigurationEventHandler__m_removeListener_1__pO(t
     return 0;
 }
 recursive fn AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
         if true {
             var l_index: i64 = jm_size_0(AnalogControllerConfigurationEventHandler__uget_list(this));
-            var jfirst_N67668 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N67706 = true;
             loop {
-                jfirst_N67668 = false;
+                jfirst_N67706 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             loop {
                 var l_playerGameInput: i64 = jr_aget(jgetf_objectArray(AnalogControllerConfigurationEventHandler__uget_list(this)), l_index);
@@ -92,7 +104,7 @@ recursive fn AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO(this: 
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e: i64 = jexc;
                 jexc = 0;
-                jm_put_4__hSOSU(AnalogControllerConfigurationEventHandler__uget_logUtil(this), jgetf_EXCEPTION(AnalogControllerConfigurationEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+                jm_put_4__hSOSO(AnalogControllerConfigurationEventHandler__uget_logUtil(this), jgetf_EXCEPTION(AnalogControllerConfigurationEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
@@ -104,6 +116,7 @@ recursive fn AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO(this: 
     return 0;
 }
 recursive fn AnalogControllerConfigurationEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         var l_analogControllerConfigurationEventListenerInterface: i64 = (l_eventListenerInterface);

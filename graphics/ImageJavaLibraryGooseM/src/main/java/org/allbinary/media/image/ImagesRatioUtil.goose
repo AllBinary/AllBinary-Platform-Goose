@@ -20,12 +20,13 @@
 var ImagesRatioUtil__sinit: i64 = 0;
 var ImagesRatioUtil__sv_instance: i64 = 0;
 recursive fn ImagesRatioUtil__sget_instance() -> i64 { ImagesRatioUtil__clinit(); return ImagesRatioUtil__sv_instance; }
-recursive fn ImagesRatioUtil__sset_instance(v: i64) -> i64 { ImagesRatioUtil__clinit(); ImagesRatioUtil__sv_instance = v; return v; }
+recursive fn ImagesRatioUtil__sset_instance(v: i64) -> i64 { ImagesRatioUtil__clinit(); if jexc != 0 { return 0; } ImagesRatioUtil__sv_instance = v; return v; }
 recursive fn ImagesRatioUtil__clinit() -> i64 {
-    if ImagesRatioUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ImagesRatioUtil__sinit != 0 { return 0; }
     ImagesRatioUtil__sinit = 1;
     Object__clinit();
-    ImagesRatioUtil__sv_instance = ImagesRatioUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ImagesRatioUtil__new_0(); if jexc != 0 { return 0; } ImagesRatioUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn ImagesRatioUtil__initFields(this: i64) -> i64 {
@@ -37,41 +38,51 @@ recursive fn ImagesRatioUtil__initFields(this: i64) -> i64 {
 }
 recursive fn ImagesRatioUtil__s_getInstance_0() -> i64 {
     ImagesRatioUtil__clinit();
+    if jexc != 0 { return 0; }
         return ImagesRatioUtil__sget_instance();
     return 0;
 }
 recursive fn ImagesRatioUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImagesRatioUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImagesRatioUtil__new_0() -> i64 {
     ImagesRatioUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImagesRatioUtil, jsize_ImagesRatioUtil);
     ImagesRatioUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImagesRatioUtil__m_isEqual_2__pAI(this: i64, p_bufferedImageArray: i64, p_totalImages: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImageArray: i64 = p_bufferedImageArray;
     var l_totalImages: i64 = p_totalImages;
         var l_end: i64 = l_totalImages;
-        if jt(jb(jr_alen(l_bufferedImageArray) < l_totalImages)) {
-            l_end = jr_alen(l_bufferedImageArray);
+        let jcond_N69395: i64 = jb(jr_alen(l_bufferedImageArray) < l_totalImages);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69395) {
+            jasg(l_end, jr_alen(l_bufferedImageArray));
+        if jexc != 0 { return 0; }
         }
         var l_ratio: i64 = (jd(jf(jl2d(jm_getWidth_0(jr_aget(l_bufferedImageArray, 0)))) / jf(jl2d(jm_getHeight_0(jr_aget(l_bufferedImageArray, 0))))));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 1;
-            var jfirst_N69540 = true;
+            var jfirst_N69595 = true;
             loop {
-                if !jfirst_N69540 {
+                if !jfirst_N69595 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69540 = false;
+                jfirst_N69595 = false;
                 if !jt(jb(l_index < l_end)) { break; }
-            if jt(jb(jf(l_ratio) != jf((jd(jf(jl2d(jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index)))) / jf(jl2d(jm_getHeight_0(jr_aget(l_bufferedImageArray, l_index))))))))) {
+            let jcond_N69603: i64 = jb(jf(l_ratio) != jf((jd(jf(jl2d(jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index)))) / jf(jl2d(jm_getHeight_0(jr_aget(l_bufferedImageArray, l_index))))))));
+            if jexc != 0 { break; }
+            if jt(jcond_N69603) {
                 return 0;
             }
             }
@@ -81,23 +92,27 @@ recursive fn ImagesRatioUtil__m_isEqual_2__pAI(this: i64, p_bufferedImageArray: 
     return 0;
 }
 recursive fn ImagesRatioUtil__m_getAverage_2__pAI(this: i64, p_bufferedImageArray: i64, p_totalImages: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImageArray: i64 = p_bufferedImageArray;
     var l_totalImages: i64 = p_totalImages;
         var l_ratio: i64 = jd(0.0);
         var l_end: i64 = l_totalImages;
-        if jt(jb(jr_alen(l_bufferedImageArray) < l_totalImages)) {
-            l_end = jr_alen(l_bufferedImageArray);
+        let jcond_N69956: i64 = jb(jr_alen(l_bufferedImageArray) < l_totalImages);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69956) {
+            jasg(l_end, jr_alen(l_bufferedImageArray));
+        if jexc != 0 { return 0; }
         }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69929 = true;
+            var jfirst_N70036 = true;
             loop {
-                if !jfirst_N69929 {
+                if !jfirst_N70036 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69929 = false;
+                jfirst_N70036 = false;
                 if !jt(jb(l_index < l_end)) { break; }
-            l_ratio = jd(jf(l_ratio) + jf((jd(jf(jl2d(jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index)))) / jf(jl2d(jm_getHeight_0(jr_aget(l_bufferedImageArray, l_index))))))));
+            jasg(l_ratio, jd(jf(l_ratio) + jf((jd(jf(jl2d(jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index)))) / jf(jl2d(jm_getHeight_0(jr_aget(l_bufferedImageArray, l_index)))))))));
             if jexc != 0 { break; }
             }
         }
@@ -106,6 +121,7 @@ recursive fn ImagesRatioUtil__m_getAverage_2__pAI(this: i64, p_bufferedImageArra
     return 0;
 }
 recursive fn ImagesRatioUtil__m_fudge_2__pOD(this: i64, p_bufferedImage: i64, p_ratio: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_ratio: i64 = p_ratio;
         var l_imageRatio: i64 = (jd(jf(jl2d(jm_getWidth_0(l_bufferedImage))) / jf(jl2d(jm_getHeight_0(l_bufferedImage)))));
@@ -117,12 +133,12 @@ recursive fn ImagesRatioUtil__m_fudge_2__pOD(this: i64, p_bufferedImage: i64, p_
         var l_newWidth: i64 = jm_getWidth_0(l_bufferedImage);
         if jexc != 0 { return 0; }
         if jt(jb(jf(l_ratio) > jf(l_imageRatio))) {
-            l_newWidth = jr_d2i((jd(jf(jl2d(jm_getHeight_0(l_bufferedImage))) * jf(l_ratio))));
+            jasg(l_newWidth, jr_d2i((jd(jf(jl2d(jm_getHeight_0(l_bufferedImage))) * jf(l_ratio)))));
             if jexc != 0 { return 0; }
             jsetf_x(l_point, jidiv((ji(l_newWidth - jm_getWidth_0(l_bufferedImage))), 2));
             if jexc != 0 { return 0; }
         } else {
-            l_newHeight = jr_d2i((jd(jf(jl2d(jm_getWidth_0(l_bufferedImage))) / jf(l_ratio))));
+            jasg(l_newHeight, jr_d2i((jd(jf(jl2d(jm_getWidth_0(l_bufferedImage))) / jf(l_ratio)))));
             if jexc != 0 { return 0; }
             jsetf_y(l_point, jidiv((ji(l_newHeight - jm_getHeight_0(l_bufferedImage))), 2));
             if jexc != 0 { return 0; }
@@ -135,7 +151,9 @@ recursive fn ImagesRatioUtil__m_fudge_2__pOD(this: i64, p_bufferedImage: i64, p_
         if jexc != 0 { return 0; }
         var l_g: i64 = jm_createGraphics_0(l_newBufferedImage);
         if jexc != 0 { return 0; }
-        if jt(jb(jgetf_x(l_point) > 0)) {
+        let jcond_N71392: i64 = jb(jgetf_x(l_point) > 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71392) {
             var l_firstColumnBufferedImage: i64 = jm_getSubimage_4__hIIII(l_bufferedImage, 0, 0, 1, jm_getHeight_0(l_bufferedImage));
             if jexc != 0 { return 0; }
             var l_lastColumnBufferedImage: i64 = jm_getSubimage_4__hIIII(l_bufferedImage, ji(jm_getWidth_0(l_bufferedImage) - 1), 0, 1, jm_getHeight_0(l_bufferedImage));
@@ -144,13 +162,13 @@ recursive fn ImagesRatioUtil__m_fudge_2__pOD(this: i64, p_bufferedImage: i64, p_
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N71318 = true;
+                var jfirst_N71681 = true;
                 loop {
-                    if !jfirst_N71318 {
+                    if !jfirst_N71681 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71318 = false;
-                    if !jt(jb(l_index < jgetf_x(l_point))) { break; }
+                    jfirst_N71681 = false;
+                    let jcond_N71816: i64 = jb(l_index < jgetf_x(l_point)); if jexc != 0 || !jt(jcond_N71816) { break; }
                 jm_drawImage_4__hOIIN(l_g, l_firstColumnBufferedImage, l_index, 0, 0);
                 if jexc != 0 { break; }
                 jm_drawImage_4__hOIIN(l_g, l_lastColumnBufferedImage, ji(l_newWidth - l_index), 0, 0);
@@ -159,7 +177,9 @@ recursive fn ImagesRatioUtil__m_fudge_2__pOD(this: i64, p_bufferedImage: i64, p_
             }
             if jexc != 0 { return 0; }
         }
-        if jt(jb(jgetf_y(l_point) > 0)) {
+        let jcond_N71905: i64 = jb(jgetf_y(l_point) > 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71905) {
             var l_firstRowBufferedImage: i64 = jm_getSubimage_4__hIIII(l_bufferedImage, 0, 0, jm_getWidth_0(l_bufferedImage), 1);
             if jexc != 0 { return 0; }
             var l_lastRowBufferedImage: i64 = jm_getSubimage_4__hIIII(l_bufferedImage, 0, ji(jm_getHeight_0(l_bufferedImage) - 1), jm_getWidth_0(l_bufferedImage), 1);
@@ -168,13 +188,13 @@ recursive fn ImagesRatioUtil__m_fudge_2__pOD(this: i64, p_bufferedImage: i64, p_
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N71759 = true;
+                var jfirst_N72194 = true;
                 loop {
-                    if !jfirst_N71759 {
+                    if !jfirst_N72194 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71759 = false;
-                    if !jt(jb(l_index < jgetf_y(l_point))) { break; }
+                    jfirst_N72194 = false;
+                    let jcond_N72329: i64 = jb(l_index < jgetf_y(l_point)); if jexc != 0 || !jt(jcond_N72329) { break; }
                 jm_drawImage_4__hOIIN(l_g, l_firstRowBufferedImage, 0, l_index, 0);
                 if jexc != 0 { break; }
                 jm_drawImage_4__hOIIN(l_g, l_lastRowBufferedImage, 0, ji(l_newHeight - l_index), 0);
@@ -189,23 +209,27 @@ recursive fn ImagesRatioUtil__m_fudge_2__pOD(this: i64, p_bufferedImage: i64, p_
     return 0;
 }
 recursive fn ImagesRatioUtil__m_fudge_3__pAID(this: i64, p_bufferedImageArray: i64, p_totalImages: i64, p_ratio: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImageArray: i64 = p_bufferedImageArray;
     var l_totalImages: i64 = p_totalImages;
     var l_ratio: i64 = p_ratio;
         var l_end: i64 = l_totalImages;
-        if jt(jb(jr_alen(l_bufferedImageArray) < l_totalImages)) {
-            l_end = jr_alen(l_bufferedImageArray);
+        let jcond_N72654: i64 = jb(jr_alen(l_bufferedImageArray) < l_totalImages);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72654) {
+            jasg(l_end, jr_alen(l_bufferedImageArray));
+        if jexc != 0 { return 0; }
         }
         var l_fudgedBufferedImageArray: i64 = jr_newArray(l_end);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72304 = true;
+            var jfirst_N72808 = true;
             loop {
-                if !jfirst_N72304 {
+                if !jfirst_N72808 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72304 = false;
+                jfirst_N72808 = false;
                 if !jt(jb(l_index < l_end)) { break; }
             jr_aset(l_fudgedBufferedImageArray, l_index, ImagesRatioUtil__u_fudge_2__hOD(this, jr_aget(l_bufferedImageArray, l_index), l_ratio));
             if jexc != 0 { break; }

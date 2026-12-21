@@ -19,7 +19,7 @@
 // jabstract ViewPositionEventListenerInterface onChangeEvent_1
 var ViewPositionEventListenerInterface__sinit: i64 = 0;
 recursive fn ViewPositionEventListenerInterface__clinit() -> i64 {
-    if ViewPositionEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ViewPositionEventListenerInterface__sinit != 0 { return 0; }
     ViewPositionEventListenerInterface__sinit = 1;
     return 0;
 }

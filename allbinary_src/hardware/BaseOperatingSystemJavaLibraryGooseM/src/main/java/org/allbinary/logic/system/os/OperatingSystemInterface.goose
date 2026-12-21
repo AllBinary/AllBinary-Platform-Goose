@@ -28,7 +28,7 @@
 // jabstract OperatingSystemInterface toString_0
 var OperatingSystemInterface__sinit: i64 = 0;
 recursive fn OperatingSystemInterface__clinit() -> i64 {
-    if OperatingSystemInterface__sinit != 0 { return 0; }
+    if jexc != 0 || OperatingSystemInterface__sinit != 0 { return 0; }
     OperatingSystemInterface__sinit = 1;
     return 0;
 }

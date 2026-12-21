@@ -19,15 +19,17 @@
 // jfield HighScore id name gameInfo score scoreString
 var HighScore__sinit: i64 = 0;
 recursive fn HighScore__clinit() -> i64 {
-    if HighScore__sinit != 0 { return 0; }
+    if jexc != 0 || HighScore__sinit != 0 { return 0; }
     HighScore__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScore__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HighScore__init_4(this: i64, p_id: i64, p_name: i64, p_gameInfo: i64, p_score: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_id: i64 = p_id;
     var l_name: i64 = p_name;
     var l_gameInfo: i64 = p_gameInfo;
@@ -35,6 +37,7 @@ recursive fn HighScore__init_4(this: i64, p_id: i64, p_name: i64, p_gameInfo: i6
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HighScore__initFields(this);
+    if jexc != 0 { return 0; }
         HighScore__uset_id(this, l_id);
         HighScore__uset_name(this, l_name);
         HighScore__uset_gameInfo(this, l_gameInfo);
@@ -45,24 +48,29 @@ recursive fn HighScore__init_4(this: i64, p_id: i64, p_name: i64, p_gameInfo: i6
 }
 recursive fn HighScore__new_4(p_id: i64, p_name: i64, p_gameInfo: i64, p_score: i64) -> i64 {
     HighScore__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HighScore, jsize_HighScore);
     HighScore__init_4(this, p_id, p_name, p_gameInfo, p_score);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HighScore__m_getId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HighScore__uget_id(this);
     return 0;
 }
 recursive fn HighScore__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HighScore__uget_name(this);
     return 0;
 }
 recursive fn HighScore__m_getScore_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HighScore__uget_score(this);
     return 0;
 }
 recursive fn HighScore__m_getAsBytes_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_byteArrayOutputStream: i64 = ByteArrayOutputStream__new_0();
         if jexc != 0 { return 0; }
         var l_outputStream: i64 = DataOutputStream__new_1(l_byteArrayOutputStream);
@@ -75,19 +83,23 @@ recursive fn HighScore__m_getAsBytes_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn HighScore__m_getGameInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HighScore__uget_gameInfo(this);
     return 0;
 }
 recursive fn HighScore__m_getScoreString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HighScore__uget_scoreString(this);
     return 0;
 }
 recursive fn HighScore__m_setName_1__pS(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
         HighScore__uset_name(this, l_name);
     return 0;
 }
 recursive fn HighScore__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
         return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), HighScore__uget_name(this)), jgetf_COLON(l_commonSeps)), HighScore__uget_score(this)), jgetf_FORWARD_SLASH(l_commonSeps)), HighScore__uget_scoreString(this)));

@@ -18,7 +18,7 @@
 // jinterface EthernetInterface
 var EthernetInterface__sinit: i64 = 0;
 recursive fn EthernetInterface__clinit() -> i64 {
-    if EthernetInterface__sinit != 0 { return 0; }
+    if jexc != 0 || EthernetInterface__sinit != 0 { return 0; }
     EthernetInterface__sinit = 1;
     return 0;
 }

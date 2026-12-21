@@ -19,11 +19,12 @@
 var GraphicsAnalysisUtil__sinit: i64 = 0;
 var GraphicsAnalysisUtil__sv_MAX: i64 = 0;
 recursive fn GraphicsAnalysisUtil__sget_MAX() -> i64 { GraphicsAnalysisUtil__clinit(); return GraphicsAnalysisUtil__sv_MAX; }
-recursive fn GraphicsAnalysisUtil__sset_MAX(v: i64) -> i64 { GraphicsAnalysisUtil__clinit(); GraphicsAnalysisUtil__sv_MAX = v; return v; }
+recursive fn GraphicsAnalysisUtil__sset_MAX(v: i64) -> i64 { GraphicsAnalysisUtil__clinit(); if jexc != 0 { return 0; } GraphicsAnalysisUtil__sv_MAX = v; return v; }
 recursive fn GraphicsAnalysisUtil__clinit() -> i64 {
-    if GraphicsAnalysisUtil__sinit != 0 { return 0; }
+    if jexc != 0 || GraphicsAnalysisUtil__sinit != 0 { return 0; }
     GraphicsAnalysisUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     GraphicsAnalysisUtil__sv_MAX = 122;
     return 0;
 }
@@ -31,13 +32,16 @@ recursive fn GraphicsAnalysisUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GraphicsAnalysisUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GraphicsAnalysisUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GraphicsAnalysisUtil__new_0() -> i64 {
     GraphicsAnalysisUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GraphicsAnalysisUtil, jsize_GraphicsAnalysisUtil);
     GraphicsAnalysisUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -45,20 +49,22 @@ recursive fn GraphicsAnalysisUtil__new_0() -> i64 {
 }
 recursive fn GraphicsAnalysisUtil__s_getNominator_4__pOOOO(p_bufferedImage: i64, p_min_x: i64, p_max_x: i64, p_y: i64) -> i64 {
     GraphicsAnalysisUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_min_x: i64 = p_min_x;
     var l_max_x: i64 = p_max_x;
     var l_y: i64 = p_y;
         if true {
             var l_index: i64 = jm_intValue_0(l_max_x);
-            var jfirst_N67176 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N67177 = true;
             loop {
-                if !jfirst_N67176 {
+                if !jfirst_N67177 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N67176 = false;
-                if !jt(jb(l_index > jm_intValue_0(l_min_x))) { break; }
-            var l_colorInteger: i64 = Integer__s_valueOf_1__hU(jm_getRGB_2__hII(l_bufferedImage, l_index, jm_intValue_0(l_y)));
+                jfirst_N67177 = false;
+                let jcond_N67667: i64 = jb(l_index > jm_intValue_0(l_min_x)); if jexc != 0 || !jt(jcond_N67667) { break; }
+            var l_colorInteger: i64 = Integer__s_valueOf_1__hI(jm_getRGB_2__hII(l_bufferedImage, l_index, jm_intValue_0(l_y)));
             if jexc != 0 { break; }
             var l_automaticCacheInterface: i64 = ColorCacheFactory__s_getInstance_0();
             if jexc != 0 { break; }
@@ -66,7 +72,9 @@ recursive fn GraphicsAnalysisUtil__s_getNominator_4__pOOOO(p_bufferedImage: i64,
             if jexc != 0 { break; }
             var l_color: i64 = jm_getColor_0(l_colorCacheable);
             if jexc != 0 { break; }
-            if jt(jb((jt(jb(jm_getRed_0(l_color) < GraphicsAnalysisUtil__sget_MAX())) && jt(jb(jm_getGreen_0(l_color) < GraphicsAnalysisUtil__sget_MAX()))) && jt(jb(jm_getBlue_0(l_color) < GraphicsAnalysisUtil__sget_MAX())))) {
+            let jcond_N67464: i64 = jb((jt(jb(jm_getRed_0(l_color) < GraphicsAnalysisUtil__sget_MAX())) && jt(jb(jm_getGreen_0(l_color) < GraphicsAnalysisUtil__sget_MAX()))) && jt(jb(jm_getBlue_0(l_color) < GraphicsAnalysisUtil__sget_MAX())));
+            if jexc != 0 { break; }
+            if jt(jcond_N67464) {
             } else {
                 return jl2d(ji(l_index - jm_intValue_0(l_min_x)));
             }

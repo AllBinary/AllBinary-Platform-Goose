@@ -19,15 +19,17 @@
 // jfield TileLayerItem tiledLayer
 var TileLayerItem__sinit: i64 = 0;
 recursive fn TileLayerItem__clinit() -> i64 {
-    if TileLayerItem__sinit != 0 { return 0; }
+    if jexc != 0 || TileLayerItem__sinit != 0 { return 0; }
     TileLayerItem__sinit = 1;
     ABCustomItem__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TileLayerItem__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TileLayerItem__init_6(this: i64, p_label: i64, p_tiledLayer: i64, p_layout: i64, p_altText: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_label: i64 = p_label;
     var l_tiledLayer: i64 = p_tiledLayer;
     var l_layout: i64 = p_layout;
@@ -37,47 +39,57 @@ recursive fn TileLayerItem__init_6(this: i64, p_label: i64, p_tiledLayer: i64, p
         ABCustomItem__init_3(this, l_label, l_backgroundBasicColor, l_foregroundBasicColor);
         if jexc != 0 { return 0; }
         TileLayerItem__initFields(this);
+        if jexc != 0 { return 0; }
         TileLayerItem__uset_tiledLayer(this, l_tiledLayer);
     return 0;
 }
 recursive fn TileLayerItem__new_6(p_label: i64, p_tiledLayer: i64, p_layout: i64, p_altText: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
     TileLayerItem__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TileLayerItem, jsize_TileLayerItem);
     TileLayerItem__init_6(this, p_label, p_tiledLayer, p_layout, p_altText, p_backgroundBasicColor, p_foregroundBasicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TileLayerItem__m_setOwner_1__pO(this: i64, p_owner: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_owner: i64 = p_owner;
     return 0;
 }
 recursive fn TileLayerItem__m_getMinimumWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getWidth_0(TileLayerItem__uget_tiledLayer(this));
     return 0;
 }
 recursive fn TileLayerItem__m_getMinimumHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getHeight_0(TileLayerItem__uget_tiledLayer(this));
     return 0;
 }
 recursive fn TileLayerItem__m_getMinContentHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getHeight_0(TileLayerItem__uget_tiledLayer(this));
     return 0;
 }
 recursive fn TileLayerItem__m_getMinContentWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getWidth_0(TileLayerItem__uget_tiledLayer(this));
     return 0;
 }
 recursive fn TileLayerItem__m_getPrefContentHeight_1__pI(this: i64, p_width: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
         return jm_getHeight_0(TileLayerItem__uget_tiledLayer(this));
     return 0;
 }
 recursive fn TileLayerItem__m_getPrefContentWidth_1__pI(this: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_height: i64 = p_height;
         return jm_getWidth_0(TileLayerItem__uget_tiledLayer(this));
     return 0;
 }
 recursive fn TileLayerItem__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -88,12 +100,14 @@ recursive fn TileLayerItem__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i
     return 0;
 }
 recursive fn TileLayerItem__m_paintUnselected_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     return 0;
 }
 recursive fn TileLayerItem__m_getLabel_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ABCustomItem__m_getLabel_0(this);
     return 0;
 }

@@ -20,7 +20,7 @@
 // jabstract SequentialAnimationInterface previousFrame_0
 var SequentialAnimationInterface__sinit: i64 = 0;
 recursive fn SequentialAnimationInterface__clinit() -> i64 {
-    if SequentialAnimationInterface__sinit != 0 { return 0; }
+    if jexc != 0 || SequentialAnimationInterface__sinit != 0 { return 0; }
     SequentialAnimationInterface__sinit = 1;
     return 0;
 }

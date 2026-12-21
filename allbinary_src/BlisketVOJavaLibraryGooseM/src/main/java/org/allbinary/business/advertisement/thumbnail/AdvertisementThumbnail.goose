@@ -19,36 +19,43 @@
 // jfield AdvertisementThumbnail imageFileName imageUrl constraint
 var AdvertisementThumbnail__sinit: i64 = 0;
 recursive fn AdvertisementThumbnail__clinit() -> i64 {
-    if AdvertisementThumbnail__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementThumbnail__sinit != 0 { return 0; }
     AdvertisementThumbnail__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvertisementThumbnail__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AdvertisementThumbnail__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AdvertisementThumbnail__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvertisementThumbnail__new_0() -> i64 {
     AdvertisementThumbnail__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdvertisementThumbnail, jsize_AdvertisementThumbnail);
     AdvertisementThumbnail__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdvertisementThumbnail__m_getFileName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdvertisementThumbnail__uget_imageFileName(this);
     return 0;
 }
 recursive fn AdvertisementThumbnail__m_getUrl_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdvertisementThumbnail__uget_imageUrl(this);
     return 0;
 }
 recursive fn AdvertisementThumbnail__m_getTwoDimensionalConstraint_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdvertisementThumbnail__uget_constraint(this);
     return 0;
 }

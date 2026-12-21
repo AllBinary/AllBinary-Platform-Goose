@@ -20,17 +20,17 @@
 var DirectionFactory__sinit: i64 = 0;
 var DirectionFactory__sv_instance: i64 = 0;
 recursive fn DirectionFactory__sget_instance() -> i64 { DirectionFactory__clinit(); return DirectionFactory__sv_instance; }
-recursive fn DirectionFactory__sset_instance(v: i64) -> i64 { DirectionFactory__clinit(); DirectionFactory__sv_instance = v; return v; }
+recursive fn DirectionFactory__sset_instance(v: i64) -> i64 { DirectionFactory__clinit(); if jexc != 0 { return 0; } DirectionFactory__sv_instance = v; return v; }
 recursive fn DirectionFactory__clinit() -> i64 {
-    if DirectionFactory__sinit != 0 { return 0; }
+    if jexc != 0 || DirectionFactory__sinit != 0 { return 0; }
     DirectionFactory__sinit = 1;
     Object__clinit();
-    DirectionFactory__sv_instance = DirectionFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = DirectionFactory__new_0(); if jexc != 0 { return 0; } DirectionFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn DirectionFactory__initFields(this: i64) -> i64 {
     DirectionFactory__uset_NAME(this, jr_str("DIRECTION"));
-    if jexc != 0 { return 0; }
     DirectionFactory__uset_LEFT(this, Direction__new_4(jgetf_LEFT(CommonPhoneStrings__s_getInstance_0()), jr_str("WEST"), 0, 1));
     if jexc != 0 { return 0; }
     DirectionFactory__uset_RIGHT(this, Direction__new_4(jgetf_RIGHT(CommonPhoneStrings__s_getInstance_0()), jr_str("EAST"), 1, 0));
@@ -53,13 +53,16 @@ recursive fn DirectionFactory__initFields(this: i64) -> i64 {
 }
 recursive fn DirectionFactory__s_getInstance_0() -> i64 {
     DirectionFactory__clinit();
+    if jexc != 0 { return 0; }
         return DirectionFactory__sget_instance();
     return 0;
 }
 recursive fn DirectionFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     DirectionFactory__initFields(this);
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
@@ -82,6 +85,7 @@ recursive fn DirectionFactory__init_0(this: i64) -> i64 {
 }
 recursive fn DirectionFactory__new_0() -> i64 {
     DirectionFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DirectionFactory, jsize_DirectionFactory);
     DirectionFactory__init_0(this);
     if jexc != 0 { return 0; }

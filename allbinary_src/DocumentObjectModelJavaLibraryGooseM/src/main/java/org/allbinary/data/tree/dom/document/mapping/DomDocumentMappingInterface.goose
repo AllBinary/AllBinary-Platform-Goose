@@ -19,7 +19,7 @@
 // jabstract DomDocumentMappingInterface toXmlDoc_0
 var DomDocumentMappingInterface__sinit: i64 = 0;
 recursive fn DomDocumentMappingInterface__clinit() -> i64 {
-    if DomDocumentMappingInterface__sinit != 0 { return 0; }
+    if jexc != 0 || DomDocumentMappingInterface__sinit != 0 { return 0; }
     DomDocumentMappingInterface__sinit = 1;
     return 0;
 }

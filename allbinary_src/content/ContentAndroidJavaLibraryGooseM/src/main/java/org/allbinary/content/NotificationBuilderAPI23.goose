@@ -18,27 +18,31 @@
 // jclass NotificationBuilderAPI23 extends NotificationBuilder
 var NotificationBuilderAPI23__sinit: i64 = 0;
 recursive fn NotificationBuilderAPI23__clinit() -> i64 {
-    if NotificationBuilderAPI23__sinit != 0 { return 0; }
+    if jexc != 0 || NotificationBuilderAPI23__sinit != 0 { return 0; }
     NotificationBuilderAPI23__sinit = 1;
     NotificationBuilder__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NotificationBuilderAPI23__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NotificationBuilderAPI23__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     NotificationBuilder__init_0(this);
     if jexc != 0 { return 0; }
     return NotificationBuilderAPI23__initFields(this);
 }
 recursive fn NotificationBuilderAPI23__new_0() -> i64 {
     NotificationBuilderAPI23__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NotificationBuilderAPI23, jsize_NotificationBuilderAPI23);
     NotificationBuilderAPI23__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NotificationBuilderAPI23__m_build_5__pOOSOO(this: i64, p_context: i64, p_command: i64, p_message: i64, p_integer: i64, p_pendingIntent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_context: i64 = p_context;
     var l_command: i64 = p_command;
     var l_message: i64 = p_message;

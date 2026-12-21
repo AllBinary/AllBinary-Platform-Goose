@@ -19,14 +19,15 @@
 var SWTUtil__sinit: i64 = 0;
 var SWTUtil__sv_isSWT: i64 = 0;
 recursive fn SWTUtil__sget_isSWT() -> i64 { SWTUtil__clinit(); return SWTUtil__sv_isSWT; }
-recursive fn SWTUtil__sset_isSWT(v: i64) -> i64 { SWTUtil__clinit(); SWTUtil__sv_isSWT = v; return v; }
+recursive fn SWTUtil__sset_isSWT(v: i64) -> i64 { SWTUtil__clinit(); if jexc != 0 { return 0; } SWTUtil__sv_isSWT = v; return v; }
 var SWTUtil__sv_SWT: i64 = 0;
 recursive fn SWTUtil__sget_SWT() -> i64 { SWTUtil__clinit(); return SWTUtil__sv_SWT; }
-recursive fn SWTUtil__sset_SWT(v: i64) -> i64 { SWTUtil__clinit(); SWTUtil__sv_SWT = v; return v; }
+recursive fn SWTUtil__sset_SWT(v: i64) -> i64 { SWTUtil__clinit(); if jexc != 0 { return 0; } SWTUtil__sv_SWT = v; return v; }
 recursive fn SWTUtil__clinit() -> i64 {
-    if SWTUtil__sinit != 0 { return 0; }
+    if jexc != 0 || SWTUtil__sinit != 0 { return 0; }
     SWTUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     SWTUtil__sv_isSWT = 0;
     SWTUtil__sv_SWT = jr_str("SWT");
     return 0;
@@ -35,12 +36,14 @@ recursive fn SWTUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SWTUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return SWTUtil__initFields(this);
 }
 recursive fn SWTUtil__new_0() -> i64 {
     SWTUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SWTUtil, jsize_SWTUtil);
     SWTUtil__init_0(this);
     if jexc != 0 { return 0; }

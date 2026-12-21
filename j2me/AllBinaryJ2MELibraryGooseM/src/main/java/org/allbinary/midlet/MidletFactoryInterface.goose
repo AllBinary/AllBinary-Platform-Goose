@@ -18,27 +18,31 @@
 // jclass MidletFactoryInterface extends Object
 var MidletFactoryInterface__sinit: i64 = 0;
 recursive fn MidletFactoryInterface__clinit() -> i64 {
-    if MidletFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || MidletFactoryInterface__sinit != 0 { return 0; }
     MidletFactoryInterface__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MidletFactoryInterface__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MidletFactoryInterface__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return MidletFactoryInterface__initFields(this);
 }
 recursive fn MidletFactoryInterface__new_0() -> i64 {
     MidletFactoryInterface__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MidletFactoryInterface, jsize_MidletFactoryInterface);
     MidletFactoryInterface__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MidletFactoryInterface__m_getInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AllBinaryMidlet__s_getNullInstance_0();
     return 0;
 }

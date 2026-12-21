@@ -19,24 +19,27 @@
 var AlphaProcessor__sinit: i64 = 0;
 var AlphaProcessor__sv_instanceC: i64 = 0;
 recursive fn AlphaProcessor__sget_instanceC() -> i64 { AlphaProcessor__clinit(); return AlphaProcessor__sv_instanceC; }
-recursive fn AlphaProcessor__sset_instanceC(v: i64) -> i64 { AlphaProcessor__clinit(); AlphaProcessor__sv_instanceC = v; return v; }
+recursive fn AlphaProcessor__sset_instanceC(v: i64) -> i64 { AlphaProcessor__clinit(); if jexc != 0 { return 0; } AlphaProcessor__sv_instanceC = v; return v; }
 recursive fn AlphaProcessor__clinit() -> i64 {
-    if AlphaProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || AlphaProcessor__sinit != 0 { return 0; }
     AlphaProcessor__sinit = 1;
     AlphaBaseProcessor__clinit();
-    AlphaProcessor__sv_instanceC = AlphaProcessor__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = AlphaProcessor__new_0(); if jexc != 0 { return 0; } AlphaProcessor__sv_instanceC = jv; }
     return 0;
 }
 recursive fn AlphaProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AlphaProcessor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     AlphaBaseProcessor__init_0(this);
     if jexc != 0 { return 0; }
     return AlphaProcessor__initFields(this);
 }
 recursive fn AlphaProcessor__new_0() -> i64 {
     AlphaProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AlphaProcessor, jsize_AlphaProcessor);
     AlphaProcessor__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,15 +47,17 @@ recursive fn AlphaProcessor__new_0() -> i64 {
 }
 recursive fn AlphaProcessor__s_getInstance_0() -> i64 {
     AlphaProcessor__clinit();
+    if jexc != 0 { return 0; }
         return AlphaProcessor__sget_instanceC();
     return 0;
 }
 recursive fn AlphaProcessor__m_setAlpha_4__pOOOI(this: i64, p_imageModifierUtil: i64, p_originalImage: i64, p_imageToShow: i64, p_alpha: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageModifierUtil: i64 = p_imageModifierUtil;
     var l_originalImage: i64 = p_originalImage;
     var l_imageToShow: i64 = p_imageToShow;
     var l_alpha: i64 = p_alpha;
-        jm_setAlpha3_2__hOI(l_imageModifierUtil, l_imageToShow, l_alpha);
+        jm_setAlpha3_2__hOD(l_imageModifierUtil, l_imageToShow, jd2f(jl2d(l_alpha)));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -22,7 +22,7 @@
 // jabstract IdGeneratorEntityInterface update_1
 var IdGeneratorEntityInterface__sinit: i64 = 0;
 recursive fn IdGeneratorEntityInterface__clinit() -> i64 {
-    if IdGeneratorEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || IdGeneratorEntityInterface__sinit != 0 { return 0; }
     IdGeneratorEntityInterface__sinit = 1;
     return 0;
 }

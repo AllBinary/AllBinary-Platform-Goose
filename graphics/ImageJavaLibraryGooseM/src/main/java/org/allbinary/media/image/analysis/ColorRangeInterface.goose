@@ -31,7 +31,7 @@
 // jabstract ColorRangeInterface isInRange_1
 var ColorRangeInterface__sinit: i64 = 0;
 recursive fn ColorRangeInterface__clinit() -> i64 {
-    if ColorRangeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ColorRangeInterface__sinit != 0 { return 0; }
     ColorRangeInterface__sinit = 1;
     return 0;
 }

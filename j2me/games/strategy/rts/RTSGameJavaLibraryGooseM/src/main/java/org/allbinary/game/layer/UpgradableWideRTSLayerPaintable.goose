@@ -19,9 +19,10 @@
 // jfield UpgradableWideRTSLayerPaintable cost
 var UpgradableWideRTSLayerPaintable__sinit: i64 = 0;
 recursive fn UpgradableWideRTSLayerPaintable__clinit() -> i64 {
-    if UpgradableWideRTSLayerPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || UpgradableWideRTSLayerPaintable__sinit != 0 { return 0; }
     UpgradableWideRTSLayerPaintable__sinit = 1;
     RTSLayerCompositePaintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpgradableWideRTSLayerPaintable__initFields(this: i64) -> i64 {
@@ -30,39 +31,46 @@ recursive fn UpgradableWideRTSLayerPaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UpgradableWideRTSLayerPaintable__init_1(this: i64, p_upgradableRTSLayerHudPaintable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_upgradableRTSLayerHudPaintable: i64 = p_upgradableRTSLayerHudPaintable;
         RTSLayerCompositePaintable__init_1(this, l_upgradableRTSLayerHudPaintable);
         if jexc != 0 { return 0; }
         UpgradableWideRTSLayerPaintable__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpgradableWideRTSLayerPaintable__new_1(p_upgradableRTSLayerHudPaintable: i64) -> i64 {
     UpgradableWideRTSLayerPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UpgradableWideRTSLayerPaintable, jsize_UpgradableWideRTSLayerPaintable);
     UpgradableWideRTSLayerPaintable__init_1(this, p_upgradableRTSLayerHudPaintable);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UpgradableWideRTSLayerPaintable__m_update_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsLayer: i64 = p_rtsLayer;
         RTSLayerCompositePaintable__m_update_1__hO(this, l_rtsLayer);
         if jexc != 0 { return 0; }
-        jm_setCost_1__hS(this, jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jm_getUpgradeCost_0(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getDownGradeCost_0(this))));
+        jm_setCost_1__hS(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getUpgradeCost_0(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getDownGradeCost_0(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpgradableWideRTSLayerPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
-        jm_drawString_4__hOIII(l_graphics, jm_getCost_0(this), jgetf_textX(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), 0);
+        jm_drawString_4__hSIII(l_graphics, jm_getCost_0(this), jgetf_textX(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), 0);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpgradableWideRTSLayerPaintable__m_setCost_1__pS(this: i64, p_cost: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cost: i64 = p_cost;
         UpgradableWideRTSLayerPaintable__uset_cost(this, l_cost);
     return 0;
 }
 recursive fn UpgradableWideRTSLayerPaintable__m_getCost_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return UpgradableWideRTSLayerPaintable__uget_cost(this);
     return 0;
 }

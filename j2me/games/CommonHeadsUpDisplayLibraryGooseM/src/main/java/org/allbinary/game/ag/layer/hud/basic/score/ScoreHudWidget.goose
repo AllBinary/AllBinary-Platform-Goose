@@ -18,9 +18,10 @@
 // jclass ScoreHudWidget extends NumberStringHud
 var ScoreHudWidget__sinit: i64 = 0;
 recursive fn ScoreHudWidget__clinit() -> i64 {
-    if ScoreHudWidget__sinit != 0 { return 0; }
+    if jexc != 0 || ScoreHudWidget__sinit != 0 { return 0; }
     ScoreHudWidget__sinit = 1;
     NumberStringHud__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScoreHudWidget__initFields(this: i64) -> i64 {
@@ -28,6 +29,7 @@ recursive fn ScoreHudWidget__initFields(this: i64) -> i64 {
 }
 recursive fn ScoreHudWidget__s_getInstance_3__pIII(p_maxscore: i64, p_location: i64, p_direction: i64) -> i64 {
     ScoreHudWidget__clinit();
+    if jexc != 0 { return 0; }
     var l_maxscore: i64 = p_maxscore;
     var l_location: i64 = p_location;
     var l_direction: i64 = p_direction;
@@ -35,6 +37,7 @@ recursive fn ScoreHudWidget__s_getInstance_3__pIII(p_maxscore: i64, p_location: 
     return 0;
 }
 recursive fn ScoreHudWidget__init_5(this: i64, p_maxscore: i64, p_location: i64, p_direction: i64, p_bufferZone: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_maxscore: i64 = p_maxscore;
     var l_location: i64 = p_location;
     var l_direction: i64 = p_direction;
@@ -43,17 +46,20 @@ recursive fn ScoreHudWidget__init_5(this: i64, p_maxscore: i64, p_location: i64,
         NumberStringHud__init_6(this, jr_str("Pts "), l_maxscore, l_location, l_direction, l_bufferZone, l_basicColor);
         if jexc != 0 { return 0; }
         ScoreHudWidget__initFields(this);
+        if jexc != 0 { return 0; }
         ScoreHudWidget__uset_updateMaxHeight(this, 14);
     return 0;
 }
 recursive fn ScoreHudWidget__new_5(p_maxscore: i64, p_location: i64, p_direction: i64, p_bufferZone: i64, p_basicColor: i64) -> i64 {
     ScoreHudWidget__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ScoreHudWidget, jsize_ScoreHudWidget);
     ScoreHudWidget__init_5(this, p_maxscore, p_location, p_direction, p_bufferZone, p_basicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ScoreHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }

@@ -6,12 +6,13 @@
 var ToastUtil__sinit: i64 = 0;
 var ToastUtil__sv_instance: i64 = 0;
 recursive fn ToastUtil__sget_instance() -> i64 { ToastUtil__clinit(); return ToastUtil__sv_instance; }
-recursive fn ToastUtil__sset_instance(v: i64) -> i64 { ToastUtil__clinit(); ToastUtil__sv_instance = v; return v; }
+recursive fn ToastUtil__sset_instance(v: i64) -> i64 { ToastUtil__clinit(); if jexc != 0 { return 0; } ToastUtil__sv_instance = v; return v; }
 recursive fn ToastUtil__clinit() -> i64 {
-    if ToastUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ToastUtil__sinit != 0 { return 0; }
     ToastUtil__sinit = 1;
     Object__clinit();
-    ToastUtil__sv_instance = ToastUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ToastUtil__new_0(); if jexc != 0 { return 0; } ToastUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn ToastUtil__initFields(this: i64) -> i64 {
@@ -20,12 +21,14 @@ recursive fn ToastUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ToastUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ToastUtil__initFields(this);
 }
 recursive fn ToastUtil__new_0() -> i64 {
     ToastUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ToastUtil, jsize_ToastUtil);
     ToastUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -33,10 +36,12 @@ recursive fn ToastUtil__new_0() -> i64 {
 }
 recursive fn ToastUtil__s_getInstance_0() -> i64 {
     ToastUtil__clinit();
+    if jexc != 0 { return 0; }
         return ToastUtil__sget_instance();
     return 0;
 }
 recursive fn ToastUtil__m_makeToast_4__pOOSI(this: i64, p_view: i64, p_context: i64, p_message: i64, p_time: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_view: i64 = p_view;
     var l_context: i64 = p_context;
     var l_message: i64 = p_message;
@@ -51,21 +56,24 @@ recursive fn ToastUtil__m_makeToast_4__pOOSI(this: i64, p_view: i64, p_context: 
 // jouter MakeToast ToastUtil
 var MakeToast__sinit: i64 = 0;
 recursive fn MakeToast__clinit() -> i64 {
-    if MakeToast__sinit != 0 { return 0; }
+    if jexc != 0 || MakeToast__sinit != 0 { return 0; }
     MakeToast__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MakeToast__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MakeToast__init_3(this: i64, p_context: i64, p_string: i64, p_time: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_context: i64 = p_context;
     var l_string: i64 = p_string;
     var l_time: i64 = p_time;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MakeToast__initFields(this);
+    if jexc != 0 { return 0; }
             MakeToast__uset_context(this, l_context);
             MakeToast__uset_string(this, l_string);
             MakeToast__uset_time(this, l_time);
@@ -73,12 +81,14 @@ recursive fn MakeToast__init_3(this: i64, p_context: i64, p_string: i64, p_time:
 }
 recursive fn MakeToast__new_3(p_context: i64, p_string: i64, p_time: i64) -> i64 {
     MakeToast__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MakeToast, jsize_MakeToast);
     MakeToast__init_3(this, p_context, p_string, p_time);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MakeToast__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
             var l_logUtil: i64 = LogUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
             loop {
@@ -91,7 +101,7 @@ recursive fn MakeToast__m_run_0(this: i64) -> i64 {
                 jexc = 0;
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+                jm_put_4__hSOSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }

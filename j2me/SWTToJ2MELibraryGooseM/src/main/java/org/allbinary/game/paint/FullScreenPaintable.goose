@@ -19,9 +19,10 @@
 // jfield FullScreenPaintable displayInfo myFontProcessor FULLSCREEN_TEXT anchor Y beginWidth
 var FullScreenPaintable__sinit: i64 = 0;
 recursive fn FullScreenPaintable__clinit() -> i64 {
-    if FullScreenPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || FullScreenPaintable__sinit != 0 { return 0; }
     FullScreenPaintable__sinit = 1;
     Paintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FullScreenPaintable__initFields(this: i64) -> i64 {
@@ -30,30 +31,34 @@ recursive fn FullScreenPaintable__initFields(this: i64) -> i64 {
     FullScreenPaintable__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
     if jexc != 0 { return 0; }
     FullScreenPaintable__uset_FULLSCREEN_TEXT(this, jr_str("F11 - Toggle Fullscreen"));
-    if jexc != 0 { return 0; }
     FullScreenPaintable__uset_anchor(this, Anchor__sget_TOP_LEFT());
     if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FullScreenPaintable__s_getInstance_0() -> i64 {
     FullScreenPaintable__clinit();
+    if jexc != 0 { return 0; }
         return FullScreenPaintable__new_0();
     return 0;
 }
 recursive fn FullScreenPaintable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Paintable__init_0(this);
     if jexc != 0 { return 0; }
     FullScreenPaintable__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FullScreenPaintable__new_0() -> i64 {
     FullScreenPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FullScreenPaintable, jsize_FullScreenPaintable);
     FullScreenPaintable__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FullScreenPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -66,6 +71,7 @@ recursive fn FullScreenPaintable__m_updateMeasurement_1__pO(this: i64, p_graphic
     return 0;
 }
 recursive fn FullScreenPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_process_1__hO(FullScreenPaintable__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }

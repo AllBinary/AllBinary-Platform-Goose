@@ -18,7 +18,7 @@
 // jinterface VideoInterface
 var VideoInterface__sinit: i64 = 0;
 recursive fn VideoInterface__clinit() -> i64 {
-    if VideoInterface__sinit != 0 { return 0; }
+    if jexc != 0 || VideoInterface__sinit != 0 { return 0; }
     VideoInterface__sinit = 1;
     return 0;
 }

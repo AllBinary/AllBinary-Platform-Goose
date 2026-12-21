@@ -19,7 +19,7 @@
 // jabstract FeatureResourceAnimationInterfaceFactoryInterface getHashtable_0
 var FeatureResourceAnimationInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn FeatureResourceAnimationInterfaceFactoryInterface__clinit() -> i64 {
-    if FeatureResourceAnimationInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || FeatureResourceAnimationInterfaceFactoryInterface__sinit != 0 { return 0; }
     FeatureResourceAnimationInterfaceFactoryInterface__sinit = 1;
     return 0;
 }

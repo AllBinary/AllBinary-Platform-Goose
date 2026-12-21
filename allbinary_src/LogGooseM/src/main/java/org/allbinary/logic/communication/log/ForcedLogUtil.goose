@@ -18,21 +18,24 @@
 // jclass ForcedLogUtil extends Object
 var ForcedLogUtil__sinit: i64 = 0;
 recursive fn ForcedLogUtil__clinit() -> i64 {
-    if ForcedLogUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ForcedLogUtil__sinit != 0 { return 0; }
     ForcedLogUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ForcedLogUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ForcedLogUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ForcedLogUtil__initFields(this);
 }
 recursive fn ForcedLogUtil__new_0() -> i64 {
     ForcedLogUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ForcedLogUtil, jsize_ForcedLogUtil);
     ForcedLogUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn ForcedLogUtil__new_0() -> i64 {
 }
 recursive fn ForcedLogUtil__s_log_2__pSO(p_message: i64, p_anyType: i64) -> i64 {
     ForcedLogUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_message: i64 = p_message;
     var l_anyType: i64 = p_anyType;
         loop {
@@ -50,7 +54,7 @@ recursive fn ForcedLogUtil__s_log_2__pSO(p_message: i64, p_anyType: i64) -> i64 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), l_anyType, jr_str("log"), l_e);
+            PreLogUtil__s_putOE_4__hSOSO(jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), l_anyType, jr_str("log"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

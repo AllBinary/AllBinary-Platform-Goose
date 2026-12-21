@@ -18,29 +18,34 @@
 // jclass Special5GameInputProcessor extends SpecialGameInputProcessor
 var Special5GameInputProcessor__sinit: i64 = 0;
 recursive fn Special5GameInputProcessor__clinit() -> i64 {
-    if Special5GameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || Special5GameInputProcessor__sinit != 0 { return 0; }
     Special5GameInputProcessor__sinit = 1;
     SpecialGameInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Special5GameInputProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Special5GameInputProcessor__init_1(this: i64, p_collidableDestroyableDamageableLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
         SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
         if jexc != 0 { return 0; }
         Special5GameInputProcessor__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Special5GameInputProcessor__new_1(p_collidableDestroyableDamageableLayer: i64) -> i64 {
     Special5GameInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Special5GameInputProcessor, jsize_Special5GameInputProcessor);
     Special5GameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Special5GameInputProcessor__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
         jm_special5_2__hOO(Special5GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent);

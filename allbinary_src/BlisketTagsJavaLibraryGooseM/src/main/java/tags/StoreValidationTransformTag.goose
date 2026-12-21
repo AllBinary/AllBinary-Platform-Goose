@@ -19,9 +19,10 @@
 // jfield StoreValidationTransformTag logUtil storeName
 var StoreValidationTransformTag__sinit: i64 = 0;
 recursive fn StoreValidationTransformTag__clinit() -> i64 {
-    if StoreValidationTransformTag__sinit != 0 { return 0; }
+    if jexc != 0 || StoreValidationTransformTag__sinit != 0 { return 0; }
     StoreValidationTransformTag__sinit = 1;
     ValidationTransformTag__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreValidationTransformTag__initFields(this: i64) -> i64 {
@@ -30,19 +31,23 @@ recursive fn StoreValidationTransformTag__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreValidationTransformTag__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ValidationTransformTag__init_0(this);
         if jexc != 0 { return 0; }
         StoreValidationTransformTag__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreValidationTransformTag__new_0() -> i64 {
     StoreValidationTransformTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreValidationTransformTag, jsize_StoreValidationTransformTag);
     StoreValidationTransformTag__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StoreValidationTransformTag__m_setStoreName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         StoreValidationTransformTag__uset_storeName(this, l_value);
         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), StoreValidationTransformTag__uget_storeName(this));
@@ -50,20 +55,23 @@ recursive fn StoreValidationTransformTag__m_setStoreName_1__pS(this: i64, p_valu
     return 0;
 }
 recursive fn StoreValidationTransformTag__m_doStartTag_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N69185: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N69185) {
                 jm_putF_3__hSOS(StoreValidationTransformTag__uget_logUtil(this), jr_str("Tag Start"), this, jgetf_DO_START_TAG(StoreValidationTransformTag__uget_tagStrings(this)));
                 if jexc != 0 { break; }
             }
-            return ValidationTransformTag__m_doStartTag_0(this);
+            if true { let jrv: i64 = ValidationTransformTag__m_doStartTag_0(this); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            AbResponseHandler__s_sendJspTagRedirect_2__hUU(StoreValidationTransformTag__uget_pageContext(this), l_e);
+            AbResponseHandler__s_sendJspTagRedirect_2__hUO(StoreValidationTransformTag__uget_pageContext(this), l_e);
             if jexc != 0 { return 0; }
-            return StoreValidationTransformTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ StoreValidationTransformTag__uget_SKIP_BODY(this);
         }
         if jexc != 0 { return 0; }
     return 0;

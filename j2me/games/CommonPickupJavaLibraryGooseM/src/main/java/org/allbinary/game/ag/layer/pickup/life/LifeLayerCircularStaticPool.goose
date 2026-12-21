@@ -18,32 +18,37 @@
 // jclass LifeLayerCircularStaticPool extends AllBinaryLayerCircularPool
 var LifeLayerCircularStaticPool__sinit: i64 = 0;
 recursive fn LifeLayerCircularStaticPool__clinit() -> i64 {
-    if LifeLayerCircularStaticPool__sinit != 0 { return 0; }
+    if jexc != 0 || LifeLayerCircularStaticPool__sinit != 0 { return 0; }
     LifeLayerCircularStaticPool__sinit = 1;
     AllBinaryLayerCircularPool__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LifeLayerCircularStaticPool__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LifeLayerCircularStaticPool__init_2(this: i64, p_allbinaryLayerFactoryInterface: i64, p_total: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allbinaryLayerFactoryInterface: i64 = p_allbinaryLayerFactoryInterface;
     var l_total: i64 = p_total;
     AllBinaryLayerCircularPool__init_0(this);
     if jexc != 0 { return 0; }
     LifeLayerCircularStaticPool__initFields(this);
+    if jexc != 0 { return 0; }
         AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LifeLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface: i64, p_total: i64) -> i64 {
     LifeLayerCircularStaticPool__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LifeLayerCircularStaticPool, jsize_LifeLayerCircularStaticPool);
     LifeLayerCircularStaticPool__init_2(this, p_allbinaryLayerFactoryInterface, p_total);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LifeLayerCircularStaticPool__m_visit_1__pO(this: i64, p_sourceLayerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
         var l_lifeLayer: i64 = jm_getNextInstance_0(this);
         if jexc != 0 { return 0; }

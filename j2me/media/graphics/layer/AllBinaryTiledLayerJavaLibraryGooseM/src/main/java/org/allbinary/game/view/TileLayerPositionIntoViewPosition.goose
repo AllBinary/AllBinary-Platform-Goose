@@ -19,9 +19,10 @@
 // jfield TileLayerPositionIntoViewPosition tiledLayer
 var TileLayerPositionIntoViewPosition__sinit: i64 = 0;
 recursive fn TileLayerPositionIntoViewPosition__clinit() -> i64 {
-    if TileLayerPositionIntoViewPosition__sinit != 0 { return 0; }
+    if jexc != 0 || TileLayerPositionIntoViewPosition__sinit != 0 { return 0; }
     TileLayerPositionIntoViewPosition__sinit = 1;
     ViewPosition__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TileLayerPositionIntoViewPosition__initFields(this: i64) -> i64 {
@@ -30,31 +31,38 @@ recursive fn TileLayerPositionIntoViewPosition__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TileLayerPositionIntoViewPosition__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ViewPosition__init_3(this, 0, 0, 0);
         if jexc != 0 { return 0; }
         TileLayerPositionIntoViewPosition__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TileLayerPositionIntoViewPosition__new_0() -> i64 {
     TileLayerPositionIntoViewPosition__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TileLayerPositionIntoViewPosition, jsize_TileLayerPositionIntoViewPosition);
     TileLayerPositionIntoViewPosition__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TileLayerPositionIntoViewPosition__m_getX_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ji(ViewPosition__m_getX_0(this) - jm_getXP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this)));
     return 0;
 }
 recursive fn TileLayerPositionIntoViewPosition__m_getY_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ji(ViewPosition__m_getY_0(this) - jm_getYP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this)));
     return 0;
 }
 recursive fn TileLayerPositionIntoViewPosition__m_getZ_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ji(ViewPosition__m_getZ_0(this) - jm_getZP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this)));
     return 0;
 }
 recursive fn TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO(this: i64, p_tiledLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_tiledLayer: i64 = p_tiledLayer;
         TileLayerPositionIntoViewPosition__uset_tiledLayer(this, l_tiledLayer);
     return 0;

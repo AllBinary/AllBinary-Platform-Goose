@@ -18,44 +18,52 @@
 // jclass BasicProfileActionScriptOutput extends BasicProfileActionScriptProcessor implements ProfileActionScriptOutputInterface
 var BasicProfileActionScriptOutput__sinit: i64 = 0;
 recursive fn BasicProfileActionScriptOutput__clinit() -> i64 {
-    if BasicProfileActionScriptOutput__sinit != 0 { return 0; }
+    if jexc != 0 || BasicProfileActionScriptOutput__sinit != 0 { return 0; }
     BasicProfileActionScriptOutput__sinit = 1;
     BasicProfileActionScriptProcessor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicProfileActionScriptOutput__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicProfileActionScriptOutput__init_2(this: i64, p_label: i64, p_node: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_label: i64 = p_label;
     var l_node: i64 = p_node;
         BasicProfileActionScriptProcessor__init_2(this, l_label, l_node);
         if jexc != 0 { return 0; }
         BasicProfileActionScriptOutput__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicProfileActionScriptOutput__new_2(p_label: i64, p_node: i64) -> i64 {
     BasicProfileActionScriptOutput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicProfileActionScriptOutput, jsize_BasicProfileActionScriptOutput);
     BasicProfileActionScriptOutput__init_2(this, p_label, p_node);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicProfileActionScriptOutput__init_1(this: i64, p_label: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_label: i64 = p_label;
         BasicProfileActionScriptProcessor__init_1(this, l_label);
         if jexc != 0 { return 0; }
         BasicProfileActionScriptOutput__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicProfileActionScriptOutput__new_1(p_label: i64) -> i64 {
     BasicProfileActionScriptOutput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicProfileActionScriptOutput, jsize_BasicProfileActionScriptOutput);
     BasicProfileActionScriptOutput__init_1(this, p_label);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicProfileActionScriptOutput__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_node: i64 = jm_createElement_1__hS(l_document, GenericProfileActionScriptOutputData__sget_NAME());
         if jexc != 0 { return 0; }

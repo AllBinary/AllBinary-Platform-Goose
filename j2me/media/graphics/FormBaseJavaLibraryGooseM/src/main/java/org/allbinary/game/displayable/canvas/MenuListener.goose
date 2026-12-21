@@ -20,7 +20,7 @@
 // jabstract MenuListener close_0
 var MenuListener__sinit: i64 = 0;
 recursive fn MenuListener__clinit() -> i64 {
-    if MenuListener__sinit != 0 { return 0; }
+    if jexc != 0 || MenuListener__sinit != 0 { return 0; }
     MenuListener__sinit = 1;
     return 0;
 }

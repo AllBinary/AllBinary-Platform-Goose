@@ -19,24 +19,27 @@
 var NullOpenGLTextureProcessor__sinit: i64 = 0;
 var NullOpenGLTextureProcessor__sv_instance: i64 = 0;
 recursive fn NullOpenGLTextureProcessor__sget_instance() -> i64 { NullOpenGLTextureProcessor__clinit(); return NullOpenGLTextureProcessor__sv_instance; }
-recursive fn NullOpenGLTextureProcessor__sset_instance(v: i64) -> i64 { NullOpenGLTextureProcessor__clinit(); NullOpenGLTextureProcessor__sv_instance = v; return v; }
+recursive fn NullOpenGLTextureProcessor__sset_instance(v: i64) -> i64 { NullOpenGLTextureProcessor__clinit(); if jexc != 0 { return 0; } NullOpenGLTextureProcessor__sv_instance = v; return v; }
 recursive fn NullOpenGLTextureProcessor__clinit() -> i64 {
-    if NullOpenGLTextureProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || NullOpenGLTextureProcessor__sinit != 0 { return 0; }
     NullOpenGLTextureProcessor__sinit = 1;
     Object__clinit();
-    NullOpenGLTextureProcessor__sv_instance = OpenGLObject3dProcessor__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = OpenGLObject3dProcessor__new_0(); if jexc != 0 { return 0; } NullOpenGLTextureProcessor__sv_instance = jv; }
     return 0;
 }
 recursive fn NullOpenGLTextureProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NullOpenGLTextureProcessor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return NullOpenGLTextureProcessor__initFields(this);
 }
 recursive fn NullOpenGLTextureProcessor__new_0() -> i64 {
     NullOpenGLTextureProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NullOpenGLTextureProcessor, jsize_NullOpenGLTextureProcessor);
     NullOpenGLTextureProcessor__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,6 +47,7 @@ recursive fn NullOpenGLTextureProcessor__new_0() -> i64 {
 }
 recursive fn NullOpenGLTextureProcessor__s_getInstance_0() -> i64 {
     NullOpenGLTextureProcessor__clinit();
+    if jexc != 0 { return 0; }
         return NullOpenGLTextureProcessor__sget_instance();
     return 0;
 }

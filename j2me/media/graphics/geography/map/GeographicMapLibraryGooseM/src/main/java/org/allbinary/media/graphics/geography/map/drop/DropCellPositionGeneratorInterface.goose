@@ -22,7 +22,7 @@
 // jabstract DropCellPositionGeneratorInterface isDropAllowedAt_1
 var DropCellPositionGeneratorInterface__sinit: i64 = 0;
 recursive fn DropCellPositionGeneratorInterface__clinit() -> i64 {
-    if DropCellPositionGeneratorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || DropCellPositionGeneratorInterface__sinit != 0 { return 0; }
     DropCellPositionGeneratorInterface__sinit = 1;
     return 0;
 }

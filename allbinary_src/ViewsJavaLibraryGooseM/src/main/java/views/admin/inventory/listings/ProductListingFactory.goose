@@ -18,22 +18,26 @@
 // jclass ProductListingFactory extends Object
 var ProductListingFactory__sinit: i64 = 0;
 recursive fn ProductListingFactory__clinit() -> i64 {
-    if ProductListingFactory__sinit != 0 { return 0; }
+    if jexc != 0 || ProductListingFactory__sinit != 0 { return 0; }
     ProductListingFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ProductListingFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ProductListingFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ProductListingFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ProductListingFactory__new_0() -> i64 {
     ProductListingFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ProductListingFactory, jsize_ProductListingFactory);
     ProductListingFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,20 +45,23 @@ recursive fn ProductListingFactory__new_0() -> i64 {
 }
 recursive fn ProductListingFactory__s_getInstance_1__pO(p_searchRequest: i64) -> i64 {
     ProductListingFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_searchRequest: i64 = p_searchRequest;
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         loop {
-            return ProductListing__new_1(l_searchRequest);
+            if true { let jrv: i64 = ProductListing__new_1(l_searchRequest); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N70626: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70626) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str("ProductListingFactory"), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+                jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str("ProductListingFactory"), jgetf_GET_INSTANCE(l_commonStrings), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;

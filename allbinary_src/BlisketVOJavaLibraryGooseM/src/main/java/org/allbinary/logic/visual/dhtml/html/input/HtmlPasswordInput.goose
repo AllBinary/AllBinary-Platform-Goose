@@ -18,15 +18,17 @@
 // jclass HtmlPasswordInput extends HtmlLengthInput
 var HtmlPasswordInput__sinit: i64 = 0;
 recursive fn HtmlPasswordInput__clinit() -> i64 {
-    if HtmlPasswordInput__sinit != 0 { return 0; }
+    if jexc != 0 || HtmlPasswordInput__sinit != 0 { return 0; }
     HtmlPasswordInput__sinit = 1;
     HtmlLengthInput__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlPasswordInput__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HtmlPasswordInput__init_4(this: i64, p_before: i64, p_name: i64, p_value: i64, p_after: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_before: i64 = p_before;
     var l_name: i64 = p_name;
     var l_value: i64 = p_value;
@@ -34,6 +36,7 @@ recursive fn HtmlPasswordInput__init_4(this: i64, p_before: i64, p_name: i64, p_
         HtmlLengthInput__init_5(this, l_before, jgetf_PASSWORD(HtmlInputData__s_getInstance_0()), l_name, l_value, l_after);
         if jexc != 0 { return 0; }
         HtmlPasswordInput__initFields(this);
+        if jexc != 0 { return 0; }
         HtmlPasswordInput__u_setSize_1__hO(this, Integer__new_1(32));
         if jexc != 0 { return 0; }
         HtmlPasswordInput__u_setMaxLength_1__hO(this, Integer__new_1(128));
@@ -42,6 +45,7 @@ recursive fn HtmlPasswordInput__init_4(this: i64, p_before: i64, p_name: i64, p_
 }
 recursive fn HtmlPasswordInput__new_4(p_before: i64, p_name: i64, p_value: i64, p_after: i64) -> i64 {
     HtmlPasswordInput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HtmlPasswordInput, jsize_HtmlPasswordInput);
     HtmlPasswordInput__init_4(this, p_before, p_name, p_value, p_after);
     if jexc != 0 { return 0; }

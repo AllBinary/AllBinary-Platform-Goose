@@ -19,9 +19,10 @@
 // jfield BasicItemView logUtil commonStrings basicItemData itemInterface vector
 var BasicItemView__sinit: i64 = 0;
 recursive fn BasicItemView__clinit() -> i64 {
-    if BasicItemView__sinit != 0 { return 0; }
+    if jexc != 0 || BasicItemView__sinit != 0 { return 0; }
     BasicItemView__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicItemView__initFields(this: i64) -> i64 {
@@ -34,25 +35,31 @@ recursive fn BasicItemView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicItemView__init_2(this: i64, p_itemInterface: i64, p_vector: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_itemInterface: i64 = p_itemInterface;
     var l_vector: i64 = p_vector;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicItemView__initFields(this);
+    if jexc != 0 { return 0; }
         BasicItemView__uset_itemInterface(this, l_itemInterface);
         BasicItemView__uset_vector(this, l_vector);
     return 0;
 }
 recursive fn BasicItemView__new_2(p_itemInterface: i64, p_vector: i64) -> i64 {
     BasicItemView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicItemView, jsize_BasicItemView);
     BasicItemView__init_2(this, p_itemInterface, p_vector);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicItemView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N71555: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71555) {
             jm_putF_3__hSOS(BasicItemView__uget_logUtil(this), jgetf_START(BasicItemView__uget_commonStrings(this)), this, jr_str("toXmlNode"));
             if jexc != 0 { return 0; }
         }
@@ -71,22 +78,23 @@ recursive fn BasicItemView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
         var l_nameArray: i64 = jm_toArray_0(l_keySet);
         if jexc != 0 { return 0; }
         var l_size2: i64 = jr_alen(l_nameArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72059 = true;
+            var jfirst_N72165 = true;
             loop {
-                if !jfirst_N72059 {
+                if !jfirst_N72165 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72059 = false;
+                jfirst_N72165 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             var l_name: i64 = jr_aget(l_nameArray, l_index);
             if jexc != 0 { break; }
             var l_value: i64 = jm_get_1__hS(l_hashMap, l_name);
             if jexc != 0 { break; }
-            l_value = jm_getNonNull_1__hS(l_stringUtil, l_value);
+            jasg(l_value, jm_getNonNull_1__hS(l_stringUtil, l_value));
             if jexc != 0 { break; }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
             if jexc != 0 { break; }
             }
         }
@@ -99,12 +107,12 @@ recursive fn BasicItemView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72548 = true;
+            var jfirst_N72728 = true;
             loop {
-                if !jfirst_N72548 {
+                if !jfirst_N72728 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72548 = false;
+                jfirst_N72728 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_domNodeInterface: i64 = jm_get_1__hI(BasicItemView__uget_vector(this), l_index);
             if jexc != 0 { break; }
@@ -119,10 +127,12 @@ recursive fn BasicItemView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
     return 0;
 }
 recursive fn BasicItemView__m_toXmlDoc_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn BasicItemView__m_view_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }

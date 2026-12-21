@@ -19,9 +19,10 @@
 // jfield SmallDelete logUtil commonStrings fileName string
 var SmallDelete__sinit: i64 = 0;
 recursive fn SmallDelete__clinit() -> i64 {
-    if SmallDelete__sinit != 0 { return 0; }
+    if jexc != 0 || SmallDelete__sinit != 0 { return 0; }
     SmallDelete__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SmallDelete__initFields(this: i64) -> i64 {
@@ -32,10 +33,12 @@ recursive fn SmallDelete__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SmallDelete__init_1(this: i64, p_fileName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fileName: i64 = p_fileName;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     SmallDelete__initFields(this);
+    if jexc != 0 { return 0; }
         SmallDelete__uset_fileName(this, l_fileName);
         SmallDelete__uset_string(this, jm_readAsString_1__hS(AbFileSystem__s_getInstance_0(), l_fileName));
         if jexc != 0 { return 0; }
@@ -43,20 +46,22 @@ recursive fn SmallDelete__init_1(this: i64, p_fileName: i64) -> i64 {
 }
 recursive fn SmallDelete__new_1(p_fileName: i64) -> i64 {
     SmallDelete__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SmallDelete, jsize_SmallDelete);
     SmallDelete__init_1(this, p_fileName);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SmallDelete__m_deleteAtStart_2__pSS(this: i64, p_start: i64, p_end: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_start: i64 = p_start;
     var l_end: i64 = p_end;
         loop {
             var l_beginIndex: i64 = 0;
             var l_endIndex: i64 = 0;
-            l_beginIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start);
+            jasg(l_beginIndex, jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start));
             if jexc != 0 { break; }
-            l_endIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end);
+            jasg(l_endIndex, jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end));
             if jexc != 0 { break; }
             if jt(jb((((jt(jb(l_endIndex > l_beginIndex)) && jt(jb(l_beginIndex >= 0))) && jt(jb(l_endIndex >= 0))) && jt(jb(l_beginIndex < 10))) && jt(jb(l_endIndex < 525)))) {
                 var l_text: i64 = jm_substring_2__hII(SmallDelete__uget_string(this), l_endIndex, jm_length_0(SmallDelete__uget_string(this)));
@@ -75,8 +80,10 @@ recursive fn SmallDelete__m_deleteAtStart_2__pSS(this: i64, p_start: i64, p_end:
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(SmallDelete__uget_logUtil(this), jgetf_EXCEPTION(SmallDelete__uget_commonStrings(this)), this, jr_str("deleteAtStart"), l_e);
+            let jcond_N69584: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N69584) {
+                jm_put_4__hSOSO(SmallDelete__uget_logUtil(this), jgetf_EXCEPTION(SmallDelete__uget_commonStrings(this)), this, jr_str("deleteAtStart"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -85,15 +92,16 @@ recursive fn SmallDelete__m_deleteAtStart_2__pSS(this: i64, p_start: i64, p_end:
     return 0;
 }
 recursive fn SmallDelete__m_deleteBetween_3__pSSS(this: i64, p_start: i64, p_end: i64, p_newText: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_start: i64 = p_start;
     var l_end: i64 = p_end;
     var l_newText: i64 = p_newText;
         loop {
             var l_beginIndex: i64 = 0;
             var l_endIndex: i64 = 0;
-            l_beginIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start);
+            jasg(l_beginIndex, jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start));
             if jexc != 0 { break; }
-            l_endIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end);
+            jasg(l_endIndex, jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end));
             if jexc != 0 { break; }
             if jt(jb((((jt(jb(l_endIndex > l_beginIndex)) && jt(jb(l_beginIndex >= 0))) && jt(jb(l_endIndex >= 0))) && jt(jb(l_beginIndex < 50))) && jt(jb(l_endIndex < 425)))) {
                 var l_newStart: i64 = jm_substring_2__hII(SmallDelete__uget_string(this), 0, l_beginIndex);
@@ -114,8 +122,10 @@ recursive fn SmallDelete__m_deleteBetween_3__pSSS(this: i64, p_start: i64, p_end
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(SmallDelete__uget_logUtil(this), jgetf_EXCEPTION(SmallDelete__uget_commonStrings(this)), this, jr_str("deleteAtStart"), l_e);
+            let jcond_N70536: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70536) {
+                jm_put_4__hSOSO(SmallDelete__uget_logUtil(this), jgetf_EXCEPTION(SmallDelete__uget_commonStrings(this)), this, jr_str("deleteAtStart"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;

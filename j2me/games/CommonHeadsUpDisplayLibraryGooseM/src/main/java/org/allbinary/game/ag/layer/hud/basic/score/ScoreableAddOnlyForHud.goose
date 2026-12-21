@@ -19,19 +19,22 @@
 // jfield ScoreableAddOnlyForHud scoreHudWidget
 var ScoreableAddOnlyForHud__sinit: i64 = 0;
 recursive fn ScoreableAddOnlyForHud__clinit() -> i64 {
-    if ScoreableAddOnlyForHud__sinit != 0 { return 0; }
+    if jexc != 0 || ScoreableAddOnlyForHud__sinit != 0 { return 0; }
     ScoreableAddOnlyForHud__sinit = 1;
     Scoreable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScoreableAddOnlyForHud__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ScoreableAddOnlyForHud__init_1(this: i64, p_scoreVectorGraphic: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_scoreVectorGraphic: i64 = p_scoreVectorGraphic;
         Scoreable__init_1(this, 0);
         if jexc != 0 { return 0; }
         ScoreableAddOnlyForHud__initFields(this);
+        if jexc != 0 { return 0; }
         ScoreableAddOnlyForHud__uset_scoreHudWidget(this, l_scoreVectorGraphic);
         jm_set_1__hI(jm_getScoreHudWidget_0(this), 0);
         if jexc != 0 { return 0; }
@@ -39,16 +42,19 @@ recursive fn ScoreableAddOnlyForHud__init_1(this: i64, p_scoreVectorGraphic: i64
 }
 recursive fn ScoreableAddOnlyForHud__new_1(p_scoreVectorGraphic: i64) -> i64 {
     ScoreableAddOnlyForHud__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ScoreableAddOnlyForHud, jsize_ScoreableAddOnlyForHud);
     ScoreableAddOnlyForHud__init_1(this, p_scoreVectorGraphic);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ScoreableAddOnlyForHud__m_removePoints_1__pI(this: i64, p_points: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_points: i64 = p_points;
     return 0;
 }
 recursive fn ScoreableAddOnlyForHud__m_addPoints_1__pI(this: i64, p_points: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_points: i64 = p_points;
         Scoreable__m_addPoints_1__hI(this, l_points);
         if jexc != 0 { return 0; }
@@ -57,6 +63,7 @@ recursive fn ScoreableAddOnlyForHud__m_addPoints_1__pI(this: i64, p_points: i64)
     return 0;
 }
 recursive fn ScoreableAddOnlyForHud__m_getScoreHudWidget_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ScoreableAddOnlyForHud__uget_scoreHudWidget(this);
     return 0;
 }

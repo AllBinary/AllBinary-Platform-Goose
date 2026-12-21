@@ -19,9 +19,10 @@
 // jfield PlayerType id name
 var PlayerType__sinit: i64 = 0;
 recursive fn PlayerType__clinit() -> i64 {
-    if PlayerType__sinit != 0 { return 0; }
+    if jexc != 0 || PlayerType__sinit != 0 { return 0; }
     PlayerType__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PlayerType__initFields(this: i64) -> i64 {
@@ -30,31 +31,37 @@ recursive fn PlayerType__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PlayerType__init_2(this: i64, p_name: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     var l_value: i64 = p_value;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PlayerType__initFields(this);
+    if jexc != 0 { return 0; }
         PlayerType__uset_name(this, l_name);
         PlayerType__uset_id(this, l_value);
     return 0;
 }
 recursive fn PlayerType__new_2(p_name: i64, p_value: i64) -> i64 {
     PlayerType__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PlayerType, jsize_PlayerType);
     PlayerType__init_2(this, p_name, p_value);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PlayerType__m_getId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PlayerType__uget_id(this);
     return 0;
 }
 recursive fn PlayerType__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PlayerType__uget_name(this);
     return 0;
 }
 recursive fn PlayerType__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getName_0(this);
     return 0;
 }

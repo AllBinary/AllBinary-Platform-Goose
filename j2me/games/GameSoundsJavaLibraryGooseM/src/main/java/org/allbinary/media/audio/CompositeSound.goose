@@ -18,30 +18,35 @@
 // jclass CompositeSound extends Sound
 var CompositeSound__sinit: i64 = 0;
 recursive fn CompositeSound__clinit() -> i64 {
-    if CompositeSound__sinit != 0 { return 0; }
+    if jexc != 0 || CompositeSound__sinit != 0 { return 0; }
     CompositeSound__sinit = 1;
     Sound__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CompositeSound__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CompositeSound__init_1(this: i64, p_resource: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_resource: i64 = p_resource;
         Sound__init_1(this, l_resource);
         if jexc != 0 { return 0; }
         CompositeSound__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CompositeSound__new_1(p_resource: i64) -> i64 {
     CompositeSound__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CompositeSound, jsize_CompositeSound);
     CompositeSound__init_1(this, p_resource);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CompositeSound__m_init_0(this: i64) -> i64 {
-        jm_setPlayerP_1__hO(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this)), 570));
+    if jexc != 0 { return 0; }
+        jm_setPlayerP_1__hO(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hS(jm_getResource_0(this)), 570));
         if jexc != 0 { return 0; }
     return 0;
 }

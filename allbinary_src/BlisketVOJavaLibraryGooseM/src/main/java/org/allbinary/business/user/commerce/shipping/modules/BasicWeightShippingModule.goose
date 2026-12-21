@@ -19,34 +19,37 @@
 // jfield BasicWeightShippingModule commonStrings name description
 var BasicWeightShippingModule__sinit: i64 = 0;
 recursive fn BasicWeightShippingModule__clinit() -> i64 {
-    if BasicWeightShippingModule__sinit != 0 { return 0; }
+    if jexc != 0 || BasicWeightShippingModule__sinit != 0 { return 0; }
     BasicWeightShippingModule__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicWeightShippingModule__initFields(this: i64) -> i64 {
     BasicWeightShippingModule__uset_commonStrings(this, CommonStrings__s_getInstance_0());
     if jexc != 0 { return 0; }
     BasicWeightShippingModule__uset_name(this, jr_str("Basic Shipping (5 to 7 working days)"));
-    if jexc != 0 { return 0; }
     BasicWeightShippingModule__uset_description(this, jr_str("We will soon provide a variety of shipping methods."));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicWeightShippingModule__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicWeightShippingModule__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicWeightShippingModule__new_0() -> i64 {
     BasicWeightShippingModule__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicWeightShippingModule, jsize_BasicWeightShippingModule);
     BasicWeightShippingModule__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicWeightShippingModule__m_getCost_1__pO(this: i64, p_order: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_order: i64 = p_order;
         var l_basket: i64 = jm_getBasket_0(l_order);
         if jexc != 0 { return 0; }
@@ -62,10 +65,12 @@ recursive fn BasicWeightShippingModule__m_getCost_1__pO(this: i64, p_order: i64)
     return 0;
 }
 recursive fn BasicWeightShippingModule__m_getDescription_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicWeightShippingModule__uget_description(this);
     return 0;
 }
 recursive fn BasicWeightShippingModule__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicWeightShippingModule__uget_name(this);
     return 0;
 }

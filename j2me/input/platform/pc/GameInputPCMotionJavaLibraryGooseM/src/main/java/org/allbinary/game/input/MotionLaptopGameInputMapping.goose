@@ -18,27 +18,31 @@
 // jclass MotionLaptopGameInputMapping extends PCGameInputMapping
 var MotionLaptopGameInputMapping__sinit: i64 = 0;
 recursive fn MotionLaptopGameInputMapping__clinit() -> i64 {
-    if MotionLaptopGameInputMapping__sinit != 0 { return 0; }
+    if jexc != 0 || MotionLaptopGameInputMapping__sinit != 0 { return 0; }
     MotionLaptopGameInputMapping__sinit = 1;
     PCGameInputMapping__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MotionLaptopGameInputMapping__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MotionLaptopGameInputMapping__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     PCGameInputMapping__init_0(this);
     if jexc != 0 { return 0; }
     return MotionLaptopGameInputMapping__initFields(this);
 }
 recursive fn MotionLaptopGameInputMapping__new_0() -> i64 {
     MotionLaptopGameInputMapping__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MotionLaptopGameInputMapping, jsize_MotionLaptopGameInputMapping);
     MotionLaptopGameInputMapping__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MotionLaptopGameInputMapping__m_getDefault_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getInputMapping_0(MotionLaptopDefaultGameInputMapping__new_0());
     return 0;
 }

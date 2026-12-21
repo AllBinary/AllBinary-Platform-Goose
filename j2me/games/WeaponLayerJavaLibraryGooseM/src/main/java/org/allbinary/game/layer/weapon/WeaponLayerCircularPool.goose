@@ -18,28 +18,33 @@
 // jclass WeaponLayerCircularPool extends AllBinaryLayerCircularPool
 var WeaponLayerCircularPool__sinit: i64 = 0;
 recursive fn WeaponLayerCircularPool__clinit() -> i64 {
-    if WeaponLayerCircularPool__sinit != 0 { return 0; }
+    if jexc != 0 || WeaponLayerCircularPool__sinit != 0 { return 0; }
     WeaponLayerCircularPool__sinit = 1;
     AllBinaryLayerCircularPool__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WeaponLayerCircularPool__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn WeaponLayerCircularPool__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     AllBinaryLayerCircularPool__init_0(this);
     if jexc != 0 { return 0; }
     WeaponLayerCircularPool__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WeaponLayerCircularPool__new_0() -> i64 {
     WeaponLayerCircularPool__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_WeaponLayerCircularPool, jsize_WeaponLayerCircularPool);
     WeaponLayerCircularPool__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(this: i64, p_sourceLayerInterface: i64, p_x: i64, p_y: i64, p_z: i64, p_angle: i64, p_otherAngle: i64, p_weaponProperties: i64, p_scoreable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

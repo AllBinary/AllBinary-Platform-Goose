@@ -7,7 +7,7 @@
 // jabstract EmulatorViewInterface onSetDisplayable_1
 var EmulatorViewInterface__sinit: i64 = 0;
 recursive fn EmulatorViewInterface__clinit() -> i64 {
-    if EmulatorViewInterface__sinit != 0 { return 0; }
+    if jexc != 0 || EmulatorViewInterface__sinit != 0 { return 0; }
     EmulatorViewInterface__sinit = 1;
     return 0;
 }

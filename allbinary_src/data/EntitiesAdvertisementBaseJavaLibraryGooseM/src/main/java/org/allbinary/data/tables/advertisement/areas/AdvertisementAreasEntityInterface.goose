@@ -23,7 +23,7 @@
 // jabstract AdvertisementAreasEntityInterface update_1
 var AdvertisementAreasEntityInterface__sinit: i64 = 0;
 recursive fn AdvertisementAreasEntityInterface__clinit() -> i64 {
-    if AdvertisementAreasEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementAreasEntityInterface__sinit != 0 { return 0; }
     AdvertisementAreasEntityInterface__sinit = 1;
     return 0;
 }

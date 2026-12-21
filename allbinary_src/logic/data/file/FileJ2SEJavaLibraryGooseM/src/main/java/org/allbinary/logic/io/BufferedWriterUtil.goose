@@ -20,12 +20,13 @@
 var BufferedWriterUtil__sinit: i64 = 0;
 var BufferedWriterUtil__sv_instance: i64 = 0;
 recursive fn BufferedWriterUtil__sget_instance() -> i64 { BufferedWriterUtil__clinit(); return BufferedWriterUtil__sv_instance; }
-recursive fn BufferedWriterUtil__sset_instance(v: i64) -> i64 { BufferedWriterUtil__clinit(); BufferedWriterUtil__sv_instance = v; return v; }
+recursive fn BufferedWriterUtil__sset_instance(v: i64) -> i64 { BufferedWriterUtil__clinit(); if jexc != 0 { return 0; } BufferedWriterUtil__sv_instance = v; return v; }
 recursive fn BufferedWriterUtil__clinit() -> i64 {
-    if BufferedWriterUtil__sinit != 0 { return 0; }
+    if jexc != 0 || BufferedWriterUtil__sinit != 0 { return 0; }
     BufferedWriterUtil__sinit = 1;
     Object__clinit();
-    BufferedWriterUtil__sv_instance = BufferedWriterUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = BufferedWriterUtil__new_0(); if jexc != 0 { return 0; } BufferedWriterUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn BufferedWriterUtil__initFields(this: i64) -> i64 {
@@ -36,16 +37,17 @@ recursive fn BufferedWriterUtil__initFields(this: i64) -> i64 {
     BufferedWriterUtil__uset_commonLabels(this, CommonLabels__s_getInstance_0());
     if jexc != 0 { return 0; }
     BufferedWriterUtil__uset_REMOVING_OLD(this, jr_str("Remove old for overwriting: "));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BufferedWriterUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return BufferedWriterUtil__initFields(this);
 }
 recursive fn BufferedWriterUtil__new_0() -> i64 {
     BufferedWriterUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BufferedWriterUtil, jsize_BufferedWriterUtil);
     BufferedWriterUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -53,15 +55,19 @@ recursive fn BufferedWriterUtil__new_0() -> i64 {
 }
 recursive fn BufferedWriterUtil__s_getInstance_0() -> i64 {
     BufferedWriterUtil__clinit();
+    if jexc != 0 { return 0; }
         return BufferedWriterUtil__sget_instance();
     return 0;
 }
 recursive fn BufferedWriterUtil__m_overwrite_2__pSS(this: i64, p_path: i64, p_data: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_path: i64 = p_path;
     var l_data: i64 = p_data;
         var l_abFile: i64 = AbFile__s_createAbFile_1__hS(l_path);
         if jexc != 0 { return 0; }
-        if jt(jm_exists_0(l_abFile)) {
+        let jcond_N69143: i64 = jm_exists_0(l_abFile);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69143) {
             jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), l_path), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
             jm_delete_0(l_abFile);
@@ -71,7 +77,9 @@ recursive fn BufferedWriterUtil__m_overwrite_2__pSS(this: i64, p_path: i64, p_da
             if jexc != 0 { return 0; }
             var l_abFileDirectory: i64 = AbFile__s_createAbFile_1__hS(l_name);
             if jexc != 0 { return 0; }
-            if jt(jm_exists_0(l_abFileDirectory)) {
+            let jcond_N69320: i64 = jm_exists_0(l_abFileDirectory);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N69320) {
             } else {
                 var l_stringBuilder: i64 = StringMaker__new_0();
                 if jexc != 0 { return 0; }
@@ -90,9 +98,12 @@ recursive fn BufferedWriterUtil__m_overwrite_2__pSS(this: i64, p_path: i64, p_da
     return 0;
 }
 recursive fn BufferedWriterUtil__m_overwrite_2__pOS(this: i64, p_abFile: i64, p_data: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abFile: i64 = p_abFile;
     var l_data: i64 = p_data;
-        if jt(jm_exists_0(l_abFile)) {
+        let jcond_N70056: i64 = jm_exists_0(l_abFile);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70056) {
             jm_putF_3__hSOS(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), jm_getPath_0(l_abFile)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
             jm_delete_0(l_abFile);
@@ -102,7 +113,9 @@ recursive fn BufferedWriterUtil__m_overwrite_2__pOS(this: i64, p_abFile: i64, p_
             if jexc != 0 { return 0; }
             var l_abFileDirectory: i64 = AbFile__s_createAbFile_1__hS(l_name);
             if jexc != 0 { return 0; }
-            if jt(jm_exists_0(l_abFileDirectory)) {
+            let jcond_N70244: i64 = jm_exists_0(l_abFileDirectory);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70244) {
             } else {
                 var l_stringBuilder: i64 = StringMaker__new_0();
                 if jexc != 0 { return 0; }
@@ -121,6 +134,7 @@ recursive fn BufferedWriterUtil__m_overwrite_2__pOS(this: i64, p_abFile: i64, p_
     return 0;
 }
 recursive fn BufferedWriterUtil__m_write_2__pOS(this: i64, p_abFile: i64, p_data: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abFile: i64 = p_abFile;
     var l_data: i64 = p_data;
         var l_fileOut: i64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_abFile)));

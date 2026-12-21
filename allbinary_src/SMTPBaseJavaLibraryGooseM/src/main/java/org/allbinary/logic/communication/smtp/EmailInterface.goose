@@ -21,7 +21,7 @@
 // jabstract EmailInterface log_0
 var EmailInterface__sinit: i64 = 0;
 recursive fn EmailInterface__clinit() -> i64 {
-    if EmailInterface__sinit != 0 { return 0; }
+    if jexc != 0 || EmailInterface__sinit != 0 { return 0; }
     EmailInterface__sinit = 1;
     return 0;
 }

@@ -20,28 +20,29 @@
 var ScaleFactorFactory__sinit: i64 = 0;
 var ScaleFactorFactory__sv_instance: i64 = 0;
 recursive fn ScaleFactorFactory__sget_instance() -> i64 { ScaleFactorFactory__clinit(); return ScaleFactorFactory__sv_instance; }
-recursive fn ScaleFactorFactory__sset_instance(v: i64) -> i64 { ScaleFactorFactory__clinit(); ScaleFactorFactory__sv_instance = v; return v; }
+recursive fn ScaleFactorFactory__sset_instance(v: i64) -> i64 { ScaleFactorFactory__clinit(); if jexc != 0 { return 0; } ScaleFactorFactory__sv_instance = v; return v; }
 recursive fn ScaleFactorFactory__clinit() -> i64 {
-    if ScaleFactorFactory__sinit != 0 { return 0; }
+    if jexc != 0 || ScaleFactorFactory__sinit != 0 { return 0; }
     ScaleFactorFactory__sinit = 1;
     Object__clinit();
-    ScaleFactorFactory__sv_instance = ScaleFactorFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ScaleFactorFactory__new_0(); if jexc != 0 { return 0; } ScaleFactorFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn ScaleFactorFactory__initFields(this: i64) -> i64 {
     ScaleFactorFactory__uset_DEFAULT_SCALE_FACTOR(this, 10);
-    if jexc != 0 { return 0; }
     ScaleFactorFactory__uset_DEFAULT_SCALE_VALUE(this, 1024);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScaleFactorFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ScaleFactorFactory__initFields(this);
 }
 recursive fn ScaleFactorFactory__new_0() -> i64 {
     ScaleFactorFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ScaleFactorFactory, jsize_ScaleFactorFactory);
     ScaleFactorFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -49,6 +50,7 @@ recursive fn ScaleFactorFactory__new_0() -> i64 {
 }
 recursive fn ScaleFactorFactory__s_getInstance_0() -> i64 {
     ScaleFactorFactory__clinit();
+    if jexc != 0 { return 0; }
         return ScaleFactorFactory__sget_instance();
     return 0;
 }

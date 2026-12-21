@@ -18,28 +18,33 @@
 // jclass UserFactory extends Object implements UserFactoryInterface
 var UserFactory__sinit: i64 = 0;
 recursive fn UserFactory__clinit() -> i64 {
-    if UserFactory__sinit != 0 { return 0; }
+    if jexc != 0 || UserFactory__sinit != 0 { return 0; }
     UserFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UserFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     UserFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserFactory__new_0() -> i64 {
     UserFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UserFactory, jsize_UserFactory);
     UserFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UserFactory__m_getInstance_1__pO(this: i64, p_hashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
         return User__new_b_1(l_hashMap);
     return 0;

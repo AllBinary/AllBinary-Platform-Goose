@@ -19,11 +19,12 @@
 var MultipartRequestParamsData__sinit: i64 = 0;
 var MultipartRequestParamsData__sv_HASHMAP: i64 = 0;
 recursive fn MultipartRequestParamsData__sget_HASHMAP() -> i64 { MultipartRequestParamsData__clinit(); return MultipartRequestParamsData__sv_HASHMAP; }
-recursive fn MultipartRequestParamsData__sset_HASHMAP(v: i64) -> i64 { MultipartRequestParamsData__clinit(); MultipartRequestParamsData__sv_HASHMAP = v; return v; }
+recursive fn MultipartRequestParamsData__sset_HASHMAP(v: i64) -> i64 { MultipartRequestParamsData__clinit(); if jexc != 0 { return 0; } MultipartRequestParamsData__sv_HASHMAP = v; return v; }
 recursive fn MultipartRequestParamsData__clinit() -> i64 {
-    if MultipartRequestParamsData__sinit != 0 { return 0; }
+    if jexc != 0 || MultipartRequestParamsData__sinit != 0 { return 0; }
     MultipartRequestParamsData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     MultipartRequestParamsData__sv_HASHMAP = jr_str("MULTIPART_REQUEST_HASHMAP");
     return 0;
 }
@@ -31,13 +32,16 @@ recursive fn MultipartRequestParamsData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MultipartRequestParamsData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MultipartRequestParamsData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MultipartRequestParamsData__new_0() -> i64 {
     MultipartRequestParamsData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MultipartRequestParamsData, jsize_MultipartRequestParamsData);
     MultipartRequestParamsData__init_0(this);
     if jexc != 0 { return 0; }

@@ -20,12 +20,13 @@
 var ZipFileUtil__sinit: i64 = 0;
 var ZipFileUtil__sv_instance: i64 = 0;
 recursive fn ZipFileUtil__sget_instance() -> i64 { ZipFileUtil__clinit(); return ZipFileUtil__sv_instance; }
-recursive fn ZipFileUtil__sset_instance(v: i64) -> i64 { ZipFileUtil__clinit(); ZipFileUtil__sv_instance = v; return v; }
+recursive fn ZipFileUtil__sset_instance(v: i64) -> i64 { ZipFileUtil__clinit(); if jexc != 0 { return 0; } ZipFileUtil__sv_instance = v; return v; }
 recursive fn ZipFileUtil__clinit() -> i64 {
-    if ZipFileUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ZipFileUtil__sinit != 0 { return 0; }
     ZipFileUtil__sinit = 1;
     Object__clinit();
-    ZipFileUtil__sv_instance = ZipFileUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ZipFileUtil__new_0(); if jexc != 0 { return 0; } ZipFileUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn ZipFileUtil__initFields(this: i64) -> i64 {
@@ -36,12 +37,14 @@ recursive fn ZipFileUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ZipFileUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ZipFileUtil__initFields(this);
 }
 recursive fn ZipFileUtil__new_0() -> i64 {
     ZipFileUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ZipFileUtil, jsize_ZipFileUtil);
     ZipFileUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -49,16 +52,20 @@ recursive fn ZipFileUtil__new_0() -> i64 {
 }
 recursive fn ZipFileUtil__s_getInstance_0() -> i64 {
     ZipFileUtil__clinit();
+    if jexc != 0 { return 0; }
         return ZipFileUtil__sget_instance();
     return 0;
 }
 recursive fn ZipFileUtil__m_create_2__pSO(this: i64, p_outFilename: i64, p_fileBasicArrayList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_outFilename: i64 = p_outFilename;
     var l_fileBasicArrayList: i64 = p_fileBasicArrayList;
         loop {
             var l_zipFile: i64 = AbFile__s_createAbFile_1__hS(l_outFilename);
             if jexc != 0 { break; }
-            if jt(jm_exists_0(l_zipFile)) {
+            let jcond_N72096: i64 = jm_exists_0(l_zipFile);
+            if jexc != 0 { break; }
+            if jt(jcond_N72096) {
                 jm_delete_0(l_zipFile);
                 if jexc != 0 { break; }
             }
@@ -78,17 +85,22 @@ recursive fn ZipFileUtil__m_create_2__pSO(this: i64, p_outFilename: i64, p_fileB
             var l_current: i64 = 0;
             if true {
                 var l_i: i64 = 0;
-                var jfirst_N72468 = true;
+                var jfirst_N72538 = true;
                 loop {
-                    if !jfirst_N72468 {
+                    if !jfirst_N72538 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N72468 = false;
+                    jfirst_N72538 = false;
                     if !jt(jb(l_i < l_size)) { break; }
                 var l_file: i64 = jm_get_1__hI(l_fileBasicArrayList, l_i);
                 if jexc != 0 { break; }
-                if jt(jm_isDirectory_0(l_file)) {
-                } else if jt(jm_isFile_0(l_file)) {
+                let jcond_N72622: i64 = jm_isDirectory_0(l_file);
+                if jexc != 0 { break; }
+                if jt(jcond_N72622) {
+                } else {
+                let jcond_N72644: i64 = jm_isFile_0(l_file);
+                if jexc != 0 { break; }
+                if jt(jcond_N72644) {
                     jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                     if jexc != 0 { break; }
                     jm_appendint_1__hI(l_stringBuffer, l_current);
@@ -100,7 +112,7 @@ recursive fn ZipFileUtil__m_create_2__pSO(this: i64, p_outFilename: i64, p_fileB
                     jm_putF_3__hSOS(ZipFileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("create()"));
                     if jexc != 0 { break; }
                     loop {
-                        l_fileInputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+                        jasg(l_fileInputStream, AbFileInputStream__s_createFromAbFile_1__hO(l_file));
                         if jexc != 0 { break; }
                         jm_putNextEntry_1__hO(l_outputStream, ZipEntry__new_1(jm_getPath_0(l_file)));
                         if jexc != 0 { break; }
@@ -120,6 +132,7 @@ recursive fn ZipFileUtil__m_create_2__pSO(this: i64, p_outFilename: i64, p_fileB
                     }
                     if jexc != 0 { break; }
                 }
+                }
                 l_current = ji(l_current + 1);
                 }
             }
@@ -131,13 +144,14 @@ recursive fn ZipFileUtil__m_create_2__pSO(this: i64, p_outFilename: i64, p_fileB
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(ZipFileUtil__uget_logUtil(this), jgetf_EXCEPTION(ZipFileUtil__uget_commonStrings(this)), this, jr_str("create"), l_e);
+            jm_put_4__hSOSO(ZipFileUtil__uget_logUtil(this), jgetf_EXCEPTION(ZipFileUtil__uget_commonStrings(this)), this, jr_str("create"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ZipFileUtil__m_unzip_3__pSOS(this: i64, p_path: i64, p_zipFile: i64, p_fileName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_path: i64 = p_path;
     var l_zipFile: i64 = p_zipFile;
     var l_fileName: i64 = p_fileName;
@@ -145,17 +159,20 @@ recursive fn ZipFileUtil__m_unzip_3__pSOS(this: i64, p_path: i64, p_zipFile: i64
         if jexc != 0 { return 0; }
         var l_inputStream: i64 = 0;
         loop {
-            l_inputStream = ZipInputStream__new_1(AbFileInputStream__s_createFromAbFile_1__hO(l_zipFile));
+            jasg(l_inputStream, ZipInputStream__new_1(AbFileInputStream__s_createFromAbFile_1__hO(l_zipFile)));
             if jexc != 0 { break; }
             var l_zipEntry: i64 = 0;
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
             var l_fileUtil: i64 = FileUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            while jt(jb((jasg(l_zipEntry, jm_getNextEntry_0(l_inputStream))) != 0)) {
+            loop {
+                let jcond_N74608: i64 = jb((jasg(l_zipEntry, jm_getNextEntry_0(l_inputStream))) != 0); if jexc != 0 || !jt(jcond_N74608) { break; }
                 var l_entryName: i64 = jm_getName_0(l_zipEntry);
                 if jexc != 0 { break; }
-                if jt(jm_isDirectory_0(l_zipEntry)) {
+                let jcond_N73942: i64 = jm_isDirectory_0(l_zipEntry);
+                if jexc != 0 { break; }
+                if jt(jcond_N73942) {
                 } else {
                     var l_entryFile: i64 = AbFile__s_createAbFile_1__hS(jr_concat(l_path, l_entryName));
                     if jexc != 0 { break; }
@@ -191,11 +208,11 @@ recursive fn ZipFileUtil__m_unzip_3__pSOS(this: i64, p_path: i64, p_zipFile: i64
             break;
         }
         if true {
-            let jsave_N73424 = jexc;
+            let jsave_N73621 = jexc;
             jexc = 0;
             jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream);
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N73424; }
+            if jexc == 0 { jexc = jsave_N73621; }
         }
         if jexc != 0 { return 0; }
     return 0;

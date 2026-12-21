@@ -18,22 +18,26 @@
 // jclass ConstructorUtil extends Object
 var ConstructorUtil__sinit: i64 = 0;
 recursive fn ConstructorUtil__clinit() -> i64 {
-    if ConstructorUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ConstructorUtil__sinit != 0 { return 0; }
     ConstructorUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ConstructorUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ConstructorUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ConstructorUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ConstructorUtil__new_0() -> i64 {
     ConstructorUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ConstructorUtil, jsize_ConstructorUtil);
     ConstructorUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn ConstructorUtil__new_0() -> i64 {
 }
 recursive fn ConstructorUtil__s_viewAll_2__pOS(p_myClass: i64, p_lineBreak: i64) -> i64 {
     ConstructorUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_myClass: i64 = p_myClass;
     var l_lineBreak: i64 = p_lineBreak;
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -53,14 +58,14 @@ recursive fn ConstructorUtil__s_viewAll_2__pOS(p_myClass: i64, p_lineBreak: i64)
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66843 = true;
+            var jfirst_N66865 = true;
             loop {
-                if !jfirst_N66843 {
+                if !jfirst_N66865 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66843 = false;
-                if !jt(jb(l_index < jr_alen(l_constructor))) { break; }
-            jm_append_1__hU(l_stringBuffer, ConstructorUtil__s_view_2__hOS(jr_aget(l_constructor, l_index), l_lineBreak));
+                jfirst_N66865 = false;
+                let jcond_N66958: i64 = jb(l_index < jr_alen(l_constructor)); if jexc != 0 || !jt(jcond_N66958) { break; }
+            jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS(jr_aget(l_constructor, l_index), l_lineBreak));
             if jexc != 0 { break; }
             }
         }
@@ -70,6 +75,7 @@ recursive fn ConstructorUtil__s_viewAll_2__pOS(p_myClass: i64, p_lineBreak: i64)
 }
 recursive fn ConstructorUtil__s_view_2__pOS(p_constructor: i64, p_lineBreak: i64) -> i64 {
     ConstructorUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_constructor: i64 = p_constructor;
     var l_lineBreak: i64 = p_lineBreak;
         if jt(jb(l_constructor != 0)) {
@@ -83,13 +89,13 @@ recursive fn ConstructorUtil__s_view_2__pOS(p_constructor: i64, p_lineBreak: i64
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N67322 = true;
+                var jfirst_N67402 = true;
                 loop {
-                    if !jfirst_N67322 {
+                    if !jfirst_N67402 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N67322 = false;
-                    if !jt(jb(l_index < jr_alen(l_classes))) { break; }
+                    jfirst_N67402 = false;
+                    let jcond_N67601: i64 = jb(l_index < jr_alen(l_classes)); if jexc != 0 || !jt(jcond_N67601) { break; }
                 jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_classes, l_index)));

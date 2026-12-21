@@ -20,12 +20,13 @@
 var AuthenticationHelperUtil__sinit: i64 = 0;
 var AuthenticationHelperUtil__sv_instance: i64 = 0;
 recursive fn AuthenticationHelperUtil__sget_instance() -> i64 { AuthenticationHelperUtil__clinit(); return AuthenticationHelperUtil__sv_instance; }
-recursive fn AuthenticationHelperUtil__sset_instance(v: i64) -> i64 { AuthenticationHelperUtil__clinit(); AuthenticationHelperUtil__sv_instance = v; return v; }
+recursive fn AuthenticationHelperUtil__sset_instance(v: i64) -> i64 { AuthenticationHelperUtil__clinit(); if jexc != 0 { return 0; } AuthenticationHelperUtil__sv_instance = v; return v; }
 recursive fn AuthenticationHelperUtil__clinit() -> i64 {
-    if AuthenticationHelperUtil__sinit != 0 { return 0; }
+    if jexc != 0 || AuthenticationHelperUtil__sinit != 0 { return 0; }
     AuthenticationHelperUtil__sinit = 1;
     Object__clinit();
-    AuthenticationHelperUtil__sv_instance = AuthenticationHelperUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = AuthenticationHelperUtil__new_0(); if jexc != 0 { return 0; } AuthenticationHelperUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn AuthenticationHelperUtil__initFields(this: i64) -> i64 {
@@ -34,12 +35,14 @@ recursive fn AuthenticationHelperUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AuthenticationHelperUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return AuthenticationHelperUtil__initFields(this);
 }
 recursive fn AuthenticationHelperUtil__new_0() -> i64 {
     AuthenticationHelperUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AuthenticationHelperUtil, jsize_AuthenticationHelperUtil);
     AuthenticationHelperUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -47,13 +50,17 @@ recursive fn AuthenticationHelperUtil__new_0() -> i64 {
 }
 recursive fn AuthenticationHelperUtil__s_getInstance_0() -> i64 {
     AuthenticationHelperUtil__clinit();
+    if jexc != 0 { return 0; }
         return AuthenticationHelperUtil__sget_instance();
     return 0;
 }
 recursive fn AuthenticationHelperUtil__m_isAuthorized_2__pOS(this: i64, p_authenticationHelper: i64, p_filePath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_authenticationHelper: i64 = p_authenticationHelper;
     var l_filePath: i64 = p_filePath;
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N70789: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70789) {
             jm_putF_3__hSOS(AuthenticationHelperUtil__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_filePath), this, jr_str("isAuthorized()"));
             if jexc != 0 { return 0; }
         }
@@ -69,14 +76,20 @@ recursive fn AuthenticationHelperUtil__m_isAuthorized_2__pOS(this: i64, p_authen
         if jexc != 0 { return 0; }
         var l_basicUserRole: i64 = jm_getBasicUserRole_0(l_userRole);
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hO(l_userRoles, l_basicUserRole)) {
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N71356: i64 = jm_contains_1__hO(l_userRoles, l_basicUserRole);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71356) {
+            let jcond_N71553: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71553) {
                 jm_putF_3__hSOS(AuthenticationHelperUtil__uget_logUtil(this), jr_str("Authorized"), this, jr_str("isAuthorized()"));
                 if jexc != 0 { return 0; }
             }
             return 1;
         } else {
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N71395: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71395) {
                 jm_putF_3__hSOS(AuthenticationHelperUtil__uget_logUtil(this), jr_concat(jr_str("Not Authorized: "), jm_toString_0(l_basicUserRole)), this, jr_str("isAuthorized()"));
                 if jexc != 0 { return 0; }
             }

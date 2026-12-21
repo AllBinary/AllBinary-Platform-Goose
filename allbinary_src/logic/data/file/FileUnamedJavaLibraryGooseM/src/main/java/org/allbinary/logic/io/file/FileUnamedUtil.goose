@@ -20,12 +20,13 @@
 var FileUnamedUtil__sinit: i64 = 0;
 var FileUnamedUtil__sv_instance: i64 = 0;
 recursive fn FileUnamedUtil__sget_instance() -> i64 { FileUnamedUtil__clinit(); return FileUnamedUtil__sv_instance; }
-recursive fn FileUnamedUtil__sset_instance(v: i64) -> i64 { FileUnamedUtil__clinit(); FileUnamedUtil__sv_instance = v; return v; }
+recursive fn FileUnamedUtil__sset_instance(v: i64) -> i64 { FileUnamedUtil__clinit(); if jexc != 0 { return 0; } FileUnamedUtil__sv_instance = v; return v; }
 recursive fn FileUnamedUtil__clinit() -> i64 {
-    if FileUnamedUtil__sinit != 0 { return 0; }
+    if jexc != 0 || FileUnamedUtil__sinit != 0 { return 0; }
     FileUnamedUtil__sinit = 1;
     Object__clinit();
-    FileUnamedUtil__sv_instance = FileUnamedUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = FileUnamedUtil__new_0(); if jexc != 0 { return 0; } FileUnamedUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn FileUnamedUtil__initFields(this: i64) -> i64 {
@@ -34,12 +35,14 @@ recursive fn FileUnamedUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FileUnamedUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return FileUnamedUtil__initFields(this);
 }
 recursive fn FileUnamedUtil__new_0() -> i64 {
     FileUnamedUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FileUnamedUtil, jsize_FileUnamedUtil);
     FileUnamedUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -47,16 +50,18 @@ recursive fn FileUnamedUtil__new_0() -> i64 {
 }
 recursive fn FileUnamedUtil__s_getInstance_0() -> i64 {
     FileUnamedUtil__clinit();
+    if jexc != 0 { return 0; }
         return FileUnamedUtil__sget_instance();
     return 0;
 }
 recursive fn FileUnamedUtil__m_process_1__pS(this: i64, p_string: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_string: i64 = p_string;
         var l_simplifiedString: i64 = jm_toLowerCase_0(l_string);
         if jexc != 0 { return 0; }
-        l_simplifiedString = jm_replace_2__hSS(l_simplifiedString, jgetf_SPACE(FileUnamedUtil__uget_commonSeps(this)), jgetf_UNDERSCORE(FileUnamedUtil__uget_commonSeps(this)));
+        jasg(l_simplifiedString, jm_replace_2__hSS(l_simplifiedString, jgetf_SPACE(FileUnamedUtil__uget_commonSeps(this)), jgetf_UNDERSCORE(FileUnamedUtil__uget_commonSeps(this))));
         if jexc != 0 { return 0; }
-        l_simplifiedString = jm_replace_2__hSS(l_simplifiedString, jgetf_DASH(FileUnamedUtil__uget_commonSeps(this)), jgetf_UNDERSCORE(FileUnamedUtil__uget_commonSeps(this)));
+        jasg(l_simplifiedString, jm_replace_2__hSS(l_simplifiedString, jgetf_DASH(FileUnamedUtil__uget_commonSeps(this)), jgetf_UNDERSCORE(FileUnamedUtil__uget_commonSeps(this))));
         if jexc != 0 { return 0; }
         return l_simplifiedString;
     return 0;

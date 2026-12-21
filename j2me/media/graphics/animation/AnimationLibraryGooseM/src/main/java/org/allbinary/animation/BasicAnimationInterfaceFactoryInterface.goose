@@ -18,7 +18,7 @@
 // jinterface BasicAnimationInterfaceFactoryInterface
 var BasicAnimationInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn BasicAnimationInterfaceFactoryInterface__clinit() -> i64 {
-    if BasicAnimationInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BasicAnimationInterfaceFactoryInterface__sinit != 0 { return 0; }
     BasicAnimationInterfaceFactoryInterface__sinit = 1;
     return 0;
 }

@@ -18,31 +18,36 @@
 // jclass ActivityFractureUtil extends Object
 var ActivityFractureUtil__sinit: i64 = 0;
 recursive fn ActivityFractureUtil__clinit() -> i64 {
-    if ActivityFractureUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ActivityFractureUtil__sinit != 0 { return 0; }
     ActivityFractureUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ActivityFractureUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ActivityFractureUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ActivityFractureUtil__initFields(this);
 }
 recursive fn ActivityFractureUtil__new_0() -> i64 {
     ActivityFractureUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ActivityFractureUtil, jsize_ActivityFractureUtil);
     ActivityFractureUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ActivityFractureUtil__m_process_1__pO(this: i64, p_activity: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_activity: i64 = p_activity;
     return 0;
 }
 recursive fn ActivityFractureUtil__m_setFullScreen_1__pO(this: i64, p_activity: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_activity: i64 = p_activity;
     return 0;
 }

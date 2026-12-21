@@ -20,42 +20,45 @@
 var GeographicMapDirectionUtil__sinit: i64 = 0;
 var GeographicMapDirectionUtil__sv_instance: i64 = 0;
 recursive fn GeographicMapDirectionUtil__sget_instance() -> i64 { GeographicMapDirectionUtil__clinit(); return GeographicMapDirectionUtil__sv_instance; }
-recursive fn GeographicMapDirectionUtil__sset_instance(v: i64) -> i64 { GeographicMapDirectionUtil__clinit(); GeographicMapDirectionUtil__sv_instance = v; return v; }
+recursive fn GeographicMapDirectionUtil__sset_instance(v: i64) -> i64 { GeographicMapDirectionUtil__clinit(); if jexc != 0 { return 0; } GeographicMapDirectionUtil__sv_instance = v; return v; }
 recursive fn GeographicMapDirectionUtil__clinit() -> i64 {
-    if GeographicMapDirectionUtil__sinit != 0 { return 0; }
+    if jexc != 0 || GeographicMapDirectionUtil__sinit != 0 { return 0; }
     GeographicMapDirectionUtil__sinit = 1;
     Object__clinit();
-    GeographicMapDirectionUtil__sv_instance = GeographicMapDirectionUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = GeographicMapDirectionUtil__new_0(); if jexc != 0 { return 0; } GeographicMapDirectionUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn GeographicMapDirectionUtil__initFields(this: i64) -> i64 {
     GeographicMapDirectionUtil__uset_MESSAGE(this, jr_str("Cell Position should have been cached!!!"));
-    if jexc != 0 { return 0; }
     GeographicMapDirectionUtil__uset_ERROR(this, jr_str("Error: "));
-    if jexc != 0 { return 0; }
     GeographicMapDirectionUtil__uset_EQUAL(this, jr_str(" == "));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GeographicMapDirectionUtil__s_getInstance_0() -> i64 {
     GeographicMapDirectionUtil__clinit();
+    if jexc != 0 { return 0; }
         return GeographicMapDirectionUtil__sget_instance();
     return 0;
 }
 recursive fn GeographicMapDirectionUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GeographicMapDirectionUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GeographicMapDirectionUtil__new_0() -> i64 {
     GeographicMapDirectionUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GeographicMapDirectionUtil, jsize_GeographicMapDirectionUtil);
     GeographicMapDirectionUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO(this: i64, p_fromGeographicMapCellPosition: i64, p_toGeographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fromGeographicMapCellPosition: i64 = p_fromGeographicMapCellPosition;
     var l_toGeographicMapCellPosition: i64 = p_toGeographicMapCellPosition;
         var l_fromColumn: i64 = jm_getColumn_0(l_fromGeographicMapCellPosition);
@@ -86,6 +89,7 @@ recursive fn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacen
     return 0;
 }
 recursive fn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO(this: i64, p_fromGeographicMapCellPosition: i64, p_toGeographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fromGeographicMapCellPosition: i64 = p_fromGeographicMapCellPosition;
     var l_toGeographicMapCellPosition: i64 = p_toGeographicMapCellPosition;
         var l_fromColumn: i64 = jm_getColumn_0(l_fromGeographicMapCellPosition);
@@ -132,6 +136,7 @@ recursive fn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAd
     return 0;
 }
 recursive fn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO(this: i64, p_fromGeographicMapCellPosition: i64, p_toGeographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fromGeographicMapCellPosition: i64 = p_fromGeographicMapCellPosition;
     var l_toGeographicMapCellPosition: i64 = p_toGeographicMapCellPosition;
         var l_fromColumn: i64 = jm_getColumn_0(l_fromGeographicMapCellPosition);
@@ -164,6 +169,7 @@ recursive fn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPos
     return 0;
 }
 recursive fn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO(this: i64, p_fromGeographicMapCellPosition: i64, p_toGeographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fromGeographicMapCellPosition: i64 = p_fromGeographicMapCellPosition;
     var l_toGeographicMapCellPosition: i64 = p_toGeographicMapCellPosition;
         var l_fromColumn: i64 = jm_getColumn_0(l_fromGeographicMapCellPosition);

@@ -19,24 +19,27 @@
 var Waypoint2LogHelper__sinit: i64 = 0;
 var Waypoint2LogHelper__sv_instance: i64 = 0;
 recursive fn Waypoint2LogHelper__sget_instance() -> i64 { Waypoint2LogHelper__clinit(); return Waypoint2LogHelper__sv_instance; }
-recursive fn Waypoint2LogHelper__sset_instance(v: i64) -> i64 { Waypoint2LogHelper__clinit(); Waypoint2LogHelper__sv_instance = v; return v; }
+recursive fn Waypoint2LogHelper__sset_instance(v: i64) -> i64 { Waypoint2LogHelper__clinit(); if jexc != 0 { return 0; } Waypoint2LogHelper__sv_instance = v; return v; }
 recursive fn Waypoint2LogHelper__clinit() -> i64 {
-    if Waypoint2LogHelper__sinit != 0 { return 0; }
+    if jexc != 0 || Waypoint2LogHelper__sinit != 0 { return 0; }
     Waypoint2LogHelper__sinit = 1;
     Object__clinit();
-    Waypoint2LogHelper__sv_instance = Waypoint2LogHelper__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = Waypoint2LogHelper__new_0(); if jexc != 0 { return 0; } Waypoint2LogHelper__sv_instance = jv; }
     return 0;
 }
 recursive fn Waypoint2LogHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Waypoint2LogHelper__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return Waypoint2LogHelper__initFields(this);
 }
 recursive fn Waypoint2LogHelper__new_0() -> i64 {
     Waypoint2LogHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Waypoint2LogHelper, jsize_Waypoint2LogHelper);
     Waypoint2LogHelper__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,16 +47,19 @@ recursive fn Waypoint2LogHelper__new_0() -> i64 {
 }
 recursive fn Waypoint2LogHelper__s_getInstance_0() -> i64 {
     Waypoint2LogHelper__clinit();
+    if jexc != 0 { return 0; }
         return Waypoint2LogHelper__sget_instance();
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_initRange_3__pOII(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_closeRange: i64, p_sensorRange: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_closeRange: i64 = p_closeRange;
     var l_sensorRange: i64 = p_sensorRange;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_unitWaypointBehavior2: i64, p_layerInterface: i64, p_anotherTargetDistance: i64, p_isShorterThanCurrentTargetDistance: i64, p_isCurrentTargetDestroyed: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_unitWaypointBehavior2: i64 = p_unitWaypointBehavior2;
     var l_layerInterface: i64 = p_layerInterface;
@@ -63,6 +69,7 @@ recursive fn Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ(this: i64, p
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_processSetTarget_4__pOOOI(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_unitWaypointBehavior2: i64, p_layerInterface: i64, p_anotherTargetDistance: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_unitWaypointBehavior2: i64 = p_unitWaypointBehavior2;
     var l_layerInterface: i64 = p_layerInterface;
@@ -70,6 +77,7 @@ recursive fn Waypoint2LogHelper__m_processSetTarget_4__pOOOI(this: i64, p_associ
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_unitWaypointBehavior2: i64, p_layerInterface: i64, p_anotherTargetDistance: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_unitWaypointBehavior2: i64 = p_unitWaypointBehavior2;
     var l_layerInterface: i64 = p_layerInterface;
@@ -77,6 +85,7 @@ recursive fn Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI(this: i6
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_setTarget_4__pOOOI(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_unitWaypointBehavior2: i64, p_layerInterface: i64, p_anotherTargetDistance: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_unitWaypointBehavior2: i64 = p_unitWaypointBehavior2;
     var l_layerInterface: i64 = p_layerInterface;
@@ -84,15 +93,18 @@ recursive fn Waypoint2LogHelper__m_setTarget_4__pOOOI(this: i64, p_associatedAdv
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_setTargetPath_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_unitWaypointBehavior2: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_unitWaypointBehavior2: i64 = p_unitWaypointBehavior2;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_processWaypoint_4__pOOOI(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_unitWaypointBehavior2: i64, p_targetLayer: i64, p_size: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_unitWaypointBehavior2: i64 = p_unitWaypointBehavior2;
     var l_targetLayer: i64 = p_targetLayer;
@@ -100,41 +112,49 @@ recursive fn Waypoint2LogHelper__m_processWaypoint_4__pOOOI(this: i64, p_associa
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_processWaypointTracked_2__pOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_unitWaypointBehavior2: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_unitWaypointBehavior2: i64 = p_unitWaypointBehavior2;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_geographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_reason: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_reason: i64 = p_reason;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_wander_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_targetDestroyed_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_processTargeting_3__pOII(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_dx: i64, p_dy: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_dx: i64, p_dy: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_removeWaypoint_4__pOOOS(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_unitWaypointBehavior2: i64, p_waypointLayer: i64, p_reason: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_unitWaypointBehavior2: i64 = p_unitWaypointBehavior2;
     var l_waypointLayer: i64 = p_waypointLayer;
@@ -142,25 +162,30 @@ recursive fn Waypoint2LogHelper__m_removeWaypoint_4__pOOOS(this: i64, p_associat
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_removeWaypointList_3__pOOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_unitWaypointBehavior2: i64, p_list: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_unitWaypointBehavior2: i64 = p_unitWaypointBehavior2;
     var l_list: i64 = p_list;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_removeWaypointClear_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_clearTarget_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_addWaypointFromUser_2__pOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_advancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_advancedRTSGameLayer: i64 = p_advancedRTSGameLayer;
     return 0;
 }
 recursive fn Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     return 0;
 }

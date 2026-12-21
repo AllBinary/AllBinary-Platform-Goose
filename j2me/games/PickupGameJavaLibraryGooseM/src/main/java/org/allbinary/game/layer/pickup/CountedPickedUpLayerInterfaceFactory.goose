@@ -20,24 +20,27 @@
 var CountedPickedUpLayerInterfaceFactory__sinit: i64 = 0;
 var CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY: i64 = 0;
 recursive fn CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY() -> i64 { CountedPickedUpLayerInterfaceFactory__clinit(); return CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY; }
-recursive fn CountedPickedUpLayerInterfaceFactory__sset_NULL_COUNTED_PICKUP_LAYER_FACTORY(v: i64) -> i64 { CountedPickedUpLayerInterfaceFactory__clinit(); CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = v; return v; }
+recursive fn CountedPickedUpLayerInterfaceFactory__sset_NULL_COUNTED_PICKUP_LAYER_FACTORY(v: i64) -> i64 { CountedPickedUpLayerInterfaceFactory__clinit(); if jexc != 0 { return 0; } CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = v; return v; }
 recursive fn CountedPickedUpLayerInterfaceFactory__clinit() -> i64 {
-    if CountedPickedUpLayerInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 || CountedPickedUpLayerInterfaceFactory__sinit != 0 { return 0; }
     CountedPickedUpLayerInterfaceFactory__sinit = 1;
     PickedUpLayerInterfaceFactory__clinit();
-    CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = CountedPickedUpLayerInterfaceFactory__new_3(jgetf_NONE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayer__sget_NULL_ICON_LAYER(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = CountedPickedUpLayerInterfaceFactory__new_3(jgetf_NONE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayer__sget_NULL_ICON_LAYER(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)); if jexc != 0 { return 0; } CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = jv; }
     return 0;
 }
 recursive fn CountedPickedUpLayerInterfaceFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CountedPickedUpLayerInterfaceFactory__init_3(this: i64, p_pickeUpLayerType: i64, p_iconLayer: i64, p_animationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pickeUpLayerType: i64 = p_pickeUpLayerType;
     var l_iconLayer: i64 = p_iconLayer;
     var l_animationInterface: i64 = p_animationInterface;
         PickedUpLayerInterfaceFactory__init_3(this, l_pickeUpLayerType, l_iconLayer, l_animationInterface);
         if jexc != 0 { return 0; }
         CountedPickedUpLayerInterfaceFactory__initFields(this);
+        if jexc != 0 { return 0; }
         var l_list: i64 = jm_getList_0(CountedPickedUpLayerInterfaceFactoryPool__s_getInstance_0());
         if jexc != 0 { return 0; }
         CountedPickedUpLayerInterfaceFactory__uset_id(this, jm_size_0(l_list));
@@ -48,12 +51,14 @@ recursive fn CountedPickedUpLayerInterfaceFactory__init_3(this: i64, p_pickeUpLa
 }
 recursive fn CountedPickedUpLayerInterfaceFactory__new_3(p_pickeUpLayerType: i64, p_iconLayer: i64, p_animationInterface: i64) -> i64 {
     CountedPickedUpLayerInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CountedPickedUpLayerInterfaceFactory, jsize_CountedPickedUpLayerInterfaceFactory);
     CountedPickedUpLayerInterfaceFactory__init_3(this, p_pickeUpLayerType, p_iconLayer, p_animationInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this: i64, p_hashtable: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashtable: i64 = p_hashtable;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -63,10 +68,12 @@ recursive fn CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(th
     return 0;
 }
 recursive fn CountedPickedUpLayerInterfaceFactory__m_getTotal_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return (-1);
     return 0;
 }
 recursive fn CountedPickedUpLayerInterfaceFactory__m_getId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CountedPickedUpLayerInterfaceFactory__uget_id(this);
     return 0;
 }

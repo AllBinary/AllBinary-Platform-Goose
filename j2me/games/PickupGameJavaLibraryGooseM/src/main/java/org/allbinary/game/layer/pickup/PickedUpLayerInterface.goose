@@ -20,7 +20,7 @@
 // jabstract PickedUpLayerInterface setPickedUp_0
 var PickedUpLayerInterface__sinit: i64 = 0;
 recursive fn PickedUpLayerInterface__clinit() -> i64 {
-    if PickedUpLayerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PickedUpLayerInterface__sinit != 0 { return 0; }
     PickedUpLayerInterface__sinit = 1;
     return 0;
 }

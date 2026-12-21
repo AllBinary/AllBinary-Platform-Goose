@@ -22,7 +22,7 @@
 // jabstract SoundsFactoryInterface isInitialized_0
 var SoundsFactoryInterface__sinit: i64 = 0;
 recursive fn SoundsFactoryInterface__clinit() -> i64 {
-    if SoundsFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || SoundsFactoryInterface__sinit != 0 { return 0; }
     SoundsFactoryInterface__sinit = 1;
     return 0;
 }

@@ -20,11 +20,12 @@
 var BasicEventHandler__sinit: i64 = 0;
 var BasicEventHandler__sv_PERFORMANCE_MESSAGE: i64 = 0;
 recursive fn BasicEventHandler__sget_PERFORMANCE_MESSAGE() -> i64 { BasicEventHandler__clinit(); return BasicEventHandler__sv_PERFORMANCE_MESSAGE; }
-recursive fn BasicEventHandler__sset_PERFORMANCE_MESSAGE(v: i64) -> i64 { BasicEventHandler__clinit(); BasicEventHandler__sv_PERFORMANCE_MESSAGE = v; return v; }
+recursive fn BasicEventHandler__sset_PERFORMANCE_MESSAGE(v: i64) -> i64 { BasicEventHandler__clinit(); if jexc != 0 { return 0; } BasicEventHandler__sv_PERFORMANCE_MESSAGE = v; return v; }
 recursive fn BasicEventHandler__clinit() -> i64 {
-    if BasicEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 || BasicEventHandler__sinit != 0 { return 0; }
     BasicEventHandler__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     BasicEventHandler__sv_PERFORMANCE_MESSAGE = jr_str("Use Custom onEvent Methods for needed optimization");
     return 0;
 }
@@ -34,21 +35,25 @@ recursive fn BasicEventHandler__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicEventHandler__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicEventHandler__initFields(this);
+    if jexc != 0 { return 0; }
         BasicEventHandler__uset_eventListenerInterfaceList(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicEventHandler__new_0() -> i64 {
     BasicEventHandler__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicEventHandler, jsize_BasicEventHandler);
     BasicEventHandler__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicEventHandler__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         var l_LISTENER: i64 = jr_str(" Listener: ");
@@ -58,9 +63,10 @@ recursive fn BasicEventHandler__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_eventListenerInterface: i64 = 0;
         var l_index: i64 = 0;
-        while jt(jb(l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this)))) {
+        loop {
+            let jcond_N68915: i64 = jb(l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))); if jexc != 0 || !jt(jcond_N68915) { break; }
             loop {
-                l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index);
+                jasg(l_eventListenerInterface, jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, l_LISTENER);
                 if jexc != 0 { break; }
@@ -73,7 +79,7 @@ recursive fn BasicEventHandler__m_toString_0(this: i64) -> i64 {
                 jexc = 0;
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { break; }
-                jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e);
+                jm_put_4__hSOSO(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
@@ -84,45 +90,56 @@ recursive fn BasicEventHandler__m_toString_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicEventHandler__m_removeAllListeners_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         BasicEventHandler__uset_eventListenerInterfaceList(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicEventHandler__m_addListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-        if jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) {
+        let jcond_N69075: i64 = jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69075) {
             jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn BasicEventHandler__m_addListenerInterface_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
-        if jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) {
+        let jcond_N69220: i64 = jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69220) {
             jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn BasicEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
         var l_index: i64 = 0;
         var l_eventListenerInterface: i64 = 0;
-        while jt(jb(l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this)))) {
+        loop {
+            let jcond_N69940: i64 = jb(l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))); if jexc != 0 || !jt(jcond_N69940) { break; }
             loop {
-                l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index);
+                jasg(l_eventListenerInterface, jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index));
                 if jexc != 0 { break; }
                 jm_process_2__hOO(this, l_eventObject, l_eventListenerInterface);
                 if jexc != 0 { break; }
@@ -133,7 +150,7 @@ recursive fn BasicEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64)
                 jexc = 0;
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { break; }
-                jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+                jm_put_4__hSOSO(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
@@ -143,6 +160,7 @@ recursive fn BasicEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64)
     return 0;
 }
 recursive fn BasicEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         jm_onEvent_1__hO(l_eventListenerInterface, l_eventObject);
@@ -150,6 +168,7 @@ recursive fn BasicEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, 
     return 0;
 }
 recursive fn BasicEventHandler__m_getEventListenerInterfaceListP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicEventHandler__uget_eventListenerInterfaceList(this);
     return 0;
 }

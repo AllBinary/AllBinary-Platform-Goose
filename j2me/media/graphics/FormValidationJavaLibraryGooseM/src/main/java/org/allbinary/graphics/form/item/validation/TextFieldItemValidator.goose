@@ -19,15 +19,17 @@
 // jfield TextFieldItemValidator textFieldItem min max allowOnEmpty
 var TextFieldItemValidator__sinit: i64 = 0;
 recursive fn TextFieldItemValidator__clinit() -> i64 {
-    if TextFieldItemValidator__sinit != 0 { return 0; }
+    if jexc != 0 || TextFieldItemValidator__sinit != 0 { return 0; }
     TextFieldItemValidator__sinit = 1;
     ValidatorBase__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TextFieldItemValidator__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TextFieldItemValidator__init_4(this: i64, p_textFieldItem: i64, p_min: i64, p_max: i64, p_allowOnEmpty: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_textFieldItem: i64 = p_textFieldItem;
     var l_min: i64 = p_min;
     var l_max: i64 = p_max;
@@ -35,6 +37,7 @@ recursive fn TextFieldItemValidator__init_4(this: i64, p_textFieldItem: i64, p_m
     ValidatorBase__init_0(this);
     if jexc != 0 { return 0; }
     TextFieldItemValidator__initFields(this);
+    if jexc != 0 { return 0; }
         TextFieldItemValidator__uset_textFieldItem(this, l_textFieldItem);
         TextFieldItemValidator__uset_min(this, l_min);
         TextFieldItemValidator__uset_max(this, l_max);
@@ -43,15 +46,18 @@ recursive fn TextFieldItemValidator__init_4(this: i64, p_textFieldItem: i64, p_m
 }
 recursive fn TextFieldItemValidator__new_4(p_textFieldItem: i64, p_min: i64, p_max: i64, p_allowOnEmpty: i64) -> i64 {
     TextFieldItemValidator__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TextFieldItemValidator, jsize_TextFieldItemValidator);
     TextFieldItemValidator__init_4(this, p_textFieldItem, p_min, p_max, p_allowOnEmpty);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TextFieldItemValidator__m_isValid_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_booleanFactory: i64 = BooleanFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_result: i64 = jgetf_TRUE(l_booleanFactory);
+        if jexc != 0 { return 0; }
         var l_string: i64 = jm_getString_0(TextFieldItemValidator__uget_textFieldItem(this));
         if jexc != 0 { return 0; }
         var l_textLength: i64 = jm_length_0(l_string);
@@ -59,15 +65,18 @@ recursive fn TextFieldItemValidator__m_isValid_0(this: i64) -> i64 {
         if jt(jb((jt(jb(l_textLength == 0)) && jt(TextFieldItemValidator__uget_allowOnEmpty(this))) || (jt(jb(l_textLength > TextFieldItemValidator__uget_min(this))) && jt(jb(l_textLength < TextFieldItemValidator__uget_max(this)))))) {
         } else {
             if jt(jb(l_textLength < TextFieldItemValidator__uget_min(this))) {
-                l_result = jgetf_FALSE(l_booleanFactory);
+                jasg(l_result, jgetf_FALSE(l_booleanFactory));
+                if jexc != 0 { return 0; }
             } else if jt(jb(l_textLength > TextFieldItemValidator__uget_max(this))) {
-                l_result = jgetf_FALSE(l_booleanFactory);
+                jasg(l_result, jgetf_FALSE(l_booleanFactory));
+                if jexc != 0 { return 0; }
             }
         }
         return l_result;
     return 0;
 }
 recursive fn TextFieldItemValidator__m_toList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_list: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
         var l_string: i64 = jm_getString_0(TextFieldItemValidator__uget_textFieldItem(this));

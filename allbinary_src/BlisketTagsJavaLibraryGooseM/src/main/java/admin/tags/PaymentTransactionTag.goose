@@ -18,18 +18,21 @@
 // jclass PaymentTransactionTag extends TableTag
 var PaymentTransactionTag__sinit: i64 = 0;
 recursive fn PaymentTransactionTag__clinit() -> i64 {
-    if PaymentTransactionTag__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentTransactionTag__sinit != 0 { return 0; }
     PaymentTransactionTag__sinit = 1;
     TableTag__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PaymentTransactionTag__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PaymentTransactionTag__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     TableTag__init_0(this);
     if jexc != 0 { return 0; }
     PaymentTransactionTag__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setTagHelperFactory_1__hO(this, PaymentTransactionHelperFactory__new_0());
         if jexc != 0 { return 0; }
         jm_setTagRequestHelperFactory_1__hO(this, PaymentTransactionHelperFactory__new_0());
@@ -38,6 +41,7 @@ recursive fn PaymentTransactionTag__init_0(this: i64) -> i64 {
 }
 recursive fn PaymentTransactionTag__new_0() -> i64 {
     PaymentTransactionTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PaymentTransactionTag, jsize_PaymentTransactionTag);
     PaymentTransactionTag__init_0(this);
     if jexc != 0 { return 0; }

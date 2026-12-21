@@ -18,7 +18,7 @@
 // jinterface MagicGameObjectInterface extends MeteredGameObjectInterface
 var MagicGameObjectInterface__sinit: i64 = 0;
 recursive fn MagicGameObjectInterface__clinit() -> i64 {
-    if MagicGameObjectInterface__sinit != 0 { return 0; }
+    if jexc != 0 || MagicGameObjectInterface__sinit != 0 { return 0; }
     MagicGameObjectInterface__sinit = 1;
     return 0;
 }

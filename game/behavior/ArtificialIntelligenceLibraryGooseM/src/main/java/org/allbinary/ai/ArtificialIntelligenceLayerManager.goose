@@ -18,22 +18,26 @@
 // jclass ArtificialIntelligenceLayerManager extends LayerManager
 var ArtificialIntelligenceLayerManager__sinit: i64 = 0;
 recursive fn ArtificialIntelligenceLayerManager__clinit() -> i64 {
-    if ArtificialIntelligenceLayerManager__sinit != 0 { return 0; }
+    if jexc != 0 || ArtificialIntelligenceLayerManager__sinit != 0 { return 0; }
     ArtificialIntelligenceLayerManager__sinit = 1;
     LayerManager__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ArtificialIntelligenceLayerManager__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ArtificialIntelligenceLayerManager__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0());
         if jexc != 0 { return 0; }
         ArtificialIntelligenceLayerManager__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ArtificialIntelligenceLayerManager__new_0() -> i64 {
     ArtificialIntelligenceLayerManager__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ArtificialIntelligenceLayerManager, jsize_ArtificialIntelligenceLayerManager);
     ArtificialIntelligenceLayerManager__init_0(this);
     if jexc != 0 { return 0; }

@@ -19,11 +19,12 @@
 var EchoResponseTypeOneData__sinit: i64 = 0;
 var EchoResponseTypeOneData__sv_NAME: i64 = 0;
 recursive fn EchoResponseTypeOneData__sget_NAME() -> i64 { EchoResponseTypeOneData__clinit(); return EchoResponseTypeOneData__sv_NAME; }
-recursive fn EchoResponseTypeOneData__sset_NAME(v: i64) -> i64 { EchoResponseTypeOneData__clinit(); EchoResponseTypeOneData__sv_NAME = v; return v; }
+recursive fn EchoResponseTypeOneData__sset_NAME(v: i64) -> i64 { EchoResponseTypeOneData__clinit(); if jexc != 0 { return 0; } EchoResponseTypeOneData__sv_NAME = v; return v; }
 recursive fn EchoResponseTypeOneData__clinit() -> i64 {
-    if EchoResponseTypeOneData__sinit != 0 { return 0; }
+    if jexc != 0 || EchoResponseTypeOneData__sinit != 0 { return 0; }
     EchoResponseTypeOneData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     EchoResponseTypeOneData__sv_NAME = jr_str("ECHOTYPE1");
     return 0;
 }
@@ -31,13 +32,16 @@ recursive fn EchoResponseTypeOneData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn EchoResponseTypeOneData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     EchoResponseTypeOneData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn EchoResponseTypeOneData__new_0() -> i64 {
     EchoResponseTypeOneData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_EchoResponseTypeOneData, jsize_EchoResponseTypeOneData);
     EchoResponseTypeOneData__init_0(this);
     if jexc != 0 { return 0; }

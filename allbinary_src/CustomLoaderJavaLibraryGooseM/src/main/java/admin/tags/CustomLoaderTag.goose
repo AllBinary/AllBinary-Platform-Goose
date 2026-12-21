@@ -19,9 +19,10 @@
 // jfield CustomLoaderTag logUtil command webappPath propertiesHashMap
 var CustomLoaderTag__sinit: i64 = 0;
 recursive fn CustomLoaderTag__clinit() -> i64 {
-    if CustomLoaderTag__sinit != 0 { return 0; }
+    if jexc != 0 || CustomLoaderTag__sinit != 0 { return 0; }
     CustomLoaderTag__sinit = 1;
     CustomTagSupport__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomLoaderTag__initFields(this: i64) -> i64 {
@@ -30,29 +31,35 @@ recursive fn CustomLoaderTag__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CustomLoaderTag__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     CustomTagSupport__init_0(this);
     if jexc != 0 { return 0; }
     CustomLoaderTag__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomLoaderTag__new_0() -> i64 {
     CustomLoaderTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CustomLoaderTag, jsize_CustomLoaderTag);
     CustomLoaderTag__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CustomLoaderTag__m_setCommand_1__pS(this: i64, p_command: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_command: i64 = p_command;
         CustomLoaderTag__uset_command(this, l_command);
     return 0;
 }
 recursive fn CustomLoaderTag__m_setWebappPath_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         CustomLoaderTag__uset_webappPath(this, l_value);
     return 0;
 }
 recursive fn CustomLoaderTag__m_setCustomLoaderWebappPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_anyType: i64 = jm_getInstance_2__hOU(CustomLoaderHelperFactory__new_0(), CustomLoaderTag__uget_propertiesHashMap(this), CustomLoaderTag__uget_pageContext(this));
             if jexc != 0 { break; }
@@ -76,8 +83,10 @@ recursive fn CustomLoaderTag__m_setCustomLoaderWebappPath_0(this: i64) -> i64 {
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(CustomLoaderTag__uget_logUtil(this), jgetf_EXCEPTION(CustomLoaderTag__uget_commonStrings(this)), this, jr_str("setCustomLoaderWebappPath()"), l_e);
+            let jcond_N71416: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71416) {
+                jm_put_4__hSOSO(CustomLoaderTag__uget_logUtil(this), jgetf_EXCEPTION(CustomLoaderTag__uget_commonStrings(this)), this, jr_str("setCustomLoaderWebappPath()"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -85,35 +94,40 @@ recursive fn CustomLoaderTag__m_setCustomLoaderWebappPath_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn CustomLoaderTag__m_doStartTag_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N71625: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N71625) {
                 jm_putF_3__hSOS(CustomLoaderTag__uget_logUtil(this), jgetf_START(CustomLoaderTag__uget_commonStrings(this)), this, jgetf_DO_START_TAG(CustomLoaderTag__uget_tagStrings(this)));
                 if jexc != 0 { break; }
             }
             if jt(jb(CustomLoaderTag__uget_command(this) != 0)) {
                 CustomLoaderTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jb(jm_compareTo_1__hS(CustomLoaderTag__uget_command(this), GLOBALS2__sget_SET()) == 0)) {
+                let jcond_N71856: i64 = jb(jm_compareTo_1__hS(CustomLoaderTag__uget_command(this), GLOBALS2__sget_SET()) == 0);
+                if jexc != 0 { break; }
+                if jt(jcond_N71856) {
                     jm_setCustomLoaderWebappPath_0(this);
                     if jexc != 0 { break; }
                 }
             }
-            return CustomLoaderTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ CustomLoaderTag__uget_SKIP_BODY(this);
             break;
         }
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(CustomLoaderTag__uget_pageContext(this), l_e);
+            AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUO(CustomLoaderTag__uget_pageContext(this), l_e);
             if jexc != 0 { return 0; }
-            return CustomLoaderTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ CustomLoaderTag__uget_SKIP_BODY(this);
         }
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            AbResponseHandler__s_sendJspTagRedirect_2__hUU(CustomLoaderTag__uget_pageContext(this), l_e);
+            AbResponseHandler__s_sendJspTagRedirect_2__hUO(CustomLoaderTag__uget_pageContext(this), l_e);
             if jexc != 0 { return 0; }
-            return CustomLoaderTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ CustomLoaderTag__uget_SKIP_BODY(this);
         }
         if jexc != 0 { return 0; }
     return 0;

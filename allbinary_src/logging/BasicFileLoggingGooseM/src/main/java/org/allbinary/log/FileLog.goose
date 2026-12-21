@@ -19,66 +19,70 @@
 var FileLog__sinit: i64 = 0;
 var FileLog__sv_stringUtil: i64 = 0;
 recursive fn FileLog__sget_stringUtil() -> i64 { FileLog__clinit(); return FileLog__sv_stringUtil; }
-recursive fn FileLog__sset_stringUtil(v: i64) -> i64 { FileLog__clinit(); FileLog__sv_stringUtil = v; return v; }
+recursive fn FileLog__sset_stringUtil(v: i64) -> i64 { FileLog__clinit(); if jexc != 0 { return 0; } FileLog__sv_stringUtil = v; return v; }
 var FileLog__sv_logLength: i64 = 0;
 recursive fn FileLog__sget_logLength() -> i64 { FileLog__clinit(); return FileLog__sv_logLength; }
-recursive fn FileLog__sset_logLength(v: i64) -> i64 { FileLog__clinit(); FileLog__sv_logLength = v; return v; }
+recursive fn FileLog__sset_logLength(v: i64) -> i64 { FileLog__clinit(); if jexc != 0 { return 0; } FileLog__sv_logLength = v; return v; }
 var FileLog__sv_logPath: i64 = 0;
 recursive fn FileLog__sget_logPath() -> i64 { FileLog__clinit(); return FileLog__sv_logPath; }
-recursive fn FileLog__sset_logPath(v: i64) -> i64 { FileLog__clinit(); FileLog__sv_logPath = v; return v; }
+recursive fn FileLog__sset_logPath(v: i64) -> i64 { FileLog__clinit(); if jexc != 0 { return 0; } FileLog__sv_logPath = v; return v; }
 var FileLog__sv_extension: i64 = 0;
 recursive fn FileLog__sget_extension() -> i64 { FileLog__clinit(); return FileLog__sv_extension; }
-recursive fn FileLog__sset_extension(v: i64) -> i64 { FileLog__clinit(); FileLog__sv_extension = v; return v; }
+recursive fn FileLog__sset_extension(v: i64) -> i64 { FileLog__clinit(); if jexc != 0 { return 0; } FileLog__sv_extension = v; return v; }
 var FileLog__sv_fileName: i64 = 0;
 recursive fn FileLog__sget_fileName() -> i64 { FileLog__clinit(); return FileLog__sv_fileName; }
-recursive fn FileLog__sset_fileName(v: i64) -> i64 { FileLog__clinit(); FileLog__sv_fileName = v; return v; }
+recursive fn FileLog__sset_fileName(v: i64) -> i64 { FileLog__clinit(); if jexc != 0 { return 0; } FileLog__sv_fileName = v; return v; }
 var FileLog__sv_backupFileName: i64 = 0;
 recursive fn FileLog__sget_backupFileName() -> i64 { FileLog__clinit(); return FileLog__sv_backupFileName; }
-recursive fn FileLog__sset_backupFileName(v: i64) -> i64 { FileLog__clinit(); FileLog__sv_backupFileName = v; return v; }
+recursive fn FileLog__sset_backupFileName(v: i64) -> i64 { FileLog__clinit(); if jexc != 0 { return 0; } FileLog__sv_backupFileName = v; return v; }
 var FileLog__sv_ORG_ALLBINARY: i64 = 0;
 recursive fn FileLog__sget_ORG_ALLBINARY() -> i64 { FileLog__clinit(); return FileLog__sv_ORG_ALLBINARY; }
-recursive fn FileLog__sset_ORG_ALLBINARY(v: i64) -> i64 { FileLog__clinit(); FileLog__sv_ORG_ALLBINARY = v; return v; }
+recursive fn FileLog__sset_ORG_ALLBINARY(v: i64) -> i64 { FileLog__clinit(); if jexc != 0 { return 0; } FileLog__sv_ORG_ALLBINARY = v; return v; }
 var FileLog__sv_firstTime: i64 = 0;
 recursive fn FileLog__sget_firstTime() -> i64 { FileLog__clinit(); return FileLog__sv_firstTime; }
-recursive fn FileLog__sset_firstTime(v: i64) -> i64 { FileLog__clinit(); FileLog__sv_firstTime = v; return v; }
+recursive fn FileLog__sset_firstTime(v: i64) -> i64 { FileLog__clinit(); if jexc != 0 { return 0; } FileLog__sv_firstTime = v; return v; }
 var FileLog__sv_logFile: i64 = 0;
 recursive fn FileLog__sget_logFile() -> i64 { FileLog__clinit(); return FileLog__sv_logFile; }
-recursive fn FileLog__sset_logFile(v: i64) -> i64 { FileLog__clinit(); FileLog__sv_logFile = v; return v; }
+recursive fn FileLog__sset_logFile(v: i64) -> i64 { FileLog__clinit(); if jexc != 0 { return 0; } FileLog__sv_logFile = v; return v; }
 var FileLog__sv_logFileBak: i64 = 0;
 recursive fn FileLog__sget_logFileBak() -> i64 { FileLog__clinit(); return FileLog__sv_logFileBak; }
-recursive fn FileLog__sset_logFileBak(v: i64) -> i64 { FileLog__clinit(); FileLog__sv_logFileBak = v; return v; }
+recursive fn FileLog__sset_logFileBak(v: i64) -> i64 { FileLog__clinit(); if jexc != 0 { return 0; } FileLog__sv_logFileBak = v; return v; }
 var FileLog__sv_fileOut: i64 = 0;
 recursive fn FileLog__sget_fileOut() -> i64 { FileLog__clinit(); return FileLog__sv_fileOut; }
-recursive fn FileLog__sset_fileOut(v: i64) -> i64 { FileLog__clinit(); FileLog__sv_fileOut = v; return v; }
+recursive fn FileLog__sset_fileOut(v: i64) -> i64 { FileLog__clinit(); if jexc != 0 { return 0; } FileLog__sv_fileOut = v; return v; }
 var FileLog__sv_backupIndex: i64 = 0;
 recursive fn FileLog__sget_backupIndex() -> i64 { FileLog__clinit(); return FileLog__sv_backupIndex; }
-recursive fn FileLog__sset_backupIndex(v: i64) -> i64 { FileLog__clinit(); FileLog__sv_backupIndex = v; return v; }
+recursive fn FileLog__sset_backupIndex(v: i64) -> i64 { FileLog__clinit(); if jexc != 0 { return 0; } FileLog__sv_backupIndex = v; return v; }
 recursive fn FileLog__clinit() -> i64 {
-    if FileLog__sinit != 0 { return 0; }
+    if jexc != 0 || FileLog__sinit != 0 { return 0; }
     FileLog__sinit = 1;
     Object__clinit();
-    FileLog__sv_stringUtil = StringUtil__s_getInstance_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = StringUtil__s_getInstance_0(); if jexc != 0 { return 0; } FileLog__sv_stringUtil = jv; }
     FileLog__sv_logLength = 33000000;
     FileLog__sv_logPath = jr_str("g:\\log\\");
-    FileLog__sv_extension = jr_newString1(jr_str("dat"));
-    FileLog__sv_fileName = jr_newString1(jr_concat(jr_str("log."), FileLog__sget_extension()));
-    FileLog__sv_backupFileName = jm_concat_1__hS(FileLog__sget_fileName(), jr_str(".bak"));
+    if true { let jv: i64 = jr_newString1(jr_str("dat")); if jexc != 0 { return 0; } FileLog__sv_extension = jv; }
+    if true { let jv: i64 = jr_newString1(jr_concat(jr_str("log."), FileLog__sget_extension())); if jexc != 0 { return 0; } FileLog__sv_fileName = jv; }
+    if true { let jv: i64 = jm_concat_1__hS(FileLog__sget_fileName(), jr_str(".bak")); if jexc != 0 { return 0; } FileLog__sv_backupFileName = jv; }
     FileLog__sv_ORG_ALLBINARY = jr_str("org.allbinary: ");
     FileLog__sv_firstTime = 1;
-    FileLog__sv_logFile = File__new_2(FileLog__sget_logPath(), FileLog__sget_fileName());
+    if true { let jv: i64 = File__new_2(FileLog__sget_logPath(), FileLog__sget_fileName()); if jexc != 0 { return 0; } FileLog__sv_logFile = jv; }
     return 0;
 }
 recursive fn FileLog__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FileLog__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     FileLog__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FileLog__new_0() -> i64 {
     FileLog__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FileLog, jsize_FileLog);
     FileLog__init_0(this);
     if jexc != 0 { return 0; }
@@ -86,17 +90,21 @@ recursive fn FileLog__new_0() -> i64 {
 }
 recursive fn FileLog__s_createLogFile_0() -> i64 {
     FileLog__clinit();
+    if jexc != 0 { return 0; }
         loop {
             FileLog__sset_logFile(File__new_2(FileLog__uget_logPath(0), FileLog__uget_fileName(0)));
             if jexc != 0 { break; }
-            if jt(jnot(FileLog__sget_firstTime())) {
+            let jcond_N68576: i64 = jnot(FileLog__sget_firstTime());
+            if jexc != 0 { break; }
+            if jt(jcond_N68576) {
                 FileLog__sset_fileOut(BufferedWriter__new_1(FileWriter__new_1(FileLog__uget_logFile(0))));
                 if jexc != 0 { break; }
             } else {
                 FileLog__sset_firstTime(0);
+                if jexc != 0 { break; }
                 var l_raFile: i64 = RandomAccessFile__new_2(FileLog__uget_logFile(0), jr_str("rw"));
                 if jexc != 0 { break; }
-                jm_seek_1__hI(l_raFile, jm_length_0(l_raFile));
+                jm_seek_1__hL(l_raFile, jm_length_0(l_raFile));
                 if jexc != 0 { break; }
                 FileLog__sset_fileOut(BufferedWriter__new_1(FileWriter__new_1(jm_getFD_0(l_raFile))));
                 if jexc != 0 { break; }
@@ -118,13 +126,16 @@ recursive fn FileLog__s_createLogFile_0() -> i64 {
 }
 recursive fn FileLog__s_createLogFileBackup_0() -> i64 {
     FileLog__clinit();
+    if jexc != 0 { return 0; }
         loop {
             var l_stringMaker: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
             FileLog__sset_logFileBak(File__new_2(FileLog__uget_logPath(0), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(l_stringMaker, FileLog__uget_backupFileName(0)), jgetf_PERIOD(CommonSeps__s_getInstance_0())), FileLog__uget_backupIndex(0)))));
             if jexc != 0 { break; }
-            while jt(jm_isFile_0(FileLog__sget_logFileBak())) {
+            loop {
+                let jcond_N69592: i64 = jm_isFile_0(FileLog__sget_logFileBak()); if jexc != 0 || !jt(jcond_N69592) { break; }
                 FileLog__sset_backupIndex(ji(FileLog__sget_backupIndex() + 1));
+                if jexc != 0 { break; }
                 jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
                 if jexc != 0 { break; }
                 FileLog__sset_logFileBak(File__new_2(FileLog__uget_logPath(0), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(l_stringMaker, FileLog__uget_backupFileName(0)), jgetf_PERIOD(CommonSeps__s_getInstance_0())), FileLog__uget_backupIndex(0)))));
@@ -137,8 +148,9 @@ recursive fn FileLog__s_createLogFileBackup_0() -> i64 {
             if jexc != 0 { break; }
             var l_tmpIn: i64 = BufferedReader__new_1(FileReader__new_1(FileLog__uget_logFile(0)));
             if jexc != 0 { break; }
-            while jt(jm_ready_0(l_tmpIn)) {
-                l_line = jm_readLine_0(l_tmpIn);
+            loop {
+                let jcond_N69956: i64 = jm_ready_0(l_tmpIn); if jexc != 0 || !jt(jcond_N69956) { break; }
+                jasg(l_line, jm_readLine_0(l_tmpIn));
                 if jexc != 0 { break; }
                 jm_write_3__hSII(l_tmpOut, l_line, 0, jm_length_0(l_line));
                 if jexc != 0 { break; }
@@ -169,6 +181,7 @@ recursive fn FileLog__s_createLogFileBackup_0() -> i64 {
 }
 recursive fn FileLog__s_put_3__pSOS(p_specialMessage: i64, p_anyType: i64, p_functionName: i64) -> i64 {
     FileLog__clinit();
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
@@ -177,37 +190,46 @@ recursive fn FileLog__s_put_3__pSOS(p_specialMessage: i64, p_anyType: i64, p_fun
 }
 recursive fn FileLog__s_put_4__pSOSO(p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
     FileLog__clinit();
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
     var l_exception: i64 = p_exception;
         loop {
-            if jt(jb(FileLog__sget_firstTime() == 1)) {
+            let jcond_N70380: i64 = jb(FileLog__sget_firstTime() == 1);
+            if jexc != 0 { break; }
+            if jt(jcond_N70380) {
                 FileLog__s_createLogFileBackup_0();
                 if jexc != 0 { break; }
-                if jt(jb(FileLog__s_createLogFile_0() == 0)) {
-                    return jr_newString1(jr_str("Log File Creation Error"));
+                let jcond_N70440: i64 = jb(FileLog__s_createLogFile_0() == 0);
+                if jexc != 0 { break; }
+                if jt(jcond_N70440) {
+                    if true { let jrv: i64 = jr_newString1(jr_str("Log File Creation Error")); if jexc != 0 { break; } return jrv; }
                 }
             }
             var l_length: i64 = jm_length_0(FileLog__sget_logFile());
             if jexc != 0 { break; }
             if jt(jb(l_length > FileLog__sget_logLength())) {
-                if jt(jb(jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb(FileLog__s_createLogFile_0() == 0)))) {
-                    return jr_newString1(jr_str("Couldn't Create a Backup file"));
+                let jcond_N70597: i64 = jb(jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb(FileLog__s_createLogFile_0() == 0)));
+                if jexc != 0 { break; }
+                if jt(jcond_N70597) {
+                    if true { let jrv: i64 = jr_newString1(jr_str("Couldn't Create a Backup file")); if jexc != 0 { break; } return jrv; }
                 }
             }
             var l_className: i64 = jr_newString1(jgetf_NULL_STRING(FileLog__uget_stringUtil(0)));
             if jexc != 0 { break; }
             if jt(jb(l_functionName == 0)) {
-                l_functionName = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()));
+                jasg(l_functionName, jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil())));
             if jexc != 0 { break; }
             }
             if jt(jb(l_specialMessage == 0)) {
-                l_specialMessage = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()));
+                jasg(l_specialMessage, jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil())));
             if jexc != 0 { break; }
             }
-            if jt(jb(jr_classNameOf(l_anyType) != 0)) {
-                l_className = jr_newString1(jr_classNameOf(l_anyType));
+            let jcond_N70935: i64 = jb(jr_classNameOf(l_anyType) != 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N70935) {
+                jasg(l_className, jr_newString1(jr_classNameOf(l_anyType)));
             if jexc != 0 { break; }
             }
             var l_message: i64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
@@ -218,7 +240,7 @@ recursive fn FileLog__s_put_4__pSOSO(p_specialMessage: i64, p_anyType: i64, p_fu
             if jexc != 0 { break; }
             jm_flush_0(FileLog__sget_fileOut());
             if jexc != 0 { break; }
-            return jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message));
+            if true { let jrv: i64 = jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message)); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
@@ -231,6 +253,7 @@ recursive fn FileLog__s_put_4__pSOSO(p_specialMessage: i64, p_anyType: i64, p_fu
 }
 recursive fn FileLog__s_put_3__pSSS(p_specialMessage: i64, p_className: i64, p_functionName: i64) -> i64 {
     FileLog__clinit();
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
@@ -239,31 +262,38 @@ recursive fn FileLog__s_put_3__pSSS(p_specialMessage: i64, p_className: i64, p_f
 }
 recursive fn FileLog__s_put_4__pSSSO(p_specialMessage: i64, p_className: i64, p_functionName: i64, p_exception: i64) -> i64 {
     FileLog__clinit();
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
     var l_exception: i64 = p_exception;
         loop {
-            if jt(jb(FileLog__sget_firstTime() == 1)) {
+            let jcond_N71701: i64 = jb(FileLog__sget_firstTime() == 1);
+            if jexc != 0 { break; }
+            if jt(jcond_N71701) {
                 FileLog__s_createLogFileBackup_0();
                 if jexc != 0 { break; }
-                if jt(jb(FileLog__s_createLogFile_0() == 0)) {
-                    return jr_newString1(jr_str("Log File Creation Error"));
+                let jcond_N71761: i64 = jb(FileLog__s_createLogFile_0() == 0);
+                if jexc != 0 { break; }
+                if jt(jcond_N71761) {
+                    if true { let jrv: i64 = jr_newString1(jr_str("Log File Creation Error")); if jexc != 0 { break; } return jrv; }
                 }
             }
             var l_length: i64 = jm_length_0(FileLog__sget_logFile());
             if jexc != 0 { break; }
             if jt(jb(l_length > FileLog__sget_logLength())) {
-                if jt(jb(jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb(FileLog__s_createLogFile_0() == 0)))) {
-                    return jr_newString1(jr_str("Couldn't Create a Backup file"));
+                let jcond_N71918: i64 = jb(jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb(FileLog__s_createLogFile_0() == 0)));
+                if jexc != 0 { break; }
+                if jt(jcond_N71918) {
+                    if true { let jrv: i64 = jr_newString1(jr_str("Couldn't Create a Backup file")); if jexc != 0 { break; } return jrv; }
                 }
             }
             if jt(jb(l_functionName == 0)) {
-                l_functionName = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()));
+                jasg(l_functionName, jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil())));
             if jexc != 0 { break; }
             }
             if jt(jb(l_specialMessage == 0)) {
-                l_specialMessage = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()));
+                jasg(l_specialMessage, jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil())));
             if jexc != 0 { break; }
             }
             var l_message: i64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
@@ -274,7 +304,7 @@ recursive fn FileLog__s_put_4__pSSSO(p_specialMessage: i64, p_className: i64, p_
             if jexc != 0 { break; }
             jm_flush_0(FileLog__sget_fileOut());
             if jexc != 0 { break; }
-            return jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message));
+            if true { let jrv: i64 = jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message)); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
@@ -287,6 +317,7 @@ recursive fn FileLog__s_put_4__pSSSO(p_specialMessage: i64, p_className: i64, p_
 }
 recursive fn FileLog__s_getFilePath_0() -> i64 {
     FileLog__clinit();
+    if jexc != 0 { return 0; }
         return jr_concat(FileLog__sget_logPath(), FileLog__sget_fileName());
     return 0;
 }

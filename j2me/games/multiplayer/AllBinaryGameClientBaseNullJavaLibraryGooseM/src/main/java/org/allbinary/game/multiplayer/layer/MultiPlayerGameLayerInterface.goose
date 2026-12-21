@@ -19,7 +19,7 @@
 // jabstract MultiPlayerGameLayerInterface getMultiplayerBehavior_0
 var MultiPlayerGameLayerInterface__sinit: i64 = 0;
 recursive fn MultiPlayerGameLayerInterface__clinit() -> i64 {
-    if MultiPlayerGameLayerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || MultiPlayerGameLayerInterface__sinit != 0 { return 0; }
     MultiPlayerGameLayerInterface__sinit = 1;
     return 0;
 }

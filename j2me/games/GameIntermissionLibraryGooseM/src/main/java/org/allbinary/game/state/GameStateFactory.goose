@@ -20,17 +20,17 @@
 var GameStateFactory__sinit: i64 = 0;
 var GameStateFactory__sv_instance: i64 = 0;
 recursive fn GameStateFactory__sget_instance() -> i64 { GameStateFactory__clinit(); return GameStateFactory__sv_instance; }
-recursive fn GameStateFactory__sset_instance(v: i64) -> i64 { GameStateFactory__clinit(); GameStateFactory__sv_instance = v; return v; }
+recursive fn GameStateFactory__sset_instance(v: i64) -> i64 { GameStateFactory__clinit(); if jexc != 0 { return 0; } GameStateFactory__sv_instance = v; return v; }
 recursive fn GameStateFactory__clinit() -> i64 {
-    if GameStateFactory__sinit != 0 { return 0; }
+    if jexc != 0 || GameStateFactory__sinit != 0 { return 0; }
     GameStateFactory__sinit = 1;
     Object__clinit();
-    GameStateFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameStateFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn GameStateFactory__initFields(this: i64) -> i64 {
     GameStateFactory__uset_index(this, 0);
-    if jexc != 0 { return 0; }
     GameStateFactory__uset_NO_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str("NO_GAME_STATE")));
     if jexc != 0 { return 0; }
     GameStateFactory__uset_PLAYING_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str("PLAYING_GAME_STATE")));
@@ -43,7 +43,10 @@ recursive fn GameStateFactory__initFields(this: i64) -> i64 {
 }
 recursive fn GameStateFactory__s_getInstance_0() -> i64 {
     GameStateFactory__clinit();
-        if jt(jb(GameStateFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N66221: i64 = jb(GameStateFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66221) {
             GameStateFactory__sset_instance(GameStateFactory__new_0());
             if jexc != 0 { return 0; }
         }
@@ -51,19 +54,23 @@ recursive fn GameStateFactory__s_getInstance_0() -> i64 {
     return 0;
 }
 recursive fn GameStateFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GameStateFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameStateFactory__new_0() -> i64 {
     GameStateFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameStateFactory, jsize_GameStateFactory);
     GameStateFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GameStateFactory__m_createGameState_1__pS(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
         return GameState__new_2(l_name, ji(GameStateFactory__uset_index(this, ji(GameStateFactory__uget_index(this) + 1)) - 1));
     return 0;

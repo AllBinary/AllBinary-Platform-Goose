@@ -20,12 +20,13 @@
 var NotificationUtil__sinit: i64 = 0;
 var NotificationUtil__sv_SINGLETON: i64 = 0;
 recursive fn NotificationUtil__sget_SINGLETON() -> i64 { NotificationUtil__clinit(); return NotificationUtil__sv_SINGLETON; }
-recursive fn NotificationUtil__sset_SINGLETON(v: i64) -> i64 { NotificationUtil__clinit(); NotificationUtil__sv_SINGLETON = v; return v; }
+recursive fn NotificationUtil__sset_SINGLETON(v: i64) -> i64 { NotificationUtil__clinit(); if jexc != 0 { return 0; } NotificationUtil__sv_SINGLETON = v; return v; }
 recursive fn NotificationUtil__clinit() -> i64 {
-    if NotificationUtil__sinit != 0 { return 0; }
+    if jexc != 0 || NotificationUtil__sinit != 0 { return 0; }
     NotificationUtil__sinit = 1;
     Object__clinit();
-    NotificationUtil__sv_SINGLETON = NotificationUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = NotificationUtil__new_0(); if jexc != 0 { return 0; } NotificationUtil__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn NotificationUtil__initFields(this: i64) -> i64 {
@@ -37,13 +38,16 @@ recursive fn NotificationUtil__initFields(this: i64) -> i64 {
 }
 recursive fn NotificationUtil__s_getInstance_0() -> i64 {
     NotificationUtil__clinit();
+    if jexc != 0 { return 0; }
         return NotificationUtil__sget_SINGLETON();
     return 0;
 }
 recursive fn NotificationUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     NotificationUtil__initFields(this);
+    if jexc != 0 { return 0; }
         var l_SDK_VERSION: i64 = jm_getVersion_0(AndroidInfoFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
         if jt(jb(l_SDK_VERSION > 22)) {
@@ -51,17 +55,20 @@ recursive fn NotificationUtil__init_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
         } else {
             NotificationUtil__uset_notificationBuilder(this, NotificationBuilder__sget_NULL_NOTIFICATION_BUILDER());
+            if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn NotificationUtil__new_0() -> i64 {
     NotificationUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NotificationUtil, jsize_NotificationUtil);
     NotificationUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NotificationUtil__m_notify_3__pOSS(this: i64, p_command: i64, p_resource: i64, p_message: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_command: i64 = p_command;
     var l_resource: i64 = p_resource;
     var l_message: i64 = p_message;

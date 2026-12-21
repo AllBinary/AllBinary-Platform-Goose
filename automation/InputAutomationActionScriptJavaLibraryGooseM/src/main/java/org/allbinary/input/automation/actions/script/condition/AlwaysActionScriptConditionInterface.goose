@@ -21,7 +21,7 @@
 // jabstract AlwaysActionScriptConditionInterface log_0
 var AlwaysActionScriptConditionInterface__sinit: i64 = 0;
 recursive fn AlwaysActionScriptConditionInterface__clinit() -> i64 {
-    if AlwaysActionScriptConditionInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AlwaysActionScriptConditionInterface__sinit != 0 { return 0; }
     AlwaysActionScriptConditionInterface__sinit = 1;
     return 0;
 }

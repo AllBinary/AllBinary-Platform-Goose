@@ -18,27 +18,31 @@
 // jclass AnalogLocationInputProcessor extends Object
 var AnalogLocationInputProcessor__sinit: i64 = 0;
 recursive fn AnalogLocationInputProcessor__clinit() -> i64 {
-    if AnalogLocationInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || AnalogLocationInputProcessor__sinit != 0 { return 0; }
     AnalogLocationInputProcessor__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AnalogLocationInputProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AnalogLocationInputProcessor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return AnalogLocationInputProcessor__initFields(this);
 }
 recursive fn AnalogLocationInputProcessor__new_0() -> i64 {
     AnalogLocationInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AnalogLocationInputProcessor, jsize_AnalogLocationInputProcessor);
     AnalogLocationInputProcessor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AnalogLocationInputProcessor__m_process_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_analogLocationInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_analogLocationInput: i64 = p_analogLocationInput;
     return 0;

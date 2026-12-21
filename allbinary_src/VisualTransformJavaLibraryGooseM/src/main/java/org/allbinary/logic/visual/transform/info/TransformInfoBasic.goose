@@ -19,160 +19,197 @@
 // jfield TransformInfoBasic storeFrontInterface
 var TransformInfoBasic__sinit: i64 = 0;
 recursive fn TransformInfoBasic__clinit() -> i64 {
-    if TransformInfoBasic__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInfoBasic__sinit != 0 { return 0; }
     TransformInfoBasic__sinit = 1;
     AbContext__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformInfoBasic__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TransformInfoBasic__init_3(this: i64, p_storeFrontInterface: i64, p_propertiesHashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeFrontInterface: i64 = p_storeFrontInterface;
     var l_propertiesHashMap: i64 = p_propertiesHashMap;
     var l_pageContext: i64 = p_pageContext;
         AbContext__init_2(this, l_propertiesHashMap, l_pageContext);
         if jexc != 0 { return 0; }
         TransformInfoBasic__initFields(this);
+        if jexc != 0 { return 0; }
         TransformInfoBasic__uset_storeFrontInterface(this, l_storeFrontInterface);
     return 0;
 }
 recursive fn TransformInfoBasic__new_3(p_storeFrontInterface: i64, p_propertiesHashMap: i64, p_pageContext: i64) -> i64 {
     TransformInfoBasic__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TransformInfoBasic, jsize_TransformInfoBasic);
     TransformInfoBasic__init_3(this, p_storeFrontInterface, p_propertiesHashMap, p_pageContext);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TransformInfoBasic__m_getStoreName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getName_0(TransformInfoBasic__uget_storeFrontInterface(this));
     return 0;
 }
 recursive fn TransformInfoBasic__m_log_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jgetf_NOT_IMPLEMENTED(TransformInfoBasic__uget_commonStrings(this));
     return 0;
 }
 recursive fn TransformInfoBasic__m_override_1__pO(this: i64, p_hashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     return 0;
 }
 recursive fn TransformInfoBasic__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn TransformInfoBasic__m_getObjectFile_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn TransformInfoBasic__m_getObject_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn TransformInfoBasic__m_getObjectConfigInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn TransformInfoBasic__m_setObjectConfigInterface_1__pO(this: i64, p_transformInfoObjectConfigInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_transformInfoObjectConfigInterface: i64 = p_transformInfoObjectConfigInterface;
     return 0;
 }
 recursive fn TransformInfoBasic__m_getTemplateFilePath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn TransformInfoBasic__m_getTemplateFile_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn TransformInfoBasic__m_getTemplate_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn TransformInfoBasic__m_getDataFilePath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn TransformInfoBasic__m_getDataFile_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn TransformInfoBasic__m_getDataDocument_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(TransformInfoBasic__uget_commonStrings(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformInfoBasic__m_setName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
     return 0;
 }
 recursive fn TransformInfoBasic__m_setStoreName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
     return 0;
 }
 recursive fn TransformInfoBasic__m_setObjectFile_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
     return 0;
 }
 recursive fn TransformInfoBasic__m_setObject_1__pO(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
     return 0;
 }
 recursive fn TransformInfoBasic__m_setObjectConfigFile_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
     return 0;
 }
 recursive fn TransformInfoBasic__m_setTemplateFile_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
     return 0;
 }
 recursive fn TransformInfoBasic__m_setTemplate_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
     return 0;
 }
 recursive fn TransformInfoBasic__m_setDataFile_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
     return 0;
 }
 recursive fn TransformInfoBasic__m_setData_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
     return 0;
 }
 recursive fn TransformInfoBasic__m_setChild_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformInfoBasic__m_isChild_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 1;
     return 0;
 }
 recursive fn TransformInfoBasic__m_getImportUriPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn TransformInfoBasic__m_setImportUriPath_1__pS(this: i64, p_importUriPath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_importUriPath: i64 = p_importUriPath;
     return 0;
 }
 recursive fn TransformInfoBasic__m_getKey_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn TransformInfoBasic__m_toVector_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn TransformInfoBasic__m_toHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn TransformInfoBasic__m_getWeblisketSession_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AbContext__m_getWeblisketSession_0(this);
     return 0;
 }
 recursive fn TransformInfoBasic__m_getPageContext_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AbContext__m_getPageContext_0(this);
     return 0;
 }
 recursive fn TransformInfoBasic__m_getPropertiesHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AbContext__m_getPropertiesHashMap_0(this);
     return 0;
 }

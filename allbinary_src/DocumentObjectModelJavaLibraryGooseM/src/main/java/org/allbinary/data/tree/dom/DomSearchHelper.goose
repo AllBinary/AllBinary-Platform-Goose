@@ -18,22 +18,26 @@
 // jclass DomSearchHelper extends Object
 var DomSearchHelper__sinit: i64 = 0;
 recursive fn DomSearchHelper__clinit() -> i64 {
-    if DomSearchHelper__sinit != 0 { return 0; }
+    if jexc != 0 || DomSearchHelper__sinit != 0 { return 0; }
     DomSearchHelper__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DomSearchHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DomSearchHelper__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     DomSearchHelper__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DomSearchHelper__new_0() -> i64 {
     DomSearchHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DomSearchHelper, jsize_DomSearchHelper);
     DomSearchHelper__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,22 +45,25 @@ recursive fn DomSearchHelper__new_0() -> i64 {
 }
 recursive fn DomSearchHelper__s_getNodeNoThrow_2__pSO(p_nodeName: i64, p_nodeList: i64) -> i64 {
     DomSearchHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_nodeName: i64 = p_nodeName;
     var l_nodeList: i64 = p_nodeList;
         var l_numberOfNodes: i64 = jm_getLength_0(l_nodeList);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68262 = true;
+            var jfirst_N68269 = true;
             loop {
-                if !jfirst_N68262 {
+                if !jfirst_N68269 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68262 = false;
+                jfirst_N68269 = false;
                 if !jt(jb(l_index < l_numberOfNodes)) { break; }
             var l_node: i64 = jm_item_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
-            if jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0)) {
+            let jcond_N68346: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N68346) {
                 return l_node;
             }
             }
@@ -67,6 +74,7 @@ recursive fn DomSearchHelper__s_getNodeNoThrow_2__pSO(p_nodeName: i64, p_nodeLis
 }
 recursive fn DomSearchHelper__s_getNode_2__pSO(p_nodeName: i64, p_nodeList: i64) -> i64 {
     DomSearchHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_nodeName: i64 = p_nodeName;
     var l_nodeList: i64 = p_nodeList;
         var l_node: i64 = DomSearchHelper__s_getNodeNoThrow_2__hSO(l_nodeName, l_nodeList);
@@ -81,6 +89,7 @@ recursive fn DomSearchHelper__s_getNode_2__pSO(p_nodeName: i64, p_nodeList: i64)
 }
 recursive fn DomSearchHelper__s_getChildNodeList_2__pSO(p_nodeName: i64, p_nodeList: i64) -> i64 {
     DomSearchHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_nodeName: i64 = p_nodeName;
     var l_nodeList: i64 = p_nodeList;
         var l_node: i64 = DomSearchHelper__s_getNode_2__hSO(l_nodeName, l_nodeList);
@@ -90,6 +99,7 @@ recursive fn DomSearchHelper__s_getChildNodeList_2__pSO(p_nodeName: i64, p_nodeL
 }
 recursive fn DomSearchHelper__s_getAllNodes_2__pSO(p_nodeName: i64, p_nodeList: i64) -> i64 {
     DomSearchHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_nodeName: i64 = p_nodeName;
     var l_nodeList: i64 = p_nodeList;
         var l_vector: i64 = DomSearchHelper__s_getAllNodesNoThrow_2__hSO(l_nodeName, l_nodeList);
@@ -104,6 +114,7 @@ recursive fn DomSearchHelper__s_getAllNodes_2__pSO(p_nodeName: i64, p_nodeList: 
 }
 recursive fn DomSearchHelper__s_getAllNodesNoThrow_2__pSO(p_nodeName: i64, p_nodeList: i64) -> i64 {
     DomSearchHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_nodeName: i64 = p_nodeName;
     var l_nodeList: i64 = p_nodeList;
         var l_nodeVector: i64 = BasicArrayListD__new_0();
@@ -112,16 +123,18 @@ recursive fn DomSearchHelper__s_getAllNodesNoThrow_2__pSO(p_nodeName: i64, p_nod
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69248 = true;
+            var jfirst_N69339 = true;
             loop {
-                if !jfirst_N69248 {
+                if !jfirst_N69339 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69248 = false;
+                jfirst_N69339 = false;
                 if !jt(jb(l_index < l_numberOfNodes)) { break; }
             var l_node: i64 = jm_item_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
-            if jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0)) {
+            let jcond_N69409: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N69409) {
                 jm_add_1__hO(l_nodeVector, l_node);
                 if jexc != 0 { break; }
             }

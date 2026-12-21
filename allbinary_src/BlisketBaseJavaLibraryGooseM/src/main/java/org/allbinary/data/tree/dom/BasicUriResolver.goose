@@ -19,9 +19,10 @@
 // jfield BasicUriResolver logUtil uriResolverStrings extension
 var BasicUriResolver__sinit: i64 = 0;
 recursive fn BasicUriResolver__clinit() -> i64 {
-    if BasicUriResolver__sinit != 0 { return 0; }
+    if jexc != 0 || BasicUriResolver__sinit != 0 { return 0; }
     BasicUriResolver__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicUriResolver__initFields(this: i64) -> i64 {
@@ -32,25 +33,30 @@ recursive fn BasicUriResolver__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicUriResolver__init_1(this: i64, p_extension: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_extension: i64 = p_extension;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicUriResolver__initFields(this);
+    if jexc != 0 { return 0; }
         BasicUriResolver__uset_extension(this, l_extension);
     return 0;
 }
 recursive fn BasicUriResolver__new_1(p_extension: i64) -> i64 {
     BasicUriResolver__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicUriResolver, jsize_BasicUriResolver);
     BasicUriResolver__init_1(this, p_extension);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicUriResolver__m_getExtension_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicUriResolver__uget_extension(this);
     return 0;
 }
 recursive fn BasicUriResolver__m_resolve_2__pSS(this: i64, p_href: i64, p_base: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_href: i64 = p_href;
     var l_base: i64 = p_base;
         loop {
@@ -64,7 +70,9 @@ recursive fn BasicUriResolver__m_resolve_2__pSS(this: i64, p_href: i64, p_base: 
             if jexc != 0 { break; }
             var l_abPath: i64 = AbFilePath__new_1(jm_toString_0(l_stringBuffer));
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N70010: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N70010) {
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jgetf_ATTEMPT(BasicUriResolver__uget_uriResolverStrings(this)));
@@ -92,7 +100,7 @@ recursive fn BasicUriResolver__m_resolve_2__pSS(this: i64, p_href: i64, p_base: 
                 jm_putF_3__hSOS(BasicUriResolver__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_RESOLVE(BasicUriResolver__uget_uriResolverStrings(this)));
                 if jexc != 0 { break; }
             }
-            return StreamSource__new_1(jm_getInputStream_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_abPath));
+            if true { let jrv: i64 = StreamSource__new_1(jm_getInputStream_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_abPath)); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_TransformerException)) {
@@ -111,6 +119,7 @@ recursive fn BasicUriResolver__m_resolve_2__pSS(this: i64, p_href: i64, p_base: 
     return 0;
 }
 recursive fn BasicUriResolver__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
@@ -120,7 +129,7 @@ recursive fn BasicUriResolver__m_toString_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuffer, jgetf_IMPORT_URL(BasicUriResolver__uget_uriResolverStrings(this)));
             if jexc != 0 { break; }
-            return jm_toString_0(l_stringBuffer);
+            if true { let jrv: i64 = jm_toString_0(l_stringBuffer); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {

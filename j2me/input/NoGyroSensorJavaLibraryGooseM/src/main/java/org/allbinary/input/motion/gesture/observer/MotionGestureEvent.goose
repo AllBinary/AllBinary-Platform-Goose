@@ -20,14 +20,15 @@
 var MotionGestureEvent__sinit: i64 = 0;
 var MotionGestureEvent__sv_PREVIOUS: i64 = 0;
 recursive fn MotionGestureEvent__sget_PREVIOUS() -> i64 { MotionGestureEvent__clinit(); return MotionGestureEvent__sv_PREVIOUS; }
-recursive fn MotionGestureEvent__sset_PREVIOUS(v: i64) -> i64 { MotionGestureEvent__clinit(); MotionGestureEvent__sv_PREVIOUS = v; return v; }
+recursive fn MotionGestureEvent__sset_PREVIOUS(v: i64) -> i64 { MotionGestureEvent__clinit(); if jexc != 0 { return 0; } MotionGestureEvent__sv_PREVIOUS = v; return v; }
 var MotionGestureEvent__sv_HASHCODE: i64 = 0;
 recursive fn MotionGestureEvent__sget_HASHCODE() -> i64 { MotionGestureEvent__clinit(); return MotionGestureEvent__sv_HASHCODE; }
-recursive fn MotionGestureEvent__sset_HASHCODE(v: i64) -> i64 { MotionGestureEvent__clinit(); MotionGestureEvent__sv_HASHCODE = v; return v; }
+recursive fn MotionGestureEvent__sset_HASHCODE(v: i64) -> i64 { MotionGestureEvent__clinit(); if jexc != 0 { return 0; } MotionGestureEvent__sv_HASHCODE = v; return v; }
 recursive fn MotionGestureEvent__clinit() -> i64 {
-    if MotionGestureEvent__sinit != 0 { return 0; }
+    if jexc != 0 || MotionGestureEvent__sinit != 0 { return 0; }
     MotionGestureEvent__sinit = 1;
     AllBinaryEventObject__clinit();
+    if jexc != 0 { return 0; }
     MotionGestureEvent__sv_PREVIOUS = jr_str(" Previous: ");
     MotionGestureEvent__sv_HASHCODE = jr_str(" hashcode: ");
     return 0;
@@ -44,12 +45,14 @@ recursive fn MotionGestureEvent__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MotionGestureEvent__init_3(this: i64, p_source: i64, p_id: i64, p_motionGesture: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_source: i64 = p_source;
     var l_id: i64 = p_id;
     var l_motionGesture: i64 = p_motionGesture;
         AllBinaryEventObject__init_1(this, l_source);
         if jexc != 0 { return 0; }
         MotionGestureEvent__initFields(this);
+        if jexc != 0 { return 0; }
         MotionGestureEvent__uset_id(this, l_id);
         jm_setMotionGesture_1__hO(this, l_motionGesture);
         if jexc != 0 { return 0; }
@@ -57,39 +60,47 @@ recursive fn MotionGestureEvent__init_3(this: i64, p_source: i64, p_id: i64, p_m
 }
 recursive fn MotionGestureEvent__new_3(p_source: i64, p_id: i64, p_motionGesture: i64) -> i64 {
     MotionGestureEvent__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MotionGestureEvent, jsize_MotionGestureEvent);
     MotionGestureEvent__init_3(this, p_source, p_id, p_motionGesture);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MotionGestureEvent__m_getMotionGesture_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return MotionGestureEvent__uget_motionGesture(this);
     return 0;
 }
 recursive fn MotionGestureEvent__m_setMotionGesture_1__pO(this: i64, p_motionGesture: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_motionGesture: i64 = p_motionGesture;
         MotionGestureEvent__uset_motionGesture(this, l_motionGesture);
     return 0;
 }
 recursive fn MotionGestureEvent__m_getPreviousPoint_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return MotionGestureEvent__uget_previousPoint(this);
     return 0;
 }
 recursive fn MotionGestureEvent__m_setPreviousPoint_1__pO(this: i64, p_previousPoint: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_previousPoint: i64 = p_previousPoint;
         MotionGestureEvent__uset_previousPoint(this, l_previousPoint);
     return 0;
 }
 recursive fn MotionGestureEvent__m_getCurrentPoint_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return MotionGestureEvent__uget_currentPoint(this);
     return 0;
 }
 recursive fn MotionGestureEvent__m_setCurrentPoint_1__pO(this: i64, p_currentPoint: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_currentPoint: i64 = p_currentPoint;
         MotionGestureEvent__uset_currentPoint(this, l_currentPoint);
     return 0;
 }
 recursive fn MotionGestureEvent__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
@@ -112,6 +123,7 @@ recursive fn MotionGestureEvent__m_toString_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn MotionGestureEvent__m_getId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return MotionGestureEvent__uget_id(this);
     return 0;
 }

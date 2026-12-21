@@ -19,9 +19,10 @@
 // jfield StoreFrontView logUtil storeFrontInterface
 var StoreFrontView__sinit: i64 = 0;
 recursive fn StoreFrontView__clinit() -> i64 {
-    if StoreFrontView__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontView__sinit != 0 { return 0; }
     StoreFrontView__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreFrontView__initFields(this: i64) -> i64 {
@@ -30,11 +31,15 @@ recursive fn StoreFrontView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreFrontView__init_1(this: i64, p_storeFrontInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeFrontInterface: i64 = p_storeFrontInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     StoreFrontView__initFields(this);
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N71000: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71000) {
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(StoreFrontView__uget_logUtil(this), jr_concat(jr_str("Constructing: StoreFrontView for: "), jm_getName_0(l_storeFrontInterface)), this, jgetf_GET_INSTANCE(l_commonStrings));
@@ -45,12 +50,14 @@ recursive fn StoreFrontView__init_1(this: i64, p_storeFrontInterface: i64) -> i6
 }
 recursive fn StoreFrontView__new_1(p_storeFrontInterface: i64) -> i64 {
     StoreFrontView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreFrontView, jsize_StoreFrontView);
     StoreFrontView__init_1(this, p_storeFrontInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StoreFrontView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMap_0(StoreFrontView__uget_storeFrontInterface(this));
         if jexc != 0 { return 0; }

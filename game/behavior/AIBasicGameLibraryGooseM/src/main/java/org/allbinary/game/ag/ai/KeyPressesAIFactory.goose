@@ -18,27 +18,31 @@
 // jclass KeyPressesAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var KeyPressesAIFactory__sinit: i64 = 0;
 recursive fn KeyPressesAIFactory__clinit() -> i64 {
-    if KeyPressesAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 || KeyPressesAIFactory__sinit != 0 { return 0; }
     KeyPressesAIFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn KeyPressesAIFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn KeyPressesAIFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return KeyPressesAIFactory__initFields(this);
 }
 recursive fn KeyPressesAIFactory__new_0() -> i64 {
     KeyPressesAIFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_KeyPressesAIFactory, jsize_KeyPressesAIFactory);
     KeyPressesAIFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn KeyPressesAIFactory__m_getInstance_3__pOOO(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashtable: i64 = p_hashtable;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;

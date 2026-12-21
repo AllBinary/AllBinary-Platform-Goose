@@ -6,12 +6,13 @@
 var OpenGLUtil__sinit: i64 = 0;
 var OpenGLUtil__sv_instance: i64 = 0;
 recursive fn OpenGLUtil__sget_instance() -> i64 { OpenGLUtil__clinit(); return OpenGLUtil__sv_instance; }
-recursive fn OpenGLUtil__sset_instance(v: i64) -> i64 { OpenGLUtil__clinit(); OpenGLUtil__sv_instance = v; return v; }
+recursive fn OpenGLUtil__sset_instance(v: i64) -> i64 { OpenGLUtil__clinit(); if jexc != 0 { return 0; } OpenGLUtil__sv_instance = v; return v; }
 recursive fn OpenGLUtil__clinit() -> i64 {
-    if OpenGLUtil__sinit != 0 { return 0; }
+    if jexc != 0 || OpenGLUtil__sinit != 0 { return 0; }
     OpenGLUtil__sinit = 1;
     Object__clinit();
-    OpenGLUtil__sv_instance = OpenGLUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = OpenGLUtil__new_0(); if jexc != 0 { return 0; } OpenGLUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn OpenGLUtil__initFields(this: i64) -> i64 {
@@ -36,18 +37,18 @@ recursive fn OpenGLUtil__initFields(this: i64) -> i64 {
     OpenGLUtil__uset_runnableList(this, BasicArrayListD__new_0());
     if jexc != 0 { return 0; }
     OpenGLUtil__uset_created(this, 0);
-    if jexc != 0 { return 0; }
     OpenGLUtil__uset_surfaceCreatedAndInitialized(this, 0);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return OpenGLUtil__initFields(this);
 }
 recursive fn OpenGLUtil__new_0() -> i64 {
     OpenGLUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OpenGLUtil, jsize_OpenGLUtil);
     OpenGLUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -55,10 +56,12 @@ recursive fn OpenGLUtil__new_0() -> i64 {
 }
 recursive fn OpenGLUtil__s_getInstance_0() -> i64 {
     OpenGLUtil__clinit();
+    if jexc != 0 { return 0; }
         return OpenGLUtil__sget_instance();
     return 0;
 }
 recursive fn OpenGLUtil__m_onSurfaceCreated_1__pO(this: i64, p_gl: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
         loop {
             if jt(jnot(OpenGLUtil__uget_created(this))) {
@@ -71,13 +74,14 @@ recursive fn OpenGLUtil__m_onSurfaceCreated_1__pO(this: i64, p_gl: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(OpenGLUtil__uget_logUtil(this), jgetf_EXCEPTION(OpenGLUtil__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this)), l_e);
+            jm_put_4__hSOSO(OpenGLUtil__uget_logUtil(this), jgetf_EXCEPTION(OpenGLUtil__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLUtil__m_onSurfaceCreated_2__pOO(this: i64, p_gl: i64, p_loadTextures: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_loadTextures: i64 = p_loadTextures;
         loop {
@@ -90,13 +94,14 @@ recursive fn OpenGLUtil__m_onSurfaceCreated_2__pOO(this: i64, p_gl: i64, p_loadT
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(OpenGLUtil__uget_logUtil(this), jgetf_EXCEPTION(OpenGLUtil__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this)), l_e);
+            jm_put_4__hSOSO(OpenGLUtil__uget_logUtil(this), jgetf_EXCEPTION(OpenGLUtil__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLUtil__m_onSurfaceChanged_2__pOO(this: i64, p_gl: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_graphics: i64 = p_graphics;
         if jt(jnot(OpenGLUtil__uget_surfaceCreatedAndInitialized(this))) {
@@ -119,6 +124,7 @@ recursive fn OpenGLUtil__m_onSurfaceChanged_2__pOO(this: i64, p_gl: i64, p_graph
     return 0;
 }
 recursive fn OpenGLUtil__m_addImage_1__pO(this: i64, p_image: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
         var l_encapsulateImage: i64 = jm_encapsulate_1__hO(OpenGLUtil__uget_preResourceImageUtil(this), l_image);
         if jexc != 0 { return 0; }
@@ -133,6 +139,7 @@ recursive fn OpenGLUtil__m_addImage_1__pO(this: i64, p_image: i64) -> i64 {
     return 0;
 }
 recursive fn OpenGLUtil__m_clear_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if true {
             jm_clear_0(OpenGLUtil__uget_list(this));
             if jexc != 0 { return 0; }
@@ -140,9 +147,12 @@ recursive fn OpenGLUtil__m_clear_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn OpenGLUtil__m_addRunnable_1__pO(this: i64, p_runnable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_runnable: i64 = p_runnable;
         if true {
-            if jt(jnot(jm_contains_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable))) {
+            let jcond_N88867: i64 = jnot(jm_contains_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N88867) {
                 jm_add_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable);
                 if jexc != 0 { return 0; }
                 jm_add_1__hS(OpenGLUtil__uget_displayInfoSingleton(this), jgetf_SCALED_IMAGES(OpenGLUtil__uget_canvasStrings(this)));
@@ -152,20 +162,21 @@ recursive fn OpenGLUtil__m_addRunnable_1__pO(this: i64, p_runnable: i64) -> i64 
     return 0;
 }
 recursive fn OpenGLUtil__m_processRunnables_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if true {
             var l_runnable: i64 = 0;
             var l_size: i64 = jm_size_0(OpenGLUtil__uget_runnableList(this));
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N88937 = true;
+                var jfirst_N89182 = true;
                 loop {
-                    if !jfirst_N88937 {
+                    if !jfirst_N89182 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N88937 = false;
+                    jfirst_N89182 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                l_runnable = jm_get_1__hI(OpenGLUtil__uget_runnableList(this), l_index);
+                jasg(l_runnable, jm_get_1__hI(OpenGLUtil__uget_runnableList(this), l_index));
                 if jexc != 0 { break; }
                 jm_run_0(l_runnable);
                 if jexc != 0 { break; }
@@ -178,20 +189,21 @@ recursive fn OpenGLUtil__m_processRunnables_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn OpenGLUtil__m_set_1__pO(this: i64, p_gl: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
         var l_size: i64 = jm_size_0(OpenGLUtil__uget_list(this));
         if jexc != 0 { return 0; }
         var l_image: i64 = 0;
         if true {
             var l_index2: i64 = 0;
-            var jfirst_N89236 = true;
+            var jfirst_N89516 = true;
             loop {
-                if !jfirst_N89236 {
+                if !jfirst_N89516 {
                     l_index2 = ji(l_index2 + 1);
                 }
-                jfirst_N89236 = false;
+                jfirst_N89516 = false;
                 if !jt(jb(l_index2 < l_size)) { break; }
-            l_image = jm_get_1__hI(OpenGLUtil__uget_list(this), l_index2);
+            jasg(l_image, jm_get_1__hI(OpenGLUtil__uget_list(this), l_index2));
             if jexc != 0 { break; }
             jm_set_1__hO(l_image, l_gl);
             if jexc != 0 { break; }

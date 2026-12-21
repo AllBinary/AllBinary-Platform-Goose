@@ -18,27 +18,31 @@
 // jclass HorizontalScreenPatrolFiringAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var HorizontalScreenPatrolFiringAIFactory__sinit: i64 = 0;
 recursive fn HorizontalScreenPatrolFiringAIFactory__clinit() -> i64 {
-    if HorizontalScreenPatrolFiringAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 || HorizontalScreenPatrolFiringAIFactory__sinit != 0 { return 0; }
     HorizontalScreenPatrolFiringAIFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HorizontalScreenPatrolFiringAIFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HorizontalScreenPatrolFiringAIFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return HorizontalScreenPatrolFiringAIFactory__initFields(this);
 }
 recursive fn HorizontalScreenPatrolFiringAIFactory__new_0() -> i64 {
     HorizontalScreenPatrolFiringAIFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HorizontalScreenPatrolFiringAIFactory, jsize_HorizontalScreenPatrolFiringAIFactory);
     HorizontalScreenPatrolFiringAIFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HorizontalScreenPatrolFiringAIFactory__m_getInstance_3__pOOO(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashtable: i64 = p_hashtable;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;

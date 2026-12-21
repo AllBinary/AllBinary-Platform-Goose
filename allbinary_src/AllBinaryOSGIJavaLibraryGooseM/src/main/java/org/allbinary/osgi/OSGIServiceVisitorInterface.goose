@@ -19,7 +19,7 @@
 // jabstract OSGIServiceVisitorInterface visit_1
 var OSGIServiceVisitorInterface__sinit: i64 = 0;
 recursive fn OSGIServiceVisitorInterface__clinit() -> i64 {
-    if OSGIServiceVisitorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || OSGIServiceVisitorInterface__sinit != 0 { return 0; }
     OSGIServiceVisitorInterface__sinit = 1;
     return 0;
 }

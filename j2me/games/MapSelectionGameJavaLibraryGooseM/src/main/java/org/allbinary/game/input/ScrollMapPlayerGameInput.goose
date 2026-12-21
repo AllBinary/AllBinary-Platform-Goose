@@ -19,29 +19,31 @@
 // jfield ScrollMapPlayerGameInput inputProcessorArray border inputList isSingleKeyProcessing geographicMapInterface maxBottom maxRight scrollMapEvent
 var ScrollMapPlayerGameInput__sinit: i64 = 0;
 recursive fn ScrollMapPlayerGameInput__clinit() -> i64 {
-    if ScrollMapPlayerGameInput__sinit != 0 { return 0; }
+    if jexc != 0 || ScrollMapPlayerGameInput__sinit != 0 { return 0; }
     ScrollMapPlayerGameInput__sinit = 1;
     PlayerGameInput__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__initFields(this: i64) -> i64 {
     ScrollMapPlayerGameInput__uset_inputProcessorArray(this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())));
     if jexc != 0 { return 0; }
     ScrollMapPlayerGameInput__uset_border(this, 150);
-    if jexc != 0 { return 0; }
-    ScrollMapPlayerGameInput__uset_isSingleKeyProcessing(this, jb(jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SINGLE_KEY_REPEAT_PRESS(InputFeatureFactory__s_getInstance_0()))) || jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SINGLE_KEY_PRESS(InputFeatureFactory__s_getInstance_0())))));
+    ScrollMapPlayerGameInput__uset_isSingleKeyProcessing(this, jb(jt(jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_SINGLE_KEY_REPEAT_PRESS(InputFeatureFactory__s_getInstance_0()))) || jt(jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_SINGLE_KEY_PRESS(InputFeatureFactory__s_getInstance_0())))));
     if jexc != 0 { return 0; }
     ScrollMapPlayerGameInput__uset_scrollMapEvent(this, ScrollMapEvent__new_1(this));
     if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__init_3(this: i64, p_geographicMapInterface: i64, p_list: i64, p_playerInputId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterface: i64 = p_geographicMapInterface;
     var l_list: i64 = p_list;
     var l_playerInputId: i64 = p_playerInputId;
         PlayerGameInput__init_3(this, l_list, BasicArrayListD__new_0(), l_playerInputId);
         if jexc != 0 { return 0; }
         ScrollMapPlayerGameInput__initFields(this);
+        if jexc != 0 { return 0; }
         jm_initInputProcessors_0(this);
         if jexc != 0 { return 0; }
         ScrollMapPlayerGameInput__uset_geographicMapInterface(this, l_geographicMapInterface);
@@ -52,12 +54,14 @@ recursive fn ScrollMapPlayerGameInput__init_3(this: i64, p_geographicMapInterfac
 }
 recursive fn ScrollMapPlayerGameInput__new_3(p_geographicMapInterface: i64, p_list: i64, p_playerInputId: i64) -> i64 {
     ScrollMapPlayerGameInput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ScrollMapPlayerGameInput, jsize_ScrollMapPlayerGameInput);
     ScrollMapPlayerGameInput__init_3(this, p_geographicMapInterface, p_list, p_playerInputId);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ScrollMapPlayerGameInput__m_move_2__pII(this: i64, p_dx: i64, p_dy: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
         var l_terrainTiledLayer: i64 = jm_getAllBinaryTiledLayer_0(ScrollMapPlayerGameInput__uget_geographicMapInterface(this));
@@ -71,6 +75,7 @@ recursive fn ScrollMapPlayerGameInput__m_move_2__pII(this: i64, p_dx: i64, p_dy:
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ScrollMapPlayerGameInput__uset_maxBottom(this, jm_getSpecialHeight_0(this));
         if jexc != 0 { return 0; }
         ScrollMapPlayerGameInput__uset_maxRight(this, jm_getSpecialWidth_0(this));
@@ -78,13 +83,16 @@ recursive fn ScrollMapPlayerGameInput__m_init_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_scrollMiddleX_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_terrainTiledLayer: i64 = jm_getAllBinaryTiledLayer_0(ScrollMapPlayerGameInput__uget_geographicMapInterface(this));
         if jexc != 0 { return 0; }
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
         jm_move_2__hII(this, ji(0 - jm_getXP_0(l_terrainTiledLayer)), 0);
         if jexc != 0 { return 0; }
-        if jt(jb(jm_getWidth_0(l_terrainTiledLayer) < jm_getLastWidth_0(l_displayInfo))) {
+        let jcond_N80100: i64 = jb(jm_getWidth_0(l_terrainTiledLayer) < jm_getLastWidth_0(l_displayInfo));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N80100) {
             var l_diffX: i64 = (jishr((ji(jm_getLastWidth_0(l_displayInfo) - jm_getWidth_0(l_terrainTiledLayer))), 1));
             if jexc != 0 { return 0; }
             jm_move_2__hII(this, ji(0 - l_diffX), 0);
@@ -98,6 +106,7 @@ recursive fn ScrollMapPlayerGameInput__m_scrollMiddleX_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_scrollY_1__pI(this: i64, p_anchor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anchor: i64 = p_anchor;
         var l_terrainTiledLayer: i64 = jm_getAllBinaryTiledLayer_0(ScrollMapPlayerGameInput__uget_geographicMapInterface(this));
         if jexc != 0 { return 0; }
@@ -127,42 +136,55 @@ recursive fn ScrollMapPlayerGameInput__m_scrollY_1__pI(this: i64, p_anchor: i64)
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_up_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_y: i64 = ji(jm_getYP_0(jm_getAllBinaryTiledLayer_0(ScrollMapPlayerGameInput__uget_geographicMapInterface(this))) - 10);
         if jexc != 0 { return 0; }
-        if jt(jm_keepOnMapMinY_1__hI(this, l_y)) {
+        let jcond_N81234: i64 = jm_keepOnMapMinY_1__hI(this, l_y);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N81234) {
             jm_move_2__hII(this, 0, (-10));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_down_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_y: i64 = ji(ji(0 - jm_getYP_0(jm_getAllBinaryTiledLayer_0(ScrollMapPlayerGameInput__uget_geographicMapInterface(this)))) + 10);
         if jexc != 0 { return 0; }
-        if jt(jm_keepOnMapMaxY_1__hI(this, l_y)) {
+        let jcond_N81423: i64 = jm_keepOnMapMaxY_1__hI(this, l_y);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N81423) {
             jm_move_2__hII(this, 0, 10);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_right_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_x: i64 = ji(jm_getYP_0(jm_getAllBinaryTiledLayer_0(ScrollMapPlayerGameInput__uget_geographicMapInterface(this))) + 10);
         if jexc != 0 { return 0; }
-        if jt(jm_keepOnMapMinX_1__hI(this, l_x)) {
+        let jcond_N81599: i64 = jm_keepOnMapMinX_1__hI(this, l_x);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N81599) {
             jm_move_2__hII(this, 10, 0);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_left_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_x: i64 = ji(ji(0 - jm_getYP_0(jm_getAllBinaryTiledLayer_0(ScrollMapPlayerGameInput__uget_geographicMapInterface(this)))) - 10);
         if jexc != 0 { return 0; }
-        if jt(jm_keepOnMapMaxX_1__hI(this, l_x)) {
+        let jcond_N81782: i64 = jm_keepOnMapMaxX_1__hI(this, l_x);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N81782) {
             jm_move_2__hII(this, (-10), 0);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_initInputProcessors_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jr_aset(ScrollMapPlayerGameInput__uget_inputProcessorArray(this), Canvas__sget_UP(), ScrollMapUpGameInputProcessor__new_1(this));
         if jexc != 0 { return 0; }
         jr_aset(ScrollMapPlayerGameInput__uget_inputProcessorArray(this), Canvas__sget_DOWN(), ScrollMapDownGameInputProcessor__new_1(this));
@@ -176,12 +198,14 @@ recursive fn ScrollMapPlayerGameInput__m_initInputProcessors_0(this: i64) -> i64
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_processInputKey_1__pI(this: i64, p_key: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
-        jm_processEvent_2__hUU(jr_aget(ScrollMapPlayerGameInput__uget_inputProcessorArray(this), l_key), AllBinaryGameLayerManager__s_getNullInstance_0(), GameKeyEvent__sget_NONE());
+        jm_processEvent_2__hOO(jr_aget(ScrollMapPlayerGameInput__uget_inputProcessorArray(this), l_key), AllBinaryGameLayerManager__s_getNullInstance_0(), GameKeyEvent__sget_NONE());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_processInput_1__pO(this: i64, p_layerManager: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerManager: i64 = p_layerManager;
         loop {
             var l_size: i64 = jm_size_0(ScrollMapPlayerGameInput__uget_inputList(this));
@@ -189,16 +213,16 @@ recursive fn ScrollMapPlayerGameInput__m_processInput_1__pO(this: i64, p_layerMa
             var l_key: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N82018 = true;
+                var jfirst_N82454 = true;
                 loop {
-                    if !jfirst_N82018 {
+                    if !jfirst_N82454 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N82018 = false;
+                    jfirst_N82454 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_gameKeyEvent: i64 = jm_get_1__hI(ScrollMapPlayerGameInput__uget_inputList(this), l_index);
                 if jexc != 0 { break; }
-                l_key = jm_getKey_0(l_gameKeyEvent);
+                jasg(l_key, jm_getKey_0(l_gameKeyEvent));
                 if jexc != 0 { break; }
                 jm_processInputKey_1__hI(this, l_key);
                 if jexc != 0 { break; }
@@ -217,18 +241,21 @@ recursive fn ScrollMapPlayerGameInput__m_processInput_1__pO(this: i64, p_layerMa
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(ScrollMapPlayerGameInput__uget_logUtil(this), jgetf_EXCEPTION(ScrollMapPlayerGameInput__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(ScrollMapPlayerGameInput__uget_gameInputStrings(this)), l_e);
+            jm_put_4__hSOSO(ScrollMapPlayerGameInput__uget_logUtil(this), jgetf_EXCEPTION(ScrollMapPlayerGameInput__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(ScrollMapPlayerGameInput__uget_gameInputStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_getSpecialHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_terrainTiledLayer: i64 = jm_getAllBinaryTiledLayer_0(ScrollMapPlayerGameInput__uget_geographicMapInterface(this));
         if jexc != 0 { return 0; }
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jm_getHeight_0(l_terrainTiledLayer) > jm_getLastHeight_0(l_displayInfo))) {
+        let jcond_N83034: i64 = jb(jm_getHeight_0(l_terrainTiledLayer) > jm_getLastHeight_0(l_displayInfo));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N83034) {
             return ji(jm_getHeight_0(l_terrainTiledLayer) - jm_getLastHeight_0(l_displayInfo));
         } else {
             return ji(ji(jm_getLastHeight_0(l_displayInfo) - jm_getHeight_0(l_terrainTiledLayer)) + jm_getCellHeight_0(l_terrainTiledLayer));
@@ -236,11 +263,14 @@ recursive fn ScrollMapPlayerGameInput__m_getSpecialHeight_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_getSpecialWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_terrainTiledLayer: i64 = jm_getAllBinaryTiledLayer_0(ScrollMapPlayerGameInput__uget_geographicMapInterface(this));
         if jexc != 0 { return 0; }
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jm_getWidth_0(l_terrainTiledLayer) > jm_getLastWidth_0(l_displayInfo))) {
+        let jcond_N83350: i64 = jb(jm_getWidth_0(l_terrainTiledLayer) > jm_getLastWidth_0(l_displayInfo));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N83350) {
             return ji(jm_getWidth_0(l_terrainTiledLayer) - jm_getLastWidth_0(l_displayInfo));
         } else {
             return ji(ji(jm_getLastWidth_0(l_displayInfo) - jm_getWidth_0(l_terrainTiledLayer)) + jm_getCellWidth_0(l_terrainTiledLayer));
@@ -248,6 +278,7 @@ recursive fn ScrollMapPlayerGameInput__m_getSpecialWidth_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_keepOnMapMaxY_1__pI(this: i64, p_newY: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_newY: i64 = p_newY;
         var l_y: i64 = jm_getYP_0(jm_getAllBinaryTiledLayer_0(ScrollMapPlayerGameInput__uget_geographicMapInterface(this)));
         if jexc != 0 { return 0; }
@@ -259,6 +290,7 @@ recursive fn ScrollMapPlayerGameInput__m_keepOnMapMaxY_1__pI(this: i64, p_newY: 
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_keepOnMapMinY_1__pI(this: i64, p_newY: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_newY: i64 = p_newY;
         var l_y: i64 = jm_getYP_0(jm_getAllBinaryTiledLayer_0(ScrollMapPlayerGameInput__uget_geographicMapInterface(this)));
         if jexc != 0 { return 0; }
@@ -270,6 +302,7 @@ recursive fn ScrollMapPlayerGameInput__m_keepOnMapMinY_1__pI(this: i64, p_newY: 
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_keepOnMapMaxX_1__pI(this: i64, p_newX: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_newX: i64 = p_newX;
         var l_x: i64 = jm_getXP_0(jm_getAllBinaryTiledLayer_0(ScrollMapPlayerGameInput__uget_geographicMapInterface(this)));
         if jexc != 0 { return 0; }
@@ -281,6 +314,7 @@ recursive fn ScrollMapPlayerGameInput__m_keepOnMapMaxX_1__pI(this: i64, p_newX: 
     return 0;
 }
 recursive fn ScrollMapPlayerGameInput__m_keepOnMapMinX_1__pI(this: i64, p_newX: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_newX: i64 = p_newX;
         var l_x: i64 = jm_getXP_0(jm_getAllBinaryTiledLayer_0(ScrollMapPlayerGameInput__uget_geographicMapInterface(this)));
         if jexc != 0 { return 0; }

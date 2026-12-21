@@ -19,39 +19,42 @@
 // jfield HighScoresCanvasLevelChangeInputProcessor displayInfoSingleton INSTRUCTIONS myFontProcessor anchor fontHeight
 var HighScoresCanvasLevelChangeInputProcessor__sinit: i64 = 0;
 recursive fn HighScoresCanvasLevelChangeInputProcessor__clinit() -> i64 {
-    if HighScoresCanvasLevelChangeInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || HighScoresCanvasLevelChangeInputProcessor__sinit != 0 { return 0; }
     HighScoresCanvasLevelChangeInputProcessor__sinit = 1;
     HighScoresCanvasInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoresCanvasLevelChangeInputProcessor__initFields(this: i64) -> i64 {
     HighScoresCanvasLevelChangeInputProcessor__uset_displayInfoSingleton(this, DisplayInfoSingleton__s_getInstance_0());
     if jexc != 0 { return 0; }
     HighScoresCanvasLevelChangeInputProcessor__uset_INSTRUCTIONS(this, jr_str("(Right = Next Track, Left = Previous Track)"));
-    if jexc != 0 { return 0; }
     HighScoresCanvasLevelChangeInputProcessor__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
     if jexc != 0 { return 0; }
     HighScoresCanvasLevelChangeInputProcessor__uset_anchor(this, Anchor__sget_TOP_LEFT());
     if jexc != 0 { return 0; }
     HighScoresCanvasLevelChangeInputProcessor__uset_fontHeight(this, 0);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoresCanvasLevelChangeInputProcessor__init_1(this: i64, p_highScoresCanvas: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_highScoresCanvas: i64 = p_highScoresCanvas;
         HighScoresCanvasInputProcessor__init_1(this, l_highScoresCanvas);
         if jexc != 0 { return 0; }
         HighScoresCanvasLevelChangeInputProcessor__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoresCanvasLevelChangeInputProcessor__new_1(p_highScoresCanvas: i64) -> i64 {
     HighScoresCanvasLevelChangeInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HighScoresCanvasLevelChangeInputProcessor, jsize_HighScoresCanvasLevelChangeInputProcessor);
     HighScoresCanvasLevelChangeInputProcessor__init_1(this, p_highScoresCanvas);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -62,28 +65,31 @@ recursive fn HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__p
     return 0;
 }
 recursive fn HighScoresCanvasLevelChangeInputProcessor__m_open_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_addListener_1__hO(GameKeyEventHandler__s_getInstance_0(), this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoresCanvasLevelChangeInputProcessor__m_close_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_removeListener_1__hO(GameKeyEventHandler__s_getInstance_0(), this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoresCanvasLevelChangeInputProcessor__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_list: i64 = jm_getGameKeyEventList_0(this);
         if jexc != 0 { return 0; }
         var l_size: i64 = jm_size_0(l_list);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N80030 = true;
+            var jfirst_N80090 = true;
             loop {
-                if !jfirst_N80030 {
+                if !jfirst_N80090 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N80030 = false;
+                jfirst_N80090 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_anyType: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -106,6 +112,7 @@ recursive fn HighScoresCanvasLevelChangeInputProcessor__m_update_0(this: i64) ->
     return 0;
 }
 recursive fn HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }

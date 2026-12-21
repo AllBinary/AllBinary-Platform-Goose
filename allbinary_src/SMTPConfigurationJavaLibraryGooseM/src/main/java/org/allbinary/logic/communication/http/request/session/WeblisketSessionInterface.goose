@@ -42,7 +42,7 @@
 // jabstract WeblisketSessionInterface setUserName_1
 var WeblisketSessionInterface__sinit: i64 = 0;
 recursive fn WeblisketSessionInterface__clinit() -> i64 {
-    if WeblisketSessionInterface__sinit != 0 { return 0; }
+    if jexc != 0 || WeblisketSessionInterface__sinit != 0 { return 0; }
     WeblisketSessionInterface__sinit = 1;
     return 0;
 }

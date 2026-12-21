@@ -19,11 +19,12 @@
 var MESSAGES__sinit: i64 = 0;
 var MESSAGES__sv_CONTACTADMIN: i64 = 0;
 recursive fn MESSAGES__sget_CONTACTADMIN() -> i64 { MESSAGES__clinit(); return MESSAGES__sv_CONTACTADMIN; }
-recursive fn MESSAGES__sset_CONTACTADMIN(v: i64) -> i64 { MESSAGES__clinit(); MESSAGES__sv_CONTACTADMIN = v; return v; }
+recursive fn MESSAGES__sset_CONTACTADMIN(v: i64) -> i64 { MESSAGES__clinit(); if jexc != 0 { return 0; } MESSAGES__sv_CONTACTADMIN = v; return v; }
 recursive fn MESSAGES__clinit() -> i64 {
-    if MESSAGES__sinit != 0 { return 0; }
+    if jexc != 0 || MESSAGES__sinit != 0 { return 0; }
     MESSAGES__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     MESSAGES__sv_CONTACTADMIN = jr_str("Please contact the administrator.");
     return 0;
 }
@@ -31,13 +32,16 @@ recursive fn MESSAGES__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MESSAGES__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MESSAGES__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MESSAGES__new_0() -> i64 {
     MESSAGES__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MESSAGES, jsize_MESSAGES);
     MESSAGES__init_0(this);
     if jexc != 0 { return 0; }

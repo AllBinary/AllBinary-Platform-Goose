@@ -19,167 +19,168 @@
 var AuthorizeNetData__sinit: i64 = 0;
 var AuthorizeNetData__sv_X_LOGIN: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_LOGIN() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_LOGIN; }
-recursive fn AuthorizeNetData__sset_X_LOGIN(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_LOGIN = v; return v; }
+recursive fn AuthorizeNetData__sset_X_LOGIN(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_LOGIN = v; return v; }
 var AuthorizeNetData__sv_X_TRAN_KEY: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_TRAN_KEY() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_TRAN_KEY; }
-recursive fn AuthorizeNetData__sset_X_TRAN_KEY(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_TRAN_KEY = v; return v; }
+recursive fn AuthorizeNetData__sset_X_TRAN_KEY(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_TRAN_KEY = v; return v; }
 var AuthorizeNetData__sv_X_VERSION: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_VERSION() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_VERSION; }
-recursive fn AuthorizeNetData__sset_X_VERSION(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_VERSION = v; return v; }
+recursive fn AuthorizeNetData__sset_X_VERSION(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_VERSION = v; return v; }
 var AuthorizeNetData__sv_X_TEST_REQUEST: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_TEST_REQUEST() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_TEST_REQUEST; }
-recursive fn AuthorizeNetData__sset_X_TEST_REQUEST(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_TEST_REQUEST = v; return v; }
+recursive fn AuthorizeNetData__sset_X_TEST_REQUEST(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_TEST_REQUEST = v; return v; }
 var AuthorizeNetData__sv_X_RELAY_RESPONSE: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_RELAY_RESPONSE() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_RELAY_RESPONSE; }
-recursive fn AuthorizeNetData__sset_X_RELAY_RESPONSE(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_RELAY_RESPONSE = v; return v; }
+recursive fn AuthorizeNetData__sset_X_RELAY_RESPONSE(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_RELAY_RESPONSE = v; return v; }
 var AuthorizeNetData__sv_X_DUPLICATE_WINDOW: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_DUPLICATE_WINDOW() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_DUPLICATE_WINDOW; }
-recursive fn AuthorizeNetData__sset_X_DUPLICATE_WINDOW(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_DUPLICATE_WINDOW = v; return v; }
+recursive fn AuthorizeNetData__sset_X_DUPLICATE_WINDOW(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_DUPLICATE_WINDOW = v; return v; }
 var AuthorizeNetData__sv_X_FIRST_NAME: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_FIRST_NAME() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_FIRST_NAME; }
-recursive fn AuthorizeNetData__sset_X_FIRST_NAME(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_FIRST_NAME = v; return v; }
+recursive fn AuthorizeNetData__sset_X_FIRST_NAME(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_FIRST_NAME = v; return v; }
 var AuthorizeNetData__sv_X_LAST_NAME: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_LAST_NAME() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_LAST_NAME; }
-recursive fn AuthorizeNetData__sset_X_LAST_NAME(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_LAST_NAME = v; return v; }
+recursive fn AuthorizeNetData__sset_X_LAST_NAME(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_LAST_NAME = v; return v; }
 var AuthorizeNetData__sv_X_COMPANY: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_COMPANY() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_COMPANY; }
-recursive fn AuthorizeNetData__sset_X_COMPANY(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_COMPANY = v; return v; }
+recursive fn AuthorizeNetData__sset_X_COMPANY(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_COMPANY = v; return v; }
 var AuthorizeNetData__sv_X_ADDRESS: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_ADDRESS() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_ADDRESS; }
-recursive fn AuthorizeNetData__sset_X_ADDRESS(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_ADDRESS = v; return v; }
+recursive fn AuthorizeNetData__sset_X_ADDRESS(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_ADDRESS = v; return v; }
 var AuthorizeNetData__sv_X_CITY: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_CITY() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_CITY; }
-recursive fn AuthorizeNetData__sset_X_CITY(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_CITY = v; return v; }
+recursive fn AuthorizeNetData__sset_X_CITY(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_CITY = v; return v; }
 var AuthorizeNetData__sv_X_STATE: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_STATE() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_STATE; }
-recursive fn AuthorizeNetData__sset_X_STATE(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_STATE = v; return v; }
+recursive fn AuthorizeNetData__sset_X_STATE(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_STATE = v; return v; }
 var AuthorizeNetData__sv_X_ZIP: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_ZIP() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_ZIP; }
-recursive fn AuthorizeNetData__sset_X_ZIP(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_ZIP = v; return v; }
+recursive fn AuthorizeNetData__sset_X_ZIP(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_ZIP = v; return v; }
 var AuthorizeNetData__sv_X_COUNTRY: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_COUNTRY() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_COUNTRY; }
-recursive fn AuthorizeNetData__sset_X_COUNTRY(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_COUNTRY = v; return v; }
+recursive fn AuthorizeNetData__sset_X_COUNTRY(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_COUNTRY = v; return v; }
 var AuthorizeNetData__sv_X_PHONE: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_PHONE() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_PHONE; }
-recursive fn AuthorizeNetData__sset_X_PHONE(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_PHONE = v; return v; }
+recursive fn AuthorizeNetData__sset_X_PHONE(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_PHONE = v; return v; }
 var AuthorizeNetData__sv_X_FAX: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_FAX() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_FAX; }
-recursive fn AuthorizeNetData__sset_X_FAX(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_FAX = v; return v; }
+recursive fn AuthorizeNetData__sset_X_FAX(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_FAX = v; return v; }
 var AuthorizeNetData__sv_X_CUST_ID: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_CUST_ID() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_CUST_ID; }
-recursive fn AuthorizeNetData__sset_X_CUST_ID(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_CUST_ID = v; return v; }
+recursive fn AuthorizeNetData__sset_X_CUST_ID(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_CUST_ID = v; return v; }
 var AuthorizeNetData__sv_X_CUSTOMER_IP: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_CUSTOMER_IP() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_CUSTOMER_IP; }
-recursive fn AuthorizeNetData__sset_X_CUSTOMER_IP(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_CUSTOMER_IP = v; return v; }
+recursive fn AuthorizeNetData__sset_X_CUSTOMER_IP(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_CUSTOMER_IP = v; return v; }
 var AuthorizeNetData__sv_X_CUSTOMER_TAX_ID: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_CUSTOMER_TAX_ID() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_CUSTOMER_TAX_ID; }
-recursive fn AuthorizeNetData__sset_X_CUSTOMER_TAX_ID(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_CUSTOMER_TAX_ID = v; return v; }
+recursive fn AuthorizeNetData__sset_X_CUSTOMER_TAX_ID(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_CUSTOMER_TAX_ID = v; return v; }
 var AuthorizeNetData__sv_X_EMAIL_CUSTOMER: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_EMAIL_CUSTOMER() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_EMAIL_CUSTOMER; }
-recursive fn AuthorizeNetData__sset_X_EMAIL_CUSTOMER(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_EMAIL_CUSTOMER = v; return v; }
+recursive fn AuthorizeNetData__sset_X_EMAIL_CUSTOMER(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_EMAIL_CUSTOMER = v; return v; }
 var AuthorizeNetData__sv_X_EMAIL: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_EMAIL() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_EMAIL; }
-recursive fn AuthorizeNetData__sset_X_EMAIL(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_EMAIL = v; return v; }
+recursive fn AuthorizeNetData__sset_X_EMAIL(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_EMAIL = v; return v; }
 var AuthorizeNetData__sv_X_EMAIL_MERCHANT: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_EMAIL_MERCHANT() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_EMAIL_MERCHANT; }
-recursive fn AuthorizeNetData__sset_X_EMAIL_MERCHANT(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_EMAIL_MERCHANT = v; return v; }
+recursive fn AuthorizeNetData__sset_X_EMAIL_MERCHANT(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_EMAIL_MERCHANT = v; return v; }
 var AuthorizeNetData__sv_X_INVOICE_NUM: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_INVOICE_NUM() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_INVOICE_NUM; }
-recursive fn AuthorizeNetData__sset_X_INVOICE_NUM(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_INVOICE_NUM = v; return v; }
+recursive fn AuthorizeNetData__sset_X_INVOICE_NUM(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_INVOICE_NUM = v; return v; }
 var AuthorizeNetData__sv_X_DESCRIPTION: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_DESCRIPTION() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_DESCRIPTION; }
-recursive fn AuthorizeNetData__sset_X_DESCRIPTION(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_DESCRIPTION = v; return v; }
+recursive fn AuthorizeNetData__sset_X_DESCRIPTION(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_DESCRIPTION = v; return v; }
 var AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_SHIP_TO_FIRST_NAME() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME; }
-recursive fn AuthorizeNetData__sset_X_SHIP_TO_FIRST_NAME(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME = v; return v; }
+recursive fn AuthorizeNetData__sset_X_SHIP_TO_FIRST_NAME(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME = v; return v; }
 var AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_SHIP_TO_LAST_NAME() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME; }
-recursive fn AuthorizeNetData__sset_X_SHIP_TO_LAST_NAME(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME = v; return v; }
+recursive fn AuthorizeNetData__sset_X_SHIP_TO_LAST_NAME(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME = v; return v; }
 var AuthorizeNetData__sv_X_SHIP_TO_COMPANY: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_SHIP_TO_COMPANY() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_SHIP_TO_COMPANY; }
-recursive fn AuthorizeNetData__sset_X_SHIP_TO_COMPANY(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_SHIP_TO_COMPANY = v; return v; }
+recursive fn AuthorizeNetData__sset_X_SHIP_TO_COMPANY(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_SHIP_TO_COMPANY = v; return v; }
 var AuthorizeNetData__sv_X_SHIP_TO_ADDRESS: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_SHIP_TO_ADDRESS() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_SHIP_TO_ADDRESS; }
-recursive fn AuthorizeNetData__sset_X_SHIP_TO_ADDRESS(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_SHIP_TO_ADDRESS = v; return v; }
+recursive fn AuthorizeNetData__sset_X_SHIP_TO_ADDRESS(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_SHIP_TO_ADDRESS = v; return v; }
 var AuthorizeNetData__sv_X_SHIP_TO_CITY: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_SHIP_TO_CITY() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_SHIP_TO_CITY; }
-recursive fn AuthorizeNetData__sset_X_SHIP_TO_CITY(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_SHIP_TO_CITY = v; return v; }
+recursive fn AuthorizeNetData__sset_X_SHIP_TO_CITY(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_SHIP_TO_CITY = v; return v; }
 var AuthorizeNetData__sv_X_SHIP_TO_STATE: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_SHIP_TO_STATE() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_SHIP_TO_STATE; }
-recursive fn AuthorizeNetData__sset_X_SHIP_TO_STATE(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_SHIP_TO_STATE = v; return v; }
+recursive fn AuthorizeNetData__sset_X_SHIP_TO_STATE(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_SHIP_TO_STATE = v; return v; }
 var AuthorizeNetData__sv_X_SHIP_TO_ZIP: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_SHIP_TO_ZIP() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_SHIP_TO_ZIP; }
-recursive fn AuthorizeNetData__sset_X_SHIP_TO_ZIP(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_SHIP_TO_ZIP = v; return v; }
+recursive fn AuthorizeNetData__sset_X_SHIP_TO_ZIP(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_SHIP_TO_ZIP = v; return v; }
 var AuthorizeNetData__sv_X_SHIP_TO_COUNTRY: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_SHIP_TO_COUNTRY() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_SHIP_TO_COUNTRY; }
-recursive fn AuthorizeNetData__sset_X_SHIP_TO_COUNTRY(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_SHIP_TO_COUNTRY = v; return v; }
+recursive fn AuthorizeNetData__sset_X_SHIP_TO_COUNTRY(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_SHIP_TO_COUNTRY = v; return v; }
 var AuthorizeNetData__sv_X_AMOUNT: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_AMOUNT() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_AMOUNT; }
-recursive fn AuthorizeNetData__sset_X_AMOUNT(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_AMOUNT = v; return v; }
+recursive fn AuthorizeNetData__sset_X_AMOUNT(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_AMOUNT = v; return v; }
 var AuthorizeNetData__sv_X_CURRENCY_CODE: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_CURRENCY_CODE() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_CURRENCY_CODE; }
-recursive fn AuthorizeNetData__sset_X_CURRENCY_CODE(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_CURRENCY_CODE = v; return v; }
+recursive fn AuthorizeNetData__sset_X_CURRENCY_CODE(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_CURRENCY_CODE = v; return v; }
 var AuthorizeNetData__sv_X_METHOD: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_METHOD() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_METHOD; }
-recursive fn AuthorizeNetData__sset_X_METHOD(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_METHOD = v; return v; }
+recursive fn AuthorizeNetData__sset_X_METHOD(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_METHOD = v; return v; }
 var AuthorizeNetData__sv_X_TYPE: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_TYPE() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_TYPE; }
-recursive fn AuthorizeNetData__sset_X_TYPE(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_TYPE = v; return v; }
+recursive fn AuthorizeNetData__sset_X_TYPE(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_TYPE = v; return v; }
 var AuthorizeNetData__sv_X_RECURRING_BILLING: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_RECURRING_BILLING() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_RECURRING_BILLING; }
-recursive fn AuthorizeNetData__sset_X_RECURRING_BILLING(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_RECURRING_BILLING = v; return v; }
+recursive fn AuthorizeNetData__sset_X_RECURRING_BILLING(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_RECURRING_BILLING = v; return v; }
 var AuthorizeNetData__sv_X_BANK_ABA_CODE: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_BANK_ABA_CODE() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_BANK_ABA_CODE; }
-recursive fn AuthorizeNetData__sset_X_BANK_ABA_CODE(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_BANK_ABA_CODE = v; return v; }
+recursive fn AuthorizeNetData__sset_X_BANK_ABA_CODE(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_BANK_ABA_CODE = v; return v; }
 var AuthorizeNetData__sv_X_BANK_ACCT_NUM: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_BANK_ACCT_NUM() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_BANK_ACCT_NUM; }
-recursive fn AuthorizeNetData__sset_X_BANK_ACCT_NUM(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_BANK_ACCT_NUM = v; return v; }
+recursive fn AuthorizeNetData__sset_X_BANK_ACCT_NUM(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_BANK_ACCT_NUM = v; return v; }
 var AuthorizeNetData__sv_X_BANK_ACCT_TYPE: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_BANK_ACCT_TYPE() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_BANK_ACCT_TYPE; }
-recursive fn AuthorizeNetData__sset_X_BANK_ACCT_TYPE(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_BANK_ACCT_TYPE = v; return v; }
+recursive fn AuthorizeNetData__sset_X_BANK_ACCT_TYPE(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_BANK_ACCT_TYPE = v; return v; }
 var AuthorizeNetData__sv_X_BANK_NAME: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_BANK_NAME() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_BANK_NAME; }
-recursive fn AuthorizeNetData__sset_X_BANK_NAME(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_BANK_NAME = v; return v; }
+recursive fn AuthorizeNetData__sset_X_BANK_NAME(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_BANK_NAME = v; return v; }
 var AuthorizeNetData__sv_X_BANK_ACCT_NAME: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_BANK_ACCT_NAME() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_BANK_ACCT_NAME; }
-recursive fn AuthorizeNetData__sset_X_BANK_ACCT_NAME(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_BANK_ACCT_NAME = v; return v; }
+recursive fn AuthorizeNetData__sset_X_BANK_ACCT_NAME(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_BANK_ACCT_NAME = v; return v; }
 var AuthorizeNetData__sv_X_ECHECK_TYPE: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_ECHECK_TYPE() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_ECHECK_TYPE; }
-recursive fn AuthorizeNetData__sset_X_ECHECK_TYPE(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_ECHECK_TYPE = v; return v; }
+recursive fn AuthorizeNetData__sset_X_ECHECK_TYPE(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_ECHECK_TYPE = v; return v; }
 var AuthorizeNetData__sv_X_CARD_NUM: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_CARD_NUM() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_CARD_NUM; }
-recursive fn AuthorizeNetData__sset_X_CARD_NUM(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_CARD_NUM = v; return v; }
+recursive fn AuthorizeNetData__sset_X_CARD_NUM(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_CARD_NUM = v; return v; }
 var AuthorizeNetData__sv_X_EXP_DATE: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_EXP_DATE() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_EXP_DATE; }
-recursive fn AuthorizeNetData__sset_X_EXP_DATE(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_EXP_DATE = v; return v; }
+recursive fn AuthorizeNetData__sset_X_EXP_DATE(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_EXP_DATE = v; return v; }
 var AuthorizeNetData__sv_X_CARD_CODE: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_CARD_CODE() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_CARD_CODE; }
-recursive fn AuthorizeNetData__sset_X_CARD_CODE(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_CARD_CODE = v; return v; }
+recursive fn AuthorizeNetData__sset_X_CARD_CODE(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_CARD_CODE = v; return v; }
 var AuthorizeNetData__sv_X_TRANS_ID: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_TRANS_ID() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_TRANS_ID; }
-recursive fn AuthorizeNetData__sset_X_TRANS_ID(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_TRANS_ID = v; return v; }
+recursive fn AuthorizeNetData__sset_X_TRANS_ID(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_TRANS_ID = v; return v; }
 var AuthorizeNetData__sv_X_AUTH_CODE: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_AUTH_CODE() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_AUTH_CODE; }
-recursive fn AuthorizeNetData__sset_X_AUTH_CODE(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_AUTH_CODE = v; return v; }
+recursive fn AuthorizeNetData__sset_X_AUTH_CODE(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_AUTH_CODE = v; return v; }
 var AuthorizeNetData__sv_X_PO_NUM: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_PO_NUM() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_PO_NUM; }
-recursive fn AuthorizeNetData__sset_X_PO_NUM(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_PO_NUM = v; return v; }
+recursive fn AuthorizeNetData__sset_X_PO_NUM(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_PO_NUM = v; return v; }
 var AuthorizeNetData__sv_X_TAX: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_TAX() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_TAX; }
-recursive fn AuthorizeNetData__sset_X_TAX(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_TAX = v; return v; }
+recursive fn AuthorizeNetData__sset_X_TAX(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_TAX = v; return v; }
 var AuthorizeNetData__sv_X_TAX_EXEMPT: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_TAX_EXEMPT() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_TAX_EXEMPT; }
-recursive fn AuthorizeNetData__sset_X_TAX_EXEMPT(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_TAX_EXEMPT = v; return v; }
+recursive fn AuthorizeNetData__sset_X_TAX_EXEMPT(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_TAX_EXEMPT = v; return v; }
 var AuthorizeNetData__sv_X_FREIGHT: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_FREIGHT() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_FREIGHT; }
-recursive fn AuthorizeNetData__sset_X_FREIGHT(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_FREIGHT = v; return v; }
+recursive fn AuthorizeNetData__sset_X_FREIGHT(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_FREIGHT = v; return v; }
 var AuthorizeNetData__sv_X_DUTY: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_DUTY() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_DUTY; }
-recursive fn AuthorizeNetData__sset_X_DUTY(v: i64) -> i64 { AuthorizeNetData__clinit(); AuthorizeNetData__sv_X_DUTY = v; return v; }
+recursive fn AuthorizeNetData__sset_X_DUTY(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_DUTY = v; return v; }
 recursive fn AuthorizeNetData__clinit() -> i64 {
-    if AuthorizeNetData__sinit != 0 { return 0; }
+    if jexc != 0 || AuthorizeNetData__sinit != 0 { return 0; }
     AuthorizeNetData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     AuthorizeNetData__sv_X_LOGIN = jr_str("x_login");
     AuthorizeNetData__sv_X_TRAN_KEY = jr_str("x_tran_key");
     AuthorizeNetData__sv_X_VERSION = jr_str("x_version");
@@ -239,13 +240,16 @@ recursive fn AuthorizeNetData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AuthorizeNetData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AuthorizeNetData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AuthorizeNetData__new_0() -> i64 {
     AuthorizeNetData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AuthorizeNetData, jsize_AuthorizeNetData);
     AuthorizeNetData__init_0(this);
     if jexc != 0 { return 0; }

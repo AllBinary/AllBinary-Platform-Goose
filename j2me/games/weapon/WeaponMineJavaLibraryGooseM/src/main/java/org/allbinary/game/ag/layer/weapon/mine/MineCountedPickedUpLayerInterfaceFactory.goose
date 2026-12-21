@@ -20,12 +20,13 @@
 var MineCountedPickedUpLayerInterfaceFactory__sinit: i64 = 0;
 var MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface: i64 = 0;
 recursive fn MineCountedPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface() -> i64 { MineCountedPickedUpLayerInterfaceFactory__clinit(); return MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface; }
-recursive fn MineCountedPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(v: i64) -> i64 { MineCountedPickedUpLayerInterfaceFactory__clinit(); MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = v; return v; }
+recursive fn MineCountedPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(v: i64) -> i64 { MineCountedPickedUpLayerInterfaceFactory__clinit(); if jexc != 0 { return 0; } MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = v; return v; }
 recursive fn MineCountedPickedUpLayerInterfaceFactory__clinit() -> i64 {
-    if MineCountedPickedUpLayerInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 || MineCountedPickedUpLayerInterfaceFactory__sinit != 0 { return 0; }
     MineCountedPickedUpLayerInterfaceFactory__sinit = 1;
     CountedPickedUpLayerInterfaceFactory__clinit();
-    MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(); if jexc != 0 { return 0; } MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jv; }
     return 0;
 }
 recursive fn MineCountedPickedUpLayerInterfaceFactory__initFields(this: i64) -> i64 {
@@ -39,18 +40,22 @@ recursive fn MineCountedPickedUpLayerInterfaceFactory__initFields(this: i64) -> 
 }
 recursive fn MineCountedPickedUpLayerInterfaceFactory__s_init_0() -> i64 {
     MineCountedPickedUpLayerInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
         MineCountedPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(MineCountedPickedUpLayerInterfaceFactory__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MineCountedPickedUpLayerInterfaceFactory__init_0(this: i64) -> i64 {
-        CountedPickedUpLayerInterfaceFactory__init_3(this, jgetf_MINE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_DROP_ICON_RESOURCE(MineWeaponResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_DROP_RESOURCE(MineWeaponResources__s_getInstance_0())), 0));
+    if jexc != 0 { return 0; }
+        CountedPickedUpLayerInterfaceFactory__init_3(this, jgetf_MINE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hOII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_DROP_ICON_RESOURCE(MineWeaponResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_DROP_RESOURCE(MineWeaponResources__s_getInstance_0())), 0));
         if jexc != 0 { return 0; }
         MineCountedPickedUpLayerInterfaceFactory__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MineCountedPickedUpLayerInterfaceFactory__new_0() -> i64 {
     MineCountedPickedUpLayerInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MineCountedPickedUpLayerInterfaceFactory, jsize_MineCountedPickedUpLayerInterfaceFactory);
     MineCountedPickedUpLayerInterfaceFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -58,14 +63,17 @@ recursive fn MineCountedPickedUpLayerInterfaceFactory__new_0() -> i64 {
 }
 recursive fn MineCountedPickedUpLayerInterfaceFactory__s_getInstance_0() -> i64 {
     MineCountedPickedUpLayerInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
         return MineCountedPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface();
     return 0;
 }
 recursive fn MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 3;
     return 0;
 }
 recursive fn MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this: i64, p_hashtable: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashtable: i64 = p_hashtable;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

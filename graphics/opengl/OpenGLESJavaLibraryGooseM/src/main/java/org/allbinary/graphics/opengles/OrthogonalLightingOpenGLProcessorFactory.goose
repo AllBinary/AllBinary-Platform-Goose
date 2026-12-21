@@ -20,12 +20,13 @@
 var OrthogonalLightingOpenGLProcessorFactory__sinit: i64 = 0;
 var OrthogonalLightingOpenGLProcessorFactory__sv_instance: i64 = 0;
 recursive fn OrthogonalLightingOpenGLProcessorFactory__sget_instance() -> i64 { OrthogonalLightingOpenGLProcessorFactory__clinit(); return OrthogonalLightingOpenGLProcessorFactory__sv_instance; }
-recursive fn OrthogonalLightingOpenGLProcessorFactory__sset_instance(v: i64) -> i64 { OrthogonalLightingOpenGLProcessorFactory__clinit(); OrthogonalLightingOpenGLProcessorFactory__sv_instance = v; return v; }
+recursive fn OrthogonalLightingOpenGLProcessorFactory__sset_instance(v: i64) -> i64 { OrthogonalLightingOpenGLProcessorFactory__clinit(); if jexc != 0 { return 0; } OrthogonalLightingOpenGLProcessorFactory__sv_instance = v; return v; }
 recursive fn OrthogonalLightingOpenGLProcessorFactory__clinit() -> i64 {
-    if OrthogonalLightingOpenGLProcessorFactory__sinit != 0 { return 0; }
+    if jexc != 0 || OrthogonalLightingOpenGLProcessorFactory__sinit != 0 { return 0; }
     OrthogonalLightingOpenGLProcessorFactory__sinit = 1;
     Object__clinit();
-    OrthogonalLightingOpenGLProcessorFactory__sv_instance = OrthogonalLightingOpenGLProcessorFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = OrthogonalLightingOpenGLProcessorFactory__new_0(); if jexc != 0 { return 0; } OrthogonalLightingOpenGLProcessorFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn OrthogonalLightingOpenGLProcessorFactory__initFields(this: i64) -> i64 {
@@ -36,12 +37,14 @@ recursive fn OrthogonalLightingOpenGLProcessorFactory__initFields(this: i64) -> 
     return 0;
 }
 recursive fn OrthogonalLightingOpenGLProcessorFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return OrthogonalLightingOpenGLProcessorFactory__initFields(this);
 }
 recursive fn OrthogonalLightingOpenGLProcessorFactory__new_0() -> i64 {
     OrthogonalLightingOpenGLProcessorFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OrthogonalLightingOpenGLProcessorFactory, jsize_OrthogonalLightingOpenGLProcessorFactory);
     OrthogonalLightingOpenGLProcessorFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -49,6 +52,7 @@ recursive fn OrthogonalLightingOpenGLProcessorFactory__new_0() -> i64 {
 }
 recursive fn OrthogonalLightingOpenGLProcessorFactory__s_getInstance_0() -> i64 {
     OrthogonalLightingOpenGLProcessorFactory__clinit();
+    if jexc != 0 { return 0; }
         return OrthogonalLightingOpenGLProcessorFactory__sget_instance();
     return 0;
 }

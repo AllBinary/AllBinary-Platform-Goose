@@ -20,7 +20,7 @@
 // jabstract MyCommandInterface removeAllCommands_0
 var MyCommandInterface__sinit: i64 = 0;
 recursive fn MyCommandInterface__clinit() -> i64 {
-    if MyCommandInterface__sinit != 0 { return 0; }
+    if jexc != 0 || MyCommandInterface__sinit != 0 { return 0; }
     MyCommandInterface__sinit = 1;
     return 0;
 }

@@ -20,48 +20,39 @@
 var CommonStateStrings__sinit: i64 = 0;
 var CommonStateStrings__sv_instance: i64 = 0;
 recursive fn CommonStateStrings__sget_instance() -> i64 { CommonStateStrings__clinit(); return CommonStateStrings__sv_instance; }
-recursive fn CommonStateStrings__sset_instance(v: i64) -> i64 { CommonStateStrings__clinit(); CommonStateStrings__sv_instance = v; return v; }
+recursive fn CommonStateStrings__sset_instance(v: i64) -> i64 { CommonStateStrings__clinit(); if jexc != 0 { return 0; } CommonStateStrings__sv_instance = v; return v; }
 recursive fn CommonStateStrings__clinit() -> i64 {
-    if CommonStateStrings__sinit != 0 { return 0; }
+    if jexc != 0 || CommonStateStrings__sinit != 0 { return 0; }
     CommonStateStrings__sinit = 1;
     Object__clinit();
-    CommonStateStrings__sv_instance = CommonStateStrings__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = CommonStateStrings__new_0(); if jexc != 0 { return 0; } CommonStateStrings__sv_instance = jv; }
     return 0;
 }
 recursive fn CommonStateStrings__initFields(this: i64) -> i64 {
     CommonStateStrings__uset_CONTEXT(this, jr_str("Context: "));
-    if jexc != 0 { return 0; }
     CommonStateStrings__uset_FINISH(this, jr_str("finish"));
-    if jexc != 0 { return 0; }
     CommonStateStrings__uset_CREATE(this, jr_str("onCreate"));
-    if jexc != 0 { return 0; }
     CommonStateStrings__uset_START(this, jr_str("onStart"));
-    if jexc != 0 { return 0; }
     CommonStateStrings__uset_RESTART(this, jr_str("onRestart"));
-    if jexc != 0 { return 0; }
     CommonStateStrings__uset_RESUME(this, jr_str("onResume"));
-    if jexc != 0 { return 0; }
     CommonStateStrings__uset_PAUSE(this, jr_str("onPause"));
-    if jexc != 0 { return 0; }
     CommonStateStrings__uset_STOP(this, jr_str("onStop"));
-    if jexc != 0 { return 0; }
     CommonStateStrings__uset_DESTROY(this, jr_str("onDestroy"));
-    if jexc != 0 { return 0; }
     CommonStateStrings__uset_BIND(this, jr_str("onBind"));
-    if jexc != 0 { return 0; }
     CommonStateStrings__uset_ON_SAVE_INSTANCE_STATE(this, jr_str("onSaveInstanceState"));
-    if jexc != 0 { return 0; }
     CommonStateStrings__uset_ON_START_COMMAND(this, jr_str("onStartCommand"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CommonStateStrings__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return CommonStateStrings__initFields(this);
 }
 recursive fn CommonStateStrings__new_0() -> i64 {
     CommonStateStrings__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CommonStateStrings, jsize_CommonStateStrings);
     CommonStateStrings__init_0(this);
     if jexc != 0 { return 0; }
@@ -69,6 +60,7 @@ recursive fn CommonStateStrings__new_0() -> i64 {
 }
 recursive fn CommonStateStrings__s_getInstance_0() -> i64 {
     CommonStateStrings__clinit();
+    if jexc != 0 { return 0; }
         return CommonStateStrings__sget_instance();
     return 0;
 }

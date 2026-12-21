@@ -19,43 +19,48 @@
 // jfield NoShippingModule commonStrings name description
 var NoShippingModule__sinit: i64 = 0;
 recursive fn NoShippingModule__clinit() -> i64 {
-    if NoShippingModule__sinit != 0 { return 0; }
+    if jexc != 0 || NoShippingModule__sinit != 0 { return 0; }
     NoShippingModule__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoShippingModule__initFields(this: i64) -> i64 {
     NoShippingModule__uset_commonStrings(this, CommonStrings__s_getInstance_0());
     if jexc != 0 { return 0; }
     NoShippingModule__uset_name(this, jr_str("No Shipping"));
-    if jexc != 0 { return 0; }
     NoShippingModule__uset_description(this, jr_str("This shipping method is for items that are not shipped."));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoShippingModule__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     NoShippingModule__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoShippingModule__new_0() -> i64 {
     NoShippingModule__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoShippingModule, jsize_NoShippingModule);
     NoShippingModule__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoShippingModule__m_getCost_1__pO(this: i64, p_order: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_order: i64 = p_order;
         return Money__new_0();
     return 0;
 }
 recursive fn NoShippingModule__m_getDescription_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return NoShippingModule__uget_description(this);
     return 0;
 }
 recursive fn NoShippingModule__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return NoShippingModule__uget_name(this);
     return 0;
 }

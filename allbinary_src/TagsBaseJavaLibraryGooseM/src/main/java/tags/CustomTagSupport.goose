@@ -19,9 +19,10 @@
 // jfield CustomTagSupport commonStrings tagStrings
 var CustomTagSupport__sinit: i64 = 0;
 recursive fn CustomTagSupport__clinit() -> i64 {
-    if CustomTagSupport__sinit != 0 { return 0; }
+    if jexc != 0 || CustomTagSupport__sinit != 0 { return 0; }
     CustomTagSupport__sinit = 1;
     TagSupport__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTagSupport__initFields(this: i64) -> i64 {
@@ -32,12 +33,14 @@ recursive fn CustomTagSupport__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CustomTagSupport__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     TagSupport__init_0(this);
     if jexc != 0 { return 0; }
     return CustomTagSupport__initFields(this);
 }
 recursive fn CustomTagSupport__new_0() -> i64 {
     CustomTagSupport__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CustomTagSupport, jsize_CustomTagSupport);
     CustomTagSupport__init_0(this);
     if jexc != 0 { return 0; }

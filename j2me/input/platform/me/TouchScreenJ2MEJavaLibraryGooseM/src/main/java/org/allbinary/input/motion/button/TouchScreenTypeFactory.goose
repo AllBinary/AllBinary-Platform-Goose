@@ -19,12 +19,13 @@
 var TouchScreenTypeFactory__sinit: i64 = 0;
 var TouchScreenTypeFactory__sv_instance: i64 = 0;
 recursive fn TouchScreenTypeFactory__sget_instance() -> i64 { TouchScreenTypeFactory__clinit(); return TouchScreenTypeFactory__sv_instance; }
-recursive fn TouchScreenTypeFactory__sset_instance(v: i64) -> i64 { TouchScreenTypeFactory__clinit(); TouchScreenTypeFactory__sv_instance = v; return v; }
+recursive fn TouchScreenTypeFactory__sset_instance(v: i64) -> i64 { TouchScreenTypeFactory__clinit(); if jexc != 0 { return 0; } TouchScreenTypeFactory__sv_instance = v; return v; }
 recursive fn TouchScreenTypeFactory__clinit() -> i64 {
-    if TouchScreenTypeFactory__sinit != 0 { return 0; }
+    if jexc != 0 || TouchScreenTypeFactory__sinit != 0 { return 0; }
     TouchScreenTypeFactory__sinit = 1;
     Object__clinit();
-    TouchScreenTypeFactory__sv_instance = TouchScreenTypeFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = TouchScreenTypeFactory__new_0(); if jexc != 0 { return 0; } TouchScreenTypeFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn TouchScreenTypeFactory__initFields(this: i64) -> i64 {
@@ -32,13 +33,16 @@ recursive fn TouchScreenTypeFactory__initFields(this: i64) -> i64 {
 }
 recursive fn TouchScreenTypeFactory__s_getInstance_0() -> i64 {
     TouchScreenTypeFactory__clinit();
+    if jexc != 0 { return 0; }
         return TouchScreenTypeFactory__sget_instance();
     return 0;
 }
 recursive fn TouchScreenTypeFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TouchScreenTypeFactory__initFields(this);
+    if jexc != 0 { return 0; }
         var l_touchScreenFactory: i64 = TouchScreenFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         jm_setTouch_1__hZ(l_touchScreenFactory, 1);
@@ -47,6 +51,7 @@ recursive fn TouchScreenTypeFactory__init_0(this: i64) -> i64 {
 }
 recursive fn TouchScreenTypeFactory__new_0() -> i64 {
     TouchScreenTypeFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TouchScreenTypeFactory, jsize_TouchScreenTypeFactory);
     TouchScreenTypeFactory__init_0(this);
     if jexc != 0 { return 0; }

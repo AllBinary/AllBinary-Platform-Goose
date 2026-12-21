@@ -19,9 +19,10 @@
 // jfield GraphicsException logUtil guiLog
 var GraphicsException__sinit: i64 = 0;
 recursive fn GraphicsException__clinit() -> i64 {
-    if GraphicsException__sinit != 0 { return 0; }
+    if jexc != 0 || GraphicsException__sinit != 0 { return 0; }
     GraphicsException__sinit = 1;
     Exception__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GraphicsException__initFields(this: i64) -> i64 {
@@ -32,12 +33,14 @@ recursive fn GraphicsException__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GraphicsException__init_3(this: i64, p_msg: i64, p_obj: i64, p_method: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_msg: i64 = p_msg;
     var l_obj: i64 = p_obj;
     var l_method: i64 = p_method;
         Exception__init_1(this, l_msg);
         if jexc != 0 { return 0; }
         GraphicsException__initFields(this);
+        if jexc != 0 { return 0; }
         loop {
             jm_showDialog_1__hS(GraphicsException__uget_guiLog(this), l_msg);
             if jexc != 0 { break; }
@@ -54,18 +57,21 @@ recursive fn GraphicsException__init_3(this: i64, p_msg: i64, p_obj: i64, p_meth
 }
 recursive fn GraphicsException__new_3(p_msg: i64, p_obj: i64, p_method: i64) -> i64 {
     GraphicsException__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GraphicsException, jsize_GraphicsException);
     GraphicsException__init_3(this, p_msg, p_obj, p_method);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GraphicsException__init_b_3(this: i64, p_msg: i64, p_className: i64, p_method: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_msg: i64 = p_msg;
     var l_className: i64 = p_className;
     var l_method: i64 = p_method;
         Exception__init_1(this, l_msg);
         if jexc != 0 { return 0; }
         GraphicsException__initFields(this);
+        if jexc != 0 { return 0; }
         loop {
             jm_showDialog_1__hS(GraphicsException__uget_guiLog(this), l_msg);
             if jexc != 0 { break; }
@@ -82,6 +88,7 @@ recursive fn GraphicsException__init_b_3(this: i64, p_msg: i64, p_className: i64
 }
 recursive fn GraphicsException__new_b_3(p_msg: i64, p_className: i64, p_method: i64) -> i64 {
     GraphicsException__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GraphicsException, jsize_GraphicsException);
     GraphicsException__init_b_3(this, p_msg, p_className, p_method);
     if jexc != 0 { return 0; }

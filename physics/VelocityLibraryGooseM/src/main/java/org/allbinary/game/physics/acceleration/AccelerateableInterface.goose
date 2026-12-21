@@ -19,7 +19,7 @@
 // jabstract AccelerateableInterface accelerate_1
 var AccelerateableInterface__sinit: i64 = 0;
 recursive fn AccelerateableInterface__clinit() -> i64 {
-    if AccelerateableInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AccelerateableInterface__sinit != 0 { return 0; }
     AccelerateableInterface__sinit = 1;
     return 0;
 }

@@ -19,24 +19,28 @@
 // jfield ScrollMapGameInputProcessor scrollMapPlayerGameInput
 var ScrollMapGameInputProcessor__sinit: i64 = 0;
 recursive fn ScrollMapGameInputProcessor__clinit() -> i64 {
-    if ScrollMapGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || ScrollMapGameInputProcessor__sinit != 0 { return 0; }
     ScrollMapGameInputProcessor__sinit = 1;
     GameInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScrollMapGameInputProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ScrollMapGameInputProcessor__init_1(this: i64, p_scrollMapPlayerGameInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_scrollMapPlayerGameInput: i64 = p_scrollMapPlayerGameInput;
     GameInputProcessor__init_0(this);
     if jexc != 0 { return 0; }
     ScrollMapGameInputProcessor__initFields(this);
+    if jexc != 0 { return 0; }
         ScrollMapGameInputProcessor__uset_scrollMapPlayerGameInput(this, l_scrollMapPlayerGameInput);
     return 0;
 }
 recursive fn ScrollMapGameInputProcessor__new_1(p_scrollMapPlayerGameInput: i64) -> i64 {
     ScrollMapGameInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ScrollMapGameInputProcessor, jsize_ScrollMapGameInputProcessor);
     ScrollMapGameInputProcessor__init_1(this, p_scrollMapPlayerGameInput);
     if jexc != 0 { return 0; }

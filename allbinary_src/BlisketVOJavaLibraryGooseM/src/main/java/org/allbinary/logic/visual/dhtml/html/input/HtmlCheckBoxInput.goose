@@ -18,22 +18,26 @@
 // jclass HtmlCheckBoxInput extends Object
 var HtmlCheckBoxInput__sinit: i64 = 0;
 recursive fn HtmlCheckBoxInput__clinit() -> i64 {
-    if HtmlCheckBoxInput__sinit != 0 { return 0; }
+    if jexc != 0 || HtmlCheckBoxInput__sinit != 0 { return 0; }
     HtmlCheckBoxInput__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlCheckBoxInput__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HtmlCheckBoxInput__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HtmlCheckBoxInput__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlCheckBoxInput__new_0() -> i64 {
     HtmlCheckBoxInput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HtmlCheckBoxInput, jsize_HtmlCheckBoxInput);
     HtmlCheckBoxInput__init_0(this);
     if jexc != 0 { return 0; }

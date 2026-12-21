@@ -19,9 +19,10 @@
 // jfield FileJDialog logUtil finishedListenerInterface jFileChooser1
 var FileJDialog__sinit: i64 = 0;
 recursive fn FileJDialog__clinit() -> i64 {
-    if FileJDialog__sinit != 0 { return 0; }
+    if jexc != 0 || FileJDialog__sinit != 0 { return 0; }
     FileJDialog__sinit = 1;
     JDialog__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FileJDialog__initFields(this: i64) -> i64 {
@@ -30,9 +31,11 @@ recursive fn FileJDialog__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FileJDialog__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         JDialog__init_0(this);
         if jexc != 0 { return 0; }
         FileJDialog__initFields(this);
+        if jexc != 0 { return 0; }
         jm_initComponents_0(this);
         if jexc != 0 { return 0; }
         jm_setMultiSelectionEnabled_1__hZ(jm_getJFileChooser1_0(this), 1);
@@ -41,17 +44,20 @@ recursive fn FileJDialog__init_0(this: i64) -> i64 {
 }
 recursive fn FileJDialog__new_0() -> i64 {
     FileJDialog__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FileJDialog, jsize_FileJDialog);
     FileJDialog__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FileJDialog__init_2(this: i64, p_parent: i64, p_modal: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_parent: i64 = p_parent;
     var l_modal: i64 = p_modal;
         JDialog__init_2(this, l_parent, l_modal);
         if jexc != 0 { return 0; }
         FileJDialog__initFields(this);
+        if jexc != 0 { return 0; }
         jm_initComponents_0(this);
         if jexc != 0 { return 0; }
         jm_setMultiSelectionEnabled_1__hZ(jm_getJFileChooser1_0(this), 1);
@@ -60,20 +66,23 @@ recursive fn FileJDialog__init_2(this: i64, p_parent: i64, p_modal: i64) -> i64 
 }
 recursive fn FileJDialog__new_2(p_parent: i64, p_modal: i64) -> i64 {
     FileJDialog__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FileJDialog, jsize_FileJDialog);
     FileJDialog__init_2(this, p_parent, p_modal);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FileJDialog__m_addFinishedListener_1__pO(this: i64, p_finishedListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_finishedListenerInterface: i64 = p_finishedListenerInterface;
         FileJDialog__uset_finishedListenerInterface(this, l_finishedListenerInterface);
     return 0;
 }
 recursive fn FileJDialog__m_initComponents_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         FileJDialog__uset_jFileChooser1(this, JFileChooser__new_0());
         if jexc != 0 { return 0; }
-        FileJDialog__u_setDefaultCloseOperation_1__hU(this, WindowConstants__sget_DISPOSE_ON_CLOSE());
+        FileJDialog__u_setDefaultCloseOperation_1__hI(this, WindowConstants__sget_DISPOSE_ON_CLOSE());
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(FileJDialog__uget_jFileChooser1(this), FileJDialog_1__new_1(this));
         if jexc != 0 { return 0; }
@@ -90,17 +99,24 @@ recursive fn FileJDialog__m_initComponents_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn FileJDialog__m_jFileChooser1ActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-        jm_putF_3__hSOS(FileJDialog__uget_logUtil(this), jr_concat(jr_str("Starting Action Command: "), jr_strOf(jm_getActionCommand_0(l_evt))), this, jr_str("ActionPerformed"));
+        jm_putF_3__hSOS(FileJDialog__uget_logUtil(this), jr_concat(jr_str("Starting Action Command: "), jm_getActionCommand_0(l_evt)), this, jr_str("ActionPerformed"));
         if jexc != 0 { return 0; }
         var l_files: i64 = jm_getSelectedFiles_0(jm_getJFileChooser1_0(this));
         if jexc != 0 { return 0; }
-        if jt(jb(jm_getActionCommand_0(l_evt) == jgetf_CANCEL_SELECTION(jm_getJFileChooser1_0(this)))) {
+        let jcond_N73238: i64 = jb(jm_getActionCommand_0(l_evt) == jgetf_CANCEL_SELECTION(jm_getJFileChooser1_0(this)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N73238) {
             jm_setVisible_1__hZ(this, 0);
             if jexc != 0 { return 0; }
         }
-        if jt(jb(jm_getActionCommand_0(l_evt) == jgetf_APPROVE_SELECTION(jm_getJFileChooser1_0(this)))) {
-            if jt(jb(jt(jb(l_files != 0)) && jt(jb(jr_alen(l_files) > 0)))) {
+        let jcond_N73325: i64 = jb(jm_getActionCommand_0(l_evt) == jgetf_APPROVE_SELECTION(jm_getJFileChooser1_0(this)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N73325) {
+            let jcond_N73383: i64 = jb(jt(jb(l_files != 0)) && jt(jb(jr_alen(l_files) > 0)));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73383) {
                 jm_onFiles_1__hA(FileJDialog__uget_finishedListenerInterface(this), l_files);
                 if jexc != 0 { return 0; }
             }
@@ -109,16 +125,19 @@ recursive fn FileJDialog__m_jFileChooser1ActionPerformed_1__pO(this: i64, p_evt:
 }
 recursive fn FileJDialog__s_main_1__pA(p_args: i64) -> i64 {
     FileJDialog__clinit();
+    if jexc != 0 { return 0; }
     var l_args: i64 = p_args;
         EventQueue__s_invokeLater_1__hO(FileJDialog_2__new_1(0));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FileJDialog__m_getJFileChooser1_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return FileJDialog__uget_jFileChooser1(this);
     return 0;
 }
 recursive fn FileJDialog__m_setJFileChooser1_1__pO(this: i64, p_jFileChooser1: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_jFileChooser1: i64 = p_jFileChooser1;
         FileJDialog__uset_jFileChooser1(this, l_jFileChooser1);
     return 0;
@@ -132,6 +151,7 @@ recursive fn FileJDialog_1__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FileJDialog_1__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FileJDialog_1, jsize_FileJDialog_1);
     FileJDialog_1__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -141,8 +161,9 @@ recursive fn FileJDialog_1__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn FileJDialog_1__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU(this, l_evt);
+                FileJDialog_1__u_jFileChooser1ActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -155,6 +176,7 @@ recursive fn FileJDialog_2__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FileJDialog_2__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FileJDialog_2, jsize_FileJDialog_2);
     FileJDialog_2__uset_jouter(this, p_jouter);
     ARunnable__init_0(this);
@@ -164,6 +186,7 @@ recursive fn FileJDialog_2__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn FileJDialog_2__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
                 jm_setVisible_1__hZ(FileJDialog__new_2(JFrame__new_0(), 1), 1);
                 if jexc != 0 { return 0; }
     return 0;

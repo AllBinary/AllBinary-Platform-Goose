@@ -20,12 +20,13 @@
 var PCKeyFactory__sinit: i64 = 0;
 var PCKeyFactory__sv_SINGLETON: i64 = 0;
 recursive fn PCKeyFactory__sget_SINGLETON() -> i64 { PCKeyFactory__clinit(); return PCKeyFactory__sv_SINGLETON; }
-recursive fn PCKeyFactory__sset_SINGLETON(v: i64) -> i64 { PCKeyFactory__clinit(); PCKeyFactory__sv_SINGLETON = v; return v; }
+recursive fn PCKeyFactory__sset_SINGLETON(v: i64) -> i64 { PCKeyFactory__clinit(); if jexc != 0 { return 0; } PCKeyFactory__sv_SINGLETON = v; return v; }
 recursive fn PCKeyFactory__clinit() -> i64 {
-    if PCKeyFactory__sinit != 0 { return 0; }
+    if jexc != 0 || PCKeyFactory__sinit != 0 { return 0; }
     PCKeyFactory__sinit = 1;
     Object__clinit();
-    PCKeyFactory__sv_SINGLETON = PCKeyFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = PCKeyFactory__new_0(); if jexc != 0 { return 0; } PCKeyFactory__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn PCKeyFactory__initFields(this: i64) -> i64 {
@@ -166,13 +167,9 @@ recursive fn PCKeyFactory__initFields(this: i64) -> i64 {
     PCKeyFactory__uset_DPAD_RIGHT(this, PCGameKey__new_2(39, jgetf_RIGHT(CommonPhoneStrings__s_getInstance_0())));
     if jexc != 0 { return 0; }
     PCKeyFactory__uset_DPAD_UP2(this, PCKeyFactory__uget_DPAD_UP(this));
-    if jexc != 0 { return 0; }
     PCKeyFactory__uset_DPAD_DOWN2(this, PCKeyFactory__uget_DPAD_DOWN(this));
-    if jexc != 0 { return 0; }
     PCKeyFactory__uset_DPAD_LEFT2(this, PCKeyFactory__uget_DPAD_LEFT(this));
-    if jexc != 0 { return 0; }
     PCKeyFactory__uset_DPAD_RIGHT2(this, PCKeyFactory__uget_DPAD_RIGHT(this));
-    if jexc != 0 { return 0; }
     PCKeyFactory__uset_COMMA(this, PCGameKey__new_2(44, jr_str("COMMA")));
     if jexc != 0 { return 0; }
     PCKeyFactory__uset_SPACE(this, PCGameKey__new_2(32, jr_str("SPACE")));
@@ -192,12 +189,14 @@ recursive fn PCKeyFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PCKeyFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return PCKeyFactory__initFields(this);
 }
 recursive fn PCKeyFactory__new_0() -> i64 {
     PCKeyFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PCKeyFactory, jsize_PCKeyFactory);
     PCKeyFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -205,10 +204,12 @@ recursive fn PCKeyFactory__new_0() -> i64 {
 }
 recursive fn PCKeyFactory__s_getInstance_0() -> i64 {
     PCKeyFactory__clinit();
+    if jexc != 0 { return 0; }
         return PCKeyFactory__sget_SINGLETON();
     return 0;
 }
 recursive fn PCKeyFactory__m_isSubmission_1__pO(this: i64, p_input: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
         if jt(jb(l_input == PCKeyFactory__uget_ENTER(this))) {
             return 1;
@@ -217,6 +218,7 @@ recursive fn PCKeyFactory__m_isSubmission_1__pO(this: i64, p_input: i64) -> i64 
     return 0;
 }
 recursive fn PCKeyFactory__m_isDelete_1__pO(this: i64, p_input: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
         if jt(jb(l_input == PCKeyFactory__uget_DEL(this))) {
             return 1;
@@ -225,6 +227,7 @@ recursive fn PCKeyFactory__m_isDelete_1__pO(this: i64, p_input: i64) -> i64 {
     return 0;
 }
 recursive fn PCKeyFactory__m_isBackSpace_1__pO(this: i64, p_input: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
         if jt(jb(l_input == PCKeyFactory__uget_BACK_SPACE(this))) {
             return 1;
@@ -233,6 +236,7 @@ recursive fn PCKeyFactory__m_isBackSpace_1__pO(this: i64, p_input: i64) -> i64 {
     return 0;
 }
 recursive fn PCKeyFactory__m_isUp_1__pO(this: i64, p_input: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
         if jt(jb(jt(jb(l_input == PCKeyFactory__uget_DPAD_UP(this))) || jt(jb(l_input == PCKeyFactory__uget_DPAD_UP2(this))))) {
             return 1;
@@ -241,6 +245,7 @@ recursive fn PCKeyFactory__m_isUp_1__pO(this: i64, p_input: i64) -> i64 {
     return 0;
 }
 recursive fn PCKeyFactory__m_isDown_1__pO(this: i64, p_input: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
         if jt(jb(jt(jb(l_input == PCKeyFactory__uget_DPAD_DOWN(this))) || jt(jb(l_input == PCKeyFactory__uget_DPAD_DOWN2(this))))) {
             return 1;
@@ -249,6 +254,7 @@ recursive fn PCKeyFactory__m_isDown_1__pO(this: i64, p_input: i64) -> i64 {
     return 0;
 }
 recursive fn PCKeyFactory__m_isLeft_1__pO(this: i64, p_input: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
         if jt(jb(jt(jb(l_input == PCKeyFactory__uget_DPAD_LEFT(this))) || jt(jb(l_input == PCKeyFactory__uget_DPAD_LEFT2(this))))) {
             return 1;
@@ -257,6 +263,7 @@ recursive fn PCKeyFactory__m_isLeft_1__pO(this: i64, p_input: i64) -> i64 {
     return 0;
 }
 recursive fn PCKeyFactory__m_isRight_1__pO(this: i64, p_input: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
         if jt(jb(jt(jb(l_input == PCKeyFactory__uget_DPAD_RIGHT(this))) || jt(jb(l_input == PCKeyFactory__uget_DPAD_RIGHT2(this))))) {
             return 1;
@@ -265,6 +272,7 @@ recursive fn PCKeyFactory__m_isRight_1__pO(this: i64, p_input: i64) -> i64 {
     return 0;
 }
 recursive fn PCKeyFactory__m_isEnter_1__pO(this: i64, p_input: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
         if jt(jb(l_input == PCKeyFactory__uget_ENTER(this))) {
             return 1;

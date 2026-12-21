@@ -19,15 +19,17 @@
 // jfield AllBinaryAdjustedSpriteRotationAnimation dx dy
 var AllBinaryAdjustedSpriteRotationAnimation__sinit: i64 = 0;
 recursive fn AllBinaryAdjustedSpriteRotationAnimation__clinit() -> i64 {
-    if AllBinaryAdjustedSpriteRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || AllBinaryAdjustedSpriteRotationAnimation__sinit != 0 { return 0; }
     AllBinaryAdjustedSpriteRotationAnimation__sinit = 1;
     AllBinarySpriteRotationAnimation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryAdjustedSpriteRotationAnimation__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AllBinaryAdjustedSpriteRotationAnimation__init_5(this: i64, p_sprite: i64, p_image: i64, p_dx: i64, p_dy: i64, p_animationBehavior: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sprite: i64 = p_sprite;
     var l_image: i64 = p_image;
     var l_dx: i64 = p_dx;
@@ -36,18 +38,21 @@ recursive fn AllBinaryAdjustedSpriteRotationAnimation__init_5(this: i64, p_sprit
         AllBinarySpriteRotationAnimation__init_3(this, l_sprite, l_image, l_animationBehavior);
         if jexc != 0 { return 0; }
         AllBinaryAdjustedSpriteRotationAnimation__initFields(this);
+        if jexc != 0 { return 0; }
         AllBinaryAdjustedSpriteRotationAnimation__uset_dx(this, l_dx);
         AllBinaryAdjustedSpriteRotationAnimation__uset_dy(this, l_dy);
     return 0;
 }
 recursive fn AllBinaryAdjustedSpriteRotationAnimation__new_5(p_sprite: i64, p_image: i64, p_dx: i64, p_dy: i64, p_animationBehavior: i64) -> i64 {
     AllBinaryAdjustedSpriteRotationAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AllBinaryAdjustedSpriteRotationAnimation, jsize_AllBinaryAdjustedSpriteRotationAnimation);
     AllBinaryAdjustedSpriteRotationAnimation__init_5(this, p_sprite, p_image, p_dx, p_dy, p_animationBehavior);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(this: i64, p_g: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_g: i64 = p_g;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

@@ -20,42 +20,47 @@
 var XmlDocumentHelper__sinit: i64 = 0;
 var XmlDocumentHelper__sv_instance: i64 = 0;
 recursive fn XmlDocumentHelper__sget_instance() -> i64 { XmlDocumentHelper__clinit(); return XmlDocumentHelper__sv_instance; }
-recursive fn XmlDocumentHelper__sset_instance(v: i64) -> i64 { XmlDocumentHelper__clinit(); XmlDocumentHelper__sv_instance = v; return v; }
+recursive fn XmlDocumentHelper__sset_instance(v: i64) -> i64 { XmlDocumentHelper__clinit(); if jexc != 0 { return 0; } XmlDocumentHelper__sv_instance = v; return v; }
 recursive fn XmlDocumentHelper__clinit() -> i64 {
-    if XmlDocumentHelper__sinit != 0 { return 0; }
+    if jexc != 0 || XmlDocumentHelper__sinit != 0 { return 0; }
     XmlDocumentHelper__sinit = 1;
     Object__clinit();
-    XmlDocumentHelper__sv_instance = XmlDocumentHelper__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = XmlDocumentHelper__new_0(); if jexc != 0 { return 0; } XmlDocumentHelper__sv_instance = jv; }
     return 0;
 }
 recursive fn XmlDocumentHelper__initFields(this: i64) -> i64 {
     XmlDocumentHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     XmlDocumentHelper__uset_INDENT_NUMBER(this, jr_str("indent-number"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn XmlDocumentHelper__s_getInstance_0() -> i64 {
     XmlDocumentHelper__clinit();
+    if jexc != 0 { return 0; }
         return XmlDocumentHelper__sget_instance();
     return 0;
 }
 recursive fn XmlDocumentHelper__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     XmlDocumentHelper__initFields(this);
+    if jexc != 0 { return 0; }
         jm_init_2__hIZ(this, 4, 1);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn XmlDocumentHelper__new_0() -> i64 {
     XmlDocumentHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_XmlDocumentHelper, jsize_XmlDocumentHelper);
     XmlDocumentHelper__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn XmlDocumentHelper__m_init_2__pIZ(this: i64, p_indent: i64, p_ignoreDeclaration: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_indent: i64 = p_indent;
     var l_ignoreDeclaration: i64 = p_ignoreDeclaration;
         XmlDocumentHelper__uset_indent(this, l_indent);
@@ -63,6 +68,7 @@ recursive fn XmlDocumentHelper__m_init_2__pIZ(this: i64, p_indent: i64, p_ignore
     return 0;
 }
 recursive fn XmlDocumentHelper__m_createTransformer_2__pIZ(this: i64, p_indent: i64, p_ignoreDeclaration: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_indent: i64 = p_indent;
     var l_ignoreDeclaration: i64 = p_ignoreDeclaration;
         var l_booleanFactory: i64 = BooleanFactory__s_getInstance_0();
@@ -70,7 +76,7 @@ recursive fn XmlDocumentHelper__m_createTransformer_2__pIZ(this: i64, p_indent: 
         var l_transformerFactory: i64 = jm_newTransformerFactory_0(XslHelper__s_getInstance_0());
         if jexc != 0 { return 0; }
         loop {
-            jm_setAttribute_2__hSI(l_transformerFactory, XmlDocumentHelper__uget_INDENT_NUMBER(this), l_indent);
+            jm_setAttribute_2__hSO(l_transformerFactory, XmlDocumentHelper__uget_INDENT_NUMBER(this), Integer__s_valueOf_1(l_indent));
             if jexc != 0 { break; }
             break;
         }
@@ -81,9 +87,9 @@ recursive fn XmlDocumentHelper__m_createTransformer_2__pIZ(this: i64, p_indent: 
         if jexc != 0 { return 0; }
         var l_transformer: i64 = jm_newTransformer_0(l_transformerFactory);
         if jexc != 0 { return 0; }
-        jm_setOutputProperty_2__hUS(l_transformer, OutputKeys__sget_ENCODING(), jgetf_UTF_8(CharacterSetData__s_getInstance_0()));
+        jm_setOutputProperty_2__hSS(l_transformer, OutputKeys__sget_ENCODING(), jgetf_UTF_8(CharacterSetData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_setOutputProperty_2__hUU(l_transformer, OutputKeys__sget_OMIT_XML_DECLARATION(), (if jt(l_ignoreDeclaration) { jgetf_YES(l_booleanFactory) } else { jgetf_NO(l_booleanFactory) }));
+        jm_setOutputProperty_2__hSS(l_transformer, OutputKeys__sget_OMIT_XML_DECLARATION(), (if jt(l_ignoreDeclaration) { jgetf_YES(l_booleanFactory) } else { jgetf_NO(l_booleanFactory) }));
         if jexc != 0 { return 0; }
         jm_setOutputProperty_2__hSS(l_transformer, OutputKeys__sget_INDENT(), jgetf_YES(l_booleanFactory));
         if jexc != 0 { return 0; }
@@ -91,6 +97,7 @@ recursive fn XmlDocumentHelper__m_createTransformer_2__pIZ(this: i64, p_indent: 
     return 0;
 }
 recursive fn XmlDocumentHelper__m_createTransformer_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_currentIndent: i64 = 0;
         var l_currentIgnoreDeclaration: i64 = 0;
         if true {
@@ -101,11 +108,13 @@ recursive fn XmlDocumentHelper__m_createTransformer_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn XmlDocumentHelper__m_format_1__pS(this: i64, p_xmlString: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_xmlString: i64 = p_xmlString;
         return jm_formatWithTransformer_2__hSO(this, l_xmlString, jm_createTransformer_0(this));
     return 0;
 }
 recursive fn XmlDocumentHelper__m_formatWithTransformer_2__pSO(this: i64, p_xmlString: i64, p_transformer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_xmlString: i64 = p_xmlString;
     var l_transformer: i64 = p_transformer;
         var l_src: i64 = InputSource__new_1(StringReader__new_1(l_xmlString));
@@ -121,6 +130,7 @@ recursive fn XmlDocumentHelper__m_formatWithTransformer_2__pSO(this: i64, p_xmlS
 }
 recursive fn XmlDocumentHelper__s_toString_1__pO(p_document: i64) -> i64 {
     XmlDocumentHelper__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         loop {
             var l_domSource: i64 = DOMSource__new_1(l_document);
@@ -135,7 +145,7 @@ recursive fn XmlDocumentHelper__s_toString_1__pO(p_document: i64) -> i64 {
             if jexc != 0 { break; }
             jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult);
             if jexc != 0 { break; }
-            return jm_toString_0(l_byteArrayOutputStream);
+            if true { let jrv: i64 = jm_toString_0(l_byteArrayOutputStream); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {

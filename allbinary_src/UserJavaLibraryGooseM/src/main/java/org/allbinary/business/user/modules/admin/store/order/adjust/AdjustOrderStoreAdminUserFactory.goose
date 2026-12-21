@@ -18,32 +18,38 @@
 // jclass AdjustOrderStoreAdminUserFactory extends Object implements UserFactoryInterface
 var AdjustOrderStoreAdminUserFactory__sinit: i64 = 0;
 recursive fn AdjustOrderStoreAdminUserFactory__clinit() -> i64 {
-    if AdjustOrderStoreAdminUserFactory__sinit != 0 { return 0; }
+    if jexc != 0 || AdjustOrderStoreAdminUserFactory__sinit != 0 { return 0; }
     AdjustOrderStoreAdminUserFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdjustOrderStoreAdminUserFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AdjustOrderStoreAdminUserFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AdjustOrderStoreAdminUserFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdjustOrderStoreAdminUserFactory__new_0() -> i64 {
     AdjustOrderStoreAdminUserFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdjustOrderStoreAdminUserFactory, jsize_AdjustOrderStoreAdminUserFactory);
     AdjustOrderStoreAdminUserFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdjustOrderStoreAdminUserFactory__m_getInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdjustOrderStoreAdminUser__new_0();
     return 0;
 }
 recursive fn AdjustOrderStoreAdminUserFactory__m_getInstance_1__pO(this: i64, p_hashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
         return AdjustOrderStoreAdminUser__new_1(l_hashMap);
     return 0;

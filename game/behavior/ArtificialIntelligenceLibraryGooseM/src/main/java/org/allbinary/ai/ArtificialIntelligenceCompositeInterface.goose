@@ -19,7 +19,7 @@
 // jabstract ArtificialIntelligenceCompositeInterface getArtificialIntelligenceInterface_0
 var ArtificialIntelligenceCompositeInterface__sinit: i64 = 0;
 recursive fn ArtificialIntelligenceCompositeInterface__clinit() -> i64 {
-    if ArtificialIntelligenceCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ArtificialIntelligenceCompositeInterface__sinit != 0 { return 0; }
     ArtificialIntelligenceCompositeInterface__sinit = 1;
     return 0;
 }

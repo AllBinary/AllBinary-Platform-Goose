@@ -19,7 +19,7 @@
 // jabstract TransformInfoFactoryInterface getInstance_3
 var TransformInfoFactoryInterface__sinit: i64 = 0;
 recursive fn TransformInfoFactoryInterface__clinit() -> i64 {
-    if TransformInfoFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInfoFactoryInterface__sinit != 0 { return 0; }
     TransformInfoFactoryInterface__sinit = 1;
     return 0;
 }

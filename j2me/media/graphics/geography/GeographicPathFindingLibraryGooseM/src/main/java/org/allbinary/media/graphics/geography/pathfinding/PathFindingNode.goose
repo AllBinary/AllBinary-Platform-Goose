@@ -19,9 +19,10 @@
 // jfield PathFindingNode parent geographicMapCellPosition
 var PathFindingNode__sinit: i64 = 0;
 recursive fn PathFindingNode__clinit() -> i64 {
-    if PathFindingNode__sinit != 0 { return 0; }
+    if jexc != 0 || PathFindingNode__sinit != 0 { return 0; }
     PathFindingNode__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PathFindingNode__initFields(this: i64) -> i64 {
@@ -32,15 +33,19 @@ recursive fn PathFindingNode__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PathFindingNode__init_2(this: i64, p_parent: i64, p_geographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_parent: i64 = p_parent;
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PathFindingNode__initFields(this);
+    if jexc != 0 { return 0; }
         PathFindingNode__uset_parent(this, l_parent);
         jm_setGeographicMapCellPositionP_1__hO(this, l_geographicMapCellPosition);
         if jexc != 0 { return 0; }
-        if jt(jb(PathFindingNode__uget_geographicMapCellPosition(this) == SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())) {
+        let jcond_N67114: i64 = jb(PathFindingNode__uget_geographicMapCellPosition(this) == SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67114) {
             jthrow(Exception__new_1(jr_str("No GeographicMapCellPosition")));
             if jexc != 0 { return 0; }
         }
@@ -48,21 +53,25 @@ recursive fn PathFindingNode__init_2(this: i64, p_parent: i64, p_geographicMapCe
 }
 recursive fn PathFindingNode__new_2(p_parent: i64, p_geographicMapCellPosition: i64) -> i64 {
     PathFindingNode__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PathFindingNode, jsize_PathFindingNode);
     PathFindingNode__init_2(this, p_parent, p_geographicMapCellPosition);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PathFindingNode__m_getParentP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PathFindingNode__uget_parent(this);
     return 0;
 }
 recursive fn PathFindingNode__m_setGeographicMapCellPositionP_1__pO(this: i64, p_geographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
         PathFindingNode__uset_geographicMapCellPosition(this, l_geographicMapCellPosition);
     return 0;
 }
 recursive fn PathFindingNode__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_classNameOf(this));
@@ -80,7 +89,7 @@ recursive fn PathFindingNode__m_toString_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
             if jexc != 0 { break; }
-            l_pathFindingNode = jm_getParentP_0(l_pathFindingNode);
+            jasg(l_pathFindingNode, jm_getParentP_0(l_pathFindingNode));
             if jexc != 0 { break; }
         }
         if jexc != 0 { return 0; }

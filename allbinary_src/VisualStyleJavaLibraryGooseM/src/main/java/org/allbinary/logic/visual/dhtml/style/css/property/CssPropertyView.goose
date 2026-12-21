@@ -19,9 +19,10 @@
 // jfield CssPropertyView commonStrings cssProperty
 var CssPropertyView__sinit: i64 = 0;
 recursive fn CssPropertyView__clinit() -> i64 {
-    if CssPropertyView__sinit != 0 { return 0; }
+    if jexc != 0 || CssPropertyView__sinit != 0 { return 0; }
     CssPropertyView__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CssPropertyView__initFields(this: i64) -> i64 {
@@ -30,57 +31,68 @@ recursive fn CssPropertyView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CssPropertyView__init_1(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CssPropertyView__initFields(this);
+    if jexc != 0 { return 0; }
         CssPropertyView__uset_cssProperty(this, CssProperty__new_1(l_name));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CssPropertyView__new_1(p_name: i64) -> i64 {
     CssPropertyView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CssPropertyView, jsize_CssPropertyView);
     CssPropertyView__init_1(this, p_name);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CssPropertyView__init_b_1(this: i64, p_node: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_node: i64 = p_node;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CssPropertyView__initFields(this);
+    if jexc != 0 { return 0; }
         CssPropertyView__uset_cssProperty(this, CssProperty__new_b_1(l_node));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CssPropertyView__new_b_1(p_node: i64) -> i64 {
     CssPropertyView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CssPropertyView, jsize_CssPropertyView);
     CssPropertyView__init_b_1(this, p_node);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CssPropertyView__init_c_1(this: i64, p_cssProperty: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cssProperty: i64 = p_cssProperty;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CssPropertyView__initFields(this);
+    if jexc != 0 { return 0; }
         CssPropertyView__uset_cssProperty(this, l_cssProperty);
     return 0;
 }
 recursive fn CssPropertyView__new_c_1(p_cssProperty: i64) -> i64 {
     CssPropertyView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CssPropertyView, jsize_CssPropertyView);
     CssPropertyView__init_c_1(this, p_cssProperty);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CssPropertyView__m_getProperty_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CssPropertyView__uget_cssProperty(this);
     return 0;
 }
 recursive fn CssPropertyView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         return jm_toXmlNode_1__hO(CssPropertyView__uget_cssProperty(this), l_document);
     return 0;

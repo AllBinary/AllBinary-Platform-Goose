@@ -20,32 +20,36 @@
 var CssPropertyValueData__sinit: i64 = 0;
 var CssPropertyValueData__sv_instance: i64 = 0;
 recursive fn CssPropertyValueData__sget_instance() -> i64 { CssPropertyValueData__clinit(); return CssPropertyValueData__sv_instance; }
-recursive fn CssPropertyValueData__sset_instance(v: i64) -> i64 { CssPropertyValueData__clinit(); CssPropertyValueData__sv_instance = v; return v; }
+recursive fn CssPropertyValueData__sset_instance(v: i64) -> i64 { CssPropertyValueData__clinit(); if jexc != 0 { return 0; } CssPropertyValueData__sv_instance = v; return v; }
 recursive fn CssPropertyValueData__clinit() -> i64 {
-    if CssPropertyValueData__sinit != 0 { return 0; }
+    if jexc != 0 || CssPropertyValueData__sinit != 0 { return 0; }
     CssPropertyValueData__sinit = 1;
     Object__clinit();
-    CssPropertyValueData__sv_instance = CssPropertyValueData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = CssPropertyValueData__new_0(); if jexc != 0 { return 0; } CssPropertyValueData__sv_instance = jv; }
     return 0;
 }
 recursive fn CssPropertyValueData__initFields(this: i64) -> i64 {
     CssPropertyValueData__uset_NAME(this, jr_str("CSS_PROPERTY_VALUE"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CssPropertyValueData__s_getInstance_0() -> i64 {
     CssPropertyValueData__clinit();
+    if jexc != 0 { return 0; }
         return CssPropertyValueData__sget_instance();
     return 0;
 }
 recursive fn CssPropertyValueData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CssPropertyValueData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CssPropertyValueData__new_0() -> i64 {
     CssPropertyValueData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CssPropertyValueData, jsize_CssPropertyValueData);
     CssPropertyValueData__init_0(this);
     if jexc != 0 { return 0; }

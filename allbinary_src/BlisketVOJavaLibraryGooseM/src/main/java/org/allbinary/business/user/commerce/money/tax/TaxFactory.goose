@@ -20,12 +20,13 @@
 var TaxFactory__sinit: i64 = 0;
 var TaxFactory__sv_instance: i64 = 0;
 recursive fn TaxFactory__sget_instance() -> i64 { TaxFactory__clinit(); return TaxFactory__sv_instance; }
-recursive fn TaxFactory__sset_instance(v: i64) -> i64 { TaxFactory__clinit(); TaxFactory__sv_instance = v; return v; }
+recursive fn TaxFactory__sset_instance(v: i64) -> i64 { TaxFactory__clinit(); if jexc != 0 { return 0; } TaxFactory__sv_instance = v; return v; }
 recursive fn TaxFactory__clinit() -> i64 {
-    if TaxFactory__sinit != 0 { return 0; }
+    if jexc != 0 || TaxFactory__sinit != 0 { return 0; }
     TaxFactory__sinit = 1;
     Object__clinit();
-    TaxFactory__sv_instance = TaxFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = TaxFactory__new_0(); if jexc != 0 { return 0; } TaxFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn TaxFactory__initFields(this: i64) -> i64 {
@@ -34,28 +35,32 @@ recursive fn TaxFactory__initFields(this: i64) -> i64 {
     TaxFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
     if jexc != 0 { return 0; }
     TaxFactory__uset_TAXATIONFILENAME(this, jr_str("taxationMethod.xml"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TaxFactory__s_getInstance_0() -> i64 {
     TaxFactory__clinit();
+    if jexc != 0 { return 0; }
         return TaxFactory__sget_instance();
     return 0;
 }
 recursive fn TaxFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TaxFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TaxFactory__new_0() -> i64 {
     TaxFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TaxFactory, jsize_TaxFactory);
     TaxFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TaxFactory__m_getInstance_2__pOO(this: i64, p_abeClientInformation: i64, p_storeFrontInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_storeFrontInterface: i64 = p_storeFrontInterface;
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -88,13 +93,13 @@ recursive fn TaxFactory__m_getInstance_2__pOO(this: i64, p_abeClientInformation:
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74206 = true;
+            var jfirst_N74328 = true;
             loop {
-                if !jfirst_N74206 {
+                if !jfirst_N74328 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74206 = false;
-                if !jt(jb(l_index < jm_getLength_0(l_taxNameNodeList))) { break; }
+                jfirst_N74328 = false;
+                let jcond_N75030: i64 = jb(l_index < jm_getLength_0(l_taxNameNodeList)); if jexc != 0 || !jt(jcond_N75030) { break; }
             var l_node: i64 = jm_item_1__hI(l_taxNameNodeList, l_index);
             if jexc != 0 { break; }
             var l_nodeList: i64 = jm_getChildNodes_0(l_node);
@@ -107,13 +112,17 @@ recursive fn TaxFactory__m_getInstance_2__pOO(this: i64, p_abeClientInformation:
                     if jexc != 0 { break; }
                     return jm_getInstance_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className);
                 } else {
-                    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) {
+                    let jcond_N74746: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()));
+                    if jexc != 0 { break; }
+                    if jt(jcond_N74746) {
                         jm_putF_3__hSOS(TaxFactory__uget_logUtil(this), jr_str("Class Node Null"), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                     }
                 }
             } else {
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) {
+                let jcond_N74493: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { break; }
+                if jt(jcond_N74493) {
                     jm_putF_3__hSOS(TaxFactory__uget_logUtil(this), jr_str("Tax Name Node Node Children"), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }

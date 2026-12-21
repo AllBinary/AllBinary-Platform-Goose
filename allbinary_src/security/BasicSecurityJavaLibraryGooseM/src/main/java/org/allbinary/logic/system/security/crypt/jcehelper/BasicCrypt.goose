@@ -19,9 +19,10 @@
 // jfield BasicCrypt byteUtil key
 var BasicCrypt__sinit: i64 = 0;
 recursive fn BasicCrypt__clinit() -> i64 {
-    if BasicCrypt__sinit != 0 { return 0; }
+    if jexc != 0 || BasicCrypt__sinit != 0 { return 0; }
     BasicCrypt__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicCrypt__initFields(this: i64) -> i64 {
@@ -30,14 +31,16 @@ recursive fn BasicCrypt__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicCrypt__init_1(this: i64, p_keyAsString: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyAsString: i64 = p_keyAsString;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicCrypt__initFields(this);
+    if jexc != 0 { return 0; }
         var l_key: i64 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
         loop {
-            l_key = jm_getByteArray_1__hS(TsUtil__s_getInstance_0(), l_keyAsString);
+            jasg(l_key, jm_getByteArray_1__hS(TsUtil__s_getInstance_0(), l_keyAsString));
             if jexc != 0 { break; }
             break;
         }
@@ -46,7 +49,7 @@ recursive fn BasicCrypt__init_1(this: i64, p_keyAsString: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_str("AbCrypt(alg,key)"), l_e);
+            PreLogUtil__s_putOE_4__hSOSO(jgetf_EXCEPTION(l_commonStrings), this, jr_str("AbCrypt(alg,key)"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -55,21 +58,23 @@ recursive fn BasicCrypt__init_1(this: i64, p_keyAsString: i64) -> i64 {
 }
 recursive fn BasicCrypt__new_1(p_keyAsString: i64) -> i64 {
     BasicCrypt__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicCrypt, jsize_BasicCrypt);
     BasicCrypt__init_1(this, p_keyAsString);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicCrypt__m_encrypt_1__pA(this: i64, p_array: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_array: i64 = p_array;
         loop {
-            return jm_mutilate_1__hA(this, l_array);
+            if true { let jrv: i64 = jm_mutilate_1__hA(this, l_array); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4__hSOSU(jr_str("Encrypt Failed"), this, jr_str("encrypt"), l_e);
+            PreLogUtil__s_putOE_4__hSOSO(jr_str("Encrypt Failed"), this, jr_str("encrypt"), l_e);
             if jexc != 0 { return 0; }
             return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
         }
@@ -77,15 +82,16 @@ recursive fn BasicCrypt__m_encrypt_1__pA(this: i64, p_array: i64) -> i64 {
     return 0;
 }
 recursive fn BasicCrypt__m_decrypt_1__pA(this: i64, p_array: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_array: i64 = p_array;
         loop {
-            return jm_mutilate_1__hA(this, l_array);
+            if true { let jrv: i64 = jm_mutilate_1__hA(this, l_array); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4__hSOSU(jr_str("decrypt Failed"), this, jr_str("decrypt"), l_e);
+            PreLogUtil__s_putOE_4__hSOSO(jr_str("decrypt Failed"), this, jr_str("decrypt"), l_e);
             if jexc != 0 { return 0; }
             return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
         }
@@ -93,20 +99,21 @@ recursive fn BasicCrypt__m_decrypt_1__pA(this: i64, p_array: i64) -> i64 {
     return 0;
 }
 recursive fn BasicCrypt__m_mutilate_1__pA(this: i64, p_array: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_array: i64 = p_array;
         var l_value: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67760 = true;
+            var jfirst_N67841 = true;
             loop {
-                if !jfirst_N67760 {
+                if !jfirst_N67841 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67760 = false;
-                if !jt(jb(l_index < jr_alen(BasicCrypt__uget_key(this)))) { break; }
-            l_value = jr_aget(BasicCrypt__uget_key(this), l_index);
+                jfirst_N67841 = false;
+                let jcond_N67972: i64 = jb(l_index < jr_alen(BasicCrypt__uget_key(this))); if jexc != 0 || !jt(jcond_N67972) { break; }
+            jasg(l_value, jr_aget(BasicCrypt__uget_key(this), l_index));
             if jexc != 0 { break; }
-            l_array = jm_xor_2__hAI(BasicCrypt__uget_byteUtil(this), l_array, l_value);
+            jasg(l_array, jm_xor_2__hAI(BasicCrypt__uget_byteUtil(this), l_array, l_value));
             if jexc != 0 { break; }
             }
         }

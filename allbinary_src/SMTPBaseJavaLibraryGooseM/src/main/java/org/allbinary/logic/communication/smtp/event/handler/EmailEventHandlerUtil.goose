@@ -20,12 +20,13 @@
 var EmailEventHandlerUtil__sinit: i64 = 0;
 var EmailEventHandlerUtil__sv_instance: i64 = 0;
 recursive fn EmailEventHandlerUtil__sget_instance() -> i64 { EmailEventHandlerUtil__clinit(); return EmailEventHandlerUtil__sv_instance; }
-recursive fn EmailEventHandlerUtil__sset_instance(v: i64) -> i64 { EmailEventHandlerUtil__clinit(); EmailEventHandlerUtil__sv_instance = v; return v; }
+recursive fn EmailEventHandlerUtil__sset_instance(v: i64) -> i64 { EmailEventHandlerUtil__clinit(); if jexc != 0 { return 0; } EmailEventHandlerUtil__sv_instance = v; return v; }
 recursive fn EmailEventHandlerUtil__clinit() -> i64 {
-    if EmailEventHandlerUtil__sinit != 0 { return 0; }
+    if jexc != 0 || EmailEventHandlerUtil__sinit != 0 { return 0; }
     EmailEventHandlerUtil__sinit = 1;
     Object__clinit();
-    EmailEventHandlerUtil__sv_instance = EmailEventHandlerUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = EmailEventHandlerUtil__new_0(); if jexc != 0 { return 0; } EmailEventHandlerUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn EmailEventHandlerUtil__initFields(this: i64) -> i64 {
@@ -35,27 +36,34 @@ recursive fn EmailEventHandlerUtil__initFields(this: i64) -> i64 {
 }
 recursive fn EmailEventHandlerUtil__s_getInstance_0() -> i64 {
     EmailEventHandlerUtil__clinit();
+    if jexc != 0 { return 0; }
         return EmailEventHandlerUtil__sget_instance();
     return 0;
 }
 recursive fn EmailEventHandlerUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     EmailEventHandlerUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn EmailEventHandlerUtil__new_0() -> i64 {
     EmailEventHandlerUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_EmailEventHandlerUtil, jsize_EmailEventHandlerUtil);
     EmailEventHandlerUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn EmailEventHandlerUtil__m_getEventHandler_3__pOOO(this: i64, p_abeClientInformation: i64, p_userEmailEventNameData: i64, p_userVector: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_userEmailEventNameData: i64 = p_userEmailEventNameData;
     var l_userVector: i64 = p_userVector;
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N70986: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70986) {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("Returning UserEmailEventHandler for "));
@@ -75,12 +83,12 @@ recursive fn EmailEventHandlerUtil__m_getEventHandler_3__pOOO(this: i64, p_abeCl
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71346 = true;
+            var jfirst_N71415 = true;
             loop {
-                if !jfirst_N71346 {
+                if !jfirst_N71415 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71346 = false;
+                jfirst_N71415 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_userInterface: i64 = jm_get_1__hI(l_userVector, l_index);
             if jexc != 0 { break; }
@@ -96,6 +104,7 @@ recursive fn EmailEventHandlerUtil__m_getEventHandler_3__pOOO(this: i64, p_abeCl
 }
 recursive fn EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__pOOO(p_abeClientInformation: i64, p_userEmailEventNameData: i64, p_userInterface: i64) -> i64 {
     EmailEventHandlerUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_userEmailEventNameData: i64 = p_userEmailEventNameData;
     var l_userInterface: i64 = p_userInterface;

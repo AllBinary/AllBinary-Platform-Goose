@@ -23,7 +23,7 @@
 // jabstract ColorAtActionScriptConditionInterface log_0
 var ColorAtActionScriptConditionInterface__sinit: i64 = 0;
 recursive fn ColorAtActionScriptConditionInterface__clinit() -> i64 {
-    if ColorAtActionScriptConditionInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ColorAtActionScriptConditionInterface__sinit != 0 { return 0; }
     ColorAtActionScriptConditionInterface__sinit = 1;
     return 0;
 }

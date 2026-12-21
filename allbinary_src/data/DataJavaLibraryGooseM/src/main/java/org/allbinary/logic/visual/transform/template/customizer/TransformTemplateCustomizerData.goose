@@ -19,11 +19,12 @@
 var TransformTemplateCustomizerData__sinit: i64 = 0;
 var TransformTemplateCustomizerData__sv_NAME: i64 = 0;
 recursive fn TransformTemplateCustomizerData__sget_NAME() -> i64 { TransformTemplateCustomizerData__clinit(); return TransformTemplateCustomizerData__sv_NAME; }
-recursive fn TransformTemplateCustomizerData__sset_NAME(v: i64) -> i64 { TransformTemplateCustomizerData__clinit(); TransformTemplateCustomizerData__sv_NAME = v; return v; }
+recursive fn TransformTemplateCustomizerData__sset_NAME(v: i64) -> i64 { TransformTemplateCustomizerData__clinit(); if jexc != 0 { return 0; } TransformTemplateCustomizerData__sv_NAME = v; return v; }
 recursive fn TransformTemplateCustomizerData__clinit() -> i64 {
-    if TransformTemplateCustomizerData__sinit != 0 { return 0; }
+    if jexc != 0 || TransformTemplateCustomizerData__sinit != 0 { return 0; }
     TransformTemplateCustomizerData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     TransformTemplateCustomizerData__sv_NAME = jr_str("TEMPLATE_CUSTOMIZER_NAME");
     return 0;
 }
@@ -31,13 +32,16 @@ recursive fn TransformTemplateCustomizerData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TransformTemplateCustomizerData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TransformTemplateCustomizerData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformTemplateCustomizerData__new_0() -> i64 {
     TransformTemplateCustomizerData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TransformTemplateCustomizerData, jsize_TransformTemplateCustomizerData);
     TransformTemplateCustomizerData__init_0(this);
     if jexc != 0 { return 0; }

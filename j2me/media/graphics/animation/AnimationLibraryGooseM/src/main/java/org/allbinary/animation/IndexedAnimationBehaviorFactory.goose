@@ -19,32 +19,37 @@
 // jfield IndexedAnimationBehaviorFactory frameDelayTime loopTotal
 var IndexedAnimationBehaviorFactory__sinit: i64 = 0;
 recursive fn IndexedAnimationBehaviorFactory__clinit() -> i64 {
-    if IndexedAnimationBehaviorFactory__sinit != 0 { return 0; }
+    if jexc != 0 || IndexedAnimationBehaviorFactory__sinit != 0 { return 0; }
     IndexedAnimationBehaviorFactory__sinit = 1;
     AnimationBehaviorFactory__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn IndexedAnimationBehaviorFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn IndexedAnimationBehaviorFactory__init_2(this: i64, p_loopTotal: i64, p_frameDelayTime: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_loopTotal: i64 = p_loopTotal;
     var l_frameDelayTime: i64 = p_frameDelayTime;
     AnimationBehaviorFactory__init_0(this);
     if jexc != 0 { return 0; }
     IndexedAnimationBehaviorFactory__initFields(this);
+    if jexc != 0 { return 0; }
         IndexedAnimationBehaviorFactory__uset_loopTotal(this, l_loopTotal);
         IndexedAnimationBehaviorFactory__uset_frameDelayTime(this, l_frameDelayTime);
     return 0;
 }
 recursive fn IndexedAnimationBehaviorFactory__new_2(p_loopTotal: i64, p_frameDelayTime: i64) -> i64 {
     IndexedAnimationBehaviorFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_IndexedAnimationBehaviorFactory, jsize_IndexedAnimationBehaviorFactory);
     IndexedAnimationBehaviorFactory__init_2(this, p_loopTotal, p_frameDelayTime);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn IndexedAnimationBehaviorFactory__m_getOrCreateInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return IndexedAnimationBehavior__new_2(IndexedAnimationBehaviorFactory__uget_loopTotal(this), IndexedAnimationBehaviorFactory__uget_frameDelayTime(this));
     return 0;
 }

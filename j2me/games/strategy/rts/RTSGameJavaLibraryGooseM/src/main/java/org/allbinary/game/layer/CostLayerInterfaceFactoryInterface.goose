@@ -19,7 +19,7 @@
 // jabstract CostLayerInterfaceFactoryInterface getCost_0
 var CostLayerInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn CostLayerInterfaceFactoryInterface__clinit() -> i64 {
-    if CostLayerInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CostLayerInterfaceFactoryInterface__sinit != 0 { return 0; }
     CostLayerInterfaceFactoryInterface__sinit = 1;
     return 0;
 }

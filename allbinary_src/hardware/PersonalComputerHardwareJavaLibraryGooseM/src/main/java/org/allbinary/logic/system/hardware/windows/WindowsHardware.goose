@@ -19,24 +19,25 @@
 // jfield WindowsHardware componentInterfaceVector videoInterfaceVector hardDriveControllerInterfaceVector cpuInterfaceVector usbInterfaceVector ethernetInterfaceVector multimediaInterfaceVector fireWireInterfaceVector bridgeInterfaceVector hardDriveInterfaceVector macInterfaceVector monitorInterfaceVector NAME MINHARDWARE componentFactory
 var WindowsHardware__sinit: i64 = 0;
 recursive fn WindowsHardware__clinit() -> i64 {
-    if WindowsHardware__sinit != 0 { return 0; }
+    if jexc != 0 || WindowsHardware__sinit != 0 { return 0; }
     WindowsHardware__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WindowsHardware__initFields(this: i64) -> i64 {
     WindowsHardware__uset_NAME(this, jr_str("Windows Hardware Profile"));
-    if jexc != 0 { return 0; }
     WindowsHardware__uset_MINHARDWARE(this, 0);
-    if jexc != 0 { return 0; }
     WindowsHardware__uset_componentFactory(this, ComponentFactory__s_getInstance_0());
     if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WindowsHardware__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     WindowsHardware__initFields(this);
+    if jexc != 0 { return 0; }
         loop {
             WindowsHardware__uset_componentInterfaceVector(this, BasicArrayListD__new_0());
             if jexc != 0 { break; }
@@ -62,7 +63,9 @@ recursive fn WindowsHardware__init_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             WindowsHardware__uset_monitorInterfaceVector(this, BasicArrayListD__new_0());
             if jexc != 0 { break; }
-            if jt(jb(jm_size_0(WindowsHardware__uget_componentInterfaceVector(this)) < WindowsHardware__uget_MINHARDWARE(this))) {
+            let jcond_N70106: i64 = jb(jm_size_0(WindowsHardware__uget_componentInterfaceVector(this)) < WindowsHardware__uget_MINHARDWARE(this));
+            if jexc != 0 { break; }
+            if jt(jcond_N70106) {
                 jthrow(Exception__new_1(jr_str("Not Enough Data For A Valid License On Windows")));
             if jexc != 0 { break; }
             }
@@ -79,105 +82,146 @@ recursive fn WindowsHardware__init_0(this: i64) -> i64 {
 }
 recursive fn WindowsHardware__new_0() -> i64 {
     WindowsHardware__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_WindowsHardware, jsize_WindowsHardware);
     WindowsHardware__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn WindowsHardware__m_getComponentType_1__pS(this: i64, p_component: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_component: i64 = p_component;
-        if jt(jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_ETHERNET(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        let jcond_N70259: i64 = jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_ETHERNET(WindowsHardware__uget_componentFactory(this)))) >= 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70259) {
             return jm_toString_0(jgetf_ETHERNET(WindowsHardware__uget_componentFactory(this)));
-        } else if jt(jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_BRIDGE(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        } else {
+        let jcond_N70330: i64 = jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_BRIDGE(WindowsHardware__uget_componentFactory(this)))) >= 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70330) {
             return jm_toString_0(jgetf_BRIDGE(WindowsHardware__uget_componentFactory(this)));
-        } else if jt(jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_IDE(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        } else {
+        let jcond_N70401: i64 = jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_IDE(WindowsHardware__uget_componentFactory(this)))) >= 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70401) {
             return jm_toString_0(jgetf_IDE(WindowsHardware__uget_componentFactory(this)));
-        } else if jt(jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_MULTIMEDIA(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        } else {
+        let jcond_N70472: i64 = jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_MULTIMEDIA(WindowsHardware__uget_componentFactory(this)))) >= 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70472) {
             return jm_toString_0(jgetf_MULTIMEDIA(WindowsHardware__uget_componentFactory(this)));
-        } else if jt(jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_SCSI(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        } else {
+        let jcond_N70543: i64 = jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_SCSI(WindowsHardware__uget_componentFactory(this)))) >= 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70543) {
             return jm_toString_0(jgetf_SCSI(WindowsHardware__uget_componentFactory(this)));
-        } else if jt(jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_USB(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        } else {
+        let jcond_N70614: i64 = jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_USB(WindowsHardware__uget_componentFactory(this)))) >= 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70614) {
             return jm_toString_0(jgetf_USB(WindowsHardware__uget_componentFactory(this)));
-        } else if jt(jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_VGA(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        } else {
+        let jcond_N70685: i64 = jb(jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_VGA(WindowsHardware__uget_componentFactory(this)))) >= 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70685) {
             return jm_toString_0(jgetf_VGA(WindowsHardware__uget_componentFactory(this)));
         } else {
             return 0;
         }
+        }
+        }
+        }
+        }
+        }
+        }
     return 0;
 }
 recursive fn WindowsHardware__m_getMultimedia_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(WindowsHardware__uget_multimediaInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn WindowsHardware__m_getBridge_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(WindowsHardware__uget_bridgeInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn WindowsHardware__m_getCpu_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(WindowsHardware__uget_cpuInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn WindowsHardware__m_getEthernet_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(WindowsHardware__uget_ethernetInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn WindowsHardware__m_getFireWire_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(WindowsHardware__uget_fireWireInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn WindowsHardware__m_getHardDriveController_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(WindowsHardware__uget_hardDriveControllerInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn WindowsHardware__m_getHardDrive_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(WindowsHardware__uget_hardDriveInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn WindowsHardware__m_getMachineAccessControlAddress_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(WindowsHardware__uget_macInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn WindowsHardware__m_getMonitor_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(WindowsHardware__uget_monitorInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn WindowsHardware__m_getUsb_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(WindowsHardware__uget_usbInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn WindowsHardware__m_getVideo_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(WindowsHardware__uget_videoInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn WindowsHardware__m_getComponent_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(WindowsHardware__uget_componentInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn WindowsHardware__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_hardwareBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         var l_size: i64 = jm_size_0(WindowsHardware__uget_componentInterfaceVector(this));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72104 = true;
+            var jfirst_N72426 = true;
             loop {
-                if !jfirst_N72104 {
+                if !jfirst_N72426 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72104 = false;
+                jfirst_N72426 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_componentInterface: i64 = jm_get_1__hI(WindowsHardware__uget_componentInterfaceVector(this), l_index);
             if jexc != 0 { break; }
@@ -192,11 +236,13 @@ recursive fn WindowsHardware__m_toString_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn WindowsHardware__m_compareTo_1__pO(this: i64, p_hardwareInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hardwareInterface: i64 = p_hardwareInterface;
         return 1;
     return 0;
 }
 recursive fn WindowsHardware__m_difference_1__pO(this: i64, p_hardwareInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hardwareInterface: i64 = p_hardwareInterface;
         return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
     return 0;

@@ -26,7 +26,7 @@
 // jabstract AbeLicenseInterface toString_0
 var AbeLicenseInterface__sinit: i64 = 0;
 recursive fn AbeLicenseInterface__clinit() -> i64 {
-    if AbeLicenseInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AbeLicenseInterface__sinit != 0 { return 0; }
     AbeLicenseInterface__sinit = 1;
     return 0;
 }

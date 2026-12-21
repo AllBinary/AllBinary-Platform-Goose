@@ -20,12 +20,13 @@
 var InventorySearchUtil__sinit: i64 = 0;
 var InventorySearchUtil__sv_instance: i64 = 0;
 recursive fn InventorySearchUtil__sget_instance() -> i64 { InventorySearchUtil__clinit(); return InventorySearchUtil__sv_instance; }
-recursive fn InventorySearchUtil__sset_instance(v: i64) -> i64 { InventorySearchUtil__clinit(); InventorySearchUtil__sv_instance = v; return v; }
+recursive fn InventorySearchUtil__sset_instance(v: i64) -> i64 { InventorySearchUtil__clinit(); if jexc != 0 { return 0; } InventorySearchUtil__sv_instance = v; return v; }
 recursive fn InventorySearchUtil__clinit() -> i64 {
-    if InventorySearchUtil__sinit != 0 { return 0; }
+    if jexc != 0 || InventorySearchUtil__sinit != 0 { return 0; }
     InventorySearchUtil__sinit = 1;
     Object__clinit();
-    InventorySearchUtil__sv_instance = InventorySearchUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = InventorySearchUtil__new_0(); if jexc != 0 { return 0; } InventorySearchUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn InventorySearchUtil__initFields(this: i64) -> i64 {
@@ -40,12 +41,14 @@ recursive fn InventorySearchUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventorySearchUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return InventorySearchUtil__initFields(this);
 }
 recursive fn InventorySearchUtil__new_0() -> i64 {
     InventorySearchUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InventorySearchUtil, jsize_InventorySearchUtil);
     InventorySearchUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -53,10 +56,12 @@ recursive fn InventorySearchUtil__new_0() -> i64 {
 }
 recursive fn InventorySearchUtil__s_getInstance_0() -> i64 {
     InventorySearchUtil__clinit();
+    if jexc != 0 { return 0; }
         return InventorySearchUtil__sget_instance();
     return 0;
 }
 recursive fn InventorySearchUtil__m_getBasicItemIdColumn_1__pO(this: i64, p_searchRequest: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_searchRequest: i64 = p_searchRequest;
         var l_inventoryEntityInterface: i64 = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -66,7 +71,9 @@ recursive fn InventorySearchUtil__m_getBasicItemIdColumn_1__pO(this: i64, p_sear
         if jexc != 0 { return 0; }
         var l_column: i64 = jm_getColumnWhereLike_3__hOSS(l_inventorySearchUtil, l_inventoryEntityInterface, jm_getCategoryPath_0(l_storeFrontInterface), jgetf_ID(InventorySearchUtil__uget_basicItemData(this)));
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N79034: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N79034) {
             jm_putF_3__hSOS(InventorySearchUtil__uget_logUtil(this), jr_concat(jr_str("Number Of Items Found: "), jr_strOfLong(jm_size_0(l_column))), this, jr_str("search"));
             if jexc != 0 { return 0; }
         }
@@ -76,12 +83,12 @@ recursive fn InventorySearchUtil__m_getBasicItemIdColumn_1__pO(this: i64, p_sear
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N79178 = true;
+            var jfirst_N79272 = true;
             loop {
-                if !jfirst_N79178 {
+                if !jfirst_N79272 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79178 = false;
+                jfirst_N79272 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_subStore: i64 = jm_get_1__hI(l_subStoreVector, l_index);
             if jexc != 0 { break; }
@@ -92,7 +99,9 @@ recursive fn InventorySearchUtil__m_getBasicItemIdColumn_1__pO(this: i64, p_sear
             }
         }
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N79555: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N79555) {
             jm_putF_3__hSOS(InventorySearchUtil__uget_logUtil(this), jr_concat(jr_str("Number Of Items Found Including SubStores: "), jr_strOfLong(jm_size_0(l_column))), this, jr_str("search"));
             if jexc != 0 { return 0; }
         }
@@ -100,15 +109,18 @@ recursive fn InventorySearchUtil__m_getBasicItemIdColumn_1__pO(this: i64, p_sear
     return 0;
 }
 recursive fn InventorySearchUtil__m_getNoResults_2__pOO(this: i64, p_viewDocumentInterface: i64, p_inventoryNode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_viewDocumentInterface: i64 = p_viewDocumentInterface;
     var l_inventoryNode: i64 = p_inventoryNode;
-        jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_PAGES(), jgetf_ZERO(InventorySearchUtil__uget_commonPhoneStrings(this))));
+        jm_appendChild_1__hO(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_PAGES(), jgetf_ZERO(InventorySearchUtil__uget_commonPhoneStrings(this))));
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS(), jgetf_ZERO(InventorySearchUtil__uget_commonPhoneStrings(this))));
+        jm_appendChild_1__hO(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS(), jgetf_ZERO(InventorySearchUtil__uget_commonPhoneStrings(this))));
         if jexc != 0 { return 0; }
-        var l_success: i64 = XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(l_viewDocumentInterface));
+        var l_success: i64 = XmlDocumentHelper__s_toString_1__hO(jm_getDoc_0(l_viewDocumentInterface));
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N80063: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N80063) {
             jm_putF_3__hSOS(InventorySearchUtil__uget_logUtil(this), jr_concat(jr_str("No Results Xml: "), l_success), this, jr_str("search"));
             if jexc != 0 { return 0; }
         }
@@ -116,6 +128,7 @@ recursive fn InventorySearchUtil__m_getNoResults_2__pOO(this: i64, p_viewDocumen
     return 0;
 }
 recursive fn InventorySearchUtil__m_search_3__pOOO(this: i64, p_abeClientInformation: i64, p_searchRequest: i64, p_column: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_searchRequest: i64 = p_searchRequest;
     var l_column: i64 = p_column;
@@ -133,9 +146,11 @@ recursive fn InventorySearchUtil__m_search_3__pOOO(this: i64, p_abeClientInforma
             var l_savedPagesInRange: i64 = 0;
             var l_columnValueHashMap: i64 = jm_get_0(l_searchParams);
             if jexc != 0 { break; }
-            var l_keyword: i64 = jm_all_1__hO(Replace__new_2(jr_str("-"), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap, jgetf_KEYWORDS(InventorySearchUtil__uget_basicItemData(this))));
+            var l_keyword: i64 = jm_all_1__hS(Replace__new_2(jr_str("-"), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap, jgetf_KEYWORDS(InventorySearchUtil__uget_basicItemData(this))));
             if jexc != 0 { break; }
-            if jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_keyword)) {
+            let jcond_N80804: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_keyword);
+            if jexc != 0 { break; }
+            if jt(jcond_N80804) {
                 return 0;
             }
             var l_stringBuffer: i64 = StringMaker__new_0();
@@ -151,7 +166,7 @@ recursive fn InventorySearchUtil__m_search_3__pOOO(this: i64, p_abeClientInforma
                 if jexc != 0 { break; }
                 var l_inventoryNodes: i64 = jr_newArray(l_MAXPAGES);
                 if jexc != 0 { break; }
-                l_keyword = jm_toUpperCase_0(l_keyword);
+                jasg(l_keyword, jm_toUpperCase_0(l_keyword));
                 if jexc != 0 { break; }
                 var l_lastPage: i64 = (-1);
                 var l_numberOfResultsOnCurrentPage: i64 = 0;
@@ -162,10 +177,12 @@ recursive fn InventorySearchUtil__m_search_3__pOOO(this: i64, p_abeClientInforma
                 if jexc != 0 { break; }
                 jm_appendChild_1__hO(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode);
                 if jexc != 0 { break; }
-                jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_PAGE(), jm_toString_0(Integer__new_1(l_startPage))));
+                jm_appendChild_1__hO(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_PAGE(), jm_toString_0(Integer__new_1(l_startPage))));
                 if jexc != 0 { break; }
-                if jt(jb(jm_getFileBaseName_0(l_searchRequest) != 0)) {
-                    jm_appendChild_1__hU(l_inventoryNode, jm_getFileBaseNameNode_1__hU(l_searchRequest, jm_getDoc_0(l_viewDocumentInterface)));
+                let jcond_N81719: i64 = jb(jm_getFileBaseName_0(l_searchRequest) != 0);
+                if jexc != 0 { break; }
+                if jt(jcond_N81719) {
+                    jm_appendChild_1__hO(l_inventoryNode, jm_getFileBaseNameNode_1__hO(l_searchRequest, jm_getDoc_0(l_viewDocumentInterface)));
                     if jexc != 0 { break; }
                 }
                 var l_currentPage: i64 = (-1);
@@ -173,12 +190,12 @@ recursive fn InventorySearchUtil__m_search_3__pOOO(this: i64, p_abeClientInforma
                 if jexc != 0 { break; }
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N81509 = true;
+                    var jfirst_N81921 = true;
                     loop {
-                        if !jfirst_N81509 {
+                        if !jfirst_N81921 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N81509 = false;
+                        jfirst_N81921 = false;
                         if !jt(jb(l_index < l_size)) { break; }
                     var l_product: i64 = jr_newString1(jm_get_1__hI(l_column, l_index));
                     if jexc != 0 { break; }
@@ -186,38 +203,43 @@ recursive fn InventorySearchUtil__m_search_3__pOOO(this: i64, p_abeClientInforma
                     if jexc != 0 { break; }
                     var l_keywords: i64 = jm_getKeywords_0(l_itemInterface);
                     if jexc != 0 { break; }
-                    l_keywords = jm_toUpperCase_0(l_keywords);
+                    jasg(l_keywords, jm_toUpperCase_0(l_keywords));
                     if jexc != 0 { break; }
-                    if jt(jb(jm_indexOf_1__hS(l_keywords, l_keyword) != (-1))) {
+                    let jcond_N82174: i64 = jb(jm_indexOf_1__hS(l_keywords, l_keyword) != (-1));
+                    if jexc != 0 { break; }
+                    if jt(jcond_N82174) {
                         if jt(jb(jt(jb(ji(l_currentPage + 1) >= l_startPage)) && jt(jb(ji(l_currentPage + 1) <= l_endPage)))) {
-                            var l_itemNode: i64 = jm_toXmlNode_1__hU(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), jm_getDoc_0(l_viewDocumentInterface));
+                            var l_itemNode: i64 = jm_toXmlNode_1__hO(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), jm_getDoc_0(l_viewDocumentInterface));
                             if jexc != 0 { break; }
-                            jm_appendChild_1__hU(l_itemNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), BasketData__sget_ITEMTOTALINBASKET(), jgetf_ONE(InventorySearchUtil__uget_commonPhoneStrings(this))));
+                            jm_appendChild_1__hO(l_itemNode, ModDomHelper__s_createNameValueNodes_3__hOSS(jm_getDoc_0(l_viewDocumentInterface), BasketData__sget_ITEMTOTALINBASKET(), jgetf_ONE(InventorySearchUtil__uget_commonPhoneStrings(this))));
                             if jexc != 0 { break; }
-                            jm_appendChild_1__hU(l_inventoryNode, jm_cloneNode_1__hZ(l_itemNode, 1));
+                            jm_appendChild_1__hO(l_inventoryNode, jm_cloneNode_1__hZ(l_itemNode, 1));
                             if jexc != 0 { break; }
                         }
-                        l_currentPage = ji((jidiv((ji(l_numberOfResults + 1)), l_pageLength)) - 1);
+                        jasg(l_currentPage, ji((jidiv((ji(l_numberOfResults + 1)), l_pageLength)) - 1));
+                        if jexc != 0 { break; }
                         l_numberOfResultsOnCurrentPage = ji(l_numberOfResultsOnCurrentPage + 1);
                         if jt(jb(l_lastPage < l_currentPage)) {
                             if jt(jb(jt(jb(l_currentPage >= l_startPage)) && jt(jb(l_currentPage <= l_endPage)))) {
-                                jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(l_numberOfResultsOnCurrentPage))));
+                                jm_appendChild_1__hO(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(l_numberOfResultsOnCurrentPage))));
                                 if jexc != 0 { break; }
                                 jr_aset(l_documents, l_currentPage, jm_getDoc_0(l_viewDocumentInterface));
                                 if jexc != 0 { break; }
                                 jr_aset(l_inventoryNodes, l_currentPage, l_inventoryNode);
                                 if jexc != 0 { break; }
                                 l_savedPagesInRange = ji(l_savedPagesInRange + 1);
-                                l_viewDocumentInterface = TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest);
+                                jasg(l_viewDocumentInterface, TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest));
                                 if jexc != 0 { break; }
-                                l_inventoryNode = jm_createElement_1__hS(jm_getDoc_0(l_viewDocumentInterface), InventoryData__sget_INVENTORY());
+                                jasg(l_inventoryNode, jm_createElement_1__hS(jm_getDoc_0(l_viewDocumentInterface), InventoryData__sget_INVENTORY()));
                                 if jexc != 0 { break; }
                                 jm_appendChild_1__hO(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode);
                                 if jexc != 0 { break; }
-                                jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_PAGE(), jm_toString_0(Integer__new_1(ji(l_currentPage + 1)))));
+                                jm_appendChild_1__hO(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_PAGE(), jm_toString_0(Integer__new_1(ji(l_currentPage + 1)))));
                                 if jexc != 0 { break; }
-                                if jt(jb(jm_getFileBaseName_0(l_searchRequest) != 0)) {
-                                    jm_appendChild_1__hU(l_inventoryNode, jm_getFileBaseNameNode_1__hU(l_searchRequest, jm_getDoc_0(l_viewDocumentInterface)));
+                                let jcond_N83329: i64 = jb(jm_getFileBaseName_0(l_searchRequest) != 0);
+                                if jexc != 0 { break; }
+                                if jt(jcond_N83329) {
+                                    jm_appendChild_1__hO(l_inventoryNode, jm_getFileBaseNameNode_1__hO(l_searchRequest, jm_getDoc_0(l_viewDocumentInterface)));
                                     if jexc != 0 { break; }
                                 }
                             }
@@ -233,7 +255,7 @@ recursive fn InventorySearchUtil__m_search_3__pOOO(this: i64, p_abeClientInforma
                 }
                 if jexc != 0 { break; }
                 if jt(jb(jt(jb(l_numberOfResultsOnCurrentPage > 0)) && (jt(jb(ji(l_currentPage + 1) >= l_startPage)) && jt(jb(ji(l_currentPage + 1) <= l_endPage))))) {
-                    jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(ji(l_numberOfResultsOnCurrentPage - 1)))));
+                    jm_appendChild_1__hO(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(ji(l_numberOfResultsOnCurrentPage - 1)))));
                     if jexc != 0 { break; }
                     jr_aset(l_documents, ji(l_lastPage + 1), jm_getDoc_0(l_viewDocumentInterface));
                     if jexc != 0 { break; }
@@ -249,42 +271,44 @@ recursive fn InventorySearchUtil__m_search_3__pOOO(this: i64, p_abeClientInforma
                 }
                 if true {
                     var l_index: i64 = l_startPage;
-                    var jfirst_N83471 = true;
+                    var jfirst_N84187 = true;
                     loop {
-                        if !jfirst_N83471 {
+                        if !jfirst_N84187 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N83471 = false;
+                        jfirst_N84187 = false;
                         if !jt(jb(l_index <= l_endPage)) { break; }
                     if jt(jb(l_index <= l_lastPage)) {
                         var l_tempDocument: i64 = jr_aget(l_documents, l_index);
                         if jexc != 0 { break; }
-                        jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_3__hOSS(l_tempDocument, SearchData__sget_TOTAL_NUMBER_PAGES(), jm_toString_0(Integer__new_1(ji(l_lastPage + 1)))));
+                        jm_appendChild_1__hO(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_3__hOSS(l_tempDocument, SearchData__sget_TOTAL_NUMBER_PAGES(), jm_toString_0(Integer__new_1(ji(l_lastPage + 1)))));
                         if jexc != 0 { break; }
-                        jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_3__hOSS(l_tempDocument, SearchData__sget_TOTAL_NUMBER_ITEMS(), jm_toString_0(Integer__new_1(l_numberOfResults))));
+                        jm_appendChild_1__hO(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_3__hOSS(l_tempDocument, SearchData__sget_TOTAL_NUMBER_ITEMS(), jm_toString_0(Integer__new_1(l_numberOfResults))));
                         if jexc != 0 { break; }
                         if true {
                             var l_pageIndex: i64 = 0;
-                            var jfirst_N83786 = true;
+                            var jfirst_N84552 = true;
                             loop {
-                                if !jfirst_N83786 {
+                                if !jfirst_N84552 {
                                     l_pageIndex = ji(l_pageIndex + 1);
                                 }
-                                jfirst_N83786 = false;
+                                jfirst_N84552 = false;
                                 if !jt(jb(l_pageIndex <= l_lastPage)) { break; }
                             jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                             if jexc != 0 { break; }
                             jm_append_1__hS(l_stringBuffer, jm_getFileBaseName_0(l_searchRequest));
                             if jexc != 0 { break; }
-                            if jt(jb(jm_length_0(l_stringBuffer) > 0)) {
+                            let jcond_N84661: i64 = jb(jm_length_0(l_stringBuffer) > 0);
+                            if jexc != 0 { break; }
+                            if jt(jcond_N84661) {
                                 if jt(jb(l_pageIndex != 0)) {
                                     jm_append_1__hS(l_stringBuffer, jr_strOfLong(l_pageIndex));
                                     if jexc != 0 { break; }
                                 }
-                                jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_4__hOSSS(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), jm_toString_0(l_stringBuffer)));
+                                jm_appendChild_1__hO(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_4__hOSSS(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), jm_toString_0(l_stringBuffer)));
                                 if jexc != 0 { break; }
                             } else {
-                                jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_4__hOSSS(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), SearchData__sget_SEARCH()));
+                                jm_appendChild_1__hO(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_4__hOSSS(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), SearchData__sget_SEARCH()));
                                 if jexc != 0 { break; }
                             }
                             }
@@ -313,8 +337,10 @@ recursive fn InventorySearchUtil__m_search_3__pOOO(this: i64, p_abeClientInforma
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(InventorySearchUtil__uget_logUtil(this), jgetf_FAILURE(InventorySearchUtil__uget_commonStrings(this)), this, jr_str("search"), l_e);
+            let jcond_N85664: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N85664) {
+                jm_put_4__hSOSO(InventorySearchUtil__uget_logUtil(this), jgetf_FAILURE(InventorySearchUtil__uget_commonStrings(this)), this, jr_str("search"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;

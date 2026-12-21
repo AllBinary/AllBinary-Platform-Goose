@@ -20,7 +20,7 @@
 // jabstract StoreFrontUsersStatisticsInterface getNumberOfUsersByRole_1
 var StoreFrontUsersStatisticsInterface__sinit: i64 = 0;
 recursive fn StoreFrontUsersStatisticsInterface__clinit() -> i64 {
-    if StoreFrontUsersStatisticsInterface__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontUsersStatisticsInterface__sinit != 0 { return 0; }
     StoreFrontUsersStatisticsInterface__sinit = 1;
     return 0;
 }

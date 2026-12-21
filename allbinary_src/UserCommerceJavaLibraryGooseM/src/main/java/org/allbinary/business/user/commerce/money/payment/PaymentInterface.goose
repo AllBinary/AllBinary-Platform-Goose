@@ -30,7 +30,7 @@
 // jabstract PaymentInterface isDefault_0
 var PaymentInterface__sinit: i64 = 0;
 recursive fn PaymentInterface__clinit() -> i64 {
-    if PaymentInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentInterface__sinit != 0 { return 0; }
     PaymentInterface__sinit = 1;
     return 0;
 }

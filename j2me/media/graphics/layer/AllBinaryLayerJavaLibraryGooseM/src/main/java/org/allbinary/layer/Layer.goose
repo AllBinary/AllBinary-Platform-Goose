@@ -20,29 +20,30 @@
 var Layer__sinit: i64 = 0;
 var Layer__sv_ID: i64 = 0;
 recursive fn Layer__sget_ID() -> i64 { Layer__clinit(); return Layer__sv_ID; }
-recursive fn Layer__sset_ID(v: i64) -> i64 { Layer__clinit(); Layer__sv_ID = v; return v; }
+recursive fn Layer__sset_ID(v: i64) -> i64 { Layer__clinit(); if jexc != 0 { return 0; } Layer__sv_ID = v; return v; }
 recursive fn Layer__clinit() -> i64 {
-    if Layer__sinit != 0 { return 0; }
+    if jexc != 0 || Layer__sinit != 0 { return 0; }
     Layer__sinit = 1;
     Object__clinit();
-    Layer__sv_ID = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0);
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0); if jexc != 0 { return 0; } Layer__sv_ID = jv; }
     return 0;
 }
 recursive fn Layer__initFields(this: i64) -> i64 {
     Layer__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     Layer__uset_z(this, 3);
-    if jexc != 0 { return 0; }
     Layer__uset_visible(this, 1);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Layer__init_2(this: i64, p_width: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Layer__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setLayerWidth_1__hI(this, l_width);
         if jexc != 0 { return 0; }
         jm_setLayerHeight_1__hI(this, l_height);
@@ -51,12 +52,14 @@ recursive fn Layer__init_2(this: i64, p_width: i64, p_height: i64) -> i64 {
 }
 recursive fn Layer__new_2(p_width: i64, p_height: i64) -> i64 {
     Layer__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Layer, jsize_Layer);
     Layer__init_2(this, p_width, p_height);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Layer__m_setPosition_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;
@@ -66,6 +69,7 @@ recursive fn Layer__m_setPosition_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i6
     return 0;
 }
 recursive fn Layer__m_moveDXY_2__pII(this: i64, p_dx: i64, p_dy: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
         Layer__uset_x(this, ji(Layer__uget_x(this) + l_dx));
@@ -73,6 +77,7 @@ recursive fn Layer__m_moveDXY_2__pII(this: i64, p_dx: i64, p_dy: i64) -> i64 {
     return 0;
 }
 recursive fn Layer__m_moveDXYZ_3__pIII(this: i64, p_dx: i64, p_dy: i64, p_dz: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
     var l_dz: i64 = p_dz;
@@ -82,39 +87,48 @@ recursive fn Layer__m_moveDXYZ_3__pIII(this: i64, p_dx: i64, p_dy: i64, p_dz: i6
     return 0;
 }
 recursive fn Layer__m_getXP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Layer__uget_x(this);
     return 0;
 }
 recursive fn Layer__m_getYP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Layer__uget_y(this);
     return 0;
 }
 recursive fn Layer__m_getZP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Layer__uget_z(this);
     return 0;
 }
 recursive fn Layer__m_getWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Layer__uget_width(this);
     return 0;
 }
 recursive fn Layer__m_getHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Layer__uget_height(this);
     return 0;
 }
 recursive fn Layer__m_getDepth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn Layer__m_setVisible_1__pZ(this: i64, p_visible: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_visible: i64 = p_visible;
         Layer__uset_visible(this, l_visible);
     return 0;
 }
 recursive fn Layer__m_isVisible_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Layer__uget_visible(this);
     return 0;
 }
 recursive fn Layer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -125,6 +139,7 @@ recursive fn Layer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     return 0;
 }
 recursive fn Layer__m_setLayerWidth_1__pI(this: i64, p_width: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
         if jt(jb(l_width < 0)) {
             jthrow(IllegalArgumentException__new_0());
@@ -134,6 +149,7 @@ recursive fn Layer__m_setLayerWidth_1__pI(this: i64, p_width: i64) -> i64 {
     return 0;
 }
 recursive fn Layer__m_setLayerHeight_1__pI(this: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_height: i64 = p_height;
         if jt(jb(l_height < 0)) {
             jthrow(IllegalArgumentException__new_0());
@@ -143,6 +159,7 @@ recursive fn Layer__m_setLayerHeight_1__pI(this: i64, p_height: i64) -> i64 {
     return 0;
 }
 recursive fn Layer__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_stringBuffer: i64 = p_stringBuffer;
     return 0;
 }

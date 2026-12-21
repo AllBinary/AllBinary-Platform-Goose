@@ -18,21 +18,24 @@
 // jclass SpecialCharacterUtil extends Object
 var SpecialCharacterUtil__sinit: i64 = 0;
 recursive fn SpecialCharacterUtil__clinit() -> i64 {
-    if SpecialCharacterUtil__sinit != 0 { return 0; }
+    if jexc != 0 || SpecialCharacterUtil__sinit != 0 { return 0; }
     SpecialCharacterUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SpecialCharacterUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SpecialCharacterUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return SpecialCharacterUtil__initFields(this);
 }
 recursive fn SpecialCharacterUtil__new_0() -> i64 {
     SpecialCharacterUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SpecialCharacterUtil, jsize_SpecialCharacterUtil);
     SpecialCharacterUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn SpecialCharacterUtil__new_0() -> i64 {
 }
 recursive fn SpecialCharacterUtil__s_getHashMap_0() -> i64 {
     SpecialCharacterUtil__clinit();
+    if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_commonPhoneStrings: i64 = CommonPhoneStrings__s_getInstance_0();

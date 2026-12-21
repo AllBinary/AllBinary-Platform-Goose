@@ -19,9 +19,10 @@
 // jfield DynamicRaceTracksPathPrinter logUtil
 var DynamicRaceTracksPathPrinter__sinit: i64 = 0;
 recursive fn DynamicRaceTracksPathPrinter__clinit() -> i64 {
-    if DynamicRaceTracksPathPrinter__sinit != 0 { return 0; }
+    if jexc != 0 || DynamicRaceTracksPathPrinter__sinit != 0 { return 0; }
     DynamicRaceTracksPathPrinter__sinit = 1;
     RaceTracksPathPrinter__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DynamicRaceTracksPathPrinter__initFields(this: i64) -> i64 {
@@ -30,34 +31,37 @@ recursive fn DynamicRaceTracksPathPrinter__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DynamicRaceTracksPathPrinter__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     RaceTracksPathPrinter__init_0(this);
     if jexc != 0 { return 0; }
     return DynamicRaceTracksPathPrinter__initFields(this);
 }
 recursive fn DynamicRaceTracksPathPrinter__new_0() -> i64 {
     DynamicRaceTracksPathPrinter__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DynamicRaceTracksPathPrinter, jsize_DynamicRaceTracksPathPrinter);
     DynamicRaceTracksPathPrinter__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI(this: i64, p_raceTrackGeographicMapInterfaceFactoryInterface: i64, p_pathFindingInfo: i64, p_size: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_raceTrackGeographicMapInterfaceFactoryInterface: i64 = p_raceTrackGeographicMapInterfaceFactoryInterface;
     var l_pathFindingInfo: i64 = p_pathFindingInfo;
     var l_size: i64 = p_size;
         loop {
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N70585 = true;
+                var jfirst_N70589 = true;
                 loop {
-                    if !jfirst_N70585 {
+                    if !jfirst_N70589 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70585 = false;
+                    jfirst_N70589 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                var l_geographicMapInterface: i64 = jm_getTrackInstance_1__hU(l_raceTrackGeographicMapInterfaceFactoryInterface, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_index));
+                var l_geographicMapInterface: i64 = jm_getTrackInstance_1__hO(l_raceTrackGeographicMapInterfaceFactoryInterface, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_index));
                 if jexc != 0 { break; }
-                var l_list: i64 = jm_createList_4__hOUOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_pathFindingInfo, 10);
+                var l_list: i64 = jm_createList_4__hOOOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_pathFindingInfo, 10);
                 if jexc != 0 { break; }
                 jr_println(jr_concat(jr_str("Track "), jr_strOfLong(l_index)));
                 if jexc != 0 { break; }
@@ -73,7 +77,7 @@ recursive fn DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI(this: i64, p_
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(DynamicRaceTracksPathPrinter__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e);
+            jm_put_4__hSOSO(DynamicRaceTracksPathPrinter__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

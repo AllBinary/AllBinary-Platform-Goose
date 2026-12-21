@@ -18,7 +18,7 @@
 // jinterface CompleteMotionGestureInputInterface extends NamedInterface
 var CompleteMotionGestureInputInterface__sinit: i64 = 0;
 recursive fn CompleteMotionGestureInputInterface__clinit() -> i64 {
-    if CompleteMotionGestureInputInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CompleteMotionGestureInputInterface__sinit != 0 { return 0; }
     CompleteMotionGestureInputInterface__sinit = 1;
     return 0;
 }

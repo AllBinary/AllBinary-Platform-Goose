@@ -22,7 +22,7 @@
 // jabstract ScalableListener scale_1
 var ScalableListener__sinit: i64 = 0;
 recursive fn ScalableListener__clinit() -> i64 {
-    if ScalableListener__sinit != 0 { return 0; }
+    if jexc != 0 || ScalableListener__sinit != 0 { return 0; }
     ScalableListener__sinit = 1;
     return 0;
 }

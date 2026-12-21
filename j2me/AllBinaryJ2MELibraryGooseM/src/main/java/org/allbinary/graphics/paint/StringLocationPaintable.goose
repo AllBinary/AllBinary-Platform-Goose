@@ -19,30 +19,35 @@
 // jfield StringLocationPaintable value
 var StringLocationPaintable__sinit: i64 = 0;
 recursive fn StringLocationPaintable__clinit() -> i64 {
-    if StringLocationPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || StringLocationPaintable__sinit != 0 { return 0; }
     StringLocationPaintable__sinit = 1;
     LocationPaintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StringLocationPaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StringLocationPaintable__init_1(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
     LocationPaintable__init_0(this);
     if jexc != 0 { return 0; }
     StringLocationPaintable__initFields(this);
+    if jexc != 0 { return 0; }
         StringLocationPaintable__uset_value(this, l_value);
     return 0;
 }
 recursive fn StringLocationPaintable__new_1(p_value: i64) -> i64 {
     StringLocationPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StringLocationPaintable, jsize_StringLocationPaintable);
     StringLocationPaintable__init_1(this, p_value);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StringLocationPaintable__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

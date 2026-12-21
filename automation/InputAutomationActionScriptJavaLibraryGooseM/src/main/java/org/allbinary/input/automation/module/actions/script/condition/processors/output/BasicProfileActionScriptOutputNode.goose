@@ -18,44 +18,52 @@
 // jclass BasicProfileActionScriptOutputNode extends Object
 var BasicProfileActionScriptOutputNode__sinit: i64 = 0;
 recursive fn BasicProfileActionScriptOutputNode__clinit() -> i64 {
-    if BasicProfileActionScriptOutputNode__sinit != 0 { return 0; }
+    if jexc != 0 || BasicProfileActionScriptOutputNode__sinit != 0 { return 0; }
     BasicProfileActionScriptOutputNode__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicProfileActionScriptOutputNode__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicProfileActionScriptOutputNode__init_1(this: i64, p_node: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_node: i64 = p_node;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicProfileActionScriptOutputNode__initFields(this);
-        var l_actionNode: i64 = DomSearchHelper__s_getNode_2__hSU(GenericProfileActionScriptOutputData__sget_NAME(), jm_getChildNodes_0(l_node));
+    if jexc != 0 { return 0; }
+        var l_actionNode: i64 = DomSearchHelper__s_getNode_2__hSO(GenericProfileActionScriptOutputData__sget_NAME(), jm_getChildNodes_0(l_node));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicProfileActionScriptOutputNode__new_1(p_node: i64) -> i64 {
     BasicProfileActionScriptOutputNode__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicProfileActionScriptOutputNode, jsize_BasicProfileActionScriptOutputNode);
     BasicProfileActionScriptOutputNode__init_1(this, p_node);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicProfileActionScriptOutputNode__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicProfileActionScriptOutputNode__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicProfileActionScriptOutputNode__new_0() -> i64 {
     BasicProfileActionScriptOutputNode__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicProfileActionScriptOutputNode, jsize_BasicProfileActionScriptOutputNode);
     BasicProfileActionScriptOutputNode__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicProfileActionScriptOutputNode__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_node: i64 = jm_createElement_1__hS(l_document, GenericProfileActionScriptOutputData__sget_NAME());
         if jexc != 0 { return 0; }

@@ -20,12 +20,13 @@
 var TrackballMotionGestureFactory__sinit: i64 = 0;
 var TrackballMotionGestureFactory__sv_instance: i64 = 0;
 recursive fn TrackballMotionGestureFactory__sget_instance() -> i64 { TrackballMotionGestureFactory__clinit(); return TrackballMotionGestureFactory__sv_instance; }
-recursive fn TrackballMotionGestureFactory__sset_instance(v: i64) -> i64 { TrackballMotionGestureFactory__clinit(); TrackballMotionGestureFactory__sv_instance = v; return v; }
+recursive fn TrackballMotionGestureFactory__sset_instance(v: i64) -> i64 { TrackballMotionGestureFactory__clinit(); if jexc != 0 { return 0; } TrackballMotionGestureFactory__sv_instance = v; return v; }
 recursive fn TrackballMotionGestureFactory__clinit() -> i64 {
-    if TrackballMotionGestureFactory__sinit != 0 { return 0; }
+    if jexc != 0 || TrackballMotionGestureFactory__sinit != 0 { return 0; }
     TrackballMotionGestureFactory__sinit = 1;
     Object__clinit();
-    TrackballMotionGestureFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } TrackballMotionGestureFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn TrackballMotionGestureFactory__initFields(this: i64) -> i64 {
@@ -33,7 +34,10 @@ recursive fn TrackballMotionGestureFactory__initFields(this: i64) -> i64 {
 }
 recursive fn TrackballMotionGestureFactory__s_getInstance_0() -> i64 {
     TrackballMotionGestureFactory__clinit();
-        if jt(jb(TrackballMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N66752: i64 = jb(TrackballMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66752) {
             TrackballMotionGestureFactory__sset_instance(TrackballMotionGestureFactory__new_0());
             if jexc != 0 { return 0; }
         }
@@ -41,9 +45,11 @@ recursive fn TrackballMotionGestureFactory__s_getInstance_0() -> i64 {
     return 0;
 }
 recursive fn TrackballMotionGestureFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TrackballMotionGestureFactory__initFields(this);
+    if jexc != 0 { return 0; }
         var l_MAX: i64 = jgetf_MAX(InputFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
         TrackballMotionGestureFactory__uset_LEFT(this, MotionGestureInput__new_2(ji(l_MAX - 26), jr_str("L Trackball")));
@@ -58,6 +64,7 @@ recursive fn TrackballMotionGestureFactory__init_0(this: i64) -> i64 {
 }
 recursive fn TrackballMotionGestureFactory__new_0() -> i64 {
     TrackballMotionGestureFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TrackballMotionGestureFactory, jsize_TrackballMotionGestureFactory);
     TrackballMotionGestureFactory__init_0(this);
     if jexc != 0 { return 0; }

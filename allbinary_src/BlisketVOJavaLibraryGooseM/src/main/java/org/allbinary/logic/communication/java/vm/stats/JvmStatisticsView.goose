@@ -18,28 +18,33 @@
 // jclass JvmStatisticsView extends JvmStatisticsMapping implements DomNodeInterface
 var JvmStatisticsView__sinit: i64 = 0;
 recursive fn JvmStatisticsView__clinit() -> i64 {
-    if JvmStatisticsView__sinit != 0 { return 0; }
+    if jexc != 0 || JvmStatisticsView__sinit != 0 { return 0; }
     JvmStatisticsView__sinit = 1;
     JvmStatisticsMapping__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn JvmStatisticsView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn JvmStatisticsView__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         JvmStatisticsMapping__init_0(this);
         if jexc != 0 { return 0; }
         JvmStatisticsView__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn JvmStatisticsView__new_0() -> i64 {
     JvmStatisticsView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_JvmStatisticsView, jsize_JvmStatisticsView);
     JvmStatisticsView__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn JvmStatisticsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMap_0(this);
         if jexc != 0 { return 0; }

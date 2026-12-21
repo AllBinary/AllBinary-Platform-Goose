@@ -19,9 +19,10 @@
 // jfield GameFeatureItemCommandListener logUtil gameOptionsForm
 var GameFeatureItemCommandListener__sinit: i64 = 0;
 recursive fn GameFeatureItemCommandListener__clinit() -> i64 {
-    if GameFeatureItemCommandListener__sinit != 0 { return 0; }
+    if jexc != 0 || GameFeatureItemCommandListener__sinit != 0 { return 0; }
     GameFeatureItemCommandListener__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameFeatureItemCommandListener__initFields(this: i64) -> i64 {
@@ -30,21 +31,25 @@ recursive fn GameFeatureItemCommandListener__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameFeatureItemCommandListener__init_1(this: i64, p_gameOptionsForm: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameOptionsForm: i64 = p_gameOptionsForm;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GameFeatureItemCommandListener__initFields(this);
+    if jexc != 0 { return 0; }
         GameFeatureItemCommandListener__uset_gameOptionsForm(this, l_gameOptionsForm);
     return 0;
 }
 recursive fn GameFeatureItemCommandListener__new_1(p_gameOptionsForm: i64) -> i64 {
     GameFeatureItemCommandListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameFeatureItemCommandListener, jsize_GameFeatureItemCommandListener);
     GameFeatureItemCommandListener__init_1(this, p_gameOptionsForm);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GameFeatureItemCommandListener__m_commandAction_2__pOO(this: i64, p_command: i64, p_item: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_command: i64 = p_command;
     var l_item: i64 = p_item;
         loop {
@@ -63,7 +68,7 @@ recursive fn GameFeatureItemCommandListener__m_commandAction_2__pOO(this: i64, p
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(GameFeatureItemCommandListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()), l_e);
+            jm_put_4__hSOSO(GameFeatureItemCommandListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

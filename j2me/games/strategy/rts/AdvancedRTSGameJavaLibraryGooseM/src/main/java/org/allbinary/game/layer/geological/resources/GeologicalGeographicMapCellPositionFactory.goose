@@ -19,30 +19,35 @@
 // jfield GeologicalGeographicMapCellPositionFactory resourcePerMapCellType
 var GeologicalGeographicMapCellPositionFactory__sinit: i64 = 0;
 recursive fn GeologicalGeographicMapCellPositionFactory__clinit() -> i64 {
-    if GeologicalGeographicMapCellPositionFactory__sinit != 0 { return 0; }
+    if jexc != 0 || GeologicalGeographicMapCellPositionFactory__sinit != 0 { return 0; }
     GeologicalGeographicMapCellPositionFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GeologicalGeographicMapCellPositionFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GeologicalGeographicMapCellPositionFactory__init_1(this: i64, p_resourcePerMapCellType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_resourcePerMapCellType: i64 = p_resourcePerMapCellType;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GeologicalGeographicMapCellPositionFactory__initFields(this);
+    if jexc != 0 { return 0; }
         GeologicalGeographicMapCellPositionFactory__uset_resourcePerMapCellType(this, l_resourcePerMapCellType);
     return 0;
 }
 recursive fn GeologicalGeographicMapCellPositionFactory__new_1(p_resourcePerMapCellType: i64) -> i64 {
     GeologicalGeographicMapCellPositionFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GeologicalGeographicMapCellPositionFactory, jsize_GeologicalGeographicMapCellPositionFactory);
     GeologicalGeographicMapCellPositionFactory__init_1(this, p_resourcePerMapCellType);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII(this: i64, p_geographicMapInterface: i64, p_i_column: i64, p_i_row: i64, p_columns: i64, p_rows: i64, p_width: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterface: i64 = p_geographicMapInterface;
     var l_i_column: i64 = p_i_column;
     var l_i_row: i64 = p_i_row;

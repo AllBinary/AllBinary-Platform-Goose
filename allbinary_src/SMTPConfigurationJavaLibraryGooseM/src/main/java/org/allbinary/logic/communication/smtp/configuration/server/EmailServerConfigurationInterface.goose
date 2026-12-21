@@ -26,7 +26,7 @@
 // jabstract EmailServerConfigurationInterface toString_0
 var EmailServerConfigurationInterface__sinit: i64 = 0;
 recursive fn EmailServerConfigurationInterface__clinit() -> i64 {
-    if EmailServerConfigurationInterface__sinit != 0 { return 0; }
+    if jexc != 0 || EmailServerConfigurationInterface__sinit != 0 { return 0; }
     EmailServerConfigurationInterface__sinit = 1;
     return 0;
 }

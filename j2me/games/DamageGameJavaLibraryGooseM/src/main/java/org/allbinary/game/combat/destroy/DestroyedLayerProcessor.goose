@@ -19,25 +19,29 @@
 var DestroyedLayerProcessor__sinit: i64 = 0;
 var DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR: i64 = 0;
 recursive fn DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR() -> i64 { DestroyedLayerProcessor__clinit(); return DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR; }
-recursive fn DestroyedLayerProcessor__sset_DESTROYED_LAYER_PROCESSOR(v: i64) -> i64 { DestroyedLayerProcessor__clinit(); DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = v; return v; }
+recursive fn DestroyedLayerProcessor__sset_DESTROYED_LAYER_PROCESSOR(v: i64) -> i64 { DestroyedLayerProcessor__clinit(); if jexc != 0 { return 0; } DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = v; return v; }
 recursive fn DestroyedLayerProcessor__clinit() -> i64 {
-    if DestroyedLayerProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || DestroyedLayerProcessor__sinit != 0 { return 0; }
     DestroyedLayerProcessor__sinit = 1;
     BasicLayerProcessor__clinit();
-    DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = BasicLayerProcessor__sget_NULL_LAYER_PROCESSOR();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = BasicLayerProcessor__sget_NULL_LAYER_PROCESSOR(); if jexc != 0 { return 0; } DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = jv; }
     return 0;
 }
 recursive fn DestroyedLayerProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DestroyedLayerProcessor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BasicLayerProcessor__init_0(this);
     if jexc != 0 { return 0; }
     DestroyedLayerProcessor__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DestroyedLayerProcessor__new_0() -> i64 {
     DestroyedLayerProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DestroyedLayerProcessor, jsize_DestroyedLayerProcessor);
     DestroyedLayerProcessor__init_0(this);
     if jexc != 0 { return 0; }
@@ -45,16 +49,19 @@ recursive fn DestroyedLayerProcessor__new_0() -> i64 {
 }
 recursive fn DestroyedLayerProcessor__s_init_0() -> i64 {
     DestroyedLayerProcessor__clinit();
+    if jexc != 0 { return 0; }
         DestroyedLayerProcessor__sset_DESTROYED_LAYER_PROCESSOR(DestroyedLayerProcessor__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DestroyedLayerProcessor__s_getInstance_0() -> i64 {
     DestroyedLayerProcessor__clinit();
+    if jexc != 0 { return 0; }
         return DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR();
     return 0;
 }
 recursive fn DestroyedLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         var l_list: i64 = jm_getList_0(this);
         if jexc != 0 { return 0; }
@@ -68,12 +75,12 @@ recursive fn DestroyedLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLaye
         var l_layerInterface: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74067 = true;
+            var jfirst_N74107 = true;
             loop {
-                if !jfirst_N74067 {
+                if !jfirst_N74107 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74067 = false;
+                jfirst_N74107 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_layerInterfaceCanBeNull: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -81,7 +88,7 @@ recursive fn DestroyedLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLaye
                 l_layerInterface = l_layerInterfaceCanBeNull;
                 jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface);
                 if jexc != 0 { break; }
-                l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface);
+                jasg(l_destroyedEvent, jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface));
                 if jexc != 0 { break; }
                 jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent);
                 if jexc != 0 { break; }

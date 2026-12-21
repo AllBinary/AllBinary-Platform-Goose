@@ -19,7 +19,7 @@
 // jabstract AnimationListener onEnd_0
 var AnimationListener__sinit: i64 = 0;
 recursive fn AnimationListener__clinit() -> i64 {
-    if AnimationListener__sinit != 0 { return 0; }
+    if jexc != 0 || AnimationListener__sinit != 0 { return 0; }
     AnimationListener__sinit = 1;
     return 0;
 }

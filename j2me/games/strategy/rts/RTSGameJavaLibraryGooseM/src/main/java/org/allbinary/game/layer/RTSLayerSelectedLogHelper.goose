@@ -20,12 +20,13 @@
 var RTSLayerSelectedLogHelper__sinit: i64 = 0;
 var RTSLayerSelectedLogHelper__sv_instanceC: i64 = 0;
 recursive fn RTSLayerSelectedLogHelper__sget_instanceC() -> i64 { RTSLayerSelectedLogHelper__clinit(); return RTSLayerSelectedLogHelper__sv_instanceC; }
-recursive fn RTSLayerSelectedLogHelper__sset_instanceC(v: i64) -> i64 { RTSLayerSelectedLogHelper__clinit(); RTSLayerSelectedLogHelper__sv_instanceC = v; return v; }
+recursive fn RTSLayerSelectedLogHelper__sset_instanceC(v: i64) -> i64 { RTSLayerSelectedLogHelper__clinit(); if jexc != 0 { return 0; } RTSLayerSelectedLogHelper__sv_instanceC = v; return v; }
 recursive fn RTSLayerSelectedLogHelper__clinit() -> i64 {
-    if RTSLayerSelectedLogHelper__sinit != 0 { return 0; }
+    if jexc != 0 || RTSLayerSelectedLogHelper__sinit != 0 { return 0; }
     RTSLayerSelectedLogHelper__sinit = 1;
     RTSLayerLogHelper__clinit();
-    RTSLayerSelectedLogHelper__sv_instanceC = RTSLayerSelectedLogHelper__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = RTSLayerSelectedLogHelper__new_0(); if jexc != 0 { return 0; } RTSLayerSelectedLogHelper__sv_instanceC = jv; }
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__initFields(this: i64) -> i64 {
@@ -36,16 +37,17 @@ recursive fn RTSLayerSelectedLogHelper__initFields(this: i64) -> i64 {
     RTSLayerSelectedLogHelper__uset_positionStrings(this, PositionStrings__s_getInstance_0());
     if jexc != 0 { return 0; }
     RTSLayerSelectedLogHelper__uset_TRACKTO_TURNTO(this, jr_str("trackTo:turnTo"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     RTSLayerLogHelper__init_0(this);
     if jexc != 0 { return 0; }
     return RTSLayerSelectedLogHelper__initFields(this);
 }
 recursive fn RTSLayerSelectedLogHelper__new_0() -> i64 {
     RTSLayerSelectedLogHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RTSLayerSelectedLogHelper, jsize_RTSLayerSelectedLogHelper);
     RTSLayerSelectedLogHelper__init_0(this);
     if jexc != 0 { return 0; }
@@ -53,10 +55,12 @@ recursive fn RTSLayerSelectedLogHelper__new_0() -> i64 {
 }
 recursive fn RTSLayerSelectedLogHelper__s_getInstance_0() -> i64 {
     RTSLayerSelectedLogHelper__clinit();
+    if jexc != 0 { return 0; }
         return RTSLayerSelectedLogHelper__sget_instanceC();
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_pathsList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_pathsList: i64 = p_pathsList;
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -78,6 +82,7 @@ recursive fn RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_nextUnvisitedPathGeographicMapCellPosition: i64, p_dx: i64, p_dy: i64, p_reason: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_nextUnvisitedPathGeographicMapCellPosition: i64 = p_nextUnvisitedPathGeographicMapCellPosition;
     var l_dx: i64 = p_dx;
@@ -110,6 +115,7 @@ recursive fn RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS(this: i64, p_associa
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_dx: i64, p_dy: i64, p_angleInfo: i64, p_angle: i64, p_movementAngle: i64, p_evading: i64, p_targetAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
@@ -163,66 +169,77 @@ recursive fn RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI(this: i64, p_assoc
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_doneMoving_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
         jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - done moving 0,0"))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_closeEnough_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
         jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - close enough"))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_movingLeft_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
         jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - allow movingLeft"))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_movingRight_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
         jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - allow movingRight"))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_movingUp_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
         jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - allow movingUp"))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_movingDown_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
         jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - allow movingDown"))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
         jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - correct angle, but movement not needed for current deltas so reseting movement angle"))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_evade_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
         jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - evade"))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_rotateLeft_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
         jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - rotating left"))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_rotateRight_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
         jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - rotating right"))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_handle_2__pOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_movementAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_movementAngle: i64 = p_movementAngle;
         jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendshort_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - movementAngle: ")), jgetf_name(l_movementAngle)), jgetf_FORWARD_SLASH(RTSLayerSelectedLogHelper__uget_commonSeps(this))), jm_getValue_0(l_movementAngle))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
@@ -230,12 +247,14 @@ recursive fn RTSLayerSelectedLogHelper__m_handle_2__pOO(this: i64, p_associatedA
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_noRotation_1__pO(this: i64, p_associatedAdvancedRTSGameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
         jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" steering - Do not rotate"))), this, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO(this: i64, p_associatedAdvancedRTSGameLayer: i64, p_geographicMapCellHistory: i64, p_currentGeographicMapCellPosition: i64, p_pathList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedAdvancedRTSGameLayer: i64 = p_associatedAdvancedRTSGameLayer;
     var l_geographicMapCellHistory: i64 = p_geographicMapCellHistory;
     var l_currentGeographicMapCellPosition: i64 = p_currentGeographicMapCellPosition;

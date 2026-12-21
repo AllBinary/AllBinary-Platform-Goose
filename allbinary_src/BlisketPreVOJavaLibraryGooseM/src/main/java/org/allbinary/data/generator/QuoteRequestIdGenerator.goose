@@ -19,20 +19,22 @@
 // jfield QuoteRequestIdGenerator IDFILE
 var QuoteRequestIdGenerator__sinit: i64 = 0;
 recursive fn QuoteRequestIdGenerator__clinit() -> i64 {
-    if QuoteRequestIdGenerator__sinit != 0 { return 0; }
+    if jexc != 0 || QuoteRequestIdGenerator__sinit != 0 { return 0; }
     QuoteRequestIdGenerator__sinit = 1;
     UniqueIdGenerator__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn QuoteRequestIdGenerator__initFields(this: i64) -> i64 {
     QuoteRequestIdGenerator__uset_IDFILE(this, jr_str("quoterequestId"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn QuoteRequestIdGenerator__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     UniqueIdGenerator__init_0(this);
     if jexc != 0 { return 0; }
     QuoteRequestIdGenerator__initFields(this);
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0());
@@ -49,6 +51,7 @@ recursive fn QuoteRequestIdGenerator__init_0(this: i64) -> i64 {
 }
 recursive fn QuoteRequestIdGenerator__new_0() -> i64 {
     QuoteRequestIdGenerator__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_QuoteRequestIdGenerator, jsize_QuoteRequestIdGenerator);
     QuoteRequestIdGenerator__init_0(this);
     if jexc != 0 { return 0; }

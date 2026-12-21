@@ -19,27 +19,34 @@
 // jfield BasicColor name value redComponent greenComponent blueComponent alphaComponent red green blue alpha
 var BasicColor__sinit: i64 = 0;
 recursive fn BasicColor__clinit() -> i64 {
-    if BasicColor__sinit != 0 { return 0; }
+    if jexc != 0 || BasicColor__sinit != 0 { return 0; }
     BasicColor__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicColor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicColor__init_3(this: i64, p_alphaValue: i64, p_value: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_alphaValue: i64 = p_alphaValue;
     var l_value: i64 = p_value;
     var l_name: i64 = p_name;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicColor__initFields(this);
+    if jexc != 0 { return 0; }
         BasicColor__uset_name(this, l_name);
         var l_tempValue: i64 = 0;
         var l_basicColorUtil: i64 = BasicColorUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jgetf_isAlpha(l_basicColorUtil)) {
-            if jt(jgetf_ffOpaque(l_basicColorUtil)) {
+        let jcond_N66724: i64 = jgetf_isAlpha(l_basicColorUtil);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66724) {
+            let jcond_N66786: i64 = jgetf_ffOpaque(l_basicColorUtil);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N66786) {
                 l_tempValue = (l_alphaValue | l_value);
             } else {
                 l_tempValue = (0x00000000 | l_value);
@@ -64,20 +71,24 @@ recursive fn BasicColor__init_3(this: i64, p_alphaValue: i64, p_value: i64, p_na
 }
 recursive fn BasicColor__new_3(p_alphaValue: i64, p_value: i64, p_name: i64) -> i64 {
     BasicColor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicColor, jsize_BasicColor);
     BasicColor__init_3(this, p_alphaValue, p_value, p_name);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicColor__m_intValue_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicColor__uget_value(this);
     return 0;
 }
 recursive fn BasicColor__m_toInt_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicColor__uget_value(this);
     return 0;
 }
 recursive fn BasicColor__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str("BasicColor: "));
@@ -106,22 +117,27 @@ recursive fn BasicColor__m_toString_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicColor__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicColor__uget_name(this);
     return 0;
 }
 recursive fn BasicColor__m_getRedComponent_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicColor__uget_redComponent(this);
     return 0;
 }
 recursive fn BasicColor__m_getGreenComponent_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicColor__uget_greenComponent(this);
     return 0;
 }
 recursive fn BasicColor__m_getBlueComponent_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicColor__uget_blueComponent(this);
     return 0;
 }
 recursive fn BasicColor__m_getAlphaComponent_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicColor__uget_alphaComponent(this);
     return 0;
 }

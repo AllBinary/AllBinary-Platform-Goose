@@ -19,30 +19,35 @@
 // jfield BasicUserRole m_int_RoleId role displayValue sessionTimeout sessionInactivityTimeout
 var BasicUserRole__sinit: i64 = 0;
 recursive fn BasicUserRole__clinit() -> i64 {
-    if BasicUserRole__sinit != 0 { return 0; }
+    if jexc != 0 || BasicUserRole__sinit != 0 { return 0; }
     BasicUserRole__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicUserRole__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicUserRole__init_4(this: i64, p_aRole: i64, p_a_int_RoleId: i64, p_aSessionTimeout: i64, p_aSessionInactivityTimeout: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_aRole: i64 = p_aRole;
     var l_a_int_RoleId: i64 = p_a_int_RoleId;
     var l_aSessionTimeout: i64 = p_aSessionTimeout;
     var l_aSessionInactivityTimeout: i64 = p_aSessionInactivityTimeout;
         BasicUserRole__init_5(this, l_aRole, l_aRole, l_a_int_RoleId, l_aSessionTimeout, l_aSessionInactivityTimeout);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicUserRole__new_4(p_aRole: i64, p_a_int_RoleId: i64, p_aSessionTimeout: i64, p_aSessionInactivityTimeout: i64) -> i64 {
     BasicUserRole__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicUserRole, jsize_BasicUserRole);
     BasicUserRole__init_4(this, p_aRole, p_a_int_RoleId, p_aSessionTimeout, p_aSessionInactivityTimeout);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicUserRole__init_5(this: i64, p_aRole: i64, p_aDisplayValue: i64, p_a_int_RoleId: i64, p_aSessionTimeout: i64, p_aSessionInactivityTimeout: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_aRole: i64 = p_aRole;
     var l_aDisplayValue: i64 = p_aDisplayValue;
     var l_a_int_RoleId: i64 = p_a_int_RoleId;
@@ -51,6 +56,7 @@ recursive fn BasicUserRole__init_5(this: i64, p_aRole: i64, p_aDisplayValue: i64
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicUserRole__initFields(this);
+    if jexc != 0 { return 0; }
         BasicUserRole__uset_m_int_RoleId(this, l_a_int_RoleId);
         BasicUserRole__uset_role(this, l_aRole);
         BasicUserRole__uset_displayValue(this, l_aDisplayValue);
@@ -62,36 +68,45 @@ recursive fn BasicUserRole__init_5(this: i64, p_aRole: i64, p_aDisplayValue: i64
 }
 recursive fn BasicUserRole__new_5(p_aRole: i64, p_aDisplayValue: i64, p_a_int_RoleId: i64, p_aSessionTimeout: i64, p_aSessionInactivityTimeout: i64) -> i64 {
     BasicUserRole__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicUserRole, jsize_BasicUserRole);
     BasicUserRole__init_5(this, p_aRole, p_aDisplayValue, p_a_int_RoleId, p_aSessionTimeout, p_aSessionInactivityTimeout);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicUserRole__m_getRoleId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicUserRole__uget_m_int_RoleId(this);
     return 0;
 }
 recursive fn BasicUserRole__m_getRole_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicUserRole__uget_role(this);
     return 0;
 }
 recursive fn BasicUserRole__m_getSessionTimeout_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicUserRole__uget_sessionTimeout(this);
     return 0;
 }
 recursive fn BasicUserRole__m_getSessionInactivityTimeout_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicUserRole__uget_sessionInactivityTimeout(this);
     return 0;
 }
 recursive fn BasicUserRole__m_equals_1__pO(this: i64, p_basicUserRole: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicUserRole: i64 = p_basicUserRole;
-        if jt(jb(jm_getRoleId_0(this) == jm_getRoleId_0(l_basicUserRole))) {
+        let jcond_N66934: i64 = jb(jm_getRoleId_0(this) == jm_getRoleId_0(l_basicUserRole));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66934) {
             return 1;
         }
         return 0;
     return 0;
 }
 recursive fn BasicUserRole__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getRole_0(this);
     return 0;
 }

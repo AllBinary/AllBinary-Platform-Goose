@@ -19,30 +19,35 @@
 // jfield PointsLayerFactory points
 var PointsLayerFactory__sinit: i64 = 0;
 recursive fn PointsLayerFactory__clinit() -> i64 {
-    if PointsLayerFactory__sinit != 0 { return 0; }
+    if jexc != 0 || PointsLayerFactory__sinit != 0 { return 0; }
     PointsLayerFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PointsLayerFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PointsLayerFactory__init_1(this: i64, p_points: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_points: i64 = p_points;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PointsLayerFactory__initFields(this);
+    if jexc != 0 { return 0; }
         PointsLayerFactory__uset_points(this, l_points);
     return 0;
 }
 recursive fn PointsLayerFactory__new_1(p_points: i64) -> i64 {
     PointsLayerFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PointsLayerFactory, jsize_PointsLayerFactory);
     PointsLayerFactory__init_1(this, p_points);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PointsLayerFactory__m_getInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PointsLayer__new_1(PointsLayerFactory__uget_points(this));
     return 0;
 }

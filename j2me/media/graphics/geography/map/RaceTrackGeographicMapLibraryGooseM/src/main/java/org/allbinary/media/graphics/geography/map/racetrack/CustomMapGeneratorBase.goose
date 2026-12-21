@@ -18,34 +18,40 @@
 // jclass CustomMapGeneratorBase extends Object
 var CustomMapGeneratorBase__sinit: i64 = 0;
 recursive fn CustomMapGeneratorBase__clinit() -> i64 {
-    if CustomMapGeneratorBase__sinit != 0 { return 0; }
+    if jexc != 0 || CustomMapGeneratorBase__sinit != 0 { return 0; }
     CustomMapGeneratorBase__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomMapGeneratorBase__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CustomMapGeneratorBase__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return CustomMapGeneratorBase__initFields(this);
 }
 recursive fn CustomMapGeneratorBase__new_0() -> i64 {
     CustomMapGeneratorBase__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CustomMapGeneratorBase, jsize_CustomMapGeneratorBase);
     CustomMapGeneratorBase__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CustomMapGeneratorBase__m_copyMapIntoCustomMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomMapGeneratorBase__m_getCustomMapArray_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jgetf_NULL_INT_ARRAY_ARRAY(NullUtil__s_getInstance_0());
     return 0;
 }
 recursive fn CustomMapGeneratorBase__m_getCustomType_3__pIII(this: i64, p_column: i64, p_row: i64, p_currentType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_column: i64 = p_column;
     var l_row: i64 = p_row;
     var l_currentType: i64 = p_currentType;

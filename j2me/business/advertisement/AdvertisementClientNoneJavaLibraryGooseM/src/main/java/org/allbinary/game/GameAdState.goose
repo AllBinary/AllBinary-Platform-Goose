@@ -18,35 +18,41 @@
 // jclass GameAdState extends GameAdStateBase implements VirtualKeyboardEventListenerInterface
 var GameAdState__sinit: i64 = 0;
 recursive fn GameAdState__clinit() -> i64 {
-    if GameAdState__sinit != 0 { return 0; }
+    if jexc != 0 || GameAdState__sinit != 0 { return 0; }
     GameAdState__sinit = 1;
     GameAdStateBase__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameAdState__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameAdState__init_1(this: i64, p_adConfiguration: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_adConfiguration: i64 = p_adConfiguration;
         GameAdStateBase__init_1(this, l_adConfiguration);
         if jexc != 0 { return 0; }
         GameAdState__initFields(this);
+        if jexc != 0 { return 0; }
         jm_addListenerInterface_1__hO(VirtualKeyboardEventHandler__s_getInstance_0(), this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameAdState__new_1(p_adConfiguration: i64) -> i64 {
     GameAdState__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameAdState, jsize_GameAdState);
     GameAdState__init_1(this, p_adConfiguration);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GameAdState__m_onVirtualKeyboardEvent_1__pO(this: i64, p_virtualKeyboardEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_virtualKeyboardEvent: i64 = p_virtualKeyboardEvent;
     return 0;
 }
 recursive fn GameAdState__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
         GameAdStateBase__m_onEvent_1__hO(this, l_eventObject);
         if jexc != 0 { return 0; }

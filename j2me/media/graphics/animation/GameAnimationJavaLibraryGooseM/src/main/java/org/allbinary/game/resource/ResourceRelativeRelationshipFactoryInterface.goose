@@ -20,7 +20,7 @@
 // jabstract ResourceRelativeRelationshipFactoryInterface addResourceRelativeRelationship_2
 var ResourceRelativeRelationshipFactoryInterface__sinit: i64 = 0;
 recursive fn ResourceRelativeRelationshipFactoryInterface__clinit() -> i64 {
-    if ResourceRelativeRelationshipFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ResourceRelativeRelationshipFactoryInterface__sinit != 0 { return 0; }
     ResourceRelativeRelationshipFactoryInterface__sinit = 1;
     return 0;
 }

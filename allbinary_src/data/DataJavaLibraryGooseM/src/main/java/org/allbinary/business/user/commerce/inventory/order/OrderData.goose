@@ -19,29 +19,30 @@
 var OrderData__sinit: i64 = 0;
 var OrderData__sv_ORDERS: i64 = 0;
 recursive fn OrderData__sget_ORDERS() -> i64 { OrderData__clinit(); return OrderData__sv_ORDERS; }
-recursive fn OrderData__sset_ORDERS(v: i64) -> i64 { OrderData__clinit(); OrderData__sv_ORDERS = v; return v; }
+recursive fn OrderData__sset_ORDERS(v: i64) -> i64 { OrderData__clinit(); if jexc != 0 { return 0; } OrderData__sv_ORDERS = v; return v; }
 var OrderData__sv_ORDER: i64 = 0;
 recursive fn OrderData__sget_ORDER() -> i64 { OrderData__clinit(); return OrderData__sv_ORDER; }
-recursive fn OrderData__sset_ORDER(v: i64) -> i64 { OrderData__clinit(); OrderData__sv_ORDER = v; return v; }
+recursive fn OrderData__sset_ORDER(v: i64) -> i64 { OrderData__clinit(); if jexc != 0 { return 0; } OrderData__sv_ORDER = v; return v; }
 var OrderData__sv_ID: i64 = 0;
 recursive fn OrderData__sget_ID() -> i64 { OrderData__clinit(); return OrderData__sv_ID; }
-recursive fn OrderData__sset_ID(v: i64) -> i64 { OrderData__clinit(); OrderData__sv_ID = v; return v; }
+recursive fn OrderData__sset_ID(v: i64) -> i64 { OrderData__clinit(); if jexc != 0 { return 0; } OrderData__sv_ID = v; return v; }
 var OrderData__sv_CUSTOMERCOMMENT: i64 = 0;
 recursive fn OrderData__sget_CUSTOMERCOMMENT() -> i64 { OrderData__clinit(); return OrderData__sv_CUSTOMERCOMMENT; }
-recursive fn OrderData__sset_CUSTOMERCOMMENT(v: i64) -> i64 { OrderData__clinit(); OrderData__sv_CUSTOMERCOMMENT = v; return v; }
+recursive fn OrderData__sset_CUSTOMERCOMMENT(v: i64) -> i64 { OrderData__clinit(); if jexc != 0 { return 0; } OrderData__sv_CUSTOMERCOMMENT = v; return v; }
 var OrderData__sv_CUSTOMERCANCELCOMMENT: i64 = 0;
 recursive fn OrderData__sget_CUSTOMERCANCELCOMMENT() -> i64 { OrderData__clinit(); return OrderData__sv_CUSTOMERCANCELCOMMENT; }
-recursive fn OrderData__sset_CUSTOMERCANCELCOMMENT(v: i64) -> i64 { OrderData__clinit(); OrderData__sv_CUSTOMERCANCELCOMMENT = v; return v; }
+recursive fn OrderData__sset_CUSTOMERCANCELCOMMENT(v: i64) -> i64 { OrderData__clinit(); if jexc != 0 { return 0; } OrderData__sv_CUSTOMERCANCELCOMMENT = v; return v; }
 var OrderData__sv_STORECOMMENT: i64 = 0;
 recursive fn OrderData__sget_STORECOMMENT() -> i64 { OrderData__clinit(); return OrderData__sv_STORECOMMENT; }
-recursive fn OrderData__sset_STORECOMMENT(v: i64) -> i64 { OrderData__clinit(); OrderData__sv_STORECOMMENT = v; return v; }
+recursive fn OrderData__sset_STORECOMMENT(v: i64) -> i64 { OrderData__clinit(); if jexc != 0 { return 0; } OrderData__sv_STORECOMMENT = v; return v; }
 var OrderData__sv_STORECANCELCOMMENT: i64 = 0;
 recursive fn OrderData__sget_STORECANCELCOMMENT() -> i64 { OrderData__clinit(); return OrderData__sv_STORECANCELCOMMENT; }
-recursive fn OrderData__sset_STORECANCELCOMMENT(v: i64) -> i64 { OrderData__clinit(); OrderData__sv_STORECANCELCOMMENT = v; return v; }
+recursive fn OrderData__sset_STORECANCELCOMMENT(v: i64) -> i64 { OrderData__clinit(); if jexc != 0 { return 0; } OrderData__sv_STORECANCELCOMMENT = v; return v; }
 recursive fn OrderData__clinit() -> i64 {
-    if OrderData__sinit != 0 { return 0; }
+    if jexc != 0 || OrderData__sinit != 0 { return 0; }
     OrderData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     OrderData__sv_ORDERS = jr_str("ORDERS");
     OrderData__sv_ORDER = jr_str("ORDER");
     OrderData__sv_ID = jr_str("ORDER_ID");
@@ -55,12 +56,14 @@ recursive fn OrderData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OrderData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return OrderData__initFields(this);
 }
 recursive fn OrderData__new_0() -> i64 {
     OrderData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OrderData, jsize_OrderData);
     OrderData__init_0(this);
     if jexc != 0 { return 0; }

@@ -18,22 +18,26 @@
 // jclass CssElementValidationFactory extends Object
 var CssElementValidationFactory__sinit: i64 = 0;
 recursive fn CssElementValidationFactory__clinit() -> i64 {
-    if CssElementValidationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || CssElementValidationFactory__sinit != 0 { return 0; }
     CssElementValidationFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CssElementValidationFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CssElementValidationFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CssElementValidationFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CssElementValidationFactory__new_0() -> i64 {
     CssElementValidationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CssElementValidationFactory, jsize_CssElementValidationFactory);
     CssElementValidationFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn CssElementValidationFactory__new_0() -> i64 {
 }
 recursive fn CssElementValidationFactory__s_getInstance_1__pO(p_node: i64) -> i64 {
     CssElementValidationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_node: i64 = p_node;
         return CssElementValidation__new_1(l_node);
     return 0;

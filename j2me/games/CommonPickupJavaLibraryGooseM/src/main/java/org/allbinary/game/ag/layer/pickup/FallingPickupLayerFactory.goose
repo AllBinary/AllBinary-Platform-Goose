@@ -18,27 +18,31 @@
 // jclass FallingPickupLayerFactory extends Object implements AllBinaryLayerFactoryInterface
 var FallingPickupLayerFactory__sinit: i64 = 0;
 recursive fn FallingPickupLayerFactory__clinit() -> i64 {
-    if FallingPickupLayerFactory__sinit != 0 { return 0; }
+    if jexc != 0 || FallingPickupLayerFactory__sinit != 0 { return 0; }
     FallingPickupLayerFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FallingPickupLayerFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FallingPickupLayerFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return FallingPickupLayerFactory__initFields(this);
 }
 recursive fn FallingPickupLayerFactory__new_0() -> i64 {
     FallingPickupLayerFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FallingPickupLayerFactory, jsize_FallingPickupLayerFactory);
     FallingPickupLayerFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FallingPickupLayerFactory__m_getInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return FallingPickupLayer__new_1(RemoteInfo__sget_REMOTE_INFO());
     return 0;
 }

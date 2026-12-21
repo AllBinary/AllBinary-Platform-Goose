@@ -22,7 +22,7 @@
 // jabstract AdvertisementProductInterface getTwoDimensionalConstraint_0
 var AdvertisementProductInterface__sinit: i64 = 0;
 recursive fn AdvertisementProductInterface__clinit() -> i64 {
-    if AdvertisementProductInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementProductInterface__sinit != 0 { return 0; }
     AdvertisementProductInterface__sinit = 1;
     return 0;
 }

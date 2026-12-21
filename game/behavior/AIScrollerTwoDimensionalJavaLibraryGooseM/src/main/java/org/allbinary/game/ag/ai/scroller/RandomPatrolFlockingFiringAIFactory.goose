@@ -18,27 +18,31 @@
 // jclass RandomPatrolFlockingFiringAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var RandomPatrolFlockingFiringAIFactory__sinit: i64 = 0;
 recursive fn RandomPatrolFlockingFiringAIFactory__clinit() -> i64 {
-    if RandomPatrolFlockingFiringAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 || RandomPatrolFlockingFiringAIFactory__sinit != 0 { return 0; }
     RandomPatrolFlockingFiringAIFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RandomPatrolFlockingFiringAIFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RandomPatrolFlockingFiringAIFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return RandomPatrolFlockingFiringAIFactory__initFields(this);
 }
 recursive fn RandomPatrolFlockingFiringAIFactory__new_0() -> i64 {
     RandomPatrolFlockingFiringAIFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RandomPatrolFlockingFiringAIFactory, jsize_RandomPatrolFlockingFiringAIFactory);
     RandomPatrolFlockingFiringAIFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RandomPatrolFlockingFiringAIFactory__m_getInstance_3__pOOO(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashtable: i64 = p_hashtable;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;

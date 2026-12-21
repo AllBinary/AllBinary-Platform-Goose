@@ -22,7 +22,7 @@
 // jabstract AdvancedRTSPlayerLayerInterface getDecalBasicColor_0
 var AdvancedRTSPlayerLayerInterface__sinit: i64 = 0;
 recursive fn AdvancedRTSPlayerLayerInterface__clinit() -> i64 {
-    if AdvancedRTSPlayerLayerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AdvancedRTSPlayerLayerInterface__sinit != 0 { return 0; }
     AdvancedRTSPlayerLayerInterface__sinit = 1;
     return 0;
 }

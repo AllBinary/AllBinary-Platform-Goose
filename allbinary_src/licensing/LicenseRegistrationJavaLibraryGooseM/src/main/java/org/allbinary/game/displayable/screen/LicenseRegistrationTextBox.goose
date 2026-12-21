@@ -20,16 +20,17 @@
 var LicenseRegistrationTextBox__sinit: i64 = 0;
 var LicenseRegistrationTextBox__sv_DISPLAY_COMMAND: i64 = 0;
 recursive fn LicenseRegistrationTextBox__sget_DISPLAY_COMMAND() -> i64 { LicenseRegistrationTextBox__clinit(); return LicenseRegistrationTextBox__sv_DISPLAY_COMMAND; }
-recursive fn LicenseRegistrationTextBox__sset_DISPLAY_COMMAND(v: i64) -> i64 { LicenseRegistrationTextBox__clinit(); LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = v; return v; }
+recursive fn LicenseRegistrationTextBox__sset_DISPLAY_COMMAND(v: i64) -> i64 { LicenseRegistrationTextBox__clinit(); if jexc != 0 { return 0; } LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = v; return v; }
 var LicenseRegistrationTextBox__sv_SUBMIT_COMMAND: i64 = 0;
 recursive fn LicenseRegistrationTextBox__sget_SUBMIT_COMMAND() -> i64 { LicenseRegistrationTextBox__clinit(); return LicenseRegistrationTextBox__sv_SUBMIT_COMMAND; }
-recursive fn LicenseRegistrationTextBox__sset_SUBMIT_COMMAND(v: i64) -> i64 { LicenseRegistrationTextBox__clinit(); LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = v; return v; }
+recursive fn LicenseRegistrationTextBox__sset_SUBMIT_COMMAND(v: i64) -> i64 { LicenseRegistrationTextBox__clinit(); if jexc != 0 { return 0; } LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = v; return v; }
 recursive fn LicenseRegistrationTextBox__clinit() -> i64 {
-    if LicenseRegistrationTextBox__sinit != 0 { return 0; }
+    if jexc != 0 || LicenseRegistrationTextBox__sinit != 0 { return 0; }
     LicenseRegistrationTextBox__sinit = 1;
     CustomTextBox__clinit();
-    LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = Command__new_4(jr_str("Register"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3);
-    LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = Command__new_4(jr_str("Submit"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3);
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = Command__new_4(jr_str("Register"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3); if jexc != 0 { return 0; } LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = jv; }
+    if true { let jv: i64 = Command__new_4(jr_str("Submit"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3); if jexc != 0 { return 0; } LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = jv; }
     return 0;
 }
 recursive fn LicenseRegistrationTextBox__initFields(this: i64) -> i64 {
@@ -42,28 +43,32 @@ recursive fn LicenseRegistrationTextBox__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LicenseRegistrationTextBox__init_3(this: i64, p_cmdListener: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cmdListener: i64 = p_cmdListener;
     var l_backgrounBasicColor: i64 = p_backgrounBasicColor;
     var l_foregroundBasicColor: i64 = p_foregroundBasicColor;
         CustomTextBox__init_8(this, l_cmdListener, jr_str("Enter Registration Code:"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 60, TextField__sget_ANY(), Font__s_getDefaultFont_0(), l_backgrounBasicColor, l_foregroundBasicColor);
         if jexc != 0 { return 0; }
         LicenseRegistrationTextBox__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LicenseRegistrationTextBox__new_3(p_cmdListener: i64, p_backgrounBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
     LicenseRegistrationTextBox__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LicenseRegistrationTextBox, jsize_LicenseRegistrationTextBox);
     LicenseRegistrationTextBox__init_3(this, p_cmdListener, p_backgrounBasicColor, p_foregroundBasicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LicenseRegistrationTextBox__m_initCommands_1__pO(this: i64, p_cmdListener: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cmdListener: i64 = p_cmdListener;
         jm_removeAllCommands_0(this);
         if jexc != 0 { return 0; }
-        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()));
+        jm_addCommand_1__hO(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_addCommand_1__hU(this, jgetf_TOGGLE_KEYBOARD(GameCommandsFactory__s_getInstance_0()));
+        jm_addCommand_1__hO(this, jgetf_TOGGLE_KEYBOARD(GameCommandsFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         jm_addCommand_1__hO(this, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this));
         if jexc != 0 { return 0; }
@@ -72,17 +77,18 @@ recursive fn LicenseRegistrationTextBox__m_initCommands_1__pO(this: i64, p_cmdLi
     return 0;
 }
 recursive fn LicenseRegistrationTextBox__m_open_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_virtualKeyboardEventHandler: i64 = VirtualKeyboardEventHandler__s_getInstance_0();
             if jexc != 0 { break; }
-            jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_SHOW_EVENT(l_virtualKeyboardEventHandler));
+            jm_fireEvent_1__hO(l_virtualKeyboardEventHandler, jgetf_SHOW_EVENT(l_virtualKeyboardEventHandler));
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str("open"), l_e);
+            jm_put_4__hSOSO(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str("open"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -95,17 +101,18 @@ recursive fn LicenseRegistrationTextBox__m_open_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn LicenseRegistrationTextBox__m_close_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_virtualKeyboardEventHandler: i64 = VirtualKeyboardEventHandler__s_getInstance_0();
             if jexc != 0 { break; }
-            jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_HIDE_EVENT(l_virtualKeyboardEventHandler));
+            jm_fireEvent_1__hO(l_virtualKeyboardEventHandler, jgetf_HIDE_EVENT(l_virtualKeyboardEventHandler));
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str("open"), l_e);
+            jm_put_4__hSOSO(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str("open"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -117,6 +124,7 @@ recursive fn LicenseRegistrationTextBox__m_close_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn LicenseRegistrationTextBox__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         CustomTextBox__m_paint_1__hO(this, l_graphics);
         if jexc != 0 { return 0; }
@@ -125,6 +133,7 @@ recursive fn LicenseRegistrationTextBox__m_paint_1__pO(this: i64, p_graphics: i6
     return 0;
 }
 recursive fn LicenseRegistrationTextBox__m_submit_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_commandListener: i64 = jm_getCustomCommandListener_0(this);
         if jexc != 0 { return 0; }
         jm_commandAction_2__hOO(l_commandListener, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this), this);

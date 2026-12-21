@@ -26,7 +26,7 @@
 // jabstract PathFindingLayerInterface setTarget_1
 var PathFindingLayerInterface__sinit: i64 = 0;
 recursive fn PathFindingLayerInterface__clinit() -> i64 {
-    if PathFindingLayerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PathFindingLayerInterface__sinit != 0 { return 0; }
     PathFindingLayerInterface__sinit = 1;
     return 0;
 }

@@ -20,7 +20,7 @@
 // jabstract WorkFlowInterface process_0
 var WorkFlowInterface__sinit: i64 = 0;
 recursive fn WorkFlowInterface__clinit() -> i64 {
-    if WorkFlowInterface__sinit != 0 { return 0; }
+    if jexc != 0 || WorkFlowInterface__sinit != 0 { return 0; }
     WorkFlowInterface__sinit = 1;
     return 0;
 }

@@ -19,9 +19,10 @@
 // jfield RotationImageJPanel logUtil commonStrings imageStrings imageProcessorInput result generateJButton jLabel1 jLabel2 jLabel3 jPanel1 jPanel2 jPanel3 totalAngleJComboBox writeOverOriginalJCheckBox
 var RotationImageJPanel__sinit: i64 = 0;
 recursive fn RotationImageJPanel__clinit() -> i64 {
-    if RotationImageJPanel__sinit != 0 { return 0; }
+    if jexc != 0 || RotationImageJPanel__sinit != 0 { return 0; }
     RotationImageJPanel__sinit = 1;
     JPanel__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RotationImageJPanel__initFields(this: i64) -> i64 {
@@ -34,10 +35,12 @@ recursive fn RotationImageJPanel__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RotationImageJPanel__init_1(this: i64, p_imageProcessorInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageProcessorInput: i64 = p_imageProcessorInput;
         JPanel__init_0(this);
         if jexc != 0 { return 0; }
         RotationImageJPanel__initFields(this);
+        if jexc != 0 { return 0; }
         jm_initComponents_0(this);
         if jexc != 0 { return 0; }
         RotationImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput);
@@ -45,17 +48,20 @@ recursive fn RotationImageJPanel__init_1(this: i64, p_imageProcessorInput: i64) 
 }
 recursive fn RotationImageJPanel__new_1(p_imageProcessorInput: i64) -> i64 {
     RotationImageJPanel__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RotationImageJPanel, jsize_RotationImageJPanel);
     RotationImageJPanel__init_1(this, p_imageProcessorInput);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RotationImageJPanel__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_start_0(RotationImageJPanel_1__new_1(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RotationImageJPanel__m_initComponents_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         RotationImageJPanel__uset_jPanel1(this, RotationImageJPanel_2__new_1(this));
         if jexc != 0 { return 0; }
         RotationImageJPanel__uset_jPanel2(this, JPanel__new_0());
@@ -100,7 +106,7 @@ recursive fn RotationImageJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_4__hOUUU(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_add_3__hIII(jm_createSequentialGroup_0(l_jPanel2Layout), 8, 8, 8), RotationImageJPanel__uget_jLabel1(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel3(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_totalAngleJComboBox(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_writeOverOriginalJCheckBox(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_generateJButton(this)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())));
         if jexc != 0 { return 0; }
-        jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO(jm_add_1__hO(jm_add_4__hOUUU(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel1(this)), RotationImageJPanel__uget_generateJButton(this)), RotationImageJPanel__uget_totalAngleJComboBox(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel3(this)), RotationImageJPanel__uget_writeOverOriginalJCheckBox(this))));
+        jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO(jm_add_1__hO(jm_add_4__hOUUU(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel1(this)), RotationImageJPanel__uget_generateJButton(this)), RotationImageJPanel__uget_totalAngleJComboBox(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel3(this)), RotationImageJPanel__uget_writeOverOriginalJCheckBox(this))));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(RotationImageJPanel__uget_jLabel2(this), jr_str("Results:"));
         if jexc != 0 { return 0; }
@@ -123,25 +129,30 @@ recursive fn RotationImageJPanel__m_initComponents_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn RotationImageJPanel__m_generateJButtonActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         jm_process_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RotationImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
     return 0;
 }
 recursive fn RotationImageJPanel__m_getImageProcessorInput_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RotationImageJPanel__uget_imageProcessorInput(this);
     return 0;
 }
 recursive fn RotationImageJPanel__m_setImageProcessorInput_1__pO(this: i64, p_imageProcessorInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageProcessorInput: i64 = p_imageProcessorInput;
         RotationImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput);
     return 0;
 }
 recursive fn RotationImageJPanel__m_visit_3__pOSI(this: i64, p_generatedBufferedImage: i64, p_name: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_generatedBufferedImage: i64 = p_generatedBufferedImage;
     var l_name: i64 = p_name;
     var l_index: i64 = p_index;
@@ -150,14 +161,16 @@ recursive fn RotationImageJPanel__m_visit_3__pOSI(this: i64, p_generatedBuffered
         if jexc != 0 { return 0; }
         var l_file: i64 = jr_aget(jm_getFiles_0(RotationImageJPanel__uget_imageProcessorInput(this)), l_index);
         if jexc != 0 { return 0; }
-        if jt(jnot(jm_isSelected_0(RotationImageJPanel__uget_writeOverOriginalJCheckBox(this)))) {
+        let jcond_N76830: i64 = jnot(jm_isSelected_0(RotationImageJPanel__uget_writeOverOriginalJCheckBox(this)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N76830) {
             var l_filePath: i64 = jm_getAbsolutePath_0(l_file);
             if jexc != 0 { return 0; }
             var l_extensionIndex: i64 = jm_indexOf_1__hS(l_filePath, jgetf_PNG_EXTENSION(RotationImageJPanel__uget_imageStrings(this)));
             if jexc != 0 { return 0; }
-            l_filePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), l_name), jgetf_PNG_EXTENSION(RotationImageJPanel__uget_imageStrings(this))));
+            jasg(l_filePath, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), l_name), jgetf_PNG_EXTENSION(RotationImageJPanel__uget_imageStrings(this)))));
             if jexc != 0 { return 0; }
-            l_file = File__new_1(l_filePath);
+            jasg(l_file, File__new_1(l_filePath));
             if jexc != 0 { return 0; }
         }
         var l_isWritten: i64 = ImageIO__s_write_3__hOSO(RotationImageJPanel__uget_result(this), jgetf_PNG(RotationImageJPanel__uget_imageStrings(this)), l_file);
@@ -175,6 +188,7 @@ recursive fn RotationImageJPanel_1__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RotationImageJPanel_1__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RotationImageJPanel_1, jsize_RotationImageJPanel_1);
     RotationImageJPanel_1__uset_jouter(this, p_jouter);
     Thread__init_0(this);
@@ -184,19 +198,20 @@ recursive fn RotationImageJPanel_1__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn RotationImageJPanel_1__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
                 var l_logUtil: i64 = LogUtil__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 loop {
                     var l_angleAsString: i64 = jm_getSelectedItem_0(RotationImageJPanel_1__uget_totalAngleJComboBox(this));
                     if jexc != 0 { break; }
-                    jm_process_3__hUSO(ImageArrayRotationUtil__s_getInstance_0(), jm_getImageProcessorInput_0(RotationImageJPanel_1__uget_jouter(this)), l_angleAsString, RotationImageJPanel_1__uget_jouter(this));
+                    jm_process_3__hOSO(ImageArrayRotationUtil__s_getInstance_0(), jm_getImageProcessorInput_0(RotationImageJPanel_1__uget_jouter(this)), l_angleAsString, RotationImageJPanel_1__uget_jouter(this));
                     if jexc != 0 { break; }
                     break;
                 }
                 if jexc != 0 && (jr_catch(jcid_Exception)) {
                     var l_e: i64 = jexc;
                     jexc = 0;
-                    jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(RotationImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(RotationImageJPanel_1__uget_commonStrings(this)), l_e);
+                    jm_put_4__hSOSO(l_logUtil, jgetf_EXCEPTION(RotationImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(RotationImageJPanel_1__uget_commonStrings(this)), l_e);
                     if jexc != 0 { return 0; }
                 }
                 if jexc != 0 { return 0; }
@@ -211,6 +226,7 @@ recursive fn RotationImageJPanel_2__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RotationImageJPanel_2__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RotationImageJPanel_2, jsize_RotationImageJPanel_2);
     RotationImageJPanel_2__uset_jouter(this, p_jouter);
     JPanel__init_0(this);
@@ -220,9 +236,10 @@ recursive fn RotationImageJPanel_2__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn RotationImageJPanel_2__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
                 if jt(jb(RotationImageJPanel_2__uget_result(this) != 0)) {
-                    jm_drawImage_6__hUIIUUN(l_graphics, RotationImageJPanel_2__uget_result(this), 0, 0, jm_getWidth_1__hN(RotationImageJPanel_2__uget_result(this), 0), jm_getHeight_1__hN(RotationImageJPanel_2__uget_result(this), 0), 0);
+                    jm_drawImage_6__hOIIIIN(l_graphics, RotationImageJPanel_2__uget_result(this), 0, 0, jm_getWidth_1__hN(RotationImageJPanel_2__uget_result(this), 0), jm_getHeight_1__hN(RotationImageJPanel_2__uget_result(this), 0), 0);
                     if jexc != 0 { return 0; }
                 }
     return 0;
@@ -236,6 +253,7 @@ recursive fn RotationImageJPanel_3__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RotationImageJPanel_3__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RotationImageJPanel_3, jsize_RotationImageJPanel_3);
     RotationImageJPanel_3__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -245,8 +263,9 @@ recursive fn RotationImageJPanel_3__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn RotationImageJPanel_3__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                RotationImageJPanel_3__u_generateJButtonActionPerformed_1__hU(this, l_evt);
+                RotationImageJPanel_3__u_generateJButtonActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -259,6 +278,7 @@ recursive fn RotationImageJPanel_4__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RotationImageJPanel_4__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RotationImageJPanel_4, jsize_RotationImageJPanel_4);
     RotationImageJPanel_4__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -268,8 +288,9 @@ recursive fn RotationImageJPanel_4__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn RotationImageJPanel_4__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                RotationImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hU(this, l_evt);
+                RotationImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }

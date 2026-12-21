@@ -22,7 +22,7 @@
 // jabstract InventoryViewSearchInterface getProduct_1
 var InventoryViewSearchInterface__sinit: i64 = 0;
 recursive fn InventoryViewSearchInterface__clinit() -> i64 {
-    if InventoryViewSearchInterface__sinit != 0 { return 0; }
+    if jexc != 0 || InventoryViewSearchInterface__sinit != 0 { return 0; }
     InventoryViewSearchInterface__sinit = 1;
     return 0;
 }

@@ -20,16 +20,17 @@
 var ResourceUtil__sinit: i64 = 0;
 var ResourceUtil__sv_classLoader: i64 = 0;
 recursive fn ResourceUtil__sget_classLoader() -> i64 { ResourceUtil__clinit(); return ResourceUtil__sv_classLoader; }
-recursive fn ResourceUtil__sset_classLoader(v: i64) -> i64 { ResourceUtil__clinit(); ResourceUtil__sv_classLoader = v; return v; }
+recursive fn ResourceUtil__sset_classLoader(v: i64) -> i64 { ResourceUtil__clinit(); if jexc != 0 { return 0; } ResourceUtil__sv_classLoader = v; return v; }
 var ResourceUtil__sv_instance: i64 = 0;
 recursive fn ResourceUtil__sget_instance() -> i64 { ResourceUtil__clinit(); return ResourceUtil__sv_instance; }
-recursive fn ResourceUtil__sset_instance(v: i64) -> i64 { ResourceUtil__clinit(); ResourceUtil__sv_instance = v; return v; }
+recursive fn ResourceUtil__sset_instance(v: i64) -> i64 { ResourceUtil__clinit(); if jexc != 0 { return 0; } ResourceUtil__sv_instance = v; return v; }
 recursive fn ResourceUtil__clinit() -> i64 {
-    if ResourceUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ResourceUtil__sinit != 0 { return 0; }
     ResourceUtil__sinit = 1;
     Object__clinit();
-    ResourceUtil__sv_classLoader = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
-    ResourceUtil__sv_instance = ResourceUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } ResourceUtil__sv_classLoader = jv; }
+    if true { let jv: i64 = ResourceUtil__new_0(); if jexc != 0 { return 0; } ResourceUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn ResourceUtil__initFields(this: i64) -> i64 {
@@ -39,23 +40,28 @@ recursive fn ResourceUtil__initFields(this: i64) -> i64 {
 }
 recursive fn ResourceUtil__s_getInstance_0() -> i64 {
     ResourceUtil__clinit();
+    if jexc != 0 { return 0; }
         return ResourceUtil__sget_instance();
     return 0;
 }
 recursive fn ResourceUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ResourceUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ResourceUtil__new_0() -> i64 {
     ResourceUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ResourceUtil, jsize_ResourceUtil);
     ResourceUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ResourceUtil__m_setLoadingPaths_2__pSS(this: i64, p_path: i64, p_ext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_path: i64 = p_path;
     var l_ext: i64 = p_ext;
         jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str("setLoadingPaths"));
@@ -63,18 +69,21 @@ recursive fn ResourceUtil__m_setLoadingPaths_2__pSS(this: i64, p_path: i64, p_ex
     return 0;
 }
 recursive fn ResourceUtil__m_setClassLoader_1__pO(this: i64, p_classLoader: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_classLoader: i64 = p_classLoader;
         jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), jr_classNameOf(l_classLoader))), this, jr_str("setClassLoader"));
         if jexc != 0 { return 0; }
         ResourceUtil__sset_classLoader(l_classLoader);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ResourceUtil__m_getResourceAsStream_1__pS(this: i64, p_resource: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_resource: i64 = p_resource;
         var l_inputStream: i64 = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 2);
         if jexc != 0 { return 0; }
         if jt(jb(l_inputStream == 0)) {
-            l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 1);
+            jasg(l_inputStream, jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 1));
             if jexc != 0 { return 0; }
             if jt(jb(l_inputStream == 0)) {
                 jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Unable to obtain: ")), l_resource))));
@@ -85,6 +94,7 @@ recursive fn ResourceUtil__m_getResourceAsStream_1__pS(this: i64, p_resource: i6
     return 0;
 }
 recursive fn ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: i64, p_resource: i64, p_startIndex: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_resource: i64 = p_resource;
     var l_startIndex: i64 = p_startIndex;
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
@@ -99,12 +109,13 @@ recursive fn ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: i64, p_reso
             return l_inputStream;
         }
         var l_classLoader: i64 = ResourceUtil__sget_classLoader();
-        l_inputStream = jm_getResourceAsStream_1__hS(l_classLoader, l_resourcePath);
+        if jexc != 0 { return 0; }
+        jasg(l_inputStream, jm_getResourceAsStream_1__hS(l_classLoader, l_resourcePath));
         if jexc != 0 { return 0; }
         if jt(jb(l_inputStream != 0)) {
             return l_inputStream;
         }
-        l_inputStream = jm_getResourceAsStream_1__hS(jm_getContextClassLoader_0(Thread__s_currentThread_0()), l_resourcePath);
+        jasg(l_inputStream, jm_getResourceAsStream_1__hS(jm_getContextClassLoader_0(Thread__s_currentThread_0()), l_resourcePath));
         if jexc != 0 { return 0; }
         if jt(jb(l_inputStream != 0)) {
             return l_inputStream;
@@ -113,6 +124,7 @@ recursive fn ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: i64, p_reso
     return 0;
 }
 recursive fn ResourceUtil__m_addResource_2__pSO(this: i64, p_resource: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_resource: i64 = p_resource;
     var l_value: i64 = p_value;
     return 0;

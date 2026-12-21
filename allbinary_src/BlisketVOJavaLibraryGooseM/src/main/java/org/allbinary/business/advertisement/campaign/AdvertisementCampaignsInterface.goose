@@ -22,7 +22,7 @@
 // jabstract AdvertisementCampaignsInterface isEnabled_0
 var AdvertisementCampaignsInterface__sinit: i64 = 0;
 recursive fn AdvertisementCampaignsInterface__clinit() -> i64 {
-    if AdvertisementCampaignsInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementCampaignsInterface__sinit != 0 { return 0; }
     AdvertisementCampaignsInterface__sinit = 1;
     return 0;
 }

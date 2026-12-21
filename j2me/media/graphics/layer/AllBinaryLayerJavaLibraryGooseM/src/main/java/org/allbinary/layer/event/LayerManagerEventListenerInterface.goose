@@ -20,7 +20,7 @@
 // jabstract LayerManagerEventListenerInterface onDeleteLayerManagerEvent_1
 var LayerManagerEventListenerInterface__sinit: i64 = 0;
 recursive fn LayerManagerEventListenerInterface__clinit() -> i64 {
-    if LayerManagerEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || LayerManagerEventListenerInterface__sinit != 0 { return 0; }
     LayerManagerEventListenerInterface__sinit = 1;
     return 0;
 }

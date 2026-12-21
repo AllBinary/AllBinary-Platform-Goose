@@ -21,7 +21,7 @@
 // jabstract TransactionResultEntityInterface add_3
 var TransactionResultEntityInterface__sinit: i64 = 0;
 recursive fn TransactionResultEntityInterface__clinit() -> i64 {
-    if TransactionResultEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TransactionResultEntityInterface__sinit != 0 { return 0; }
     TransactionResultEntityInterface__sinit = 1;
     return 0;
 }

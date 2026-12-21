@@ -18,21 +18,24 @@
 // jclass NullControl extends Object implements Control
 var NullControl__sinit: i64 = 0;
 recursive fn NullControl__clinit() -> i64 {
-    if NullControl__sinit != 0 { return 0; }
+    if jexc != 0 || NullControl__sinit != 0 { return 0; }
     NullControl__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullControl__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NullControl__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return NullControl__initFields(this);
 }
 recursive fn NullControl__new_0() -> i64 {
     NullControl__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NullControl, jsize_NullControl);
     NullControl__init_0(this);
     if jexc != 0 { return 0; }

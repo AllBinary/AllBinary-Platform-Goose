@@ -20,7 +20,7 @@
 // jabstract LockedUtilInterface isLockedFeature_1
 var LockedUtilInterface__sinit: i64 = 0;
 recursive fn LockedUtilInterface__clinit() -> i64 {
-    if LockedUtilInterface__sinit != 0 { return 0; }
+    if jexc != 0 || LockedUtilInterface__sinit != 0 { return 0; }
     LockedUtilInterface__sinit = 1;
     return 0;
 }

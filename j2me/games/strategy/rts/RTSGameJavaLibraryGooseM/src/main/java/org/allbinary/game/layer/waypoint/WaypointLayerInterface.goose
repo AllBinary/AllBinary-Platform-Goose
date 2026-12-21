@@ -40,7 +40,7 @@
 // jabstract WaypointLayerInterface getWaypointRunnableLogHelper_0
 var WaypointLayerInterface__sinit: i64 = 0;
 recursive fn WaypointLayerInterface__clinit() -> i64 {
-    if WaypointLayerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || WaypointLayerInterface__sinit != 0 { return 0; }
     WaypointLayerInterface__sinit = 1;
     return 0;
 }

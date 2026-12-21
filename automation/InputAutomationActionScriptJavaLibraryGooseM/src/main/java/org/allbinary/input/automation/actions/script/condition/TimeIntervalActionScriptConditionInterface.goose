@@ -20,7 +20,7 @@
 // jabstract TimeIntervalActionScriptConditionInterface log_0
 var TimeIntervalActionScriptConditionInterface__sinit: i64 = 0;
 recursive fn TimeIntervalActionScriptConditionInterface__clinit() -> i64 {
-    if TimeIntervalActionScriptConditionInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TimeIntervalActionScriptConditionInterface__sinit != 0 { return 0; }
     TimeIntervalActionScriptConditionInterface__sinit = 1;
     return 0;
 }

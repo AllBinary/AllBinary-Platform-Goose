@@ -19,36 +19,42 @@
 // jfield AnimationCompositePaintable animationInterface
 var AnimationCompositePaintable__sinit: i64 = 0;
 recursive fn AnimationCompositePaintable__clinit() -> i64 {
-    if AnimationCompositePaintable__sinit != 0 { return 0; }
+    if jexc != 0 || AnimationCompositePaintable__sinit != 0 { return 0; }
     AnimationCompositePaintable__sinit = 1;
     InitUpdatePaintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AnimationCompositePaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AnimationCompositePaintable__init_1(this: i64, p_animationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
     InitUpdatePaintable__init_0(this);
     if jexc != 0 { return 0; }
     AnimationCompositePaintable__initFields(this);
+    if jexc != 0 { return 0; }
         AnimationCompositePaintable__uset_animationInterface(this, l_animationInterface);
     return 0;
 }
 recursive fn AnimationCompositePaintable__new_1(p_animationInterface: i64) -> i64 {
     AnimationCompositePaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AnimationCompositePaintable, jsize_AnimationCompositePaintable);
     AnimationCompositePaintable__init_1(this, p_animationInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AnimationCompositePaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_paintXY_3__hOII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AnimationCompositePaintable__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_paintThreedXYZ_4__hOIII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0, 0);
         if jexc != 0 { return 0; }

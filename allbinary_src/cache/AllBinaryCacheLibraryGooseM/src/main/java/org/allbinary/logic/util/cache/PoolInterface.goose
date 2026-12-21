@@ -19,7 +19,7 @@
 // jabstract PoolInterface remove_1
 var PoolInterface__sinit: i64 = 0;
 recursive fn PoolInterface__clinit() -> i64 {
-    if PoolInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PoolInterface__sinit != 0 { return 0; }
     PoolInterface__sinit = 1;
     return 0;
 }

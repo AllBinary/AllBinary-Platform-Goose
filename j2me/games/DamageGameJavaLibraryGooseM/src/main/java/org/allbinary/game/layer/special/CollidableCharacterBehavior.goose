@@ -18,36 +18,43 @@
 // jclass CollidableCharacterBehavior extends CollidableDestroyableDamageableBehavior
 var CollidableCharacterBehavior__sinit: i64 = 0;
 recursive fn CollidableCharacterBehavior__clinit() -> i64 {
-    if CollidableCharacterBehavior__sinit != 0 { return 0; }
+    if jexc != 0 || CollidableCharacterBehavior__sinit != 0 { return 0; }
     CollidableCharacterBehavior__sinit = 1;
     CollidableDestroyableDamageableBehavior__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CollidableCharacterBehavior__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CollidableCharacterBehavior__init_1(this: i64, p_collidable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_collidable: i64 = p_collidable;
         CollidableDestroyableDamageableBehavior__init_1(this, l_collidable);
         if jexc != 0 { return 0; }
         CollidableCharacterBehavior__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CollidableCharacterBehavior__new_1(p_collidable: i64) -> i64 {
     CollidableCharacterBehavior__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CollidableCharacterBehavior, jsize_CollidableCharacterBehavior);
     CollidableCharacterBehavior__init_1(this, p_collidable);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CollidableCharacterBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
         var l_collisionTypeFactory: i64 = CollisionTypeFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_collisionType: i64 = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
         if jexc != 0 { return 0; }
-        if jt(jb(l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))) {
+        let jcond_N70774: i64 = jb(l_collisionType == jgetf_PICKUP(l_collisionTypeFactory));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70774) {
             var l_collidableDestroyableDamageableLayer: i64 = l_ownerLayer;
             jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
             if jexc != 0 { return 0; }
@@ -58,6 +65,7 @@ recursive fn CollidableCharacterBehavior__m_collide_2__pOO(this: i64, p_ownerLay
     return 0;
 }
 recursive fn CollidableCharacterBehavior__m_collideInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCharacterBehavior__uget_commonStrings(this)), this);

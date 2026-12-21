@@ -20,7 +20,7 @@
 // jabstract DamageableInterface getDamage_1
 var DamageableInterface__sinit: i64 = 0;
 recursive fn DamageableInterface__clinit() -> i64 {
-    if DamageableInterface__sinit != 0 { return 0; }
+    if jexc != 0 || DamageableInterface__sinit != 0 { return 0; }
     DamageableInterface__sinit = 1;
     return 0;
 }

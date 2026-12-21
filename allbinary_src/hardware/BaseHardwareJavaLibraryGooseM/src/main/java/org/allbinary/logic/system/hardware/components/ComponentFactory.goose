@@ -20,12 +20,13 @@
 var ComponentFactory__sinit: i64 = 0;
 var ComponentFactory__sv_instance: i64 = 0;
 recursive fn ComponentFactory__sget_instance() -> i64 { ComponentFactory__clinit(); return ComponentFactory__sv_instance; }
-recursive fn ComponentFactory__sset_instance(v: i64) -> i64 { ComponentFactory__clinit(); ComponentFactory__sv_instance = v; return v; }
+recursive fn ComponentFactory__sset_instance(v: i64) -> i64 { ComponentFactory__clinit(); if jexc != 0 { return 0; } ComponentFactory__sv_instance = v; return v; }
 recursive fn ComponentFactory__clinit() -> i64 {
-    if ComponentFactory__sinit != 0 { return 0; }
+    if jexc != 0 || ComponentFactory__sinit != 0 { return 0; }
     ComponentFactory__sinit = 1;
     Object__clinit();
-    ComponentFactory__sv_instance = ComponentFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ComponentFactory__new_0(); if jexc != 0 { return 0; } ComponentFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn ComponentFactory__initFields(this: i64) -> i64 {
@@ -58,12 +59,14 @@ recursive fn ComponentFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ComponentFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ComponentFactory__initFields(this);
 }
 recursive fn ComponentFactory__new_0() -> i64 {
     ComponentFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ComponentFactory, jsize_ComponentFactory);
     ComponentFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -71,6 +74,7 @@ recursive fn ComponentFactory__new_0() -> i64 {
 }
 recursive fn ComponentFactory__s_getInstance_0() -> i64 {
     ComponentFactory__clinit();
+    if jexc != 0 { return 0; }
         return ComponentFactory__sget_instance();
     return 0;
 }

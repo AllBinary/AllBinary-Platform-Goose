@@ -19,50 +19,58 @@
 var NullRaceTrackGeographicMap__sinit: i64 = 0;
 var NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP: i64 = 0;
 recursive fn NullRaceTrackGeographicMap__sget_NULL_RACE_TRACK_GEOGRAPHIC_MAP() -> i64 { NullRaceTrackGeographicMap__clinit(); return NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP; }
-recursive fn NullRaceTrackGeographicMap__sset_NULL_RACE_TRACK_GEOGRAPHIC_MAP(v: i64) -> i64 { NullRaceTrackGeographicMap__clinit(); NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = v; return v; }
+recursive fn NullRaceTrackGeographicMap__sset_NULL_RACE_TRACK_GEOGRAPHIC_MAP(v: i64) -> i64 { NullRaceTrackGeographicMap__clinit(); if jexc != 0 { return 0; } NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = v; return v; }
 recursive fn NullRaceTrackGeographicMap__clinit() -> i64 {
-    if NullRaceTrackGeographicMap__sinit != 0 { return 0; }
+    if jexc != 0 || NullRaceTrackGeographicMap__sinit != 0 { return 0; }
     NullRaceTrackGeographicMap__sinit = 1;
     Object__clinit();
-    NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = NullRaceTrackGeographicMap__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = NullRaceTrackGeographicMap__new_0(); if jexc != 0 { return 0; } NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = jv; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return NullRaceTrackGeographicMap__initFields(this);
 }
 recursive fn NullRaceTrackGeographicMap__new_0() -> i64 {
     NullRaceTrackGeographicMap__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NullRaceTrackGeographicMap, jsize_NullRaceTrackGeographicMap);
     NullRaceTrackGeographicMap__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NullRaceTrackGeographicMap__m_getId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_reset_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA(this: i64, p_layer: i64, p_currentCellPositionArray: i64, p_cellPositionArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layer: i64 = p_layer;
     var l_currentCellPositionArray: i64 = p_currentCellPositionArray;
     var l_cellPositionArray: i64 = p_cellPositionArray;
@@ -71,6 +79,7 @@ recursive fn NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA(this: i64,
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getCellPositionAtXY_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
         jthrow(RuntimeException__new_0());
@@ -78,6 +87,7 @@ recursive fn NullRaceTrackGeographicMap__m_getCellPositionAtXY_2__pII(this: i64,
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getCellPositionAtXYNoThrow_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
         jthrow(RuntimeException__new_0());
@@ -85,12 +95,14 @@ recursive fn NullRaceTrackGeographicMap__m_getCellPositionAtXYNoThrow_2__pII(thi
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this: i64, p_cellTypeId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cellTypeId: i64 = p_cellTypeId;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
         jthrow(RuntimeException__new_0());
@@ -98,48 +110,57 @@ recursive fn NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII(this: i64, p_x
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO(this: i64, p_geographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getGeographicMapCellPositionFactory_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getGeographicMapCellPositionFactoryInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getForegroundBasicColor_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getBackgroundBasicColor_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getRaceTrackInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(this: i64, p_aRaceTrackInfo: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_aRaceTrackInfo: i64 = p_aRaceTrackInfo;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_getRaceTrackData_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO(this: i64, p_raceTrackData: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_raceTrackData: i64 = p_raceTrackData;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }

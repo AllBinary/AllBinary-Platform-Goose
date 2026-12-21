@@ -28,7 +28,7 @@
 // jabstract AdvertisementAreaInterface setCampaign_1
 var AdvertisementAreaInterface__sinit: i64 = 0;
 recursive fn AdvertisementAreaInterface__clinit() -> i64 {
-    if AdvertisementAreaInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementAreaInterface__sinit != 0 { return 0; }
     AdvertisementAreaInterface__sinit = 1;
     return 0;
 }

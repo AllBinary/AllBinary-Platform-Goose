@@ -19,9 +19,10 @@
 // jfield WorkflowProperties logUtil commonStrings propertiesHashMap
 var WorkflowProperties__sinit: i64 = 0;
 recursive fn WorkflowProperties__clinit() -> i64 {
-    if WorkflowProperties__sinit != 0 { return 0; }
+    if jexc != 0 || WorkflowProperties__sinit != 0 { return 0; }
     WorkflowProperties__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WorkflowProperties__initFields(this: i64) -> i64 {
@@ -32,10 +33,14 @@ recursive fn WorkflowProperties__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn WorkflowProperties__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     WorkflowProperties__initFields(this);
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N69195: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69195) {
             jm_putF_3__hSOS(WorkflowProperties__uget_logUtil(this), jr_str("Start/Tag"), this, jgetf_CONSTRUCTOR(WorkflowProperties__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
@@ -45,23 +50,28 @@ recursive fn WorkflowProperties__init_0(this: i64) -> i64 {
 }
 recursive fn WorkflowProperties__new_0() -> i64 {
     WorkflowProperties__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_WorkflowProperties, jsize_WorkflowProperties);
     WorkflowProperties__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn WorkflowProperties__m_getPropertiesHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return WorkflowProperties__uget_propertiesHashMap(this);
     return 0;
 }
 recursive fn WorkflowProperties__m_doEndTag_0(this: i64) -> i64 {
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N69450: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69450) {
             jm_putF_3__hSOS(WorkflowProperties__uget_logUtil(this), jr_str("Tag Ended"), this, jr_str("doEndTag"));
             if jexc != 0 { return 0; }
         }
         WorkflowProperties__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        return TagSupport__sget_EVAL_PAGE();
+        return /* junknown CONVERT */ TagSupport__sget_EVAL_PAGE();
     return 0;
 }
 

@@ -19,12 +19,13 @@
 var GameInputMotionInfoAPI1__sinit: i64 = 0;
 var GameInputMotionInfoAPI1__sv_instance: i64 = 0;
 recursive fn GameInputMotionInfoAPI1__sget_instance() -> i64 { GameInputMotionInfoAPI1__clinit(); return GameInputMotionInfoAPI1__sv_instance; }
-recursive fn GameInputMotionInfoAPI1__sset_instance(v: i64) -> i64 { GameInputMotionInfoAPI1__clinit(); GameInputMotionInfoAPI1__sv_instance = v; return v; }
+recursive fn GameInputMotionInfoAPI1__sset_instance(v: i64) -> i64 { GameInputMotionInfoAPI1__clinit(); if jexc != 0 { return 0; } GameInputMotionInfoAPI1__sv_instance = v; return v; }
 recursive fn GameInputMotionInfoAPI1__clinit() -> i64 {
-    if GameInputMotionInfoAPI1__sinit != 0 { return 0; }
+    if jexc != 0 || GameInputMotionInfoAPI1__sinit != 0 { return 0; }
     GameInputMotionInfoAPI1__sinit = 1;
     GameInputMotionInfo__clinit();
-    GameInputMotionInfoAPI1__sv_instance = GameInputMotionInfoAPI1__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = GameInputMotionInfoAPI1__new_0(); if jexc != 0 { return 0; } GameInputMotionInfoAPI1__sv_instance = jv; }
     return 0;
 }
 recursive fn GameInputMotionInfoAPI1__initFields(this: i64) -> i64 {
@@ -32,17 +33,21 @@ recursive fn GameInputMotionInfoAPI1__initFields(this: i64) -> i64 {
 }
 recursive fn GameInputMotionInfoAPI1__s_getInstance_0() -> i64 {
     GameInputMotionInfoAPI1__clinit();
+    if jexc != 0 { return 0; }
         return GameInputMotionInfoAPI1__sget_instance();
     return 0;
 }
 recursive fn GameInputMotionInfoAPI1__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         GameInputMotionInfo__init_2(this, 4, 1);
         if jexc != 0 { return 0; }
         GameInputMotionInfoAPI1__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameInputMotionInfoAPI1__new_0() -> i64 {
     GameInputMotionInfoAPI1__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameInputMotionInfoAPI1, jsize_GameInputMotionInfoAPI1);
     GameInputMotionInfoAPI1__init_0(this);
     if jexc != 0 { return 0; }

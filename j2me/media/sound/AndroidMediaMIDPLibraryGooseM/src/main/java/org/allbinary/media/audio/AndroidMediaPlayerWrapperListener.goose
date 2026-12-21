@@ -5,9 +5,10 @@
 // jfield AndroidMediaPlayerWrapperListener logUtil commonStrings androidMediaPlayerWrapper mOnBufferingUpdateListener mOnPreparedListener mOnErrorListener mOnCompletionListener
 var AndroidMediaPlayerWrapperListener__sinit: i64 = 0;
 recursive fn AndroidMediaPlayerWrapperListener__clinit() -> i64 {
-    if AndroidMediaPlayerWrapperListener__sinit != 0 { return 0; }
+    if jexc != 0 || AndroidMediaPlayerWrapperListener__sinit != 0 { return 0; }
     AndroidMediaPlayerWrapperListener__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidMediaPlayerWrapperListener__initFields(this: i64) -> i64 {
@@ -28,10 +29,12 @@ recursive fn AndroidMediaPlayerWrapperListener__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AndroidMediaPlayerWrapperListener__init_1(this: i64, p_androidMediaPlayerWrapper: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_androidMediaPlayerWrapper: i64 = p_androidMediaPlayerWrapper;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AndroidMediaPlayerWrapperListener__initFields(this);
+    if jexc != 0 { return 0; }
         loop {
             jm_putF_3__hSOS(AndroidMediaPlayerWrapperListener__uget_logUtil(this), jgetf_START(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)));
             if jexc != 0 { break; }
@@ -51,7 +54,7 @@ recursive fn AndroidMediaPlayerWrapperListener__init_1(this: i64, p_androidMedia
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(AndroidMediaPlayerWrapperListener__uget_logUtil(this), jgetf_EXCEPTION(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(AndroidMediaPlayerWrapperListener__uget_logUtil(this), jgetf_EXCEPTION(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -59,6 +62,7 @@ recursive fn AndroidMediaPlayerWrapperListener__init_1(this: i64, p_androidMedia
 }
 recursive fn AndroidMediaPlayerWrapperListener__new_1(p_androidMediaPlayerWrapper: i64) -> i64 {
     AndroidMediaPlayerWrapperListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener);
     AndroidMediaPlayerWrapperListener__init_1(this, p_androidMediaPlayerWrapper);
     if jexc != 0 { return 0; }
@@ -70,15 +74,17 @@ recursive fn AndroidMediaPlayerWrapperListener__new_1(p_androidMediaPlayerWrappe
 // jouter MediaPlayerOnBufferingUpdateListener AndroidMediaPlayerWrapperListener
 var MediaPlayerOnBufferingUpdateListener__sinit: i64 = 0;
 recursive fn MediaPlayerOnBufferingUpdateListener__clinit() -> i64 {
-    if MediaPlayerOnBufferingUpdateListener__sinit != 0 { return 0; }
+    if jexc != 0 || MediaPlayerOnBufferingUpdateListener__sinit != 0 { return 0; }
     MediaPlayerOnBufferingUpdateListener__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MediaPlayerOnBufferingUpdateListener__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MediaPlayerOnBufferingUpdateListener__init_1(this: i64, p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     MediaPlayerOnBufferingUpdateListener__uset_jouter(this, p_jouter);
     Object__init_0(this);
     if jexc != 0 { return 0; }
@@ -86,12 +92,14 @@ recursive fn MediaPlayerOnBufferingUpdateListener__init_1(this: i64, p_jouter: i
 }
 recursive fn MediaPlayerOnBufferingUpdateListener__new_1(p_jouter: i64) -> i64 {
     MediaPlayerOnBufferingUpdateListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MediaPlayerOnBufferingUpdateListener, jsize_MediaPlayerOnBufferingUpdateListener);
     MediaPlayerOnBufferingUpdateListener__init_1(this, p_jouter);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI(this: i64, p_mediaPlayer: i64, p_i: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mediaPlayer: i64 = p_mediaPlayer;
     var l_i: i64 = p_i;
     return 0;
@@ -102,15 +110,17 @@ recursive fn MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI(th
 // jouter MediaPlayerOnPreparedListener AndroidMediaPlayerWrapperListener
 var MediaPlayerOnPreparedListener__sinit: i64 = 0;
 recursive fn MediaPlayerOnPreparedListener__clinit() -> i64 {
-    if MediaPlayerOnPreparedListener__sinit != 0 { return 0; }
+    if jexc != 0 || MediaPlayerOnPreparedListener__sinit != 0 { return 0; }
     MediaPlayerOnPreparedListener__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MediaPlayerOnPreparedListener__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MediaPlayerOnPreparedListener__init_1(this: i64, p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     MediaPlayerOnPreparedListener__uset_jouter(this, p_jouter);
     Object__init_0(this);
     if jexc != 0 { return 0; }
@@ -118,12 +128,14 @@ recursive fn MediaPlayerOnPreparedListener__init_1(this: i64, p_jouter: i64) -> 
 }
 recursive fn MediaPlayerOnPreparedListener__new_1(p_jouter: i64) -> i64 {
     MediaPlayerOnPreparedListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MediaPlayerOnPreparedListener, jsize_MediaPlayerOnPreparedListener);
     MediaPlayerOnPreparedListener__init_1(this, p_jouter);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MediaPlayerOnPreparedListener__m_onPrepared_1__pO(this: i64, p_mp: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mp: i64 = p_mp;
     return 0;
 }
@@ -133,15 +145,17 @@ recursive fn MediaPlayerOnPreparedListener__m_onPrepared_1__pO(this: i64, p_mp: 
 // jouter MediaPlayerOnErrorListener AndroidMediaPlayerWrapperListener
 var MediaPlayerOnErrorListener__sinit: i64 = 0;
 recursive fn MediaPlayerOnErrorListener__clinit() -> i64 {
-    if MediaPlayerOnErrorListener__sinit != 0 { return 0; }
+    if jexc != 0 || MediaPlayerOnErrorListener__sinit != 0 { return 0; }
     MediaPlayerOnErrorListener__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MediaPlayerOnErrorListener__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MediaPlayerOnErrorListener__init_1(this: i64, p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     MediaPlayerOnErrorListener__uset_jouter(this, p_jouter);
     Object__init_0(this);
     if jexc != 0 { return 0; }
@@ -149,12 +163,14 @@ recursive fn MediaPlayerOnErrorListener__init_1(this: i64, p_jouter: i64) -> i64
 }
 recursive fn MediaPlayerOnErrorListener__new_1(p_jouter: i64) -> i64 {
     MediaPlayerOnErrorListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MediaPlayerOnErrorListener, jsize_MediaPlayerOnErrorListener);
     MediaPlayerOnErrorListener__init_1(this, p_jouter);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MediaPlayerOnErrorListener__m_onError_3__pOII(this: i64, p_mp: i64, p_what: i64, p_extra: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mp: i64 = p_mp;
     var l_what: i64 = p_what;
     var l_extra: i64 = p_extra;
@@ -167,15 +183,17 @@ recursive fn MediaPlayerOnErrorListener__m_onError_3__pOII(this: i64, p_mp: i64,
 // jouter MediaPlayerOnCompletionListener AndroidMediaPlayerWrapperListener
 var MediaPlayerOnCompletionListener__sinit: i64 = 0;
 recursive fn MediaPlayerOnCompletionListener__clinit() -> i64 {
-    if MediaPlayerOnCompletionListener__sinit != 0 { return 0; }
+    if jexc != 0 || MediaPlayerOnCompletionListener__sinit != 0 { return 0; }
     MediaPlayerOnCompletionListener__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MediaPlayerOnCompletionListener__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MediaPlayerOnCompletionListener__init_1(this: i64, p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     MediaPlayerOnCompletionListener__uset_jouter(this, p_jouter);
     Object__init_0(this);
     if jexc != 0 { return 0; }
@@ -183,12 +201,14 @@ recursive fn MediaPlayerOnCompletionListener__init_1(this: i64, p_jouter: i64) -
 }
 recursive fn MediaPlayerOnCompletionListener__new_1(p_jouter: i64) -> i64 {
     MediaPlayerOnCompletionListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MediaPlayerOnCompletionListener, jsize_MediaPlayerOnCompletionListener);
     MediaPlayerOnCompletionListener__init_1(this, p_jouter);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MediaPlayerOnCompletionListener__m_onCompletion_1__pO(this: i64, p_mp: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mp: i64 = p_mp;
     return 0;
 }
@@ -198,33 +218,37 @@ recursive fn MediaPlayerOnCompletionListener__m_onCompletion_1__pO(this: i64, p_
 // jouter AndroidMediaPlayerOnBufferingUpdateListener AndroidMediaPlayerWrapperListener
 var AndroidMediaPlayerOnBufferingUpdateListener__sinit: i64 = 0;
 recursive fn AndroidMediaPlayerOnBufferingUpdateListener__clinit() -> i64 {
-    if AndroidMediaPlayerOnBufferingUpdateListener__sinit != 0 { return 0; }
+    if jexc != 0 || AndroidMediaPlayerOnBufferingUpdateListener__sinit != 0 { return 0; }
     AndroidMediaPlayerOnBufferingUpdateListener__sinit = 1;
     MediaPlayerOnBufferingUpdateListener__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidMediaPlayerOnBufferingUpdateListener__initFields(this: i64) -> i64 {
     AndroidMediaPlayerOnBufferingUpdateListener__uset_ON_BUFFERING_UPDATE(this, jr_str("onBufferingUpdate()"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidMediaPlayerOnBufferingUpdateListener__init_2(this: i64, p_jouter: i64, p_androidMediaPlayerWrapperListener: i64) -> i64 {
+    if jexc != 0 { return 0; }
     AndroidMediaPlayerOnBufferingUpdateListener__uset_jouter(this, p_jouter);
     var l_androidMediaPlayerWrapperListener: i64 = p_androidMediaPlayerWrapperListener;
     MediaPlayerOnBufferingUpdateListener__init_0(this);
     if jexc != 0 { return 0; }
     AndroidMediaPlayerOnBufferingUpdateListener__initFields(this);
+    if jexc != 0 { return 0; }
             AndroidMediaPlayerOnBufferingUpdateListener__uset_androidMediaPlayerWrapperListener(this, l_androidMediaPlayerWrapperListener);
     return 0;
 }
 recursive fn AndroidMediaPlayerOnBufferingUpdateListener__new_2(p_jouter: i64, p_androidMediaPlayerWrapperListener: i64) -> i64 {
     AndroidMediaPlayerOnBufferingUpdateListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AndroidMediaPlayerOnBufferingUpdateListener, jsize_AndroidMediaPlayerOnBufferingUpdateListener);
     AndroidMediaPlayerOnBufferingUpdateListener__init_2(this, p_jouter, p_androidMediaPlayerWrapperListener);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI(this: i64, p_mediaPlayer: i64, p_i: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mediaPlayer: i64 = p_mediaPlayer;
     var l_i: i64 = p_i;
             var l_logUtil: i64 = LogUtil__s_getInstance_0();
@@ -241,33 +265,37 @@ recursive fn AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2_
 // jouter AndroidMediaPlayerOnPreparedListener AndroidMediaPlayerWrapperListener
 var AndroidMediaPlayerOnPreparedListener__sinit: i64 = 0;
 recursive fn AndroidMediaPlayerOnPreparedListener__clinit() -> i64 {
-    if AndroidMediaPlayerOnPreparedListener__sinit != 0 { return 0; }
+    if jexc != 0 || AndroidMediaPlayerOnPreparedListener__sinit != 0 { return 0; }
     AndroidMediaPlayerOnPreparedListener__sinit = 1;
     MediaPlayerOnPreparedListener__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidMediaPlayerOnPreparedListener__initFields(this: i64) -> i64 {
     AndroidMediaPlayerOnPreparedListener__uset_ON_PREPARE(this, jr_str("onPrepare()"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidMediaPlayerOnPreparedListener__init_2(this: i64, p_jouter: i64, p_androidMediaPlayerWrapperListener: i64) -> i64 {
+    if jexc != 0 { return 0; }
     AndroidMediaPlayerOnPreparedListener__uset_jouter(this, p_jouter);
     var l_androidMediaPlayerWrapperListener: i64 = p_androidMediaPlayerWrapperListener;
     MediaPlayerOnPreparedListener__init_0(this);
     if jexc != 0 { return 0; }
     AndroidMediaPlayerOnPreparedListener__initFields(this);
+    if jexc != 0 { return 0; }
             AndroidMediaPlayerOnPreparedListener__uset_androidMediaPlayerWrapperListener(this, l_androidMediaPlayerWrapperListener);
     return 0;
 }
 recursive fn AndroidMediaPlayerOnPreparedListener__new_2(p_jouter: i64, p_androidMediaPlayerWrapperListener: i64) -> i64 {
     AndroidMediaPlayerOnPreparedListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AndroidMediaPlayerOnPreparedListener, jsize_AndroidMediaPlayerOnPreparedListener);
     AndroidMediaPlayerOnPreparedListener__init_2(this, p_jouter, p_androidMediaPlayerWrapperListener);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO(this: i64, p_mp: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mp: i64 = p_mp;
             var l_logUtil: i64 = LogUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
@@ -285,33 +313,37 @@ recursive fn AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO(this: i64,
 // jouter AndroidMediaPlayerOnErrorListener AndroidMediaPlayerWrapperListener
 var AndroidMediaPlayerOnErrorListener__sinit: i64 = 0;
 recursive fn AndroidMediaPlayerOnErrorListener__clinit() -> i64 {
-    if AndroidMediaPlayerOnErrorListener__sinit != 0 { return 0; }
+    if jexc != 0 || AndroidMediaPlayerOnErrorListener__sinit != 0 { return 0; }
     AndroidMediaPlayerOnErrorListener__sinit = 1;
     MediaPlayerOnErrorListener__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidMediaPlayerOnErrorListener__initFields(this: i64) -> i64 {
     AndroidMediaPlayerOnErrorListener__uset_ON_ERROR(this, jr_str("onError()"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidMediaPlayerOnErrorListener__init_2(this: i64, p_jouter: i64, p_androidMediaPlayerWrapperListener: i64) -> i64 {
+    if jexc != 0 { return 0; }
     AndroidMediaPlayerOnErrorListener__uset_jouter(this, p_jouter);
     var l_androidMediaPlayerWrapperListener: i64 = p_androidMediaPlayerWrapperListener;
     MediaPlayerOnErrorListener__init_0(this);
     if jexc != 0 { return 0; }
     AndroidMediaPlayerOnErrorListener__initFields(this);
+    if jexc != 0 { return 0; }
             AndroidMediaPlayerOnErrorListener__uset_androidMediaPlayerWrapperListener(this, l_androidMediaPlayerWrapperListener);
     return 0;
 }
 recursive fn AndroidMediaPlayerOnErrorListener__new_2(p_jouter: i64, p_androidMediaPlayerWrapperListener: i64) -> i64 {
     AndroidMediaPlayerOnErrorListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AndroidMediaPlayerOnErrorListener, jsize_AndroidMediaPlayerOnErrorListener);
     AndroidMediaPlayerOnErrorListener__init_2(this, p_jouter, p_androidMediaPlayerWrapperListener);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AndroidMediaPlayerOnErrorListener__m_onError_3__pOII(this: i64, p_mp: i64, p_what: i64, p_extra: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mp: i64 = p_mp;
     var l_what: i64 = p_what;
     var l_extra: i64 = p_extra;
@@ -330,33 +362,37 @@ recursive fn AndroidMediaPlayerOnErrorListener__m_onError_3__pOII(this: i64, p_m
 // jouter AndroidMediaPlayerOnCompletionListener AndroidMediaPlayerWrapperListener
 var AndroidMediaPlayerOnCompletionListener__sinit: i64 = 0;
 recursive fn AndroidMediaPlayerOnCompletionListener__clinit() -> i64 {
-    if AndroidMediaPlayerOnCompletionListener__sinit != 0 { return 0; }
+    if jexc != 0 || AndroidMediaPlayerOnCompletionListener__sinit != 0 { return 0; }
     AndroidMediaPlayerOnCompletionListener__sinit = 1;
     MediaPlayerOnCompletionListener__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidMediaPlayerOnCompletionListener__initFields(this: i64) -> i64 {
     AndroidMediaPlayerOnCompletionListener__uset_ON_COMPLETE(this, jr_str("onComplete()"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidMediaPlayerOnCompletionListener__init_2(this: i64, p_jouter: i64, p_androidMediaPlayerWrapperListener: i64) -> i64 {
+    if jexc != 0 { return 0; }
     AndroidMediaPlayerOnCompletionListener__uset_jouter(this, p_jouter);
     var l_androidMediaPlayerWrapperListener: i64 = p_androidMediaPlayerWrapperListener;
     MediaPlayerOnCompletionListener__init_0(this);
     if jexc != 0 { return 0; }
     AndroidMediaPlayerOnCompletionListener__initFields(this);
+    if jexc != 0 { return 0; }
             AndroidMediaPlayerOnCompletionListener__uset_androidMediaPlayerWrapperListener(this, l_androidMediaPlayerWrapperListener);
     return 0;
 }
 recursive fn AndroidMediaPlayerOnCompletionListener__new_2(p_jouter: i64, p_androidMediaPlayerWrapperListener: i64) -> i64 {
     AndroidMediaPlayerOnCompletionListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AndroidMediaPlayerOnCompletionListener, jsize_AndroidMediaPlayerOnCompletionListener);
     AndroidMediaPlayerOnCompletionListener__init_2(this, p_jouter, p_androidMediaPlayerWrapperListener);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO(this: i64, p_mp: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mp: i64 = p_mp;
             var l_logUtil: i64 = LogUtil__s_getInstance_0();
             if jexc != 0 { return 0; }

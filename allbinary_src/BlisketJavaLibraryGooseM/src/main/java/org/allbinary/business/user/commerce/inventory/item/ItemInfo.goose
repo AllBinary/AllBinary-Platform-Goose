@@ -19,22 +19,26 @@
 // jfield ItemInfo type view data creationDate lastModified
 var ItemInfo__sinit: i64 = 0;
 recursive fn ItemInfo__clinit() -> i64 {
-    if ItemInfo__sinit != 0 { return 0; }
+    if jexc != 0 || ItemInfo__sinit != 0 { return 0; }
     ItemInfo__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ItemInfo__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ItemInfo__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ItemInfo__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ItemInfo__new_0() -> i64 {
     ItemInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ItemInfo, jsize_ItemInfo);
     ItemInfo__init_0(this);
     if jexc != 0 { return 0; }

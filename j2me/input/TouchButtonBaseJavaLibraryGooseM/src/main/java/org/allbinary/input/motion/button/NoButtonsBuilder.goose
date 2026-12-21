@@ -19,9 +19,10 @@
 // jfield NoButtonsBuilder logUtil
 var NoButtonsBuilder__sinit: i64 = 0;
 recursive fn NoButtonsBuilder__clinit() -> i64 {
-    if NoButtonsBuilder__sinit != 0 { return 0; }
+    if jexc != 0 || NoButtonsBuilder__sinit != 0 { return 0; }
     NoButtonsBuilder__sinit = 1;
     BaseTouchInput__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoButtonsBuilder__initFields(this: i64) -> i64 {
@@ -30,18 +31,21 @@ recursive fn NoButtonsBuilder__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NoButtonsBuilder__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BaseTouchInput__init_0(this);
     if jexc != 0 { return 0; }
     return NoButtonsBuilder__initFields(this);
 }
 recursive fn NoButtonsBuilder__new_0() -> i64 {
     NoButtonsBuilder__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoButtonsBuilder, jsize_NoButtonsBuilder);
     NoButtonsBuilder__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoButtonsBuilder__m_getList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_putF_3__hSOS(NoButtonsBuilder__uget_logUtil(this), jgetf_START(NoButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(NoButtonsBuilder__uget_commonStrings(this)));
             if jexc != 0 { break; }
@@ -53,7 +57,7 @@ recursive fn NoButtonsBuilder__m_getList_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(NoButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(NoButtonsBuilder__uget_commonStrings(this)), this, jgetf_GET_LIST(NoButtonsBuilder__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(NoButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(NoButtonsBuilder__uget_commonStrings(this)), this, jgetf_GET_LIST(NoButtonsBuilder__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
             return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
         }

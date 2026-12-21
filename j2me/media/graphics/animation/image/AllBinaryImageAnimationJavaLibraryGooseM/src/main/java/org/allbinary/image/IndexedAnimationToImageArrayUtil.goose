@@ -18,21 +18,24 @@
 // jclass IndexedAnimationToImageArrayUtil extends Object
 var IndexedAnimationToImageArrayUtil__sinit: i64 = 0;
 recursive fn IndexedAnimationToImageArrayUtil__clinit() -> i64 {
-    if IndexedAnimationToImageArrayUtil__sinit != 0 { return 0; }
+    if jexc != 0 || IndexedAnimationToImageArrayUtil__sinit != 0 { return 0; }
     IndexedAnimationToImageArrayUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn IndexedAnimationToImageArrayUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn IndexedAnimationToImageArrayUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return IndexedAnimationToImageArrayUtil__initFields(this);
 }
 recursive fn IndexedAnimationToImageArrayUtil__new_0() -> i64 {
     IndexedAnimationToImageArrayUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_IndexedAnimationToImageArrayUtil, jsize_IndexedAnimationToImageArrayUtil);
     IndexedAnimationToImageArrayUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn IndexedAnimationToImageArrayUtil__new_0() -> i64 {
 }
 recursive fn IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width: i64, p_height: i64, p_sequentialAnimationInterface: i64) -> i64 {
     IndexedAnimationToImageArrayUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_sequentialAnimationInterface: i64 = p_sequentialAnimationInterface;
@@ -49,12 +53,12 @@ recursive fn IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width: i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71267 = true;
+            var jfirst_N71317 = true;
             loop {
-                if !jfirst_N71267 {
+                if !jfirst_N71317 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71267 = false;
+                jfirst_N71317 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_setFrame_1__hI(l_sequentialAnimationInterface, l_index);
             if jexc != 0 { break; }

@@ -19,9 +19,10 @@
 // jfield SimpleGeographicMap commonStrings id name cellTypeIdToGeographicMapCellType tiledLayer foregroundBasicColor backgroundBasicColor geographicMapCellTypeFactory
 var SimpleGeographicMap__sinit: i64 = 0;
 recursive fn SimpleGeographicMap__clinit() -> i64 {
-    if SimpleGeographicMap__sinit != 0 { return 0; }
+    if jexc != 0 || SimpleGeographicMap__sinit != 0 { return 0; }
     SimpleGeographicMap__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SimpleGeographicMap__initFields(this: i64) -> i64 {
@@ -36,6 +37,7 @@ recursive fn SimpleGeographicMap__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SimpleGeographicMap__init_6(this: i64, p_id: i64, p_name: i64, p_cellTypeIdToGeographicMapCellType: i64, p_tiledLayer: i64, p_foregroundBasicColor: i64, p_backgroundBasicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_id: i64 = p_id;
     var l_name: i64 = p_name;
     var l_cellTypeIdToGeographicMapCellType: i64 = p_cellTypeIdToGeographicMapCellType;
@@ -45,6 +47,7 @@ recursive fn SimpleGeographicMap__init_6(this: i64, p_id: i64, p_name: i64, p_ce
     Object__init_0(this);
     if jexc != 0 { return 0; }
     SimpleGeographicMap__initFields(this);
+    if jexc != 0 { return 0; }
         SimpleGeographicMap__uset_id(this, l_id);
         SimpleGeographicMap__uset_name(this, l_name);
         SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType(this, l_cellTypeIdToGeographicMapCellType);
@@ -57,27 +60,33 @@ recursive fn SimpleGeographicMap__init_6(this: i64, p_id: i64, p_name: i64, p_ce
 }
 recursive fn SimpleGeographicMap__new_6(p_id: i64, p_name: i64, p_cellTypeIdToGeographicMapCellType: i64, p_tiledLayer: i64, p_foregroundBasicColor: i64, p_backgroundBasicColor: i64) -> i64 {
     SimpleGeographicMap__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SimpleGeographicMap, jsize_SimpleGeographicMap);
     SimpleGeographicMap__init_6(this, p_id, p_name, p_cellTypeIdToGeographicMapCellType, p_tiledLayer, p_foregroundBasicColor, p_backgroundBasicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SimpleGeographicMap__m_getId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SimpleGeographicMap__uget_id(this);
     return 0;
 }
 recursive fn SimpleGeographicMap__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SimpleGeographicMap__uget_name(this);
     return 0;
 }
 recursive fn SimpleGeographicMap__m_reset_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SimpleGeographicMap__m_getAllBinaryTiledLayer_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SimpleGeographicMap__uget_tiledLayer(this);
     return 0;
 }
 recursive fn SimpleGeographicMap__m_getCellTypeAt_1__pO(this: i64, p_cellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cellPosition: i64 = p_cellPosition;
         var l_i_column: i64 = jm_getColumn_0(l_cellPosition);
         if jexc != 0 { return 0; }
@@ -86,31 +95,36 @@ recursive fn SimpleGeographicMap__m_getCellTypeAt_1__pO(this: i64, p_cellPositio
         var l_cellTypeId: i64 = jm_getCell_2__hII(SimpleGeographicMap__uget_tiledLayer(this), l_i_column, l_i_row);
         if jexc != 0 { return 0; }
         if jt(jb(l_cellTypeId < 0)) {
-            l_cellTypeId = jm_getAnimatedTile_1__hI(SimpleGeographicMap__uget_tiledLayer(this), l_cellTypeId);
+            jasg(l_cellTypeId, jm_getAnimatedTile_1__hI(SimpleGeographicMap__uget_tiledLayer(this), l_cellTypeId));
             if jexc != 0 { return 0; }
         }
         return jm_get_1__hI(SimpleGeographicMap__uget_geographicMapCellTypeFactory(this), jr_aget(SimpleGeographicMap__uget_cellTypeIdToGeographicMapCellType(this), l_cellTypeId));
     return 0;
 }
 recursive fn SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this: i64, p_cellTypeId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cellTypeId: i64 = p_cellTypeId;
         return jr_aget(SimpleGeographicMap__uget_cellTypeIdToGeographicMapCellType(this), l_cellTypeId);
     return 0;
 }
 recursive fn SimpleGeographicMap__m_getForegroundBasicColor_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SimpleGeographicMap__uget_foregroundBasicColor(this);
     return 0;
 }
 recursive fn SimpleGeographicMap__m_setForegroundBasicColor_1__pO(this: i64, p_foregroundBasicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_foregroundBasicColor: i64 = p_foregroundBasicColor;
         SimpleGeographicMap__uset_foregroundBasicColor(this, l_foregroundBasicColor);
     return 0;
 }
 recursive fn SimpleGeographicMap__m_getBackgroundBasicColor_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SimpleGeographicMap__uget_backgroundBasicColor(this);
     return 0;
 }
 recursive fn SimpleGeographicMap__m_setBackgroundBasicColor_1__pO(this: i64, p_backgroundBasicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_backgroundBasicColor: i64 = p_backgroundBasicColor;
         SimpleGeographicMap__uset_backgroundBasicColor(this, l_backgroundBasicColor);
     return 0;

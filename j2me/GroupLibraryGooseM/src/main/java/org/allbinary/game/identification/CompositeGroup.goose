@@ -19,9 +19,10 @@
 // jfield CompositeGroup logUtil groupInterface list
 var CompositeGroup__sinit: i64 = 0;
 recursive fn CompositeGroup__clinit() -> i64 {
-    if CompositeGroup__sinit != 0 { return 0; }
+    if jexc != 0 || CompositeGroup__sinit != 0 { return 0; }
     CompositeGroup__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CompositeGroup__initFields(this: i64) -> i64 {
@@ -32,26 +33,31 @@ recursive fn CompositeGroup__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CompositeGroup__init_1(this: i64, p_groupInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_groupInterface: i64 = p_groupInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CompositeGroup__initFields(this);
+    if jexc != 0 { return 0; }
         CompositeGroup__uset_groupInterface(this, l_groupInterface);
     return 0;
 }
 recursive fn CompositeGroup__new_1(p_groupInterface: i64) -> i64 {
     CompositeGroup__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CompositeGroup, jsize_CompositeGroup);
     CompositeGroup__init_1(this, p_groupInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CompositeGroup__m_clear_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_clear_0(CompositeGroup__uget_list(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CompositeGroup__m_add_1__pO(this: i64, p_groupInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_groupInterface: i64 = p_groupInterface;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -74,8 +80,11 @@ recursive fn CompositeGroup__m_add_1__pO(this: i64, p_groupInterface: i64) -> i6
     return 0;
 }
 recursive fn CompositeGroup__m_isInGroup_1__pO(this: i64, p_groupInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_groupInterface: i64 = p_groupInterface;
-        if jt(jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface)) {
+        let jcond_N70783: i64 = jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70783) {
             return 1;
         } else {
             return 0;
@@ -83,6 +92,7 @@ recursive fn CompositeGroup__m_isInGroup_1__pO(this: i64, p_groupInterface: i64)
     return 0;
 }
 recursive fn CompositeGroup__m_getGroup_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CompositeGroup__uget_groupInterface(this);
     return 0;
 }

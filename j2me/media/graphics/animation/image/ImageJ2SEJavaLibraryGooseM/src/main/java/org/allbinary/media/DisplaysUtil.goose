@@ -19,24 +19,27 @@
 var DisplaysUtil__sinit: i64 = 0;
 var DisplaysUtil__sv_instance: i64 = 0;
 recursive fn DisplaysUtil__sget_instance() -> i64 { DisplaysUtil__clinit(); return DisplaysUtil__sv_instance; }
-recursive fn DisplaysUtil__sset_instance(v: i64) -> i64 { DisplaysUtil__clinit(); DisplaysUtil__sv_instance = v; return v; }
+recursive fn DisplaysUtil__sset_instance(v: i64) -> i64 { DisplaysUtil__clinit(); if jexc != 0 { return 0; } DisplaysUtil__sv_instance = v; return v; }
 recursive fn DisplaysUtil__clinit() -> i64 {
-    if DisplaysUtil__sinit != 0 { return 0; }
+    if jexc != 0 || DisplaysUtil__sinit != 0 { return 0; }
     DisplaysUtil__sinit = 1;
     Object__clinit();
-    DisplaysUtil__sv_instance = DisplaysUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = DisplaysUtil__new_0(); if jexc != 0 { return 0; } DisplaysUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn DisplaysUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DisplaysUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return DisplaysUtil__initFields(this);
 }
 recursive fn DisplaysUtil__new_0() -> i64 {
     DisplaysUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DisplaysUtil, jsize_DisplaysUtil);
     DisplaysUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,16 +47,19 @@ recursive fn DisplaysUtil__new_0() -> i64 {
 }
 recursive fn DisplaysUtil__s_getInstance_0() -> i64 {
     DisplaysUtil__clinit();
+    if jexc != 0 { return 0; }
         return DisplaysUtil__sget_instance();
     return 0;
 }
 recursive fn DisplaysUtil__m_getPrimaryScreenSize_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_dimension: i64 = jm_getScreenSize_0(Toolkit__s_getDefaultToolkit_0());
         if jexc != 0 { return 0; }
         return Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jgetf_width(l_dimension), jgetf_height(l_dimension));
     return 0;
 }
 recursive fn DisplaysUtil__m_getScreenSizesAsRectangleArray_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_graphicsEnvironment: i64 = GraphicsEnvironment__s_getLocalGraphicsEnvironment_0();
         if jexc != 0 { return 0; }
         var l_graphicsDeviceArray: i64 = jm_getScreenDevices_0(l_graphicsEnvironment);
@@ -62,22 +68,23 @@ recursive fn DisplaysUtil__m_getScreenSizesAsRectangleArray_0(this: i64) -> i64 
         var l_displayMode: i64 = 0;
         var l_rectangle: i64 = 0;
         var l_size: i64 = jr_alen(l_graphicsDeviceArray);
+        if jexc != 0 { return 0; }
         var l_rectangleArray: i64 = jr_newArray(l_size);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67128 = true;
+            var jfirst_N67188 = true;
             loop {
-                if !jfirst_N67128 {
+                if !jfirst_N67188 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67128 = false;
+                jfirst_N67188 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_graphicsDevice = jr_aget(l_graphicsDeviceArray, l_index);
+            jasg(l_graphicsDevice, jr_aget(l_graphicsDeviceArray, l_index));
             if jexc != 0 { break; }
-            l_displayMode = jm_getDisplayMode_0(l_graphicsDevice);
+            jasg(l_displayMode, jm_getDisplayMode_0(l_graphicsDevice));
             if jexc != 0 { break; }
-            l_rectangle = Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getWidth_0(l_displayMode), jm_getHeight_0(l_displayMode));
+            jasg(l_rectangle, Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getWidth_0(l_displayMode), jm_getHeight_0(l_displayMode)));
             if jexc != 0 { break; }
             jr_aset(l_rectangleArray, l_index, l_rectangle);
             if jexc != 0 { break; }

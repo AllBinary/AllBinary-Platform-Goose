@@ -20,36 +20,33 @@
 var RemoteHighScoresData__sinit: i64 = 0;
 var RemoteHighScoresData__sv_SINGLETON: i64 = 0;
 recursive fn RemoteHighScoresData__sget_SINGLETON() -> i64 { RemoteHighScoresData__clinit(); return RemoteHighScoresData__sv_SINGLETON; }
-recursive fn RemoteHighScoresData__sset_SINGLETON(v: i64) -> i64 { RemoteHighScoresData__clinit(); RemoteHighScoresData__sv_SINGLETON = v; return v; }
+recursive fn RemoteHighScoresData__sset_SINGLETON(v: i64) -> i64 { RemoteHighScoresData__clinit(); if jexc != 0 { return 0; } RemoteHighScoresData__sv_SINGLETON = v; return v; }
 recursive fn RemoteHighScoresData__clinit() -> i64 {
-    if RemoteHighScoresData__sinit != 0 { return 0; }
+    if jexc != 0 || RemoteHighScoresData__sinit != 0 { return 0; }
     RemoteHighScoresData__sinit = 1;
     Object__clinit();
-    RemoteHighScoresData__sv_SINGLETON = RemoteHighScoresData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = RemoteHighScoresData__new_0(); if jexc != 0 { return 0; } RemoteHighScoresData__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn RemoteHighScoresData__initFields(this: i64) -> i64 {
     RemoteHighScoresData__uset_HIGH_SCORES(this, jr_str("HIGH_SCORES"));
-    if jexc != 0 { return 0; }
     RemoteHighScoresData__uset_CUSTOMER_USER_NAME(this, jr_str("CUSTOMER_USER_NAME"));
-    if jexc != 0 { return 0; }
     RemoteHighScoresData__uset_DISPLAY_NAME(this, jr_str("DISPLAY_NAME"));
-    if jexc != 0 { return 0; }
     RemoteHighScoresData__uset_SCORE(this, jr_str("SCORE"));
-    if jexc != 0 { return 0; }
     RemoteHighScoresData__uset_GAME_INFO(this, jr_str("GAME_INFO"));
-    if jexc != 0 { return 0; }
     RemoteHighScoresData__uset_GAME_CONFIGURATION(this, jr_str("GAME_CONFIGURATION"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RemoteHighScoresData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return RemoteHighScoresData__initFields(this);
 }
 recursive fn RemoteHighScoresData__new_0() -> i64 {
     RemoteHighScoresData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RemoteHighScoresData, jsize_RemoteHighScoresData);
     RemoteHighScoresData__init_0(this);
     if jexc != 0 { return 0; }
@@ -57,6 +54,7 @@ recursive fn RemoteHighScoresData__new_0() -> i64 {
 }
 recursive fn RemoteHighScoresData__s_getInstance_0() -> i64 {
     RemoteHighScoresData__clinit();
+    if jexc != 0 { return 0; }
         return RemoteHighScoresData__sget_SINGLETON();
     return 0;
 }

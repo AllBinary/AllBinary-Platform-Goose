@@ -19,24 +19,27 @@
 var PointsUtil__sinit: i64 = 0;
 var PointsUtil__sv_instance: i64 = 0;
 recursive fn PointsUtil__sget_instance() -> i64 { PointsUtil__clinit(); return PointsUtil__sv_instance; }
-recursive fn PointsUtil__sset_instance(v: i64) -> i64 { PointsUtil__clinit(); PointsUtil__sv_instance = v; return v; }
+recursive fn PointsUtil__sset_instance(v: i64) -> i64 { PointsUtil__clinit(); if jexc != 0 { return 0; } PointsUtil__sv_instance = v; return v; }
 recursive fn PointsUtil__clinit() -> i64 {
-    if PointsUtil__sinit != 0 { return 0; }
+    if jexc != 0 || PointsUtil__sinit != 0 { return 0; }
     PointsUtil__sinit = 1;
     Object__clinit();
-    PointsUtil__sv_instance = PointsUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = PointsUtil__new_0(); if jexc != 0 { return 0; } PointsUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn PointsUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PointsUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return PointsUtil__initFields(this);
 }
 recursive fn PointsUtil__new_0() -> i64 {
     PointsUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PointsUtil, jsize_PointsUtil);
     PointsUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,14 +47,16 @@ recursive fn PointsUtil__new_0() -> i64 {
 }
 recursive fn PointsUtil__s_getInstance_0() -> i64 {
     PointsUtil__clinit();
+    if jexc != 0 { return 0; }
         return PointsUtil__sget_instance();
     return 0;
 }
 recursive fn PointsUtil__m_doTransforms_3__pOOO(this: i64, p_pointVector: i64, p_angle: i64, p_fulcrumPoint: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pointVector: i64 = p_pointVector;
     var l_angle: i64 = p_angle;
     var l_fulcrumPoint: i64 = p_fulcrumPoint;
-        return jm_getListAtAngle_4__hIIOU(VectorRotationGenerator__s_getInstance_0(), jm_getX_0(l_fulcrumPoint), jm_getY_0(l_fulcrumPoint), l_pointVector, jm_getAt_1__hI(AngleFactory__s_getInstance_0(), jm_intValue_0(l_angle)));
+        return jm_getListAtAngle_4__hIIOO(VectorRotationGenerator__s_getInstance_0(), jm_getX_0(l_fulcrumPoint), jm_getY_0(l_fulcrumPoint), l_pointVector, jm_getAt_1__hI(AngleFactory__s_getInstance_0(), jm_intValue_0(l_angle)));
     return 0;
 }
 

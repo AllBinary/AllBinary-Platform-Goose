@@ -19,9 +19,10 @@
 // jfield LockablePaintable animation lockedIndex
 var LockablePaintable__sinit: i64 = 0;
 recursive fn LockablePaintable__clinit() -> i64 {
-    if LockablePaintable__sinit != 0 { return 0; }
+    if jexc != 0 || LockablePaintable__sinit != 0 { return 0; }
     LockablePaintable__sinit = 1;
     ItemPaintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LockablePaintable__initFields(this: i64) -> i64 {
@@ -30,36 +31,44 @@ recursive fn LockablePaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LockablePaintable__init_1(this: i64, p_lockedIndex: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_lockedIndex: i64 = p_lockedIndex;
     ItemPaintable__init_0(this);
     if jexc != 0 { return 0; }
     LockablePaintable__initFields(this);
+    if jexc != 0 { return 0; }
         LockablePaintable__uset_lockedIndex(this, l_lockedIndex);
     return 0;
 }
 recursive fn LockablePaintable__new_1(p_lockedIndex: i64) -> i64 {
     LockablePaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LockablePaintable, jsize_LockablePaintable);
     LockablePaintable__init_1(this, p_lockedIndex);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LockablePaintable__m_paint_4__pOIII(this: i64, p_graphics: i64, p_currentIndex: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_currentIndex: i64 = p_currentIndex;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        if jt(jb(jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(jb(l_currentIndex >= jm_getLockedIndex_0(this))))) {
+        let jcond_N68532: i64 = jb(jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(jb(l_currentIndex >= jm_getLockedIndex_0(this))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68532) {
             jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn LockablePaintable__m_getLockedIndex_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return LockablePaintable__uget_lockedIndex(this);
     return 0;
 }
 recursive fn LockablePaintable__m_getAnimation_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return LockablePaintable__uget_animation(this);
     return 0;
 }

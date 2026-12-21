@@ -19,9 +19,10 @@
 // jfield CommandRunnable logUtil commonStrings commandFormInputProcessor command
 var CommandRunnable__sinit: i64 = 0;
 recursive fn CommandRunnable__clinit() -> i64 {
-    if CommandRunnable__sinit != 0 { return 0; }
+    if jexc != 0 || CommandRunnable__sinit != 0 { return 0; }
     CommandRunnable__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CommandRunnable__initFields(this: i64) -> i64 {
@@ -32,23 +33,27 @@ recursive fn CommandRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CommandRunnable__init_2(this: i64, p_commandFormInputProcessor: i64, p_command: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_commandFormInputProcessor: i64 = p_commandFormInputProcessor;
     var l_command: i64 = p_command;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CommandRunnable__initFields(this);
+    if jexc != 0 { return 0; }
         CommandRunnable__uset_commandFormInputProcessor(this, l_commandFormInputProcessor);
         CommandRunnable__uset_command(this, l_command);
     return 0;
 }
 recursive fn CommandRunnable__new_2(p_commandFormInputProcessor: i64, p_command: i64) -> i64 {
     CommandRunnable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CommandRunnable, jsize_CommandRunnable);
     CommandRunnable__init_2(this, p_commandFormInputProcessor, p_command);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CommandRunnable__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_putF_3__hSOS(CommandRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)));
             if jexc != 0 { break; }
@@ -65,7 +70,7 @@ recursive fn CommandRunnable__m_run_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(CommandRunnable__uget_logUtil(this), jgetf_EXCEPTION(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(CommandRunnable__uget_logUtil(this), jgetf_EXCEPTION(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

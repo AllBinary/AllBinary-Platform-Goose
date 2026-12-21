@@ -18,31 +18,36 @@
 // jclass NoMagneticFieldSensor extends AllBinaryMagneticFieldSensor implements AllBinarySensorListener
 var NoMagneticFieldSensor__sinit: i64 = 0;
 recursive fn NoMagneticFieldSensor__clinit() -> i64 {
-    if NoMagneticFieldSensor__sinit != 0 { return 0; }
+    if jexc != 0 || NoMagneticFieldSensor__sinit != 0 { return 0; }
     NoMagneticFieldSensor__sinit = 1;
     AllBinaryMagneticFieldSensor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoMagneticFieldSensor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NoMagneticFieldSensor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     AllBinaryMagneticFieldSensor__init_0(this);
     if jexc != 0 { return 0; }
     return NoMagneticFieldSensor__initFields(this);
 }
 recursive fn NoMagneticFieldSensor__new_0() -> i64 {
     NoMagneticFieldSensor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoMagneticFieldSensor, jsize_NoMagneticFieldSensor);
     NoMagneticFieldSensor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoMagneticFieldSensor__m_getOrientation_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Orientation__sget_NONE();
     return 0;
 }
 recursive fn NoMagneticFieldSensor__m_onSensorChange_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

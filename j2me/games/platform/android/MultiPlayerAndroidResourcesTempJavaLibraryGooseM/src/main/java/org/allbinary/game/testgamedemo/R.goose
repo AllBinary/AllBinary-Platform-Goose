@@ -11,21 +11,24 @@
 // jclass R extends Object
 var R__sinit: i64 = 0;
 recursive fn R__clinit() -> i64 {
-    if R__sinit != 0 { return 0; }
+    if jexc != 0 || R__sinit != 0 { return 0; }
     R__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn R__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn R__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return R__initFields(this);
 }
 recursive fn R__new_0() -> i64 {
     R__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_R, jsize_R);
     R__init_0(this);
     if jexc != 0 { return 0; }
@@ -36,21 +39,24 @@ recursive fn R__new_0() -> i64 {
 // jouter attr R
 var attr__sinit: i64 = 0;
 recursive fn attr__clinit() -> i64 {
-    if attr__sinit != 0 { return 0; }
+    if jexc != 0 || attr__sinit != 0 { return 0; }
     attr__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn attr__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn attr__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return attr__initFields(this);
 }
 recursive fn attr__new_0() -> i64 {
     attr__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_attr, jsize_attr);
     attr__init_0(this);
     if jexc != 0 { return 0; }
@@ -62,14 +68,15 @@ recursive fn attr__new_0() -> i64 {
 var drawable__sinit: i64 = 0;
 var drawable__sv_testgamedemo_icon: i64 = 0;
 recursive fn drawable__sget_testgamedemo_icon() -> i64 { drawable__clinit(); return drawable__sv_testgamedemo_icon; }
-recursive fn drawable__sset_testgamedemo_icon(v: i64) -> i64 { drawable__clinit(); drawable__sv_testgamedemo_icon = v; return v; }
+recursive fn drawable__sset_testgamedemo_icon(v: i64) -> i64 { drawable__clinit(); if jexc != 0 { return 0; } drawable__sv_testgamedemo_icon = v; return v; }
 var drawable__sv_testgamedemo_wait_256_by_256: i64 = 0;
 recursive fn drawable__sget_testgamedemo_wait_256_by_256() -> i64 { drawable__clinit(); return drawable__sv_testgamedemo_wait_256_by_256; }
-recursive fn drawable__sset_testgamedemo_wait_256_by_256(v: i64) -> i64 { drawable__clinit(); drawable__sv_testgamedemo_wait_256_by_256 = v; return v; }
+recursive fn drawable__sset_testgamedemo_wait_256_by_256(v: i64) -> i64 { drawable__clinit(); if jexc != 0 { return 0; } drawable__sv_testgamedemo_wait_256_by_256 = v; return v; }
 recursive fn drawable__clinit() -> i64 {
-    if drawable__sinit != 0 { return 0; }
+    if jexc != 0 || drawable__sinit != 0 { return 0; }
     drawable__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     drawable__sv_testgamedemo_icon = 0x7f020000;
     drawable__sv_testgamedemo_wait_256_by_256 = 0x7f020001;
     return 0;
@@ -78,12 +85,14 @@ recursive fn drawable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn drawable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return drawable__initFields(this);
 }
 recursive fn drawable__new_0() -> i64 {
     drawable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_drawable, jsize_drawable);
     drawable__init_0(this);
     if jexc != 0 { return 0; }
@@ -95,26 +104,27 @@ recursive fn drawable__new_0() -> i64 {
 var id__sinit: i64 = 0;
 var id__sv_ad_area_bottom: i64 = 0;
 recursive fn id__sget_ad_area_bottom() -> i64 { id__clinit(); return id__sv_ad_area_bottom; }
-recursive fn id__sset_ad_area_bottom(v: i64) -> i64 { id__clinit(); id__sv_ad_area_bottom = v; return v; }
+recursive fn id__sset_ad_area_bottom(v: i64) -> i64 { id__clinit(); if jexc != 0 { return 0; } id__sv_ad_area_bottom = v; return v; }
 var id__sv_ad_area_left: i64 = 0;
 recursive fn id__sget_ad_area_left() -> i64 { id__clinit(); return id__sv_ad_area_left; }
-recursive fn id__sset_ad_area_left(v: i64) -> i64 { id__clinit(); id__sv_ad_area_left = v; return v; }
+recursive fn id__sset_ad_area_left(v: i64) -> i64 { id__clinit(); if jexc != 0 { return 0; } id__sv_ad_area_left = v; return v; }
 var id__sv_ad_area_right: i64 = 0;
 recursive fn id__sget_ad_area_right() -> i64 { id__clinit(); return id__sv_ad_area_right; }
-recursive fn id__sset_ad_area_right(v: i64) -> i64 { id__clinit(); id__sv_ad_area_right = v; return v; }
+recursive fn id__sset_ad_area_right(v: i64) -> i64 { id__clinit(); if jexc != 0 { return 0; } id__sv_ad_area_right = v; return v; }
 var id__sv_ad_area_top: i64 = 0;
 recursive fn id__sget_ad_area_top() -> i64 { id__clinit(); return id__sv_ad_area_top; }
-recursive fn id__sset_ad_area_top(v: i64) -> i64 { id__clinit(); id__sv_ad_area_top = v; return v; }
+recursive fn id__sset_ad_area_top(v: i64) -> i64 { id__clinit(); if jexc != 0 { return 0; } id__sv_ad_area_top = v; return v; }
 var id__sv_testgamedemo: i64 = 0;
 recursive fn id__sget_testgamedemo() -> i64 { id__clinit(); return id__sv_testgamedemo; }
-recursive fn id__sset_testgamedemo(v: i64) -> i64 { id__clinit(); id__sv_testgamedemo = v; return v; }
+recursive fn id__sset_testgamedemo(v: i64) -> i64 { id__clinit(); if jexc != 0 { return 0; } id__sv_testgamedemo = v; return v; }
 var id__sv_testgamedemo_gl: i64 = 0;
 recursive fn id__sget_testgamedemo_gl() -> i64 { id__clinit(); return id__sv_testgamedemo_gl; }
-recursive fn id__sset_testgamedemo_gl(v: i64) -> i64 { id__clinit(); id__sv_testgamedemo_gl = v; return v; }
+recursive fn id__sset_testgamedemo_gl(v: i64) -> i64 { id__clinit(); if jexc != 0 { return 0; } id__sv_testgamedemo_gl = v; return v; }
 recursive fn id__clinit() -> i64 {
-    if id__sinit != 0 { return 0; }
+    if jexc != 0 || id__sinit != 0 { return 0; }
     id__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     id__sv_ad_area_bottom = 0x7f060002;
     id__sv_ad_area_left = 0x7f060003;
     id__sv_ad_area_right = 0x7f060004;
@@ -127,12 +137,14 @@ recursive fn id__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn id__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return id__initFields(this);
 }
 recursive fn id__new_0() -> i64 {
     id__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_id, jsize_id);
     id__init_0(this);
     if jexc != 0 { return 0; }
@@ -144,17 +156,18 @@ recursive fn id__new_0() -> i64 {
 var layout__sinit: i64 = 0;
 var layout__sv_testgamedemo_ad_overlay_layout: i64 = 0;
 recursive fn layout__sget_testgamedemo_ad_overlay_layout() -> i64 { layout__clinit(); return layout__sv_testgamedemo_ad_overlay_layout; }
-recursive fn layout__sset_testgamedemo_ad_overlay_layout(v: i64) -> i64 { layout__clinit(); layout__sv_testgamedemo_ad_overlay_layout = v; return v; }
+recursive fn layout__sset_testgamedemo_ad_overlay_layout(v: i64) -> i64 { layout__clinit(); if jexc != 0 { return 0; } layout__sv_testgamedemo_ad_overlay_layout = v; return v; }
 var layout__sv_testgamedemo_gl_layout: i64 = 0;
 recursive fn layout__sget_testgamedemo_gl_layout() -> i64 { layout__clinit(); return layout__sv_testgamedemo_gl_layout; }
-recursive fn layout__sset_testgamedemo_gl_layout(v: i64) -> i64 { layout__clinit(); layout__sv_testgamedemo_gl_layout = v; return v; }
+recursive fn layout__sset_testgamedemo_gl_layout(v: i64) -> i64 { layout__clinit(); if jexc != 0 { return 0; } layout__sv_testgamedemo_gl_layout = v; return v; }
 var layout__sv_testgamedemo_layout: i64 = 0;
 recursive fn layout__sget_testgamedemo_layout() -> i64 { layout__clinit(); return layout__sv_testgamedemo_layout; }
-recursive fn layout__sset_testgamedemo_layout(v: i64) -> i64 { layout__clinit(); layout__sv_testgamedemo_layout = v; return v; }
+recursive fn layout__sset_testgamedemo_layout(v: i64) -> i64 { layout__clinit(); if jexc != 0 { return 0; } layout__sv_testgamedemo_layout = v; return v; }
 recursive fn layout__clinit() -> i64 {
-    if layout__sinit != 0 { return 0; }
+    if jexc != 0 || layout__sinit != 0 { return 0; }
     layout__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     layout__sv_testgamedemo_ad_overlay_layout = 0x7f030000;
     layout__sv_testgamedemo_gl_layout = 0x7f030001;
     layout__sv_testgamedemo_layout = 0x7f030002;
@@ -164,12 +177,14 @@ recursive fn layout__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn layout__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return layout__initFields(this);
 }
 recursive fn layout__new_0() -> i64 {
     layout__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_layout, jsize_layout);
     layout__init_0(this);
     if jexc != 0 { return 0; }
@@ -181,140 +196,141 @@ recursive fn layout__new_0() -> i64 {
 var raw__sinit: i64 = 0;
 var raw__sv_error: i64 = 0;
 recursive fn raw__sget_error() -> i64 { raw__clinit(); return raw__sv_error; }
-recursive fn raw__sset_error(v: i64) -> i64 { raw__clinit(); raw__sv_error = v; return v; }
+recursive fn raw__sset_error(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_error = v; return v; }
 var raw__sv_licenseinitdata: i64 = 0;
 recursive fn raw__sget_licenseinitdata() -> i64 { raw__clinit(); return raw__sv_licenseinitdata; }
-recursive fn raw__sset_licenseinitdata(v: i64) -> i64 { raw__clinit(); raw__sv_licenseinitdata = v; return v; }
+recursive fn raw__sset_licenseinitdata(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_licenseinitdata = v; return v; }
 var raw__sv_partner: i64 = 0;
 recursive fn raw__sget_partner() -> i64 { raw__clinit(); return raw__sv_partner; }
-recursive fn raw__sset_partner(v: i64) -> i64 { raw__clinit(); raw__sv_partner = v; return v; }
+recursive fn raw__sset_partner(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_partner = v; return v; }
 var raw__sv_select: i64 = 0;
 recursive fn raw__sget_select() -> i64 { raw__clinit(); return raw__sv_select; }
-recursive fn raw__sset_select(v: i64) -> i64 { raw__clinit(); raw__sv_select = v; return v; }
+recursive fn raw__sset_select(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_select = v; return v; }
 var raw__sv_test: i64 = 0;
 recursive fn raw__sget_test() -> i64 { raw__clinit(); return raw__sv_test; }
-recursive fn raw__sset_test(v: i64) -> i64 { raw__clinit(); raw__sv_test = v; return v; }
+recursive fn raw__sset_test(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_test = v; return v; }
 var raw__sv_testgamedemo_wait_256_by_256: i64 = 0;
 recursive fn raw__sget_testgamedemo_wait_256_by_256() -> i64 { raw__clinit(); return raw__sv_testgamedemo_wait_256_by_256; }
-recursive fn raw__sset_testgamedemo_wait_256_by_256(v: i64) -> i64 { raw__clinit(); raw__sv_testgamedemo_wait_256_by_256 = v; return v; }
+recursive fn raw__sset_testgamedemo_wait_256_by_256(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_testgamedemo_wait_256_by_256 = v; return v; }
 var raw__sv_ouya_a: i64 = 0;
 recursive fn raw__sget_ouya_a() -> i64 { raw__clinit(); return raw__sv_ouya_a; }
-recursive fn raw__sset_ouya_a(v: i64) -> i64 { raw__clinit(); raw__sv_ouya_a = v; return v; }
+recursive fn raw__sset_ouya_a(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_ouya_a = v; return v; }
 var raw__sv_ouya_key: i64 = 0;
 recursive fn raw__sget_ouya_key() -> i64 { raw__clinit(); return raw__sv_ouya_key; }
-recursive fn raw__sset_ouya_key(v: i64) -> i64 { raw__clinit(); raw__sv_ouya_key = v; return v; }
+recursive fn raw__sset_ouya_key(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_ouya_key = v; return v; }
 var raw__sv_ouya_o: i64 = 0;
 recursive fn raw__sget_ouya_o() -> i64 { raw__clinit(); return raw__sv_ouya_o; }
-recursive fn raw__sset_ouya_o(v: i64) -> i64 { raw__clinit(); raw__sv_ouya_o = v; return v; }
+recursive fn raw__sset_ouya_o(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_ouya_o = v; return v; }
 var raw__sv_ouya_u: i64 = 0;
 recursive fn raw__sget_ouya_u() -> i64 { raw__clinit(); return raw__sv_ouya_u; }
-recursive fn raw__sset_ouya_u(v: i64) -> i64 { raw__clinit(); raw__sv_ouya_u = v; return v; }
+recursive fn raw__sset_ouya_u(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_ouya_u = v; return v; }
 var raw__sv_ouya_y: i64 = 0;
 recursive fn raw__sget_ouya_y() -> i64 { raw__clinit(); return raw__sv_ouya_y; }
-recursive fn raw__sset_ouya_y(v: i64) -> i64 { raw__clinit(); raw__sv_ouya_y = v; return v; }
+recursive fn raw__sset_ouya_y(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_ouya_y = v; return v; }
 var raw__sv_touch_button_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_128_by_128; }
-recursive fn raw__sset_touch_button_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_128_by_128 = v; return v; }
 var raw__sv_touch_button_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_64_by_64; }
-recursive fn raw__sset_touch_button_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_64_by_64 = v; return v; }
 var raw__sv_touch_button_create_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_create_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_create_128_by_128; }
-recursive fn raw__sset_touch_button_create_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_create_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_create_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_create_128_by_128 = v; return v; }
 var raw__sv_touch_button_create_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_create_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_create_64_by_64; }
-recursive fn raw__sset_touch_button_create_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_create_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_create_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_create_64_by_64 = v; return v; }
 var raw__sv_touch_button_down_arrow_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_down_arrow_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_down_arrow_128_by_128; }
-recursive fn raw__sset_touch_button_down_arrow_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_down_arrow_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_down_arrow_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_down_arrow_128_by_128 = v; return v; }
 var raw__sv_touch_button_down_arrow_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_down_arrow_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_down_arrow_64_by_64; }
-recursive fn raw__sset_touch_button_down_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_down_arrow_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_down_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_down_arrow_64_by_64 = v; return v; }
 var raw__sv_touch_button_generic_action_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_generic_action_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_generic_action_128_by_128; }
-recursive fn raw__sset_touch_button_generic_action_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_generic_action_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_generic_action_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_generic_action_128_by_128 = v; return v; }
 var raw__sv_touch_button_generic_action_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_generic_action_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_generic_action_64_by_64; }
-recursive fn raw__sset_touch_button_generic_action_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_generic_action_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_generic_action_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_generic_action_64_by_64 = v; return v; }
 var raw__sv_touch_button_join_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_join_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_join_128_by_128; }
-recursive fn raw__sset_touch_button_join_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_join_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_join_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_join_128_by_128 = v; return v; }
 var raw__sv_touch_button_join_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_join_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_join_64_by_64; }
-recursive fn raw__sset_touch_button_join_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_join_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_join_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_join_64_by_64 = v; return v; }
 var raw__sv_touch_button_leave_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_leave_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_leave_128_by_128; }
-recursive fn raw__sset_touch_button_leave_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_leave_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_leave_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_leave_128_by_128 = v; return v; }
 var raw__sv_touch_button_leave_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_leave_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_leave_64_by_64; }
-recursive fn raw__sset_touch_button_leave_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_leave_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_leave_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_leave_64_by_64 = v; return v; }
 var raw__sv_touch_button_login_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_login_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_login_128_by_128; }
-recursive fn raw__sset_touch_button_login_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_login_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_login_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_login_128_by_128 = v; return v; }
 var raw__sv_touch_button_login_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_login_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_login_64_by_64; }
-recursive fn raw__sset_touch_button_login_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_login_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_login_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_login_64_by_64 = v; return v; }
 var raw__sv_touch_button_next_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_next_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_next_128_by_128; }
-recursive fn raw__sset_touch_button_next_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_next_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_next_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_next_128_by_128 = v; return v; }
 var raw__sv_touch_button_next_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_next_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_next_64_by_64; }
-recursive fn raw__sset_touch_button_next_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_next_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_next_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_next_64_by_64 = v; return v; }
 var raw__sv_touch_button_refresh_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_refresh_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_refresh_128_by_128; }
-recursive fn raw__sset_touch_button_refresh_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_refresh_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_refresh_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_refresh_128_by_128 = v; return v; }
 var raw__sv_touch_button_refresh_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_refresh_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_refresh_64_by_64; }
-recursive fn raw__sset_touch_button_refresh_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_refresh_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_refresh_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_refresh_64_by_64 = v; return v; }
 var raw__sv_touch_button_start_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_start_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_start_128_by_128; }
-recursive fn raw__sset_touch_button_start_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_start_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_start_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_start_128_by_128 = v; return v; }
 var raw__sv_touch_button_start_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_start_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_start_64_by_64; }
-recursive fn raw__sset_touch_button_start_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_start_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_start_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_start_64_by_64 = v; return v; }
 var raw__sv_touch_button_add_local_player_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_add_local_player_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_add_local_player_128_by_128; }
-recursive fn raw__sset_touch_button_add_local_player_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_add_local_player_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_add_local_player_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_add_local_player_128_by_128 = v; return v; }
 var raw__sv_touch_button_add_local_player_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_add_local_player_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_add_local_player_64_by_64; }
-recursive fn raw__sset_touch_button_add_local_player_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_add_local_player_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_add_local_player_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_add_local_player_64_by_64 = v; return v; }
 var raw__sv_touch_button_strafe_left_arrow_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_strafe_left_arrow_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_strafe_left_arrow_128_by_128; }
-recursive fn raw__sset_touch_button_strafe_left_arrow_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_strafe_left_arrow_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_strafe_left_arrow_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_strafe_left_arrow_128_by_128 = v; return v; }
 var raw__sv_touch_button_strafe_left_arrow_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_strafe_left_arrow_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_strafe_left_arrow_64_by_64; }
-recursive fn raw__sset_touch_button_strafe_left_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_strafe_left_arrow_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_strafe_left_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_strafe_left_arrow_64_by_64 = v; return v; }
 var raw__sv_touch_button_strafe_right_arrow_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_strafe_right_arrow_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_strafe_right_arrow_128_by_128; }
-recursive fn raw__sset_touch_button_strafe_right_arrow_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_strafe_right_arrow_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_strafe_right_arrow_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_strafe_right_arrow_128_by_128 = v; return v; }
 var raw__sv_touch_button_strafe_right_arrow_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_strafe_right_arrow_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_strafe_right_arrow_64_by_64; }
-recursive fn raw__sset_touch_button_strafe_right_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_strafe_right_arrow_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_strafe_right_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_strafe_right_arrow_64_by_64 = v; return v; }
 var raw__sv_touch_button_turn_left_arrow_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_turn_left_arrow_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_turn_left_arrow_128_by_128; }
-recursive fn raw__sset_touch_button_turn_left_arrow_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_turn_left_arrow_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_turn_left_arrow_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_turn_left_arrow_128_by_128 = v; return v; }
 var raw__sv_touch_button_turn_left_arrow_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_turn_left_arrow_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_turn_left_arrow_64_by_64; }
-recursive fn raw__sset_touch_button_turn_left_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_turn_left_arrow_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_turn_left_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_turn_left_arrow_64_by_64 = v; return v; }
 var raw__sv_touch_button_turn_right_arrow_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_turn_right_arrow_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_turn_right_arrow_128_by_128; }
-recursive fn raw__sset_touch_button_turn_right_arrow_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_turn_right_arrow_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_turn_right_arrow_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_turn_right_arrow_128_by_128 = v; return v; }
 var raw__sv_touch_button_turn_right_arrow_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_turn_right_arrow_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_turn_right_arrow_64_by_64; }
-recursive fn raw__sset_touch_button_turn_right_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_turn_right_arrow_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_turn_right_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_turn_right_arrow_64_by_64 = v; return v; }
 var raw__sv_touch_button_up_arrow_128_by_128: i64 = 0;
 recursive fn raw__sget_touch_button_up_arrow_128_by_128() -> i64 { raw__clinit(); return raw__sv_touch_button_up_arrow_128_by_128; }
-recursive fn raw__sset_touch_button_up_arrow_128_by_128(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_up_arrow_128_by_128 = v; return v; }
+recursive fn raw__sset_touch_button_up_arrow_128_by_128(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_up_arrow_128_by_128 = v; return v; }
 var raw__sv_touch_button_up_arrow_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_up_arrow_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_up_arrow_64_by_64; }
-recursive fn raw__sset_touch_button_up_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_up_arrow_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_up_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_up_arrow_64_by_64 = v; return v; }
 var raw__sv_touch_button_generic_action_arrow_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_generic_action_arrow_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_generic_action_arrow_64_by_64; }
-recursive fn raw__sset_touch_button_generic_action_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); raw__sv_touch_button_generic_action_arrow_64_by_64 = v; return v; }
+recursive fn raw__sset_touch_button_generic_action_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_generic_action_arrow_64_by_64 = v; return v; }
 recursive fn raw__clinit() -> i64 {
-    if raw__sinit != 0 { return 0; }
+    if jexc != 0 || raw__sinit != 0 { return 0; }
     raw__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     raw__sv_error = 0x7f040000;
     raw__sv_licenseinitdata = 0x7f040001;
     raw__sv_partner = 0x7f040002;
@@ -365,12 +381,14 @@ recursive fn raw__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn raw__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return raw__initFields(this);
 }
 recursive fn raw__new_0() -> i64 {
     raw__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_raw, jsize_raw);
     raw__init_0(this);
     if jexc != 0 { return 0; }
@@ -382,14 +400,15 @@ recursive fn raw__new_0() -> i64 {
 var string__sinit: i64 = 0;
 var string__sv_progressbar_in_title_string: i64 = 0;
 recursive fn string__sget_progressbar_in_title_string() -> i64 { string__clinit(); return string__sv_progressbar_in_title_string; }
-recursive fn string__sset_progressbar_in_title_string(v: i64) -> i64 { string__clinit(); string__sv_progressbar_in_title_string = v; return v; }
+recursive fn string__sset_progressbar_in_title_string(v: i64) -> i64 { string__clinit(); if jexc != 0 { return 0; } string__sv_progressbar_in_title_string = v; return v; }
 var string__sv_testgamedemo_app_name: i64 = 0;
 recursive fn string__sget_testgamedemo_app_name() -> i64 { string__clinit(); return string__sv_testgamedemo_app_name; }
-recursive fn string__sset_testgamedemo_app_name(v: i64) -> i64 { string__clinit(); string__sv_testgamedemo_app_name = v; return v; }
+recursive fn string__sset_testgamedemo_app_name(v: i64) -> i64 { string__clinit(); if jexc != 0 { return 0; } string__sv_testgamedemo_app_name = v; return v; }
 recursive fn string__clinit() -> i64 {
-    if string__sinit != 0 { return 0; }
+    if jexc != 0 || string__sinit != 0 { return 0; }
     string__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     string__sv_progressbar_in_title_string = 0x7f050001;
     string__sv_testgamedemo_app_name = 0x7f050000;
     return 0;
@@ -398,12 +417,14 @@ recursive fn string__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn string__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return string__initFields(this);
 }
 recursive fn string__new_0() -> i64 {
     string__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_string, jsize_string);
     string__init_0(this);
     if jexc != 0 { return 0; }

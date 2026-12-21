@@ -19,9 +19,10 @@
 // jfield CryptServiceFactory logUtil commonStrings cryptService
 var CryptServiceFactory__sinit: i64 = 0;
 recursive fn CryptServiceFactory__clinit() -> i64 {
-    if CryptServiceFactory__sinit != 0 { return 0; }
+    if jexc != 0 || CryptServiceFactory__sinit != 0 { return 0; }
     CryptServiceFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CryptServiceFactory__initFields(this: i64) -> i64 {
@@ -34,19 +35,23 @@ recursive fn CryptServiceFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CryptServiceFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CryptServiceFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CryptServiceFactory__new_0() -> i64 {
     CryptServiceFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CryptServiceFactory, jsize_CryptServiceFactory);
     CryptServiceFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CryptServiceFactory__m_getService_2__pOO(this: i64, p_bundle: i64, p_registration: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bundle: i64 = p_bundle;
     var l_registration: i64 = p_registration;
         jm_putF_3__hSOS(CryptServiceFactory__uget_logUtil(this), jgetf_START(CryptServiceFactory__uget_commonStrings(this)), this, jr_str("getService"));
@@ -55,6 +60,7 @@ recursive fn CryptServiceFactory__m_getService_2__pOO(this: i64, p_bundle: i64, 
     return 0;
 }
 recursive fn CryptServiceFactory__m_ungetService_3__pOOO(this: i64, p_bundle: i64, p_registration: i64, p_service: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bundle: i64 = p_bundle;
     var l_registration: i64 = p_registration;
     var l_service: i64 = p_service;

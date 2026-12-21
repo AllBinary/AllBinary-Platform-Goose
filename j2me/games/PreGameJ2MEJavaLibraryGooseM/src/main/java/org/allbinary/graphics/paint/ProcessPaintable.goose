@@ -18,27 +18,31 @@
 // jclass ProcessPaintable extends Paintable
 var ProcessPaintable__sinit: i64 = 0;
 recursive fn ProcessPaintable__clinit() -> i64 {
-    if ProcessPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || ProcessPaintable__sinit != 0 { return 0; }
     ProcessPaintable__sinit = 1;
     Paintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ProcessPaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ProcessPaintable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Paintable__init_0(this);
     if jexc != 0 { return 0; }
     return ProcessPaintable__initFields(this);
 }
 recursive fn ProcessPaintable__new_0() -> i64 {
     ProcessPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ProcessPaintable, jsize_ProcessPaintable);
     ProcessPaintable__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ProcessPaintable__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

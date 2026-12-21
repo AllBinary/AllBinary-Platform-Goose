@@ -18,38 +18,46 @@
 // jclass DirectoryBooleanFileVisitor extends Object implements VisitorInterface
 var DirectoryBooleanFileVisitor__sinit: i64 = 0;
 recursive fn DirectoryBooleanFileVisitor__clinit() -> i64 {
-    if DirectoryBooleanFileVisitor__sinit != 0 { return 0; }
+    if jexc != 0 || DirectoryBooleanFileVisitor__sinit != 0 { return 0; }
     DirectoryBooleanFileVisitor__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DirectoryBooleanFileVisitor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DirectoryBooleanFileVisitor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     DirectoryBooleanFileVisitor__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DirectoryBooleanFileVisitor__new_0() -> i64 {
     DirectoryBooleanFileVisitor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DirectoryBooleanFileVisitor, jsize_DirectoryBooleanFileVisitor);
     DirectoryBooleanFileVisitor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn DirectoryBooleanFileVisitor__m_visit_1__pO__xAny(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         return jm_visit_1__hO(this, l_anyType);
     return 0;
 }
 recursive fn DirectoryBooleanFileVisitor__m_visit_1__pO__xAbFile(this: i64, p_file: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_file: i64 = p_file;
-        if jt(jm_isDirectory_0(l_file)) {
-            return 1;
+        let jcond_N67341: i64 = jm_isDirectory_0(l_file);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67341) {
+            return Boolean__s_valueOf_1(1);
         }
-        return 0;
+        return Boolean__s_valueOf_1(0);
     return 0;
 }
 

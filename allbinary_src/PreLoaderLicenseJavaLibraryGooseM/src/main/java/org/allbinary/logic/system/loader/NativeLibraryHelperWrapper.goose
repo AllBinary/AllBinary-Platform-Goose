@@ -19,31 +19,36 @@
 // jfield NativeLibraryHelperWrapper libraryName loader anyType
 var NativeLibraryHelperWrapper__sinit: i64 = 0;
 recursive fn NativeLibraryHelperWrapper__clinit() -> i64 {
-    if NativeLibraryHelperWrapper__sinit != 0 { return 0; }
+    if jexc != 0 || NativeLibraryHelperWrapper__sinit != 0 { return 0; }
     NativeLibraryHelperWrapper__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NativeLibraryHelperWrapper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NativeLibraryHelperWrapper__init_1(this: i64, p_libraryName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_libraryName: i64 = p_libraryName;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     NativeLibraryHelperWrapper__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setLibraryName_1__hS(this, l_libraryName);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NativeLibraryHelperWrapper__new_1(p_libraryName: i64) -> i64 {
     NativeLibraryHelperWrapper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NativeLibraryHelperWrapper, jsize_NativeLibraryHelperWrapper);
     NativeLibraryHelperWrapper__init_1(this, p_libraryName);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NativeLibraryHelperWrapper__m_load_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_params: i64 = jr_newArray(1);
         if jexc != 0 { return 0; }
         jr_aset(l_params, 0, jm_getLibraryName_0(this));
@@ -69,6 +74,7 @@ recursive fn NativeLibraryHelperWrapper__m_load_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn NativeLibraryHelperWrapper__m_unload_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         NativeLibraryHelperWrapper__uset_anyType(this, 0);
         NativeLibraryHelperWrapper__uset_loader(this, 0);
         System__s_gc_0();
@@ -78,14 +84,17 @@ recursive fn NativeLibraryHelperWrapper__m_unload_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn NativeLibraryHelperWrapper__m_toString_0(this: i64) -> i64 {
-        return jr_concat(jr_str("Library: "), jr_strOf(jm_getLibraryName_0(this)));
+    if jexc != 0 { return 0; }
+        return jr_concat(jr_str("Library: "), jm_getLibraryName_0(this));
     return 0;
 }
 recursive fn NativeLibraryHelperWrapper__m_getLibraryName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return NativeLibraryHelperWrapper__uget_libraryName(this);
     return 0;
 }
 recursive fn NativeLibraryHelperWrapper__m_setLibraryName_1__pS(this: i64, p_libraryName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_libraryName: i64 = p_libraryName;
         NativeLibraryHelperWrapper__uset_libraryName(this, l_libraryName);
     return 0;

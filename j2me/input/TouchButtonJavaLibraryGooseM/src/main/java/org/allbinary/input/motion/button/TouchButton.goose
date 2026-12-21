@@ -19,9 +19,10 @@
 // jfield TouchButton logUtil commonStrings touchButtonInput animationInterface hintAnimationInterface rawRectangle xBorder yBorder rectangleP cellPositionP animationX animationY hintAnimationY
 var TouchButton__sinit: i64 = 0;
 recursive fn TouchButton__clinit() -> i64 {
-    if TouchButton__sinit != 0 { return 0; }
+    if jexc != 0 || TouchButton__sinit != 0 { return 0; }
     TouchButton__sinit = 1;
     Paintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButton__initFields(this: i64) -> i64 {
@@ -35,6 +36,7 @@ recursive fn TouchButton__initFields(this: i64) -> i64 {
 }
 recursive fn TouchButton__s_createButton_6__pOOOOII(p_touchButtonInput: i64, p_touchButtonResource: i64, p_rawRectangle: i64, p_cellPosition: i64, p_xBorder: i64, p_yBorder: i64) -> i64 {
     TouchButton__clinit();
+    if jexc != 0 { return 0; }
     var l_touchButtonInput: i64 = p_touchButtonInput;
     var l_touchButtonResource: i64 = p_touchButtonResource;
     var l_rawRectangle: i64 = p_rawRectangle;
@@ -45,6 +47,7 @@ recursive fn TouchButton__s_createButton_6__pOOOOII(p_touchButtonInput: i64, p_t
     return 0;
 }
 recursive fn TouchButton__init_7(this: i64, p_touchButtonInput: i64, p_animationInterface: i64, p_hintAnimationInterface: i64, p_rawRectangle: i64, p_cellPosition: i64, p_xBorder: i64, p_yBorder: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_touchButtonInput: i64 = p_touchButtonInput;
     var l_animationInterface: i64 = p_animationInterface;
     var l_hintAnimationInterface: i64 = p_hintAnimationInterface;
@@ -55,6 +58,7 @@ recursive fn TouchButton__init_7(this: i64, p_touchButtonInput: i64, p_animation
     Paintable__init_0(this);
     if jexc != 0 { return 0; }
     TouchButton__initFields(this);
+    if jexc != 0 { return 0; }
         TouchButton__uset_touchButtonInput(this, l_touchButtonInput);
         TouchButton__uset_animationInterface(this, l_animationInterface);
         TouchButton__uset_hintAnimationInterface(this, l_hintAnimationInterface);
@@ -70,24 +74,28 @@ recursive fn TouchButton__init_7(this: i64, p_touchButtonInput: i64, p_animation
 }
 recursive fn TouchButton__new_7(p_touchButtonInput: i64, p_animationInterface: i64, p_hintAnimationInterface: i64, p_rawRectangle: i64, p_cellPosition: i64, p_xBorder: i64, p_yBorder: i64) -> i64 {
     TouchButton__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TouchButton, jsize_TouchButton);
     TouchButton__init_7(this, p_touchButtonInput, p_animationInterface, p_hintAnimationInterface, p_rawRectangle, p_cellPosition, p_xBorder, p_yBorder);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TouchButton__m_paintHint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_paintXY_3__hOII(TouchButton__uget_hintAnimationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_hintAnimationY(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButton__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_paintXY_3__hOII(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButton__m_updateRectangle_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_pointFactory: i64 = PointFactory__s_getInstance_0();
             if jexc != 0 { break; }
@@ -109,25 +117,29 @@ recursive fn TouchButton__m_updateRectangle_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(TouchButton__uget_logUtil(this), jgetf_EXCEPTION(TouchButton__uget_commonStrings(this)), this, jr_str("updateRectangle"), l_e);
+            jm_put_4__hSOSO(TouchButton__uget_logUtil(this), jgetf_EXCEPTION(TouchButton__uget_commonStrings(this)), this, jr_str("updateRectangle"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButton__m_getCellPosition_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TouchButton__uget_cellPositionP(this);
     return 0;
 }
 recursive fn TouchButton__m_getRectangle_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TouchButton__uget_rectangleP(this);
     return 0;
 }
 recursive fn TouchButton__m_getTouchButtonInput_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TouchButton__uget_touchButtonInput(this);
     return 0;
 }
 recursive fn TouchButton__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();

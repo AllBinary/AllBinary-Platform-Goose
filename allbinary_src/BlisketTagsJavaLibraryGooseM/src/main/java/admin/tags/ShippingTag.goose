@@ -19,9 +19,10 @@
 // jfield ShippingTag logUtil command storeName propertiesHashMap
 var ShippingTag__sinit: i64 = 0;
 recursive fn ShippingTag__clinit() -> i64 {
-    if ShippingTag__sinit != 0 { return 0; }
+    if jexc != 0 || ShippingTag__sinit != 0 { return 0; }
     ShippingTag__sinit = 1;
     CustomTagSupport__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ShippingTag__initFields(this: i64) -> i64 {
@@ -30,29 +31,35 @@ recursive fn ShippingTag__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ShippingTag__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     CustomTagSupport__init_0(this);
     if jexc != 0 { return 0; }
     ShippingTag__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ShippingTag__new_0() -> i64 {
     ShippingTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ShippingTag, jsize_ShippingTag);
     ShippingTag__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ShippingTag__m_setCommand_1__pS(this: i64, p_command: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_command: i64 = p_command;
         ShippingTag__uset_command(this, l_command);
     return 0;
 }
 recursive fn ShippingTag__m_setStoreName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         ShippingTag__uset_storeName(this, l_value);
     return 0;
 }
 recursive fn ShippingTag__m_setShippingType_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_anyType: i64 = jm_getInstance_2__hOU(ShippingHelperFactory__new_0(), ShippingTag__uget_propertiesHashMap(this), ShippingTag__uget_pageContext(this));
             if jexc != 0 { break; }
@@ -75,8 +82,10 @@ recursive fn ShippingTag__m_setShippingType_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to view Shipping Type");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(ShippingTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingTag__uget_commonStrings(this)), this, jr_str("setShippingType()"), l_e);
+            let jcond_N71617: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71617) {
+                jm_put_4__hSOSO(ShippingTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingTag__uget_commonStrings(this)), this, jr_str("setShippingType()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -85,33 +94,36 @@ recursive fn ShippingTag__m_setShippingType_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ShippingTag__m_doStartTag_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             if jt(jb(ShippingTag__uget_command(this) != 0)) {
                 ShippingTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
                 if jexc != 0 { break; }
                 jm_put_2__hSS(ShippingTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), ShippingTag__uget_storeName(this));
                 if jexc != 0 { break; }
-                if jt(jb(jm_compareTo_1__hS(ShippingTag__uget_command(this), GLOBALS2__sget_SETSHIPPINGTYPE()) == 0)) {
+                let jcond_N71999: i64 = jb(jm_compareTo_1__hS(ShippingTag__uget_command(this), GLOBALS2__sget_SETSHIPPINGTYPE()) == 0);
+                if jexc != 0 { break; }
+                if jt(jcond_N71999) {
                     jm_setShippingType_0(this);
                     if jexc != 0 { break; }
                 }
             }
-            return ShippingTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ ShippingTag__uget_SKIP_BODY(this);
             break;
         }
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(ShippingTag__uget_pageContext(this), l_e);
+            AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUO(ShippingTag__uget_pageContext(this), l_e);
             if jexc != 0 { return 0; }
-            return ShippingTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ ShippingTag__uget_SKIP_BODY(this);
         }
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            AbResponseHandler__s_sendJspTagRedirect_2__hUU(ShippingTag__uget_pageContext(this), l_e);
+            AbResponseHandler__s_sendJspTagRedirect_2__hUO(ShippingTag__uget_pageContext(this), l_e);
             if jexc != 0 { return 0; }
-            return ShippingTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ ShippingTag__uget_SKIP_BODY(this);
         }
         if jexc != 0 { return 0; }
     return 0;

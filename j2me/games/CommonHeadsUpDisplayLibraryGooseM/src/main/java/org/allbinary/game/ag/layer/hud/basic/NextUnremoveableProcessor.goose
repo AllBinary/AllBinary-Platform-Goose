@@ -19,30 +19,35 @@
 // jfield NextUnremoveableProcessor updateMeasurementProcessor
 var NextUnremoveableProcessor__sinit: i64 = 0;
 recursive fn NextUnremoveableProcessor__clinit() -> i64 {
-    if NextUnremoveableProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || NextUnremoveableProcessor__sinit != 0 { return 0; }
     NextUnremoveableProcessor__sinit = 1;
     Processor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NextUnremoveableProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NextUnremoveableProcessor__init_1(this: i64, p_updateMeasurementProcessor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_updateMeasurementProcessor: i64 = p_updateMeasurementProcessor;
     Processor__init_0(this);
     if jexc != 0 { return 0; }
     NextUnremoveableProcessor__initFields(this);
+    if jexc != 0 { return 0; }
         NextUnremoveableProcessor__uset_updateMeasurementProcessor(this, l_updateMeasurementProcessor);
     return 0;
 }
 recursive fn NextUnremoveableProcessor__new_1(p_updateMeasurementProcessor: i64) -> i64 {
     NextUnremoveableProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NextUnremoveableProcessor, jsize_NextUnremoveableProcessor);
     NextUnremoveableProcessor__init_1(this, p_updateMeasurementProcessor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NextUnremoveableProcessor__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_setNextUnremoveableProcess_0(NextUnremoveableProcessor__uget_updateMeasurementProcessor(this));
         if jexc != 0 { return 0; }
     return 0;

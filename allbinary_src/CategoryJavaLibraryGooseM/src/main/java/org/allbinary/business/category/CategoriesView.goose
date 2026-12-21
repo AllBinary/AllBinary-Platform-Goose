@@ -19,44 +19,50 @@
 // jfield CategoriesView categoryInterface
 var CategoriesView__sinit: i64 = 0;
 recursive fn CategoriesView__clinit() -> i64 {
-    if CategoriesView__sinit != 0 { return 0; }
+    if jexc != 0 || CategoriesView__sinit != 0 { return 0; }
     CategoriesView__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CategoriesView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CategoriesView__init_1(this: i64, p_categoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_categoryInterface: i64 = p_categoryInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CategoriesView__initFields(this);
+    if jexc != 0 { return 0; }
         CategoriesView__uset_categoryInterface(this, l_categoryInterface);
     return 0;
 }
 recursive fn CategoriesView__new_1(p_categoryInterface: i64) -> i64 {
     CategoriesView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CategoriesView, jsize_CategoriesView);
     CategoriesView__init_1(this, p_categoryInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CategoriesView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_node: i64 = jm_toXmlNode_1__hO(CategoryView__new_1(CategoriesView__uget_categoryInterface(this)), l_document);
         if jexc != 0 { return 0; }
         var l_childArray: i64 = jm_toArray_0(jm_getChildNodes_0(CategoriesView__uget_categoryInterface(this)));
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_childArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N68993 = true;
+            var jfirst_N69027 = true;
             loop {
-                if !jfirst_N68993 {
+                if !jfirst_N69027 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N68993 = false;
+                jfirst_N69027 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_childCategoryInterface: i64 = jr_aget(l_childArray, l_i);
             if jexc != 0 { break; }

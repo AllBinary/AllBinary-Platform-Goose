@@ -19,35 +19,41 @@
 // jfield InputAutomationConfigurationModuleChangeEvent inputAutomationModuleConfiguration
 var InputAutomationConfigurationModuleChangeEvent__sinit: i64 = 0;
 recursive fn InputAutomationConfigurationModuleChangeEvent__clinit() -> i64 {
-    if InputAutomationConfigurationModuleChangeEvent__sinit != 0 { return 0; }
+    if jexc != 0 || InputAutomationConfigurationModuleChangeEvent__sinit != 0 { return 0; }
     InputAutomationConfigurationModuleChangeEvent__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputAutomationConfigurationModuleChangeEvent__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InputAutomationConfigurationModuleChangeEvent__init_1(this: i64, p_inputAutomationModuleConfiguration: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_inputAutomationModuleConfiguration: i64 = p_inputAutomationModuleConfiguration;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     InputAutomationConfigurationModuleChangeEvent__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setInputAutomationModuleConfiguration_1__hO(this, l_inputAutomationModuleConfiguration);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputAutomationConfigurationModuleChangeEvent__new_1(p_inputAutomationModuleConfiguration: i64) -> i64 {
     InputAutomationConfigurationModuleChangeEvent__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InputAutomationConfigurationModuleChangeEvent, jsize_InputAutomationConfigurationModuleChangeEvent);
     InputAutomationConfigurationModuleChangeEvent__init_1(this, p_inputAutomationModuleConfiguration);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleConfiguration_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration(this);
     return 0;
 }
 recursive fn InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO(this: i64, p_inputAutomationModuleConfiguration: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_inputAutomationModuleConfiguration: i64 = p_inputAutomationModuleConfiguration;
         InputAutomationConfigurationModuleChangeEvent__uset_inputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration);
     return 0;

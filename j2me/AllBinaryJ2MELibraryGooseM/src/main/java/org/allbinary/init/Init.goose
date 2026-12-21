@@ -19,9 +19,10 @@
 // jfield Init commonStrings
 var Init__sinit: i64 = 0;
 recursive fn Init__clinit() -> i64 {
-    if Init__sinit != 0 { return 0; }
+    if jexc != 0 || Init__sinit != 0 { return 0; }
     Init__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Init__initFields(this: i64) -> i64 {
@@ -30,18 +31,21 @@ recursive fn Init__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Init__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return Init__initFields(this);
 }
 recursive fn Init__new_0() -> i64 {
     Init__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Init, jsize_Init);
     Init__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Init__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

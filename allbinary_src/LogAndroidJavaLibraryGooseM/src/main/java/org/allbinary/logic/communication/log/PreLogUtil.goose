@@ -19,11 +19,12 @@
 var PreLogUtil__sinit: i64 = 0;
 var PreLogUtil__sv_LABEL: i64 = 0;
 recursive fn PreLogUtil__sget_LABEL() -> i64 { PreLogUtil__clinit(); return PreLogUtil__sv_LABEL; }
-recursive fn PreLogUtil__sset_LABEL(v: i64) -> i64 { PreLogUtil__clinit(); PreLogUtil__sv_LABEL = v; return v; }
+recursive fn PreLogUtil__sset_LABEL(v: i64) -> i64 { PreLogUtil__clinit(); if jexc != 0 { return 0; } PreLogUtil__sv_LABEL = v; return v; }
 recursive fn PreLogUtil__clinit() -> i64 {
-    if PreLogUtil__sinit != 0 { return 0; }
+    if jexc != 0 || PreLogUtil__sinit != 0 { return 0; }
     PreLogUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     PreLogUtil__sv_LABEL = jr_str("org.allbinary");
     return 0;
 }
@@ -31,13 +32,16 @@ recursive fn PreLogUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PreLogUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PreLogUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PreLogUtil__new_0() -> i64 {
     PreLogUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PreLogUtil, jsize_PreLogUtil);
     PreLogUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -45,15 +49,17 @@ recursive fn PreLogUtil__new_0() -> i64 {
 }
 recursive fn PreLogUtil__s_put_3__pSOS(p_specialMessage: i64, p_anyType: i64, p_functionName: i64) -> i64 {
     PreLogUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
-        PreLogUtil__s_putOE_4__hSOSU(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        PreLogUtil__s_putOE_4__hSOSO(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PreLogUtil__s_putOE_4__pSOSO(p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
     PreLogUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
@@ -72,15 +78,17 @@ recursive fn PreLogUtil__s_putOE_4__pSOSO(p_specialMessage: i64, p_anyType: i64,
 }
 recursive fn PreLogUtil__s_putS_3__pSSS(p_specialMessage: i64, p_className: i64, p_functionName: i64) -> i64 {
     PreLogUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
-        PreLogUtil__s_putSE_4__hSSSU(l_specialMessage, l_className, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        PreLogUtil__s_putSE_4__hSSSO(l_specialMessage, l_className, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PreLogUtil__s_putSE_4__pSSSO(p_specialMessage: i64, p_className: i64, p_functionName: i64, p_exception: i64) -> i64 {
     PreLogUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;

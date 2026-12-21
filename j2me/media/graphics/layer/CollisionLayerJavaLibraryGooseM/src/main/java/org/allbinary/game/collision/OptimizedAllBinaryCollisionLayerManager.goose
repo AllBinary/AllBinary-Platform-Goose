@@ -18,22 +18,26 @@
 // jclass OptimizedAllBinaryCollisionLayerManager extends LayerManager
 var OptimizedAllBinaryCollisionLayerManager__sinit: i64 = 0;
 recursive fn OptimizedAllBinaryCollisionLayerManager__clinit() -> i64 {
-    if OptimizedAllBinaryCollisionLayerManager__sinit != 0 { return 0; }
+    if jexc != 0 || OptimizedAllBinaryCollisionLayerManager__sinit != 0 { return 0; }
     OptimizedAllBinaryCollisionLayerManager__sinit = 1;
     LayerManager__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OptimizedAllBinaryCollisionLayerManager__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OptimizedAllBinaryCollisionLayerManager__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0());
         if jexc != 0 { return 0; }
         OptimizedAllBinaryCollisionLayerManager__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OptimizedAllBinaryCollisionLayerManager__new_0() -> i64 {
     OptimizedAllBinaryCollisionLayerManager__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OptimizedAllBinaryCollisionLayerManager, jsize_OptimizedAllBinaryCollisionLayerManager);
     OptimizedAllBinaryCollisionLayerManager__init_0(this);
     if jexc != 0 { return 0; }

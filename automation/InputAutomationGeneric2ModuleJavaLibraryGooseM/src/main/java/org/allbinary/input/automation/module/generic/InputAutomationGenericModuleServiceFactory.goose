@@ -20,12 +20,13 @@
 var InputAutomationGenericModuleServiceFactory__sinit: i64 = 0;
 var InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory: i64 = 0;
 recursive fn InputAutomationGenericModuleServiceFactory__sget_inputAutomationGenericModuleServiceFactory() -> i64 { InputAutomationGenericModuleServiceFactory__clinit(); return InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory; }
-recursive fn InputAutomationGenericModuleServiceFactory__sset_inputAutomationGenericModuleServiceFactory(v: i64) -> i64 { InputAutomationGenericModuleServiceFactory__clinit(); InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = v; return v; }
+recursive fn InputAutomationGenericModuleServiceFactory__sset_inputAutomationGenericModuleServiceFactory(v: i64) -> i64 { InputAutomationGenericModuleServiceFactory__clinit(); if jexc != 0 { return 0; } InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = v; return v; }
 recursive fn InputAutomationGenericModuleServiceFactory__clinit() -> i64 {
-    if InputAutomationGenericModuleServiceFactory__sinit != 0 { return 0; }
+    if jexc != 0 || InputAutomationGenericModuleServiceFactory__sinit != 0 { return 0; }
     InputAutomationGenericModuleServiceFactory__sinit = 1;
     InputAutomationModuleServiceFactory__clinit();
-    InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = InputAutomationGenericModuleServiceFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = InputAutomationGenericModuleServiceFactory__new_0(); if jexc != 0 { return 0; } InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = jv; }
     return 0;
 }
 recursive fn InputAutomationGenericModuleServiceFactory__initFields(this: i64) -> i64 {
@@ -34,9 +35,11 @@ recursive fn InputAutomationGenericModuleServiceFactory__initFields(this: i64) -
     return 0;
 }
 recursive fn InputAutomationGenericModuleServiceFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     InputAutomationModuleServiceFactory__init_0(this);
     if jexc != 0 { return 0; }
     InputAutomationGenericModuleServiceFactory__initFields(this);
+    if jexc != 0 { return 0; }
         loop {
             var l_inputAutomationModuleInterfaceArray: i64 = jr_newArray(1);
             if jexc != 0 { break; }
@@ -49,7 +52,7 @@ recursive fn InputAutomationGenericModuleServiceFactory__init_0(this: i64) -> i6
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(InputAutomationGenericModuleServiceFactory__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationGenericModuleServiceFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InputAutomationGenericModuleServiceFactory__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(InputAutomationGenericModuleServiceFactory__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationGenericModuleServiceFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InputAutomationGenericModuleServiceFactory__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -57,6 +60,7 @@ recursive fn InputAutomationGenericModuleServiceFactory__init_0(this: i64) -> i6
 }
 recursive fn InputAutomationGenericModuleServiceFactory__new_0() -> i64 {
     InputAutomationGenericModuleServiceFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InputAutomationGenericModuleServiceFactory, jsize_InputAutomationGenericModuleServiceFactory);
     InputAutomationGenericModuleServiceFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -64,6 +68,7 @@ recursive fn InputAutomationGenericModuleServiceFactory__new_0() -> i64 {
 }
 recursive fn InputAutomationGenericModuleServiceFactory__s_getInstance_0() -> i64 {
     InputAutomationGenericModuleServiceFactory__clinit();
+    if jexc != 0 { return 0; }
         return InputAutomationGenericModuleServiceFactory__sget_inputAutomationGenericModuleServiceFactory();
     return 0;
 }

@@ -19,39 +19,46 @@
 // jfield BaseSoundsFactory initialized
 var BaseSoundsFactory__sinit: i64 = 0;
 recursive fn BaseSoundsFactory__clinit() -> i64 {
-    if BaseSoundsFactory__sinit != 0 { return 0; }
+    if jexc != 0 || BaseSoundsFactory__sinit != 0 { return 0; }
     BaseSoundsFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BaseSoundsFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BaseSoundsFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return BaseSoundsFactory__initFields(this);
 }
 recursive fn BaseSoundsFactory__new_0() -> i64 {
     BaseSoundsFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BaseSoundsFactory, jsize_BaseSoundsFactory);
     BaseSoundsFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BaseSoundsFactory__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BaseSoundsFactory__m_getSoundInterfaceArray_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jr_newArray(0);
     return 0;
 }
 recursive fn BaseSoundsFactory__m_setInitialized_1__pZ(this: i64, p_initialized: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_initialized: i64 = p_initialized;
         BaseSoundsFactory__uset_initialized(this, l_initialized);
     return 0;
 }
 recursive fn BaseSoundsFactory__m_isInitialized_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BaseSoundsFactory__uget_initialized(this);
     return 0;
 }

@@ -19,7 +19,7 @@
 // jabstract LayerPositionFinderInterface getLayerInterface_1
 var LayerPositionFinderInterface__sinit: i64 = 0;
 recursive fn LayerPositionFinderInterface__clinit() -> i64 {
-    if LayerPositionFinderInterface__sinit != 0 { return 0; }
+    if jexc != 0 || LayerPositionFinderInterface__sinit != 0 { return 0; }
     LayerPositionFinderInterface__sinit = 1;
     return 0;
 }

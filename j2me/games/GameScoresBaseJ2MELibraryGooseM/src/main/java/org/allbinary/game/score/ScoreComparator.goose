@@ -19,9 +19,10 @@
 // jfield ScoreComparator logUtil isHighestBest
 var ScoreComparator__sinit: i64 = 0;
 recursive fn ScoreComparator__clinit() -> i64 {
-    if ScoreComparator__sinit != 0 { return 0; }
+    if jexc != 0 || ScoreComparator__sinit != 0 { return 0; }
     ScoreComparator__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScoreComparator__initFields(this: i64) -> i64 {
@@ -30,25 +31,30 @@ recursive fn ScoreComparator__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ScoreComparator__init_1(this: i64, p_isHighestBest: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_isHighestBest: i64 = p_isHighestBest;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ScoreComparator__initFields(this);
+    if jexc != 0 { return 0; }
         ScoreComparator__uset_isHighestBest(this, l_isHighestBest);
     return 0;
 }
 recursive fn ScoreComparator__new_1(p_isHighestBest: i64) -> i64 {
     ScoreComparator__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ScoreComparator, jsize_ScoreComparator);
     ScoreComparator__init_1(this, p_isHighestBest);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ScoreComparator__m_getBestScore_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return (if jt(ScoreComparator__uget_isHighestBest(this)) { Long__sget_MAX_VALUE() } else { 0 });
     return 0;
 }
 recursive fn ScoreComparator__m_compare_2__pAA(this: i64, p_recordOne: i64, p_recordTwo: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_recordOne: i64 = p_recordOne;
     var l_recordTwo: i64 = p_recordTwo;
         var l_byteArrayInputStreamOne: i64 = ByteArrayInputStream__new_1(l_recordOne);
@@ -66,9 +72,9 @@ recursive fn ScoreComparator__m_compare_2__pAA(this: i64, p_recordOne: i64, p_re
             if jexc != 0 { break; }
             jm_readUTF_0(l_inputStreamTwo);
             if jexc != 0 { break; }
-            l_scoreOne = jm_readLong_0(l_inputStreamOne);
+            jasg(l_scoreOne, jm_readLong_0(l_inputStreamOne));
             if jexc != 0 { break; }
-            l_scoreTwo = jm_readLong_0(l_inputStreamTwo);
+            jasg(l_scoreTwo, jm_readLong_0(l_inputStreamTwo));
             if jexc != 0 { break; }
             break;
         }
@@ -77,7 +83,7 @@ recursive fn ScoreComparator__m_compare_2__pAA(this: i64, p_recordOne: i64, p_re
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("compare"), l_e);
+            jm_put_4__hSOSO(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("compare"), l_e);
             if jexc != 0 { return 0; }
         }
         else if jexc != 0 && (jr_catch(jcid_IOException)) {
@@ -85,7 +91,7 @@ recursive fn ScoreComparator__m_compare_2__pAA(this: i64, p_recordOne: i64, p_re
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("compare"), l_e);
+            jm_put_4__hSOSO(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("compare"), l_e);
             if jexc != 0 { return 0; }
         }
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
@@ -93,7 +99,7 @@ recursive fn ScoreComparator__m_compare_2__pAA(this: i64, p_recordOne: i64, p_re
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("compare"), l_e);
+            jm_put_4__hSOSO(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("compare"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -105,6 +111,7 @@ recursive fn ScoreComparator__m_compare_2__pAA(this: i64, p_recordOne: i64, p_re
     return 0;
 }
 recursive fn ScoreComparator__m_getHighTooLow_2__pLL(this: i64, p_scoreOne: i64, p_scoreTwo: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_scoreOne: i64 = p_scoreOne;
     var l_scoreTwo: i64 = p_scoreTwo;
         if jt(jb(l_scoreOne > l_scoreTwo)) {
@@ -117,6 +124,7 @@ recursive fn ScoreComparator__m_getHighTooLow_2__pLL(this: i64, p_scoreOne: i64,
     return 0;
 }
 recursive fn ScoreComparator__m_getLowTooHigh_2__pLL(this: i64, p_scoreOne: i64, p_scoreTwo: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_scoreOne: i64 = p_scoreOne;
     var l_scoreTwo: i64 = p_scoreTwo;
         if jt(jb(l_scoreOne < l_scoreTwo)) {

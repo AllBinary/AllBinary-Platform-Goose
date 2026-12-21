@@ -19,30 +19,35 @@
 // jfield ContextConfigurationDomDocumentMapping contextConfigurationInterface
 var ContextConfigurationDomDocumentMapping__sinit: i64 = 0;
 recursive fn ContextConfigurationDomDocumentMapping__clinit() -> i64 {
-    if ContextConfigurationDomDocumentMapping__sinit != 0 { return 0; }
+    if jexc != 0 || ContextConfigurationDomDocumentMapping__sinit != 0 { return 0; }
     ContextConfigurationDomDocumentMapping__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ContextConfigurationDomDocumentMapping__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ContextConfigurationDomDocumentMapping__init_1(this: i64, p_contextConfigurationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_contextConfigurationInterface: i64 = p_contextConfigurationInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ContextConfigurationDomDocumentMapping__initFields(this);
+    if jexc != 0 { return 0; }
         ContextConfigurationDomDocumentMapping__uset_contextConfigurationInterface(this, l_contextConfigurationInterface);
     return 0;
 }
 recursive fn ContextConfigurationDomDocumentMapping__new_1(p_contextConfigurationInterface: i64) -> i64 {
     ContextConfigurationDomDocumentMapping__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ContextConfigurationDomDocumentMapping, jsize_ContextConfigurationDomDocumentMapping);
     ContextConfigurationDomDocumentMapping__init_1(this, p_contextConfigurationInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ContextConfigurationDomDocumentMapping__m_toXmlDoc_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_document: i64 = DomDocumentHelper__s_create_0();
         if jexc != 0 { return 0; }
         var l_node: i64 = jm_toXmlNode_1__hO(ContextConfigurationView__new_1(ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface(this)), l_document);
@@ -53,6 +58,7 @@ recursive fn ContextConfigurationDomDocumentMapping__m_toXmlDoc_0(this: i64) -> 
     return 0;
 }
 recursive fn ContextConfigurationDomDocumentMapping__m_toDomDocumentString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return XmlDocumentHelper__s_toString_1__hO(jm_toXmlDoc_0(this));
     return 0;
 }

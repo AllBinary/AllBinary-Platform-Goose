@@ -18,22 +18,26 @@
 // jclass AllBinaryMagneticFieldSensor extends AllBinarySensor
 var AllBinaryMagneticFieldSensor__sinit: i64 = 0;
 recursive fn AllBinaryMagneticFieldSensor__clinit() -> i64 {
-    if AllBinaryMagneticFieldSensor__sinit != 0 { return 0; }
+    if jexc != 0 || AllBinaryMagneticFieldSensor__sinit != 0 { return 0; }
     AllBinaryMagneticFieldSensor__sinit = 1;
     AllBinarySensor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryMagneticFieldSensor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AllBinaryMagneticFieldSensor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     AllBinarySensor__init_0(this);
     if jexc != 0 { return 0; }
     AllBinaryMagneticFieldSensor__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryMagneticFieldSensor__new_0() -> i64 {
     AllBinaryMagneticFieldSensor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AllBinaryMagneticFieldSensor, jsize_AllBinaryMagneticFieldSensor);
     AllBinaryMagneticFieldSensor__init_0(this);
     if jexc != 0 { return 0; }

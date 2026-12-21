@@ -19,9 +19,10 @@
 // jfield RTSFormInput logUtil groupCommonFactory hashtable newUnconstructedRTSLayerInterfaceArray groupInterfaceArray selectedGeographicCellPosition stickyItemSelected selectedStickyItemIndex selectedStickyItem
 var RTSFormInput__sinit: i64 = 0;
 recursive fn RTSFormInput__clinit() -> i64 {
-    if RTSFormInput__sinit != 0 { return 0; }
+    if jexc != 0 || RTSFormInput__sinit != 0 { return 0; }
     RTSFormInput__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSFormInput__initFields(this: i64) -> i64 {
@@ -40,19 +41,22 @@ recursive fn RTSFormInput__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RTSFormInput__init_1(this: i64, p_groupInterfaceArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_groupInterfaceArray: i64 = p_groupInterfaceArray;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RTSFormInput__initFields(this);
+    if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this));
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N84411 = true;
+            var jfirst_N84448 = true;
             loop {
-                if !jfirst_N84411 {
+                if !jfirst_N84448 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N84411 = false;
+                jfirst_N84448 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_index, CollidableDestroyableDamageableLayer__s_getNullInstance_0());
             if jexc != 0 { break; }
@@ -60,26 +64,29 @@ recursive fn RTSFormInput__init_1(this: i64, p_groupInterfaceArray: i64) -> i64 
         }
         if jexc != 0 { return 0; }
         RTSFormInput__uset_groupInterfaceArray(this, l_groupInterfaceArray);
-        jm_put_2__hSU(RTSFormInput__uget_hashtable(this), jgetf_NAME(DirectionFactory__s_getInstance_0()), jgetf_DOWN(DirectionFactory__s_getInstance_0()));
+        jm_put_2__hSO(RTSFormInput__uget_hashtable(this), jgetf_NAME(DirectionFactory__s_getInstance_0()), jgetf_DOWN(DirectionFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jb(l_groupInterfaceArray != 0)) {
-            jm_put_2__hUA(RTSFormInput__uget_hashtable(this), jgetf_ID(RTSFormInput__uget_groupCommonFactory(this)), l_groupInterfaceArray);
+            jm_put_2__hOA(RTSFormInput__uget_hashtable(this), jgetf_ID(RTSFormInput__uget_groupCommonFactory(this)), l_groupInterfaceArray);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn RTSFormInput__new_1(p_groupInterfaceArray: i64) -> i64 {
     RTSFormInput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RTSFormInput, jsize_RTSFormInput);
     RTSFormInput__init_1(this, p_groupInterfaceArray);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: i64, p_allBinaryGameLayerManager: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
     return 0;
 }
 recursive fn RTSFormInput__m_processAtPoint_4__pOOOO(this: i64, p_associatedRtsLayer: i64, p_rtsPlayerLayerInterface: i64, p_layerManager: i64, p_point: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedRtsLayer: i64 = p_associatedRtsLayer;
     var l_rtsPlayerLayerInterface: i64 = p_rtsPlayerLayerInterface;
     var l_layerManager: i64 = p_layerManager;
@@ -101,12 +108,14 @@ recursive fn RTSFormInput__m_processAtPoint_4__pOOOO(this: i64, p_associatedRtsL
     return 0;
 }
 recursive fn RTSFormInput__m_process_1__pO(this: i64, p_layerManager: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerManager: i64 = p_layerManager;
         jm_setAllBinaryGameLayerManager_1__hO(this, l_layerManager);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSFormInput__m_processGameSpecific_5__pOOOOI(this: i64, p_associatedRtsLayer: i64, p_rtsPlayerLayerInterface: i64, p_layerManager: i64, p_item: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedRtsLayer: i64 = p_associatedRtsLayer;
     var l_rtsPlayerLayerInterface: i64 = p_rtsPlayerLayerInterface;
     var l_layerManager: i64 = p_layerManager;
@@ -115,6 +124,7 @@ recursive fn RTSFormInput__m_processGameSpecific_5__pOOOOI(this: i64, p_associat
     return 0;
 }
 recursive fn RTSFormInput__m_processSticky_4__pOOOO(this: i64, p_associatedRtsLayer: i64, p_rtsPlayerLayerInterface: i64, p_layerManager: i64, p_point: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedRtsLayer: i64 = p_associatedRtsLayer;
     var l_rtsPlayerLayerInterface: i64 = p_rtsPlayerLayerInterface;
     var l_layerManager: i64 = p_layerManager;
@@ -137,6 +147,7 @@ recursive fn RTSFormInput__m_processSticky_4__pOOOO(this: i64, p_associatedRtsLa
     return 0;
 }
 recursive fn RTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this: i64, p_associatedRtsLayer: i64, p_rtsPlayerLayerInterface: i64, p_layerManager: i64, p_item: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_associatedRtsLayer: i64 = p_associatedRtsLayer;
     var l_rtsPlayerLayerInterface: i64 = p_rtsPlayerLayerInterface;
     var l_layerManager: i64 = p_layerManager;
@@ -145,6 +156,7 @@ recursive fn RTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this: i64, p_as
     return 0;
 }
 recursive fn RTSFormInput__m_getItemAt_2__pOO(this: i64, p_rtsPlayerLayerInterface: i64, p_point: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsPlayerLayerInterface: i64 = p_rtsPlayerLayerInterface;
     var l_point: i64 = p_point;
         jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str("getItemAt"));
@@ -155,6 +167,7 @@ recursive fn RTSFormInput__m_getItemAt_2__pOO(this: i64, p_rtsPlayerLayerInterfa
     return 0;
 }
 recursive fn RTSFormInput__m_getIndexAt_2__pOO(this: i64, p_rtsPlayerLayerInterface: i64, p_point: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsPlayerLayerInterface: i64 = p_rtsPlayerLayerInterface;
     var l_point: i64 = p_point;
         jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str("getItemAt"));
@@ -165,6 +178,7 @@ recursive fn RTSFormInput__m_getIndexAt_2__pOO(this: i64, p_rtsPlayerLayerInterf
     return 0;
 }
 recursive fn RTSFormInput__m_getInstance_3__pOOO(this: i64, p_layerManager: i64, p_aItem: i64, p_geographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerManager: i64 = p_layerManager;
     var l_aItem: i64 = p_aItem;
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
@@ -174,7 +188,7 @@ recursive fn RTSFormInput__m_getInstance_3__pOOO(this: i64, p_layerManager: i64,
         var l_cellPoint: i64 = jm_getPoint_0(l_geographicMapCellPosition);
         if jexc != 0 { return 0; }
         if jt(jb(l_layerInterfaceFactoryInterface != 0)) {
-            jm_put_2__hUO(RTSFormInput__uget_hashtable(this), AllBinaryGameLayerManager__sget_ID(), l_layerManager);
+            jm_put_2__hOO(RTSFormInput__uget_hashtable(this), AllBinaryGameLayerManager__sget_ID(), l_layerManager);
             if jexc != 0 { return 0; }
             return jm_getNextInstance_4__hOIII(l_layerInterfaceFactoryInterface, jm_getHashtable_0(this), jm_getX_0(l_cellPoint), jm_getY_0(l_cellPoint), jm_getZ_0(l_cellPoint));
         }
@@ -182,10 +196,12 @@ recursive fn RTSFormInput__m_getInstance_3__pOOO(this: i64, p_layerManager: i64,
     return 0;
 }
 recursive fn RTSFormInput__m_getSelectedGeographicCellPosition_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RTSFormInput__uget_selectedGeographicCellPosition(this);
     return 0;
 }
 recursive fn RTSFormInput__m_setSelectedGeographicCellPosition_1__pO(this: i64, p_selectedGeographicCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_selectedGeographicCellPosition: i64 = p_selectedGeographicCellPosition;
         jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Selected GeographicMapCellPosition: ")), jm_toString_0(l_selectedGeographicCellPosition))), this, jr_str("setSelectedGeographicCellPosition"));
         if jexc != 0 { return 0; }
@@ -193,33 +209,40 @@ recursive fn RTSFormInput__m_setSelectedGeographicCellPosition_1__pO(this: i64, 
     return 0;
 }
 recursive fn RTSFormInput__m_isStickyItemSelected_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RTSFormInput__uget_stickyItemSelected(this);
     return 0;
 }
 recursive fn RTSFormInput__m_setStickyItemSelected_1__pZ(this: i64, p_stickyItemSelected: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_stickyItemSelected: i64 = p_stickyItemSelected;
         RTSFormInput__uset_stickyItemSelected(this, l_stickyItemSelected);
     return 0;
 }
 recursive fn RTSFormInput__m_getSelectedStickyItem_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RTSFormInput__uget_selectedStickyItem(this);
     return 0;
 }
 recursive fn RTSFormInput__m_setSelectedStickyItem_1__pO(this: i64, p_selectedStickyItem: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_selectedStickyItem: i64 = p_selectedStickyItem;
         RTSFormInput__uset_selectedStickyItem(this, l_selectedStickyItem);
     return 0;
 }
 recursive fn RTSFormInput__m_getSelectedStickyItemIndex_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RTSFormInput__uget_selectedStickyItemIndex(this);
     return 0;
 }
 recursive fn RTSFormInput__m_setSelectedStickyItemIndex_1__pI(this: i64, p_selectedStickyItemIndex: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_selectedStickyItemIndex: i64 = p_selectedStickyItemIndex;
         RTSFormInput__uset_selectedStickyItemIndex(this, l_selectedStickyItemIndex);
     return 0;
 }
 recursive fn RTSFormInput__m_getHashtable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RTSFormInput__uget_hashtable(this);
     return 0;
 }

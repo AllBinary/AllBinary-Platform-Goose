@@ -77,7 +77,7 @@
 // jabstract ItemInterface getTotal_0
 var ItemInterface__sinit: i64 = 0;
 recursive fn ItemInterface__clinit() -> i64 {
-    if ItemInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ItemInterface__sinit != 0 { return 0; }
     ItemInterface__sinit = 1;
     return 0;
 }

@@ -20,12 +20,13 @@
 var PATH_GLOBALS__sinit: i64 = 0;
 var PATH_GLOBALS__sv_instance: i64 = 0;
 recursive fn PATH_GLOBALS__sget_instance() -> i64 { PATH_GLOBALS__clinit(); return PATH_GLOBALS__sv_instance; }
-recursive fn PATH_GLOBALS__sset_instance(v: i64) -> i64 { PATH_GLOBALS__clinit(); PATH_GLOBALS__sv_instance = v; return v; }
+recursive fn PATH_GLOBALS__sset_instance(v: i64) -> i64 { PATH_GLOBALS__clinit(); if jexc != 0 { return 0; } PATH_GLOBALS__sv_instance = v; return v; }
 recursive fn PATH_GLOBALS__clinit() -> i64 {
-    if PATH_GLOBALS__sinit != 0 { return 0; }
+    if jexc != 0 || PATH_GLOBALS__sinit != 0 { return 0; }
     PATH_GLOBALS__sinit = 1;
     Object__clinit();
-    PATH_GLOBALS__sv_instance = PATH_GLOBALS__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = PATH_GLOBALS__new_0(); if jexc != 0 { return 0; } PATH_GLOBALS__sv_instance = jv; }
     return 0;
 }
 recursive fn PATH_GLOBALS__initFields(this: i64) -> i64 {
@@ -33,13 +34,16 @@ recursive fn PATH_GLOBALS__initFields(this: i64) -> i64 {
 }
 recursive fn PATH_GLOBALS__s_getInstance_0() -> i64 {
     PATH_GLOBALS__clinit();
+    if jexc != 0 { return 0; }
         return PATH_GLOBALS__sget_instance();
     return 0;
 }
 recursive fn PATH_GLOBALS__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PATH_GLOBALS__initFields(this);
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         var l_abPathData: i64 = AbPathData__s_getInstance_0();
@@ -94,6 +98,7 @@ recursive fn PATH_GLOBALS__init_0(this: i64) -> i64 {
 }
 recursive fn PATH_GLOBALS__new_0() -> i64 {
     PATH_GLOBALS__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PATH_GLOBALS, jsize_PATH_GLOBALS);
     PATH_GLOBALS__init_0(this);
     if jexc != 0 { return 0; }

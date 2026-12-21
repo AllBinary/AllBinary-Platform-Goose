@@ -18,22 +18,26 @@
 // jclass BasicErrorNodeUtil extends Object
 var BasicErrorNodeUtil__sinit: i64 = 0;
 recursive fn BasicErrorNodeUtil__clinit() -> i64 {
-    if BasicErrorNodeUtil__sinit != 0 { return 0; }
+    if jexc != 0 || BasicErrorNodeUtil__sinit != 0 { return 0; }
     BasicErrorNodeUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicErrorNodeUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicErrorNodeUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicErrorNodeUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicErrorNodeUtil__new_0() -> i64 {
     BasicErrorNodeUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicErrorNodeUtil, jsize_BasicErrorNodeUtil);
     BasicErrorNodeUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,12 +45,13 @@ recursive fn BasicErrorNodeUtil__new_0() -> i64 {
 }
 recursive fn BasicErrorNodeUtil__s_get_2__pOS(p_document: i64, p_errorText: i64) -> i64 {
     BasicErrorNodeUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
     var l_errorText: i64 = p_errorText;
         loop {
             var l_node: i64 = jm_createElement_1__hS(l_document, jgetf_NAME(ErrorData__s_getInstance_0()));
             if jexc != 0 { break; }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_TEXT(ErrorData__s_getInstance_0()), l_errorText));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_TEXT(ErrorData__s_getInstance_0()), l_errorText));
             if jexc != 0 { break; }
             return l_node;
             break;

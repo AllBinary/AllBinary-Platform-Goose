@@ -19,15 +19,17 @@
 // jfield GeographicMapCellPosition point midPoint
 var GeographicMapCellPosition__sinit: i64 = 0;
 recursive fn GeographicMapCellPosition__clinit() -> i64 {
-    if GeographicMapCellPosition__sinit != 0 { return 0; }
+    if jexc != 0 || GeographicMapCellPosition__sinit != 0 { return 0; }
     GeographicMapCellPosition__sinit = 1;
     CellPosition__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GeographicMapCellPosition__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GeographicMapCellPosition__init_6(this: i64, p_column: i64, p_row: i64, p_columns: i64, p_rows: i64, p_width: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_column: i64 = p_column;
     var l_row: i64 = p_row;
     var l_columns: i64 = p_columns;
@@ -37,6 +39,7 @@ recursive fn GeographicMapCellPosition__init_6(this: i64, p_column: i64, p_row: 
         CellPosition__init_4(this, l_column, l_row, l_columns, l_rows);
         if jexc != 0 { return 0; }
         GeographicMapCellPosition__initFields(this);
+        if jexc != 0 { return 0; }
         var l_x: i64 = ji(jm_getColumn_0(this) * l_width);
         if jexc != 0 { return 0; }
         var l_y: i64 = ji(jm_getRow_0(this) * l_height);
@@ -51,20 +54,24 @@ recursive fn GeographicMapCellPosition__init_6(this: i64, p_column: i64, p_row: 
 }
 recursive fn GeographicMapCellPosition__new_6(p_column: i64, p_row: i64, p_columns: i64, p_rows: i64, p_width: i64, p_height: i64) -> i64 {
     GeographicMapCellPosition__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GeographicMapCellPosition, jsize_GeographicMapCellPosition);
     GeographicMapCellPosition__init_6(this, p_column, p_row, p_columns, p_rows, p_width, p_height);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GeographicMapCellPosition__m_getPoint_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GeographicMapCellPosition__uget_point(this);
     return 0;
 }
 recursive fn GeographicMapCellPosition__m_getMidPoint_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GeographicMapCellPosition__uget_midPoint(this);
     return 0;
 }
 recursive fn GeographicMapCellPosition__m_setMidPoint_1__pO(this: i64, p_midPoint: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_midPoint: i64 = p_midPoint;
         GeographicMapCellPosition__uset_midPoint(this, l_midPoint);
     return 0;

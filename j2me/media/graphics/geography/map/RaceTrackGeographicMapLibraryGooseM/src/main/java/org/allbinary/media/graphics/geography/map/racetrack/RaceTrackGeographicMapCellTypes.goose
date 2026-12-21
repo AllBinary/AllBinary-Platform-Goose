@@ -20,12 +20,13 @@
 var RaceTrackGeographicMapCellTypes__sinit: i64 = 0;
 var RaceTrackGeographicMapCellTypes__sv_instance: i64 = 0;
 recursive fn RaceTrackGeographicMapCellTypes__sget_instance() -> i64 { RaceTrackGeographicMapCellTypes__clinit(); return RaceTrackGeographicMapCellTypes__sv_instance; }
-recursive fn RaceTrackGeographicMapCellTypes__sset_instance(v: i64) -> i64 { RaceTrackGeographicMapCellTypes__clinit(); RaceTrackGeographicMapCellTypes__sv_instance = v; return v; }
+recursive fn RaceTrackGeographicMapCellTypes__sset_instance(v: i64) -> i64 { RaceTrackGeographicMapCellTypes__clinit(); if jexc != 0 { return 0; } RaceTrackGeographicMapCellTypes__sv_instance = v; return v; }
 recursive fn RaceTrackGeographicMapCellTypes__clinit() -> i64 {
-    if RaceTrackGeographicMapCellTypes__sinit != 0 { return 0; }
+    if jexc != 0 || RaceTrackGeographicMapCellTypes__sinit != 0 { return 0; }
     RaceTrackGeographicMapCellTypes__sinit = 1;
     Object__clinit();
-    RaceTrackGeographicMapCellTypes__sv_instance = RaceTrackGeographicMapCellTypes__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = RaceTrackGeographicMapCellTypes__new_0(); if jexc != 0 { return 0; } RaceTrackGeographicMapCellTypes__sv_instance = jv; }
     return 0;
 }
 recursive fn RaceTrackGeographicMapCellTypes__initFields(this: i64) -> i64 {
@@ -33,13 +34,16 @@ recursive fn RaceTrackGeographicMapCellTypes__initFields(this: i64) -> i64 {
 }
 recursive fn RaceTrackGeographicMapCellTypes__s_getInstance_0() -> i64 {
     RaceTrackGeographicMapCellTypes__clinit();
+    if jexc != 0 { return 0; }
         return RaceTrackGeographicMapCellTypes__sget_instance();
     return 0;
 }
 recursive fn RaceTrackGeographicMapCellTypes__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RaceTrackGeographicMapCellTypes__initFields(this);
+    if jexc != 0 { return 0; }
         RaceTrackGeographicMapCellTypes__uset_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jr_str("Bottom Left Turn"), 1, 1, 0));
         if jexc != 0 { return 0; }
         RaceTrackGeographicMapCellTypes__uset_BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jr_str("Bottom Right Turn"), 2, 1, 0));
@@ -60,6 +64,7 @@ recursive fn RaceTrackGeographicMapCellTypes__init_0(this: i64) -> i64 {
 }
 recursive fn RaceTrackGeographicMapCellTypes__new_0() -> i64 {
     RaceTrackGeographicMapCellTypes__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RaceTrackGeographicMapCellTypes, jsize_RaceTrackGeographicMapCellTypes);
     RaceTrackGeographicMapCellTypes__init_0(this);
     if jexc != 0 { return 0; }

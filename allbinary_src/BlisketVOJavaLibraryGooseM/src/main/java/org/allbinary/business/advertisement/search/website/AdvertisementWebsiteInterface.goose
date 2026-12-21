@@ -19,7 +19,7 @@
 // jabstract AdvertisementWebsiteInterface toString_0
 var AdvertisementWebsiteInterface__sinit: i64 = 0;
 recursive fn AdvertisementWebsiteInterface__clinit() -> i64 {
-    if AdvertisementWebsiteInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementWebsiteInterface__sinit != 0 { return 0; }
     AdvertisementWebsiteInterface__sinit = 1;
     return 0;
 }

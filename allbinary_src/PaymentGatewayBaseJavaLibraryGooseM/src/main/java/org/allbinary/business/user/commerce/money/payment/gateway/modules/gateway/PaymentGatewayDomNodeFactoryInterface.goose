@@ -19,7 +19,7 @@
 // jabstract PaymentGatewayDomNodeFactoryInterface getInstance_1
 var PaymentGatewayDomNodeFactoryInterface__sinit: i64 = 0;
 recursive fn PaymentGatewayDomNodeFactoryInterface__clinit() -> i64 {
-    if PaymentGatewayDomNodeFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentGatewayDomNodeFactoryInterface__sinit != 0 { return 0; }
     PaymentGatewayDomNodeFactoryInterface__sinit = 1;
     return 0;
 }

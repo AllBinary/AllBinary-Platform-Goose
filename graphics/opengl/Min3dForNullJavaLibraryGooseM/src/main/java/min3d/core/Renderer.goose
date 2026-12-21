@@ -21,7 +21,7 @@
 // jabstract Renderer onDrawFrame_1
 var Renderer__sinit: i64 = 0;
 recursive fn Renderer__clinit() -> i64 {
-    if Renderer__sinit != 0 { return 0; }
+    if jexc != 0 || Renderer__sinit != 0 { return 0; }
     Renderer__sinit = 1;
     return 0;
 }

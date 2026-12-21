@@ -19,14 +19,15 @@
 var CustomItemsRequestHelperFactory__sinit: i64 = 0;
 var CustomItemsRequestHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn CustomItemsRequestHelperFactory__sget_CLASSNAME() -> i64 { CustomItemsRequestHelperFactory__clinit(); return CustomItemsRequestHelperFactory__sv_CLASSNAME; }
-recursive fn CustomItemsRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { CustomItemsRequestHelperFactory__clinit(); CustomItemsRequestHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn CustomItemsRequestHelperFactory__sset_CLASSNAME(v: i64) -> i64 { CustomItemsRequestHelperFactory__clinit(); if jexc != 0 { return 0; } CustomItemsRequestHelperFactory__sv_CLASSNAME = v; return v; }
 var CustomItemsRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn CustomItemsRequestHelperFactory__sget_FACTORYNAME() -> i64 { CustomItemsRequestHelperFactory__clinit(); return CustomItemsRequestHelperFactory__sv_FACTORYNAME; }
-recursive fn CustomItemsRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { CustomItemsRequestHelperFactory__clinit(); CustomItemsRequestHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn CustomItemsRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { CustomItemsRequestHelperFactory__clinit(); if jexc != 0 { return 0; } CustomItemsRequestHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn CustomItemsRequestHelperFactory__clinit() -> i64 {
-    if CustomItemsRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 || CustomItemsRequestHelperFactory__sinit != 0 { return 0; }
     CustomItemsRequestHelperFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     CustomItemsRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.CustomItemsRequestHelper");
     CustomItemsRequestHelperFactory__sv_FACTORYNAME = jr_str("CustomItemsRequestHelperFactory");
     return 0;
@@ -35,19 +36,23 @@ recursive fn CustomItemsRequestHelperFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CustomItemsRequestHelperFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CustomItemsRequestHelperFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomItemsRequestHelperFactory__new_0() -> i64 {
     CustomItemsRequestHelperFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CustomItemsRequestHelperFactory, jsize_CustomItemsRequestHelperFactory);
     CustomItemsRequestHelperFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CustomItemsRequestHelperFactory__m_getInstance_2__pOO(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
         return HelperFactory__s_getInstance_4__hSSOO(CustomItemsRequestHelperFactory__uget_FACTORYNAME(this), CustomItemsRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);

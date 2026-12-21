@@ -19,9 +19,10 @@
 // jfield AnyRandomDropCellPositionGenerator list geographicMapInterface
 var AnyRandomDropCellPositionGenerator__sinit: i64 = 0;
 recursive fn AnyRandomDropCellPositionGenerator__clinit() -> i64 {
-    if AnyRandomDropCellPositionGenerator__sinit != 0 { return 0; }
+    if jexc != 0 || AnyRandomDropCellPositionGenerator__sinit != 0 { return 0; }
     AnyRandomDropCellPositionGenerator__sinit = 1;
     BaseDropCellPositionGenerator__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AnyRandomDropCellPositionGenerator__initFields(this: i64) -> i64 {
@@ -32,18 +33,21 @@ recursive fn AnyRandomDropCellPositionGenerator__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AnyRandomDropCellPositionGenerator__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BaseDropCellPositionGenerator__init_0(this);
     if jexc != 0 { return 0; }
     return AnyRandomDropCellPositionGenerator__initFields(this);
 }
 recursive fn AnyRandomDropCellPositionGenerator__new_0() -> i64 {
     AnyRandomDropCellPositionGenerator__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AnyRandomDropCellPositionGenerator, jsize_AnyRandomDropCellPositionGenerator);
     AnyRandomDropCellPositionGenerator__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AnyRandomDropCellPositionGenerator__m_update_2__pOO(this: i64, p_allBinaryGameLayerManager: i64, p_geographicMapInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
     var l_geographicMapInterface: i64 = p_geographicMapInterface;
         AnyRandomDropCellPositionGenerator__uset_geographicMapInterface(this, l_geographicMapInterface);
@@ -60,17 +64,19 @@ recursive fn AnyRandomDropCellPositionGenerator__m_update_2__pOO(this: i64, p_al
         var l_geographicMapCellPosition: i64 = 0;
         if true {
             var l_index: i64 = l_total;
-            var jfirst_N71238 = true;
+            var jfirst_N71287 = true;
             loop {
-                jfirst_N71238 = false;
+                jfirst_N71287 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
-            l_randomColumn = jm_getAbsoluteNextInt_1__hI(l_randomFactory, jm_getColumns_0(l_tiledLayer));
+            jasg(l_randomColumn, jm_getAbsoluteNextInt_1__hI(l_randomFactory, jm_getColumns_0(l_tiledLayer)));
             if jexc != 0 { break; }
-            l_randomRow = jm_getAbsoluteNextInt_1__hI(l_randomFactory, jm_getRows_0(l_tiledLayer));
+            jasg(l_randomRow, jm_getAbsoluteNextInt_1__hI(l_randomFactory, jm_getRows_0(l_tiledLayer)));
             if jexc != 0 { break; }
-            l_geographicMapCellPosition = jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_randomColumn, l_randomRow);
+            jasg(l_geographicMapCellPosition, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_randomColumn, l_randomRow));
             if jexc != 0 { break; }
-            if jt(jm_isDropAllowedAt_1__hO(this, l_geographicMapCellPosition)) {
+            let jcond_N71479: i64 = jm_isDropAllowedAt_1__hO(this, l_geographicMapCellPosition);
+            if jexc != 0 { break; }
+            if jt(jcond_N71479) {
                 jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
                 if jexc != 0 { break; }
             }
@@ -80,6 +86,7 @@ recursive fn AnyRandomDropCellPositionGenerator__m_update_2__pOO(this: i64, p_al
     return 0;
 }
 recursive fn AnyRandomDropCellPositionGenerator__m_processTick_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     return 0;
 }

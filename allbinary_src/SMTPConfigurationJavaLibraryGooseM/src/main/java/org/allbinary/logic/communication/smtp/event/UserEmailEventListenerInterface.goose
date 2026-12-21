@@ -19,7 +19,7 @@
 // jabstract UserEmailEventListenerInterface onEmailSendRequest_1
 var UserEmailEventListenerInterface__sinit: i64 = 0;
 recursive fn UserEmailEventListenerInterface__clinit() -> i64 {
-    if UserEmailEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || UserEmailEventListenerInterface__sinit != 0 { return 0; }
     UserEmailEventListenerInterface__sinit = 1;
     return 0;
 }

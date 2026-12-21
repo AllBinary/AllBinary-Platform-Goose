@@ -19,9 +19,10 @@
 // jfield AndroidGameStatistics view totalOnDraws ANDROID_STRING_ARRAY TOTAL_ONDRAWS ONDRAWS_RATE
 var AndroidGameStatistics__sinit: i64 = 0;
 recursive fn AndroidGameStatistics__clinit() -> i64 {
-    if AndroidGameStatistics__sinit != 0 { return 0; }
+    if jexc != 0 || AndroidGameStatistics__sinit != 0 { return 0; }
     AndroidGameStatistics__sinit = 1;
     BaseGameStatistics__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidGameStatistics__initFields(this: i64) -> i64 {
@@ -30,26 +31,26 @@ recursive fn AndroidGameStatistics__initFields(this: i64) -> i64 {
     AndroidGameStatistics__uset_ANDROID_STRING_ARRAY(this, jr_newArray(14));
     if jexc != 0 { return 0; }
     AndroidGameStatistics__uset_TOTAL_ONDRAWS(this, jr_str(" Total onDraws: "));
-    if jexc != 0 { return 0; }
     AndroidGameStatistics__uset_ONDRAWS_RATE(this, jr_str(" onDraws(/10) Sec: "));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidGameStatistics__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BaseGameStatistics__init_0(this);
     if jexc != 0 { return 0; }
     AndroidGameStatistics__initFields(this);
+    if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66951 = true;
+            var jfirst_N66967 = true;
             loop {
-                if !jfirst_N66951 {
+                if !jfirst_N66967 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66951 = false;
-                if !jt(jb(l_index < jr_alen(AndroidGameStatistics__uget_ANDROID_STRING_ARRAY(this)))) { break; }
+                jfirst_N66967 = false;
+                let jcond_N67036: i64 = jb(l_index < jr_alen(AndroidGameStatistics__uget_ANDROID_STRING_ARRAY(this))); if jexc != 0 || !jt(jcond_N67036) { break; }
             jr_aset(AndroidGameStatistics__uget_ANDROID_STRING_ARRAY(this), l_index, jgetf_EMPTY_STRING(l_stringUtil));
             if jexc != 0 { break; }
             }
@@ -59,12 +60,14 @@ recursive fn AndroidGameStatistics__init_0(this: i64) -> i64 {
 }
 recursive fn AndroidGameStatistics__new_0() -> i64 {
     AndroidGameStatistics__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AndroidGameStatistics, jsize_AndroidGameStatistics);
     AndroidGameStatistics__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AndroidGameStatistics__m_initView_1__pO(this: i64, p_view: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_view: i64 = p_view;
         BaseGameStatistics__m_init_0(this);
         if jexc != 0 { return 0; }
@@ -74,26 +77,29 @@ recursive fn AndroidGameStatistics__m_initView_1__pO(this: i64, p_view: i64) -> 
     return 0;
 }
 recursive fn AndroidGameStatistics__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_postInvalidate_0(AndroidGameStatistics__uget_view(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidGameStatistics__m_nextOnDraw_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         AndroidGameStatistics__uset_totalOnDraws(this, jladd(AndroidGameStatistics__uget_totalOnDraws(this), 1));
     return 0;
 }
 recursive fn AndroidGameStatistics__m_toStringArray_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringArray: i64 = BaseGameStatistics__m_toStringArray_0(this);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67467 = true;
+            var jfirst_N67537 = true;
             loop {
-                if !jfirst_N67467 {
+                if !jfirst_N67537 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67467 = false;
-                if !jt(jb(l_index < jr_alen(l_stringArray))) { break; }
+                jfirst_N67537 = false;
+                let jcond_N67612: i64 = jb(l_index < jr_alen(l_stringArray)); if jexc != 0 || !jt(jcond_N67612) { break; }
             jr_aset(AndroidGameStatistics__uget_ANDROID_STRING_ARRAY(this), l_index, jr_aget(l_stringArray, l_index));
             if jexc != 0 { break; }
             }
@@ -101,7 +107,8 @@ recursive fn AndroidGameStatistics__m_toStringArray_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_totalTime: i64 = jm_getElapsed_1__hL(jm_getTimeDelayHelper_0(this), jgetf_startTime(AndroidGameStatistics__uget_gameTickTimeDelayHelper(this)));
         if jexc != 0 { return 0; }
-        l_totalTime = (jldiv(l_totalTime, 10000));
+        jasg(l_totalTime, (jldiv(l_totalTime, 10000)));
+        if jexc != 0 { return 0; }
         jr_aset(AndroidGameStatistics__uget_ANDROID_STRING_ARRAY(this), 10, AndroidGameStatistics__uget_TOTAL_ONDRAWS(this));
         if jexc != 0 { return 0; }
         jr_aset(AndroidGameStatistics__uget_ANDROID_STRING_ARRAY(this), 11, jr_strOfLong(AndroidGameStatistics__uget_totalOnDraws(this)));
@@ -114,9 +121,11 @@ recursive fn AndroidGameStatistics__m_toStringArray_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn AndroidGameStatistics__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_totalTime: i64 = jm_getElapsed_1__hL(jm_getTimeDelayHelper_0(this), jgetf_startTime(AndroidGameStatistics__uget_gameTickTimeDelayHelper(this)));
         if jexc != 0 { return 0; }
-        l_totalTime = (jldiv(l_totalTime, 1000));
+        jasg(l_totalTime, (jldiv(l_totalTime, 1000)));
+        if jexc != 0 { return 0; }
         if jt(jb(l_totalTime > 0)) {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { return 0; }

@@ -18,39 +18,46 @@
 // jclass UrlGlobalsInterface extends Object
 var UrlGlobalsInterface__sinit: i64 = 0;
 recursive fn UrlGlobalsInterface__clinit() -> i64 {
-    if UrlGlobalsInterface__sinit != 0 { return 0; }
+    if jexc != 0 || UrlGlobalsInterface__sinit != 0 { return 0; }
     UrlGlobalsInterface__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UrlGlobalsInterface__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UrlGlobalsInterface__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return UrlGlobalsInterface__initFields(this);
 }
 recursive fn UrlGlobalsInterface__new_0() -> i64 {
     UrlGlobalsInterface__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UrlGlobalsInterface, jsize_UrlGlobalsInterface);
     UrlGlobalsInterface__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UrlGlobalsInterface__m_getMainPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     return 0;
 }
 recursive fn UrlGlobalsInterface__m_getTestHtmlPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     return 0;
 }
 recursive fn UrlGlobalsInterface__m_getWebappPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     return 0;
 }
 recursive fn UrlGlobalsInterface__m_isTestingMode_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }

@@ -19,24 +19,27 @@
 var ImageFactory__sinit: i64 = 0;
 var ImageFactory__sv_instance: i64 = 0;
 recursive fn ImageFactory__sget_instance() -> i64 { ImageFactory__clinit(); return ImageFactory__sv_instance; }
-recursive fn ImageFactory__sset_instance(v: i64) -> i64 { ImageFactory__clinit(); ImageFactory__sv_instance = v; return v; }
+recursive fn ImageFactory__sset_instance(v: i64) -> i64 { ImageFactory__clinit(); if jexc != 0 { return 0; } ImageFactory__sv_instance = v; return v; }
 recursive fn ImageFactory__clinit() -> i64 {
-    if ImageFactory__sinit != 0 { return 0; }
+    if jexc != 0 || ImageFactory__sinit != 0 { return 0; }
     ImageFactory__sinit = 1;
     Object__clinit();
-    ImageFactory__sv_instance = ImageFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ImageFactory__new_0(); if jexc != 0 { return 0; } ImageFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn ImageFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ImageFactory__initFields(this);
 }
 recursive fn ImageFactory__new_0() -> i64 {
     ImageFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageFactory, jsize_ImageFactory);
     ImageFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,15 +47,18 @@ recursive fn ImageFactory__new_0() -> i64 {
 }
 recursive fn ImageFactory__s_getInstance_0() -> i64 {
     ImageFactory__clinit();
+    if jexc != 0 { return 0; }
         return ImageFactory__sget_instance();
     return 0;
 }
 recursive fn ImageFactory__m_createImageUrl_1__pS(this: i64, p_url: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_url: i64 = p_url;
         return Image__s_createImage_1(l_url);
     return 0;
 }
 recursive fn ImageFactory__m_createImage_3__pSII(this: i64, p_caller: i64, p_width: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_caller: i64 = p_caller;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -60,6 +66,7 @@ recursive fn ImageFactory__m_createImage_3__pSII(this: i64, p_caller: i64, p_wid
     return 0;
 }
 recursive fn ImageFactory__m_createImageFromInputStream_2__pOO(this: i64, p_key: i64, p_inputStream: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
     var l_inputStream: i64 = p_inputStream;
         var l_image: i64 = Image__s_createImageFromInputStream_1__hO(l_inputStream);
@@ -68,6 +75,7 @@ recursive fn ImageFactory__m_createImageFromInputStream_2__pOO(this: i64, p_key:
     return 0;
 }
 recursive fn ImageFactory__m_createImageFromInputStream_1__pO(this: i64, p_inputStream: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_inputStream: i64 = p_inputStream;
         return Image__s_createImageFromInputStream_1__hO(l_inputStream);
     return 0;

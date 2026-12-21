@@ -21,7 +21,7 @@
 // jabstract PathFindingNodeCostInfoFactoryInterface getTotalCost_2
 var PathFindingNodeCostInfoFactoryInterface__sinit: i64 = 0;
 recursive fn PathFindingNodeCostInfoFactoryInterface__clinit() -> i64 {
-    if PathFindingNodeCostInfoFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PathFindingNodeCostInfoFactoryInterface__sinit != 0 { return 0; }
     PathFindingNodeCostInfoFactoryInterface__sinit = 1;
     return 0;
 }

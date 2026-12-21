@@ -19,50 +19,59 @@
 // jfield WebAppUrlGlobals path isWebappPathSet
 var WebAppUrlGlobals__sinit: i64 = 0;
 recursive fn WebAppUrlGlobals__clinit() -> i64 {
-    if WebAppUrlGlobals__sinit != 0 { return 0; }
+    if jexc != 0 || WebAppUrlGlobals__sinit != 0 { return 0; }
     WebAppUrlGlobals__sinit = 1;
     UrlGlobalsInterface__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WebAppUrlGlobals__initFields(this: i64) -> i64 {
     WebAppUrlGlobals__uset_isWebappPathSet(this, 0);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WebAppUrlGlobals__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     UrlGlobalsInterface__init_0(this);
     if jexc != 0 { return 0; }
     return WebAppUrlGlobals__initFields(this);
 }
 recursive fn WebAppUrlGlobals__new_0() -> i64 {
     WebAppUrlGlobals__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_WebAppUrlGlobals, jsize_WebAppUrlGlobals);
     WebAppUrlGlobals__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn WebAppUrlGlobals__m_isTestingMode_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_isTesting_0(InitInfo__s_getInstance_0());
     return 0;
 }
 recursive fn WebAppUrlGlobals__m_getWebappPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return WebAppUrlGlobals__uget_path(this);
     return 0;
 }
 recursive fn WebAppUrlGlobals__m_setWebappPath_1__pS(this: i64, p_path: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_path: i64 = p_path;
         l_path = l_path;
         WebAppUrlGlobals__uset_isWebappPathSet(this, 1);
     return 0;
 }
 recursive fn WebAppUrlGlobals__m_getTestHtmlPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getTestHtmlPath_0(InitInfo__s_getInstance_0());
     return 0;
 }
 recursive fn WebAppUrlGlobals__m_getMainPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_mainPath: i64 = jm_getMainPath_0(InitInfo__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_mainPath))) {
+        let jcond_N67014: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_mainPath));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67014) {
             return l_mainPath;
         } else if jt(WebAppUrlGlobals__uget_isWebappPathSet(this)) {
             return jm_getWebappPath_0(this);

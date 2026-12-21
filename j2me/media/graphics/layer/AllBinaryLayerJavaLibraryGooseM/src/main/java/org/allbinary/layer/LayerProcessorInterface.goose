@@ -21,7 +21,7 @@
 // jabstract LayerProcessorInterface isProcessorLayer_1
 var LayerProcessorInterface__sinit: i64 = 0;
 recursive fn LayerProcessorInterface__clinit() -> i64 {
-    if LayerProcessorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || LayerProcessorInterface__sinit != 0 { return 0; }
     LayerProcessorInterface__sinit = 1;
     return 0;
 }

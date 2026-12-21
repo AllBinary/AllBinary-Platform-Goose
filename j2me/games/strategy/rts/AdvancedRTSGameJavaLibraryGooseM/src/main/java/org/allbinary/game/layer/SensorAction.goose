@@ -19,24 +19,28 @@
 // jfield SensorAction name
 var SensorAction__sinit: i64 = 0;
 recursive fn SensorAction__clinit() -> i64 {
-    if SensorAction__sinit != 0 { return 0; }
+    if jexc != 0 || SensorAction__sinit != 0 { return 0; }
     SensorAction__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SensorAction__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SensorAction__init_1(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     SensorAction__initFields(this);
+    if jexc != 0 { return 0; }
         SensorAction__uset_name(this, l_name);
     return 0;
 }
 recursive fn SensorAction__new_1(p_name: i64) -> i64 {
     SensorAction__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SensorAction, jsize_SensorAction);
     SensorAction__init_1(this, p_name);
     if jexc != 0 { return 0; }

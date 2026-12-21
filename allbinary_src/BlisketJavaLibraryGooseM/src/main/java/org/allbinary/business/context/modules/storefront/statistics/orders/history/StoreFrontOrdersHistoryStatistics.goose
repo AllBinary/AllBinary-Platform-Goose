@@ -19,19 +19,22 @@
 // jfield StoreFrontOrdersHistoryStatistics numberOfOrdersLong subTotalMoney shippingCostMoney taxesMoney totalMoney
 var StoreFrontOrdersHistoryStatistics__sinit: i64 = 0;
 recursive fn StoreFrontOrdersHistoryStatistics__clinit() -> i64 {
-    if StoreFrontOrdersHistoryStatistics__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontOrdersHistoryStatistics__sinit != 0 { return 0; }
     StoreFrontOrdersHistoryStatistics__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreFrontOrdersHistoryStatistics__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreFrontOrdersHistoryStatistics__init_1(this: i64, p_storeFrontInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeFrontInterface: i64 = p_storeFrontInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     StoreFrontOrdersHistoryStatistics__initFields(this);
+    if jexc != 0 { return 0; }
         StoreFrontOrdersHistoryStatistics__uset_subTotalMoney(this, Money__new_0());
         if jexc != 0 { return 0; }
         StoreFrontOrdersHistoryStatistics__uset_shippingCostMoney(this, Money__new_0());
@@ -50,23 +53,23 @@ recursive fn StoreFrontOrdersHistoryStatistics__init_1(this: i64, p_storeFrontIn
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71042 = true;
+            var jfirst_N71090 = true;
             loop {
-                if !jfirst_N71042 {
+                if !jfirst_N71090 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71042 = false;
+                jfirst_N71090 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_orderHistoryInterface = jm_get_1__hI(l_orderHistoryInterfaceVector, l_index);
+            jasg(l_orderHistoryInterface, jm_get_1__hI(l_orderHistoryInterfaceVector, l_index));
             if jexc != 0 { break; }
             l_numberOfOrders = jladd(l_numberOfOrders, 1);
-            jm_add_1__hU(StoreFrontOrdersHistoryStatistics__uget_subTotalMoney(this), jm_getSubTotal_0(l_orderHistoryInterface));
+            jm_add_1__hO(StoreFrontOrdersHistoryStatistics__uget_subTotalMoney(this), jm_getSubTotal_0(l_orderHistoryInterface));
             if jexc != 0 { break; }
-            jm_add_1__hU(StoreFrontOrdersHistoryStatistics__uget_shippingCostMoney(this), jm_getShippingCost_0(l_orderHistoryInterface));
+            jm_add_1__hO(StoreFrontOrdersHistoryStatistics__uget_shippingCostMoney(this), jm_getShippingCost_0(l_orderHistoryInterface));
             if jexc != 0 { break; }
-            jm_add_1__hU(StoreFrontOrdersHistoryStatistics__uget_taxesMoney(this), jm_getTaxes_0(l_orderHistoryInterface));
+            jm_add_1__hO(StoreFrontOrdersHistoryStatistics__uget_taxesMoney(this), jm_getTaxes_0(l_orderHistoryInterface));
             if jexc != 0 { break; }
-            jm_add_1__hU(StoreFrontOrdersHistoryStatistics__uget_totalMoney(this), jm_getTotal_0(l_orderHistoryInterface));
+            jm_add_1__hO(StoreFrontOrdersHistoryStatistics__uget_totalMoney(this), jm_getTotal_0(l_orderHistoryInterface));
             if jexc != 0 { break; }
             }
         }
@@ -77,32 +80,39 @@ recursive fn StoreFrontOrdersHistoryStatistics__init_1(this: i64, p_storeFrontIn
 }
 recursive fn StoreFrontOrdersHistoryStatistics__new_1(p_storeFrontInterface: i64) -> i64 {
     StoreFrontOrdersHistoryStatistics__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreFrontOrdersHistoryStatistics, jsize_StoreFrontOrdersHistoryStatistics);
     StoreFrontOrdersHistoryStatistics__init_1(this, p_storeFrontInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StoreFrontOrdersHistoryStatistics__m_getNumberOfOrders_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return StoreFrontOrdersHistoryStatistics__uget_numberOfOrdersLong(this);
     return 0;
 }
 recursive fn StoreFrontOrdersHistoryStatistics__m_getSubTotal_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return StoreFrontOrdersHistoryStatistics__uget_subTotalMoney(this);
     return 0;
 }
 recursive fn StoreFrontOrdersHistoryStatistics__m_getShippingCost_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return StoreFrontOrdersHistoryStatistics__uget_shippingCostMoney(this);
     return 0;
 }
 recursive fn StoreFrontOrdersHistoryStatistics__m_getTaxes_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return StoreFrontOrdersHistoryStatistics__uget_taxesMoney(this);
     return 0;
 }
 recursive fn StoreFrontOrdersHistoryStatistics__m_getTotal_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return StoreFrontOrdersHistoryStatistics__uget_totalMoney(this);
     return 0;
 }
 recursive fn StoreFrontOrdersHistoryStatistics__m_toHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
         var l_storeFrontOrdersHistoryStatisticsData: i64 = StoreFrontOrdersHistoryStatisticsData__s_getInstance_0();
@@ -121,10 +131,12 @@ recursive fn StoreFrontOrdersHistoryStatistics__m_toHashMap_0(this: i64) -> i64 
     return 0;
 }
 recursive fn StoreFrontOrdersHistoryStatistics__m_toVector_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn StoreFrontOrdersHistoryStatistics__m_getKey_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }

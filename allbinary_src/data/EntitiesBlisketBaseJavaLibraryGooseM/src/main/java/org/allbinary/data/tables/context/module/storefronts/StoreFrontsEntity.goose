@@ -19,40 +19,46 @@
 // jfield StoreFrontsEntity logUtil tableName
 var StoreFrontsEntity__sinit: i64 = 0;
 recursive fn StoreFrontsEntity__clinit() -> i64 {
-    if StoreFrontsEntity__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontsEntity__sinit != 0 { return 0; }
     StoreFrontsEntity__sinit = 1;
     AbSqlBean__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreFrontsEntity__initFields(this: i64) -> i64 {
     StoreFrontsEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     StoreFrontsEntity__uset_tableName(this, jr_str("storefronts"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreFrontsEntity__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         AbSqlBean__init_1(this, UserDbInitInfo__new_0());
         if jexc != 0 { return 0; }
         StoreFrontsEntity__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setTableName_1__hS(this, StoreFrontsEntity__uget_tableName(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreFrontsEntity__new_0() -> i64 {
     StoreFrontsEntity__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreFrontsEntity, jsize_StoreFrontsEntity);
     StoreFrontsEntity__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StoreFrontsEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_values: i64 = p_values;
         loop {
             AbSqlBean__m_insert_1__hO(this, l_values);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_putF_3__hSOU(StoreFrontsEntity__uget_logUtil(this), jgetf_SUCCESS(StoreFrontsEntity__uget_commonStrings(this)), this, StoreFrontsEntity__uget_INSERT(this));
+            let jcond_N74352: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N74352) {
+                jm_putF_3__hSOS(StoreFrontsEntity__uget_logUtil(this), jgetf_SUCCESS(StoreFrontsEntity__uget_commonStrings(this)), this, StoreFrontsEntity__uget_INSERT(this));
                 if jexc != 0 { break; }
             }
             break;
@@ -60,8 +66,10 @@ recursive fn StoreFrontsEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOUU(StoreFrontsEntity__uget_logUtil(this), jgetf_FAILURE(StoreFrontsEntity__uget_commonStrings(this)), this, StoreFrontsEntity__uget_INSERT(this), l_e);
+            let jcond_N74502: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N74502) {
+                jm_put_4__hSOSO(StoreFrontsEntity__uget_logUtil(this), jgetf_FAILURE(StoreFrontsEntity__uget_commonStrings(this)), this, StoreFrontsEntity__uget_INSERT(this), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -69,11 +77,14 @@ recursive fn StoreFrontsEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 
     return 0;
 }
 recursive fn StoreFrontsEntity__m_delete_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         loop {
             AbSqlBean__m_deleteWhere_2__hSS(this, jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N74783: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N74783) {
                 jm_putF_3__hSOS(StoreFrontsEntity__uget_logUtil(this), jgetf_SUCCESS(StoreFrontsEntity__uget_commonStrings(this)), this, jgetf_delete(StoreFrontsEntity__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
@@ -82,8 +93,10 @@ recursive fn StoreFrontsEntity__m_delete_1__pS(this: i64, p_value: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(StoreFrontsEntity__uget_logUtil(this), jgetf_FAILURE(StoreFrontsEntity__uget_commonStrings(this)), this, jgetf_delete(StoreFrontsEntity__uget_commonStrings(this)), l_e);
+            let jcond_N74947: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N74947) {
+                jm_put_4__hSOSO(StoreFrontsEntity__uget_logUtil(this), jgetf_FAILURE(StoreFrontsEntity__uget_commonStrings(this)), this, jgetf_delete(StoreFrontsEntity__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -91,6 +104,7 @@ recursive fn StoreFrontsEntity__m_delete_1__pS(this: i64, p_value: i64) -> i64 {
     return 0;
 }
 recursive fn StoreFrontsEntity__m_getStoreFrontInterface_1__pS(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
         var l_keysAndValues: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -106,18 +120,21 @@ recursive fn StoreFrontsEntity__m_getStoreFrontInterface_1__pS(this: i64, p_name
     return 0;
 }
 recursive fn StoreFrontsEntity__m_getStoreFrontNames_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_storeFrontNames: i64 = AbSqlBean__m_getColumn_1__hS(this, jgetf_NAME(StoreFrontData__s_getInstance_0()));
         if jexc != 0 { return 0; }
         return l_storeFrontNames;
     return 0;
 }
 recursive fn StoreFrontsEntity__m_update_1__pO(this: i64, p_updatedValues: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_updatedValues: i64 = p_updatedValues;
-        AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(StoreFrontData__s_getInstance_0())), l_updatedValues);
+        AbSqlBean__m_updateWhere_3__hSSO(this, jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(StoreFrontData__s_getInstance_0())), l_updatedValues);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreFrontsEntity__m_createTableStatement_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_storeFrontData: i64 = StoreFrontData__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -246,10 +263,12 @@ recursive fn StoreFrontsEntity__m_createTableStatement_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreFrontsEntity__m_createTable_0(this: i64) -> i64 {
-        return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
+    if jexc != 0 { return 0; }
+        return AbSqlBean__m_createTable_1__hS(this, jm_createTableStatement_0(this));
     return 0;
 }
 recursive fn StoreFrontsEntity__m_dropTable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AbSqlBean__m_dropTable_0(this);
     return 0;
 }

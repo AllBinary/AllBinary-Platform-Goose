@@ -81,7 +81,7 @@
 // jabstract StoreFrontInterface install_2
 var StoreFrontInterface__sinit: i64 = 0;
 recursive fn StoreFrontInterface__clinit() -> i64 {
-    if StoreFrontInterface__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontInterface__sinit != 0 { return 0; }
     StoreFrontInterface__sinit = 1;
     return 0;
 }

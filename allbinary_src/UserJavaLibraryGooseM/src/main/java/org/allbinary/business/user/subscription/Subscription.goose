@@ -18,29 +18,34 @@
 // jclass Subscription extends Object
 var Subscription__sinit: i64 = 0;
 recursive fn Subscription__clinit() -> i64 {
-    if Subscription__sinit != 0 { return 0; }
+    if jexc != 0 || Subscription__sinit != 0 { return 0; }
     Subscription__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Subscription__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Subscription__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Subscription__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Subscription__new_0() -> i64 {
     Subscription__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Subscription, jsize_Subscription);
     Subscription__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Subscription__m_isSubscribed_0(this: i64) -> i64 {
-        return 1;
+    if jexc != 0 { return 0; }
+        return Boolean__s_valueOf_1(1);
     return 0;
 }
 

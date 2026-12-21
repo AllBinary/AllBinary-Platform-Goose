@@ -18,27 +18,31 @@
 // jclass DesktopGameInputMapping extends PCGameInputMapping
 var DesktopGameInputMapping__sinit: i64 = 0;
 recursive fn DesktopGameInputMapping__clinit() -> i64 {
-    if DesktopGameInputMapping__sinit != 0 { return 0; }
+    if jexc != 0 || DesktopGameInputMapping__sinit != 0 { return 0; }
     DesktopGameInputMapping__sinit = 1;
     PCGameInputMapping__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DesktopGameInputMapping__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DesktopGameInputMapping__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     PCGameInputMapping__init_0(this);
     if jexc != 0 { return 0; }
     return DesktopGameInputMapping__initFields(this);
 }
 recursive fn DesktopGameInputMapping__new_0() -> i64 {
     DesktopGameInputMapping__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DesktopGameInputMapping, jsize_DesktopGameInputMapping);
     DesktopGameInputMapping__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn DesktopGameInputMapping__m_getDefault_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getInputMapping_0(DesktopDefaultGameInputMapping__new_0());
     return 0;
 }

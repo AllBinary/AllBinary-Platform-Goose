@@ -20,11 +20,12 @@
 var ConstrainedMotionRectangles__sinit: i64 = 0;
 var ConstrainedMotionRectangles__sv_NAME: i64 = 0;
 recursive fn ConstrainedMotionRectangles__sget_NAME() -> i64 { ConstrainedMotionRectangles__clinit(); return ConstrainedMotionRectangles__sv_NAME; }
-recursive fn ConstrainedMotionRectangles__sset_NAME(v: i64) -> i64 { ConstrainedMotionRectangles__clinit(); ConstrainedMotionRectangles__sv_NAME = v; return v; }
+recursive fn ConstrainedMotionRectangles__sset_NAME(v: i64) -> i64 { ConstrainedMotionRectangles__clinit(); if jexc != 0 { return 0; } ConstrainedMotionRectangles__sv_NAME = v; return v; }
 recursive fn ConstrainedMotionRectangles__clinit() -> i64 {
-    if ConstrainedMotionRectangles__sinit != 0 { return 0; }
+    if jexc != 0 || ConstrainedMotionRectangles__sinit != 0 { return 0; }
     ConstrainedMotionRectangles__sinit = 1;
     MotionRectangles__clinit();
+    if jexc != 0 { return 0; }
     ConstrainedMotionRectangles__sv_NAME = jr_str("constrainedMotionRectangles_");
     return 0;
 }
@@ -34,23 +35,27 @@ recursive fn ConstrainedMotionRectangles__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ConstrainedMotionRectangles__init_2(this: i64, p_motionRectangleConstraintsInterface: i64, p_motionRectangles: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_motionRectangleConstraintsInterface: i64 = p_motionRectangleConstraintsInterface;
     var l_motionRectangles: i64 = p_motionRectangles;
         MotionRectangles__init_2(this, ConstrainedMotionRectangles__uget_NAME(this), jm_getImageComparisonResult_0(l_motionRectangles));
         if jexc != 0 { return 0; }
         ConstrainedMotionRectangles__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setMotionRectangleConstraintsInterface_1__hO(this, l_motionRectangleConstraintsInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ConstrainedMotionRectangles__new_2(p_motionRectangleConstraintsInterface: i64, p_motionRectangles: i64) -> i64 {
     ConstrainedMotionRectangles__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ConstrainedMotionRectangles, jsize_ConstrainedMotionRectangles);
     ConstrainedMotionRectangles__init_2(this, p_motionRectangleConstraintsInterface, p_motionRectangles);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(this: i64, p_motionRectangles: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_motionRectangles: i64 = p_motionRectangles;
         jm_putF_3__hSOS(ConstrainedMotionRectangles__uget_logUtil(this), jr_concat(jr_str("Start - Size Before: "), jr_strOfLong(jm_size_0(jm_getVector_0(l_motionRectangles)))), this, jr_str("applyMotionRectangleConstraints"));
         if jexc != 0 { return 0; }
@@ -66,12 +71,12 @@ recursive fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__p
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69605 = true;
+            var jfirst_N69673 = true;
             loop {
-                if !jfirst_N69605 {
+                if !jfirst_N69673 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69605 = false;
+                jfirst_N69673 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_motionRectangle: i64 = jm_get_1__hI(l_vector2, l_index);
             if jexc != 0 { break; }
@@ -92,7 +97,7 @@ recursive fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__p
             if jt(l_isTooBig) {
                 continue;
             }
-            var l_isValid: i64 = jm_isValid_3__hUOU(jm_getMotionRectangleConstraintsInterface_0(this), jm_getFrameTwo_0(jm_getImageComparisonResult_0(this)), l_bufferedImage, jm_getRectangle_0(l_motionRectangle));
+            var l_isValid: i64 = jm_isValid_3__hOOO(jm_getMotionRectangleConstraintsInterface_0(this), jm_getFrameTwo_0(jm_getImageComparisonResult_0(this)), l_bufferedImage, jm_getRectangle_0(l_motionRectangle));
             if jexc != 0 { break; }
             if jt(jnot(l_isValid)) {
                 continue;
@@ -109,10 +114,12 @@ recursive fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__p
     return 0;
 }
 recursive fn ConstrainedMotionRectangles__m_getMotionRectangleConstraintsInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ConstrainedMotionRectangles__uget_motionRectangleConstraintsInterface(this);
     return 0;
 }
 recursive fn ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO(this: i64, p_motionRectangleConstraintsInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_motionRectangleConstraintsInterface: i64 = p_motionRectangleConstraintsInterface;
         ConstrainedMotionRectangles__uset_motionRectangleConstraintsInterface(this, l_motionRectangleConstraintsInterface);
     return 0;

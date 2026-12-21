@@ -19,9 +19,10 @@
 // jfield BasicVelocityProperties logUtil velocityXBasicDecimal velocityYBasicDecimal velocityZBasicDecimal axisMathVectorUtil directionUtil
 var BasicVelocityProperties__sinit: i64 = 0;
 recursive fn BasicVelocityProperties__clinit() -> i64 {
-    if BasicVelocityProperties__sinit != 0 { return 0; }
+    if jexc != 0 || BasicVelocityProperties__sinit != 0 { return 0; }
     BasicVelocityProperties__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicVelocityProperties__initFields(this: i64) -> i64 {
@@ -34,9 +35,11 @@ recursive fn BasicVelocityProperties__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicVelocityProperties__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicVelocityProperties__initFields(this);
+    if jexc != 0 { return 0; }
         BasicVelocityProperties__uset_velocityXBasicDecimal(this, BasicDecimal__new_1(0));
         if jexc != 0 { return 0; }
         BasicVelocityProperties__uset_velocityYBasicDecimal(this, BasicDecimal__new_1(0));
@@ -47,12 +50,14 @@ recursive fn BasicVelocityProperties__init_0(this: i64) -> i64 {
 }
 recursive fn BasicVelocityProperties__new_0() -> i64 {
     BasicVelocityProperties__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicVelocityProperties, jsize_BasicVelocityProperties);
     BasicVelocityProperties__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicVelocityProperties__m_zero_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_setint_1__hI(BasicVelocityProperties__uget_velocityXBasicDecimal(this), 0);
         if jexc != 0 { return 0; }
         jm_setint_1__hI(BasicVelocityProperties__uget_velocityYBasicDecimal(this), 0);
@@ -62,18 +67,22 @@ recursive fn BasicVelocityProperties__m_zero_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicVelocityProperties__m_getVelocityXBasicDecimalP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicVelocityProperties__uget_velocityXBasicDecimal(this);
     return 0;
 }
 recursive fn BasicVelocityProperties__m_getVelocityYBasicDecimalP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicVelocityProperties__uget_velocityYBasicDecimal(this);
     return 0;
 }
 recursive fn BasicVelocityProperties__m_getVelocityZBasicDecimalP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicVelocityProperties__uget_velocityZBasicDecimal(this);
     return 0;
 }
 recursive fn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(this: i64, p_magnitudeBasicDecimal: i64, p_direction: i64, p_otherDirection: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
     var l_direction: i64 = p_direction;
     var l_otherDirection: i64 = p_otherDirection;
@@ -86,6 +95,7 @@ recursive fn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3_
     return 0;
 }
 recursive fn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(this: i64, p_magnitude: i64, p_direction: i64, p_otherDirection: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_magnitude: i64 = p_magnitude;
     var l_direction: i64 = p_direction;
     var l_otherDirection: i64 = p_otherDirection;
@@ -98,6 +108,7 @@ recursive fn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(this: i
     return 0;
 }
 recursive fn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(this: i64, p_magnitudeBasicDecimal: i64, p_direction: i64, p_otherDirection: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
     var l_direction: i64 = p_direction;
     var l_otherDirection: i64 = p_otherDirection;
@@ -110,6 +121,7 @@ recursive fn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3_
     return 0;
 }
 recursive fn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(this: i64, p_magnitude: i64, p_direction: i64, p_otherDirection: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_magnitude: i64 = p_magnitude;
     var l_direction: i64 = p_direction;
     var l_otherDirection: i64 = p_otherDirection;
@@ -122,6 +134,7 @@ recursive fn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(this: i
     return 0;
 }
 recursive fn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(this: i64, p_magnitudeBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
@@ -132,6 +145,7 @@ recursive fn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(this: 
     return 0;
 }
 recursive fn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(this: i64, p_magnitudeBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
@@ -142,6 +156,7 @@ recursive fn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(this: 
     return 0;
 }
 recursive fn BasicVelocityProperties__m_setVelocity_3__pLOO(this: i64, p_magnitude: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_magnitude: i64 = p_magnitude;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
@@ -150,6 +165,7 @@ recursive fn BasicVelocityProperties__m_setVelocity_3__pLOO(this: i64, p_magnitu
     return 0;
 }
 recursive fn BasicVelocityProperties__m_addVelocity_3__pLOO(this: i64, p_magnitude: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_magnitude: i64 = p_magnitude;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
@@ -158,6 +174,7 @@ recursive fn BasicVelocityProperties__m_addVelocity_3__pLOO(this: i64, p_magnitu
     return 0;
 }
 recursive fn BasicVelocityProperties__m_setVelocityi_3__pLII(this: i64, p_magnitude: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_magnitude: i64 = p_magnitude;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
@@ -176,6 +193,7 @@ recursive fn BasicVelocityProperties__m_setVelocityi_3__pLII(this: i64, p_magnit
     return 0;
 }
 recursive fn BasicVelocityProperties__m_addVelocityi_3__pLII(this: i64, p_magnitude: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_magnitude: i64 = p_magnitude;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
@@ -194,6 +212,7 @@ recursive fn BasicVelocityProperties__m_addVelocityi_3__pLII(this: i64, p_magnit
     return 0;
 }
 recursive fn BasicVelocityProperties__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_positionStrings: i64 = PositionStrings__s_getInstance_0();

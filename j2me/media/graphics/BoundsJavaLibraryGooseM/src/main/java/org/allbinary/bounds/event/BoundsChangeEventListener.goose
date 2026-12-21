@@ -19,7 +19,7 @@
 // jabstract BoundsChangeEventListener onBoundsChangeEvent_1
 var BoundsChangeEventListener__sinit: i64 = 0;
 recursive fn BoundsChangeEventListener__clinit() -> i64 {
-    if BoundsChangeEventListener__sinit != 0 { return 0; }
+    if jexc != 0 || BoundsChangeEventListener__sinit != 0 { return 0; }
     BoundsChangeEventListener__sinit = 1;
     return 0;
 }

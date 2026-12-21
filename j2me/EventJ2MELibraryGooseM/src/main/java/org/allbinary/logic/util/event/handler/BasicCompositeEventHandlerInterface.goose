@@ -20,7 +20,7 @@
 // jabstract BasicCompositeEventHandlerInterface setEventHandler_1
 var BasicCompositeEventHandlerInterface__sinit: i64 = 0;
 recursive fn BasicCompositeEventHandlerInterface__clinit() -> i64 {
-    if BasicCompositeEventHandlerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BasicCompositeEventHandlerInterface__sinit != 0 { return 0; }
     BasicCompositeEventHandlerInterface__sinit = 1;
     return 0;
 }

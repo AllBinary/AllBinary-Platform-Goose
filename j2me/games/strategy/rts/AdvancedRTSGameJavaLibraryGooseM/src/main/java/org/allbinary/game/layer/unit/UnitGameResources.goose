@@ -20,20 +20,21 @@
 var UnitGameResources__sinit: i64 = 0;
 var UnitGameResources__sv_ICON: i64 = 0;
 recursive fn UnitGameResources__sget_ICON() -> i64 { UnitGameResources__clinit(); return UnitGameResources__sv_ICON; }
-recursive fn UnitGameResources__sset_ICON(v: i64) -> i64 { UnitGameResources__clinit(); UnitGameResources__sv_ICON = v; return v; }
+recursive fn UnitGameResources__sset_ICON(v: i64) -> i64 { UnitGameResources__clinit(); if jexc != 0 { return 0; } UnitGameResources__sv_ICON = v; return v; }
 var UnitGameResources__sv_BUILD: i64 = 0;
 recursive fn UnitGameResources__sget_BUILD() -> i64 { UnitGameResources__clinit(); return UnitGameResources__sv_BUILD; }
-recursive fn UnitGameResources__sset_BUILD(v: i64) -> i64 { UnitGameResources__clinit(); UnitGameResources__sv_BUILD = v; return v; }
+recursive fn UnitGameResources__sset_BUILD(v: i64) -> i64 { UnitGameResources__clinit(); if jexc != 0 { return 0; } UnitGameResources__sv_BUILD = v; return v; }
 var UnitGameResources__sv_DESTROY: i64 = 0;
 recursive fn UnitGameResources__sget_DESTROY() -> i64 { UnitGameResources__clinit(); return UnitGameResources__sv_DESTROY; }
-recursive fn UnitGameResources__sset_DESTROY(v: i64) -> i64 { UnitGameResources__clinit(); UnitGameResources__sv_DESTROY = v; return v; }
+recursive fn UnitGameResources__sset_DESTROY(v: i64) -> i64 { UnitGameResources__clinit(); if jexc != 0 { return 0; } UnitGameResources__sv_DESTROY = v; return v; }
 var UnitGameResources__sv_ICON_BUILD: i64 = 0;
 recursive fn UnitGameResources__sget_ICON_BUILD() -> i64 { UnitGameResources__clinit(); return UnitGameResources__sv_ICON_BUILD; }
-recursive fn UnitGameResources__sset_ICON_BUILD(v: i64) -> i64 { UnitGameResources__clinit(); UnitGameResources__sv_ICON_BUILD = v; return v; }
+recursive fn UnitGameResources__sset_ICON_BUILD(v: i64) -> i64 { UnitGameResources__clinit(); if jexc != 0 { return 0; } UnitGameResources__sv_ICON_BUILD = v; return v; }
 recursive fn UnitGameResources__clinit() -> i64 {
-    if UnitGameResources__sinit != 0 { return 0; }
+    if jexc != 0 || UnitGameResources__sinit != 0 { return 0; }
     UnitGameResources__sinit = 1;
     BasicGameResources__clinit();
+    if jexc != 0 { return 0; }
     UnitGameResources__sv_ICON = jr_str("_icon");
     UnitGameResources__sv_BUILD = jr_str("_build");
     UnitGameResources__sv_DESTROY = jr_str("_destroy");
@@ -50,23 +51,26 @@ recursive fn UnitGameResources__initFields(this: i64) -> i64 {
     UnitGameResources__uset_RESOURCE_ICON(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
     if jexc != 0 { return 0; }
     UnitGameResources__uset_ICON_SIZE(this, jr_str("_64_by_64.png"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UnitGameResources__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BasicGameResources__init_0(this);
     if jexc != 0 { return 0; }
     UnitGameResources__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UnitGameResources__new_0() -> i64 {
     UnitGameResources__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UnitGameResources, jsize_UnitGameResources);
     UnitGameResources__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UnitGameResources__m_append_2__pSS(this: i64, p_ROOT: i64, p_sizeString: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ROOT: i64 = p_ROOT;
     var l_sizeString: i64 = p_sizeString;
         BasicGameResources__m_append_2__hSS(this, l_ROOT, l_sizeString);
@@ -120,8 +124,11 @@ recursive fn UnitGameResources__m_append_2__pSS(this: i64, p_ROOT: i64, p_sizeSt
     return 0;
 }
 recursive fn UnitGameResources__m_getString_0(this: i64) -> i64 {
-        if jt(AndroidUtil__s_isAndroid_0()) {
-            return jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()));
+    if jexc != 0 { return 0; }
+        let jcond_N68608: i64 = AndroidUtil__s_isAndroid_0();
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68608) {
+            return jm_getStringForFeature_1__hO(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()));
         } else {
             return BasicGameResources__m_getString_0(this);
         }

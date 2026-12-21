@@ -19,17 +19,18 @@
 // jfield HtmlValueInput value VALUE
 var HtmlValueInput__sinit: i64 = 0;
 recursive fn HtmlValueInput__clinit() -> i64 {
-    if HtmlValueInput__sinit != 0 { return 0; }
+    if jexc != 0 || HtmlValueInput__sinit != 0 { return 0; }
     HtmlValueInput__sinit = 1;
     HtmlInput__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlValueInput__initFields(this: i64) -> i64 {
     HtmlValueInput__uset_VALUE(this, jr_str("VALUE"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlValueInput__init_5(this: i64, p_before: i64, p_type: i64, p_name: i64, p_value: i64, p_after: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_before: i64 = p_before;
     var l_type: i64 = p_type;
     var l_name: i64 = p_name;
@@ -38,15 +39,18 @@ recursive fn HtmlValueInput__init_5(this: i64, p_before: i64, p_type: i64, p_nam
         HtmlInput__init_4(this, l_before, l_type, l_name, l_after);
         if jexc != 0 { return 0; }
         HtmlValueInput__initFields(this);
+        if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         HtmlValueInput__uset_value(this, jgetf_EMPTY_STRING(l_stringUtil));
+        if jexc != 0 { return 0; }
         HtmlValueInput__u_addAttribute_2__hSS(this, HtmlValueInput__uget_VALUE(this), l_value);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlValueInput__new_5(p_before: i64, p_type: i64, p_name: i64, p_value: i64, p_after: i64) -> i64 {
     HtmlValueInput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HtmlValueInput, jsize_HtmlValueInput);
     HtmlValueInput__init_5(this, p_before, p_type, p_name, p_value, p_after);
     if jexc != 0 { return 0; }

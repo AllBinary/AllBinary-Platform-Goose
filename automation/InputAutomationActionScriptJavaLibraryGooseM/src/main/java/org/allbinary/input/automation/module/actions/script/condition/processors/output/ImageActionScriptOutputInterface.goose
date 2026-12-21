@@ -25,7 +25,7 @@
 // jabstract ImageActionScriptOutputInterface log_0
 var ImageActionScriptOutputInterface__sinit: i64 = 0;
 recursive fn ImageActionScriptOutputInterface__clinit() -> i64 {
-    if ImageActionScriptOutputInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ImageActionScriptOutputInterface__sinit != 0 { return 0; }
     ImageActionScriptOutputInterface__sinit = 1;
     return 0;
 }

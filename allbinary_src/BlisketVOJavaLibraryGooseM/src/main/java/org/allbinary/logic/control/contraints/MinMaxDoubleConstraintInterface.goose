@@ -22,7 +22,7 @@
 // jabstract MinMaxDoubleConstraintInterface setMin_1
 var MinMaxDoubleConstraintInterface__sinit: i64 = 0;
 recursive fn MinMaxDoubleConstraintInterface__clinit() -> i64 {
-    if MinMaxDoubleConstraintInterface__sinit != 0 { return 0; }
+    if jexc != 0 || MinMaxDoubleConstraintInterface__sinit != 0 { return 0; }
     MinMaxDoubleConstraintInterface__sinit = 1;
     return 0;
 }

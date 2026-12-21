@@ -19,40 +19,46 @@
 var NullVehicleLayer__sinit: i64 = 0;
 var NullVehicleLayer__sv_NULL_VEHICLE_LAYER: i64 = 0;
 recursive fn NullVehicleLayer__sget_NULL_VEHICLE_LAYER() -> i64 { NullVehicleLayer__clinit(); return NullVehicleLayer__sv_NULL_VEHICLE_LAYER; }
-recursive fn NullVehicleLayer__sset_NULL_VEHICLE_LAYER(v: i64) -> i64 { NullVehicleLayer__clinit(); NullVehicleLayer__sv_NULL_VEHICLE_LAYER = v; return v; }
+recursive fn NullVehicleLayer__sset_NULL_VEHICLE_LAYER(v: i64) -> i64 { NullVehicleLayer__clinit(); if jexc != 0 { return 0; } NullVehicleLayer__sv_NULL_VEHICLE_LAYER = v; return v; }
 recursive fn NullVehicleLayer__clinit() -> i64 {
-    if NullVehicleLayer__sinit != 0 { return 0; }
+    if jexc != 0 || NullVehicleLayer__sinit != 0 { return 0; }
     NullVehicleLayer__sinit = 1;
     Object__clinit();
-    NullVehicleLayer__sv_NULL_VEHICLE_LAYER = NullVehicleLayer__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = NullVehicleLayer__new_0(); if jexc != 0 { return 0; } NullVehicleLayer__sv_NULL_VEHICLE_LAYER = jv; }
     return 0;
 }
 recursive fn NullVehicleLayer__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NullVehicleLayer__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return NullVehicleLayer__initFields(this);
 }
 recursive fn NullVehicleLayer__new_0() -> i64 {
     NullVehicleLayer__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NullVehicleLayer, jsize_NullVehicleLayer);
     NullVehicleLayer__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NullVehicleLayer__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getGroupInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_setPosition_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;
@@ -61,61 +67,73 @@ recursive fn NullVehicleLayer__m_setPosition_3__pIII(this: i64, p_x: i64, p_y: i
     return 0;
 }
 recursive fn NullVehicleLayer__m_getHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getHalfHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getHalfWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getXP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getYP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getZP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getX2_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getY2_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getZ2_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_isVisible_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_moveDXYZ_3__pIII(this: i64, p_dx: i64, p_dy: i64, p_dz: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
     var l_dz: i64 = p_dz;
@@ -124,108 +142,129 @@ recursive fn NullVehicleLayer__m_moveDXYZ_3__pIII(this: i64, p_dx: i64, p_dy: i6
     return 0;
 }
 recursive fn NullVehicleLayer__m_setVisible_1__pZ(this: i64, p_visible: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_visible: i64 = p_visible;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_implmentsTickableInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_implmentsCollidableInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_implmentsGameInputInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_implmentsArtificialIntelligenceCompositeInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getType_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getVehicleProperties_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getGameKeyEventList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getSpeedBasicDecimal_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_isReadyForExplosion_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getRotationAnimationInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_setRotationAnimationInterface_1__pO(this: i64, p_animationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_isDestroyed_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_isFinish_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getFinalPosition_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_handleFinish_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getGeographicMapCellPositionTracking_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_getGeographicMapCellHistoryArray_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA(this: i64, p_geographicMapCellHistory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapCellHistory: i64 = p_geographicMapCellHistory;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullVehicleLayer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     return 0;
 }
 recursive fn NullVehicleLayer__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     return 0;
 }

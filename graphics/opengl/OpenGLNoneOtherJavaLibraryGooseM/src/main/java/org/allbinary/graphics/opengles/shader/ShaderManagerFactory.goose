@@ -19,24 +19,27 @@
 var ShaderManagerFactory__sinit: i64 = 0;
 var ShaderManagerFactory__sv_instance: i64 = 0;
 recursive fn ShaderManagerFactory__sget_instance() -> i64 { ShaderManagerFactory__clinit(); return ShaderManagerFactory__sv_instance; }
-recursive fn ShaderManagerFactory__sset_instance(v: i64) -> i64 { ShaderManagerFactory__clinit(); ShaderManagerFactory__sv_instance = v; return v; }
+recursive fn ShaderManagerFactory__sset_instance(v: i64) -> i64 { ShaderManagerFactory__clinit(); if jexc != 0 { return 0; } ShaderManagerFactory__sv_instance = v; return v; }
 recursive fn ShaderManagerFactory__clinit() -> i64 {
-    if ShaderManagerFactory__sinit != 0 { return 0; }
+    if jexc != 0 || ShaderManagerFactory__sinit != 0 { return 0; }
     ShaderManagerFactory__sinit = 1;
     Object__clinit();
-    ShaderManagerFactory__sv_instance = ShaderManagerFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ShaderManagerFactory__new_0(); if jexc != 0 { return 0; } ShaderManagerFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn ShaderManagerFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ShaderManagerFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ShaderManagerFactory__initFields(this);
 }
 recursive fn ShaderManagerFactory__new_0() -> i64 {
     ShaderManagerFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ShaderManagerFactory, jsize_ShaderManagerFactory);
     ShaderManagerFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,10 +47,12 @@ recursive fn ShaderManagerFactory__new_0() -> i64 {
 }
 recursive fn ShaderManagerFactory__s_getInstance_0() -> i64 {
     ShaderManagerFactory__clinit();
+    if jexc != 0 { return 0; }
         return ShaderManagerFactory__sget_instance();
     return 0;
 }
 recursive fn ShaderManagerFactory__m_create_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ShaderManager__s_getInstance_0();
     return 0;
 }

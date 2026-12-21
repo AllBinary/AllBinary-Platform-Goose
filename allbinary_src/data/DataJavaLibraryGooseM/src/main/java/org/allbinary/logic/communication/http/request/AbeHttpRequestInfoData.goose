@@ -20,42 +20,41 @@
 var AbeHttpRequestInfoData__sinit: i64 = 0;
 var AbeHttpRequestInfoData__sv_instance: i64 = 0;
 recursive fn AbeHttpRequestInfoData__sget_instance() -> i64 { AbeHttpRequestInfoData__clinit(); return AbeHttpRequestInfoData__sv_instance; }
-recursive fn AbeHttpRequestInfoData__sset_instance(v: i64) -> i64 { AbeHttpRequestInfoData__clinit(); AbeHttpRequestInfoData__sv_instance = v; return v; }
+recursive fn AbeHttpRequestInfoData__sset_instance(v: i64) -> i64 { AbeHttpRequestInfoData__clinit(); if jexc != 0 { return 0; } AbeHttpRequestInfoData__sv_instance = v; return v; }
 recursive fn AbeHttpRequestInfoData__clinit() -> i64 {
-    if AbeHttpRequestInfoData__sinit != 0 { return 0; }
+    if jexc != 0 || AbeHttpRequestInfoData__sinit != 0 { return 0; }
     AbeHttpRequestInfoData__sinit = 1;
     Object__clinit();
-    AbeHttpRequestInfoData__sv_instance = AbeHttpRequestInfoData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = AbeHttpRequestInfoData__new_0(); if jexc != 0 { return 0; } AbeHttpRequestInfoData__sv_instance = jv; }
     return 0;
 }
 recursive fn AbeHttpRequestInfoData__initFields(this: i64) -> i64 {
     AbeHttpRequestInfoData__uset_HTTP_USER_AGENT(this, jr_str("HTTP_USER_AGENT"));
-    if jexc != 0 { return 0; }
     AbeHttpRequestInfoData__uset_REMOTE_ADDRESS(this, jr_str("REMOTE_ADDRESS"));
-    if jexc != 0 { return 0; }
     AbeHttpRequestInfoData__uset_REMOTE_HOST(this, jr_str("REMOTE_HOST"));
-    if jexc != 0 { return 0; }
     AbeHttpRequestInfoData__uset_REMOTE_HOST_BY_ADDRESS(this, jr_str("REMOTE_HOST_BY_ADDRESS"));
-    if jexc != 0 { return 0; }
     AbeHttpRequestInfoData__uset_REMOTE_PORT(this, jr_str("REMOTE_PORT"));
-    if jexc != 0 { return 0; }
     AbeHttpRequestInfoData__uset_REQUEST_FILE_PATH(this, jr_str("REQUEST_FILE_PATH"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbeHttpRequestInfoData__s_getInstance_0() -> i64 {
     AbeHttpRequestInfoData__clinit();
+    if jexc != 0 { return 0; }
         return AbeHttpRequestInfoData__sget_instance();
     return 0;
 }
 recursive fn AbeHttpRequestInfoData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AbeHttpRequestInfoData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbeHttpRequestInfoData__new_0() -> i64 {
     AbeHttpRequestInfoData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AbeHttpRequestInfoData, jsize_AbeHttpRequestInfoData);
     AbeHttpRequestInfoData__init_0(this);
     if jexc != 0 { return 0; }

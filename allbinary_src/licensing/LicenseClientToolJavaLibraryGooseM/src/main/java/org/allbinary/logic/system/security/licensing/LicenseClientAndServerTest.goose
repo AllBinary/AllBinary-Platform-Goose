@@ -19,9 +19,10 @@
 // jfield LicenseClientAndServerTest logUtil vector
 var LicenseClientAndServerTest__sinit: i64 = 0;
 recursive fn LicenseClientAndServerTest__clinit() -> i64 {
-    if LicenseClientAndServerTest__sinit != 0 { return 0; }
+    if jexc != 0 || LicenseClientAndServerTest__sinit != 0 { return 0; }
     LicenseClientAndServerTest__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LicenseClientAndServerTest__initFields(this: i64) -> i64 {
@@ -32,35 +33,40 @@ recursive fn LicenseClientAndServerTest__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LicenseClientAndServerTest__init_1(this: i64, p_options: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_options: i64 = p_options;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LicenseClientAndServerTest__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setFilePath_1__hS(LicenseInitInfoUtil__s_getInstance_0(), jr_concat(PrintLicenseInitInfo__sget_PATH(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 1;
-            var jfirst_N69568 = true;
+            var jfirst_N69588 = true;
             loop {
-                if !jfirst_N69568 {
+                if !jfirst_N69588 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69568 = false;
-                if !jt(jb(l_index < jr_alen(l_options))) { break; }
+                jfirst_N69588 = false;
+                let jcond_N69654: i64 = jb(l_index < jr_alen(l_options)); if jexc != 0 || !jt(jcond_N69654) { break; }
             jm_add_1__hS(LicenseClientAndServerTest__uget_vector(this), jr_aget(l_options, l_index));
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        if jt(jb(jr_alen(l_options) < 2)) {
+        let jcond_N69737: i64 = jb(jr_alen(l_options) < 2);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69737) {
             var l_file: i64 = File__new_1(jr_concat(PrintLicenseInitInfo__sget_PATH(), jr_str("testlicenseservers.txt")));
             if jexc != 0 { return 0; }
             var l_reader: i64 = FileReader__new_1(l_file);
             if jexc != 0 { return 0; }
             var l_lineNumberReader: i64 = LineNumberReader__new_1(l_reader);
             if jexc != 0 { return 0; }
-            while jt(jm_ready_0(l_lineNumberReader)) {
-                jm_add_1__hU(LicenseClientAndServerTest__uget_vector(this), jm_readLine_0(l_lineNumberReader));
+            loop {
+                let jcond_N70027: i64 = jm_ready_0(l_lineNumberReader); if jexc != 0 || !jt(jcond_N70027) { break; }
+                jm_add_1__hS(LicenseClientAndServerTest__uget_vector(this), jm_readLine_0(l_lineNumberReader));
                 if jexc != 0 { break; }
             }
             if jexc != 0 { return 0; }
@@ -69,12 +75,14 @@ recursive fn LicenseClientAndServerTest__init_1(this: i64, p_options: i64) -> i6
 }
 recursive fn LicenseClientAndServerTest__new_1(p_options: i64) -> i64 {
     LicenseClientAndServerTest__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LicenseClientAndServerTest, jsize_LicenseClientAndServerTest);
     LicenseClientAndServerTest__init_1(this, p_options);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LicenseClientAndServerTest__m_test_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         loop {
@@ -88,12 +96,12 @@ recursive fn LicenseClientAndServerTest__m_test_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N70317 = true;
+                var jfirst_N70427 = true;
                 loop {
-                    if !jfirst_N70317 {
+                    if !jfirst_N70427 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70317 = false;
+                    jfirst_N70427 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jm_append_1__hS(l_stringBuffer, l_TESTING);
                 if jexc != 0 { break; }
@@ -131,7 +139,7 @@ recursive fn LicenseClientAndServerTest__m_test_0(this: i64) -> i64 {
                     jexc = 0;
                     jm_add_1__hS(l_list, l_serverName);
                     if jexc != 0 { break; }
-                    jm_put_4__hSOSU(LicenseClientAndServerTest__uget_logUtil(this), jr_concat(jr_str("Test Error: "), jm_toString_0(l_stringBuffer)), this, jr_str("test"), l_e);
+                    jm_put_4__hSOSO(LicenseClientAndServerTest__uget_logUtil(this), jr_concat(jr_str("Test Error: "), jm_toString_0(l_stringBuffer)), this, jr_str("test"), l_e);
                     if jexc != 0 { break; }
                 }
                 if jexc != 0 { break; }
@@ -145,7 +153,7 @@ recursive fn LicenseClientAndServerTest__m_test_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(LicenseClientAndServerTest__uget_logUtil(this), jr_concat(jr_str("Test Error: "), jm_toString_0(l_stringBuffer)), this, jr_str("test"), l_e);
+            jm_put_4__hSOSO(LicenseClientAndServerTest__uget_logUtil(this), jr_concat(jr_str("Test Error: "), jm_toString_0(l_stringBuffer)), this, jr_str("test"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -153,6 +161,7 @@ recursive fn LicenseClientAndServerTest__m_test_0(this: i64) -> i64 {
 }
 recursive fn LicenseClientAndServerTest__s_main_1__pA(p_args: i64) -> i64 {
     LicenseClientAndServerTest__clinit();
+    if jexc != 0 { return 0; }
     var l_args: i64 = p_args;
         loop {
             var l_licensingTest: i64 = LicenseClientAndServerTest__new_1(l_args);
@@ -166,7 +175,7 @@ recursive fn LicenseClientAndServerTest__s_main_1__pA(p_args: i64) -> i64 {
             jexc = 0;
             var l_logUtil: i64 = LogUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), jr_str("main()"), jr_str("main()"), l_e);
+            jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), jr_str("main()"), jr_str("main()"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

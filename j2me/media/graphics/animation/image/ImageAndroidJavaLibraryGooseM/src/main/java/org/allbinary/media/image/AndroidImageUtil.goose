@@ -19,24 +19,27 @@
 var AndroidImageUtil__sinit: i64 = 0;
 var AndroidImageUtil__sv_instance: i64 = 0;
 recursive fn AndroidImageUtil__sget_instance() -> i64 { AndroidImageUtil__clinit(); return AndroidImageUtil__sv_instance; }
-recursive fn AndroidImageUtil__sset_instance(v: i64) -> i64 { AndroidImageUtil__clinit(); AndroidImageUtil__sv_instance = v; return v; }
+recursive fn AndroidImageUtil__sset_instance(v: i64) -> i64 { AndroidImageUtil__clinit(); if jexc != 0 { return 0; } AndroidImageUtil__sv_instance = v; return v; }
 recursive fn AndroidImageUtil__clinit() -> i64 {
-    if AndroidImageUtil__sinit != 0 { return 0; }
+    if jexc != 0 || AndroidImageUtil__sinit != 0 { return 0; }
     AndroidImageUtil__sinit = 1;
     Object__clinit();
-    AndroidImageUtil__sv_instance = AndroidImageUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = AndroidImageUtil__new_0(); if jexc != 0 { return 0; } AndroidImageUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn AndroidImageUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AndroidImageUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return AndroidImageUtil__initFields(this);
 }
 recursive fn AndroidImageUtil__new_0() -> i64 {
     AndroidImageUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AndroidImageUtil, jsize_AndroidImageUtil);
     AndroidImageUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,10 +47,12 @@ recursive fn AndroidImageUtil__new_0() -> i64 {
 }
 recursive fn AndroidImageUtil__s_getInstance_0() -> i64 {
     AndroidImageUtil__clinit();
+    if jexc != 0 { return 0; }
         return AndroidImageUtil__sget_instance();
     return 0;
 }
 recursive fn AndroidImageUtil__m_paintBitmap_3__pOOO(this: i64, p_bitmap: i64, p_originalBitmap: i64, p_paint: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bitmap: i64 = p_bitmap;
     var l_originalBitmap: i64 = p_originalBitmap;
     var l_paint: i64 = p_paint;
@@ -62,6 +67,7 @@ recursive fn AndroidImageUtil__m_paintBitmap_3__pOOO(this: i64, p_bitmap: i64, p
     return 0;
 }
 recursive fn AndroidImageUtil__m_paint_3__pOOO(this: i64, p_image: i64, p_originalImage: i64, p_paint: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_originalImage: i64 = p_originalImage;
     var l_paint: i64 = p_paint;
@@ -71,11 +77,12 @@ recursive fn AndroidImageUtil__m_paint_3__pOOO(this: i64, p_image: i64, p_origin
         var l_canvas: i64 = jm_getCanvas_0(l_androidImage);
         if jexc != 0 { return 0; }
         var l_originalAndroidImage: i64 = l_originalImage;
-        jm_drawBitmap_4__hUDDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint);
+        jm_drawBitmap_4__hODDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidImageUtil__m_rotate_4__pOOOO(this: i64, p_image: i64, p_originalImage: i64, p_matrix: i64, p_paint: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_originalImage: i64 = p_originalImage;
     var l_matrix: i64 = p_matrix;
@@ -88,7 +95,7 @@ recursive fn AndroidImageUtil__m_rotate_4__pOOOO(this: i64, p_image: i64, p_orig
         jm_concat_1__hO(l_canvas, l_matrix);
         if jexc != 0 { return 0; }
         var l_originalAndroidImage: i64 = l_originalImage;
-        jm_drawBitmap_4__hUDDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint);
+        jm_drawBitmap_4__hODDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint);
         if jexc != 0 { return 0; }
     return 0;
 }

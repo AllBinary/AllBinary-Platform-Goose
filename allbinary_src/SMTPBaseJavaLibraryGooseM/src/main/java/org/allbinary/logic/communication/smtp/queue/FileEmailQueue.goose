@@ -19,22 +19,26 @@
 // jfield FileEmailQueue domDocumentQueueInterface
 var FileEmailQueue__sinit: i64 = 0;
 recursive fn FileEmailQueue__clinit() -> i64 {
-    if FileEmailQueue__sinit != 0 { return 0; }
+    if jexc != 0 || FileEmailQueue__sinit != 0 { return 0; }
     FileEmailQueue__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FileEmailQueue__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FileEmailQueue__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     FileEmailQueue__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FileEmailQueue__new_0() -> i64 {
     FileEmailQueue__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FileEmailQueue, jsize_FileEmailQueue);
     FileEmailQueue__init_0(this);
     if jexc != 0 { return 0; }

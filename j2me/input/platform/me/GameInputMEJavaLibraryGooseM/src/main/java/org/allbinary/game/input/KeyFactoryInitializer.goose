@@ -19,9 +19,10 @@
 // jfield KeyFactoryInitializer logUtil
 var KeyFactoryInitializer__sinit: i64 = 0;
 recursive fn KeyFactoryInitializer__clinit() -> i64 {
-    if KeyFactoryInitializer__sinit != 0 { return 0; }
+    if jexc != 0 || KeyFactoryInitializer__sinit != 0 { return 0; }
     KeyFactoryInitializer__sinit = 1;
     Init__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn KeyFactoryInitializer__initFields(this: i64) -> i64 {
@@ -30,18 +31,21 @@ recursive fn KeyFactoryInitializer__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn KeyFactoryInitializer__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Init__init_0(this);
     if jexc != 0 { return 0; }
     return KeyFactoryInitializer__initFields(this);
 }
 recursive fn KeyFactoryInitializer__new_0() -> i64 {
     KeyFactoryInitializer__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_KeyFactoryInitializer, jsize_KeyFactoryInitializer);
     KeyFactoryInitializer__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn KeyFactoryInitializer__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_putF_3__hSOS(KeyFactoryInitializer__uget_logUtil(this), jgetf_START(KeyFactoryInitializer__uget_commonStrings(this)), this, jgetf_INIT(KeyFactoryInitializer__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;

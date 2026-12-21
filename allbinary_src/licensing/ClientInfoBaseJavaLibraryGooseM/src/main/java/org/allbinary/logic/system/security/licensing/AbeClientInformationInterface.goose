@@ -32,7 +32,7 @@
 // jabstract AbeClientInformationInterface toShortString_0
 var AbeClientInformationInterface__sinit: i64 = 0;
 recursive fn AbeClientInformationInterface__clinit() -> i64 {
-    if AbeClientInformationInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AbeClientInformationInterface__sinit != 0 { return 0; }
     AbeClientInformationInterface__sinit = 1;
     return 0;
 }

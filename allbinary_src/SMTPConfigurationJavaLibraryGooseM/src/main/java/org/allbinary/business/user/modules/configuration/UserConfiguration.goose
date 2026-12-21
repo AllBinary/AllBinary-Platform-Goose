@@ -19,18 +19,21 @@
 // jfield UserConfiguration userEmailConfigurationInterface timeCreated timeLastModified
 var UserConfiguration__sinit: i64 = 0;
 recursive fn UserConfiguration__clinit() -> i64 {
-    if UserConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 || UserConfiguration__sinit != 0 { return 0; }
     UserConfiguration__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserConfiguration__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UserConfiguration__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     UserConfiguration__initFields(this);
+    if jexc != 0 { return 0; }
         UserConfiguration__uset_userEmailConfigurationInterface(this, UserEmailConfiguration__new_0());
         if jexc != 0 { return 0; }
         UserConfiguration__uset_timeCreated(this, TimeCreated__new_b_1(0));
@@ -41,16 +44,19 @@ recursive fn UserConfiguration__init_0(this: i64) -> i64 {
 }
 recursive fn UserConfiguration__new_0() -> i64 {
     UserConfiguration__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UserConfiguration, jsize_UserConfiguration);
     UserConfiguration__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UserConfiguration__init_1(this: i64, p_hashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     UserConfiguration__initFields(this);
+    if jexc != 0 { return 0; }
         UserConfiguration__uset_userEmailConfigurationInterface(this, UserEmailConfiguration__new_1(l_hashMap));
         if jexc != 0 { return 0; }
         UserConfiguration__uset_timeCreated(this, TimeCreated__new_1(jm_get_1__hS(l_hashMap, jgetf_TIMECREATED(EntryData__s_getInstance_0()))));
@@ -61,34 +67,41 @@ recursive fn UserConfiguration__init_1(this: i64, p_hashMap: i64) -> i64 {
 }
 recursive fn UserConfiguration__new_1(p_hashMap: i64) -> i64 {
     UserConfiguration__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UserConfiguration, jsize_UserConfiguration);
     UserConfiguration__init_1(this, p_hashMap);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UserConfiguration__m_getUserEmailConfigurationInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return UserConfiguration__uget_userEmailConfigurationInterface(this);
     return 0;
 }
 recursive fn UserConfiguration__m_setUserEmailConfigurationInterface_1__pO(this: i64, p_userEmailConfigurationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userEmailConfigurationInterface: i64 = p_userEmailConfigurationInterface;
         UserConfiguration__uset_userEmailConfigurationInterface(this, l_userEmailConfigurationInterface);
     return 0;
 }
 recursive fn UserConfiguration__m_getTimeCreated_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return UserConfiguration__uget_timeCreated(this);
     return 0;
 }
 recursive fn UserConfiguration__m_getTimeLastModified_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return UserConfiguration__uget_timeLastModified(this);
     return 0;
 }
 recursive fn UserConfiguration__m_setTimeCreated_1__pO(this: i64, p_timeCreated: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_timeCreated: i64 = p_timeCreated;
         UserConfiguration__uset_timeCreated(this, l_timeCreated);
     return 0;
 }
 recursive fn UserConfiguration__m_setTimeLastModified_1__pO(this: i64, p_timeLastModified: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_timeLastModified: i64 = p_timeLastModified;
         UserConfiguration__uset_timeLastModified(this, l_timeLastModified);
     return 0;

@@ -20,12 +20,13 @@
 var CanvasTrimUtil__sinit: i64 = 0;
 var CanvasTrimUtil__sv_instance: i64 = 0;
 recursive fn CanvasTrimUtil__sget_instance() -> i64 { CanvasTrimUtil__clinit(); return CanvasTrimUtil__sv_instance; }
-recursive fn CanvasTrimUtil__sset_instance(v: i64) -> i64 { CanvasTrimUtil__clinit(); CanvasTrimUtil__sv_instance = v; return v; }
+recursive fn CanvasTrimUtil__sset_instance(v: i64) -> i64 { CanvasTrimUtil__clinit(); if jexc != 0 { return 0; } CanvasTrimUtil__sv_instance = v; return v; }
 recursive fn CanvasTrimUtil__clinit() -> i64 {
-    if CanvasTrimUtil__sinit != 0 { return 0; }
+    if jexc != 0 || CanvasTrimUtil__sinit != 0 { return 0; }
     CanvasTrimUtil__sinit = 1;
     Object__clinit();
-    CanvasTrimUtil__sv_instance = CanvasTrimUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = CanvasTrimUtil__new_0(); if jexc != 0 { return 0; } CanvasTrimUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn CanvasTrimUtil__initFields(this: i64) -> i64 {
@@ -36,12 +37,14 @@ recursive fn CanvasTrimUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CanvasTrimUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return CanvasTrimUtil__initFields(this);
 }
 recursive fn CanvasTrimUtil__new_0() -> i64 {
     CanvasTrimUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CanvasTrimUtil, jsize_CanvasTrimUtil);
     CanvasTrimUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -49,10 +52,12 @@ recursive fn CanvasTrimUtil__new_0() -> i64 {
 }
 recursive fn CanvasTrimUtil__s_getInstance_0() -> i64 {
     CanvasTrimUtil__clinit();
+    if jexc != 0 { return 0; }
         return CanvasTrimUtil__sget_instance();
     return 0;
 }
 recursive fn CanvasTrimUtil__m_process_6__pOIIIIO(this: i64, p_imageProcessorInput: i64, p_cutCanvasFromLeftReduction: i64, p_cutCanvasFromTopReduction: i64, p_cutCanvasFromRightReduction: i64, p_cutCanvasFromBottomReduction: i64, p_visitor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageProcessorInput: i64 = p_imageProcessorInput;
     var l_cutCanvasFromLeftReduction: i64 = p_cutCanvasFromLeftReduction;
     var l_cutCanvasFromTopReduction: i64 = p_cutCanvasFromTopReduction;
@@ -64,19 +69,20 @@ recursive fn CanvasTrimUtil__m_process_6__pOIIIIO(this: i64, p_imageProcessorInp
         var l_subBufferedImageArray: i64 = jr_newArray(jr_alen(l_bufferedImageArray));
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_bufferedImageArray);
+        if jexc != 0 { return 0; }
         var l_bufferedImage: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67711 = true;
+            var jfirst_N67755 = true;
             loop {
-                if !jfirst_N67711 {
+                if !jfirst_N67755 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67711 = false;
+                jfirst_N67755 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_bufferedImage = jr_aget(l_bufferedImageArray, l_index);
+            jasg(l_bufferedImage, jr_aget(l_bufferedImageArray, l_index));
             if jexc != 0 { break; }
-            jr_aset(l_subBufferedImageArray, l_index, jm_getSubimage_4__hIIUU(l_bufferedImage, l_cutCanvasFromLeftReduction, l_cutCanvasFromTopReduction, ji(ji(jm_getWidth_0(l_bufferedImage) - l_cutCanvasFromLeftReduction) - l_cutCanvasFromRightReduction), ji(ji(jm_getHeight_0(l_bufferedImage) - l_cutCanvasFromTopReduction) - l_cutCanvasFromBottomReduction)));
+            jr_aset(l_subBufferedImageArray, l_index, jm_getSubimage_4__hIIII(l_bufferedImage, l_cutCanvasFromLeftReduction, l_cutCanvasFromTopReduction, ji(ji(jm_getWidth_0(l_bufferedImage) - l_cutCanvasFromLeftReduction) - l_cutCanvasFromRightReduction), ji(ji(jm_getHeight_0(l_bufferedImage) - l_cutCanvasFromTopReduction) - l_cutCanvasFromBottomReduction)));
             if jexc != 0 { break; }
             jm_visit_3__hOSI(l_visitor, jr_aget(l_subBufferedImageArray, l_index), jgetf_EMPTY_STRING(CanvasTrimUtil__uget_stringUtil(this)), l_index);
             if jexc != 0 { break; }

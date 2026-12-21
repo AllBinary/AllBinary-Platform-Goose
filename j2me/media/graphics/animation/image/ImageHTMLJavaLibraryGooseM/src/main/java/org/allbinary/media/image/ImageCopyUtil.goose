@@ -20,12 +20,13 @@
 var ImageCopyUtil__sinit: i64 = 0;
 var ImageCopyUtil__sv_instance: i64 = 0;
 recursive fn ImageCopyUtil__sget_instance() -> i64 { ImageCopyUtil__clinit(); return ImageCopyUtil__sv_instance; }
-recursive fn ImageCopyUtil__sset_instance(v: i64) -> i64 { ImageCopyUtil__clinit(); ImageCopyUtil__sv_instance = v; return v; }
+recursive fn ImageCopyUtil__sset_instance(v: i64) -> i64 { ImageCopyUtil__clinit(); if jexc != 0 { return 0; } ImageCopyUtil__sv_instance = v; return v; }
 recursive fn ImageCopyUtil__clinit() -> i64 {
-    if ImageCopyUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ImageCopyUtil__sinit != 0 { return 0; }
     ImageCopyUtil__sinit = 1;
     Object__clinit();
-    ImageCopyUtil__sv_instance = ImageCopyUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ImageCopyUtil__new_0(); if jexc != 0 { return 0; } ImageCopyUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn ImageCopyUtil__initFields(this: i64) -> i64 {
@@ -39,32 +40,40 @@ recursive fn ImageCopyUtil__initFields(this: i64) -> i64 {
 }
 recursive fn ImageCopyUtil__s_getInstance_0() -> i64 {
     ImageCopyUtil__clinit();
+    if jexc != 0 { return 0; }
         return ImageCopyUtil__sget_instance();
     return 0;
 }
 recursive fn ImageCopyUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageCopyUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageCopyUtil__new_0() -> i64 {
     ImageCopyUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageCopyUtil, jsize_ImageCopyUtil);
     ImageCopyUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageCopyUtil__m_createImageForRotation_1__pO(this: i64, p_originalImage: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_originalImage: i64 = p_originalImage;
         return jm_createImage_1__hO(this, l_originalImage);
     return 0;
 }
 recursive fn ImageCopyUtil__m_createImage_1__pO(this: i64, p_originalImage: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_originalImage: i64 = p_originalImage;
         var l_image: i64 = jm_getInstance_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage));
         if jexc != 0 { return 0; }
-        if jt(jm_isMutable_0(l_image)) {
+        let jcond_N73417: i64 = jm_isMutable_0(l_image);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N73417) {
             jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this));
             if jexc != 0 { return 0; }
             return l_image;
@@ -75,6 +84,7 @@ recursive fn ImageCopyUtil__m_createImage_1__pO(this: i64, p_originalImage: i64)
     return 0;
 }
 recursive fn ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p_canvasScale: i64, p_resize: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_originalImage: i64 = p_originalImage;
     var l_canvasScale: i64 = p_canvasScale;
     var l_resize: i64 = p_resize;
@@ -92,7 +102,9 @@ recursive fn ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImag
         }
         var l_image: i64 = jm_getInstance_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), l_newWidth, l_newHeight);
         if jexc != 0 { return 0; }
-        if jt(jm_isMutable_0(l_image)) {
+        let jcond_N74027: i64 = jm_isMutable_0(l_image);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N74027) {
             var l_halfWidthDelta: i64 = jidiv((ji(l_newWidth - jm_getWidth_0(l_originalImage))), 2);
             if jexc != 0 { return 0; }
             var l_halfHeightDelta: i64 = jidiv((ji(l_newHeight - jm_getHeight_0(l_originalImage))), 2);

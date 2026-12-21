@@ -18,7 +18,7 @@
 // jinterface SequentialAnimationInterfaceCompositeInterface extends IndexedAnimationInterfaceCompositeInterface
 var SequentialAnimationInterfaceCompositeInterface__sinit: i64 = 0;
 recursive fn SequentialAnimationInterfaceCompositeInterface__clinit() -> i64 {
-    if SequentialAnimationInterfaceCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || SequentialAnimationInterfaceCompositeInterface__sinit != 0 { return 0; }
     SequentialAnimationInterfaceCompositeInterface__sinit = 1;
     return 0;
 }

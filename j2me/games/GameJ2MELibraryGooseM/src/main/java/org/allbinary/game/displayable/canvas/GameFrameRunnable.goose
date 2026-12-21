@@ -19,9 +19,10 @@
 // jfield GameFrameRunnable logUtil gameTickDisplayInfoSingleton allBinaryGameCanvas gameTickTimeDelayHelper
 var GameFrameRunnable__sinit: i64 = 0;
 recursive fn GameFrameRunnable__clinit() -> i64 {
-    if GameFrameRunnable__sinit != 0 { return 0; }
+    if jexc != 0 || GameFrameRunnable__sinit != 0 { return 0; }
     GameFrameRunnable__sinit = 1;
     GameRunnable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameFrameRunnable__initFields(this: i64) -> i64 {
@@ -34,21 +35,25 @@ recursive fn GameFrameRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameFrameRunnable__init_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     GameRunnable__init_0(this);
     if jexc != 0 { return 0; }
     GameFrameRunnable__initFields(this);
+    if jexc != 0 { return 0; }
         GameFrameRunnable__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas);
     return 0;
 }
 recursive fn GameFrameRunnable__new_1(p_allBinaryGameCanvas: i64) -> i64 {
     GameFrameRunnable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameFrameRunnable, jsize_GameFrameRunnable);
     GameFrameRunnable__init_1(this, p_allBinaryGameCanvas);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GameFrameRunnable__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_allBinaryGameCanvas: i64 = GameFrameRunnable__uget_allBinaryGameCanvas(this);
             jm_setStartTime_1__hL(jm_getLoopTimeHelperP_0(l_allBinaryGameCanvas), jm_setStartTime_0(GameFrameRunnable__uget_gameTickTimeDelayHelper(this)));
@@ -57,7 +62,9 @@ recursive fn GameFrameRunnable__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_processGame_0(l_allBinaryGameCanvas);
             if jexc != 0 { break; }
-            if jt(jb(jt(jnot(jm_isRunning_0(l_allBinaryGameCanvas))) || jt(jm_isPaused_0(l_allBinaryGameCanvas)))) {
+            let jcond_N81961: i64 = jb(jt(jnot(jm_isRunning_0(l_allBinaryGameCanvas))) || jt(jm_isPaused_0(l_allBinaryGameCanvas)));
+            if jexc != 0 { break; }
+            if jt(jcond_N81961) {
                 jm_notifyDonePainting_0(l_allBinaryGameCanvas);
                 if jexc != 0 { break; }
             }
@@ -68,7 +75,7 @@ recursive fn GameFrameRunnable__m_run_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(GameFrameRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSO(GameFrameRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

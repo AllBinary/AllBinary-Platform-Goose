@@ -21,7 +21,7 @@
 // jabstract ViewCompositeInterface runOnUiThread_1
 var ViewCompositeInterface__sinit: i64 = 0;
 recursive fn ViewCompositeInterface__clinit() -> i64 {
-    if ViewCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ViewCompositeInterface__sinit != 0 { return 0; }
     ViewCompositeInterface__sinit = 1;
     return 0;
 }

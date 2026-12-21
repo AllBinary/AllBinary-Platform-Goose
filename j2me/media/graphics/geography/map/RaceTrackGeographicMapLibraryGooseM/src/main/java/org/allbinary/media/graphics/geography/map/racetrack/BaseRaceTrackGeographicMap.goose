@@ -19,9 +19,10 @@
 // jfield BaseRaceTrackGeographicMap logUtil raceTrackInfo raceTrackData miniGeographicMap
 var BaseRaceTrackGeographicMap__sinit: i64 = 0;
 recursive fn BaseRaceTrackGeographicMap__clinit() -> i64 {
-    if BaseRaceTrackGeographicMap__sinit != 0 { return 0; }
+    if jexc != 0 || BaseRaceTrackGeographicMap__sinit != 0 { return 0; }
     BaseRaceTrackGeographicMap__sinit = 1;
     BasicGeographicMap__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__initFields(this: i64) -> i64 {
@@ -30,6 +31,7 @@ recursive fn BaseRaceTrackGeographicMap__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__init_7(this: i64, p_raceTrackInfo: i64, p_raceTrackData: i64, p_tiledLayer: i64, p_miniGeographicMap: i64, p_geographicMapCellPositionFactoryInterface: i64, p_geographicMapCellPositionBaseFactory: i64, p_geographicMapCellTypeFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_raceTrackInfo: i64 = p_raceTrackInfo;
     var l_raceTrackData: i64 = p_raceTrackData;
     var l_tiledLayer: i64 = p_tiledLayer;
@@ -40,12 +42,15 @@ recursive fn BaseRaceTrackGeographicMap__init_7(this: i64, p_raceTrackInfo: i64,
         BasicGeographicMap__init_9(this, jm_getId_0(l_raceTrackInfo), jm_getName_0(l_raceTrackInfo), jm_getCellTypeIdToGeographicMapCellTypeArray_0(l_raceTrackData), l_tiledLayer, jm_getForegroundBasicColor_0(l_raceTrackInfo), jm_getBackgroundBasicColor_0(l_raceTrackInfo), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory);
         if jexc != 0 { return 0; }
         BaseRaceTrackGeographicMap__initFields(this);
+        if jexc != 0 { return 0; }
         BaseRaceTrackGeographicMap__uset_raceTrackInfo(this, l_raceTrackInfo);
         BaseRaceTrackGeographicMap__uset_raceTrackData(this, l_raceTrackData);
         BaseRaceTrackGeographicMap__uset_miniGeographicMap(this, l_miniGeographicMap);
         var l_miniTiledLayer: i64 = jm_getAllBinaryTiledLayer_0(BaseRaceTrackGeographicMap__uget_miniGeographicMap(this));
         if jexc != 0 { return 0; }
-        if jt(jb(jm_getColumns_0(l_miniTiledLayer) != jm_getColumns_0(jm_getGeographicMapCellPositionFactory_0(this)))) {
+        let jcond_N70879: i64 = jb(jm_getColumns_0(l_miniTiledLayer) != jm_getColumns_0(jm_getGeographicMapCellPositionFactory_0(this)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70879) {
             var l_error: i64 = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("RaceTrackMap has incorrect Mini Map columns: ")), jm_getColumns_0(l_miniTiledLayer)), jr_str(" != ")), jm_getColumns_0(jm_getGeographicMapCellPositionFactory_0(this))));
             if jexc != 0 { return 0; }
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
@@ -55,7 +60,9 @@ recursive fn BaseRaceTrackGeographicMap__init_7(this: i64, p_raceTrackInfo: i64,
             jthrow(Exception__new_1(l_error));
             if jexc != 0 { return 0; }
         }
-        if jt(jb(jm_getRows_0(l_miniTiledLayer) != jm_getRows_0(jm_getGeographicMapCellPositionFactory_0(this)))) {
+        let jcond_N71268: i64 = jb(jm_getRows_0(l_miniTiledLayer) != jm_getRows_0(jm_getGeographicMapCellPositionFactory_0(this)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71268) {
             var l_error: i64 = jr_str("RaceTrackMap has incorrect Mini Map rows");
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
@@ -68,70 +75,85 @@ recursive fn BaseRaceTrackGeographicMap__init_7(this: i64, p_raceTrackInfo: i64,
 }
 recursive fn BaseRaceTrackGeographicMap__new_7(p_raceTrackInfo: i64, p_raceTrackData: i64, p_tiledLayer: i64, p_miniGeographicMap: i64, p_geographicMapCellPositionFactoryInterface: i64, p_geographicMapCellPositionBaseFactory: i64, p_geographicMapCellTypeFactory: i64) -> i64 {
     BaseRaceTrackGeographicMap__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BaseRaceTrackGeographicMap, jsize_BaseRaceTrackGeographicMap);
     BaseRaceTrackGeographicMap__init_7(this, p_raceTrackInfo, p_raceTrackData, p_tiledLayer, p_miniGeographicMap, p_geographicMapCellPositionFactoryInterface, p_geographicMapCellPositionBaseFactory, p_geographicMapCellTypeFactory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BaseRaceTrackGeographicMap__uget_raceTrackInfo(this);
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(this: i64, p_aRaceTrackInfo: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_aRaceTrackInfo: i64 = p_aRaceTrackInfo;
         BaseRaceTrackGeographicMap__uset_raceTrackInfo(this, l_aRaceTrackInfo);
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO(this: i64, p_miniBasicGeographicMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_miniBasicGeographicMap: i64 = p_miniBasicGeographicMap;
         BaseRaceTrackGeographicMap__uset_miniGeographicMap(this, l_miniBasicGeographicMap);
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__m_getMiniBasicGeographicMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BaseRaceTrackGeographicMap__uget_miniGeographicMap(this);
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__m_getRaceTrackData_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BaseRaceTrackGeographicMap__uget_raceTrackData(this);
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO(this: i64, p_raceTrackData: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_raceTrackData: i64 = p_raceTrackData;
         BaseRaceTrackGeographicMap__uset_raceTrackData(this, l_raceTrackData);
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__m_getId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicGeographicMap__m_getId_0(this);
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicGeographicMap__m_getName_0(this);
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__m_reset_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         BasicGeographicMap__m_reset_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicGeographicMap__m_getAllBinaryTiledLayer_0(this);
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this: i64, p_cellTypeId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cellTypeId: i64 = p_cellTypeId;
         return BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this, l_cellTypeId);
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(this: i64, p_cellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cellPosition: i64 = p_cellPosition;
         return BasicGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition);
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicGeographicMap__m_getForegroundBasicColor_0(this);
     return 0;
 }
 recursive fn BaseRaceTrackGeographicMap__m_getBackgroundBasicColor_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicGeographicMap__m_getBackgroundBasicColor_0(this);
     return 0;
 }

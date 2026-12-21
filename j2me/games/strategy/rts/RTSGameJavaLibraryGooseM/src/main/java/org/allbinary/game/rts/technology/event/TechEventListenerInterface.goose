@@ -18,7 +18,7 @@
 // jabstract TechEventListenerInterface onTechEvent_1
 var TechEventListenerInterface__sinit: i64 = 0;
 recursive fn TechEventListenerInterface__clinit() -> i64 {
-    if TechEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TechEventListenerInterface__sinit != 0 { return 0; }
     TechEventListenerInterface__sinit = 1;
     return 0;
 }

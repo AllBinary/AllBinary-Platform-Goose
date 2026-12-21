@@ -18,30 +18,35 @@
 // jclass NoImageComparatorConstraints extends ImageComparatorConstraints
 var NoImageComparatorConstraints__sinit: i64 = 0;
 recursive fn NoImageComparatorConstraints__clinit() -> i64 {
-    if NoImageComparatorConstraints__sinit != 0 { return 0; }
+    if jexc != 0 || NoImageComparatorConstraints__sinit != 0 { return 0; }
     NoImageComparatorConstraints__sinit = 1;
     ImageComparatorConstraints__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoImageComparatorConstraints__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NoImageComparatorConstraints__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ImageComparatorConstraints__init_1(this, 1);
         if jexc != 0 { return 0; }
         NoImageComparatorConstraints__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setMaxNonMatchingPixelDeltas_1__hI(this, Integer__sget_MAX_VALUE());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoImageComparatorConstraints__new_0() -> i64 {
     NoImageComparatorConstraints__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoImageComparatorConstraints, jsize_NoImageComparatorConstraints);
     NoImageComparatorConstraints__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoImageComparatorConstraints__m_isColorAllowed_3__pIOO(this: i64, p_frame: i64, p_point: i64, p_color: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_frame: i64 = p_frame;
     var l_point: i64 = p_point;
     var l_color: i64 = p_color;
@@ -49,6 +54,7 @@ recursive fn NoImageComparatorConstraints__m_isColorAllowed_3__pIOO(this: i64, p
     return 0;
 }
 recursive fn NoImageComparatorConstraints__m_isImageValid_1__pO(this: i64, p_bufferedImage: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
         return 1;
     return 0;

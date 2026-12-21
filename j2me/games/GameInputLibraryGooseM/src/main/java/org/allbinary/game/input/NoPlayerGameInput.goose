@@ -19,12 +19,13 @@
 var NoPlayerGameInput__sinit: i64 = 0;
 var NoPlayerGameInput__sv_SINGLETON: i64 = 0;
 recursive fn NoPlayerGameInput__sget_SINGLETON() -> i64 { NoPlayerGameInput__clinit(); return NoPlayerGameInput__sv_SINGLETON; }
-recursive fn NoPlayerGameInput__sset_SINGLETON(v: i64) -> i64 { NoPlayerGameInput__clinit(); NoPlayerGameInput__sv_SINGLETON = v; return v; }
+recursive fn NoPlayerGameInput__sset_SINGLETON(v: i64) -> i64 { NoPlayerGameInput__clinit(); if jexc != 0 { return 0; } NoPlayerGameInput__sv_SINGLETON = v; return v; }
 recursive fn NoPlayerGameInput__clinit() -> i64 {
-    if NoPlayerGameInput__sinit != 0 { return 0; }
+    if jexc != 0 || NoPlayerGameInput__sinit != 0 { return 0; }
     NoPlayerGameInput__sinit = 1;
     PlayerGameInput__clinit();
-    NoPlayerGameInput__sv_SINGLETON = NoPlayerGameInput__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = NoPlayerGameInput__new_0(); if jexc != 0 { return 0; } NoPlayerGameInput__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn NoPlayerGameInput__initFields(this: i64) -> i64 {
@@ -32,27 +33,33 @@ recursive fn NoPlayerGameInput__initFields(this: i64) -> i64 {
 }
 recursive fn NoPlayerGameInput__s_getInstance_0() -> i64 {
     NoPlayerGameInput__clinit();
+    if jexc != 0 { return 0; }
         return NoPlayerGameInput__sget_SINGLETON();
     return 0;
 }
 recursive fn NoPlayerGameInput__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), (-1));
         if jexc != 0 { return 0; }
         NoPlayerGameInput__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoPlayerGameInput__new_0() -> i64 {
     NoPlayerGameInput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoPlayerGameInput, jsize_NoPlayerGameInput);
     NoPlayerGameInput__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoPlayerGameInput__m_onDownGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
 recursive fn NoPlayerGameInput__m_onUpGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }

@@ -19,9 +19,10 @@
 // jfield SmallInsert logUtil commonStrings fileName string
 var SmallInsert__sinit: i64 = 0;
 recursive fn SmallInsert__clinit() -> i64 {
-    if SmallInsert__sinit != 0 { return 0; }
+    if jexc != 0 || SmallInsert__sinit != 0 { return 0; }
     SmallInsert__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SmallInsert__initFields(this: i64) -> i64 {
@@ -32,10 +33,12 @@ recursive fn SmallInsert__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SmallInsert__init_1(this: i64, p_fileName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fileName: i64 = p_fileName;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     SmallInsert__initFields(this);
+    if jexc != 0 { return 0; }
         SmallInsert__uset_fileName(this, l_fileName);
         SmallInsert__uset_string(this, jm_readAsString_1__hS(AbFileSystem__s_getInstance_0(), l_fileName));
         if jexc != 0 { return 0; }
@@ -43,12 +46,14 @@ recursive fn SmallInsert__init_1(this: i64, p_fileName: i64) -> i64 {
 }
 recursive fn SmallInsert__new_1(p_fileName: i64) -> i64 {
     SmallInsert__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SmallInsert, jsize_SmallInsert);
     SmallInsert__init_1(this, p_fileName);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SmallInsert__m_atBeginning_1__pS(this: i64, p_text: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_text: i64 = p_text;
         loop {
             var l_idFile: i64 = FileOutputStream__new_1(SmallInsert__uget_fileName(this));
@@ -63,8 +68,10 @@ recursive fn SmallInsert__m_atBeginning_1__pS(this: i64, p_text: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(SmallInsert__uget_logUtil(this), jgetf_EXCEPTION(SmallInsert__uget_commonStrings(this)), this, jr_str("insertAtBeginning"), l_e);
+            let jcond_N69436: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N69436) {
+                jm_put_4__hSOSO(SmallInsert__uget_logUtil(this), jgetf_EXCEPTION(SmallInsert__uget_commonStrings(this)), this, jr_str("insertAtBeginning"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -73,6 +80,7 @@ recursive fn SmallInsert__m_atBeginning_1__pS(this: i64, p_text: i64) -> i64 {
     return 0;
 }
 recursive fn SmallInsert__m_after_2__pSS(this: i64, p_text: i64, p_after: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_text: i64 = p_text;
     var l_after: i64 = p_after;
         loop {
@@ -83,7 +91,7 @@ recursive fn SmallInsert__m_after_2__pSS(this: i64, p_text: i64, p_after: i64) -
                 if jexc != 0 { break; }
                 return 0;
             }
-            l_index = ji(l_index + jm_length_0(l_after));
+            jasg(l_index, ji(l_index + jm_length_0(l_after)));
             if jexc != 0 { break; }
             var l_start: i64 = jm_substring_2__hII(SmallInsert__uget_string(this), 0, l_index);
             if jexc != 0 { break; }
@@ -105,8 +113,10 @@ recursive fn SmallInsert__m_after_2__pSS(this: i64, p_text: i64, p_after: i64) -
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(SmallInsert__uget_logUtil(this), jgetf_EXCEPTION(SmallInsert__uget_commonStrings(this)), this, jr_str("after"), l_e);
+            let jcond_N70331: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70331) {
+                jm_put_4__hSOSO(SmallInsert__uget_logUtil(this), jgetf_EXCEPTION(SmallInsert__uget_commonStrings(this)), this, jr_str("after"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -115,6 +125,7 @@ recursive fn SmallInsert__m_after_2__pSS(this: i64, p_text: i64, p_after: i64) -
     return 0;
 }
 recursive fn SmallInsert__m_atEnd_1__pS(this: i64, p_text: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_text: i64 = p_text;
         loop {
             var l_idFile: i64 = FileOutputStream__new_1(SmallInsert__uget_fileName(this));
@@ -129,8 +140,10 @@ recursive fn SmallInsert__m_atEnd_1__pS(this: i64, p_text: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(SmallInsert__uget_logUtil(this), jgetf_EXCEPTION(SmallInsert__uget_commonStrings(this)), this, jr_str("insertAtEnd"), l_e);
+            let jcond_N70769: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70769) {
+                jm_put_4__hSOSO(SmallInsert__uget_logUtil(this), jgetf_EXCEPTION(SmallInsert__uget_commonStrings(this)), this, jr_str("insertAtEnd"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;

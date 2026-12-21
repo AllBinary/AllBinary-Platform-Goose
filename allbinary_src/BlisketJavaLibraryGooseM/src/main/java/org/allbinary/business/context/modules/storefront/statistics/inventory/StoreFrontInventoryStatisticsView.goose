@@ -19,30 +19,35 @@
 // jfield StoreFrontInventoryStatisticsView storeFrontInventoryStatisticsInterface
 var StoreFrontInventoryStatisticsView__sinit: i64 = 0;
 recursive fn StoreFrontInventoryStatisticsView__clinit() -> i64 {
-    if StoreFrontInventoryStatisticsView__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontInventoryStatisticsView__sinit != 0 { return 0; }
     StoreFrontInventoryStatisticsView__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreFrontInventoryStatisticsView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreFrontInventoryStatisticsView__init_1(this: i64, p_storeFrontInventoryStatisticsInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeFrontInventoryStatisticsInterface: i64 = p_storeFrontInventoryStatisticsInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     StoreFrontInventoryStatisticsView__initFields(this);
+    if jexc != 0 { return 0; }
         StoreFrontInventoryStatisticsView__uset_storeFrontInventoryStatisticsInterface(this, l_storeFrontInventoryStatisticsInterface);
     return 0;
 }
 recursive fn StoreFrontInventoryStatisticsView__new_1(p_storeFrontInventoryStatisticsInterface: i64) -> i64 {
     StoreFrontInventoryStatisticsView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreFrontInventoryStatisticsView, jsize_StoreFrontInventoryStatisticsView);
     StoreFrontInventoryStatisticsView__init_1(this, p_storeFrontInventoryStatisticsInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StoreFrontInventoryStatisticsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMap_0(StoreFrontInventoryStatisticsView__uget_storeFrontInventoryStatisticsInterface(this));
         if jexc != 0 { return 0; }

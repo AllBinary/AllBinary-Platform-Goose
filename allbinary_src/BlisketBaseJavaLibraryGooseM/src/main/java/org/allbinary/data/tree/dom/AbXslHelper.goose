@@ -19,24 +19,27 @@
 var AbXslHelper__sinit: i64 = 0;
 var AbXslHelper__sv_instance: i64 = 0;
 recursive fn AbXslHelper__sget_instance() -> i64 { AbXslHelper__clinit(); return AbXslHelper__sv_instance; }
-recursive fn AbXslHelper__sset_instance(v: i64) -> i64 { AbXslHelper__clinit(); AbXslHelper__sv_instance = v; return v; }
+recursive fn AbXslHelper__sset_instance(v: i64) -> i64 { AbXslHelper__clinit(); if jexc != 0 { return 0; } AbXslHelper__sv_instance = v; return v; }
 recursive fn AbXslHelper__clinit() -> i64 {
-    if AbXslHelper__sinit != 0 { return 0; }
+    if jexc != 0 || AbXslHelper__sinit != 0 { return 0; }
     AbXslHelper__sinit = 1;
     Object__clinit();
-    AbXslHelper__sv_instance = AbXslHelper__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = AbXslHelper__new_0(); if jexc != 0 { return 0; } AbXslHelper__sv_instance = jv; }
     return 0;
 }
 recursive fn AbXslHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AbXslHelper__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return AbXslHelper__initFields(this);
 }
 recursive fn AbXslHelper__new_0() -> i64 {
     AbXslHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AbXslHelper, jsize_AbXslHelper);
     AbXslHelper__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,28 +47,32 @@ recursive fn AbXslHelper__new_0() -> i64 {
 }
 recursive fn AbXslHelper__s_getInstance_0() -> i64 {
     AbXslHelper__clinit();
+    if jexc != 0 { return 0; }
         return AbXslHelper__sget_instance();
     return 0;
 }
 recursive fn AbXslHelper__m_translate_2__pOO__xAbFile_AbFile(this: i64, p_xslFile: i64, p_xmlFile: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_xslFile: i64 = p_xslFile;
     var l_xmlFile: i64 = p_xmlFile;
         return jm_translate_2__hSS(this, jm_getAbsolutePath_0(l_xslFile), jm_getAbsolutePath_0(l_xmlFile));
     return 0;
 }
 recursive fn AbXslHelper__m_translate_2__pOO__xAbPath_AbPath(this: i64, p_xslPath: i64, p_xmlPath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_xslPath: i64 = p_xslPath;
     var l_xmlPath: i64 = p_xmlPath;
         return jm_translate_2__hSS(this, jm_getPath_0(l_xslPath), jm_getPath_0(l_xmlPath));
     return 0;
 }
 recursive fn AbXslHelper__m_translate_2__pSS(this: i64, p_xsltFilePath: i64, p_xmlFilePath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_xsltFilePath: i64 = p_xsltFilePath;
     var l_xmlFilePath: i64 = p_xmlFilePath;
         loop {
             var l_outputStream: i64 = ByteArrayOutputStream__new_0();
             if jexc != 0 { break; }
-            return jm_toString_0(jm_translate_3__hOOO(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream)));
+            if true { let jrv: i64 = jm_toString_0(jm_translate_3__hOOO(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream))); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {

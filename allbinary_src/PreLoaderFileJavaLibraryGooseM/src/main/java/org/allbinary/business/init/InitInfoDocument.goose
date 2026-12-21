@@ -19,22 +19,26 @@
 // jfield InitInfoDocument initInfoDocument
 var InitInfoDocument__sinit: i64 = 0;
 recursive fn InitInfoDocument__clinit() -> i64 {
-    if InitInfoDocument__sinit != 0 { return 0; }
+    if jexc != 0 || InitInfoDocument__sinit != 0 { return 0; }
     InitInfoDocument__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InitInfoDocument__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InitInfoDocument__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     InitInfoDocument__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InitInfoDocument__new_0() -> i64 {
     InitInfoDocument__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InitInfoDocument, jsize_InitInfoDocument);
     InitInfoDocument__init_0(this);
     if jexc != 0 { return 0; }

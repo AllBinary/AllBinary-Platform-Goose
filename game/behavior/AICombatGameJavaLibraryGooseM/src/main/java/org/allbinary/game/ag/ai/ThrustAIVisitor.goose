@@ -19,9 +19,10 @@
 // jfield ThrustAIVisitor logUtil TRUE
 var ThrustAIVisitor__sinit: i64 = 0;
 recursive fn ThrustAIVisitor__clinit() -> i64 {
-    if ThrustAIVisitor__sinit != 0 { return 0; }
+    if jexc != 0 || ThrustAIVisitor__sinit != 0 { return 0; }
     ThrustAIVisitor__sinit = 1;
     Visitor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ThrustAIVisitor__initFields(this: i64) -> i64 {
@@ -32,23 +33,27 @@ recursive fn ThrustAIVisitor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ThrustAIVisitor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Visitor__init_0(this);
     if jexc != 0 { return 0; }
     ThrustAIVisitor__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ThrustAIVisitor__new_0() -> i64 {
     ThrustAIVisitor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ThrustAIVisitor, jsize_ThrustAIVisitor);
     ThrustAIVisitor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ThrustAIVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         loop {
             var l_basicAI: i64 = l_anyType;
-            jm_processKeyAI_1__hU(l_basicAI, Canvas__sget_UP());
+            jm_processKeyAI_1__hI(l_basicAI, Canvas__sget_UP());
             if jexc != 0 { break; }
             break;
         }
@@ -57,7 +62,7 @@ recursive fn ThrustAIVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(ThrustAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e);
+            jm_put_4__hSOSO(ThrustAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

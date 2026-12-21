@@ -31,7 +31,7 @@
 // jabstract AdvertisementSearchInterface setSearchParams_1
 var AdvertisementSearchInterface__sinit: i64 = 0;
 recursive fn AdvertisementSearchInterface__clinit() -> i64 {
-    if AdvertisementSearchInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementSearchInterface__sinit != 0 { return 0; }
     AdvertisementSearchInterface__sinit = 1;
     return 0;
 }

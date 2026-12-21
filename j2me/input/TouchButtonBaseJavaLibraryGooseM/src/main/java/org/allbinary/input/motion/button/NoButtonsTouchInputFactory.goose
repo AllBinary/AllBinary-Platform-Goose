@@ -19,24 +19,27 @@
 var NoButtonsTouchInputFactory__sinit: i64 = 0;
 var NoButtonsTouchInputFactory__sv_instance: i64 = 0;
 recursive fn NoButtonsTouchInputFactory__sget_instance() -> i64 { NoButtonsTouchInputFactory__clinit(); return NoButtonsTouchInputFactory__sv_instance; }
-recursive fn NoButtonsTouchInputFactory__sset_instance(v: i64) -> i64 { NoButtonsTouchInputFactory__clinit(); NoButtonsTouchInputFactory__sv_instance = v; return v; }
+recursive fn NoButtonsTouchInputFactory__sset_instance(v: i64) -> i64 { NoButtonsTouchInputFactory__clinit(); if jexc != 0 { return 0; } NoButtonsTouchInputFactory__sv_instance = v; return v; }
 recursive fn NoButtonsTouchInputFactory__clinit() -> i64 {
-    if NoButtonsTouchInputFactory__sinit != 0 { return 0; }
+    if jexc != 0 || NoButtonsTouchInputFactory__sinit != 0 { return 0; }
     NoButtonsTouchInputFactory__sinit = 1;
     Object__clinit();
-    NoButtonsTouchInputFactory__sv_instance = BaseTouchInput__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = BaseTouchInput__new_0(); if jexc != 0 { return 0; } NoButtonsTouchInputFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn NoButtonsTouchInputFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NoButtonsTouchInputFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return NoButtonsTouchInputFactory__initFields(this);
 }
 recursive fn NoButtonsTouchInputFactory__new_0() -> i64 {
     NoButtonsTouchInputFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoButtonsTouchInputFactory, jsize_NoButtonsTouchInputFactory);
     NoButtonsTouchInputFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,6 +47,7 @@ recursive fn NoButtonsTouchInputFactory__new_0() -> i64 {
 }
 recursive fn NoButtonsTouchInputFactory__s_getInstance_0() -> i64 {
     NoButtonsTouchInputFactory__clinit();
+    if jexc != 0 { return 0; }
         return NoButtonsTouchInputFactory__sget_instance();
     return 0;
 }

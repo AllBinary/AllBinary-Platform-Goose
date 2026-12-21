@@ -21,7 +21,7 @@
 // jabstract AdvertisementImageInterface getTwoDimensionalConstraint_0
 var AdvertisementImageInterface__sinit: i64 = 0;
 recursive fn AdvertisementImageInterface__clinit() -> i64 {
-    if AdvertisementImageInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementImageInterface__sinit != 0 { return 0; }
     AdvertisementImageInterface__sinit = 1;
     return 0;
 }

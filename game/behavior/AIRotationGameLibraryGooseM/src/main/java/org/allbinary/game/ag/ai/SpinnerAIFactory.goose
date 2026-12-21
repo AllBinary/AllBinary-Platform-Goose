@@ -18,27 +18,31 @@
 // jclass SpinnerAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var SpinnerAIFactory__sinit: i64 = 0;
 recursive fn SpinnerAIFactory__clinit() -> i64 {
-    if SpinnerAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 || SpinnerAIFactory__sinit != 0 { return 0; }
     SpinnerAIFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SpinnerAIFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SpinnerAIFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return SpinnerAIFactory__initFields(this);
 }
 recursive fn SpinnerAIFactory__new_0() -> i64 {
     SpinnerAIFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SpinnerAIFactory, jsize_SpinnerAIFactory);
     SpinnerAIFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SpinnerAIFactory__m_getInstance_3__pOOO(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashtable: i64 = p_hashtable;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;

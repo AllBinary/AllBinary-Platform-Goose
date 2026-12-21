@@ -19,9 +19,10 @@
 // jfield AllBinaryHTMLImageRotationAnimation imageRotationUtil imageModifierUtil originalImage twoImages canvasSurfaceArray imageToShow bufferedImageIndex alphaProcessor
 var AllBinaryHTMLImageRotationAnimation__sinit: i64 = 0;
 recursive fn AllBinaryHTMLImageRotationAnimation__clinit() -> i64 {
-    if AllBinaryHTMLImageRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || AllBinaryHTMLImageRotationAnimation__sinit != 0 { return 0; }
     AllBinaryHTMLImageRotationAnimation__sinit = 1;
     ImageBaseRotationAnimation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryHTMLImageRotationAnimation__initFields(this: i64) -> i64 {
@@ -38,6 +39,7 @@ recursive fn AllBinaryHTMLImageRotationAnimation__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AllBinaryHTMLImageRotationAnimation__init_5(this: i64, p_originalImage: i64, p_image: i64, p_angleInfo: i64, p_totalAngle: i64, p_animationBehavior: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_originalImage: i64 = p_originalImage;
     var l_image: i64 = p_image;
     var l_angleInfo: i64 = p_angleInfo;
@@ -46,6 +48,7 @@ recursive fn AllBinaryHTMLImageRotationAnimation__init_5(this: i64, p_originalIm
         ImageBaseRotationAnimation__init_4(this, l_image, l_angleInfo, l_totalAngle, l_animationBehavior);
         if jexc != 0 { return 0; }
         AllBinaryHTMLImageRotationAnimation__initFields(this);
+        if jexc != 0 { return 0; }
         AllBinaryHTMLImageRotationAnimation__uset_originalImage(this, l_originalImage);
         AllBinaryHTMLImageRotationAnimation__uset_imageToShow(this, l_image);
         jr_aset(AllBinaryHTMLImageRotationAnimation__uget_twoImages(this), 0, l_image);
@@ -60,12 +63,14 @@ recursive fn AllBinaryHTMLImageRotationAnimation__init_5(this: i64, p_originalIm
 }
 recursive fn AllBinaryHTMLImageRotationAnimation__new_5(p_originalImage: i64, p_image: i64, p_angleInfo: i64, p_totalAngle: i64, p_animationBehavior: i64) -> i64 {
     AllBinaryHTMLImageRotationAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AllBinaryHTMLImageRotationAnimation, jsize_AllBinaryHTMLImageRotationAnimation);
     AllBinaryHTMLImageRotationAnimation__init_5(this, p_originalImage, p_image, p_angleInfo, p_totalAngle, p_animationBehavior);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO(this: i64, p_image: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
         var l_htmlImage: i64 = l_image;
         var l_canvasImage: i64 = jm_getImage_0(l_htmlImage);
@@ -82,9 +87,12 @@ recursive fn AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO(this:
     return 0;
 }
 recursive fn AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         var l_changed: i64 = 0;
-        if jt(jb(jt(jb(jm_getBasicColorP_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))))) {
+        let jcond_N80520: i64 = jb(jt(jb(jm_getBasicColorP_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N80520) {
             l_changed = 1;
         }
         ImageBaseRotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
@@ -96,6 +104,7 @@ recursive fn AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO(this: i
     return 0;
 }
 recursive fn AllBinaryHTMLImageRotationAnimation__m_setAlpha_1__pI(this: i64, p_alpha: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_alpha: i64 = p_alpha;
         var l_changed: i64 = 0;
         if jt(jb(AllBinaryHTMLImageRotationAnimation__uget_alphaP(this) != l_alpha)) {
@@ -112,6 +121,7 @@ recursive fn AllBinaryHTMLImageRotationAnimation__m_setAlpha_1__pI(this: i64, p_
     return 0;
 }
 recursive fn AllBinaryHTMLImageRotationAnimation__m_nextRotation_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ImageBaseRotationAnimation__m_nextRotation_0(this);
         if jexc != 0 { return 0; }
         jm_updateImage_0(this);
@@ -119,6 +129,7 @@ recursive fn AllBinaryHTMLImageRotationAnimation__m_nextRotation_0(this: i64) ->
     return 0;
 }
 recursive fn AllBinaryHTMLImageRotationAnimation__m_previousRotation_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ImageBaseRotationAnimation__m_previousRotation_0(this);
         if jexc != 0 { return 0; }
         jm_updateImage_0(this);
@@ -126,13 +137,14 @@ recursive fn AllBinaryHTMLImageRotationAnimation__m_previousRotation_0(this: i64
     return 0;
 }
 recursive fn AllBinaryHTMLImageRotationAnimation__m_updateImage_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_canvasSurface: i64 = jr_aget(AllBinaryHTMLImageRotationAnimation__uget_canvasSurfaceArray(this), AllBinaryHTMLImageRotationAnimation__uget_bufferedImageIndex(this));
         if jexc != 0 { return 0; }
         jm_save_0(l_canvasSurface);
         if jexc != 0 { return 0; }
         jm_rotateImageCanvasSurfaceClear_4__hOOOI(AllBinaryHTMLImageRotationAnimation__uget_imageRotationUtil(this), AllBinaryHTMLImageRotationAnimation__uget_originalImage(this), jr_aget(AllBinaryHTMLImageRotationAnimation__uget_twoImages(this), AllBinaryHTMLImageRotationAnimation__uget_bufferedImageIndex(this)), l_canvasSurface, ji(jm_getAngle_0(AllBinaryHTMLImageRotationAnimation__uget_angleInfo(this)) + 90));
         if jexc != 0 { return 0; }
-        jm_setAlpha_4__hOOOU(AllBinaryHTMLImageRotationAnimation__uget_alphaProcessor(this), AllBinaryHTMLImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryHTMLImageRotationAnimation__uget_originalImage(this), jr_aget(AllBinaryHTMLImageRotationAnimation__uget_twoImages(this), AllBinaryHTMLImageRotationAnimation__uget_bufferedImageIndex(this)), AllBinaryHTMLImageRotationAnimation__uget_alphaP(this));
+        jm_setAlpha_4__hOOOI(AllBinaryHTMLImageRotationAnimation__uget_alphaProcessor(this), AllBinaryHTMLImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryHTMLImageRotationAnimation__uget_originalImage(this), jr_aget(AllBinaryHTMLImageRotationAnimation__uget_twoImages(this), AllBinaryHTMLImageRotationAnimation__uget_bufferedImageIndex(this)), AllBinaryHTMLImageRotationAnimation__uget_alphaP(this));
         if jexc != 0 { return 0; }
         jm_drawImage_3__hOOO(AllBinaryHTMLImageRotationAnimation__uget_imageRotationUtil(this), AllBinaryHTMLImageRotationAnimation__uget_originalImage(this), AllBinaryHTMLImageRotationAnimation__uget_imageToShow(this), l_canvasSurface);
         if jexc != 0 { return 0; }
@@ -143,6 +155,7 @@ recursive fn AllBinaryHTMLImageRotationAnimation__m_updateImage_0(this: i64) -> 
     return 0;
 }
 recursive fn AllBinaryHTMLImageRotationAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         ImageBaseRotationAnimation__m_setFrame_1__hI(this, l_index);
         if jexc != 0 { return 0; }
@@ -151,6 +164,7 @@ recursive fn AllBinaryHTMLImageRotationAnimation__m_setFrame_1__pI(this: i64, p_
     return 0;
 }
 recursive fn AllBinaryHTMLImageRotationAnimation__m_swap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         AllBinaryHTMLImageRotationAnimation__uset_imageToShow(this, jr_aget(AllBinaryHTMLImageRotationAnimation__uget_twoImages(this), AllBinaryHTMLImageRotationAnimation__uget_bufferedImageIndex(this)));
         if jexc != 0 { return 0; }
         if jt(jb(AllBinaryHTMLImageRotationAnimation__uget_bufferedImageIndex(this) == 0)) {
@@ -161,10 +175,11 @@ recursive fn AllBinaryHTMLImageRotationAnimation__m_swap_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_drawImage_4__hOIIU(l_graphics, AllBinaryHTMLImageRotationAnimation__uget_imageToShow(this), l_x, l_y, AllBinaryHTMLImageRotationAnimation__uget_anchor(this));
+        jm_drawImage_4__hOIII(l_graphics, AllBinaryHTMLImageRotationAnimation__uget_imageToShow(this), l_x, l_y, AllBinaryHTMLImageRotationAnimation__uget_anchor(this));
         if jexc != 0 { return 0; }
     return 0;
 }

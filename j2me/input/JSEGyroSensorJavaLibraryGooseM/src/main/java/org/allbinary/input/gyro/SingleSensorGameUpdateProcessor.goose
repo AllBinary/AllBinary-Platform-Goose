@@ -19,9 +19,10 @@
 // jfield SingleSensorGameUpdateProcessor accelerometerSensorUpdateProcessor gyroSensorUpdateProcessor
 var SingleSensorGameUpdateProcessor__sinit: i64 = 0;
 recursive fn SingleSensorGameUpdateProcessor__clinit() -> i64 {
-    if SingleSensorGameUpdateProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || SingleSensorGameUpdateProcessor__sinit != 0 { return 0; }
     SingleSensorGameUpdateProcessor__sinit = 1;
     SensorGameUpdateProcessor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SingleSensorGameUpdateProcessor__initFields(this: i64) -> i64 {
@@ -32,24 +33,28 @@ recursive fn SingleSensorGameUpdateProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SingleSensorGameUpdateProcessor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     SensorGameUpdateProcessor__init_0(this);
     if jexc != 0 { return 0; }
     return SingleSensorGameUpdateProcessor__initFields(this);
 }
 recursive fn SingleSensorGameUpdateProcessor__new_0() -> i64 {
     SingleSensorGameUpdateProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SingleSensorGameUpdateProcessor, jsize_SingleSensorGameUpdateProcessor);
     SingleSensorGameUpdateProcessor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SingleSensorGameUpdateProcessor__m_process_1__pO(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         jm_setNoSensors_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
     return 0;
 }

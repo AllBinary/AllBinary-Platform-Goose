@@ -19,15 +19,17 @@
 // jfield NumberOnOwnGroupSequenceAI numberOnSameTeam
 var NumberOnOwnGroupSequenceAI__sinit: i64 = 0;
 recursive fn NumberOnOwnGroupSequenceAI__clinit() -> i64 {
-    if NumberOnOwnGroupSequenceAI__sinit != 0 { return 0; }
+    if jexc != 0 || NumberOnOwnGroupSequenceAI__sinit != 0 { return 0; }
     NumberOnOwnGroupSequenceAI__sinit = 1;
     SequenceAI__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NumberOnOwnGroupSequenceAI__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NumberOnOwnGroupSequenceAI__init_4(this: i64, p_numberOnSameTeam: i64, p_artificialIntelligenceInterface: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_numberOnSameTeam: i64 = p_numberOnSameTeam;
     var l_artificialIntelligenceInterface: i64 = p_artificialIntelligenceInterface;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
@@ -35,26 +37,33 @@ recursive fn NumberOnOwnGroupSequenceAI__init_4(this: i64, p_numberOnSameTeam: i
         SequenceAI__init_3(this, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput);
         if jexc != 0 { return 0; }
         NumberOnOwnGroupSequenceAI__initFields(this);
+        if jexc != 0 { return 0; }
         NumberOnOwnGroupSequenceAI__uset_numberOnSameTeam(this, l_numberOnSameTeam);
     return 0;
 }
 recursive fn NumberOnOwnGroupSequenceAI__new_4(p_numberOnSameTeam: i64, p_artificialIntelligenceInterface: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
     NumberOnOwnGroupSequenceAI__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NumberOnOwnGroupSequenceAI, jsize_NumberOnOwnGroupSequenceAI);
     NumberOnOwnGroupSequenceAI__init_4(this, p_numberOnSameTeam, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NumberOnOwnGroupSequenceAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         var l_layerInterface: i64 = jm_getOwnerLayerInterface_0(this);
         if jexc != 0 { return 0; }
         var l_index: i64 = jm_getIndex_0(this);
         if jexc != 0 { return 0; }
-        if jt(jb(jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index)) {
+        let jcond_N70609: i64 = jb(jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70609) {
             var l_size: i64 = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface);
             if jexc != 0 { return 0; }
-            if jt(jb(jm_intValue_0(jr_aget(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this), l_index)) > l_size)) {
+            let jcond_N70731: i64 = jb(jm_intValue_0(jr_aget(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this), l_index)) > l_size);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70731) {
                 jm_next_0(this);
                 if jexc != 0 { return 0; }
             }

@@ -19,9 +19,10 @@
 // jfield PooledImageArrayRotationAnimationFactory allBinaryImageRotationAnimationInfo animationBehaviorFactory
 var PooledImageArrayRotationAnimationFactory__sinit: i64 = 0;
 recursive fn PooledImageArrayRotationAnimationFactory__clinit() -> i64 {
-    if PooledImageArrayRotationAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || PooledImageArrayRotationAnimationFactory__sinit != 0 { return 0; }
     PooledImageArrayRotationAnimationFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PooledImageArrayRotationAnimationFactory__initFields(this: i64) -> i64 {
@@ -31,6 +32,7 @@ recursive fn PooledImageArrayRotationAnimationFactory__initFields(this: i64) -> 
 }
 recursive fn PooledImageArrayRotationAnimationFactory__s_createFactory_2__pOO(p_image: i64, p_animationBehaviorFactory: i64) -> i64 {
     PooledImageArrayRotationAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
         var l_totalAngle: i64 = jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0());
@@ -42,6 +44,7 @@ recursive fn PooledImageArrayRotationAnimationFactory__s_createFactory_2__pOO(p_
 }
 recursive fn PooledImageArrayRotationAnimationFactory__s_createDXY_4__pOIIO(p_image: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
     PooledImageArrayRotationAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
@@ -54,6 +57,7 @@ recursive fn PooledImageArrayRotationAnimationFactory__s_createDXY_4__pOIIO(p_im
     return 0;
 }
 recursive fn PooledImageArrayRotationAnimationFactory__init_7(this: i64, p_image: i64, p_width: i64, p_height: i64, p_dx: i64, p_dy: i64, p_angleIncrement: i64, p_animationBehaviorFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -64,6 +68,7 @@ recursive fn PooledImageArrayRotationAnimationFactory__init_7(this: i64, p_image
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PooledImageArrayRotationAnimationFactory__initFields(this);
+    if jexc != 0 { return 0; }
         PooledImageArrayRotationAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory);
         var l_totalAngle: i64 = jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -75,17 +80,20 @@ recursive fn PooledImageArrayRotationAnimationFactory__init_7(this: i64, p_image
 }
 recursive fn PooledImageArrayRotationAnimationFactory__new_7(p_image: i64, p_width: i64, p_height: i64, p_dx: i64, p_dy: i64, p_angleIncrement: i64, p_animationBehaviorFactory: i64) -> i64 {
     PooledImageArrayRotationAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PooledImageArrayRotationAnimationFactory, jsize_PooledImageArrayRotationAnimationFactory);
     PooledImageArrayRotationAnimationFactory__init_7(this, p_image, p_width, p_height, p_dx, p_dy, p_angleIncrement, p_animationBehaviorFactory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_instanceId: i64 = p_instanceId;
-        return AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__hOU(PooledImageArrayRotationAnimationFactory__uget_allBinaryImageRotationAnimationInfo(this), jm_getOrCreateInstance_0(PooledImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this)));
+        return AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__hOO(PooledImageArrayRotationAnimationFactory__uget_allBinaryImageRotationAnimationInfo(this), jm_getOrCreateInstance_0(PooledImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this)));
     return 0;
 }
 recursive fn PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }

@@ -18,7 +18,7 @@
 // jinterface MediaInterface
 var MediaInterface__sinit: i64 = 0;
 recursive fn MediaInterface__clinit() -> i64 {
-    if MediaInterface__sinit != 0 { return 0; }
+    if jexc != 0 || MediaInterface__sinit != 0 { return 0; }
     MediaInterface__sinit = 1;
     return 0;
 }

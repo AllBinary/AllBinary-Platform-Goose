@@ -23,7 +23,7 @@
 // jabstract SecuredNativeLibraryInterface getName_0
 var SecuredNativeLibraryInterface__sinit: i64 = 0;
 recursive fn SecuredNativeLibraryInterface__clinit() -> i64 {
-    if SecuredNativeLibraryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || SecuredNativeLibraryInterface__sinit != 0 { return 0; }
     SecuredNativeLibraryInterface__sinit = 1;
     return 0;
 }

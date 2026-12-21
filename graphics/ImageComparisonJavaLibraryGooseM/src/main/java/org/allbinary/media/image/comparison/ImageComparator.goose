@@ -19,30 +19,35 @@
 // jfield ImageComparator imageComparatorConstraintsInterface
 var ImageComparator__sinit: i64 = 0;
 recursive fn ImageComparator__clinit() -> i64 {
-    if ImageComparator__sinit != 0 { return 0; }
+    if jexc != 0 || ImageComparator__sinit != 0 { return 0; }
     ImageComparator__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageComparator__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageComparator__init_1(this: i64, p_imageComparatorConstraintsInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageComparatorConstraintsInterface: i64 = p_imageComparatorConstraintsInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageComparator__initFields(this);
+    if jexc != 0 { return 0; }
         ImageComparator__uset_imageComparatorConstraintsInterface(this, l_imageComparatorConstraintsInterface);
     return 0;
 }
 recursive fn ImageComparator__new_1(p_imageComparatorConstraintsInterface: i64) -> i64 {
     ImageComparator__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageComparator, jsize_ImageComparator);
     ImageComparator__init_1(this, p_imageComparatorConstraintsInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageComparator__m_process_2__pOO(this: i64, p_imageComparisonInfo: i64, p_point: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageComparisonInfo: i64 = p_imageComparisonInfo;
     var l_point: i64 = p_point;
         var l_isCollsionWithAvoidRectangles: i64 = jm_isCollisionWithAvoidRectangles_1__hO(ImageComparator__uget_imageComparatorConstraintsInterface(this), l_point);
@@ -66,20 +71,27 @@ recursive fn ImageComparator__m_process_2__pOO(this: i64, p_imageComparisonInfo:
             if jexc != 0 { return 0; }
             var l_color2: i64 = jm_getColor_0(l_colorCacheable);
             if jexc != 0 { return 0; }
-            if jt(jb(jt(jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 0, l_point, l_color)) || jt(jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 1, l_point, l_color2)))) {
-                if jt(jb(jr_iabs(ji(l_rgb1 - l_rgb2)) <= jm_getTolerance_0(l_imageComparisonInfo))) {
+            let jcond_N69526: i64 = jb(jt(jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 0, l_point, l_color)) || jt(jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 1, l_point, l_color2)));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N69526) {
+                let jcond_N69639: i64 = jb(jr_iabs(ji(l_rgb1 - l_rgb2)) <= jm_getTolerance_0(l_imageComparisonInfo));
+                if jexc != 0 { return 0; }
+                if jt(jcond_N69639) {
                     jsetf_pixelsThatMatch(l_imageComparisonInfo, ji(jgetf_pixelsThatMatch(l_imageComparisonInfo) + 1));
+                    if jexc != 0 { return 0; }
                 } else {
-                    jm_add_1__hU(l_imageComparisonInfo, PixelDeltaFactory__s_getInstance_4__hIIII(jm_getX_0(l_point), jm_getY_0(l_point), l_rgb1, l_rgb2));
+                    jm_add_1__hO(l_imageComparisonInfo, PixelDeltaFactory__s_getInstance_4__hIIII(jm_getX_0(l_point), jm_getY_0(l_point), l_rgb1, l_rgb2));
                     if jexc != 0 { return 0; }
                 }
             }
         } else {
             jsetf_pixelsIgnored(l_imageComparisonInfo, ji(jgetf_pixelsIgnored(l_imageComparisonInfo) + 1));
+            if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn ImageComparator__m_compare_5__pOOOOI(this: i64, p_bufferedImage1: i64, p_bufferedImage2: i64, p_frameOne: i64, p_frameTwo: i64, p_tolerance: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage1: i64 = p_bufferedImage1;
     var l_bufferedImage2: i64 = p_bufferedImage2;
     var l_frameOne: i64 = p_frameOne;
@@ -89,6 +101,7 @@ recursive fn ImageComparator__m_compare_5__pOOOOI(this: i64, p_bufferedImage1: i
     return 0;
 }
 recursive fn ImageComparator__m_compare_6__pOOOOIS(this: i64, p_bufferedImage1: i64, p_bufferedImage2: i64, p_frameOne: i64, p_frameTwo: i64, p_tolerance: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage1: i64 = p_bufferedImage1;
     var l_bufferedImage2: i64 = p_bufferedImage2;
     var l_frameOne: i64 = p_frameOne;
@@ -103,25 +116,27 @@ recursive fn ImageComparator__m_compare_6__pOOOOIS(this: i64, p_bufferedImage1: 
         if jexc != 0 { return 0; }
         if true {
             var l_indexY: i64 = 0;
-            var jfirst_N70214 = true;
+            var jfirst_N70409 = true;
             loop {
-                if !jfirst_N70214 {
+                if !jfirst_N70409 {
                     l_indexY = ji(l_indexY + 1);
                 }
-                jfirst_N70214 = false;
-                if !jt(jb(l_indexY < jgetf_imageHeight(l_imageComparisonInfo))) { break; }
+                jfirst_N70409 = false;
+                let jcond_N70664: i64 = jb(l_indexY < jgetf_imageHeight(l_imageComparisonInfo)); if jexc != 0 || !jt(jcond_N70664) { break; }
             if true {
                 var l_indexX: i64 = 0;
-                var jfirst_N70222 = true;
+                var jfirst_N70417 = true;
                 loop {
-                    if !jfirst_N70222 {
+                    if !jfirst_N70417 {
                         l_indexX = ji(l_indexX + 1);
                     }
-                    jfirst_N70222 = false;
-                    if !jt(jb(l_indexX < jgetf_imageWidth(l_imageComparisonInfo))) { break; }
-                jm_process_2__hOU(this, l_imageComparisonInfo, jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_indexX, l_indexY));
+                    jfirst_N70417 = false;
+                    let jcond_N70580: i64 = jb(l_indexX < jgetf_imageWidth(l_imageComparisonInfo)); if jexc != 0 || !jt(jcond_N70580) { break; }
+                jm_process_2__hOO(this, l_imageComparisonInfo, jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_indexX, l_indexY));
                 if jexc != 0 { break; }
-                if jt(jb(jm_size_0(jm_getNonMatchingPixelVector_0(l_imageComparisonInfo)) > jm_getMaxNonMatchingPixelDeltas_0(ImageComparator__uget_imageComparatorConstraintsInterface(this)))) {
+                let jcond_N70505: i64 = jb(jm_size_0(jm_getNonMatchingPixelVector_0(l_imageComparisonInfo)) > jm_getMaxNonMatchingPixelDeltas_0(ImageComparator__uget_imageComparatorConstraintsInterface(this)));
+                if jexc != 0 { break; }
+                if jt(jcond_N70505) {
                     break;
                 }
                 }

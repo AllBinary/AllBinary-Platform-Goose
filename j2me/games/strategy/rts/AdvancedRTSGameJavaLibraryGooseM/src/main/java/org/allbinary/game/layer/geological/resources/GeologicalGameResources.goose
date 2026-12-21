@@ -19,12 +19,13 @@
 var GeologicalGameResources__sinit: i64 = 0;
 var GeologicalGameResources__sv_instance: i64 = 0;
 recursive fn GeologicalGameResources__sget_instance() -> i64 { GeologicalGameResources__clinit(); return GeologicalGameResources__sv_instance; }
-recursive fn GeologicalGameResources__sset_instance(v: i64) -> i64 { GeologicalGameResources__clinit(); GeologicalGameResources__sv_instance = v; return v; }
+recursive fn GeologicalGameResources__sset_instance(v: i64) -> i64 { GeologicalGameResources__clinit(); if jexc != 0 { return 0; } GeologicalGameResources__sv_instance = v; return v; }
 recursive fn GeologicalGameResources__clinit() -> i64 {
-    if GeologicalGameResources__sinit != 0 { return 0; }
+    if jexc != 0 || GeologicalGameResources__sinit != 0 { return 0; }
     GeologicalGameResources__sinit = 1;
     BasicGameResources__clinit();
-    GeologicalGameResources__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GeologicalGameResources__sv_instance = jv; }
     return 0;
 }
 recursive fn GeologicalGameResources__initFields(this: i64) -> i64 {
@@ -32,7 +33,10 @@ recursive fn GeologicalGameResources__initFields(this: i64) -> i64 {
 }
 recursive fn GeologicalGameResources__s_getInstance_0() -> i64 {
     GeologicalGameResources__clinit();
-        if jt(jb(GeologicalGameResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N66885: i64 = jb(GeologicalGameResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66885) {
             GeologicalGameResources__sset_instance(GeologicalGameResources__new_0());
             if jexc != 0 { return 0; }
         }
@@ -40,9 +44,11 @@ recursive fn GeologicalGameResources__s_getInstance_0() -> i64 {
     return 0;
 }
 recursive fn GeologicalGameResources__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BasicGameResources__init_0(this);
     if jexc != 0 { return 0; }
     GeologicalGameResources__initFields(this);
+    if jexc != 0 { return 0; }
         var l_ROOT: i64 = jr_str("/resource");
         var l_SMALL: i64 = jr_str("_20_by_20.png");
         var l_MEDIUM: i64 = l_SMALL;
@@ -56,12 +62,14 @@ recursive fn GeologicalGameResources__init_0(this: i64) -> i64 {
 }
 recursive fn GeologicalGameResources__new_0() -> i64 {
     GeologicalGameResources__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GeologicalGameResources, jsize_GeologicalGameResources);
     GeologicalGameResources__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GeologicalGameResources__m_append_2__pSS(this: i64, p_ROOT: i64, p_sizeString: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ROOT: i64 = p_ROOT;
     var l_sizeString: i64 = p_sizeString;
         BasicGameResources__m_append_2__hSS(this, l_ROOT, l_sizeString);
@@ -69,8 +77,11 @@ recursive fn GeologicalGameResources__m_append_2__pSS(this: i64, p_ROOT: i64, p_
     return 0;
 }
 recursive fn GeologicalGameResources__m_getString_0(this: i64) -> i64 {
-        if jt(AndroidUtil__s_isAndroid_0()) {
-            return jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()));
+    if jexc != 0 { return 0; }
+        let jcond_N67597: i64 = AndroidUtil__s_isAndroid_0();
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67597) {
+            return jm_getStringForFeature_1__hO(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()));
         } else {
             return BasicGameResources__m_getString_0(this);
         }

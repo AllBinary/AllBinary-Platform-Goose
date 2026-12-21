@@ -19,41 +19,41 @@
 // jfield AbSqlColumn logUtil LARGEST_INT_VALUE_IN_COLUMN METHOD_GET_LARGETS_INTEGER_IN_COLUMN METHOD_GET_COLUMN METHOD_GET_COLUMN_WHERE INVALID_RESULT
 var AbSqlColumn__sinit: i64 = 0;
 recursive fn AbSqlColumn__clinit() -> i64 {
-    if AbSqlColumn__sinit != 0 { return 0; }
+    if jexc != 0 || AbSqlColumn__sinit != 0 { return 0; }
     AbSqlColumn__sinit = 1;
     AbSqlTable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbSqlColumn__initFields(this: i64) -> i64 {
     AbSqlColumn__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     AbSqlColumn__uset_LARGEST_INT_VALUE_IN_COLUMN(this, jr_str("\nLargest Int Value in column: "));
-    if jexc != 0 { return 0; }
     AbSqlColumn__uset_METHOD_GET_LARGETS_INTEGER_IN_COLUMN(this, jr_str("getLargestIntegerInColumn"));
-    if jexc != 0 { return 0; }
     AbSqlColumn__uset_METHOD_GET_COLUMN(this, jr_str("getColumn"));
-    if jexc != 0 { return 0; }
     AbSqlColumn__uset_METHOD_GET_COLUMN_WHERE(this, jr_str("getColumnWhere"));
-    if jexc != 0 { return 0; }
     AbSqlColumn__uset_INVALID_RESULT(this, jr_str("-1"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbSqlColumn__init_1(this: i64, p_databaseConnectionInfoInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_databaseConnectionInfoInterface: i64 = p_databaseConnectionInfoInterface;
         AbSqlTable__init_1(this, l_databaseConnectionInfoInterface);
         if jexc != 0 { return 0; }
         AbSqlColumn__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbSqlColumn__new_1(p_databaseConnectionInfoInterface: i64) -> i64 {
     AbSqlColumn__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AbSqlColumn, jsize_AbSqlColumn);
     AbSqlColumn__init_1(this, p_databaseConnectionInfoInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS(this: i64, p_columnName: i64, p_key: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_columnName: i64 = p_columnName;
     var l_key: i64 = p_key;
     var l_value: i64 = p_value;
@@ -65,7 +65,7 @@ recursive fn AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS(this: i64, p_
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlColumn__uget_sqlStrings(this)));
         if jexc != 0 { return 0; }
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this));
+        jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlColumn__uget_sqlStrings(this)));
         if jexc != 0 { return 0; }
@@ -83,7 +83,8 @@ recursive fn AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS(this: i64, p_
             var l_largest: i64 = 0;
             var l_rset: i64 = AbSqlColumn__u_executeSQLStatement_1__hS(this, l_sqlStatement);
             if jexc != 0 { break; }
-            while jt(jm_next_0(l_rset)) {
+            loop {
+                let jcond_N72091: i64 = jm_next_0(l_rset); if jexc != 0 || !jt(jcond_N72091) { break; }
                 var l_intValue: i64 = jm_getInt_1__hS(l_rset, l_columnName);
                 if jexc != 0 { break; }
                 if jt(jb(l_intValue > l_largest)) {
@@ -93,7 +94,9 @@ recursive fn AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS(this: i64, p_
             if jexc != 0 { break; }
             var l_largestAsString: i64 = jm_toString_0(Integer__new_1(l_largest));
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N72178: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N72178) {
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jgetf_SQL_STATEMENT_LABEL(AbSqlColumn__uget_sqlStrings(this)));
@@ -113,8 +116,10 @@ recursive fn AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS(this: i64, p_
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(AbSqlColumn__uget_logUtil(this), jr_concat(jr_strOf(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_LARGETS_INTEGER_IN_COLUMN(this), l_e);
+            let jcond_N72551: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N72551) {
+                jm_put_4__hSOSO(AbSqlColumn__uget_logUtil(this), jr_concat(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_LARGETS_INTEGER_IN_COLUMN(this), l_e);
                 if jexc != 0 { return 0; }
             }
             return AbSqlColumn__uget_INVALID_RESULT(this);
@@ -123,6 +128,7 @@ recursive fn AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS(this: i64, p_
     return 0;
 }
 recursive fn AbSqlColumn__m_getColumn_1__pS(this: i64, p_columnName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_columnName: i64 = p_columnName;
         var l_column: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
@@ -134,21 +140,24 @@ recursive fn AbSqlColumn__m_getColumn_1__pS(this: i64, p_columnName: i64) -> i64
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlColumn__uget_sqlStrings(this)));
         if jexc != 0 { return 0; }
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this));
+        jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this));
         if jexc != 0 { return 0; }
         var l_sqlStatement: i64 = jm_toString_0(l_stringBuffer);
         if jexc != 0 { return 0; }
         loop {
             var l_rset: i64 = AbSqlColumn__u_executeSQLStatement_1__hS(this, l_sqlStatement);
             if jexc != 0 { break; }
-            while jt(jm_next_0(l_rset)) {
+            loop {
+                let jcond_N73368: i64 = jm_next_0(l_rset); if jexc != 0 || !jt(jcond_N73368) { break; }
                 var l_field: i64 = jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName));
                 if jexc != 0 { break; }
                 jm_add_1__hS(l_column, l_field);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N73388: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N73388) {
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jgetf_SQL_STATEMENT_LABEL(AbSqlColumn__uget_sqlStrings(this)));
@@ -168,8 +177,10 @@ recursive fn AbSqlColumn__m_getColumn_1__pS(this: i64, p_columnName: i64) -> i64
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(AbSqlColumn__uget_logUtil(this), jr_concat(jr_strOf(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_COLUMN(this), l_e);
+            let jcond_N73783: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73783) {
+                jm_put_4__hSOSO(AbSqlColumn__uget_logUtil(this), jr_concat(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_COLUMN(this), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_column;
@@ -178,6 +189,7 @@ recursive fn AbSqlColumn__m_getColumn_1__pS(this: i64, p_columnName: i64) -> i64
     return 0;
 }
 recursive fn AbSqlColumn__m_getColumnWhere_3__pSSS(this: i64, p_columnName: i64, p_key: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_columnName: i64 = p_columnName;
     var l_key: i64 = p_key;
     var l_value: i64 = p_value;
@@ -189,7 +201,7 @@ recursive fn AbSqlColumn__m_getColumnWhere_3__pSSS(this: i64, p_columnName: i64,
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlColumn__uget_sqlStrings(this)));
         if jexc != 0 { return 0; }
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this));
+        jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlColumn__uget_sqlStrings(this)));
         if jexc != 0 { return 0; }
@@ -208,16 +220,19 @@ recursive fn AbSqlColumn__m_getColumnWhere_3__pSSS(this: i64, p_columnName: i64,
         var l_rset: i64 = 0;
         var l_field: i64 = 0;
         loop {
-            l_rset = AbSqlColumn__u_executeSQLStatement_1__hS(this, l_sqlStatement);
+            jasg(l_rset, AbSqlColumn__u_executeSQLStatement_1__hS(this, l_sqlStatement));
             if jexc != 0 { break; }
-            while jt(jm_next_0(l_rset)) {
-                l_field = jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName));
+            loop {
+                let jcond_N74788: i64 = jm_next_0(l_rset); if jexc != 0 || !jt(jcond_N74788) { break; }
+                jasg(l_field, jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName)));
                 if jexc != 0 { break; }
                 jm_add_1__hS(l_column, l_field);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N74808: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N74808) {
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jgetf_SQL_STATEMENT_LABEL(AbSqlColumn__uget_sqlStrings(this)));
@@ -237,8 +252,10 @@ recursive fn AbSqlColumn__m_getColumnWhere_3__pSSS(this: i64, p_columnName: i64,
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(AbSqlColumn__uget_logUtil(this), jr_concat(jr_strOf(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_COLUMN_WHERE(this), l_e);
+            let jcond_N75203: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N75203) {
+                jm_put_4__hSOSO(AbSqlColumn__uget_logUtil(this), jr_concat(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_COLUMN_WHERE(this), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_column;

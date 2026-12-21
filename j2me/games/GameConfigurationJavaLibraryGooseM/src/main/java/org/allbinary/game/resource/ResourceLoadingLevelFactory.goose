@@ -20,12 +20,13 @@
 var ResourceLoadingLevelFactory__sinit: i64 = 0;
 var ResourceLoadingLevelFactory__sv_instance: i64 = 0;
 recursive fn ResourceLoadingLevelFactory__sget_instance() -> i64 { ResourceLoadingLevelFactory__clinit(); return ResourceLoadingLevelFactory__sv_instance; }
-recursive fn ResourceLoadingLevelFactory__sset_instance(v: i64) -> i64 { ResourceLoadingLevelFactory__clinit(); ResourceLoadingLevelFactory__sv_instance = v; return v; }
+recursive fn ResourceLoadingLevelFactory__sset_instance(v: i64) -> i64 { ResourceLoadingLevelFactory__clinit(); if jexc != 0 { return 0; } ResourceLoadingLevelFactory__sv_instance = v; return v; }
 recursive fn ResourceLoadingLevelFactory__clinit() -> i64 {
-    if ResourceLoadingLevelFactory__sinit != 0 { return 0; }
+    if jexc != 0 || ResourceLoadingLevelFactory__sinit != 0 { return 0; }
     ResourceLoadingLevelFactory__sinit = 1;
     Object__clinit();
-    ResourceLoadingLevelFactory__sv_instance = ResourceLoadingLevelFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ResourceLoadingLevelFactory__new_0(); if jexc != 0 { return 0; } ResourceLoadingLevelFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn ResourceLoadingLevelFactory__initFields(this: i64) -> i64 {
@@ -42,16 +43,17 @@ recursive fn ResourceLoadingLevelFactory__initFields(this: i64) -> i64 {
     ResourceLoadingLevelFactory__uset_LOAD_ALL(this, ResourceLoadingLevel__new_2(jr_str("Load All"), (-1)));
     if jexc != 0 { return 0; }
     ResourceLoadingLevelFactory__uset_RESOURCE_LOADING_LEVEL_ARRAY(this, jr_arrayOf([ResourceLoadingLevelFactory__uget_LOAD_ALL(this), ResourceLoadingLevelFactory__uget_MAX_LEVEL(this), ResourceLoadingLevelFactory__uget_LEVEL(this), ResourceLoadingLevelFactory__uget_LOAD_GAME(this), ResourceLoadingLevelFactory__uget_LOAD_TOUCH(this), ResourceLoadingLevelFactory__uget_LOAD_EARLY(this)]));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ResourceLoadingLevelFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ResourceLoadingLevelFactory__initFields(this);
 }
 recursive fn ResourceLoadingLevelFactory__new_0() -> i64 {
     ResourceLoadingLevelFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ResourceLoadingLevelFactory, jsize_ResourceLoadingLevelFactory);
     ResourceLoadingLevelFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -59,21 +61,25 @@ recursive fn ResourceLoadingLevelFactory__new_0() -> i64 {
 }
 recursive fn ResourceLoadingLevelFactory__s_getInstance_0() -> i64 {
     ResourceLoadingLevelFactory__clinit();
+    if jexc != 0 { return 0; }
         return ResourceLoadingLevelFactory__sget_instance();
     return 0;
 }
 recursive fn ResourceLoadingLevelFactory__m_getLevelString_1__pI(this: i64, p_level: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_level: i64 = p_level;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66737 = true;
+            var jfirst_N66802 = true;
             loop {
-                if !jfirst_N66737 {
+                if !jfirst_N66802 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66737 = false;
-                if !jt(jb(l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this)))) { break; }
-            if jt(jb(l_level == jm_getLevel_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index)))) {
+                jfirst_N66802 = false;
+                let jcond_N66921: i64 = jb(l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this))); if jexc != 0 || !jt(jcond_N66921) { break; }
+            let jcond_N66810: i64 = jb(l_level == jm_getLevel_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index)));
+            if jexc != 0 { break; }
+            if jt(jcond_N66810) {
                 return jm_getName_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index));
             }
             }

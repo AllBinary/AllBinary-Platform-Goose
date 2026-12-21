@@ -18,28 +18,33 @@
 // jclass MotionEventProcessor extends Object
 var MotionEventProcessor__sinit: i64 = 0;
 recursive fn MotionEventProcessor__clinit() -> i64 {
-    if MotionEventProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || MotionEventProcessor__sinit != 0 { return 0; }
     MotionEventProcessor__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MotionEventProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MotionEventProcessor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MotionEventProcessor__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MotionEventProcessor__new_0() -> i64 {
     MotionEventProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MotionEventProcessor, jsize_MotionEventProcessor);
     MotionEventProcessor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MotionEventProcessor__m_process_1__pO(this: i64, p_motionEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_motionEvent: i64 = p_motionEvent;
     return 0;
 }

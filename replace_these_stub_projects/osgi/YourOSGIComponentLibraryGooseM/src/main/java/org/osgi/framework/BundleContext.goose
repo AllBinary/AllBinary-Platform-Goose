@@ -10,7 +10,7 @@
 // jabstract BundleContext getServiceReference_1
 var BundleContext__sinit: i64 = 0;
 recursive fn BundleContext__clinit() -> i64 {
-    if BundleContext__sinit != 0 { return 0; }
+    if jexc != 0 || BundleContext__sinit != 0 { return 0; }
     BundleContext__sinit = 1;
     return 0;
 }

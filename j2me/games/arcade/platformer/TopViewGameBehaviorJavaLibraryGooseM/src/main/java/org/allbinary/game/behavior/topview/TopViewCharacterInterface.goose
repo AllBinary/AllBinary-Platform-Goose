@@ -25,7 +25,7 @@
 // jabstract TopViewCharacterInterface reset_0
 var TopViewCharacterInterface__sinit: i64 = 0;
 recursive fn TopViewCharacterInterface__clinit() -> i64 {
-    if TopViewCharacterInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TopViewCharacterInterface__sinit != 0 { return 0; }
     TopViewCharacterInterface__sinit = 1;
     return 0;
 }

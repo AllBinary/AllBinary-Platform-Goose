@@ -19,24 +19,27 @@
 var EnumerationUtil__sinit: i64 = 0;
 var EnumerationUtil__sv_instance: i64 = 0;
 recursive fn EnumerationUtil__sget_instance() -> i64 { EnumerationUtil__clinit(); return EnumerationUtil__sv_instance; }
-recursive fn EnumerationUtil__sset_instance(v: i64) -> i64 { EnumerationUtil__clinit(); EnumerationUtil__sv_instance = v; return v; }
+recursive fn EnumerationUtil__sset_instance(v: i64) -> i64 { EnumerationUtil__clinit(); if jexc != 0 { return 0; } EnumerationUtil__sv_instance = v; return v; }
 recursive fn EnumerationUtil__clinit() -> i64 {
-    if EnumerationUtil__sinit != 0 { return 0; }
+    if jexc != 0 || EnumerationUtil__sinit != 0 { return 0; }
     EnumerationUtil__sinit = 1;
     Object__clinit();
-    EnumerationUtil__sv_instance = EnumerationUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = EnumerationUtil__new_0(); if jexc != 0 { return 0; } EnumerationUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn EnumerationUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn EnumerationUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return EnumerationUtil__initFields(this);
 }
 recursive fn EnumerationUtil__new_0() -> i64 {
     EnumerationUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_EnumerationUtil, jsize_EnumerationUtil);
     EnumerationUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,24 +47,29 @@ recursive fn EnumerationUtil__new_0() -> i64 {
 }
 recursive fn EnumerationUtil__s_getInstance_0() -> i64 {
     EnumerationUtil__clinit();
+    if jexc != 0 { return 0; }
         return EnumerationUtil__sget_instance();
     return 0;
 }
 recursive fn EnumerationUtil__m_hasMoreElements_1__pO(this: i64, p_enumeration: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_enumeration: i64 = p_enumeration;
         return jm_hasMoreElements_0(l_enumeration);
     return 0;
 }
 recursive fn EnumerationUtil__m_nextElement_1__pO(this: i64, p_enumeration: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_enumeration: i64 = p_enumeration;
         return jm_nextElement_0(l_enumeration);
     return 0;
 }
 recursive fn EnumerationUtil__m_getAsArray_1__pO(this: i64, p_enumeration: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_enumeration: i64 = p_enumeration;
         var l_basicArrayList: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
-        while jt(jm_hasMoreElements_1__hO(this, l_enumeration)) {
+        loop {
+            let jcond_N66821: i64 = jm_hasMoreElements_1__hO(this, l_enumeration); if jexc != 0 || !jt(jcond_N66821) { break; }
             jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration));
             if jexc != 0 { break; }
         }

@@ -19,7 +19,7 @@
 // jabstract PointsCompositeInterface getPointsInterface_0
 var PointsCompositeInterface__sinit: i64 = 0;
 recursive fn PointsCompositeInterface__clinit() -> i64 {
-    if PointsCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PointsCompositeInterface__sinit != 0 { return 0; }
     PointsCompositeInterface__sinit = 1;
     return 0;
 }

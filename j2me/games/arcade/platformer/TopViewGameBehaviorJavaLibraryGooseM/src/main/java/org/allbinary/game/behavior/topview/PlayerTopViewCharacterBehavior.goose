@@ -19,9 +19,10 @@
 // jfield PlayerTopViewCharacterBehavior logUtil
 var PlayerTopViewCharacterBehavior__sinit: i64 = 0;
 recursive fn PlayerTopViewCharacterBehavior__clinit() -> i64 {
-    if PlayerTopViewCharacterBehavior__sinit != 0 { return 0; }
+    if jexc != 0 || PlayerTopViewCharacterBehavior__sinit != 0 { return 0; }
     PlayerTopViewCharacterBehavior__sinit = 1;
     TopViewCharacterBehavior__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PlayerTopViewCharacterBehavior__initFields(this: i64) -> i64 {
@@ -30,29 +31,33 @@ recursive fn PlayerTopViewCharacterBehavior__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PlayerTopViewCharacterBehavior__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     TopViewCharacterBehavior__init_0(this);
     if jexc != 0 { return 0; }
     return PlayerTopViewCharacterBehavior__initFields(this);
 }
 recursive fn PlayerTopViewCharacterBehavior__new_0() -> i64 {
     PlayerTopViewCharacterBehavior__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PlayerTopViewCharacterBehavior, jsize_PlayerTopViewCharacterBehavior);
     PlayerTopViewCharacterBehavior__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(this: i64, p_layer: i64, p_direction: i64, p_x: i64, p_y: i64, p_geographicMapInterfaceArray: i64, p_geographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layer: i64 = p_layer;
     var l_direction: i64 = p_direction;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
-        jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer));
+        jm_fireEvent_1__hO(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII(this: i64, p_layer: i64, p_geographicMapInterfaceArray: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layer: i64 = p_layer;
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
     var l_x: i64 = p_x;
@@ -64,12 +69,14 @@ recursive fn PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII(this: i64, p
     return 0;
 }
 recursive fn PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII(this: i64, p_layer: i64, p_ax: i64, p_ay: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layer: i64 = p_layer;
     var l_ax: i64 = p_ax;
     var l_ay: i64 = p_ay;
     return 0;
 }
 recursive fn PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII(this: i64, p_terrainTiledLayer: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_terrainTiledLayer: i64 = p_terrainTiledLayer;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

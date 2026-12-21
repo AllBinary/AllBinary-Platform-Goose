@@ -19,9 +19,10 @@
 // jfield DbInitInfo commonStrings directory httpData GET_URL PACKAGE initFileName hasRead
 var DbInitInfo__sinit: i64 = 0;
 recursive fn DbInitInfo__clinit() -> i64 {
-    if DbInitInfo__sinit != 0 { return 0; }
+    if jexc != 0 || DbInitInfo__sinit != 0 { return 0; }
     DbInitInfo__sinit = 1;
     DbConnectionInfo__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DbInitInfo__initFields(this: i64) -> i64 {
@@ -32,19 +33,19 @@ recursive fn DbInitInfo__initFields(this: i64) -> i64 {
     DbInitInfo__uset_httpData(this, HttpData__s_getInstance_0());
     if jexc != 0 { return 0; }
     DbInitInfo__uset_GET_URL(this, jr_str("getUrl"));
-    if jexc != 0 { return 0; }
     DbInitInfo__uset_PACKAGE(this, jgetf_DBINITPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
     if jexc != 0 { return 0; }
     DbInitInfo__uset_hasRead(this, 0);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DbInitInfo__init_2(this: i64, p_initFileName: i64, p_read: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_initFileName: i64 = p_initFileName;
     var l_read: i64 = p_read;
         DbConnectionInfo__init_0(this);
         if jexc != 0 { return 0; }
         DbInitInfo__initFields(this);
+        if jexc != 0 { return 0; }
         DbInitInfo__uset_initFileName(this, l_initFileName);
         if jt(l_read) {
             jm_updateIfNeeded_0(this);
@@ -57,15 +58,19 @@ recursive fn DbInitInfo__init_2(this: i64, p_initFileName: i64, p_read: i64) -> 
 }
 recursive fn DbInitInfo__new_2(p_initFileName: i64, p_read: i64) -> i64 {
     DbInitInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DbInitInfo, jsize_DbInitInfo);
     DbInitInfo__init_2(this, p_initFileName, p_read);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn DbInitInfo__m_getUrl_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_url: i64 = DbConnectionInfo__m_getUrl_0(this);
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N73173: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N73173) {
             PreLogUtil__s_put_3__hSOS(jr_concat(jgetf_URL_LABEL(DbInitInfo__uget_httpData(this)), l_url), this, DbInitInfo__uget_GET_URL(this));
             if jexc != 0 { return 0; }
         }
@@ -73,6 +78,7 @@ recursive fn DbInitInfo__m_getUrl_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn DbInitInfo__m_write_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_PATH: i64 = AbPath__new_2(jr_concat(URLGLOBALS__s_getWebappPath_0(), DbInitInfo__uget_PACKAGE(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
         jm_create_1__hO(DbInitInfo__uget_directory(this), l_PATH);
@@ -87,19 +93,19 @@ recursive fn DbInitInfo__m_write_0(this: i64) -> i64 {
             var l_dataOutputStream: i64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_newFile);
             if jexc != 0 { break; }
             loop {
-                var l_cryptedJdbcDriver: i64 = jm_getBytes_0(jm_encrypt_1__hU(WeakCrypt__new_1(1), jm_getJdbcDriver_0(this)));
+                var l_cryptedJdbcDriver: i64 = jm_getBytes_0(jm_encrypt_1__hS(WeakCrypt__new_1(1), jm_getJdbcDriver_0(this)));
                 if jexc != 0 { break; }
                 var l_cryptedName: i64 = jm_getBytes_0(jm_encrypt_1__hS(WeakCrypt__new_1(2), jm_getName_0(this)));
                 if jexc != 0 { break; }
-                var l_cryptedUserName: i64 = jm_getBytes_0(jm_encrypt_1__hO(WeakCrypt__new_1(3), jm_getUserName_0(this)));
+                var l_cryptedUserName: i64 = jm_getBytes_0(jm_encrypt_1__hS(WeakCrypt__new_1(3), jm_getUserName_0(this)));
                 if jexc != 0 { break; }
-                var l_cryptedPassword: i64 = jm_getBytes_0(jm_encrypt_1__hO(WeakCrypt__new_1(4), jm_getPassword_0(this)));
+                var l_cryptedPassword: i64 = jm_getBytes_0(jm_encrypt_1__hS(WeakCrypt__new_1(4), jm_getPassword_0(this)));
                 if jexc != 0 { break; }
-                var l_cryptedSchema: i64 = jm_getBytes_0(jm_encrypt_1__hO(WeakCrypt__new_1(5), jm_getSchema_0(this)));
+                var l_cryptedSchema: i64 = jm_getBytes_0(jm_encrypt_1__hS(WeakCrypt__new_1(5), jm_getSchema_0(this)));
                 if jexc != 0 { break; }
-                var l_cryptedServer: i64 = jm_getBytes_0(jm_encrypt_1__hO(WeakCrypt__new_1(6), jm_getServer_0(this)));
+                var l_cryptedServer: i64 = jm_getBytes_0(jm_encrypt_1__hS(WeakCrypt__new_1(6), jm_getServer_0(this)));
                 if jexc != 0 { break; }
-                var l_cryptedPort: i64 = jm_getBytes_0(jm_encrypt_1__hO(WeakCrypt__new_1(7), jm_getPort_0(this)));
+                var l_cryptedPort: i64 = jm_getBytes_0(jm_encrypt_1__hS(WeakCrypt__new_1(7), jm_getPort_0(this)));
                 if jexc != 0 { break; }
                 jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedJdbcDriver));
                 if jexc != 0 { break; }
@@ -119,11 +125,11 @@ recursive fn DbInitInfo__m_write_0(this: i64) -> i64 {
                 break;
             }
             if true {
-                let jsave_N73701 = jexc;
+                let jsave_N73818 = jexc;
                 jexc = 0;
                 jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
                 if jexc != 0 { break; }
-                if jexc == 0 { jexc = jsave_N73701; }
+                if jexc == 0 { jexc = jsave_N73818; }
             }
             if jexc != 0 { break; }
             break;
@@ -131,8 +137,10 @@ recursive fn DbInitInfo__m_write_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                PreLogUtil__s_putOE_4__hSOSU(jr_concat(jr_str("Failed Write: "), jm_toString_0(l_FILEABPATH)), this, jr_str("write"), l_e);
+            let jcond_N75026: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N75026) {
+                PreLogUtil__s_putOE_4__hSOSO(jr_concat(jr_str("Failed Write: "), jm_toString_0(l_FILEABPATH)), this, jr_str("write"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -140,12 +148,15 @@ recursive fn DbInitInfo__m_write_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn DbInitInfo__m_load_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_FILEABPATH: i64 = AbPath__new_2(jr_concat(URLGLOBALS__s_getWebappPath_0(), DbInitInfo__uget_PACKAGE(this)), DbInitInfo__uget_initFileName(this));
         if jexc != 0 { return 0; }
         loop {
             var l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
             if jexc != 0 { break; }
-            if jt(jm_isFile_0(l_file)) {
+            let jcond_N75413: i64 = jm_isFile_0(l_file);
+            if jexc != 0 { break; }
+            if jt(jcond_N75413) {
                 var l_iFile: i64 = AbFileInputStream__s_createFromAbFile_1__hO(l_file);
                 if jexc != 0 { break; }
                 var l_iData: i64 = AbDataInputStream__new_1(l_iFile);
@@ -165,35 +176,37 @@ recursive fn DbInitInfo__m_load_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     var l_decryptedPort: i64 = jr_newString1(DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData)));
                     if jexc != 0 { break; }
-                    jm_setJdbcDriver_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_decryptedJdbcDriver));
+                    jm_setJdbcDriver_1__hS(this, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_decryptedJdbcDriver));
                     if jexc != 0 { break; }
-                    jm_setName_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(2), l_decryptedName));
+                    jm_setName_1__hS(this, jm_decrypt_1__hS(WeakCrypt__new_1(2), l_decryptedName));
                     if jexc != 0 { break; }
-                    jm_setUserName_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(3), l_decryptedUserName));
+                    jm_setUserName_1__hS(this, jm_decrypt_1__hS(WeakCrypt__new_1(3), l_decryptedUserName));
                     if jexc != 0 { break; }
-                    jm_setPassword_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(4), l_decryptedPassword));
+                    jm_setPassword_1__hS(this, jm_decrypt_1__hS(WeakCrypt__new_1(4), l_decryptedPassword));
                     if jexc != 0 { break; }
-                    jm_setSchema_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(5), l_decryptedSchema));
+                    jm_setSchema_1__hS(this, jm_decrypt_1__hS(WeakCrypt__new_1(5), l_decryptedSchema));
                     if jexc != 0 { break; }
-                    jm_setServer_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(6), l_decryptedServer));
+                    jm_setServer_1__hS(this, jm_decrypt_1__hS(WeakCrypt__new_1(6), l_decryptedServer));
                     if jexc != 0 { break; }
-                    jm_setPort_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(7), l_decryptedPort));
+                    jm_setPort_1__hS(this, jm_decrypt_1__hS(WeakCrypt__new_1(7), l_decryptedPort));
                     if jexc != 0 { break; }
                     var l_stringUtil: i64 = StringUtil__s_getInstance_0();
                     if jexc != 0 { break; }
                     break;
                 }
                 if true {
-                    let jsave_N75381 = jexc;
+                    let jsave_N75762 = jexc;
                     jexc = 0;
                     jm_close_1__hO(StreamUtil__s_getInstance_0(), l_iData);
                     if jexc != 0 { break; }
-                    if jexc == 0 { jexc = jsave_N75381; }
+                    if jexc == 0 { jexc = jsave_N75762; }
                 }
                 if jexc != 0 { break; }
             } else {
                 DbInitInfo__uset_hasRead(this, 0);
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) {
+                let jcond_N75468: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { break; }
+                if jt(jcond_N75468) {
                     PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Not a File - Failed Loading: "), jm_toString_0(l_FILEABPATH)), this, jgetf_LOAD(DbInitInfo__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
@@ -203,8 +216,10 @@ recursive fn DbInitInfo__m_load_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                PreLogUtil__s_putOE_4__hSOSU(jr_concat(jr_str("Failed Loading: "), jm_toString_0(l_FILEABPATH)), this, jgetf_LOAD(DbInitInfo__uget_commonStrings(this)), l_e);
+            let jcond_N77043: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N77043) {
+                PreLogUtil__s_putOE_4__hSOSO(jr_concat(jr_str("Failed Loading: "), jm_toString_0(l_FILEABPATH)), this, jgetf_LOAD(DbInitInfo__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -212,11 +227,13 @@ recursive fn DbInitInfo__m_load_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn DbInitInfo__m_setHasRead_1__pZ(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         DbInitInfo__uset_hasRead(this, l_value);
     return 0;
 }
 recursive fn DbInitInfo__m_updateIfNeeded_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             if jt(jnot(DbInitInfo__uget_hasRead(this))) {
                 DbInitInfo__uset_hasRead(this, 1);
@@ -228,8 +245,10 @@ recursive fn DbInitInfo__m_updateIfNeeded_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(DbInitInfo__uget_commonStrings(this)), this, jr_str("updateIfNeeded"), l_e);
+            let jcond_N77434: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N77434) {
+                PreLogUtil__s_putOE_4__hSOSO(jgetf_EXCEPTION(DbInitInfo__uget_commonStrings(this)), this, jr_str("updateIfNeeded"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -237,9 +256,12 @@ recursive fn DbInitInfo__m_updateIfNeeded_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn DbInitInfo__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_updateIfNeeded_0(this);
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N77637: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N77637) {
             PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Name: "), DbConnectionInfo__m_getName_0(this)), this, jr_str("getName"));
             if jexc != 0 { return 0; }
         }
@@ -247,34 +269,41 @@ recursive fn DbInitInfo__m_getName_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn DbInitInfo__m_getUserName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_updateIfNeeded_0(this);
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) {
-            PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Name: "), jr_strOf(DbConnectionInfo__m_getUserName_0(this))), this, jr_str("getUserName"));
+        let jcond_N77835: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N77835) {
+            PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Name: "), DbConnectionInfo__m_getUserName_0(this)), this, jr_str("getUserName"));
             if jexc != 0 { return 0; }
         }
         return DbConnectionInfo__m_getUserName_0(this);
     return 0;
 }
 recursive fn DbInitInfo__m_getPassword_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_updateIfNeeded_0(this);
         if jexc != 0 { return 0; }
         return DbConnectionInfo__m_getPassword_0(this);
     return 0;
 }
 recursive fn DbInitInfo__m_getSchema_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_updateIfNeeded_0(this);
         if jexc != 0 { return 0; }
         return DbConnectionInfo__m_getSchema_0(this);
     return 0;
 }
 recursive fn DbInitInfo__m_getServer_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_updateIfNeeded_0(this);
         if jexc != 0 { return 0; }
         return DbConnectionInfo__m_getServer_0(this);
     return 0;
 }
 recursive fn DbInitInfo__m_getPort_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_updateIfNeeded_0(this);
         if jexc != 0 { return 0; }
         return DbConnectionInfo__m_getPort_0(this);

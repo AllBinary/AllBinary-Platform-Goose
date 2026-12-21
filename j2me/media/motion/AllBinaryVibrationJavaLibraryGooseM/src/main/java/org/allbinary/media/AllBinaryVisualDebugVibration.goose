@@ -19,9 +19,10 @@
 // jfield AllBinaryVisualDebugVibration displayInfoSingleton timeDelayHelper VIBRATING myFontProcessor anchor width
 var AllBinaryVisualDebugVibration__sinit: i64 = 0;
 recursive fn AllBinaryVisualDebugVibration__clinit() -> i64 {
-    if AllBinaryVisualDebugVibration__sinit != 0 { return 0; }
+    if jexc != 0 || AllBinaryVisualDebugVibration__sinit != 0 { return 0; }
     AllBinaryVisualDebugVibration__sinit = 1;
     AllBinaryVibrationME__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryVisualDebugVibration__initFields(this: i64) -> i64 {
@@ -30,7 +31,6 @@ recursive fn AllBinaryVisualDebugVibration__initFields(this: i64) -> i64 {
     AllBinaryVisualDebugVibration__uset_timeDelayHelper(this, TimeDelayHelper__new_1(Integer__sget_MAX_VALUE()));
     if jexc != 0 { return 0; }
     AllBinaryVisualDebugVibration__uset_VIBRATING(this, jr_str("Vibrating"));
-    if jexc != 0 { return 0; }
     AllBinaryVisualDebugVibration__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
     if jexc != 0 { return 0; }
     AllBinaryVisualDebugVibration__uset_anchor(this, Anchor__sget_TOP_LEFT());
@@ -38,18 +38,21 @@ recursive fn AllBinaryVisualDebugVibration__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AllBinaryVisualDebugVibration__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     AllBinaryVibrationME__init_0(this);
     if jexc != 0 { return 0; }
     return AllBinaryVisualDebugVibration__initFields(this);
 }
 recursive fn AllBinaryVisualDebugVibration__new_0() -> i64 {
     AllBinaryVisualDebugVibration__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AllBinaryVisualDebugVibration, jsize_AllBinaryVisualDebugVibration);
     AllBinaryVisualDebugVibration__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -60,16 +63,22 @@ recursive fn AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO(this: i64,
     return 0;
 }
 recursive fn AllBinaryVisualDebugVibration__m_vibrate_3__pIII(this: i64, p_duration: i64, p_type: i64, p_volume: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_duration: i64 = p_duration;
     var l_type: i64 = p_type;
     var l_volume: i64 = p_volume;
         jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), l_duration);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryVisualDebugVibration__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
-        if jt(jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this))) {
+        let jcond_N70055: i64 = jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70055) {
             jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE());
+            if jexc != 0 { return 0; }
             jm_process_1__hO(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics);
             if jexc != 0 { return 0; }
             jm_drawString_4__hSIII(l_graphics, AllBinaryVisualDebugVibration__uget_VIBRATING(this), ji(jm_getLastHalfWidth_0(AllBinaryVisualDebugVibration__uget_displayInfoSingleton(this)) - (jishr(AllBinaryVisualDebugVibration__uget_width(this), 1))), 0, AllBinaryVisualDebugVibration__uget_anchor(this));

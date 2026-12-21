@@ -20,12 +20,13 @@
 var TransformInfoObjectConfigAndManipulatorFactory__sinit: i64 = 0;
 var TransformInfoObjectConfigAndManipulatorFactory__sv_instance: i64 = 0;
 recursive fn TransformInfoObjectConfigAndManipulatorFactory__sget_instance() -> i64 { TransformInfoObjectConfigAndManipulatorFactory__clinit(); return TransformInfoObjectConfigAndManipulatorFactory__sv_instance; }
-recursive fn TransformInfoObjectConfigAndManipulatorFactory__sset_instance(v: i64) -> i64 { TransformInfoObjectConfigAndManipulatorFactory__clinit(); TransformInfoObjectConfigAndManipulatorFactory__sv_instance = v; return v; }
+recursive fn TransformInfoObjectConfigAndManipulatorFactory__sset_instance(v: i64) -> i64 { TransformInfoObjectConfigAndManipulatorFactory__clinit(); if jexc != 0 { return 0; } TransformInfoObjectConfigAndManipulatorFactory__sv_instance = v; return v; }
 recursive fn TransformInfoObjectConfigAndManipulatorFactory__clinit() -> i64 {
-    if TransformInfoObjectConfigAndManipulatorFactory__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInfoObjectConfigAndManipulatorFactory__sinit != 0 { return 0; }
     TransformInfoObjectConfigAndManipulatorFactory__sinit = 1;
     TransformInfoObjectConfigAndManipulatorFactoryBase__clinit();
-    TransformInfoObjectConfigAndManipulatorFactory__sv_instance = TransformInfoObjectConfigAndManipulatorFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = TransformInfoObjectConfigAndManipulatorFactory__new_0(); if jexc != 0 { return 0; } TransformInfoObjectConfigAndManipulatorFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn TransformInfoObjectConfigAndManipulatorFactory__initFields(this: i64) -> i64 {
@@ -35,37 +36,44 @@ recursive fn TransformInfoObjectConfigAndManipulatorFactory__initFields(this: i6
 }
 recursive fn TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0() -> i64 {
     TransformInfoObjectConfigAndManipulatorFactory__clinit();
+    if jexc != 0 { return 0; }
         return TransformInfoObjectConfigAndManipulatorFactory__sget_instance();
     return 0;
 }
 recursive fn TransformInfoObjectConfigAndManipulatorFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     TransformInfoObjectConfigAndManipulatorFactoryBase__init_0(this);
     if jexc != 0 { return 0; }
     TransformInfoObjectConfigAndManipulatorFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformInfoObjectConfigAndManipulatorFactory__new_0() -> i64 {
     TransformInfoObjectConfigAndManipulatorFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TransformInfoObjectConfigAndManipulatorFactory, jsize_TransformInfoObjectConfigAndManipulatorFactory);
     TransformInfoObjectConfigAndManipulatorFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath(this: i64, p_abeClientInformation: i64, p_transformInfoInterface: i64, p_objectConfigFileAbPath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
     var l_objectConfigFileAbPath: i64 = p_objectConfigFileAbPath;
         loop {
             var l_data: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_objectConfigFileAbPath);
             if jexc != 0 { break; }
-            return jm_getInstance_3__hOOU(this, l_abeClientInformation, l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data));
+            if true { let jrv: i64 = jm_getInstance_3__hOOO(this, l_abeClientInformation, l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data)); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jr_str("Could Not Load Object Config"), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jgetf_GET_INSTANCE(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), l_e);
+            let jcond_N72682: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N72682) {
+                jm_put_4__hSOSO(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jr_str("Could Not Load Object Config"), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jgetf_GET_INSTANCE(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);
@@ -75,15 +83,18 @@ recursive fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pO
     return 0;
 }
 recursive fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO(this: i64, p_abeClientInformation: i64, p_transformInfoInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
         loop {
             var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(l_transformInfoInterface != 0)) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getStoreName_0(l_transformInfoInterface)))))) {
-                return GenericStoreTransformInfoObjectConfig__new_2(l_abeClientInformation, l_transformInfoInterface);
+            let jcond_N73043: i64 = jb(jt(jb(l_transformInfoInterface != 0)) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getStoreName_0(l_transformInfoInterface)))));
+            if jexc != 0 { break; }
+            if jt(jcond_N73043) {
+                if true { let jrv: i64 = GenericStoreTransformInfoObjectConfig__new_2(l_abeClientInformation, l_transformInfoInterface); if jexc != 0 { break; } return jrv; }
             } else {
-                return TransformInfoObjectConfig__new_1(l_transformInfoInterface);
+                if true { let jrv: i64 = TransformInfoObjectConfig__new_1(l_transformInfoInterface); if jexc != 0 { break; } return jrv; }
             }
             break;
         }
@@ -92,11 +103,13 @@ recursive fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pO
             jexc = 0;
             var l_error: i64 = jr_str("Failed To Get Instance: ");
             if jt(jb(l_transformInfoInterface != 0)) {
-                l_error = jr_concat(l_error, jm_getName_0(l_transformInfoInterface));
+                jasg(l_error, jr_concat(l_error, jm_getName_0(l_transformInfoInterface)));
                 if jexc != 0 { return 0; }
             }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jgetf_GET_INSTANCE(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), l_e);
+            let jcond_N73367: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73367) {
+                jm_put_4__hSOSO(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jgetf_GET_INSTANCE(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);
@@ -106,16 +119,19 @@ recursive fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pO
     return 0;
 }
 recursive fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document(this: i64, p_abeClientInformation: i64, p_transformInfoInterface: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
     var l_document: i64 = p_document;
         loop {
             var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(l_transformInfoInterface != 0)) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getStoreName_0(l_transformInfoInterface)))))) {
-                return GenericStoreTransformInfoObjectConfig__new_3(l_abeClientInformation, l_transformInfoInterface, l_document);
+            let jcond_N73703: i64 = jb(jt(jb(l_transformInfoInterface != 0)) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getStoreName_0(l_transformInfoInterface)))));
+            if jexc != 0 { break; }
+            if jt(jcond_N73703) {
+                if true { let jrv: i64 = GenericStoreTransformInfoObjectConfig__new_3(l_abeClientInformation, l_transformInfoInterface, l_document); if jexc != 0 { break; } return jrv; }
             } else {
-                return TransformInfoObjectConfig__new_2(l_transformInfoInterface, l_document);
+                if true { let jrv: i64 = TransformInfoObjectConfig__new_2(l_transformInfoInterface, l_document); if jexc != 0 { break; } return jrv; }
             }
             break;
         }
@@ -124,11 +140,13 @@ recursive fn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pO
             jexc = 0;
             var l_error: i64 = jr_str("Failed To Get Instance: ");
             if jt(jb(l_transformInfoInterface != 0)) {
-                l_error = jr_concat(l_error, jm_getName_0(l_transformInfoInterface));
+                jasg(l_error, jr_concat(l_error, jm_getName_0(l_transformInfoInterface)));
                 if jexc != 0 { return 0; }
             }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jr_str("getInstance(document)"), l_e);
+            let jcond_N74045: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N74045) {
+                jm_put_4__hSOSO(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jr_str("getInstance(document)"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);

@@ -19,25 +19,29 @@
 var MotionGestureConfigurationFactory__sinit: i64 = 0;
 var MotionGestureConfigurationFactory__sv_config: i64 = 0;
 recursive fn MotionGestureConfigurationFactory__sget_config() -> i64 { MotionGestureConfigurationFactory__clinit(); return MotionGestureConfigurationFactory__sv_config; }
-recursive fn MotionGestureConfigurationFactory__sset_config(v: i64) -> i64 { MotionGestureConfigurationFactory__clinit(); MotionGestureConfigurationFactory__sv_config = v; return v; }
+recursive fn MotionGestureConfigurationFactory__sset_config(v: i64) -> i64 { MotionGestureConfigurationFactory__clinit(); if jexc != 0 { return 0; } MotionGestureConfigurationFactory__sv_config = v; return v; }
 recursive fn MotionGestureConfigurationFactory__clinit() -> i64 {
-    if MotionGestureConfigurationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || MotionGestureConfigurationFactory__sinit != 0 { return 0; }
     MotionGestureConfigurationFactory__sinit = 1;
     Object__clinit();
-    MotionGestureConfigurationFactory__sv_config = MotionGestureConfiguration__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = MotionGestureConfiguration__new_0(); if jexc != 0 { return 0; } MotionGestureConfigurationFactory__sv_config = jv; }
     return 0;
 }
 recursive fn MotionGestureConfigurationFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MotionGestureConfigurationFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MotionGestureConfigurationFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MotionGestureConfigurationFactory__new_0() -> i64 {
     MotionGestureConfigurationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MotionGestureConfigurationFactory, jsize_MotionGestureConfigurationFactory);
     MotionGestureConfigurationFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -45,6 +49,7 @@ recursive fn MotionGestureConfigurationFactory__new_0() -> i64 {
 }
 recursive fn MotionGestureConfigurationFactory__s_getInstance_0() -> i64 {
     MotionGestureConfigurationFactory__clinit();
+    if jexc != 0 { return 0; }
         return MotionGestureConfigurationFactory__sget_config();
     return 0;
 }

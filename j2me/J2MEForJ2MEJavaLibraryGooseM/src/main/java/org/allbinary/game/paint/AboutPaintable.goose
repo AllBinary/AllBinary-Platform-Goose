@@ -19,9 +19,10 @@
 // jfield AboutPaintable displayInfoSingleton ABOUT info developers paintableArray myFontProcessor charHeight aboutBeginWidth infoBeginWidth developersBeginWidth anchor
 var AboutPaintable__sinit: i64 = 0;
 recursive fn AboutPaintable__clinit() -> i64 {
-    if AboutPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || AboutPaintable__sinit != 0 { return 0; }
     AboutPaintable__sinit = 1;
     Paintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AboutPaintable__initFields(this: i64) -> i64 {
@@ -30,7 +31,6 @@ recursive fn AboutPaintable__initFields(this: i64) -> i64 {
     AboutPaintable__uset_ABOUT(this, jgetf_ABOUT(CanvasStrings__s_getInstance_0()));
     if jexc != 0 { return 0; }
     AboutPaintable__uset_paintableArray(this, jr_arrayOf([this]));
-    if jexc != 0 { return 0; }
     AboutPaintable__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
     if jexc != 0 { return 0; }
     AboutPaintable__uset_anchor(this, Anchor__sget_TOP_LEFT());
@@ -39,17 +39,20 @@ recursive fn AboutPaintable__initFields(this: i64) -> i64 {
 }
 recursive fn AboutPaintable__s_getInstance_2__pAA(p_info: i64, p_developers: i64) -> i64 {
     AboutPaintable__clinit();
+    if jexc != 0 { return 0; }
     var l_info: i64 = p_info;
     var l_developers: i64 = p_developers;
         return AboutPaintable__new_2(l_info, l_developers);
     return 0;
 }
 recursive fn AboutPaintable__init_2(this: i64, p_info: i64, p_developers: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_info: i64 = p_info;
     var l_developers: i64 = p_developers;
     Paintable__init_0(this);
     if jexc != 0 { return 0; }
     AboutPaintable__initFields(this);
+    if jexc != 0 { return 0; }
         AboutPaintable__uset_info(this, l_info);
         AboutPaintable__uset_infoBeginWidth(this, jr_newArray(jr_alen(AboutPaintable__uget_info(this))));
         if jexc != 0 { return 0; }
@@ -60,12 +63,14 @@ recursive fn AboutPaintable__init_2(this: i64, p_info: i64, p_developers: i64) -
 }
 recursive fn AboutPaintable__new_2(p_info: i64, p_developers: i64) -> i64 {
     AboutPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AboutPaintable, jsize_AboutPaintable);
     AboutPaintable__init_2(this, p_info, p_developers);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AboutPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -74,14 +79,15 @@ recursive fn AboutPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i6
         AboutPaintable__uset_aboutBeginWidth(this, (jishr(jm_stringWidth_1__hS(l_font, AboutPaintable__uget_ABOUT(this)), 1)));
         if jexc != 0 { return 0; }
         var l_infoSize: i64 = jr_alen(AboutPaintable__uget_info(this));
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70383 = true;
+            var jfirst_N70494 = true;
             loop {
-                if !jfirst_N70383 {
+                if !jfirst_N70494 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70383 = false;
+                jfirst_N70494 = false;
                 if !jt(jb(l_index < l_infoSize)) { break; }
             jr_aset(AboutPaintable__uget_infoBeginWidth(this), l_index, (jishr(jm_stringWidth_1__hS(l_font, jr_aget(AboutPaintable__uget_info(this), l_index)), 1)));
             if jexc != 0 { break; }
@@ -89,14 +95,15 @@ recursive fn AboutPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i6
         }
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(AboutPaintable__uget_developers(this));
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70593 = true;
+            var jfirst_N70743 = true;
             loop {
-                if !jfirst_N70593 {
+                if !jfirst_N70743 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70593 = false;
+                jfirst_N70743 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(AboutPaintable__uget_developersBeginWidth(this), l_index, (jishr(jm_stringWidth_1__hS(l_font, jr_aget(AboutPaintable__uget_developers(this), l_index)), 1)));
             if jexc != 0 { break; }
@@ -108,10 +115,12 @@ recursive fn AboutPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i6
     return 0;
 }
 recursive fn AboutPaintable__m_getPaintableArrayInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AboutPaintable__uget_paintableArray(this);
     return 0;
 }
 recursive fn AboutPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_process_1__hO(AboutPaintable__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
@@ -120,14 +129,15 @@ recursive fn AboutPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
         jm_drawString_4__hSIII(l_graphics, AboutPaintable__uget_ABOUT(this), ji(l_halfWidth - AboutPaintable__uget_aboutBeginWidth(this)), ji(2 * AboutPaintable__uget_charHeight(this)), AboutPaintable__uget_anchor(this));
         if jexc != 0 { return 0; }
         var l_infoSize: i64 = jr_alen(AboutPaintable__uget_info(this));
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71124 = true;
+            var jfirst_N71350 = true;
             loop {
-                if !jfirst_N71124 {
+                if !jfirst_N71350 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71124 = false;
+                jfirst_N71350 = false;
                 if !jt(jb(l_index < l_infoSize)) { break; }
             jm_drawString_4__hSIII(l_graphics, jr_aget(AboutPaintable__uget_info(this), l_index), ji(l_halfWidth - jr_aget(AboutPaintable__uget_infoBeginWidth(this), l_index)), ji((ji(4 + l_index)) * AboutPaintable__uget_charHeight(this)), AboutPaintable__uget_anchor(this));
             if jexc != 0 { break; }
@@ -135,14 +145,15 @@ recursive fn AboutPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
         }
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(AboutPaintable__uget_developers(this));
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71377 = true;
+            var jfirst_N71647 = true;
             loop {
-                if !jfirst_N71377 {
+                if !jfirst_N71647 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71377 = false;
+                jfirst_N71647 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_drawString_4__hSIII(l_graphics, jr_aget(AboutPaintable__uget_developers(this), l_index), ji(l_halfWidth - jr_aget(AboutPaintable__uget_developersBeginWidth(this), l_index)), ji((ji(ji(5 + l_infoSize) + l_index)) * AboutPaintable__uget_charHeight(this)), AboutPaintable__uget_anchor(this));
             if jexc != 0 { break; }

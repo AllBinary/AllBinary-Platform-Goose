@@ -5,24 +5,27 @@
 var OpenGLGLU__sinit: i64 = 0;
 var OpenGLGLU__sv_instance: i64 = 0;
 recursive fn OpenGLGLU__sget_instance() -> i64 { OpenGLGLU__clinit(); return OpenGLGLU__sv_instance; }
-recursive fn OpenGLGLU__sset_instance(v: i64) -> i64 { OpenGLGLU__clinit(); OpenGLGLU__sv_instance = v; return v; }
+recursive fn OpenGLGLU__sset_instance(v: i64) -> i64 { OpenGLGLU__clinit(); if jexc != 0 { return 0; } OpenGLGLU__sv_instance = v; return v; }
 recursive fn OpenGLGLU__clinit() -> i64 {
-    if OpenGLGLU__sinit != 0 { return 0; }
+    if jexc != 0 || OpenGLGLU__sinit != 0 { return 0; }
     OpenGLGLU__sinit = 1;
     Object__clinit();
-    OpenGLGLU__sv_instance = OpenGLGLU__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = OpenGLGLU__new_0(); if jexc != 0 { return 0; } OpenGLGLU__sv_instance = jv; }
     return 0;
 }
 recursive fn OpenGLGLU__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OpenGLGLU__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return OpenGLGLU__initFields(this);
 }
 recursive fn OpenGLGLU__new_0() -> i64 {
     OpenGLGLU__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OpenGLGLU, jsize_OpenGLGLU);
     OpenGLGLU__init_0(this);
     if jexc != 0 { return 0; }
@@ -30,10 +33,12 @@ recursive fn OpenGLGLU__new_0() -> i64 {
 }
 recursive fn OpenGLGLU__s_getInstance_0() -> i64 {
     OpenGLGLU__clinit();
+    if jexc != 0 { return 0; }
         return OpenGLGLU__sget_instance();
     return 0;
 }
 recursive fn OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(this: i64, p_gl: i64, p_eyeX: i64, p_eyeY: i64, p_eyeZ: i64, p_centerX: i64, p_centerY: i64, p_centerZ: i64, p_upX: i64, p_upY: i64, p_upZ: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_eyeX: i64 = p_eyeX;
     var l_eyeY: i64 = p_eyeY;
@@ -49,6 +54,7 @@ recursive fn OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(this: i64, p_gl: i64, p_eyeX
     return 0;
 }
 recursive fn OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(this: i64, p_gl: i64, p_objX: i64, p_objY: i64, p_objZ: i64, p_model: i64, p_modelOffset: i64, p_project: i64, p_projectOffset: i64, p_view: i64, p_viewOffset: i64, p_win: i64, p_winOffset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_objX: i64 = p_objX;
     var l_objY: i64 = p_objY;
@@ -66,6 +72,7 @@ recursive fn OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(this: i64, p_gl: i64, p_o
     return 0;
 }
 recursive fn OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(this: i64, p_gl: i64, p_winX: i64, p_winY: i64, p_winZ: i64, p_model: i64, p_modelOffset: i64, p_project: i64, p_projectOffset: i64, p_view: i64, p_viewOffset: i64, p_obj: i64, p_objOffset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_winX: i64 = p_winX;
     var l_winY: i64 = p_winY;
@@ -83,6 +90,7 @@ recursive fn OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(this: i64, p_gl: i64, p
     return 0;
 }
 recursive fn OpenGLGLU__m_glFrustumf_7__pODDDDDD(this: i64, p_gl: i64, p_lt: i64, p_rt: i64, p_btm: i64, p_top: i64, p_zNear: i64, p_zFar: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_lt: i64 = p_lt;
     var l_rt: i64 = p_rt;

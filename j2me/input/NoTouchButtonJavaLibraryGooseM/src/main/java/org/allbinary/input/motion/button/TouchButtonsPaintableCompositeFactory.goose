@@ -18,21 +18,24 @@
 // jclass TouchButtonsPaintableCompositeFactory extends Object
 var TouchButtonsPaintableCompositeFactory__sinit: i64 = 0;
 recursive fn TouchButtonsPaintableCompositeFactory__clinit() -> i64 {
-    if TouchButtonsPaintableCompositeFactory__sinit != 0 { return 0; }
+    if jexc != 0 || TouchButtonsPaintableCompositeFactory__sinit != 0 { return 0; }
     TouchButtonsPaintableCompositeFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButtonsPaintableCompositeFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TouchButtonsPaintableCompositeFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return TouchButtonsPaintableCompositeFactory__initFields(this);
 }
 recursive fn TouchButtonsPaintableCompositeFactory__new_0() -> i64 {
     TouchButtonsPaintableCompositeFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TouchButtonsPaintableCompositeFactory, jsize_TouchButtonsPaintableCompositeFactory);
     TouchButtonsPaintableCompositeFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn TouchButtonsPaintableCompositeFactory__new_0() -> i64 {
 }
 recursive fn TouchButtonsPaintableCompositeFactory__s_getInstance_2__pOO(p_inputMappingInterface: i64, p_basicColor: i64) -> i64 {
     TouchButtonsPaintableCompositeFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_inputMappingInterface: i64 = p_inputMappingInterface;
     var l_basicColor: i64 = p_basicColor;
         return ProcessPaintable__new_0();

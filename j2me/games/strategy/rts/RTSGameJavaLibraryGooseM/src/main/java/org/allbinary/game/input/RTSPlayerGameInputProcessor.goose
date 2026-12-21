@@ -19,24 +19,28 @@
 // jfield RTSPlayerGameInputProcessor rtsPlayerGameInput
 var RTSPlayerGameInputProcessor__sinit: i64 = 0;
 recursive fn RTSPlayerGameInputProcessor__clinit() -> i64 {
-    if RTSPlayerGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || RTSPlayerGameInputProcessor__sinit != 0 { return 0; }
     RTSPlayerGameInputProcessor__sinit = 1;
     GameInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSPlayerGameInputProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RTSPlayerGameInputProcessor__init_1(this: i64, p_rtsPlayerGameInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsPlayerGameInput: i64 = p_rtsPlayerGameInput;
     GameInputProcessor__init_0(this);
     if jexc != 0 { return 0; }
     RTSPlayerGameInputProcessor__initFields(this);
+    if jexc != 0 { return 0; }
         RTSPlayerGameInputProcessor__uset_rtsPlayerGameInput(this, l_rtsPlayerGameInput);
     return 0;
 }
 recursive fn RTSPlayerGameInputProcessor__new_1(p_rtsPlayerGameInput: i64) -> i64 {
     RTSPlayerGameInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RTSPlayerGameInputProcessor, jsize_RTSPlayerGameInputProcessor);
     RTSPlayerGameInputProcessor__init_1(this, p_rtsPlayerGameInput);
     if jexc != 0 { return 0; }

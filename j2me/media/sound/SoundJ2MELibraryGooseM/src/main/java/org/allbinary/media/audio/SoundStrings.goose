@@ -20,36 +20,33 @@
 var SoundStrings__sinit: i64 = 0;
 var SoundStrings__sv_instance: i64 = 0;
 recursive fn SoundStrings__sget_instance() -> i64 { SoundStrings__clinit(); return SoundStrings__sv_instance; }
-recursive fn SoundStrings__sset_instance(v: i64) -> i64 { SoundStrings__clinit(); SoundStrings__sv_instance = v; return v; }
+recursive fn SoundStrings__sset_instance(v: i64) -> i64 { SoundStrings__clinit(); if jexc != 0 { return 0; } SoundStrings__sv_instance = v; return v; }
 recursive fn SoundStrings__clinit() -> i64 {
-    if SoundStrings__sinit != 0 { return 0; }
+    if jexc != 0 || SoundStrings__sinit != 0 { return 0; }
     SoundStrings__sinit = 1;
     Object__clinit();
-    SoundStrings__sv_instance = SoundStrings__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = SoundStrings__new_0(); if jexc != 0 { return 0; } SoundStrings__sv_instance = jv; }
     return 0;
 }
 recursive fn SoundStrings__initFields(this: i64) -> i64 {
     SoundStrings__uset_STOP_ALL(this, jr_str("stopAll"));
-    if jexc != 0 { return 0; }
     SoundStrings__uset_CLOSE_ALL(this, jr_str("closeAll"));
-    if jexc != 0 { return 0; }
     SoundStrings__uset_SOUND(this, jr_str(" Sound: "));
-    if jexc != 0 { return 0; }
     SoundStrings__uset_INIT_SOUND(this, jr_str("Initializing Sound: "));
-    if jexc != 0 { return 0; }
     SoundStrings__uset_STOPPING_SOUND(this, jr_str("Stopping Sound: "));
-    if jexc != 0 { return 0; }
     SoundStrings__uset_CLOSING_SOUND(this, jr_str("Closing Sound: "));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SoundStrings__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return SoundStrings__initFields(this);
 }
 recursive fn SoundStrings__new_0() -> i64 {
     SoundStrings__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SoundStrings, jsize_SoundStrings);
     SoundStrings__init_0(this);
     if jexc != 0 { return 0; }
@@ -57,6 +54,7 @@ recursive fn SoundStrings__new_0() -> i64 {
 }
 recursive fn SoundStrings__s_getInstance_0() -> i64 {
     SoundStrings__clinit();
+    if jexc != 0 { return 0; }
         return SoundStrings__sget_instance();
     return 0;
 }

@@ -20,28 +20,30 @@
 var ThreadUtil__sinit: i64 = 0;
 var ThreadUtil__sv_instance: i64 = 0;
 recursive fn ThreadUtil__sget_instance() -> i64 { ThreadUtil__clinit(); return ThreadUtil__sv_instance; }
-recursive fn ThreadUtil__sset_instance(v: i64) -> i64 { ThreadUtil__clinit(); ThreadUtil__sv_instance = v; return v; }
+recursive fn ThreadUtil__sset_instance(v: i64) -> i64 { ThreadUtil__clinit(); if jexc != 0 { return 0; } ThreadUtil__sv_instance = v; return v; }
 recursive fn ThreadUtil__clinit() -> i64 {
-    if ThreadUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ThreadUtil__sinit != 0 { return 0; }
     ThreadUtil__sinit = 1;
     Object__clinit();
-    ThreadUtil__sv_instance = ThreadUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ThreadUtil__new_0(); if jexc != 0 { return 0; } ThreadUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn ThreadUtil__initFields(this: i64) -> i64 {
     ThreadUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     ThreadUtil__uset_JOIN(this, jr_str("join"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ThreadUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ThreadUtil__initFields(this);
 }
 recursive fn ThreadUtil__new_0() -> i64 {
     ThreadUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ThreadUtil, jsize_ThreadUtil);
     ThreadUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -49,12 +51,16 @@ recursive fn ThreadUtil__new_0() -> i64 {
 }
 recursive fn ThreadUtil__s_getInstance_0() -> i64 {
     ThreadUtil__clinit();
+    if jexc != 0 { return 0; }
         return ThreadUtil__sget_instance();
     return 0;
 }
 recursive fn ThreadUtil__m_isRunning_1__pO(this: i64, p_thread: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_thread: i64 = p_thread;
-        if jt(jb(jt(jb(l_thread != 0)) && jt(jm_isAlive_0(l_thread)))) {
+        let jcond_N68775: i64 = jb(jt(jb(l_thread != 0)) && jt(jm_isAlive_0(l_thread)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68775) {
             return 1;
         } else {
             return 0;
@@ -62,8 +68,11 @@ recursive fn ThreadUtil__m_isRunning_1__pO(this: i64, p_thread: i64) -> i64 {
     return 0;
 }
 recursive fn ThreadUtil__m_join_1__pO(this: i64, p_thread: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_thread: i64 = p_thread;
-        if jt(jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread)) {
+        let jcond_N68902: i64 = jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68902) {
             jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this), jr_str("Waiting for Thread To Join/End"), this, ThreadUtil__uget_JOIN(this));
             if jexc != 0 { return 0; }
             jm_join_0(l_thread);

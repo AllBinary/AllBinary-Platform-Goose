@@ -19,9 +19,10 @@
 // jfield MotionRectanglesWorker logUtil commonStrings imageComparisonInfoVector motionRectangleConstraintsInterface index running
 var MotionRectanglesWorker__sinit: i64 = 0;
 recursive fn MotionRectanglesWorker__clinit() -> i64 {
-    if MotionRectanglesWorker__sinit != 0 { return 0; }
+    if jexc != 0 || MotionRectanglesWorker__sinit != 0 { return 0; }
     MotionRectanglesWorker__sinit = 1;
     BasicEventHandler__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MotionRectanglesWorker__initFields(this: i64) -> i64 {
@@ -34,21 +35,25 @@ recursive fn MotionRectanglesWorker__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MotionRectanglesWorker__init_1(this: i64, p_motionRectangleConstraintsInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_motionRectangleConstraintsInterface: i64 = p_motionRectangleConstraintsInterface;
     BasicEventHandler__init_0(this);
     if jexc != 0 { return 0; }
     MotionRectanglesWorker__initFields(this);
+    if jexc != 0 { return 0; }
         MotionRectanglesWorker__uset_motionRectangleConstraintsInterface(this, l_motionRectangleConstraintsInterface);
     return 0;
 }
 recursive fn MotionRectanglesWorker__new_1(p_motionRectangleConstraintsInterface: i64) -> i64 {
     MotionRectanglesWorker__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MotionRectanglesWorker, jsize_MotionRectanglesWorker);
     MotionRectanglesWorker__init_1(this, p_motionRectangleConstraintsInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO(this: i64, p_imageComparisonResultsEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageComparisonResultsEvent: i64 = p_imageComparisonResultsEvent;
         jm_add_1__hO(MotionRectanglesWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent);
         if jexc != 0 { return 0; }
@@ -57,21 +62,25 @@ recursive fn MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO(this:
     return 0;
 }
 recursive fn MotionRectanglesWorker__m_onEvent_1__pO(this: i64, p_allBinaryEventObject: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryEventObject: i64 = p_allBinaryEventObject;
         jm_onImageComparisonResultsEvent_1__hO(this, l_allBinaryEventObject);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MotionRectanglesWorker__m_isRunning_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return MotionRectanglesWorker__uget_running(this);
     return 0;
 }
 recursive fn MotionRectanglesWorker__m_setRunning_1__pZ(this: i64, p_running: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_running: i64 = p_running;
         MotionRectanglesWorker__uset_running(this, l_running);
     return 0;
 }
 recursive fn MotionRectanglesWorker__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_putF_3__hSOS(MotionRectanglesWorker__uget_logUtil(this), jgetf_START(MotionRectanglesWorker__uget_commonStrings(this)), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this)));
             if jexc != 0 { break; }
@@ -117,7 +126,7 @@ recursive fn MotionRectanglesWorker__m_run_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(MotionRectanglesWorker__uget_logUtil(this), jgetf_EXCEPTION(MotionRectanglesWorker__uget_commonStrings(this)), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(MotionRectanglesWorker__uget_logUtil(this), jgetf_EXCEPTION(MotionRectanglesWorker__uget_commonStrings(this)), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

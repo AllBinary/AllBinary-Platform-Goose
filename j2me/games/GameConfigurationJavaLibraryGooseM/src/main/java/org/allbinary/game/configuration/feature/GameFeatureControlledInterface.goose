@@ -21,7 +21,7 @@
 // jabstract GameFeatureControlledInterface isLoadingLevel_1
 var GameFeatureControlledInterface__sinit: i64 = 0;
 recursive fn GameFeatureControlledInterface__clinit() -> i64 {
-    if GameFeatureControlledInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GameFeatureControlledInterface__sinit != 0 { return 0; }
     GameFeatureControlledInterface__sinit = 1;
     return 0;
 }

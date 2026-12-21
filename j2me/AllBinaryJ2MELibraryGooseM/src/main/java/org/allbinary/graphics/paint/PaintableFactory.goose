@@ -18,27 +18,31 @@
 // jclass PaintableFactory extends Object
 var PaintableFactory__sinit: i64 = 0;
 recursive fn PaintableFactory__clinit() -> i64 {
-    if PaintableFactory__sinit != 0 { return 0; }
+    if jexc != 0 || PaintableFactory__sinit != 0 { return 0; }
     PaintableFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PaintableFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PaintableFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return PaintableFactory__initFields(this);
 }
 recursive fn PaintableFactory__new_0() -> i64 {
     PaintableFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PaintableFactory, jsize_PaintableFactory);
     PaintableFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PaintableFactory__m_getInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return NullPaintable__s_getInstance_0();
     return 0;
 }

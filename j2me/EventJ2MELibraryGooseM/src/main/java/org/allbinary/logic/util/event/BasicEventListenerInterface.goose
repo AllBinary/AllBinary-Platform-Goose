@@ -18,7 +18,7 @@
 // jinterface BasicEventListenerInterface extends EventListenerInterface
 var BasicEventListenerInterface__sinit: i64 = 0;
 recursive fn BasicEventListenerInterface__clinit() -> i64 {
-    if BasicEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BasicEventListenerInterface__sinit != 0 { return 0; }
     BasicEventListenerInterface__sinit = 1;
     return 0;
 }

@@ -19,9 +19,10 @@
 // jfield ConstantVelocityNotifyViewChangeMovement basicVelocityProperties speedBasicDecimal axisMathVectorUtil
 var ConstantVelocityNotifyViewChangeMovement__sinit: i64 = 0;
 recursive fn ConstantVelocityNotifyViewChangeMovement__clinit() -> i64 {
-    if ConstantVelocityNotifyViewChangeMovement__sinit != 0 { return 0; }
+    if jexc != 0 || ConstantVelocityNotifyViewChangeMovement__sinit != 0 { return 0; }
     ConstantVelocityNotifyViewChangeMovement__sinit = 1;
     Movement__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ConstantVelocityNotifyViewChangeMovement__initFields(this: i64) -> i64 {
@@ -30,33 +31,39 @@ recursive fn ConstantVelocityNotifyViewChangeMovement__initFields(this: i64) -> 
     return 0;
 }
 recursive fn ConstantVelocityNotifyViewChangeMovement__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Movement__init_0(this);
     if jexc != 0 { return 0; }
     ConstantVelocityNotifyViewChangeMovement__initFields(this);
+    if jexc != 0 { return 0; }
         ConstantVelocityNotifyViewChangeMovement__uset_speedBasicDecimal(this, BasicDecimal__sget_ZERO_BIGDECIMAL());
+        if jexc != 0 { return 0; }
         ConstantVelocityNotifyViewChangeMovement__uset_basicVelocityProperties(this, BasicVelocityProperties__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ConstantVelocityNotifyViewChangeMovement__new_0() -> i64 {
     ConstantVelocityNotifyViewChangeMovement__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ConstantVelocityNotifyViewChangeMovement, jsize_ConstantVelocityNotifyViewChangeMovement);
     ConstantVelocityNotifyViewChangeMovement__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this: i64, p_speedBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_speedBasicDecimal: i64 = p_speedBasicDecimal;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
         ConstantVelocityNotifyViewChangeMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal);
         var l_angleFactory: i64 = AngleFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_setVelocityWithBigDecimal_3__hOUU(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
+        jm_setVelocityWithBigDecimal_3__hOOO(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(this: i64, p_layer: i64, p_radius: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layer: i64 = p_layer;
     var l_radius: i64 = p_radius;
     var l_angle: i64 = p_angle;
@@ -74,6 +81,7 @@ recursive fn ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pO
     return 0;
 }
 recursive fn ConstantVelocityNotifyViewChangeMovement__m_process_1__pO(this: i64, p_layer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layer: i64 = p_layer;
         var l_x: i64 = jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this)));
         if jexc != 0 { return 0; }
@@ -90,6 +98,7 @@ recursive fn ConstantVelocityNotifyViewChangeMovement__m_process_1__pO(this: i64
     return 0;
 }
 recursive fn ConstantVelocityNotifyViewChangeMovement__m_stop_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_zero_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this));
         if jexc != 0 { return 0; }
     return 0;

@@ -19,7 +19,7 @@
 // jabstract AllBinaryEventObjectFactoryInterface getInstance_0
 var AllBinaryEventObjectFactoryInterface__sinit: i64 = 0;
 recursive fn AllBinaryEventObjectFactoryInterface__clinit() -> i64 {
-    if AllBinaryEventObjectFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AllBinaryEventObjectFactoryInterface__sinit != 0 { return 0; }
     AllBinaryEventObjectFactoryInterface__sinit = 1;
     return 0;
 }

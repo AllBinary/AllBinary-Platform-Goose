@@ -18,27 +18,31 @@
 // jclass NoGeographicMapCellPositionFactoryInitVisitor extends Object implements GeographicMapCellPositionFactoryInitVisitorInterface
 var NoGeographicMapCellPositionFactoryInitVisitor__sinit: i64 = 0;
 recursive fn NoGeographicMapCellPositionFactoryInitVisitor__clinit() -> i64 {
-    if NoGeographicMapCellPositionFactoryInitVisitor__sinit != 0 { return 0; }
+    if jexc != 0 || NoGeographicMapCellPositionFactoryInitVisitor__sinit != 0 { return 0; }
     NoGeographicMapCellPositionFactoryInitVisitor__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoGeographicMapCellPositionFactoryInitVisitor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NoGeographicMapCellPositionFactoryInitVisitor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return NoGeographicMapCellPositionFactoryInitVisitor__initFields(this);
 }
 recursive fn NoGeographicMapCellPositionFactoryInitVisitor__new_0() -> i64 {
     NoGeographicMapCellPositionFactoryInitVisitor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoGeographicMapCellPositionFactoryInitVisitor, jsize_NoGeographicMapCellPositionFactoryInitVisitor);
     NoGeographicMapCellPositionFactoryInitVisitor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(this: i64, p_tiledLayer: i64, p_cellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_tiledLayer: i64 = p_tiledLayer;
     var l_cellPosition: i64 = p_cellPosition;
     return 0;

@@ -20,19 +20,19 @@
 var CountedLayerInterfaceFactoryPart__sinit: i64 = 0;
 var CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY: i64 = 0;
 recursive fn CountedLayerInterfaceFactoryPart__sget_NULL_COUNTED_LAYER_INTERFACE_FACTORY() -> i64 { CountedLayerInterfaceFactoryPart__clinit(); return CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY; }
-recursive fn CountedLayerInterfaceFactoryPart__sset_NULL_COUNTED_LAYER_INTERFACE_FACTORY(v: i64) -> i64 { CountedLayerInterfaceFactoryPart__clinit(); CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = v; return v; }
+recursive fn CountedLayerInterfaceFactoryPart__sset_NULL_COUNTED_LAYER_INTERFACE_FACTORY(v: i64) -> i64 { CountedLayerInterfaceFactoryPart__clinit(); if jexc != 0 { return 0; } CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = v; return v; }
 recursive fn CountedLayerInterfaceFactoryPart__clinit() -> i64 {
-    if CountedLayerInterfaceFactoryPart__sinit != 0 { return 0; }
+    if jexc != 0 || CountedLayerInterfaceFactoryPart__sinit != 0 { return 0; }
     CountedLayerInterfaceFactoryPart__sinit = 1;
     Object__clinit();
-    CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = CountedLayerInterfaceFactoryPart__new_2(0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = CountedLayerInterfaceFactoryPart__new_2(0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY()); if jexc != 0 { return 0; } CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = jv; }
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__initFields(this: i64) -> i64 {
     CountedLayerInterfaceFactoryPart__uset_updateMyFontProcessor(this, UpdateMyFontProcessor__new_1(this));
     if jexc != 0 { return 0; }
     CountedLayerInterfaceFactoryPart__uset_myFontProcessor(this, CountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor(this));
-    if jexc != 0 { return 0; }
     CountedLayerInterfaceFactoryPart__uset_animationInterface(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
     if jexc != 0 { return 0; }
     CountedLayerInterfaceFactoryPart__uset_totalString(this, jgetf_NULL_CHAR_ARRAY(NullUtil__s_getInstance_0()));
@@ -42,11 +42,13 @@ recursive fn CountedLayerInterfaceFactoryPart__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__init_2(this: i64, p_total: i64, p_countedPickedUpLayerInterfaceFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_total: i64 = p_total;
     var l_countedPickedUpLayerInterfaceFactory: i64 = p_countedPickedUpLayerInterfaceFactory;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CountedLayerInterfaceFactoryPart__initFields(this);
+    if jexc != 0 { return 0; }
         CountedLayerInterfaceFactoryPart__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(1000));
         if jexc != 0 { return 0; }
         jm_init_2__hIO(this, l_total, l_countedPickedUpLayerInterfaceFactory);
@@ -55,12 +57,14 @@ recursive fn CountedLayerInterfaceFactoryPart__init_2(this: i64, p_total: i64, p
 }
 recursive fn CountedLayerInterfaceFactoryPart__new_2(p_total: i64, p_countedPickedUpLayerInterfaceFactory: i64) -> i64 {
     CountedLayerInterfaceFactoryPart__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CountedLayerInterfaceFactoryPart, jsize_CountedLayerInterfaceFactoryPart);
     CountedLayerInterfaceFactoryPart__init_2(this, p_total, p_countedPickedUpLayerInterfaceFactory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -71,6 +75,7 @@ recursive fn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this: i
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_init_2__pIO(this: i64, p_total: i64, p_countedPickedUpLayerInterfaceFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_total: i64 = p_total;
     var l_countedPickedUpLayerInterfaceFactory: i64 = p_countedPickedUpLayerInterfaceFactory;
         jm_setCountedPickedUpLayerInterfaceFactory_1__hO(this, l_countedPickedUpLayerInterfaceFactory);
@@ -79,6 +84,7 @@ recursive fn CountedLayerInterfaceFactoryPart__m_init_2__pIO(this: i64, p_total:
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(this: i64, p_hashtable: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashtable: i64 = p_hashtable;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -94,10 +100,12 @@ recursive fn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(this: i64,
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_getTotal_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CountedLayerInterfaceFactoryPart__uget_total(this);
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_setTotal_1__pI(this: i64, p_total: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_total: i64 = p_total;
         CountedLayerInterfaceFactoryPart__uset_total(this, l_total);
         CountedLayerInterfaceFactoryPart__uset_totalString(this, jm_getCharArray_1__hI(CountedLayerInterfaceFactoryPart__uget_primitiveLongUtil(this), l_total));
@@ -106,42 +114,51 @@ recursive fn CountedLayerInterfaceFactoryPart__m_setTotal_1__pI(this: i64, p_tot
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CountedLayerInterfaceFactoryPart__uget_animationInterface(this);
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO(this: i64, p_animationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
         CountedLayerInterfaceFactoryPart__uset_animationInterface(this, l_animationInterface);
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_getXOffset_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CountedLayerInterfaceFactoryPart__uget_xOffset(this);
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_setXOffset_1__pI(this: i64, p_totalStringWidth: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_totalStringWidth: i64 = p_totalStringWidth;
         CountedLayerInterfaceFactoryPart__uset_xOffset(this, l_totalStringWidth);
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_getTotalString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CountedLayerInterfaceFactoryPart__uget_totalString(this);
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactory_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory(this);
     return 0;
 }
 recursive fn CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO(this: i64, p_countedPickedUpLayerInterfaceFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_countedPickedUpLayerInterfaceFactory: i64 = p_countedPickedUpLayerInterfaceFactory;
         CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory);
     return 0;

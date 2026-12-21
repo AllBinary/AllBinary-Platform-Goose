@@ -19,9 +19,10 @@
 // jfield BasicGraphicsPipeline pointBasicArrayList noDecimalTrigTable
 var BasicGraphicsPipeline__sinit: i64 = 0;
 recursive fn BasicGraphicsPipeline__clinit() -> i64 {
-    if BasicGraphicsPipeline__sinit != 0 { return 0; }
+    if jexc != 0 || BasicGraphicsPipeline__sinit != 0 { return 0; }
     BasicGraphicsPipeline__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicGraphicsPipeline__initFields(this: i64) -> i64 {
@@ -30,29 +31,35 @@ recursive fn BasicGraphicsPipeline__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicGraphicsPipeline__init_1(this: i64, p_points: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_points: i64 = p_points;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicGraphicsPipeline__initFields(this);
+    if jexc != 0 { return 0; }
         BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points);
     return 0;
 }
 recursive fn BasicGraphicsPipeline__new_1(p_points: i64) -> i64 {
     BasicGraphicsPipeline__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicGraphicsPipeline, jsize_BasicGraphicsPipeline);
     BasicGraphicsPipeline__init_1(this, p_points);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicGraphicsPipeline__m_setInitMatrix_1__pO(this: i64, p_points: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_points: i64 = p_points;
         BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points);
     return 0;
 }
 recursive fn BasicGraphicsPipeline__m_createMatrix_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicGraphicsPipeline__m_translate_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
         var l_newBasicArrayList: i64 = BasicArrayListD__new_0();
@@ -64,17 +71,19 @@ recursive fn BasicGraphicsPipeline__m_translate_2__pII(this: i64, p_x: i64, p_y:
         var l_secondPoint: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67185 = true;
+            var jfirst_N67214 = true;
             loop {
-                if !jfirst_N67185 {
+                if !jfirst_N67214 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67185 = false;
+                jfirst_N67214 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index);
+            jasg(l_secondPoint, jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index));
             if jexc != 0 { break; }
-            if jt(jb(jm_getX_0(l_secondPoint) != 1000)) {
-                jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji(jm_getX_0(l_secondPoint) + l_x), ji(jm_getY_0(l_secondPoint) + l_y)));
+            let jcond_N67295: i64 = jb(jm_getX_0(l_secondPoint) != 1000);
+            if jexc != 0 { break; }
+            if jt(jcond_N67295) {
+                jm_add_1__hO(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji(jm_getX_0(l_secondPoint) + l_x), ji(jm_getY_0(l_secondPoint) + l_y)));
                 if jexc != 0 { break; }
             } else {
                 jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
@@ -87,12 +96,14 @@ recursive fn BasicGraphicsPipeline__m_translate_2__pII(this: i64, p_x: i64, p_y:
     return 0;
 }
 recursive fn BasicGraphicsPipeline__m_rotateToAngle_1__pO(this: i64, p_angle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_angle: i64 = p_angle;
         jm_rotate_1__hI(this, jm_getValue_0(l_angle));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicGraphicsPipeline__m_rotate_1__pI(this: i64, p_angle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_angle: i64 = p_angle;
         var l_newBasicArrayList: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
@@ -109,27 +120,29 @@ recursive fn BasicGraphicsPipeline__m_rotate_1__pI(this: i64, p_angle: i64) -> i
         var l_cos: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68031 = true;
+            var jfirst_N68154 = true;
             loop {
-                if !jfirst_N68031 {
+                if !jfirst_N68154 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68031 = false;
+                jfirst_N68154 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index);
+            jasg(l_secondPoint, jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index));
             if jexc != 0 { break; }
-            if jt(jb(jm_getX_0(l_secondPoint) != 1000)) {
-                l_sin = jm_sin_1__hI(BasicGraphicsPipeline__uget_noDecimalTrigTable(this), l_angle);
+            let jcond_N68235: i64 = jb(jm_getX_0(l_secondPoint) != 1000);
+            if jexc != 0 { break; }
+            if jt(jcond_N68235) {
+                jasg(l_sin, jm_sin_1__hI(BasicGraphicsPipeline__uget_noDecimalTrigTable(this), l_angle));
                 if jexc != 0 { break; }
-                l_cos = jm_cos_1__hI(BasicGraphicsPipeline__uget_noDecimalTrigTable(this), l_angle);
+                jasg(l_cos, jm_cos_1__hI(BasicGraphicsPipeline__uget_noDecimalTrigTable(this), l_angle));
                 if jexc != 0 { break; }
-                l_y = jlmul(jm_getY_0(l_secondPoint), l_sin);
+                jasg(l_y, jlmul(jm_getY_0(l_secondPoint), l_sin));
                 if jexc != 0 { break; }
-                l_secondX = jlsub((jlmul(jm_getX_0(l_secondPoint), l_cos)), l_y);
+                jasg(l_secondX, jlsub((jlmul(jm_getX_0(l_secondPoint), l_cos)), l_y));
                 if jexc != 0 { break; }
-                l_secondY = jladd((jlmul(jm_getX_0(l_secondPoint), l_sin)), (jlmul(jm_getY_0(l_secondPoint), l_cos)));
+                jasg(l_secondY, jladd((jlmul(jm_getX_0(l_secondPoint), l_sin)), (jlmul(jm_getY_0(l_secondPoint), l_cos))));
                 if jexc != 0 { break; }
-                l_point = jm_createXY_2__hII(l_pointFactory, jidiv(ji(l_secondX), 10000), jidiv(ji(l_secondY), 10000));
+                jasg(l_point, jm_createXY_2__hII(l_pointFactory, jidiv(ji(l_secondX), 10000), jidiv(ji(l_secondY), 10000)));
                 if jexc != 0 { break; }
                 jm_add_1__hO(l_newBasicArrayList, l_point);
                 if jexc != 0 { break; }
@@ -144,6 +157,7 @@ recursive fn BasicGraphicsPipeline__m_rotate_1__pI(this: i64, p_angle: i64) -> i
     return 0;
 }
 recursive fn BasicGraphicsPipeline__m_mirror_1__pI(this: i64, p_width: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
         var l_pointFactory: i64 = PointFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -157,25 +171,29 @@ recursive fn BasicGraphicsPipeline__m_mirror_1__pI(this: i64, p_width: i64) -> i
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69012 = true;
+            var jfirst_N69278 = true;
             loop {
-                if !jfirst_N69012 {
+                if !jfirst_N69278 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69012 = false;
+                jfirst_N69278 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_secondPoint = jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index);
+            jasg(l_secondPoint, jr_aget(jgetf_objectArray(BasicGraphicsPipeline__uget_pointBasicArrayList(this)), l_index));
             if jexc != 0 { break; }
-            if jt(jb(jm_getX_0(l_secondPoint) != 1000)) {
+            let jcond_N69359: i64 = jb(jm_getX_0(l_secondPoint) != 1000);
+            if jexc != 0 { break; }
+            if jt(jcond_N69359) {
                 l_newX = 0;
-                if jt(jb(jm_getX_0(l_secondPoint) > l_halfWidth)) {
-                    l_newX = ji(l_halfWidth - (ji(jm_getX_0(l_secondPoint) - l_halfWidth)));
+                let jcond_N69464: i64 = jb(jm_getX_0(l_secondPoint) > l_halfWidth);
+                if jexc != 0 { break; }
+                if jt(jcond_N69464) {
+                    jasg(l_newX, ji(l_halfWidth - (ji(jm_getX_0(l_secondPoint) - l_halfWidth))));
                     if jexc != 0 { break; }
                 } else {
-                    l_newX = ji(l_halfWidth + (ji(l_halfWidth - jm_getX_0(l_secondPoint))));
+                    jasg(l_newX, ji(l_halfWidth + (ji(l_halfWidth - jm_getX_0(l_secondPoint)))));
                     if jexc != 0 { break; }
                 }
-                l_point = jm_createXY_2__hII(l_pointFactory, l_newX, jm_getY_0(l_secondPoint));
+                jasg(l_point, jm_createXY_2__hII(l_pointFactory, l_newX, jm_getY_0(l_secondPoint)));
                 if jexc != 0 { break; }
                 jm_add_1__hO(l_newBasicArrayList, l_point);
                 if jexc != 0 { break; }
@@ -190,6 +208,7 @@ recursive fn BasicGraphicsPipeline__m_mirror_1__pI(this: i64, p_width: i64) -> i
     return 0;
 }
 recursive fn BasicGraphicsPipeline__m_getMatrix_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicGraphicsPipeline__uget_pointBasicArrayList(this);
     return 0;
 }

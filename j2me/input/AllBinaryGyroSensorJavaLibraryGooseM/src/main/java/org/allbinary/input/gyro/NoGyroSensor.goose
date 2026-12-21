@@ -18,34 +18,40 @@
 // jclass NoGyroSensor extends AllBinaryOrientationSensor implements AllBinarySensorListener
 var NoGyroSensor__sinit: i64 = 0;
 recursive fn NoGyroSensor__clinit() -> i64 {
-    if NoGyroSensor__sinit != 0 { return 0; }
+    if jexc != 0 || NoGyroSensor__sinit != 0 { return 0; }
     NoGyroSensor__sinit = 1;
     AllBinaryOrientationSensor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoGyroSensor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NoGyroSensor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     AllBinaryOrientationSensor__init_0(this);
     if jexc != 0 { return 0; }
     NoGyroSensor__initFields(this);
+    if jexc != 0 { return 0; }
         jm_putF_3__hSOS(NoGyroSensor__uget_logUtil(this), jgetf_START(NoGyroSensor__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(NoGyroSensor__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoGyroSensor__new_0() -> i64 {
     NoGyroSensor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoGyroSensor, jsize_NoGyroSensor);
     NoGyroSensor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoGyroSensor__m_getOrientation_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Orientation__sget_NONE();
     return 0;
 }
 recursive fn NoGyroSensor__m_onSensorChange_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

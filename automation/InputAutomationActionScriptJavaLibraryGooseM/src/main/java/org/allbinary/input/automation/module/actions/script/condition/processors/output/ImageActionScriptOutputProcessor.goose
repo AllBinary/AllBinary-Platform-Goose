@@ -19,9 +19,10 @@
 // jfield ImageActionScriptOutputProcessor logUtil
 var ImageActionScriptOutputProcessor__sinit: i64 = 0;
 recursive fn ImageActionScriptOutputProcessor__clinit() -> i64 {
-    if ImageActionScriptOutputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || ImageActionScriptOutputProcessor__sinit != 0 { return 0; }
     ImageActionScriptOutputProcessor__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageActionScriptOutputProcessor__initFields(this: i64) -> i64 {
@@ -30,13 +31,16 @@ recursive fn ImageActionScriptOutputProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageActionScriptOutputProcessor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageActionScriptOutputProcessor__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageActionScriptOutputProcessor__new_0() -> i64 {
     ImageActionScriptOutputProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageActionScriptOutputProcessor, jsize_ImageActionScriptOutputProcessor);
     ImageActionScriptOutputProcessor__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,6 +48,7 @@ recursive fn ImageActionScriptOutputProcessor__new_0() -> i64 {
 }
 recursive fn ImageActionScriptOutputProcessor__s_process_2__pOO(p_imageActionScriptOutputInterface: i64, p_frame: i64) -> i64 {
     ImageActionScriptOutputProcessor__clinit();
+    if jexc != 0 { return 0; }
     var l_imageActionScriptOutputInterface: i64 = p_imageActionScriptOutputInterface;
     var l_frame: i64 = p_frame;
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
@@ -60,12 +65,12 @@ recursive fn ImageActionScriptOutputProcessor__s_process_2__pOO(p_imageActionScr
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68760 = true;
+            var jfirst_N68811 = true;
             loop {
-                if !jfirst_N68760 {
+                if !jfirst_N68811 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68760 = false;
+                jfirst_N68811 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_imageType: i64 = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }

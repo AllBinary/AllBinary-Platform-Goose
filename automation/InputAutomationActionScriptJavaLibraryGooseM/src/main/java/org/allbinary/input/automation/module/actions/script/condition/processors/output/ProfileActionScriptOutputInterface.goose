@@ -18,7 +18,7 @@
 // jinterface ProfileActionScriptOutputInterface extends ProfileActionScriptProcessorInterface
 var ProfileActionScriptOutputInterface__sinit: i64 = 0;
 recursive fn ProfileActionScriptOutputInterface__clinit() -> i64 {
-    if ProfileActionScriptOutputInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ProfileActionScriptOutputInterface__sinit != 0 { return 0; }
     ProfileActionScriptOutputInterface__sinit = 1;
     return 0;
 }

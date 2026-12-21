@@ -19,33 +19,38 @@
 // jfield OscillateVelocityMovement oscillateMin oscillateMax oscillate oscillatePositive
 var OscillateVelocityMovement__sinit: i64 = 0;
 recursive fn OscillateVelocityMovement__clinit() -> i64 {
-    if OscillateVelocityMovement__sinit != 0 { return 0; }
+    if jexc != 0 || OscillateVelocityMovement__sinit != 0 { return 0; }
     OscillateVelocityMovement__sinit = 1;
     BasicConstantVelocityMovement__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OscillateVelocityMovement__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OscillateVelocityMovement__init_3(this: i64, p_speedBasicDecimal: i64, p_oscillateMin: i64, p_oscillateMax: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_speedBasicDecimal: i64 = p_speedBasicDecimal;
     var l_oscillateMin: i64 = p_oscillateMin;
     var l_oscillateMax: i64 = p_oscillateMax;
         BasicConstantVelocityMovement__init_2(this, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))));
         if jexc != 0 { return 0; }
         OscillateVelocityMovement__initFields(this);
+        if jexc != 0 { return 0; }
         OscillateVelocityMovement__uset_oscillateMin(this, l_oscillateMin);
         OscillateVelocityMovement__uset_oscillateMax(this, l_oscillateMax);
     return 0;
 }
 recursive fn OscillateVelocityMovement__new_3(p_speedBasicDecimal: i64, p_oscillateMin: i64, p_oscillateMax: i64) -> i64 {
     OscillateVelocityMovement__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OscillateVelocityMovement, jsize_OscillateVelocityMovement);
     OscillateVelocityMovement__init_3(this, p_speedBasicDecimal, p_oscillateMin, p_oscillateMax);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OscillateVelocityMovement__m_process_1__pO(this: i64, p_layer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layer: i64 = p_layer;
         BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
         if jexc != 0 { return 0; }

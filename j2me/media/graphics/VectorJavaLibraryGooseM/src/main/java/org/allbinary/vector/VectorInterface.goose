@@ -20,7 +20,7 @@
 // jabstract VectorInterface setPoints_1
 var VectorInterface__sinit: i64 = 0;
 recursive fn VectorInterface__clinit() -> i64 {
-    if VectorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || VectorInterface__sinit != 0 { return 0; }
     VectorInterface__sinit = 1;
     return 0;
 }

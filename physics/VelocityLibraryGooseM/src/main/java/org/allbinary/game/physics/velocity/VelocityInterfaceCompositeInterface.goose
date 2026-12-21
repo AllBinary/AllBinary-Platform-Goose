@@ -19,7 +19,7 @@
 // jabstract VelocityInterfaceCompositeInterface getVelocityProperties_0
 var VelocityInterfaceCompositeInterface__sinit: i64 = 0;
 recursive fn VelocityInterfaceCompositeInterface__clinit() -> i64 {
-    if VelocityInterfaceCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || VelocityInterfaceCompositeInterface__sinit != 0 { return 0; }
     VelocityInterfaceCompositeInterface__sinit = 1;
     return 0;
 }

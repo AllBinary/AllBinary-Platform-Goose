@@ -18,23 +18,27 @@
 // jclass NullJ2SEControl extends SoundControl
 var NullJ2SEControl__sinit: i64 = 0;
 recursive fn NullJ2SEControl__clinit() -> i64 {
-    if NullJ2SEControl__sinit != 0 { return 0; }
+    if jexc != 0 || NullJ2SEControl__sinit != 0 { return 0; }
     NullJ2SEControl__sinit = 1;
     SoundControl__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullJ2SEControl__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NullJ2SEControl__init_1(this: i64, p_type: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_type: i64 = p_type;
         SoundControl__init_1(this, l_type);
         if jexc != 0 { return 0; }
         NullJ2SEControl__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullJ2SEControl__new_1(p_type: i64) -> i64 {
     NullJ2SEControl__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NullJ2SEControl, jsize_NullJ2SEControl);
     NullJ2SEControl__init_1(this, p_type);
     if jexc != 0 { return 0; }

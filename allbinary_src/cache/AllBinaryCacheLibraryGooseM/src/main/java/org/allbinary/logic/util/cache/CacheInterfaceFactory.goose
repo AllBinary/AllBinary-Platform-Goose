@@ -18,22 +18,26 @@
 // jclass CacheInterfaceFactory extends Object
 var CacheInterfaceFactory__sinit: i64 = 0;
 recursive fn CacheInterfaceFactory__clinit() -> i64 {
-    if CacheInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 || CacheInterfaceFactory__sinit != 0 { return 0; }
     CacheInterfaceFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CacheInterfaceFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CacheInterfaceFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CacheInterfaceFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CacheInterfaceFactory__new_0() -> i64 {
     CacheInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CacheInterfaceFactory, jsize_CacheInterfaceFactory);
     CacheInterfaceFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn CacheInterfaceFactory__new_0() -> i64 {
 }
 recursive fn CacheInterfaceFactory__s_getInstance_2__pOO(p_cacheType: i64, p_cachePolicy: i64) -> i64 {
     CacheInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_cacheType: i64 = p_cacheType;
     var l_cachePolicy: i64 = p_cachePolicy;
         jthrow(Exception__new_1(jr_concat(jr_str("No such "), jm_toString_0(l_cacheType))));

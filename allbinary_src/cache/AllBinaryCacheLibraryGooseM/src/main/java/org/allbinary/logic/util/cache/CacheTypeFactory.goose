@@ -6,12 +6,13 @@
 var CacheTypeFactory__sinit: i64 = 0;
 var CacheTypeFactory__sv_instance: i64 = 0;
 recursive fn CacheTypeFactory__sget_instance() -> i64 { CacheTypeFactory__clinit(); return CacheTypeFactory__sv_instance; }
-recursive fn CacheTypeFactory__sset_instance(v: i64) -> i64 { CacheTypeFactory__clinit(); CacheTypeFactory__sv_instance = v; return v; }
+recursive fn CacheTypeFactory__sset_instance(v: i64) -> i64 { CacheTypeFactory__clinit(); if jexc != 0 { return 0; } CacheTypeFactory__sv_instance = v; return v; }
 recursive fn CacheTypeFactory__clinit() -> i64 {
-    if CacheTypeFactory__sinit != 0 { return 0; }
+    if jexc != 0 || CacheTypeFactory__sinit != 0 { return 0; }
     CacheTypeFactory__sinit = 1;
     Object__clinit();
-    CacheTypeFactory__sv_instance = CacheTypeFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = CacheTypeFactory__new_0(); if jexc != 0 { return 0; } CacheTypeFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn CacheTypeFactory__initFields(this: i64) -> i64 {
@@ -26,12 +27,14 @@ recursive fn CacheTypeFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CacheTypeFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return CacheTypeFactory__initFields(this);
 }
 recursive fn CacheTypeFactory__new_0() -> i64 {
     CacheTypeFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CacheTypeFactory, jsize_CacheTypeFactory);
     CacheTypeFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -39,6 +42,7 @@ recursive fn CacheTypeFactory__new_0() -> i64 {
 }
 recursive fn CacheTypeFactory__s_getInstance_0() -> i64 {
     CacheTypeFactory__clinit();
+    if jexc != 0 { return 0; }
         return CacheTypeFactory__sget_instance();
     return 0;
 }

@@ -19,53 +19,63 @@
 // jfield Money units DEFAULT_CURRENCY
 var Money__sinit: i64 = 0;
 recursive fn Money__clinit() -> i64 {
-    if Money__sinit != 0 { return 0; }
+    if jexc != 0 || Money__sinit != 0 { return 0; }
     Money__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Money__initFields(this: i64) -> i64 {
     Money__uset_DEFAULT_CURRENCY(this, jr_str("USD"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Money__init_1(this: i64, p_money: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_money: i64 = p_money;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Money__initFields(this);
+    if jexc != 0 { return 0; }
         Money__uset_units(this, Long__new_1(jm_getUnits_0(l_money)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Money__new_1(p_money: i64) -> i64 {
     Money__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Money, jsize_Money);
     Money__init_1(this, p_money);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Money__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Money__initFields(this);
+    if jexc != 0 { return 0; }
         Money__uset_units(this, Long__new_1(0));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Money__new_0() -> i64 {
     Money__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Money, jsize_Money);
     Money__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Money__init_b_1(this: i64, p_usDollarStr: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_usDollarStr: i64 = p_usDollarStr;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Money__initFields(this);
-        if jt(jb(jt(jb(l_usDollarStr != 0)) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_usDollarStr)))) {
+    if jexc != 0 { return 0; }
+        let jcond_N67148: i64 = jb(jt(jb(l_usDollarStr != 0)) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_usDollarStr)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67148) {
             Money__uset_units(this, Long__new_1(Money__u_convertUsdToUnits_1__hS(this, l_usDollarStr)));
             if jexc != 0 { return 0; }
         }
@@ -73,29 +83,36 @@ recursive fn Money__init_b_1(this: i64, p_usDollarStr: i64) -> i64 {
 }
 recursive fn Money__new_b_1(p_usDollarStr: i64) -> i64 {
     Money__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Money, jsize_Money);
     Money__init_b_1(this, p_usDollarStr);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Money__init_c_1(this: i64, p_units: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_units: i64 = p_units;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Money__initFields(this);
+    if jexc != 0 { return 0; }
         Money__uset_units(this, Long__new_1(l_units));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Money__new_c_1(p_units: i64) -> i64 {
     Money__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Money, jsize_Money);
     Money__init_c_1(this, p_units);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Money__m_isValid_0(this: i64) -> i64 {
-        if jt(jb((jt(jb(Money__uget_units(this) != 0)) && jt(jb(jm_longValue_0(Money__uget_units(this)) > 0))) && jt(jb(jm_longValue_0(Money__uget_units(this)) < Long__sget_MAX_VALUE())))) {
+    if jexc != 0 { return 0; }
+        let jcond_N67428: i64 = jb((jt(jb(Money__uget_units(this) != 0)) && jt(jb(jm_longValue_0(Money__uget_units(this)) > 0))) && jt(jb(jm_longValue_0(Money__uget_units(this)) < Long__sget_MAX_VALUE())));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67428) {
             return 1;
         } else {
             return 0;
@@ -103,40 +120,48 @@ recursive fn Money__m_isValid_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn Money__m_add_1__pO(this: i64, p_moreMoney: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_moreMoney: i64 = p_moreMoney;
         jm_add_1__hS(this, jm_toString_0(l_moreMoney));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Money__m_add_1__pS(this: i64, p_usDollarStr: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_usDollarStr: i64 = p_usDollarStr;
         Money__uset_units(this, Long__new_1(jladd(jm_longValue_0(Money__uget_units(this)), Money__u_convertUsdToUnits_1__hS(this, l_usDollarStr))));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Money__m_subtract_1__pS(this: i64, p_usDollarStr: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_usDollarStr: i64 = p_usDollarStr;
         Money__uset_units(this, Long__new_1(jlsub(jm_longValue_0(Money__uget_units(this)), Money__u_convertUsdToUnits_1__hS(this, l_usDollarStr))));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Money__m_multiply_1__pO(this: i64, p_multiplier: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_multiplier: i64 = p_multiplier;
         Money__uset_units(this, Long__new_1(jm_longValue_0(Float__new_1(jd2f(jd(jf(jd2f(jl2d(jm_longValue_0(Money__uget_units(this))))) * jf(jm_floatValue_0(l_multiplier))))))));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Money__m_multiply_1__pI(this: i64, p_multiplier: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_multiplier: i64 = p_multiplier;
         Money__uset_units(this, Long__new_1(jlmul(jm_longValue_0(Money__uget_units(this)), l_multiplier)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Money__m_convertUnitsTo_1__pS(this: i64, p_currency: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_currency: i64 = p_currency;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jm_compareTo_1__hS(l_currency, Money__uget_DEFAULT_CURRENCY(this)) == 0)) {
+        let jcond_N68316: i64 = jb(jm_compareTo_1__hS(l_currency, Money__uget_DEFAULT_CURRENCY(this)) == 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68316) {
             var l_dollar: i64 = jldiv(jm_longValue_0(Money__uget_units(this)), 100);
             if jexc != 0 { return 0; }
             var l_cents: i64 = jlsub(jm_longValue_0(Money__uget_units(this)), (jlmul(l_dollar, 100)));
@@ -156,6 +181,7 @@ recursive fn Money__m_convertUnitsTo_1__pS(this: i64, p_currency: i64) -> i64 {
     return 0;
 }
 recursive fn Money__m_convertUsdToUnits_1__pS(this: i64, p_usDollarStr: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_usDollarStr: i64 = p_usDollarStr;
         var l_localUnit: i64 = 0;
         var l_index: i64 = jm_indexOf_1__hS(l_usDollarStr, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()));
@@ -163,33 +189,38 @@ recursive fn Money__m_convertUsdToUnits_1__pS(this: i64, p_usDollarStr: i64) -> 
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_dollarStr: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+        if jexc != 0 { return 0; }
         var l_centsStr: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+        if jexc != 0 { return 0; }
         if jt(jb(l_index < 1)) {
-            l_dollarStr = jr_newString1(l_usDollarStr);
+            jasg(l_dollarStr, jr_newString1(l_usDollarStr));
             if jexc != 0 { return 0; }
             l_centsStr = jr_str("00");
         } else {
-            l_dollarStr = jr_newString1(jm_substring_2__hII(l_usDollarStr, 0, l_index));
+            jasg(l_dollarStr, jr_newString1(jm_substring_2__hII(l_usDollarStr, 0, l_index)));
             if jexc != 0 { return 0; }
-            l_centsStr = jr_newString1(jm_substring_1__hI(l_usDollarStr, ji(l_index + 1)));
+            jasg(l_centsStr, jr_newString1(jm_substring_1__hI(l_usDollarStr, ji(l_index + 1))));
             if jexc != 0 { return 0; }
         }
-        l_localUnit = jm_longValue_0(Long__new_1(jlmul(jm_longValue_0(Long__new_1(l_dollarStr)), 100)));
+        jasg(l_localUnit, jm_longValue_0(Long__new_1(jlmul(jm_longValue_0(Long__new_1(l_dollarStr)), 100))));
         if jexc != 0 { return 0; }
-        l_localUnit = jladd(l_localUnit, jm_longValue_0(Long__new_1(l_centsStr)));
+        jasg(l_localUnit, jladd(l_localUnit, jm_longValue_0(Long__new_1(l_centsStr))));
         if jexc != 0 { return 0; }
         return l_localUnit;
     return 0;
 }
 recursive fn Money__m_getUnits_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_longValue_0(Money__uget_units(this));
     return 0;
 }
 recursive fn Money__m_getUnitsLong_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Money__uget_units(this);
     return 0;
 }
 recursive fn Money__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jr_newString1(Money__u_convertUnitsTo_1__hS(this, Money__uget_DEFAULT_CURRENCY(this)));
     return 0;
 }

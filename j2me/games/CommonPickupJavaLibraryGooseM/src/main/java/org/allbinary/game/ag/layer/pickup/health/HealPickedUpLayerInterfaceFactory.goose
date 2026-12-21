@@ -20,12 +20,13 @@
 var HealPickedUpLayerInterfaceFactory__sinit: i64 = 0;
 var HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface: i64 = 0;
 recursive fn HealPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface() -> i64 { HealPickedUpLayerInterfaceFactory__clinit(); return HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface; }
-recursive fn HealPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(v: i64) -> i64 { HealPickedUpLayerInterfaceFactory__clinit(); HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = v; return v; }
+recursive fn HealPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(v: i64) -> i64 { HealPickedUpLayerInterfaceFactory__clinit(); if jexc != 0 { return 0; } HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = v; return v; }
 recursive fn HealPickedUpLayerInterfaceFactory__clinit() -> i64 {
-    if HealPickedUpLayerInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 || HealPickedUpLayerInterfaceFactory__sinit != 0 { return 0; }
     HealPickedUpLayerInterfaceFactory__sinit = 1;
     PickedUpLayerInterfaceFactory__clinit();
-    HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(); if jexc != 0 { return 0; } HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = jv; }
     return 0;
 }
 recursive fn HealPickedUpLayerInterfaceFactory__initFields(this: i64) -> i64 {
@@ -35,33 +36,40 @@ recursive fn HealPickedUpLayerInterfaceFactory__initFields(this: i64) -> i64 {
 }
 recursive fn HealPickedUpLayerInterfaceFactory__s_init_0() -> i64 {
     HealPickedUpLayerInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
         HealPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(HealPickedUpLayerInterfaceFactory__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HealPickedUpLayerInterfaceFactory__init_0(this: i64) -> i64 {
-        PickedUpLayerInterfaceFactory__init_3(this, jgetf_HEAL(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(HealthResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(HealthResources__s_getInstance_0())), 0));
+    if jexc != 0 { return 0; }
+        PickedUpLayerInterfaceFactory__init_3(this, jgetf_HEAL(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hOII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(HealthResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(HealthResources__s_getInstance_0())), 0));
         if jexc != 0 { return 0; }
         HealPickedUpLayerInterfaceFactory__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HealPickedUpLayerInterfaceFactory__new_0() -> i64 {
     HealPickedUpLayerInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HealPickedUpLayerInterfaceFactory, jsize_HealPickedUpLayerInterfaceFactory);
     HealPickedUpLayerInterfaceFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HealPickedUpLayerInterfaceFactory__m_getTotal_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 1;
     return 0;
 }
 recursive fn HealPickedUpLayerInterfaceFactory__s_getInstance_0() -> i64 {
     HealPickedUpLayerInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
         return HealPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface();
     return 0;
 }
 recursive fn HealPickedUpLayerInterfaceFactory__m_process_1__pO(this: i64, p_sourceLayerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
         jm_visit_1__hO(HealPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
         if jexc != 0 { return 0; }

@@ -18,21 +18,24 @@
 // jclass VectorExplosionType extends Object
 var VectorExplosionType__sinit: i64 = 0;
 recursive fn VectorExplosionType__clinit() -> i64 {
-    if VectorExplosionType__sinit != 0 { return 0; }
+    if jexc != 0 || VectorExplosionType__sinit != 0 { return 0; }
     VectorExplosionType__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn VectorExplosionType__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn VectorExplosionType__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return VectorExplosionType__initFields(this);
 }
 recursive fn VectorExplosionType__new_0() -> i64 {
     VectorExplosionType__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_VectorExplosionType, jsize_VectorExplosionType);
     VectorExplosionType__init_0(this);
     if jexc != 0 { return 0; }

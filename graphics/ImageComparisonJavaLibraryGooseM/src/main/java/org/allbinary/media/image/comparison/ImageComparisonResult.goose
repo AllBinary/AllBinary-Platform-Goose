@@ -19,9 +19,10 @@
 // jfield ImageComparisonResult logUtil commonStrings bufferedImages name isSameHeight isSameWidth imageHeight imageWidth nonMatchingPixelVector frameOne frameTwo pixelsThatMatch pixelsIgnored tolerance matchingPercent
 var ImageComparisonResult__sinit: i64 = 0;
 recursive fn ImageComparisonResult__clinit() -> i64 {
-    if ImageComparisonResult__sinit != 0 { return 0; }
+    if jexc != 0 || ImageComparisonResult__sinit != 0 { return 0; }
     ImageComparisonResult__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageComparisonResult__initFields(this: i64) -> i64 {
@@ -32,10 +33,10 @@ recursive fn ImageComparisonResult__initFields(this: i64) -> i64 {
     ImageComparisonResult__uset_bufferedImages(this, jr_newArray(2));
     if jexc != 0 { return 0; }
     ImageComparisonResult__uset_matchingPercent(this, jd2f(jl2d((-1))));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageComparisonResult__init_6(this: i64, p_name: i64, p_bufferedImage: i64, p_bufferedImage2: i64, p_frameOne: i64, p_frameTwo: i64, p_tolerance: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_bufferedImage2: i64 = p_bufferedImage2;
@@ -45,6 +46,7 @@ recursive fn ImageComparisonResult__init_6(this: i64, p_name: i64, p_bufferedIma
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageComparisonResult__initFields(this);
+    if jexc != 0 { return 0; }
         ImageComparisonResult__uset_name(this, l_name);
         ImageComparisonResult__uset_nonMatchingPixelVector(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
@@ -60,19 +62,27 @@ recursive fn ImageComparisonResult__init_6(this: i64, p_name: i64, p_bufferedIma
         if jexc != 0 { return 0; }
         var l_imageWidth: i64 = jm_getWidth_0(l_bufferedImage);
         if jexc != 0 { return 0; }
-        if jt(jb(jm_getHeight_0(l_bufferedImage) != jm_getHeight_0(l_bufferedImage2))) {
+        let jcond_N71661: i64 = jb(jm_getHeight_0(l_bufferedImage) != jm_getHeight_0(l_bufferedImage2));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71661) {
             ImageComparisonResult__uset_isSameHeight(this, 0);
-            if jt(jb(l_imageHeight > jm_getHeight_0(l_bufferedImage2))) {
-                l_imageHeight = jm_getHeight_0(l_bufferedImage2);
+            let jcond_N71777: i64 = jb(l_imageHeight > jm_getHeight_0(l_bufferedImage2));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71777) {
+                jasg(l_imageHeight, jm_getHeight_0(l_bufferedImage2));
                 if jexc != 0 { return 0; }
             }
         } else {
             ImageComparisonResult__uset_isSameHeight(this, 1);
         }
-        if jt(jb(jm_getWidth_0(l_bufferedImage) != jm_getWidth_0(l_bufferedImage2))) {
+        let jcond_N71865: i64 = jb(jm_getWidth_0(l_bufferedImage) != jm_getWidth_0(l_bufferedImage2));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71865) {
             ImageComparisonResult__uset_isSameWidth(this, 0);
-            if jt(jb(l_imageWidth > jm_getWidth_0(l_bufferedImage2))) {
-                l_imageWidth = jm_getWidth_0(l_bufferedImage2);
+            let jcond_N71981: i64 = jb(l_imageWidth > jm_getWidth_0(l_bufferedImage2));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71981) {
+                jasg(l_imageWidth, jm_getWidth_0(l_bufferedImage2));
                 if jexc != 0 { return 0; }
             }
         } else {
@@ -94,12 +104,14 @@ recursive fn ImageComparisonResult__init_6(this: i64, p_name: i64, p_bufferedIma
 }
 recursive fn ImageComparisonResult__new_6(p_name: i64, p_bufferedImage: i64, p_bufferedImage2: i64, p_frameOne: i64, p_frameTwo: i64, p_tolerance: i64) -> i64 {
     ImageComparisonResult__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageComparisonResult, jsize_ImageComparisonResult);
     ImageComparisonResult__init_6(this, p_name, p_bufferedImage, p_bufferedImage2, p_frameOne, p_frameTwo, p_tolerance);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageComparisonResult__m_getMatchingPercent_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if jt(jb(jf(ImageComparisonResult__uget_matchingPercent(this)) == jf(jd2f(jl2d((-1)))))) {
             ImageComparisonResult__uset_matchingPercent(this, jd2f(jd(jf(jd2f(jl2d(ImageComparisonResult__uget_pixelsThatMatch(this)))) / jf(jd2f(jl2d((ji(ImageComparisonResult__uget_imageWidth(this) * ImageComparisonResult__uget_imageHeight(this)))))))));
         }
@@ -107,37 +119,45 @@ recursive fn ImageComparisonResult__m_getMatchingPercent_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageComparisonResult__m_add_1__pO(this: i64, p_pixel: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pixel: i64 = p_pixel;
         jm_add_1__hO(ImageComparisonResult__uget_nonMatchingPixelVector(this), l_pixel);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageComparisonResult__m_getNonMatchingPixelVector_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageComparisonResult__uget_nonMatchingPixelVector(this);
     return 0;
 }
 recursive fn ImageComparisonResult__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("ImageComparisonInfo: ")), ImageComparisonResult__uget_name(this)), jr_str(" Number Of Matching Pixels: ")), ImageComparisonResult__uget_pixelsThatMatch(this)), jr_str("\nNumber Of Non-Matching Pixels: ")), jm_size_0(jm_getNonMatchingPixelVector_0(this))), jr_str("\nNumber Of Pixels Ignored: ")), ImageComparisonResult__uget_pixelsIgnored(this)), jr_str("\nMatching Percentage: ")), jm_getMatchingPercent_0(this)));
     return 0;
 }
 recursive fn ImageComparisonResult__m_getBufferedImages_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageComparisonResult__uget_bufferedImages(this);
     return 0;
 }
 recursive fn ImageComparisonResult__m_getTolerance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageComparisonResult__uget_tolerance(this);
     return 0;
 }
 recursive fn ImageComparisonResult__m_setTolerance_1__pI(this: i64, p_tolerance: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_tolerance: i64 = p_tolerance;
         ImageComparisonResult__uset_tolerance(this, l_tolerance);
     return 0;
 }
 recursive fn ImageComparisonResult__m_getFrameOne_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageComparisonResult__uget_frameOne(this);
     return 0;
 }
 recursive fn ImageComparisonResult__m_getFrameTwo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageComparisonResult__uget_frameTwo(this);
     return 0;
 }

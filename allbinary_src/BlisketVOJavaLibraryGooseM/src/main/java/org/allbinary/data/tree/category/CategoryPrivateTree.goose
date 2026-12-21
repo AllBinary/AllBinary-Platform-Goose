@@ -19,9 +19,10 @@
 // jfield CategoryPrivateTree logUtil categoryFactoryInterface
 var CategoryPrivateTree__sinit: i64 = 0;
 recursive fn CategoryPrivateTree__clinit() -> i64 {
-    if CategoryPrivateTree__sinit != 0 { return 0; }
+    if jexc != 0 || CategoryPrivateTree__sinit != 0 { return 0; }
     CategoryPrivateTree__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CategoryPrivateTree__initFields(this: i64) -> i64 {
@@ -30,11 +31,15 @@ recursive fn CategoryPrivateTree__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CategoryPrivateTree__init_1(this: i64, p_categoryFactoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_categoryFactoryInterface: i64 = p_categoryFactoryInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CategoryPrivateTree__initFields(this);
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N72171: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72171) {
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str("CategoryPrivateTree(CategoryFactoryInterface categoryFactoryInterface)"));
@@ -45,14 +50,18 @@ recursive fn CategoryPrivateTree__init_1(this: i64, p_categoryFactoryInterface: 
 }
 recursive fn CategoryPrivateTree__new_1(p_categoryFactoryInterface: i64) -> i64 {
     CategoryPrivateTree__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CategoryPrivateTree, jsize_CategoryPrivateTree);
     CategoryPrivateTree__init_1(this, p_categoryFactoryInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CategoryPrivateTree__m_save_1__pO(this: i64, p_categoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_categoryInterface: i64 = p_categoryInterface;
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N72431: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72431) {
             jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jr_concat(jr_str("Saving Category File: "), jr_strOf(jm_getFilePath_0(l_categoryInterface))), this, jr_str("save()"));
             if jexc != 0 { return 0; }
         }
@@ -60,27 +69,38 @@ recursive fn CategoryPrivateTree__m_save_1__pO(this: i64, p_categoryInterface: i
         if jexc != 0 { return 0; }
         var l_cryptFileWriter: i64 = CryptFileWriter__new_2(jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(CategoryData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_write_2__hUO(l_cryptFileWriter, jm_getFilePath_0(l_categoryInterface), l_document);
+        jm_write_2__hOO(l_cryptFileWriter, jm_getFilePath_0(l_categoryInterface), l_document);
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N72804: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72804) {
             jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jr_str("end"), this, jr_str("save()"));
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn CategoryPrivateTree__m_delete_1__pO(this: i64, p_categoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_categoryInterface: i64 = p_categoryInterface;
-        if jt(jm_isLeaf_0(l_categoryInterface)) {
-            var l_categoryFile: i64 = AbFile__s_createAbFileFromAbPath_1__hU(jm_getFilePath_0(l_categoryInterface));
+        let jcond_N72979: i64 = jm_isLeaf_0(l_categoryInterface);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72979) {
+            var l_categoryFile: i64 = AbFile__s_createAbFileFromAbPath_1__hO(jm_getFilePath_0(l_categoryInterface));
             if jexc != 0 { return 0; }
-            if jt(jm_delete_0(l_categoryFile)) {
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N73200: i64 = jm_delete_0(l_categoryFile);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73200) {
+                let jcond_N73227: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { return 0; }
+                if jt(jcond_N73227) {
                     jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jr_concat(jr_str("Removed: "), jr_strOf(jm_getFilePath_0(l_categoryInterface))), this, jr_str("delete(CategoryInterface)"));
                     if jexc != 0 { return 0; }
                 }
             }
         } else {
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N73006: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73006) {
                 jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jr_str("Not a leaf unable to remove"), this, jr_str("delete(CategoryInterface)"));
                 if jexc != 0 { return 0; }
             }

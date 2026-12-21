@@ -18,22 +18,26 @@
 // jclass KeyUtil extends Object
 var KeyUtil__sinit: i64 = 0;
 recursive fn KeyUtil__clinit() -> i64 {
-    if KeyUtil__sinit != 0 { return 0; }
+    if jexc != 0 || KeyUtil__sinit != 0 { return 0; }
     KeyUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn KeyUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn KeyUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     KeyUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn KeyUtil__new_0() -> i64 {
     KeyUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_KeyUtil, jsize_KeyUtil);
     KeyUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn KeyUtil__new_0() -> i64 {
 }
 recursive fn KeyUtil__s_isNormallyDisplayed_1__pI(p_keyCode: i64) -> i64 {
     KeyUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_keyCode: i64 = p_keyCode;
         var jcont_N65655 = false;
         loop {

@@ -19,9 +19,10 @@
 // jfield RightToLeftImageAnimation startWidth currentWidth anchor
 var RightToLeftImageAnimation__sinit: i64 = 0;
 recursive fn RightToLeftImageAnimation__clinit() -> i64 {
-    if RightToLeftImageAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || RightToLeftImageAnimation__sinit != 0 { return 0; }
     RightToLeftImageAnimation__sinit = 1;
     ImageSegmentAnimation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RightToLeftImageAnimation__initFields(this: i64) -> i64 {
@@ -30,23 +31,27 @@ recursive fn RightToLeftImageAnimation__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RightToLeftImageAnimation__init_2(this: i64, p_image: i64, p_animationBehavior: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_animationBehavior: i64 = p_animationBehavior;
         ImageSegmentAnimation__init_3(this, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_animationBehavior);
         if jexc != 0 { return 0; }
         RightToLeftImageAnimation__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setFrame_1__hI(this, ji(jm_getSize_0(this) - 1));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RightToLeftImageAnimation__new_2(p_image: i64, p_animationBehavior: i64) -> i64 {
     RightToLeftImageAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RightToLeftImageAnimation, jsize_RightToLeftImageAnimation);
     RightToLeftImageAnimation__init_2(this, p_image, p_animationBehavior);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RightToLeftImageAnimation__m_nextFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ImageSegmentAnimation__m_previousFrame_0(this);
         if jexc != 0 { return 0; }
         jm_update_0(this);
@@ -54,6 +59,7 @@ recursive fn RightToLeftImageAnimation__m_nextFrame_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn RightToLeftImageAnimation__m_previousFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ImageSegmentAnimation__m_nextFrame_0(this);
         if jexc != 0 { return 0; }
         jm_update_0(this);
@@ -61,6 +67,7 @@ recursive fn RightToLeftImageAnimation__m_previousFrame_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn RightToLeftImageAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         ImageSegmentAnimation__m_setFrame_1__hI(this, l_index);
         if jexc != 0 { return 0; }
@@ -69,6 +76,7 @@ recursive fn RightToLeftImageAnimation__m_setFrame_1__pI(this: i64, p_index: i64
     return 0;
 }
 recursive fn RightToLeftImageAnimation__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         RightToLeftImageAnimation__uset_startWidth(this, jidiv(ji(jm_getDrawWidth_0(this) * jm_getFrame_0(this)), jm_getSize_0(this)));
         if jexc != 0 { return 0; }
         RightToLeftImageAnimation__uset_currentWidth(this, ji(jm_getDrawWidth_0(this) - RightToLeftImageAnimation__uget_startWidth(this)));
@@ -76,10 +84,11 @@ recursive fn RightToLeftImageAnimation__m_update_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn RightToLeftImageAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_drawRegion_9__hUIIIIIIII(l_graphics, jm_getImage_0(this), RightToLeftImageAnimation__uget_startWidth(this), jm_getStartY_0(this), RightToLeftImageAnimation__uget_currentWidth(this), jm_getDrawHeight_0(this), Sprite__sget_TRANS_NONE(), ji(l_x + RightToLeftImageAnimation__uget_startWidth(this)), l_y, RightToLeftImageAnimation__uget_anchor(this));
+        jm_drawRegion_9__hOIIIIIIII(l_graphics, jm_getImage_0(this), RightToLeftImageAnimation__uget_startWidth(this), jm_getStartY_0(this), RightToLeftImageAnimation__uget_currentWidth(this), jm_getDrawHeight_0(this), Sprite__sget_TRANS_NONE(), ji(l_x + RightToLeftImageAnimation__uget_startWidth(this)), l_y, RightToLeftImageAnimation__uget_anchor(this));
         if jexc != 0 { return 0; }
     return 0;
 }

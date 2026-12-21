@@ -19,7 +19,7 @@
 // jabstract HashMapJDialogListenerInterface onHashMap_1
 var HashMapJDialogListenerInterface__sinit: i64 = 0;
 recursive fn HashMapJDialogListenerInterface__clinit() -> i64 {
-    if HashMapJDialogListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || HashMapJDialogListenerInterface__sinit != 0 { return 0; }
     HashMapJDialogListenerInterface__sinit = 1;
     return 0;
 }

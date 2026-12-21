@@ -19,11 +19,12 @@
 var UsersData__sinit: i64 = 0;
 var UsersData__sv_NAME: i64 = 0;
 recursive fn UsersData__sget_NAME() -> i64 { UsersData__clinit(); return UsersData__sv_NAME; }
-recursive fn UsersData__sset_NAME(v: i64) -> i64 { UsersData__clinit(); UsersData__sv_NAME = v; return v; }
+recursive fn UsersData__sset_NAME(v: i64) -> i64 { UsersData__clinit(); if jexc != 0 { return 0; } UsersData__sv_NAME = v; return v; }
 recursive fn UsersData__clinit() -> i64 {
-    if UsersData__sinit != 0 { return 0; }
+    if jexc != 0 || UsersData__sinit != 0 { return 0; }
     UsersData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     UsersData__sv_NAME = jr_str("USERS_NAME");
     return 0;
 }
@@ -31,13 +32,16 @@ recursive fn UsersData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UsersData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     UsersData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UsersData__new_0() -> i64 {
     UsersData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UsersData, jsize_UsersData);
     UsersData__init_0(this);
     if jexc != 0 { return 0; }

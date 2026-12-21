@@ -19,7 +19,7 @@
 // jabstract ImageIOInterface save_1
 var ImageIOInterface__sinit: i64 = 0;
 recursive fn ImageIOInterface__clinit() -> i64 {
-    if ImageIOInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ImageIOInterface__sinit != 0 { return 0; }
     ImageIOInterface__sinit = 1;
     return 0;
 }

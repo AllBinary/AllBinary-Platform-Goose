@@ -19,15 +19,17 @@
 // jfield CellPosition id column row
 var CellPosition__sinit: i64 = 0;
 recursive fn CellPosition__clinit() -> i64 {
-    if CellPosition__sinit != 0 { return 0; }
+    if jexc != 0 || CellPosition__sinit != 0 { return 0; }
     CellPosition__sinit = 1;
     V__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CellPosition__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CellPosition__init_4(this: i64, p_column: i64, p_row: i64, p_columns: i64, p_rows: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_column: i64 = p_column;
     var l_row: i64 = p_row;
     var l_columns: i64 = p_columns;
@@ -35,6 +37,7 @@ recursive fn CellPosition__init_4(this: i64, p_column: i64, p_row: i64, p_column
     V__init_0(this);
     if jexc != 0 { return 0; }
     CellPosition__initFields(this);
+    if jexc != 0 { return 0; }
         CellPosition__uset_column(this, l_column);
         CellPosition__uset_row(this, l_row);
         CellPosition__uset_id(this, ji((ji(l_row * l_columns)) + l_column));
@@ -42,31 +45,37 @@ recursive fn CellPosition__init_4(this: i64, p_column: i64, p_row: i64, p_column
 }
 recursive fn CellPosition__new_4(p_column: i64, p_row: i64, p_columns: i64, p_rows: i64) -> i64 {
     CellPosition__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CellPosition, jsize_CellPosition);
     CellPosition__init_4(this, p_column, p_row, p_columns, p_rows);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CellPosition__m_getColumn_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CellPosition__uget_column(this);
     return 0;
 }
 recursive fn CellPosition__m_getRow_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CellPosition__uget_row(this);
     return 0;
 }
 recursive fn CellPosition__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CellPosition__s_toStringColRow_2__hII(jm_getColumn_0(this), jm_getRow_0(this));
     return 0;
 }
 recursive fn CellPosition__s_toStringCellPosition_1__pO(p_basicGeographicMapCellPosition: i64) -> i64 {
     CellPosition__clinit();
+    if jexc != 0 { return 0; }
     var l_basicGeographicMapCellPosition: i64 = p_basicGeographicMapCellPosition;
         return CellPosition__s_toStringColRow_2__hII(jm_getColumn_0(l_basicGeographicMapCellPosition), jm_getRow_0(l_basicGeographicMapCellPosition));
     return 0;
 }
 recursive fn CellPosition__s_toStringColRow_2__pII(p_i_column: i64, p_i_row: i64) -> i64 {
     CellPosition__clinit();
+    if jexc != 0 { return 0; }
     var l_i_column: i64 = p_i_column;
     var l_i_row: i64 = p_i_row;
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -87,6 +96,7 @@ recursive fn CellPosition__s_toStringColRow_2__pII(p_i_column: i64, p_i_row: i64
     return 0;
 }
 recursive fn CellPosition__m_getId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CellPosition__uget_id(this);
     return 0;
 }

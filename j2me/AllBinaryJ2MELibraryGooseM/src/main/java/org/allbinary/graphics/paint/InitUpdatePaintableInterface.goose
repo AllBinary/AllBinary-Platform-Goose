@@ -18,7 +18,7 @@
 // jinterface InitUpdatePaintableInterface extends InitInterface UpdateInterface PaintableInterface
 var InitUpdatePaintableInterface__sinit: i64 = 0;
 recursive fn InitUpdatePaintableInterface__clinit() -> i64 {
-    if InitUpdatePaintableInterface__sinit != 0 { return 0; }
+    if jexc != 0 || InitUpdatePaintableInterface__sinit != 0 { return 0; }
     InitUpdatePaintableInterface__sinit = 1;
     return 0;
 }

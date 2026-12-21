@@ -19,7 +19,7 @@
 // jabstract FileJDialogListenerInterface onFiles_1
 var FileJDialogListenerInterface__sinit: i64 = 0;
 recursive fn FileJDialogListenerInterface__clinit() -> i64 {
-    if FileJDialogListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || FileJDialogListenerInterface__sinit != 0 { return 0; }
     FileJDialogListenerInterface__sinit = 1;
     return 0;
 }

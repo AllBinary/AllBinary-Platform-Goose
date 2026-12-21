@@ -18,28 +18,33 @@
 // jclass StringComparator extends Object implements Comparator
 var StringComparator__sinit: i64 = 0;
 recursive fn StringComparator__clinit() -> i64 {
-    if StringComparator__sinit != 0 { return 0; }
+    if jexc != 0 || StringComparator__sinit != 0 { return 0; }
     StringComparator__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StringComparator__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StringComparator__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     StringComparator__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StringComparator__new_0() -> i64 {
     StringComparator__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StringComparator, jsize_StringComparator);
     StringComparator__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StringComparator__m_compare_2__pOO(this: i64, p_anyType: i64, p_object2: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
     var l_object2: i64 = p_object2;
         var l_string: i64 = l_anyType;

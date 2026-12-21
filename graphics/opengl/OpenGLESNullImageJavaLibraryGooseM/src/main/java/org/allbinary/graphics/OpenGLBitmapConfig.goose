@@ -19,24 +19,28 @@
 // jfield OpenGLBitmapConfig bitmapConfig
 var OpenGLBitmapConfig__sinit: i64 = 0;
 recursive fn OpenGLBitmapConfig__clinit() -> i64 {
-    if OpenGLBitmapConfig__sinit != 0 { return 0; }
+    if jexc != 0 || OpenGLBitmapConfig__sinit != 0 { return 0; }
     OpenGLBitmapConfig__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLBitmapConfig__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OpenGLBitmapConfig__init_1(this: i64, p_bitmapConfig: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bitmapConfig: i64 = p_bitmapConfig;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     OpenGLBitmapConfig__initFields(this);
+    if jexc != 0 { return 0; }
         OpenGLBitmapConfig__uset_bitmapConfig(this, l_bitmapConfig);
     return 0;
 }
 recursive fn OpenGLBitmapConfig__new_1(p_bitmapConfig: i64) -> i64 {
     OpenGLBitmapConfig__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OpenGLBitmapConfig, jsize_OpenGLBitmapConfig);
     OpenGLBitmapConfig__init_1(this, p_bitmapConfig);
     if jexc != 0 { return 0; }

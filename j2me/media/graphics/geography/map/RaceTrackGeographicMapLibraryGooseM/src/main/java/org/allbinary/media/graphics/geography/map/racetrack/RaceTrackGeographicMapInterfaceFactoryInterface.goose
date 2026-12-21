@@ -20,7 +20,7 @@
 // jabstract RaceTrackGeographicMapInterfaceFactoryInterface getTrackInstance_1
 var RaceTrackGeographicMapInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn RaceTrackGeographicMapInterfaceFactoryInterface__clinit() -> i64 {
-    if RaceTrackGeographicMapInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || RaceTrackGeographicMapInterfaceFactoryInterface__sinit != 0 { return 0; }
     RaceTrackGeographicMapInterfaceFactoryInterface__sinit = 1;
     return 0;
 }

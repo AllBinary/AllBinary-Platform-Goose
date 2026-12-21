@@ -18,28 +18,33 @@
 // jclass AllCommandsVisitor extends Visitor
 var AllCommandsVisitor__sinit: i64 = 0;
 recursive fn AllCommandsVisitor__clinit() -> i64 {
-    if AllCommandsVisitor__sinit != 0 { return 0; }
+    if jexc != 0 || AllCommandsVisitor__sinit != 0 { return 0; }
     AllCommandsVisitor__sinit = 1;
     Visitor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllCommandsVisitor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AllCommandsVisitor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Visitor__init_0(this);
     if jexc != 0 { return 0; }
     AllCommandsVisitor__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllCommandsVisitor__new_0() -> i64 {
     AllCommandsVisitor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AllCommandsVisitor, jsize_AllCommandsVisitor);
     AllCommandsVisitor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AllCommandsVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         return jgetf_TRUE(BooleanFactory__s_getInstance_0());
     return 0;

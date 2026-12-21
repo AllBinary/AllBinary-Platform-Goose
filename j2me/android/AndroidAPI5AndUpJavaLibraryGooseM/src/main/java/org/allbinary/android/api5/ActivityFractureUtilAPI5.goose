@@ -20,30 +20,30 @@
 var ActivityFractureUtilAPI5__sinit: i64 = 0;
 var ActivityFractureUtilAPI5__sv_instance5: i64 = 0;
 recursive fn ActivityFractureUtilAPI5__sget_instance5() -> i64 { ActivityFractureUtilAPI5__clinit(); return ActivityFractureUtilAPI5__sv_instance5; }
-recursive fn ActivityFractureUtilAPI5__sset_instance5(v: i64) -> i64 { ActivityFractureUtilAPI5__clinit(); ActivityFractureUtilAPI5__sv_instance5 = v; return v; }
+recursive fn ActivityFractureUtilAPI5__sset_instance5(v: i64) -> i64 { ActivityFractureUtilAPI5__clinit(); if jexc != 0 { return 0; } ActivityFractureUtilAPI5__sv_instance5 = v; return v; }
 recursive fn ActivityFractureUtilAPI5__clinit() -> i64 {
-    if ActivityFractureUtilAPI5__sinit != 0 { return 0; }
+    if jexc != 0 || ActivityFractureUtilAPI5__sinit != 0 { return 0; }
     ActivityFractureUtilAPI5__sinit = 1;
     ActivityFractureUtilAPI1__clinit();
-    ActivityFractureUtilAPI5__sv_instance5 = ActivityFractureUtilAPI5__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ActivityFractureUtilAPI5__new_0(); if jexc != 0 { return 0; } ActivityFractureUtilAPI5__sv_instance5 = jv; }
     return 0;
 }
 recursive fn ActivityFractureUtilAPI5__initFields(this: i64) -> i64 {
     ActivityFractureUtilAPI5__uset_FEATURE_TOUCHSCREEN_MULTITOUCH(this, jr_str("android.hardware.touchscreen.multitouch"));
-    if jexc != 0 { return 0; }
     ActivityFractureUtilAPI5__uset_FEATURE_TOUCHSCREEN(this, jr_str("android.hardware.touchscreen"));
-    if jexc != 0 { return 0; }
     ActivityFractureUtilAPI5__uset_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT(this, jr_str("android.hardware.touchscreen.multitouch.distinct"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ActivityFractureUtilAPI5__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     ActivityFractureUtilAPI1__init_0(this);
     if jexc != 0 { return 0; }
     return ActivityFractureUtilAPI5__initFields(this);
 }
 recursive fn ActivityFractureUtilAPI5__new_0() -> i64 {
     ActivityFractureUtilAPI5__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ActivityFractureUtilAPI5, jsize_ActivityFractureUtilAPI5);
     ActivityFractureUtilAPI5__init_0(this);
     if jexc != 0 { return 0; }
@@ -51,10 +51,12 @@ recursive fn ActivityFractureUtilAPI5__new_0() -> i64 {
 }
 recursive fn ActivityFractureUtilAPI5__s_getInstance_0() -> i64 {
     ActivityFractureUtilAPI5__clinit();
+    if jexc != 0 { return 0; }
         return ActivityFractureUtilAPI5__sget_instance5();
     return 0;
 }
 recursive fn ActivityFractureUtilAPI5__m_process_1__pO(this: i64, p_activity: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_activity: i64 = p_activity;
         var l_touchScreenFactory: i64 = TouchScreenFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -75,24 +77,28 @@ recursive fn ActivityFractureUtilAPI5__m_process_1__pO(this: i64, p_activity: i6
     return 0;
 }
 recursive fn ActivityFractureUtilAPI5__m_isTouch_1__pO(this: i64, p_activity: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_activity: i64 = p_activity;
         return jm_isFeature_2__hOS(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN(this));
     return 0;
 }
 recursive fn ActivityFractureUtilAPI5__m_isMultiTouch_1__pO(this: i64, p_activity: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_activity: i64 = p_activity;
         return jm_isFeature_2__hOS(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH(this));
     return 0;
 }
 recursive fn ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO(this: i64, p_activity: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_activity: i64 = p_activity;
         return jm_isFeature_2__hOS(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT(this));
     return 0;
 }
 recursive fn ActivityFractureUtilAPI5__m_isFeature_2__pOS(this: i64, p_activity: i64, p_property: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_activity: i64 = p_activity;
     var l_property: i64 = p_property;
-        return jm_hasSystemFeature_1__hS(jm_getPackageManager_0(l_activity), l_property);
+        return /* junknown CONVERT */ jm_hasSystemFeature_1__hS(jm_getPackageManager_0(l_activity), l_property);
     return 0;
 }
 

@@ -20,7 +20,7 @@
 // jabstract BasicGameInputAutomationActionInterface target_1
 var BasicGameInputAutomationActionInterface__sinit: i64 = 0;
 recursive fn BasicGameInputAutomationActionInterface__clinit() -> i64 {
-    if BasicGameInputAutomationActionInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BasicGameInputAutomationActionInterface__sinit != 0 { return 0; }
     BasicGameInputAutomationActionInterface__sinit = 1;
     return 0;
 }

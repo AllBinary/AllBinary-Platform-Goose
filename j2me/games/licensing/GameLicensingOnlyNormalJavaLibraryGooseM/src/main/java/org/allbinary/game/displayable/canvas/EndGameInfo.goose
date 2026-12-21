@@ -19,36 +19,38 @@
 // jfield EndGameInfo NORMAL_GAME_OVER NORMAL_GAME_OVER_WIN gameOverStr winStr
 var EndGameInfo__sinit: i64 = 0;
 recursive fn EndGameInfo__clinit() -> i64 {
-    if EndGameInfo__sinit != 0 { return 0; }
+    if jexc != 0 || EndGameInfo__sinit != 0 { return 0; }
     EndGameInfo__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn EndGameInfo__initFields(this: i64) -> i64 {
     EndGameInfo__uset_NORMAL_GAME_OVER(this, jr_str("Game Over"));
-    if jexc != 0 { return 0; }
     EndGameInfo__uset_NORMAL_GAME_OVER_WIN(this, jr_str("You Won"));
-    if jexc != 0 { return 0; }
     EndGameInfo__uset_gameOverStr(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
     if jexc != 0 { return 0; }
     EndGameInfo__uset_winStr(this, EndGameInfo__uget_gameOverStr(this));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn EndGameInfo__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     EndGameInfo__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn EndGameInfo__new_0() -> i64 {
     EndGameInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_EndGameInfo, jsize_EndGameInfo);
     EndGameInfo__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn EndGameInfo__m_update_2__pOO(this: i64, p_gameInfo: i64, p_myCanvas: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameInfo: i64 = p_gameInfo;
     var l_myCanvas: i64 = p_myCanvas;
         jm_setGameOverStr_1__hS(this, EndGameInfo__uget_NORMAL_GAME_OVER(this));
@@ -58,19 +60,23 @@ recursive fn EndGameInfo__m_update_2__pOO(this: i64, p_gameInfo: i64, p_myCanvas
     return 0;
 }
 recursive fn EndGameInfo__m_getGameOverStr_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return EndGameInfo__uget_gameOverStr(this);
     return 0;
 }
 recursive fn EndGameInfo__m_setGameOverStr_1__pS(this: i64, p_gameOverStr: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameOverStr: i64 = p_gameOverStr;
         EndGameInfo__uset_gameOverStr(this, l_gameOverStr);
     return 0;
 }
 recursive fn EndGameInfo__m_getWinStr_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return EndGameInfo__uget_winStr(this);
     return 0;
 }
 recursive fn EndGameInfo__m_setWinStr_1__pS(this: i64, p_winStr: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_winStr: i64 = p_winStr;
         EndGameInfo__uset_winStr(this, l_winStr);
     return 0;

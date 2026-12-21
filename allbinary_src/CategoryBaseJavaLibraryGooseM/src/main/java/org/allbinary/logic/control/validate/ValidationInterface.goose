@@ -22,7 +22,7 @@
 // jabstract ValidationInterface validationInfo_0
 var ValidationInterface__sinit: i64 = 0;
 recursive fn ValidationInterface__clinit() -> i64 {
-    if ValidationInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ValidationInterface__sinit != 0 { return 0; }
     ValidationInterface__sinit = 1;
     return 0;
 }

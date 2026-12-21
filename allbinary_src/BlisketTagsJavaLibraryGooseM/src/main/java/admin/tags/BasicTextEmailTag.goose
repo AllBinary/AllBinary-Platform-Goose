@@ -19,9 +19,10 @@
 // jfield BasicTextEmailTag logUtil subject body
 var BasicTextEmailTag__sinit: i64 = 0;
 recursive fn BasicTextEmailTag__clinit() -> i64 {
-    if BasicTextEmailTag__sinit != 0 { return 0; }
+    if jexc != 0 || BasicTextEmailTag__sinit != 0 { return 0; }
     BasicTextEmailTag__sinit = 1;
     CustomTagSupport__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicTextEmailTag__initFields(this: i64) -> i64 {
@@ -30,29 +31,35 @@ recursive fn BasicTextEmailTag__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicTextEmailTag__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     CustomTagSupport__init_0(this);
     if jexc != 0 { return 0; }
     BasicTextEmailTag__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicTextEmailTag__new_0() -> i64 {
     BasicTextEmailTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicTextEmailTag, jsize_BasicTextEmailTag);
     BasicTextEmailTag__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicTextEmailTag__m_setSubject_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicTextEmailTag__uset_subject(this, l_value);
     return 0;
 }
 recursive fn BasicTextEmailTag__m_setBody_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicTextEmailTag__uset_body(this, l_value);
     return 0;
 }
 recursive fn BasicTextEmailTag__m_send_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_propertiesHashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
             if jexc != 0 { break; }
@@ -73,8 +80,10 @@ recursive fn BasicTextEmailTag__m_send_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to Send Email.");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(BasicTextEmailTag__uget_logUtil(this), jgetf_EXCEPTION(BasicTextEmailTag__uget_commonStrings(this)), this, jr_str("send()"), l_e);
+            let jcond_N70655: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70655) {
+                jm_put_4__hSOSO(BasicTextEmailTag__uget_logUtil(this), jgetf_EXCEPTION(BasicTextEmailTag__uget_commonStrings(this)), this, jr_str("send()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -83,18 +92,19 @@ recursive fn BasicTextEmailTag__m_send_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicTextEmailTag__m_doStartTag_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            jm_print_1(jm_getOut_0(BasicTextEmailTag__uget_pageContext(this)), jr_strOf(jm_send_0(this)));
+            jm_print_1__hS(jm_getOut_0(BasicTextEmailTag__uget_pageContext(this)), jm_send_0(this));
             if jexc != 0 { break; }
-            return BasicTextEmailTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ BasicTextEmailTag__uget_SKIP_BODY(this);
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            AbResponseHandler__s_sendJspTagRedirect_2__hUU(BasicTextEmailTag__uget_pageContext(this), l_e);
+            AbResponseHandler__s_sendJspTagRedirect_2__hUO(BasicTextEmailTag__uget_pageContext(this), l_e);
             if jexc != 0 { return 0; }
-            return BasicTextEmailTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ BasicTextEmailTag__uget_SKIP_BODY(this);
         }
         if jexc != 0 { return 0; }
     return 0;

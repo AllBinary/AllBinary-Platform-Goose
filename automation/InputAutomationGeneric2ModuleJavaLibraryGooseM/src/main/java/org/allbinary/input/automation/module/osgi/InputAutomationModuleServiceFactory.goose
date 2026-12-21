@@ -19,9 +19,10 @@
 // jfield InputAutomationModuleServiceFactory logUtil commonStrings inputAutomationModuleInterfaceArray
 var InputAutomationModuleServiceFactory__sinit: i64 = 0;
 recursive fn InputAutomationModuleServiceFactory__clinit() -> i64 {
-    if InputAutomationModuleServiceFactory__sinit != 0 { return 0; }
+    if jexc != 0 || InputAutomationModuleServiceFactory__sinit != 0 { return 0; }
     InputAutomationModuleServiceFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputAutomationModuleServiceFactory__initFields(this: i64) -> i64 {
@@ -32,19 +33,23 @@ recursive fn InputAutomationModuleServiceFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InputAutomationModuleServiceFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     InputAutomationModuleServiceFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputAutomationModuleServiceFactory__new_0() -> i64 {
     InputAutomationModuleServiceFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InputAutomationModuleServiceFactory, jsize_InputAutomationModuleServiceFactory);
     InputAutomationModuleServiceFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InputAutomationModuleServiceFactory__m_getService_2__pOO(this: i64, p_bundle: i64, p_registration: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bundle: i64 = p_bundle;
     var l_registration: i64 = p_registration;
         jm_putF_3__hSOS(InputAutomationModuleServiceFactory__uget_logUtil(this), jgetf_START(InputAutomationModuleServiceFactory__uget_commonStrings(this)), this, jr_str("getService"));
@@ -53,16 +58,19 @@ recursive fn InputAutomationModuleServiceFactory__m_getService_2__pOO(this: i64,
     return 0;
 }
 recursive fn InputAutomationModuleServiceFactory__m_ungetService_3__pOOO(this: i64, p_bundle: i64, p_registration: i64, p_service: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bundle: i64 = p_bundle;
     var l_registration: i64 = p_registration;
     var l_service: i64 = p_service;
     return 0;
 }
 recursive fn InputAutomationModuleServiceFactory__m_getInputAutomationModuleInterfaceArray_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return InputAutomationModuleServiceFactory__uget_inputAutomationModuleInterfaceArray(this);
     return 0;
 }
 recursive fn InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA(this: i64, p_inputAutomationModuleInterfaceArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_inputAutomationModuleInterfaceArray: i64 = p_inputAutomationModuleInterfaceArray;
         InputAutomationModuleServiceFactory__uset_inputAutomationModuleInterfaceArray(this, l_inputAutomationModuleInterfaceArray);
     return 0;

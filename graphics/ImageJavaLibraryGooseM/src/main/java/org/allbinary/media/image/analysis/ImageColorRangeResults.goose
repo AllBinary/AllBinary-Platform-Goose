@@ -19,65 +19,78 @@
 // jfield ImageColorRangeResults colorRangeInterface matchingPixelsChecked totalPixelsChecked
 var ImageColorRangeResults__sinit: i64 = 0;
 recursive fn ImageColorRangeResults__clinit() -> i64 {
-    if ImageColorRangeResults__sinit != 0 { return 0; }
+    if jexc != 0 || ImageColorRangeResults__sinit != 0 { return 0; }
     ImageColorRangeResults__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageColorRangeResults__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageColorRangeResults__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageColorRangeResults__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setColorRangeInterface_1__hO(this, ColorRange__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageColorRangeResults__new_0() -> i64 {
     ImageColorRangeResults__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageColorRangeResults, jsize_ImageColorRangeResults);
     ImageColorRangeResults__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageColorRangeResults__m_getColorRangeInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageColorRangeResults__uget_colorRangeInterface(this);
     return 0;
 }
 recursive fn ImageColorRangeResults__m_setColorRangeInterface_1__pO(this: i64, p_colorRangeInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_colorRangeInterface: i64 = p_colorRangeInterface;
         ImageColorRangeResults__uset_colorRangeInterface(this, l_colorRangeInterface);
     return 0;
 }
 recursive fn ImageColorRangeResults__m_getMatchingPixelsChecked_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageColorRangeResults__uget_matchingPixelsChecked(this);
     return 0;
 }
 recursive fn ImageColorRangeResults__m_setMatchingPixelsChecked_1__pL(this: i64, p_matchingPixelsChecked: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_matchingPixelsChecked: i64 = p_matchingPixelsChecked;
         ImageColorRangeResults__uset_matchingPixelsChecked(this, l_matchingPixelsChecked);
     return 0;
 }
 recursive fn ImageColorRangeResults__m_addMatchingPixelsChecked_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ImageColorRangeResults__uset_matchingPixelsChecked(this, jladd(ImageColorRangeResults__uget_matchingPixelsChecked(this), 1));
     return 0;
 }
 recursive fn ImageColorRangeResults__m_getTotalPixelsChecked_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageColorRangeResults__uget_totalPixelsChecked(this);
     return 0;
 }
 recursive fn ImageColorRangeResults__m_addTotalPixelsChecked_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ImageColorRangeResults__uset_totalPixelsChecked(this, jladd(ImageColorRangeResults__uget_totalPixelsChecked(this), 1));
     return 0;
 }
 recursive fn ImageColorRangeResults__m_setTotalPixelsChecked_1__pL(this: i64, p_totalPixelsChecked: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_totalPixelsChecked: i64 = p_totalPixelsChecked;
         ImageColorRangeResults__uset_totalPixelsChecked(this, l_totalPixelsChecked);
     return 0;
 }
 recursive fn ImageColorRangeResults__m_getPercent_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return (jd2f(jd(jf(jd2f(jl2d(jm_getMatchingPixelsChecked_0(this)))) / jf(jd2f(jl2d(jm_getTotalPixelsChecked_0(this)))))));
     return 0;
 }

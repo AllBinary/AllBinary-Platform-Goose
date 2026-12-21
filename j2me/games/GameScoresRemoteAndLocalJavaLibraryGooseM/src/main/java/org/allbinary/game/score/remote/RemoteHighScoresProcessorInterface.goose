@@ -19,7 +19,7 @@
 // jabstract RemoteHighScoresProcessorInterface process_3
 var RemoteHighScoresProcessorInterface__sinit: i64 = 0;
 recursive fn RemoteHighScoresProcessorInterface__clinit() -> i64 {
-    if RemoteHighScoresProcessorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || RemoteHighScoresProcessorInterface__sinit != 0 { return 0; }
     RemoteHighScoresProcessorInterface__sinit = 1;
     return 0;
 }

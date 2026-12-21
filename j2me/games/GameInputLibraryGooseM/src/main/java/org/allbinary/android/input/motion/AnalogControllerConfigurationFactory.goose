@@ -20,12 +20,13 @@
 var AnalogControllerConfigurationFactory__sinit: i64 = 0;
 var AnalogControllerConfigurationFactory__sv_instance: i64 = 0;
 recursive fn AnalogControllerConfigurationFactory__sget_instance() -> i64 { AnalogControllerConfigurationFactory__clinit(); return AnalogControllerConfigurationFactory__sv_instance; }
-recursive fn AnalogControllerConfigurationFactory__sset_instance(v: i64) -> i64 { AnalogControllerConfigurationFactory__clinit(); AnalogControllerConfigurationFactory__sv_instance = v; return v; }
+recursive fn AnalogControllerConfigurationFactory__sset_instance(v: i64) -> i64 { AnalogControllerConfigurationFactory__clinit(); if jexc != 0 { return 0; } AnalogControllerConfigurationFactory__sv_instance = v; return v; }
 recursive fn AnalogControllerConfigurationFactory__clinit() -> i64 {
-    if AnalogControllerConfigurationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || AnalogControllerConfigurationFactory__sinit != 0 { return 0; }
     AnalogControllerConfigurationFactory__sinit = 1;
     Object__clinit();
-    AnalogControllerConfigurationFactory__sv_instance = AnalogControllerConfigurationFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = AnalogControllerConfigurationFactory__new_0(); if jexc != 0 { return 0; } AnalogControllerConfigurationFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn AnalogControllerConfigurationFactory__initFields(this: i64) -> i64 {
@@ -39,27 +40,33 @@ recursive fn AnalogControllerConfigurationFactory__initFields(this: i64) -> i64 
 }
 recursive fn AnalogControllerConfigurationFactory__s_getInstance_0() -> i64 {
     AnalogControllerConfigurationFactory__clinit();
+    if jexc != 0 { return 0; }
         return AnalogControllerConfigurationFactory__sget_instance();
     return 0;
 }
 recursive fn AnalogControllerConfigurationFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AnalogControllerConfigurationFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AnalogControllerConfigurationFactory__new_0() -> i64 {
     AnalogControllerConfigurationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AnalogControllerConfigurationFactory, jsize_AnalogControllerConfigurationFactory);
     AnalogControllerConfigurationFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AnalogControllerConfigurationFactory__m_isAvailable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AnalogControllerConfigurationFactory__uget_available(this);
     return 0;
 }
 recursive fn AnalogControllerConfigurationFactory__m_setAvailable_1__pZ(this: i64, p_available: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_available: i64 = p_available;
         AnalogControllerConfigurationFactory__uset_available(this, l_available);
         jm_fireEvent_1__hO(AnalogControllerConfigurationEventHandler__s_getInstance_0(), AnalogControllerConfigurationFactory__uget_analogControllerConfigurationEvent(this));

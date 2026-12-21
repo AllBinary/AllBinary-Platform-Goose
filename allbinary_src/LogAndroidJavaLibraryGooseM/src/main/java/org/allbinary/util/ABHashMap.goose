@@ -18,21 +18,24 @@
 // jclass ABHashMap extends HashMap
 var ABHashMap__sinit: i64 = 0;
 recursive fn ABHashMap__clinit() -> i64 {
-    if ABHashMap__sinit != 0 { return 0; }
+    if jexc != 0 || ABHashMap__sinit != 0 { return 0; }
     ABHashMap__sinit = 1;
     HashMap__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ABHashMap__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ABHashMap__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     HashMap__init_0(this);
     if jexc != 0 { return 0; }
     return ABHashMap__initFields(this);
 }
 recursive fn ABHashMap__new_0() -> i64 {
     ABHashMap__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ABHashMap, jsize_ABHashMap);
     ABHashMap__init_0(this);
     if jexc != 0 { return 0; }

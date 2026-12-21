@@ -19,9 +19,10 @@
 // jfield SWTBlackPaintable basicSetColorUtil BLACK
 var SWTBlackPaintable__sinit: i64 = 0;
 recursive fn SWTBlackPaintable__clinit() -> i64 {
-    if SWTBlackPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || SWTBlackPaintable__sinit != 0 { return 0; }
     SWTBlackPaintable__sinit = 1;
     Paintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SWTBlackPaintable__initFields(this: i64) -> i64 {
@@ -32,18 +33,21 @@ recursive fn SWTBlackPaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SWTBlackPaintable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Paintable__init_0(this);
     if jexc != 0 { return 0; }
     return SWTBlackPaintable__initFields(this);
 }
 recursive fn SWTBlackPaintable__new_0() -> i64 {
     SWTBlackPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SWTBlackPaintable, jsize_SWTBlackPaintable);
     SWTBlackPaintable__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SWTBlackPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this));
         if jexc != 0 { return 0; }

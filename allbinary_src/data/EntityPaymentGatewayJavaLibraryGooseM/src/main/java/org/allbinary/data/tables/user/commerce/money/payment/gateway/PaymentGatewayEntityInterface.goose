@@ -23,7 +23,7 @@
 // jabstract PaymentGatewayEntityInterface update_1
 var PaymentGatewayEntityInterface__sinit: i64 = 0;
 recursive fn PaymentGatewayEntityInterface__clinit() -> i64 {
-    if PaymentGatewayEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentGatewayEntityInterface__sinit != 0 { return 0; }
     PaymentGatewayEntityInterface__sinit = 1;
     return 0;
 }

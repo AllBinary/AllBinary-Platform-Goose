@@ -18,7 +18,7 @@
 // jinterface StoreFrontAdvertisementsStatisticsInterface extends TableMappingInterface
 var StoreFrontAdvertisementsStatisticsInterface__sinit: i64 = 0;
 recursive fn StoreFrontAdvertisementsStatisticsInterface__clinit() -> i64 {
-    if StoreFrontAdvertisementsStatisticsInterface__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontAdvertisementsStatisticsInterface__sinit != 0 { return 0; }
     StoreFrontAdvertisementsStatisticsInterface__sinit = 1;
     return 0;
 }

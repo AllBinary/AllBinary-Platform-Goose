@@ -19,9 +19,10 @@
 // jfield CapturedImageInputOutput logUtil
 var CapturedImageInputOutput__sinit: i64 = 0;
 recursive fn CapturedImageInputOutput__clinit() -> i64 {
-    if CapturedImageInputOutput__sinit != 0 { return 0; }
+    if jexc != 0 || CapturedImageInputOutput__sinit != 0 { return 0; }
     CapturedImageInputOutput__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CapturedImageInputOutput__initFields(this: i64) -> i64 {
@@ -30,18 +31,21 @@ recursive fn CapturedImageInputOutput__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CapturedImageInputOutput__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return CapturedImageInputOutput__initFields(this);
 }
 recursive fn CapturedImageInputOutput__new_0() -> i64 {
     CapturedImageInputOutput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CapturedImageInputOutput, jsize_CapturedImageInputOutput);
     CapturedImageInputOutput__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CapturedImageInputOutput__m_save_1__pO(this: i64, p_frame: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_frame: i64 = p_frame;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -49,11 +53,12 @@ recursive fn CapturedImageInputOutput__m_save_1__pO(this: i64, p_frame: i64) -> 
         if jexc != 0 { return 0; }
         jm_putF_3__hSOS(CapturedImageInputOutput__uget_logUtil(this), (jr_concat(jr_str("Saving: "), jm_toString_0(l_capturedBufferedImageCacheable))), this, jgetf_SAVE(l_commonStrings));
         if jexc != 0 { return 0; }
-        jm_save_2__hUO(this, jm_getBufferedImage_0(l_capturedBufferedImageCacheable), l_frame);
+        jm_save_2__hOO(this, jm_getBufferedImage_0(l_capturedBufferedImageCacheable), l_frame);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CapturedImageInputOutput__m_save_2__pOO(this: i64, p_bufferedImage: i64, p_frame: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_frame: i64 = p_frame;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();

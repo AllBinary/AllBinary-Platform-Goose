@@ -19,9 +19,10 @@
 // jfield BasicHud logUtil commonStrings canvasStrings basicSetColorUtil displayInfo updateMyFontProcessor myFontProcessor location direction bufferZone bufferZoneY hudGraphicsPosition x y basicColor color updateMaxWidth updateMaxHeight offsetY
 var BasicHud__sinit: i64 = 0;
 recursive fn BasicHud__clinit() -> i64 {
-    if BasicHud__sinit != 0 { return 0; }
+    if jexc != 0 || BasicHud__sinit != 0 { return 0; }
     BasicHud__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicHud__initFields(this: i64) -> i64 {
@@ -38,7 +39,6 @@ recursive fn BasicHud__initFields(this: i64) -> i64 {
     BasicHud__uset_updateMyFontProcessor(this, UpdateMyFontProcessor__new_1(this));
     if jexc != 0 { return 0; }
     BasicHud__uset_myFontProcessor(this, BasicHud__uget_updateMyFontProcessor(this));
-    if jexc != 0 { return 0; }
     BasicHud__uset_hudGraphicsPosition(this, HudGraphicsPosition__sget_NULL_HUD_GRAPHICS_POSITION());
     if jexc != 0 { return 0; }
     BasicHud__uset_basicColor(this, jgetf_BLACK(BasicColorFactory__s_getInstance_0()));
@@ -46,6 +46,7 @@ recursive fn BasicHud__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicHud__init_4(this: i64, p_location: i64, p_direction: i64, p_bufferZone: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_location: i64 = p_location;
     var l_direction: i64 = p_direction;
     var l_bufferZone: i64 = p_bufferZone;
@@ -53,13 +54,14 @@ recursive fn BasicHud__init_4(this: i64, p_location: i64, p_direction: i64, p_bu
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicHud__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setLocation_1__hI(this, l_location);
         if jexc != 0 { return 0; }
         jm_setDirection_1__hI(this, l_direction);
         if jexc != 0 { return 0; }
         jm_setBufferZone_1__hI(this, l_bufferZone);
         if jexc != 0 { return 0; }
-        jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()));
+        jm_onDisplayChangeEvent_1__hO(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()));
         if jexc != 0 { return 0; }
         jm_setBasicColorP_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }
@@ -69,19 +71,21 @@ recursive fn BasicHud__init_4(this: i64, p_location: i64, p_direction: i64, p_bu
 }
 recursive fn BasicHud__new_4(p_location: i64, p_direction: i64, p_bufferZone: i64, p_basicColor: i64) -> i64 {
     BasicHud__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicHud, jsize_BasicHud);
     BasicHud__init_4(this, p_location, p_direction, p_bufferZone, p_basicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicHud__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         loop {
             BasicHud__uset_hudGraphicsPosition(this, jm_getHudGraphicsPositionWH_4__hIIII(this, jm_getLastWidth_0(BasicHud__uget_displayInfo(this)), jm_getLastHeight_0(BasicHud__uget_displayInfo(this)), BasicHud__uget_updateMaxWidth(this), BasicHud__uget_updateMaxHeight(this)));
             if jexc != 0 { break; }
             BasicHud__uset_x(this, jm_getX_0(jm_getPoint_0(BasicHud__uget_hudGraphicsPosition(this))));
             if jexc != 0 { break; }
-            jm_setY_1__hU(this, jm_getY_0(jm_getPoint_0(BasicHud__uget_hudGraphicsPosition(this))));
+            jm_setY_1__hI(this, jm_getY_0(jm_getPoint_0(BasicHud__uget_hudGraphicsPosition(this))));
             if jexc != 0 { break; }
             break;
         }
@@ -90,7 +94,7 @@ recursive fn BasicHud__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> 
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(BasicHud__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_ON_DISPLAY_CHANGE_EVENT(BasicHud__uget_canvasStrings(this)), l_e);
+            jm_put_4__hSOSO(BasicHud__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_ON_DISPLAY_CHANGE_EVENT(BasicHud__uget_canvasStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -99,14 +103,17 @@ recursive fn BasicHud__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> 
     return 0;
 }
 recursive fn BasicHud__m_getLocation_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicHud__uget_location(this);
     return 0;
 }
 recursive fn BasicHud__m_getDirection_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicHud__uget_direction(this);
     return 0;
 }
 recursive fn BasicHud__m_getHudGraphicsPositionWH_4__pIIII(this: i64, p_width: i64, p_height: i64, p_maxWidth: i64, p_maxHeight: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_maxWidth: i64 = p_maxWidth;
@@ -116,63 +123,99 @@ recursive fn BasicHud__m_getHudGraphicsPositionWH_4__pIIII(this: i64, p_width: i
         var l_anchor: i64 = 0;
         var l_basicHudFactory: i64 = BasicHudFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jgetf_BOTTOMLEFT(l_basicHudFactory) == jm_getLocation_0(this))) {
+        let jcond_N72255: i64 = jb(jgetf_BOTTOMLEFT(l_basicHudFactory) == jm_getLocation_0(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72255) {
             l_x = ji(BasicHud__uget_bufferZone(this) + 2);
             l_y = ji(ji(l_height - l_maxHeight) - BasicHud__uget_bufferZone(this));
             l_anchor = (Graphics__sget_BOTTOM() & Graphics__sget_LEFT());
-        } else if jt(jb(jgetf_BOTTOMRIGHT(l_basicHudFactory) == jm_getLocation_0(this))) {
+        } else {
+        let jcond_N72298: i64 = jb(jgetf_BOTTOMRIGHT(l_basicHudFactory) == jm_getLocation_0(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72298) {
             l_x = ji(l_width - l_maxWidth);
             l_y = ji(ji(l_height - l_maxHeight) - BasicHud__uget_bufferZone(this));
             l_anchor = (Graphics__sget_BOTTOM() & Graphics__sget_RIGHT());
-        } else if jt(jb(jgetf_TOPLEFT(l_basicHudFactory) == jm_getLocation_0(this))) {
+        } else {
+        let jcond_N72341: i64 = jb(jgetf_TOPLEFT(l_basicHudFactory) == jm_getLocation_0(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72341) {
             l_x = ji(BasicHud__uget_bufferZone(this) + 2);
             l_y = BasicHud__uget_bufferZoneY(this);
-            l_anchor = Anchor__sget_TOP_LEFT();
-        } else if jt(jb(jgetf_TOPRIGHT(l_basicHudFactory) == jm_getLocation_0(this))) {
+            jasg(l_anchor, Anchor__sget_TOP_LEFT());
+            if jexc != 0 { return 0; }
+        } else {
+        let jcond_N72384: i64 = jb(jgetf_TOPRIGHT(l_basicHudFactory) == jm_getLocation_0(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72384) {
             l_x = ji(l_width - l_maxWidth);
             l_y = BasicHud__uget_bufferZoneY(this);
             l_anchor = (Graphics__sget_TOP() & Graphics__sget_RIGHT());
-        } else if jt(jb(jgetf_TOPCENTER(l_basicHudFactory) == jm_getLocation_0(this))) {
-            l_x = (jidiv((ji(l_width - l_maxWidth)), 2));
+        } else {
+        let jcond_N72427: i64 = jb(jgetf_TOPCENTER(l_basicHudFactory) == jm_getLocation_0(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72427) {
+            jasg(l_x, (jidiv((ji(l_width - l_maxWidth)), 2)));
+            if jexc != 0 { return 0; }
             l_y = BasicHud__uget_bufferZoneY(this);
             l_anchor = (Graphics__sget_TOP() & Graphics__sget_HCENTER());
-        } else if jt(jb(jgetf_BOTTOMCENTER(l_basicHudFactory) == jm_getLocation_0(this))) {
-            l_x = (jidiv((ji(l_width - l_maxWidth)), 2));
+        } else {
+        let jcond_N72470: i64 = jb(jgetf_BOTTOMCENTER(l_basicHudFactory) == jm_getLocation_0(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72470) {
+            jasg(l_x, (jidiv((ji(l_width - l_maxWidth)), 2)));
+            if jexc != 0 { return 0; }
             l_y = ji(ji(l_height - l_maxHeight) - BasicHud__uget_bufferZone(this));
             l_anchor = (Graphics__sget_BOTTOM() & Graphics__sget_HCENTER());
-        } else if jt(jb(jgetf_ABSOLUTE(l_basicHudFactory) == jm_getLocation_0(this))) {
+        } else {
+        let jcond_N72513: i64 = jb(jgetf_ABSOLUTE(l_basicHudFactory) == jm_getLocation_0(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72513) {
             l_x = l_maxHeight;
             l_y = l_maxWidth;
             l_anchor = 0;
+        }
+        }
+        }
+        }
+        }
+        }
         }
         return HudGraphicsPosition__new_2(jm_getPoint_2__hII(this, l_x, l_y), l_anchor);
     return 0;
 }
 recursive fn BasicHud__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicHud__m_onDisplayChangeEvent_1__pO(this: i64, p_displayChangeEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_displayChangeEvent: i64 = p_displayChangeEvent;
         BasicHud__uset_myFontProcessor(this, BasicHud__uget_updateMyFontProcessor(this));
     return 0;
 }
 recursive fn BasicHud__m_getPoint_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
         return jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_x, l_y);
     return 0;
 }
 recursive fn BasicHud__m_getBufferZone_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicHud__uget_bufferZone(this);
     return 0;
 }
 recursive fn BasicHud__m_setBufferZone_1__pI(this: i64, p_bufferZone: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferZone: i64 = p_bufferZone;
         BasicHud__uset_bufferZone(this, l_bufferZone);
-        if jt(J2MEUtil__s_isHTML_0()) {
+        let jcond_N74210: i64 = J2MEUtil__s_isHTML_0();
+        if jexc != 0 { return 0; }
+        if jt(jcond_N74210) {
             BasicHud__uset_bufferZoneY(this, BasicHud__uget_bufferZone(this));
         } else {
             BasicHud__uset_bufferZoneY(this, ji(BasicHud__uget_bufferZone(this) + 5));
@@ -180,51 +223,62 @@ recursive fn BasicHud__m_setBufferZone_1__pI(this: i64, p_bufferZone: i64) -> i6
     return 0;
 }
 recursive fn BasicHud__m_setLocation_1__pI(this: i64, p_location: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_location: i64 = p_location;
         BasicHud__uset_location(this, l_location);
     return 0;
 }
 recursive fn BasicHud__m_setDirection_1__pI(this: i64, p_direction: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_direction: i64 = p_direction;
         BasicHud__uset_direction(this, l_direction);
     return 0;
 }
 recursive fn BasicHud__m_getHudGraphicsPosition_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicHud__uget_hudGraphicsPosition(this);
     return 0;
 }
 recursive fn BasicHud__m_getColor_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicHud__uget_color(this);
     return 0;
 }
 recursive fn BasicHud__m_getX_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicHud__uget_x(this);
     return 0;
 }
 recursive fn BasicHud__m_setX_1__pI(this: i64, p_x: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
         BasicHud__uset_x(this, l_x);
     return 0;
 }
 recursive fn BasicHud__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         BasicHud__uset_basicColor(this, l_basicColor);
     return 0;
 }
 recursive fn BasicHud__m_getBasicColorP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicHud__uget_basicColor(this);
     return 0;
 }
 recursive fn BasicHud__m_setY_1__pI(this: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_y: i64 = p_y;
         BasicHud__uset_y(this, l_y);
     return 0;
 }
 recursive fn BasicHud__m_getY_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicHud__uget_y(this);
     return 0;
 }
 recursive fn BasicHud__m_paintSSO_4__pOSSI(this: i64, p_graphics: i64, p_string: i64, p_string2: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_string: i64 = p_string;
     var l_string2: i64 = p_string2;
@@ -240,6 +294,7 @@ recursive fn BasicHud__m_paintSSO_4__pOSSI(this: i64, p_graphics: i64, p_string:
     return 0;
 }
 recursive fn BasicHud__m_paintSSOO_5__pOSSII(this: i64, p_graphics: i64, p_string: i64, p_string2: i64, p_offset: i64, p_offset2: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_string: i64 = p_string;
     var l_string2: i64 = p_string2;
@@ -256,6 +311,7 @@ recursive fn BasicHud__m_paintSSOO_5__pOSSII(this: i64, p_graphics: i64, p_strin
     return 0;
 }
 recursive fn BasicHud__m_paintDXY_9__pOAIIAIIII(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64, p_charArray2: i64, p_offset2: i64, p_len2: i64, p_xOffset: i64, p_xOffset2: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_charArray: i64 = p_charArray;
     var l_offset: i64 = p_offset;
@@ -278,6 +334,7 @@ recursive fn BasicHud__m_paintDXY_9__pOAIIAIIII(this: i64, p_graphics: i64, p_ch
     return 0;
 }
 recursive fn BasicHud__m_paintDX_8__pOAIIAIII(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64, p_charArray2: i64, p_offset2: i64, p_len2: i64, p_xOffset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_charArray: i64 = p_charArray;
     var l_offset: i64 = p_offset;
@@ -299,6 +356,7 @@ recursive fn BasicHud__m_paintDX_8__pOAIIAIII(this: i64, p_graphics: i64, p_char
     return 0;
 }
 recursive fn BasicHud__m_paintOffsetAndLength_4__pOAII(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_charArray: i64 = p_charArray;
     var l_offset: i64 = p_offset;
@@ -314,6 +372,7 @@ recursive fn BasicHud__m_paintOffsetAndLength_4__pOAII(this: i64, p_graphics: i6
     return 0;
 }
 recursive fn BasicHud__m_paintString_2__pOS(this: i64, p_graphics: i64, p_string: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_string: i64 = p_string;
         jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);

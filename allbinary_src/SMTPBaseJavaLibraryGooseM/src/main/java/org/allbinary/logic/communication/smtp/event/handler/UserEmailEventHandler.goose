@@ -19,30 +19,35 @@
 // jfield UserEmailEventHandler emailVector emailInfo userEmailEventNameData
 var UserEmailEventHandler__sinit: i64 = 0;
 recursive fn UserEmailEventHandler__clinit() -> i64 {
-    if UserEmailEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 || UserEmailEventHandler__sinit != 0 { return 0; }
     UserEmailEventHandler__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserEmailEventHandler__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UserEmailEventHandler__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     UserEmailEventHandler__initFields(this);
+    if jexc != 0 { return 0; }
         UserEmailEventHandler__uset_emailVector(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserEmailEventHandler__new_0() -> i64 {
     UserEmailEventHandler__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UserEmailEventHandler, jsize_UserEmailEventHandler);
     UserEmailEventHandler__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UserEmailEventHandler__m_receiveEmailInfo_2__pOO(this: i64, p_userEmailEventNameData: i64, p_emailInfo: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userEmailEventNameData: i64 = p_userEmailEventNameData;
     var l_emailInfo: i64 = p_emailInfo;
         UserEmailEventHandler__uset_userEmailEventNameData(this, l_userEmailEventNameData);
@@ -52,17 +57,18 @@ recursive fn UserEmailEventHandler__m_receiveEmailInfo_2__pOO(this: i64, p_userE
     return 0;
 }
 recursive fn UserEmailEventHandler__m_addListener_1__pO__xBasicArrayList(this: i64, p_vector: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_vector: i64 = p_vector;
         var l_size: i64 = jm_size_0(l_vector);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68325 = true;
+            var jfirst_N68349 = true;
             loop {
-                if !jfirst_N68325 {
+                if !jfirst_N68349 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68325 = false;
+                jfirst_N68349 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_userEmailEventListenerInterface: i64 = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }
@@ -74,30 +80,33 @@ recursive fn UserEmailEventHandler__m_addListener_1__pO__xBasicArrayList(this: i
     return 0;
 }
 recursive fn UserEmailEventHandler__m_addListener_1__pO__xUserEmailEventListenerInterface(this: i64, p_emailEventListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_emailEventListenerInterface: i64 = p_emailEventListenerInterface;
         jm_add_1__hO(UserEmailEventHandler__uget_emailVector(this), l_emailEventListenerInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserEmailEventHandler__m_removeListener_1__pO(this: i64, p_emailEventListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_emailEventListenerInterface: i64 = p_emailEventListenerInterface;
         jm_remove_1__hO(UserEmailEventHandler__uget_emailVector(this), l_emailEventListenerInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserEmailEventHandler__m_fireEmailEvent_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_emailEvent: i64 = EmailEvent__new_4(this, UserEmailEventHandler__uget_userEmailEventNameData(this), UserEmailEventHandler__uget_emailInfo(this), 0);
         if jexc != 0 { return 0; }
         var l_size: i64 = jm_size_0(UserEmailEventHandler__uget_emailVector(this));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68826 = true;
+            var jfirst_N68901 = true;
             loop {
-                if !jfirst_N68826 {
+                if !jfirst_N68901 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68826 = false;
+                jfirst_N68901 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_emailEventListenerInterface: i64 = jm_get_1__hI(UserEmailEventHandler__uget_emailVector(this), l_index);
             if jexc != 0 { break; }

@@ -20,7 +20,7 @@
 // jabstract ProfileActionScriptNodeInterface removeCondition_1
 var ProfileActionScriptNodeInterface__sinit: i64 = 0;
 recursive fn ProfileActionScriptNodeInterface__clinit() -> i64 {
-    if ProfileActionScriptNodeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ProfileActionScriptNodeInterface__sinit != 0 { return 0; }
     ProfileActionScriptNodeInterface__sinit = 1;
     return 0;
 }

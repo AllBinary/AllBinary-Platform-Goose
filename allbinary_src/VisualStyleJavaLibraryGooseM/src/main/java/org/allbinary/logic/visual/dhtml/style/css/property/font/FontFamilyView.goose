@@ -18,36 +18,43 @@
 // jclass FontFamilyView extends CssPropertyView
 var FontFamilyView__sinit: i64 = 0;
 recursive fn FontFamilyView__clinit() -> i64 {
-    if FontFamilyView__sinit != 0 { return 0; }
+    if jexc != 0 || FontFamilyView__sinit != 0 { return 0; }
     FontFamilyView__sinit = 1;
     CssPropertyView__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FontFamilyView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FontFamilyView__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         CssPropertyView__init_1(this, CssProperty__new_1(jgetf_VALUE(FontFamilyData__s_getInstance_0())));
         if jexc != 0 { return 0; }
         FontFamilyView__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FontFamilyView__new_0() -> i64 {
     FontFamilyView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FontFamilyView, jsize_FontFamilyView);
     FontFamilyView__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FontFamilyView__init_1(this: i64, p_node: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_node: i64 = p_node;
         CssPropertyView__init_1(this, CssProperty__new_b_1(l_node));
         if jexc != 0 { return 0; }
         FontFamilyView__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FontFamilyView__new_1(p_node: i64) -> i64 {
     FontFamilyView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FontFamilyView, jsize_FontFamilyView);
     FontFamilyView__init_1(this, p_node);
     if jexc != 0 { return 0; }

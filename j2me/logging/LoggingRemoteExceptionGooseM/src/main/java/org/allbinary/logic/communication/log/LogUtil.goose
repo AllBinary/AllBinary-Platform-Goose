@@ -20,19 +20,18 @@
 var LogUtil__sinit: i64 = 0;
 var LogUtil__sv_instance: i64 = 0;
 recursive fn LogUtil__sget_instance() -> i64 { LogUtil__clinit(); return LogUtil__sv_instance; }
-recursive fn LogUtil__sset_instance(v: i64) -> i64 { LogUtil__clinit(); LogUtil__sv_instance = v; return v; }
+recursive fn LogUtil__sset_instance(v: i64) -> i64 { LogUtil__clinit(); if jexc != 0 { return 0; } LogUtil__sv_instance = v; return v; }
 recursive fn LogUtil__clinit() -> i64 {
-    if LogUtil__sinit != 0 { return 0; }
+    if jexc != 0 || LogUtil__sinit != 0 { return 0; }
     LogUtil__sinit = 1;
     Object__clinit();
-    LogUtil__sv_instance = LogUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = LogUtil__new_0(); if jexc != 0 { return 0; } LogUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn LogUtil__initFields(this: i64) -> i64 {
     LogUtil__uset_MESSAGE(this, jr_str("message"));
-    if jexc != 0 { return 0; }
     LogUtil__uset_isFirstException(this, 1);
-    if jexc != 0 { return 0; }
     LogUtil__uset_timeDelayHelper(this, TimeDelayHelper__new_1(200000));
     if jexc != 0 { return 0; }
     LogUtil__uset_stringBuffer(this, StringMaker__new_0());
@@ -41,23 +40,28 @@ recursive fn LogUtil__initFields(this: i64) -> i64 {
 }
 recursive fn LogUtil__s_getInstance_0() -> i64 {
     LogUtil__clinit();
+    if jexc != 0 { return 0; }
         return LogUtil__sget_instance();
     return 0;
 }
 recursive fn LogUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LogUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogUtil__new_0() -> i64 {
     LogUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LogUtil, jsize_LogUtil);
     LogUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LogUtil__m_putL_1__pO(this: i64, p_log: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_log: i64 = p_log;
         if jt(jb(l_log == 0)) {
             return 0;
@@ -75,35 +79,46 @@ recursive fn LogUtil__m_putL_1__pO(this: i64, p_log: i64) -> i64 {
     return 0;
 }
 recursive fn LogUtil__m_putF_3__pSOS(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
     return 0;
 }
 recursive fn LogUtil__m_putFS_3__pSSS(this: i64, p_specialMessage: i64, p_className: i64, p_functionName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
     return 0;
 }
 recursive fn LogUtil__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
     var l_exception: i64 = p_exception;
         if jt(jb(l_exception != 0)) {
-            if jt(jb(jm_compareTo_1__hS(jr_classNameOf(l_exception), jm_getName_0(jr_str("XmlRpcException"))) == 0)) {
+            let jcond_N70557: i64 = jb(jm_compareTo_1__hS(jr_classNameOf(l_exception), jm_getName_0(jr_str("XmlRpcException"))) == 0);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70557) {
                 return 0;
             }
-            if jt(jb(jm_compareTo_1__hS(jr_classNameOf(l_exception), jm_getName_0(jr_str("IOException"))) == 0)) {
+            let jcond_N70653: i64 = jb(jm_compareTo_1__hS(jr_classNameOf(l_exception), jm_getName_0(jr_str("IOException"))) == 0);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70653) {
                 return 0;
             }
-            if jt(jb(jt(LogUtil__uget_isFirstException(this)) || jt(jm_isTimeTNT_0(LogUtil__uget_timeDelayHelper(this))))) {
+            let jcond_N70745: i64 = jb(jt(LogUtil__uget_isFirstException(this)) || jt(jm_isTimeTNT_0(LogUtil__uget_timeDelayHelper(this))));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70745) {
                 var l_className: i64 = jgetf_EMPTY(CommonStrings__s_getInstance_0());
                 if jexc != 0 { return 0; }
                 LogUtil__uset_isFirstException(this, 0);
-                if jt(jb(jt(jb(l_anyType != 0)) && jt(jb(jr_classNameOf(l_anyType) != 0)))) {
-                    l_className = jr_newString1(jr_classNameOf(l_anyType));
+                let jcond_N70883: i64 = jb(jt(jb(l_anyType != 0)) && jt(jb(jr_classNameOf(l_anyType) != 0)));
+                if jexc != 0 { return 0; }
+                if jt(jcond_N70883) {
+                    jasg(l_className, jr_newString1(jr_classNameOf(l_anyType)));
                     if jexc != 0 { return 0; }
                 }
                 var l_message: i64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);

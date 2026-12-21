@@ -19,7 +19,7 @@
 // jabstract ResizableListenerInterface onResizable_1
 var ResizableListenerInterface__sinit: i64 = 0;
 recursive fn ResizableListenerInterface__clinit() -> i64 {
-    if ResizableListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ResizableListenerInterface__sinit != 0 { return 0; }
     ResizableListenerInterface__sinit = 1;
     return 0;
 }

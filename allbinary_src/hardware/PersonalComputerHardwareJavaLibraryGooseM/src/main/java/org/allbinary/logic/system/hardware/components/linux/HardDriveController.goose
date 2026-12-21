@@ -19,35 +19,41 @@
 // jfield HardDriveController data
 var HardDriveController__sinit: i64 = 0;
 recursive fn HardDriveController__clinit() -> i64 {
-    if HardDriveController__sinit != 0 { return 0; }
+    if jexc != 0 || HardDriveController__sinit != 0 { return 0; }
     HardDriveController__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HardDriveController__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HardDriveController__init_1(this: i64, p_data: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_data: i64 = p_data;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HardDriveController__initFields(this);
+    if jexc != 0 { return 0; }
         HardDriveController__uset_data(this, l_data);
     return 0;
 }
 recursive fn HardDriveController__new_1(p_data: i64) -> i64 {
     HardDriveController__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HardDriveController, jsize_HardDriveController);
     HardDriveController__init_1(this, p_data);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HardDriveController__m_compareTo_1__pO(this: i64, p_componentInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_componentInterface: i64 = p_componentInterface;
         return 1;
     return 0;
 }
 recursive fn HardDriveController__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HardDriveController__uget_data(this);
     return 0;
 }

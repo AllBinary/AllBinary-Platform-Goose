@@ -6,7 +6,7 @@
 // jabstract JTreeInterface getActionScriptJTree_0
 var JTreeInterface__sinit: i64 = 0;
 recursive fn JTreeInterface__clinit() -> i64 {
-    if JTreeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || JTreeInterface__sinit != 0 { return 0; }
     JTreeInterface__sinit = 1;
     return 0;
 }

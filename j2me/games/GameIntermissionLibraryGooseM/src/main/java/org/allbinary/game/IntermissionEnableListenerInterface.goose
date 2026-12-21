@@ -19,7 +19,7 @@
 // jabstract IntermissionEnableListenerInterface notifyIntermission_1
 var IntermissionEnableListenerInterface__sinit: i64 = 0;
 recursive fn IntermissionEnableListenerInterface__clinit() -> i64 {
-    if IntermissionEnableListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || IntermissionEnableListenerInterface__sinit != 0 { return 0; }
     IntermissionEnableListenerInterface__sinit = 1;
     return 0;
 }

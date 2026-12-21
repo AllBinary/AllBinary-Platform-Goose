@@ -21,7 +21,7 @@
 // jabstract AnimationListenerInterface onPlatformAnimationRepeat_0
 var AnimationListenerInterface__sinit: i64 = 0;
 recursive fn AnimationListenerInterface__clinit() -> i64 {
-    if AnimationListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AnimationListenerInterface__sinit != 0 { return 0; }
     AnimationListenerInterface__sinit = 1;
     return 0;
 }

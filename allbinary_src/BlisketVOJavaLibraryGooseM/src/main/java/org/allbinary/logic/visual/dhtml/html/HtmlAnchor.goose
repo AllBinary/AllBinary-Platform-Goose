@@ -18,22 +18,26 @@
 // jclass HtmlAnchor extends Object
 var HtmlAnchor__sinit: i64 = 0;
 recursive fn HtmlAnchor__clinit() -> i64 {
-    if HtmlAnchor__sinit != 0 { return 0; }
+    if jexc != 0 || HtmlAnchor__sinit != 0 { return 0; }
     HtmlAnchor__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlAnchor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HtmlAnchor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HtmlAnchor__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlAnchor__new_0() -> i64 {
     HtmlAnchor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HtmlAnchor, jsize_HtmlAnchor);
     HtmlAnchor__init_0(this);
     if jexc != 0 { return 0; }

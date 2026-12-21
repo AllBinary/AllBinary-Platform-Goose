@@ -4,7 +4,7 @@
 // jinterface GL10 extends GL
 var GL10__sinit: i64 = 0;
 recursive fn GL10__clinit() -> i64 {
-    if GL10__sinit != 0 { return 0; }
+    if jexc != 0 || GL10__sinit != 0 { return 0; }
     GL10__sinit = 1;
     return 0;
 }

@@ -23,7 +23,7 @@
 // jabstract RTSPlayerLayerInterface implmentsArtificialIntelligenceCompositeInterface_0
 var RTSPlayerLayerInterface__sinit: i64 = 0;
 recursive fn RTSPlayerLayerInterface__clinit() -> i64 {
-    if RTSPlayerLayerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || RTSPlayerLayerInterface__sinit != 0 { return 0; }
     RTSPlayerLayerInterface__sinit = 1;
     return 0;
 }

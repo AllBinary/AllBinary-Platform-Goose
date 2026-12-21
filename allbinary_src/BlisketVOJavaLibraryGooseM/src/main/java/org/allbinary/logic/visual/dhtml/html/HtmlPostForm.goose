@@ -18,25 +18,29 @@
 // jclass HtmlPostForm extends HtmlForm
 var HtmlPostForm__sinit: i64 = 0;
 recursive fn HtmlPostForm__clinit() -> i64 {
-    if HtmlPostForm__sinit != 0 { return 0; }
+    if jexc != 0 || HtmlPostForm__sinit != 0 { return 0; }
     HtmlPostForm__sinit = 1;
     HtmlForm__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlPostForm__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HtmlPostForm__init_1(this: i64, p_action: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_action: i64 = p_action;
         HtmlForm__init_1(this, l_action);
         if jexc != 0 { return 0; }
         HtmlPostForm__initFields(this);
+        if jexc != 0 { return 0; }
         HtmlPostForm__u_setPost_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlPostForm__new_1(p_action: i64) -> i64 {
     HtmlPostForm__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HtmlPostForm, jsize_HtmlPostForm);
     HtmlPostForm__init_1(this, p_action);
     if jexc != 0 { return 0; }

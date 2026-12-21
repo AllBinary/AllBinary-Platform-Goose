@@ -19,9 +19,10 @@
 // jfield Log logFormatUtil specialMessage anyType functionName exception
 var Log__sinit: i64 = 0;
 recursive fn Log__clinit() -> i64 {
-    if Log__sinit != 0 { return 0; }
+    if jexc != 0 || Log__sinit != 0 { return 0; }
     Log__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Log__initFields(this: i64) -> i64 {
@@ -30,6 +31,7 @@ recursive fn Log__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Log__init_4(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
@@ -37,6 +39,7 @@ recursive fn Log__init_4(this: i64, p_specialMessage: i64, p_anyType: i64, p_fun
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Log__initFields(this);
+    if jexc != 0 { return 0; }
         Log__uset_specialMessage(this, l_specialMessage);
         Log__uset_anyType(this, l_anyType);
         Log__uset_functionName(this, l_functionName);
@@ -45,34 +48,42 @@ recursive fn Log__init_4(this: i64, p_specialMessage: i64, p_anyType: i64, p_fun
 }
 recursive fn Log__new_4(p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
     Log__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Log, jsize_Log);
     Log__init_4(this, p_specialMessage, p_anyType, p_functionName, p_exception);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Log__m_getSpecialMessage_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Log__uget_specialMessage(this);
     return 0;
 }
 recursive fn Log__m_getObject_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Log__uget_anyType(this);
     return 0;
 }
 recursive fn Log__m_getFunctionName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Log__uget_functionName(this);
     return 0;
 }
 recursive fn Log__m_getThrowable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Log__uget_exception(this);
     return 0;
 }
 recursive fn Log__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_className: i64 = jgetf_EMPTY(CommonStrings__s_getInstance_0());
         if jexc != 0 { return 0; }
         var l_clazz: i64 = jr_classNameOf(Log__uget_anyType(this));
         if jexc != 0 { return 0; }
-        if jt(jb(jm_getName_0(l_clazz) != 0)) {
-            l_className = jm_getName_0(l_clazz);
+        let jcond_N68035: i64 = jb(jm_getName_0(l_clazz) != 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68035) {
+            jasg(l_className, jm_getName_0(l_clazz));
             if jexc != 0 { return 0; }
         }
         return jm_get_4__hSSSO(Log__uget_logFormatUtil(this), l_className, Log__uget_functionName(this), Log__uget_specialMessage(this), Log__uget_exception(this));

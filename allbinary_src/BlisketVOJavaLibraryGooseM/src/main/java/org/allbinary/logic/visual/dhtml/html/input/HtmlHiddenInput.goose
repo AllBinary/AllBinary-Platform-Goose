@@ -18,22 +18,26 @@
 // jclass HtmlHiddenInput extends Object
 var HtmlHiddenInput__sinit: i64 = 0;
 recursive fn HtmlHiddenInput__clinit() -> i64 {
-    if HtmlHiddenInput__sinit != 0 { return 0; }
+    if jexc != 0 || HtmlHiddenInput__sinit != 0 { return 0; }
     HtmlHiddenInput__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlHiddenInput__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HtmlHiddenInput__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HtmlHiddenInput__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlHiddenInput__new_0() -> i64 {
     HtmlHiddenInput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HtmlHiddenInput, jsize_HtmlHiddenInput);
     HtmlHiddenInput__init_0(this);
     if jexc != 0 { return 0; }

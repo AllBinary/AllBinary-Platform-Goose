@@ -19,7 +19,7 @@
 // jabstract SelectRTSLayerVisitorFactoryInterface create_1
 var SelectRTSLayerVisitorFactoryInterface__sinit: i64 = 0;
 recursive fn SelectRTSLayerVisitorFactoryInterface__clinit() -> i64 {
-    if SelectRTSLayerVisitorFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || SelectRTSLayerVisitorFactoryInterface__sinit != 0 { return 0; }
     SelectRTSLayerVisitorFactoryInterface__sinit = 1;
     return 0;
 }

@@ -18,32 +18,38 @@
 // jclass BasicArrayListResetablePool extends AbstractArrayListPool
 var BasicArrayListResetablePool__sinit: i64 = 0;
 recursive fn BasicArrayListResetablePool__clinit() -> i64 {
-    if BasicArrayListResetablePool__sinit != 0 { return 0; }
+    if jexc != 0 || BasicArrayListResetablePool__sinit != 0 { return 0; }
     BasicArrayListResetablePool__sinit = 1;
     AbstractArrayListPool__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicArrayListResetablePool__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicArrayListResetablePool__init_1(this: i64, p_cacheableInterfaceFactoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cacheableInterfaceFactoryInterface: i64 = p_cacheableInterfaceFactoryInterface;
         AbstractArrayListPool__init_1(this, l_cacheableInterfaceFactoryInterface);
         if jexc != 0 { return 0; }
         BasicArrayListResetablePool__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicArrayListResetablePool__new_1(p_cacheableInterfaceFactoryInterface: i64) -> i64 {
     BasicArrayListResetablePool__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicArrayListResetablePool, jsize_BasicArrayListResetablePool);
     BasicArrayListResetablePool__init_1(this, p_cacheableInterfaceFactoryInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicArrayListResetablePool__m_clear_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicArrayListResetablePool__m_remove_1__pO(this: i64, p_key: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
         var l_size: i64 = jm_size_0(BasicArrayListResetablePool__uget_buffers(this));
         if jexc != 0 { return 0; }

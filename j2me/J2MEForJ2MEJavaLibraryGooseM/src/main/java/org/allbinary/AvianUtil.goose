@@ -18,21 +18,24 @@
 // jclass AvianUtil extends Object
 var AvianUtil__sinit: i64 = 0;
 recursive fn AvianUtil__clinit() -> i64 {
-    if AvianUtil__sinit != 0 { return 0; }
+    if jexc != 0 || AvianUtil__sinit != 0 { return 0; }
     AvianUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AvianUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AvianUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return AvianUtil__initFields(this);
 }
 recursive fn AvianUtil__new_0() -> i64 {
     AvianUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AvianUtil, jsize_AvianUtil);
     AvianUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn AvianUtil__new_0() -> i64 {
 }
 recursive fn AvianUtil__s_isAvian_0() -> i64 {
     AvianUtil__clinit();
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }

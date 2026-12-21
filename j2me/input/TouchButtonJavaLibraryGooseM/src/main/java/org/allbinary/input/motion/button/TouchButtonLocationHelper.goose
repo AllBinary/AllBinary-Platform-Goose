@@ -19,18 +19,21 @@
 // jfield TouchButtonLocationHelper totalColumns totalRows columnsRemainder rowsRemainder columnsRemainderHalf rowsRemainderHalf
 var TouchButtonLocationHelper__sinit: i64 = 0;
 recursive fn TouchButtonLocationHelper__clinit() -> i64 {
-    if TouchButtonLocationHelper__sinit != 0 { return 0; }
+    if jexc != 0 || TouchButtonLocationHelper__sinit != 0 { return 0; }
     TouchButtonLocationHelper__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButtonLocationHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TouchButtonLocationHelper__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TouchButtonLocationHelper__initFields(this);
+    if jexc != 0 { return 0; }
         var l_buttonSize: i64 = jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0());
         if jexc != 0 { return 0; }
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
@@ -49,36 +52,44 @@ recursive fn TouchButtonLocationHelper__init_0(this: i64) -> i64 {
 }
 recursive fn TouchButtonLocationHelper__new_0() -> i64 {
     TouchButtonLocationHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TouchButtonLocationHelper, jsize_TouchButtonLocationHelper);
     TouchButtonLocationHelper__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TouchButtonLocationHelper__m_getTotalColumns_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TouchButtonLocationHelper__uget_totalColumns(this);
     return 0;
 }
 recursive fn TouchButtonLocationHelper__m_getTotalRows_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TouchButtonLocationHelper__uget_totalRows(this);
     return 0;
 }
 recursive fn TouchButtonLocationHelper__m_getColumnsRemainder_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TouchButtonLocationHelper__uget_columnsRemainder(this);
     return 0;
 }
 recursive fn TouchButtonLocationHelper__m_getRowsRemainder_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TouchButtonLocationHelper__uget_rowsRemainder(this);
     return 0;
 }
 recursive fn TouchButtonLocationHelper__m_getColumnsRemainderHalf_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TouchButtonLocationHelper__uget_columnsRemainderHalf(this);
     return 0;
 }
 recursive fn TouchButtonLocationHelper__m_getRowsRemainderHalf_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TouchButtonLocationHelper__uget_rowsRemainderHalf(this);
     return 0;
 }
 recursive fn TouchButtonLocationHelper__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str("totalColumns: "));

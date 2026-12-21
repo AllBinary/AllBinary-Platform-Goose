@@ -19,9 +19,10 @@
 // jfield ImageArrayAnimation imageArray totalFrames circularIndexUtil anchor
 var ImageArrayAnimation__sinit: i64 = 0;
 recursive fn ImageArrayAnimation__clinit() -> i64 {
-    if ImageArrayAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || ImageArrayAnimation__sinit != 0 { return 0; }
     ImageArrayAnimation__sinit = 1;
     IndexedAnimation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageArrayAnimation__initFields(this: i64) -> i64 {
@@ -34,76 +35,92 @@ recursive fn ImageArrayAnimation__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageArrayAnimation__init_2(this: i64, p_imageArray: i64, p_animationBehavior: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageArray: i64 = p_imageArray;
     var l_animationBehavior: i64 = p_animationBehavior;
         IndexedAnimation__init_1(this, l_animationBehavior);
         if jexc != 0 { return 0; }
         ImageArrayAnimation__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setImageArray_1__hA(this, l_imageArray);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageArrayAnimation__new_2(p_imageArray: i64, p_animationBehavior: i64) -> i64 {
     ImageArrayAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageArrayAnimation, jsize_ImageArrayAnimation);
     ImageArrayAnimation__init_2(this, p_imageArray, p_animationBehavior);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageArrayAnimation__m_getAnimationSize_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getSize_0(this);
     return 0;
 }
 recursive fn ImageArrayAnimation__m_nextFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_next_0(ImageArrayAnimation__uget_circularIndexUtil(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageArrayAnimation__m_previousFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_previous_0(ImageArrayAnimation__uget_circularIndexUtil(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageArrayAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         jm_setIndex_1__hI(ImageArrayAnimation__uget_circularIndexUtil(this), l_index);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageArrayAnimation__m_getFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getIndex_0(ImageArrayAnimation__uget_circularIndexUtil(this));
     return 0;
 }
 recursive fn ImageArrayAnimation__m_getSize_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageArrayAnimation__uget_totalFrames(this);
     return 0;
 }
 recursive fn ImageArrayAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sequence: i64 = p_sequence;
     return 0;
 }
 recursive fn ImageArrayAnimation__m_getSequence_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PrimitiveIntUtil__s_getArrayInstance_0();
     return 0;
 }
 recursive fn ImageArrayAnimation__m_getImage_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jr_aget(ImageArrayAnimation__uget_imageArray(this), l_index);
     return 0;
 }
 recursive fn ImageArrayAnimation__m_getImageArray_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageArrayAnimation__uget_imageArray(this);
     return 0;
 }
 recursive fn ImageArrayAnimation__m_setImageArray_1__pA(this: i64, p_imageArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageArray: i64 = p_imageArray;
         ImageArrayAnimation__uset_imageArray(this, l_imageArray);
         ImageArrayAnimation__uset_totalFrames(this, jr_alen(l_imageArray));
+        if jexc != 0 { return 0; }
         ImageArrayAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(ImageArrayAnimation__uget_totalFrames(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageArrayAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

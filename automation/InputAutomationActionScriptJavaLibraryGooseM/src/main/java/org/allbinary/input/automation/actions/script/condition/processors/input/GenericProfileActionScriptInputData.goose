@@ -19,17 +19,18 @@
 var GenericProfileActionScriptInputData__sinit: i64 = 0;
 var GenericProfileActionScriptInputData__sv_NAME: i64 = 0;
 recursive fn GenericProfileActionScriptInputData__sget_NAME() -> i64 { GenericProfileActionScriptInputData__clinit(); return GenericProfileActionScriptInputData__sv_NAME; }
-recursive fn GenericProfileActionScriptInputData__sset_NAME(v: i64) -> i64 { GenericProfileActionScriptInputData__clinit(); GenericProfileActionScriptInputData__sv_NAME = v; return v; }
+recursive fn GenericProfileActionScriptInputData__sset_NAME(v: i64) -> i64 { GenericProfileActionScriptInputData__clinit(); if jexc != 0 { return 0; } GenericProfileActionScriptInputData__sv_NAME = v; return v; }
 var GenericProfileActionScriptInputData__sv_TYPE: i64 = 0;
 recursive fn GenericProfileActionScriptInputData__sget_TYPE() -> i64 { GenericProfileActionScriptInputData__clinit(); return GenericProfileActionScriptInputData__sv_TYPE; }
-recursive fn GenericProfileActionScriptInputData__sset_TYPE(v: i64) -> i64 { GenericProfileActionScriptInputData__clinit(); GenericProfileActionScriptInputData__sv_TYPE = v; return v; }
+recursive fn GenericProfileActionScriptInputData__sset_TYPE(v: i64) -> i64 { GenericProfileActionScriptInputData__clinit(); if jexc != 0 { return 0; } GenericProfileActionScriptInputData__sv_TYPE = v; return v; }
 var GenericProfileActionScriptInputData__sv_DELAY: i64 = 0;
 recursive fn GenericProfileActionScriptInputData__sget_DELAY() -> i64 { GenericProfileActionScriptInputData__clinit(); return GenericProfileActionScriptInputData__sv_DELAY; }
-recursive fn GenericProfileActionScriptInputData__sset_DELAY(v: i64) -> i64 { GenericProfileActionScriptInputData__clinit(); GenericProfileActionScriptInputData__sv_DELAY = v; return v; }
+recursive fn GenericProfileActionScriptInputData__sset_DELAY(v: i64) -> i64 { GenericProfileActionScriptInputData__clinit(); if jexc != 0 { return 0; } GenericProfileActionScriptInputData__sv_DELAY = v; return v; }
 recursive fn GenericProfileActionScriptInputData__clinit() -> i64 {
-    if GenericProfileActionScriptInputData__sinit != 0 { return 0; }
+    if jexc != 0 || GenericProfileActionScriptInputData__sinit != 0 { return 0; }
     GenericProfileActionScriptInputData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     GenericProfileActionScriptInputData__sv_NAME = jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_INPUT_NAME");
     GenericProfileActionScriptInputData__sv_TYPE = jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_INPUT_TYPE");
     GenericProfileActionScriptInputData__sv_DELAY = jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_INPUT_DELAY");
@@ -39,13 +40,16 @@ recursive fn GenericProfileActionScriptInputData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GenericProfileActionScriptInputData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GenericProfileActionScriptInputData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GenericProfileActionScriptInputData__new_0() -> i64 {
     GenericProfileActionScriptInputData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GenericProfileActionScriptInputData, jsize_GenericProfileActionScriptInputData);
     GenericProfileActionScriptInputData__init_0(this);
     if jexc != 0 { return 0; }

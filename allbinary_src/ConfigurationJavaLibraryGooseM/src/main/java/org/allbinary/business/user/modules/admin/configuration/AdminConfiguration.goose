@@ -19,9 +19,10 @@
 // jfield AdminConfiguration logUtil commonStrings contextConfigurationInterface
 var AdminConfiguration__sinit: i64 = 0;
 recursive fn AdminConfiguration__clinit() -> i64 {
-    if AdminConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 || AdminConfiguration__sinit != 0 { return 0; }
     AdminConfiguration__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdminConfiguration__initFields(this: i64) -> i64 {
@@ -32,9 +33,11 @@ recursive fn AdminConfiguration__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AdminConfiguration__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AdminConfiguration__initFields(this);
+    if jexc != 0 { return 0; }
         jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         AdminConfiguration__uset_contextConfigurationInterface(this, jm_getInstance_1__hS(ContextConfigurationInterfaceFactory__s_getInstance_0(), AdminConfigurationData__sget_CONTEXTNAME()));
@@ -43,34 +46,40 @@ recursive fn AdminConfiguration__init_0(this: i64) -> i64 {
 }
 recursive fn AdminConfiguration__new_0() -> i64 {
     AdminConfiguration__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdminConfiguration, jsize_AdminConfiguration);
     AdminConfiguration__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdminConfiguration__init_1(this: i64, p_request: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_request: i64 = p_request;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AdminConfiguration__initFields(this);
+    if jexc != 0 { return 0; }
         jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
-        jm_getFormData_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
+        jm_getFormData_1__hO(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdminConfiguration__new_1(p_request: i64) -> i64 {
     AdminConfiguration__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdminConfiguration, jsize_AdminConfiguration);
     AdminConfiguration__init_1(this, p_request);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdminConfiguration__init_b_1(this: i64, p_storeHashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeHashMap: i64 = p_storeHashMap;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AdminConfiguration__initFields(this);
+    if jexc != 0 { return 0; }
         jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         jm_getFormData_1__hO(this, l_storeHashMap);
@@ -79,12 +88,14 @@ recursive fn AdminConfiguration__init_b_1(this: i64, p_storeHashMap: i64) -> i64
 }
 recursive fn AdminConfiguration__new_b_1(p_storeHashMap: i64) -> i64 {
     AdminConfiguration__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdminConfiguration, jsize_AdminConfiguration);
     AdminConfiguration__init_b_1(this, p_storeHashMap);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdminConfiguration__m_getFormData_1__pO(this: i64, p_storeHashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeHashMap: i64 = p_storeHashMap;
         jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jr_str("getFormData"));
         if jexc != 0 { return 0; }
@@ -93,19 +104,22 @@ recursive fn AdminConfiguration__m_getFormData_1__pO(this: i64, p_storeHashMap: 
     return 0;
 }
 recursive fn AdminConfiguration__m_write_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_contextConfigurationDomDocumentMapping: i64 = ContextConfigurationDomDocumentMapping__new_1(jm_getContextConfigurationInterface_0(this));
         if jexc != 0 { return 0; }
         var l_cryptFileWriter: i64 = CryptFileWriter__new_2(jgetf_UNCRYPTED_EXTENSION(ContextConfigurationData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(ContextConfigurationData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_write_2__hUU(l_cryptFileWriter, ContextConfigurationPathUtil__s_getAbPath_1__hS(AdminConfigurationData__sget_CONTEXTNAME()), jm_toXmlDoc_0(l_contextConfigurationDomDocumentMapping));
+        jm_write_2__hOO(l_cryptFileWriter, ContextConfigurationPathUtil__s_getAbPath_1__hS(AdminConfigurationData__sget_CONTEXTNAME()), jm_toXmlDoc_0(l_contextConfigurationDomDocumentMapping));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdminConfiguration__m_getContextConfigurationInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdminConfiguration__uget_contextConfigurationInterface(this);
     return 0;
 }
 recursive fn AdminConfiguration__m_setContextConfigurationInterface_1__pO(this: i64, p_contextConfigurationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_contextConfigurationInterface: i64 = p_contextConfigurationInterface;
         AdminConfiguration__uset_contextConfigurationInterface(this, l_contextConfigurationInterface);
     return 0;

@@ -19,30 +19,35 @@
 // jfield PaymentTransactionKeys key
 var PaymentTransactionKeys__sinit: i64 = 0;
 recursive fn PaymentTransactionKeys__clinit() -> i64 {
-    if PaymentTransactionKeys__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentTransactionKeys__sinit != 0 { return 0; }
     PaymentTransactionKeys__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PaymentTransactionKeys__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PaymentTransactionKeys__init_1(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PaymentTransactionKeys__initFields(this);
+    if jexc != 0 { return 0; }
         PaymentTransactionKeys__uset_key(this, l_value);
     return 0;
 }
 recursive fn PaymentTransactionKeys__new_1(p_value: i64) -> i64 {
     PaymentTransactionKeys__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PaymentTransactionKeys, jsize_PaymentTransactionKeys);
     PaymentTransactionKeys__init_1(this, p_value);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PaymentTransactionKeys__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PaymentTransactionKeys__uget_key(this);
     return 0;
 }

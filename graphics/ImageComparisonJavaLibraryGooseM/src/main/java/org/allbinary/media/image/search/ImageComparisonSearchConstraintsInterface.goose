@@ -19,7 +19,7 @@
 // jabstract ImageComparisonSearchConstraintsInterface getStatisticalMatchConstraintsVector_0
 var ImageComparisonSearchConstraintsInterface__sinit: i64 = 0;
 recursive fn ImageComparisonSearchConstraintsInterface__clinit() -> i64 {
-    if ImageComparisonSearchConstraintsInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ImageComparisonSearchConstraintsInterface__sinit != 0 { return 0; }
     ImageComparisonSearchConstraintsInterface__sinit = 1;
     return 0;
 }

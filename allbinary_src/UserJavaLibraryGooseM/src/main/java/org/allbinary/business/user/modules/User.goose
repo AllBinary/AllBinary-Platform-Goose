@@ -19,9 +19,10 @@
 // jfield User logUtil userName prefixName firstName lastName middleName suffixName company positionAtCompany mainEmail secondaryEmail homePhone cellPhone workPhone otherContact electronicDevice fax role encryption secret password enable permissions userConfigurationInterface
 var User__sinit: i64 = 0;
 recursive fn User__clinit() -> i64 {
-    if User__sinit != 0 { return 0; }
+    if jexc != 0 || User__sinit != 0 { return 0; }
     User__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn User__initFields(this: i64) -> i64 {
@@ -30,9 +31,11 @@ recursive fn User__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn User__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     User__initFields(this);
+    if jexc != 0 { return 0; }
         User__uset_userConfigurationInterface(this, UserConfigurationInterfaceFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
         User__uset_password(this, Password__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
@@ -41,17 +44,20 @@ recursive fn User__init_0(this: i64) -> i64 {
 }
 recursive fn User__new_0() -> i64 {
     User__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_User, jsize_User);
     User__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn User__init_1(this: i64, p_request: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_request: i64 = p_request;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     User__initFields(this);
-        jm_getFormData_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
+    if jexc != 0 { return 0; }
+        jm_getFormData_1__hO(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
         if jexc != 0 { return 0; }
         User__uset_userConfigurationInterface(this, UserConfigurationInterfaceFactory__s_getInstance_1__hO(jm_getRole_0(this)));
         if jexc != 0 { return 0; }
@@ -59,16 +65,19 @@ recursive fn User__init_1(this: i64, p_request: i64) -> i64 {
 }
 recursive fn User__new_1(p_request: i64) -> i64 {
     User__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_User, jsize_User);
     User__init_1(this, p_request);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn User__init_b_1(this: i64, p_userHashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userHashMap: i64 = p_userHashMap;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     User__initFields(this);
+    if jexc != 0 { return 0; }
         jm_getFormData_1__hO(this, l_userHashMap);
         if jexc != 0 { return 0; }
         User__uset_userConfigurationInterface(this, UserConfigurationInterfaceFactory__s_getInstance_1__hO(jm_getRole_0(this)));
@@ -77,96 +86,113 @@ recursive fn User__init_b_1(this: i64, p_userHashMap: i64) -> i64 {
 }
 recursive fn User__new_b_1(p_userHashMap: i64) -> i64 {
     User__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_User, jsize_User);
     User__init_b_1(this, p_userHashMap);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn User__m_getFormData_1__pO(this: i64, p_userHashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userHashMap: i64 = p_userHashMap;
         User__uset_userName(this, jm_get_0(UserName__new_1(l_userHashMap)));
         if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_passwordString: i64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PASSWORD()));
+        var l_passwordString: i64 = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PASSWORD()));
         if jexc != 0 { return 0; }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_userName(this))) && jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_passwordString)))) {
-            User__uset_userName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEUSERNAME())));
+        let jcond_N77292: i64 = jb(jt(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_userName(this))) && jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_passwordString)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N77292) {
+            User__uset_userName(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEUSERNAME())));
             if jexc != 0 { return 0; }
-            l_passwordString = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEPASSWORD()));
+            jasg(l_passwordString, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEPASSWORD())));
             if jexc != 0 { return 0; }
         }
-        var l_encryption: i64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENCRYPTION(EntryData__s_getInstance_0())));
+        var l_encryption: i64 = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENCRYPTION(EntryData__s_getInstance_0())));
         if jexc != 0 { return 0; }
-        var l_secret: i64 = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECRET()));
+        var l_secret: i64 = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECRET()));
         if jexc != 0 { return 0; }
         User__uset_password(this, Password__new_1(l_passwordString));
         if jexc != 0 { return 0; }
-        User__uset_prefixName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PREFIXNAME())));
+        User__uset_prefixName(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PREFIXNAME())));
         if jexc != 0 { return 0; }
-        User__uset_firstName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FIRSTNAME())));
+        User__uset_firstName(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FIRSTNAME())));
         if jexc != 0 { return 0; }
-        User__uset_lastName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_LASTNAME())));
+        User__uset_lastName(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_LASTNAME())));
         if jexc != 0 { return 0; }
-        User__uset_middleName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MIDDLENAME())));
+        User__uset_middleName(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MIDDLENAME())));
         if jexc != 0 { return 0; }
-        User__uset_suffixName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SUFFIXNAME())));
+        User__uset_suffixName(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SUFFIXNAME())));
         if jexc != 0 { return 0; }
-        User__uset_company(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_COMPANY())));
+        User__uset_company(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_COMPANY())));
         if jexc != 0 { return 0; }
-        User__uset_positionAtCompany(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_POSITIONATCOMPANY())));
+        User__uset_positionAtCompany(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_POSITIONATCOMPANY())));
         if jexc != 0 { return 0; }
-        User__uset_mainEmail(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MAINEMAIL())));
+        User__uset_mainEmail(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MAINEMAIL())));
         if jexc != 0 { return 0; }
-        User__uset_secondaryEmail(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECONDARYEMAIL())));
+        User__uset_secondaryEmail(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECONDARYEMAIL())));
         if jexc != 0 { return 0; }
-        User__uset_homePhone(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_HOMEPHONE())));
+        User__uset_homePhone(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_HOMEPHONE())));
         if jexc != 0 { return 0; }
-        User__uset_cellPhone(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_CELLPHONE())));
+        User__uset_cellPhone(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_CELLPHONE())));
         if jexc != 0 { return 0; }
-        User__uset_workPhone(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_WORKPHONE())));
+        User__uset_workPhone(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_WORKPHONE())));
         if jexc != 0 { return 0; }
-        User__uset_otherContact(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_OTHERCONTACT())));
+        User__uset_otherContact(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_OTHERCONTACT())));
         if jexc != 0 { return 0; }
-        User__uset_electronicDevice(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_ELECTRONICDEVICE())));
+        User__uset_electronicDevice(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_ELECTRONICDEVICE())));
         if jexc != 0 { return 0; }
-        User__uset_fax(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FAX())));
+        User__uset_fax(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FAX())));
         if jexc != 0 { return 0; }
-        User__uset_role(this, UserRoleB__s_getRole_1__hO(jm_get_1__hS(l_userHashMap, jm_toString_0(UserRoleData__sget_NAME()))));
+        User__uset_role(this, UserRoleB__s_getRole_1__hS(jm_get_1__hS(l_userHashMap, jm_toString_0(UserRoleData__sget_NAME()))));
         if jexc != 0 { return 0; }
-        User__uset_permissions(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PERMISSIONS())));
+        User__uset_permissions(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PERMISSIONS())));
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_permissions(this)))) && jt(jb(jm_compareTo_1__hS(User__uget_permissions(this), jgetf_NAME(StoreFrontData__s_getInstance_0())) == 0)))) {
-            User__uset_permissions(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))));
+        let jcond_N79558: i64 = jb(jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_permissions(this)))) && jt(jb(jm_compareTo_1__hS(User__uget_permissions(this), jgetf_NAME(StoreFrontData__s_getInstance_0())) == 0)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N79558) {
+            User__uset_permissions(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))));
         if jexc != 0 { return 0; }
         } else if jt(jb(User__uget_permissions(this) == 0)) {
             User__uset_permissions(this, jr_str("No Permissions"));
         }
-        User__uset_enable(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENABLE(EntryData__s_getInstance_0()))));
+        User__uset_enable(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENABLE(EntryData__s_getInstance_0()))));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn User__m_isValid_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            var l_valid: i64 = 1;
-            if jt(jnot(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), User__uget_userName(this))))) {
-                l_valid = 0;
+            var l_valid: i64 = Boolean__s_valueOf_1(1);
+            let jcond_N80086: i64 = jnot(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), User__uget_userName(this))));
+            if jexc != 0 { break; }
+            if jt(jcond_N80086) {
+                l_valid = Boolean__s_valueOf_1(0);
             }
-            if jt(jnot(jm_booleanValue_0(jm_isValid_0(User__uget_password(this))))) {
-                l_valid = 0;
+            let jcond_N80196: i64 = jnot(jm_booleanValue_0(jm_isValid_0(User__uget_password(this))));
+            if jexc != 0 { break; }
+            if jt(jcond_N80196) {
+                l_valid = Boolean__s_valueOf_1(0);
             }
             var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()))) {
-                l_valid = 0;
+            let jcond_N80341: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()));
+            if jexc != 0 { break; }
+            if jt(jcond_N80341) {
+                l_valid = Boolean__s_valueOf_1(0);
             }
-            if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()))) {
-                l_valid = 0;
+            let jcond_N80456: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()));
+            if jexc != 0 { break; }
+            if jt(jcond_N80456) {
+                l_valid = Boolean__s_valueOf_1(0);
             }
-            if jt(jb(jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) || jt(jb(jm_indexOf_1__hS(User__uget_mainEmail(this), jr_str("@")) == (-1))))) {
-                l_valid = 0;
+            let jcond_N80571: i64 = jb(jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) || jt(jb(jm_indexOf_1__hS(User__uget_mainEmail(this), jr_str("@")) == (-1))));
+            if jexc != 0 { break; }
+            if jt(jcond_N80571) {
+                l_valid = Boolean__s_valueOf_1(0);
             }
             return l_valid;
             break;
@@ -174,18 +200,21 @@ recursive fn User__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATIONERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N80767: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATIONERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N80767) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_put_4__hSOSU(User__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(l_commonStrings), l_e);
+                jm_put_4__hSOSO(User__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(l_commonStrings), l_e);
                 if jexc != 0 { return 0; }
             }
-            return 0;
+            return Boolean__s_valueOf_1(0);
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn User__m_validationInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
             if jexc != 0 { break; }
@@ -195,26 +224,34 @@ recursive fn User__m_validationInfo_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuffer, jm_getValidationInfo_0(User__uget_password(this)));
             if jexc != 0 { break; }
-            if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()))) {
+            let jcond_N81264: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()));
+            if jexc != 0 { break; }
+            if jt(jcond_N81264) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid First Name.<br />"));
                 if jexc != 0 { break; }
             }
-            if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()))) {
+            let jcond_N81372: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()));
+            if jexc != 0 { break; }
+            if jt(jcond_N81372) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid Last Name.<br />"));
                 if jexc != 0 { break; }
             }
-            if jt(jb(jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) || jt(jb(jm_indexOf_1__hS(User__uget_mainEmail(this), jr_str("@")) == (-1))))) {
+            let jcond_N81480: i64 = jb(jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) || jt(jb(jm_indexOf_1__hS(User__uget_mainEmail(this), jr_str("@")) == (-1))));
+            if jexc != 0 { break; }
+            if jt(jcond_N81480) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid email address.<br />"));
                 if jexc != 0 { break; }
             }
-            return jm_toString_0(l_stringBuffer);
+            if true { let jrv: i64 = jm_toString_0(l_stringBuffer); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(User__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
+            let jcond_N81679: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N81679) {
+                jm_put_4__hSOSO(User__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return jr_str("Error Validating Form");
@@ -223,211 +260,257 @@ recursive fn User__m_validationInfo_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn User__m_setUserName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_userName(this, l_value);
     return 0;
 }
 recursive fn User__m_setPrefixName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_prefixName(this, l_value);
     return 0;
 }
 recursive fn User__m_setFirstName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_firstName(this, l_value);
     return 0;
 }
 recursive fn User__m_setLastName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_lastName(this, l_value);
     return 0;
 }
 recursive fn User__m_setMiddleName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_middleName(this, l_value);
     return 0;
 }
 recursive fn User__m_setSuffixName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_suffixName(this, l_value);
     return 0;
 }
 recursive fn User__m_setCompany_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_company(this, l_value);
     return 0;
 }
 recursive fn User__m_setPositionAtCompany_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_positionAtCompany(this, l_value);
     return 0;
 }
 recursive fn User__m_setMainEmail_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_mainEmail(this, l_value);
     return 0;
 }
 recursive fn User__m_setSecondaryEmail_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_secondaryEmail(this, l_value);
     return 0;
 }
 recursive fn User__m_setHomePhone_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_homePhone(this, l_value);
     return 0;
 }
 recursive fn User__m_setCellPhone_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_cellPhone(this, l_value);
     return 0;
 }
 recursive fn User__m_setWorkPhone_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_workPhone(this, l_value);
     return 0;
 }
 recursive fn User__m_setOtherContact_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_otherContact(this, l_value);
     return 0;
 }
 recursive fn User__m_setElectronicContact_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_electronicDevice(this, l_value);
     return 0;
 }
 recursive fn User__m_setFax_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_fax(this, l_value);
     return 0;
 }
 recursive fn User__m_setRole_1__pO(this: i64, p_role: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_role: i64 = p_role;
         User__uset_role(this, l_role);
     return 0;
 }
 recursive fn User__m_setPermissions_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_permissions(this, l_value);
     return 0;
 }
 recursive fn User__m_setEncryption_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_encryption(this, l_value);
     return 0;
 }
 recursive fn User__m_setSecret_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         User__uset_secret(this, l_value);
     return 0;
 }
 recursive fn User__m_setPassword_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         jm_set_1__hS(User__uget_password(this), l_value);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn User__m_enable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_setEnable_1__hS(this, jr_str("Yes"));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn User__m_disable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_setEnable_1__hS(this, jr_str("No"));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn User__m_setEnable_1__pS(this: i64, p_enable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_enable: i64 = p_enable;
         User__uset_enable(this, l_enable);
     return 0;
 }
 recursive fn User__m_getUserName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_userName(this);
     return 0;
 }
 recursive fn User__m_getPrefixName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_prefixName(this);
     return 0;
 }
 recursive fn User__m_getFirstName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_firstName(this);
     return 0;
 }
 recursive fn User__m_getLastName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_lastName(this);
     return 0;
 }
 recursive fn User__m_getMiddleName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_middleName(this);
     return 0;
 }
 recursive fn User__m_getSuffixName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_suffixName(this);
     return 0;
 }
 recursive fn User__m_getCompany_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_company(this);
     return 0;
 }
 recursive fn User__m_getPositionAtCompany_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_positionAtCompany(this);
     return 0;
 }
 recursive fn User__m_getMainEmail_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_mainEmail(this);
     return 0;
 }
 recursive fn User__m_getSecondaryEmail_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_secondaryEmail(this);
     return 0;
 }
 recursive fn User__m_getHomePhone_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_homePhone(this);
     return 0;
 }
 recursive fn User__m_getCellPhone_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_cellPhone(this);
     return 0;
 }
 recursive fn User__m_getWorkPhone_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_workPhone(this);
     return 0;
 }
 recursive fn User__m_getOtherContact_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_otherContact(this);
     return 0;
 }
 recursive fn User__m_getElectronicContact_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_electronicDevice(this);
     return 0;
 }
 recursive fn User__m_getFax_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_fax(this);
     return 0;
 }
 recursive fn User__m_getRole_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_role(this);
     return 0;
 }
 recursive fn User__m_getPermissions_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_permissions(this);
     return 0;
 }
 recursive fn User__m_getEncryption_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_encryption(this);
     return 0;
 }
 recursive fn User__m_getSecret_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_secret(this);
     return 0;
 }
 recursive fn User__m_getPassword_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_0(User__uget_password(this));
     return 0;
 }
 recursive fn User__m_toVector_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_values: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
         jm_add_1__hS(l_values, User__uget_userName(this));
@@ -470,7 +553,7 @@ recursive fn User__m_toVector_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_add_1__hS(l_values, User__uget_permissions(this));
         if jexc != 0 { return 0; }
-        jm_addAllList_1__hU(l_values, jm_toVector_1__hS(User__uget_password(this), User__uget_secret(this)));
+        jm_addAllList_1__hO(l_values, jm_toVector_1__hS(User__uget_password(this), User__uget_secret(this)));
         if jexc != 0 { return 0; }
         jm_add_1__hS(l_values, User__uget_enable(this));
         if jexc != 0 { return 0; }
@@ -486,6 +569,7 @@ recursive fn User__m_toVector_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn User__m_toHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_values: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_values, UserData__sget_USERNAME(), User__uget_userName(this));
@@ -520,7 +604,9 @@ recursive fn User__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_values, UserData__sget_FAX(), User__uget_fax(this));
         if jexc != 0 { return 0; }
-        if jt(jb(jm_getRole_0(this) != 0)) {
+        let jcond_N86797: i64 = jb(jm_getRole_0(this) != 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N86797) {
             jm_put_2__hSS(l_values, jm_toString_0(UserRoleData__sget_NAME()), jm_toString_0(jm_getRole_0(this)));
             if jexc != 0 { return 0; }
         }
@@ -530,7 +616,7 @@ recursive fn User__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_values, UserData__sget_PERMISSIONS(), User__uget_permissions(this));
         if jexc != 0 { return 0; }
-        jm_putAll_1__hU(l_values, jm_toHashMap_1__hS(User__uget_password(this), User__uget_secret(this)));
+        jm_putAll_1__hO(l_values, jm_toHashMap_1__hS(User__uget_password(this), User__uget_secret(this)));
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_values, jgetf_ENABLE(EntryData__s_getInstance_0()), User__uget_enable(this));
         if jexc != 0 { return 0; }
@@ -544,45 +630,54 @@ recursive fn User__m_toHashMap_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn User__m_toPasswordHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_toHashMap_1__hS(User__uget_password(this), User__uget_secret(this));
     return 0;
 }
 recursive fn User__m_validateSession_1__pO(this: i64, p_weblisketSession: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_weblisketSession: i64 = p_weblisketSession;
         jm_setAuthenticated_0(l_weblisketSession);
         if jexc != 0 { return 0; }
         jm_setRole_1__hO(l_weblisketSession, jm_getRole_0(this));
         if jexc != 0 { return 0; }
-        jm_setUserName_1__hO(l_weblisketSession, jm_getUserName_0(this));
+        jm_setUserName_1__hS(l_weblisketSession, jm_getUserName_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn User__m_updateSession_1__pO(this: i64, p_weblisketSession: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_weblisketSession: i64 = p_weblisketSession;
     return 0;
 }
 recursive fn User__m_isSessionValid_0(this: i64) -> i64 {
-        return 1;
+    if jexc != 0 { return 0; }
+        return Boolean__s_valueOf_1(1);
     return 0;
 }
 recursive fn User__m_getKey_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_userName(this);
     return 0;
 }
 recursive fn User__m_toValidationInfoDoc_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn User__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         return 0;
     return 0;
 }
 recursive fn User__m_getUserConfigurationInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return User__uget_userConfigurationInterface(this);
     return 0;
 }
 recursive fn User__m_setUserConfigurationInterface_1__pO(this: i64, p_userConfigurationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userConfigurationInterface: i64 = p_userConfigurationInterface;
         User__uset_userConfigurationInterface(this, l_userConfigurationInterface);
     return 0;

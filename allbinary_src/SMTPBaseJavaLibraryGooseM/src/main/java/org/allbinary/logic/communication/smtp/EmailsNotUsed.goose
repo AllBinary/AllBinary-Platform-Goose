@@ -19,9 +19,10 @@
 // jfield EmailsNotUsed logUtil commonStrings emailInfoVector
 var EmailsNotUsed__sinit: i64 = 0;
 recursive fn EmailsNotUsed__clinit() -> i64 {
-    if EmailsNotUsed__sinit != 0 { return 0; }
+    if jexc != 0 || EmailsNotUsed__sinit != 0 { return 0; }
     EmailsNotUsed__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn EmailsNotUsed__initFields(this: i64) -> i64 {
@@ -32,24 +33,30 @@ recursive fn EmailsNotUsed__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn EmailsNotUsed__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     EmailsNotUsed__initFields(this);
+    if jexc != 0 { return 0; }
         EmailsNotUsed__uset_emailInfoVector(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn EmailsNotUsed__new_0() -> i64 {
     EmailsNotUsed__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_EmailsNotUsed, jsize_EmailsNotUsed);
     EmailsNotUsed__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn EmailsNotUsed__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         loop {
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N71852: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N71852) {
                 jm_putF_3__hSOS(EmailsNotUsed__uget_logUtil(this), jgetf_START(EmailsNotUsed__uget_commonStrings(this)), this, jr_str("toXmlNode"));
                 if jexc != 0 { break; }
             }
@@ -59,12 +66,12 @@ recursive fn EmailsNotUsed__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N72063 = true;
+                var jfirst_N72113 = true;
                 loop {
-                    if !jfirst_N72063 {
+                    if !jfirst_N72113 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72063 = false;
+                    jfirst_N72113 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_email: i64 = jm_get_1__hI(EmailsNotUsed__uget_emailInfoVector(this), l_index);
                 if jexc != 0 { break; }
@@ -77,7 +84,9 @@ recursive fn EmailsNotUsed__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
                 }
             }
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N72401: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N72401) {
                 jm_putF_3__hSOS(EmailsNotUsed__uget_logUtil(this), jgetf_END(EmailsNotUsed__uget_commonStrings(this)), this, jr_str("toXmlNode()"));
                 if jexc != 0 { break; }
             }
@@ -87,8 +96,10 @@ recursive fn EmailsNotUsed__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(EmailsNotUsed__uget_logUtil(this), jgetf_EXCEPTION(EmailsNotUsed__uget_commonStrings(this)), this, jr_str("toXmlNode()"), l_e);
+            let jcond_N72560: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N72560) {
+                jm_put_4__hSOSO(EmailsNotUsed__uget_logUtil(this), jgetf_EXCEPTION(EmailsNotUsed__uget_commonStrings(this)), this, jr_str("toXmlNode()"), l_e);
                 if jexc != 0 { return 0; }
             }
             var l_error: i64 = jr_str("Error Processing Order.  Please contact us if error persists.<p/>");

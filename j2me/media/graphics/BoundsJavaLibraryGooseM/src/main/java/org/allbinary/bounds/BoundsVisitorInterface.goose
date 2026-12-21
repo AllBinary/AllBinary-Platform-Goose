@@ -24,7 +24,7 @@
 // jabstract BoundsVisitorInterface minY_0
 var BoundsVisitorInterface__sinit: i64 = 0;
 recursive fn BoundsVisitorInterface__clinit() -> i64 {
-    if BoundsVisitorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BoundsVisitorInterface__sinit != 0 { return 0; }
     BoundsVisitorInterface__sinit = 1;
     return 0;
 }

@@ -6,12 +6,13 @@
 var MediaUtil__sinit: i64 = 0;
 var MediaUtil__sv_instance: i64 = 0;
 recursive fn MediaUtil__sget_instance() -> i64 { MediaUtil__clinit(); return MediaUtil__sv_instance; }
-recursive fn MediaUtil__sset_instance(v: i64) -> i64 { MediaUtil__clinit(); MediaUtil__sv_instance = v; return v; }
+recursive fn MediaUtil__sset_instance(v: i64) -> i64 { MediaUtil__clinit(); if jexc != 0 { return 0; } MediaUtil__sv_instance = v; return v; }
 recursive fn MediaUtil__clinit() -> i64 {
-    if MediaUtil__sinit != 0 { return 0; }
+    if jexc != 0 || MediaUtil__sinit != 0 { return 0; }
     MediaUtil__sinit = 1;
     Object__clinit();
-    MediaUtil__sv_instance = MediaUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = MediaUtil__new_0(); if jexc != 0 { return 0; } MediaUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn MediaUtil__initFields(this: i64) -> i64 {
@@ -21,30 +22,37 @@ recursive fn MediaUtil__initFields(this: i64) -> i64 {
 }
 recursive fn MediaUtil__s_getInstance_0() -> i64 {
     MediaUtil__clinit();
+    if jexc != 0 { return 0; }
         return MediaUtil__sget_instance();
     return 0;
 }
 recursive fn MediaUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MediaUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MediaUtil__new_0() -> i64 {
     MediaUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MediaUtil, jsize_MediaUtil);
     MediaUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MediaUtil__m_saveImageFile_6__pOSSOII(this: i64, p_originalImageFile: i64, p_newImageFileName: i64, p_category: i64, p_mediaData: i64, p_newWidth: i64, p_newHeight: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_originalImageFile: i64 = p_originalImageFile;
     var l_newImageFileName: i64 = p_newImageFileName;
     var l_category: i64 = p_category;
     var l_mediaData: i64 = p_mediaData;
     var l_newWidth: i64 = p_newWidth;
     var l_newHeight: i64 = p_newHeight;
-        if jt(jb(jt(jb(l_originalImageFile == 0)) || jt(jnot(jm_isFile_0(l_originalImageFile))))) {
+        let jcond_N72044: i64 = jb(jt(jb(l_originalImageFile == 0)) || jt(jnot(jm_isFile_0(l_originalImageFile))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72044) {
             jthrow(Exception__new_1(jr_str("Original Image File Does Not Exist.")));
             if jexc != 0 { return 0; }
         }
@@ -54,7 +62,9 @@ recursive fn MediaUtil__m_saveImageFile_6__pOSSOII(this: i64, p_originalImageFil
             jthrow(Exception__new_1(jr_str("Unable to find ImageReader for this file.")));
             if jexc != 0 { return 0; }
         }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N72250: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72250) {
             var l_hashMap: i64 = jm_getImageBufferPropertyHashMap_1__hO(this, l_bufferedImage);
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(MediaUtil__uget_logUtil(this), jr_concat(jr_str("Image Properties: "), jm_toString_0(l_hashMap)), this, jr_str("saveImageFile()"));
@@ -74,7 +84,9 @@ recursive fn MediaUtil__m_saveImageFile_6__pOSSOII(this: i64, p_originalImageFil
             jthrow(Exception__new_1(jr_str("Unable to write.")));
             if jexc != 0 { return 0; }
         }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N72842: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72842) {
             var l_commonLabels: i64 = CommonLabels__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_stringBuffer: i64 = StringMaker__new_0();
@@ -105,11 +117,11 @@ recursive fn MediaUtil__m_saveImageFile_6__pOSSOII(this: i64, p_originalImageFil
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("\nFile Length: "));
             if jexc != 0 { return 0; }
-            jm_appendlong_1__hI(l_stringBuffer, jm_length_0(l_originalImageFile));
+            jm_appendlong_1__hL(l_stringBuffer, jm_length_0(l_originalImageFile));
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("\nNew File Length: "));
             if jexc != 0 { return 0; }
-            jm_appendlong_1__hI(l_stringBuffer, jm_length_0(l_imageFile));
+            jm_appendlong_1__hL(l_stringBuffer, jm_length_0(l_imageFile));
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(MediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("saveImageFile()"));
             if jexc != 0 { return 0; }
@@ -118,6 +130,7 @@ recursive fn MediaUtil__m_saveImageFile_6__pOSSOII(this: i64, p_originalImageFil
 }
 recursive fn MediaUtil__s_getImageBufferPropertyHashMap_1__pO(p_bufferedImage: i64) -> i64 {
     MediaUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
         var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -126,13 +139,13 @@ recursive fn MediaUtil__s_getImageBufferPropertyHashMap_1__pO(p_bufferedImage: i
         if jt(jb(l_propertyStringArray != 0)) {
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N73765 = true;
+                var jfirst_N74016 = true;
                 loop {
-                    if !jfirst_N73765 {
+                    if !jfirst_N74016 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N73765 = false;
-                    if !jt(jb(l_index < jr_alen(l_propertyStringArray))) { break; }
+                    jfirst_N74016 = false;
+                    let jcond_N74180: i64 = jb(l_index < jr_alen(l_propertyStringArray)); if jexc != 0 || !jt(jcond_N74180) { break; }
                 var l_propertyObject: i64 = jm_getProperty_1__hS(l_bufferedImage, jr_aget(l_propertyStringArray, l_index));
                 if jexc != 0 { break; }
                 jm_put_2__hSS(l_hashMap, jr_aget(l_propertyStringArray, l_index), jm_toString_0(l_propertyObject));

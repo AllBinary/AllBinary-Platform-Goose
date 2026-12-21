@@ -18,9 +18,10 @@
 // jclass FullTouchButton extends TouchButton
 var FullTouchButton__sinit: i64 = 0;
 recursive fn FullTouchButton__clinit() -> i64 {
-    if FullTouchButton__sinit != 0 { return 0; }
+    if jexc != 0 || FullTouchButton__sinit != 0 { return 0; }
     FullTouchButton__sinit = 1;
     TouchButton__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FullTouchButton__initFields(this: i64) -> i64 {
@@ -28,6 +29,7 @@ recursive fn FullTouchButton__initFields(this: i64) -> i64 {
 }
 recursive fn FullTouchButton__s_createButton_6__pOOOOII(p_touchButtonInput: i64, p_touchButtonResource: i64, p_rawRectangle: i64, p_cellPosition: i64, p_xBorder: i64, p_yBorder: i64) -> i64 {
     FullTouchButton__clinit();
+    if jexc != 0 { return 0; }
     var l_touchButtonInput: i64 = p_touchButtonInput;
     var l_touchButtonResource: i64 = p_touchButtonResource;
     var l_rawRectangle: i64 = p_rawRectangle;
@@ -38,6 +40,7 @@ recursive fn FullTouchButton__s_createButton_6__pOOOOII(p_touchButtonInput: i64,
     return 0;
 }
 recursive fn FullTouchButton__init_7(this: i64, p_touchButtonInput: i64, p_animationInterface: i64, p_hintAnimationInterface: i64, p_rawRectangle: i64, p_cellPosition: i64, p_xBorder: i64, p_yBorder: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_touchButtonInput: i64 = p_touchButtonInput;
     var l_animationInterface: i64 = p_animationInterface;
     var l_hintAnimationInterface: i64 = p_hintAnimationInterface;
@@ -48,16 +51,19 @@ recursive fn FullTouchButton__init_7(this: i64, p_touchButtonInput: i64, p_anima
         TouchButton__init_7(this, l_touchButtonInput, l_animationInterface, l_hintAnimationInterface, l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder);
         if jexc != 0 { return 0; }
         FullTouchButton__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FullTouchButton__new_7(p_touchButtonInput: i64, p_animationInterface: i64, p_hintAnimationInterface: i64, p_rawRectangle: i64, p_cellPosition: i64, p_xBorder: i64, p_yBorder: i64) -> i64 {
     FullTouchButton__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FullTouchButton, jsize_FullTouchButton);
     FullTouchButton__init_7(this, p_touchButtonInput, p_animationInterface, p_hintAnimationInterface, p_rawRectangle, p_cellPosition, p_xBorder, p_yBorder);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FullTouchButton__m_updateRectangle_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_pointFactory: i64 = PointFactory__s_getInstance_0();
             if jexc != 0 { break; }
@@ -80,7 +86,7 @@ recursive fn FullTouchButton__m_updateRectangle_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(FullTouchButton__uget_logUtil(this), jgetf_EXCEPTION(FullTouchButton__uget_commonStrings(this)), this, jr_str("updateRectangle"), l_e);
+            jm_put_4__hSOSO(FullTouchButton__uget_logUtil(this), jgetf_EXCEPTION(FullTouchButton__uget_commonStrings(this)), this, jr_str("updateRectangle"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

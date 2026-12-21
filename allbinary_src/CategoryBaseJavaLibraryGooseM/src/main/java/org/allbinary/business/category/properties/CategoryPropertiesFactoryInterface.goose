@@ -19,7 +19,7 @@
 // jabstract CategoryPropertiesFactoryInterface getInstance_0
 var CategoryPropertiesFactoryInterface__sinit: i64 = 0;
 recursive fn CategoryPropertiesFactoryInterface__clinit() -> i64 {
-    if CategoryPropertiesFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CategoryPropertiesFactoryInterface__sinit != 0 { return 0; }
     CategoryPropertiesFactoryInterface__sinit = 1;
     return 0;
 }

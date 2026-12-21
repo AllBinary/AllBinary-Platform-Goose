@@ -18,21 +18,24 @@
 // jclass ABPriorityQueue extends PriorityQueue
 var ABPriorityQueue__sinit: i64 = 0;
 recursive fn ABPriorityQueue__clinit() -> i64 {
-    if ABPriorityQueue__sinit != 0 { return 0; }
+    if jexc != 0 || ABPriorityQueue__sinit != 0 { return 0; }
     ABPriorityQueue__sinit = 1;
     PriorityQueue__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ABPriorityQueue__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ABPriorityQueue__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     PriorityQueue__init_0(this);
     if jexc != 0 { return 0; }
     return ABPriorityQueue__initFields(this);
 }
 recursive fn ABPriorityQueue__new_0() -> i64 {
     ABPriorityQueue__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ABPriorityQueue, jsize_ABPriorityQueue);
     ABPriorityQueue__init_0(this);
     if jexc != 0 { return 0; }

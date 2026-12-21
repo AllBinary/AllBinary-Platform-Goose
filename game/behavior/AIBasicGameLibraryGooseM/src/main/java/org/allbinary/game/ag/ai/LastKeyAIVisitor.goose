@@ -19,9 +19,10 @@
 // jfield LastKeyAIVisitor logUtil TRUE
 var LastKeyAIVisitor__sinit: i64 = 0;
 recursive fn LastKeyAIVisitor__clinit() -> i64 {
-    if LastKeyAIVisitor__sinit != 0 { return 0; }
+    if jexc != 0 || LastKeyAIVisitor__sinit != 0 { return 0; }
     LastKeyAIVisitor__sinit = 1;
     Visitor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LastKeyAIVisitor__initFields(this: i64) -> i64 {
@@ -32,19 +33,23 @@ recursive fn LastKeyAIVisitor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LastKeyAIVisitor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Visitor__init_0(this);
     if jexc != 0 { return 0; }
     LastKeyAIVisitor__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LastKeyAIVisitor__new_0() -> i64 {
     LastKeyAIVisitor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LastKeyAIVisitor, jsize_LastKeyAIVisitor);
     LastKeyAIVisitor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LastKeyAIVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         loop {
             var l_basicAI: i64 = l_anyType;
@@ -61,7 +66,7 @@ recursive fn LastKeyAIVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(LastKeyAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e);
+            jm_put_4__hSOSO(LastKeyAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

@@ -19,9 +19,10 @@
 // jfield DeleteValidationUserView logUtil userName
 var DeleteValidationUserView__sinit: i64 = 0;
 recursive fn DeleteValidationUserView__clinit() -> i64 {
-    if DeleteValidationUserView__sinit != 0 { return 0; }
+    if jexc != 0 || DeleteValidationUserView__sinit != 0 { return 0; }
     DeleteValidationUserView__sinit = 1;
     UserView__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DeleteValidationUserView__initFields(this: i64) -> i64 {
@@ -30,17 +31,21 @@ recursive fn DeleteValidationUserView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DeleteValidationUserView__init_1(this: i64, p_transformInfoInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
         UserView__init_1(this, l_transformInfoInterface);
         if jexc != 0 { return 0; }
         DeleteValidationUserView__initFields(this);
+        if jexc != 0 { return 0; }
         var l_httpServletRequest: i64 = jm_getRequest_0(jm_getPageContext_0(this));
         if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest));
         if jexc != 0 { return 0; }
         DeleteValidationUserView__uset_userName(this, jm_get_0(UserName__new_1(l_hashMap)));
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N72851: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72851) {
             jm_putF_3__hSOS(DeleteValidationUserView__uget_logUtil(this), jr_concat(jr_str("User Name: "), DeleteValidationUserView__uget_userName(this)), this, jgetf_CONSTRUCTOR(DeleteValidationUserView__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
@@ -48,42 +53,51 @@ recursive fn DeleteValidationUserView__init_1(this: i64, p_transformInfoInterfac
 }
 recursive fn DeleteValidationUserView__new_1(p_transformInfoInterface: i64) -> i64 {
     DeleteValidationUserView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DeleteValidationUserView, jsize_DeleteValidationUserView);
     DeleteValidationUserView__init_1(this, p_transformInfoInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn DeleteValidationUserView__m_isValid_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            if jt(jb(jm_isValid_1__hS(UserName__s_getInstance_0(), DeleteValidationUserView__uget_userName(this)) == 1)) {
+            let jcond_N73065: i64 = jb(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), DeleteValidationUserView__uget_userName(this))) == 1);
+            if jexc != 0 { break; }
+            if jt(jcond_N73065) {
                 DeleteValidationUserView__uset_user(this, jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), DeleteValidationUserView__uget_userName(this)));
                 if jexc != 0 { break; }
                 if jt(jb(DeleteValidationUserView__uget_user(this) == 0)) {
-                    return 0;
+                    return Boolean__s_valueOf_1(0);
                 }
             } else {
-                return 0;
+                return Boolean__s_valueOf_1(0);
             }
-            return 1;
+            return Boolean__s_valueOf_1(1);
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(DeleteValidationUserView__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(DeleteValidationUserView__uget_commonStrings(this)), l_e);
+            let jcond_N73335: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73335) {
+                jm_put_4__hSOSO(DeleteValidationUserView__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(DeleteValidationUserView__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
-            return 0;
+            return Boolean__s_valueOf_1(0);
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DeleteValidationUserView__m_validationInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
-            if jt(jb(jm_isValid_1__hS(UserName__s_getInstance_0(), DeleteValidationUserView__uget_userName(this)) == 1)) {
+            let jcond_N73606: i64 = jb(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), DeleteValidationUserView__uget_userName(this))) == 1);
+            if jexc != 0 { break; }
+            if jt(jcond_N73606) {
                 DeleteValidationUserView__uset_user(this, jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), DeleteValidationUserView__uget_userName(this)));
                 if jexc != 0 { break; }
                 if jt(jb(DeleteValidationUserView__uget_user(this) == 0)) {
@@ -94,14 +108,16 @@ recursive fn DeleteValidationUserView__m_validationInfo_0(this: i64) -> i64 {
                 jm_append_1__hS(l_stringBuffer, jr_str("User Name is not valid.<br />"));
                 if jexc != 0 { break; }
             }
-            return jm_toString_0(l_stringBuffer);
+            if true { let jrv: i64 = jm_toString_0(l_stringBuffer); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(DeleteValidationUserView__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
+            let jcond_N73885: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73885) {
+                jm_put_4__hSOSO(DeleteValidationUserView__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return jr_str("Error Validating Form");
@@ -110,15 +126,18 @@ recursive fn DeleteValidationUserView__m_validationInfo_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn DeleteValidationUserView__m_toValidationInfoDoc_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn DeleteValidationUserView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         return 0;
     return 0;
 }
 recursive fn DeleteValidationUserView__m_getTransformInfoInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return UserView__m_getTransformInfoInterface_0(this);
     return 0;
 }

@@ -19,7 +19,7 @@
 // jabstract CollidableInterfaceCompositeInterface getCollidableInferface_0
 var CollidableInterfaceCompositeInterface__sinit: i64 = 0;
 recursive fn CollidableInterfaceCompositeInterface__clinit() -> i64 {
-    if CollidableInterfaceCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CollidableInterfaceCompositeInterface__sinit != 0 { return 0; }
     CollidableInterfaceCompositeInterface__sinit = 1;
     return 0;
 }

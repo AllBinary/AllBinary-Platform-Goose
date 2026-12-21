@@ -19,30 +19,35 @@
 // jfield RepaintRunnable canvas
 var RepaintRunnable__sinit: i64 = 0;
 recursive fn RepaintRunnable__clinit() -> i64 {
-    if RepaintRunnable__sinit != 0 { return 0; }
+    if jexc != 0 || RepaintRunnable__sinit != 0 { return 0; }
     RepaintRunnable__sinit = 1;
     ARunnable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RepaintRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RepaintRunnable__init_1(this: i64, p_canvas: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_canvas: i64 = p_canvas;
     ARunnable__init_0(this);
     if jexc != 0 { return 0; }
     RepaintRunnable__initFields(this);
+    if jexc != 0 { return 0; }
         RepaintRunnable__uset_canvas(this, l_canvas);
     return 0;
 }
 recursive fn RepaintRunnable__new_1(p_canvas: i64) -> i64 {
     RepaintRunnable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RepaintRunnable, jsize_RepaintRunnable);
     RepaintRunnable__init_1(this, p_canvas);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RepaintRunnable__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_repaint_0(RepaintRunnable__uget_canvas(this));
             if jexc != 0 { break; }
@@ -57,7 +62,7 @@ recursive fn RepaintRunnable__m_run_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             var l_logUtil: i64 = LogUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

@@ -18,22 +18,26 @@
 // jclass PoolInterfaceFactory extends Object
 var PoolInterfaceFactory__sinit: i64 = 0;
 recursive fn PoolInterfaceFactory__clinit() -> i64 {
-    if PoolInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 || PoolInterfaceFactory__sinit != 0 { return 0; }
     PoolInterfaceFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PoolInterfaceFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PoolInterfaceFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PoolInterfaceFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PoolInterfaceFactory__new_0() -> i64 {
     PoolInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PoolInterfaceFactory, jsize_PoolInterfaceFactory);
     PoolInterfaceFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn PoolInterfaceFactory__new_0() -> i64 {
 }
 recursive fn PoolInterfaceFactory__s_getInstance_3__pOOO(p_cacheableInterfaceFactoryInterface: i64, p_poolType: i64, p_cachePolicy: i64) -> i64 {
     PoolInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_cacheableInterfaceFactoryInterface: i64 = p_cacheableInterfaceFactoryInterface;
     var l_poolType: i64 = p_poolType;
     var l_cachePolicy: i64 = p_cachePolicy;

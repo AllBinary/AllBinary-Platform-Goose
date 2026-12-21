@@ -19,7 +19,7 @@
 // jabstract SpriteFactoryInterface createSprite_3
 var SpriteFactoryInterface__sinit: i64 = 0;
 recursive fn SpriteFactoryInterface__clinit() -> i64 {
-    if SpriteFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || SpriteFactoryInterface__sinit != 0 { return 0; }
     SpriteFactoryInterface__sinit = 1;
     return 0;
 }

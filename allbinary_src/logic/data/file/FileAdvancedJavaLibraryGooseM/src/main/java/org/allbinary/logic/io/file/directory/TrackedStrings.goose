@@ -20,46 +20,38 @@
 var TrackedStrings__sinit: i64 = 0;
 var TrackedStrings__sv_instance: i64 = 0;
 recursive fn TrackedStrings__sget_instance() -> i64 { TrackedStrings__clinit(); return TrackedStrings__sv_instance; }
-recursive fn TrackedStrings__sset_instance(v: i64) -> i64 { TrackedStrings__clinit(); TrackedStrings__sv_instance = v; return v; }
+recursive fn TrackedStrings__sset_instance(v: i64) -> i64 { TrackedStrings__clinit(); if jexc != 0 { return 0; } TrackedStrings__sv_instance = v; return v; }
 recursive fn TrackedStrings__clinit() -> i64 {
-    if TrackedStrings__sinit != 0 { return 0; }
+    if jexc != 0 || TrackedStrings__sinit != 0 { return 0; }
     TrackedStrings__sinit = 1;
     Object__clinit();
-    TrackedStrings__sv_instance = TrackedStrings__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = TrackedStrings__new_0(); if jexc != 0 { return 0; } TrackedStrings__sv_instance = jv; }
     return 0;
 }
 recursive fn TrackedStrings__initFields(this: i64) -> i64 {
     TrackedStrings__uset_TARGET_PATH_WINDOWS(this, jr_str("\\target\\"));
-    if jexc != 0 { return 0; }
     TrackedStrings__uset_TARGET_PATH_UNIX(this, jr_str("/target/"));
-    if jexc != 0 { return 0; }
     TrackedStrings__uset_HTML_TEMP(this, jr_str("HTMLTemp"));
-    if jexc != 0 { return 0; }
     TrackedStrings__uset_APPLICATION(this, jr_str("Application"));
-    if jexc != 0 { return 0; }
     TrackedStrings__uset_APP(this, jr_str("\\app"));
-    if jexc != 0 { return 0; }
     TrackedStrings__uset_GIT_COMMAND(this, jr_str("git"));
-    if jexc != 0 { return 0; }
     TrackedStrings__uset_CHANGE_DIRECTORY_OPTION(this, jr_str("-C"));
-    if jexc != 0 { return 0; }
     TrackedStrings__uset_LIST_FILES_COMMAND(this, jr_str("ls-files"));
-    if jexc != 0 { return 0; }
     TrackedStrings__uset_ERROR_UNMATCH_OPTION(this, jr_str("--error-unmatch"));
-    if jexc != 0 { return 0; }
     TrackedStrings__uset_PATHSPEC_SEPARATOR(this, jr_str("--"));
-    if jexc != 0 { return 0; }
     TrackedStrings__uset_SEP_BY_NULL_CHAR_INSTEAD_OF_NEW_LINE(this, jr_str("-z"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TrackedStrings__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return TrackedStrings__initFields(this);
 }
 recursive fn TrackedStrings__new_0() -> i64 {
     TrackedStrings__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TrackedStrings, jsize_TrackedStrings);
     TrackedStrings__init_0(this);
     if jexc != 0 { return 0; }
@@ -67,6 +59,7 @@ recursive fn TrackedStrings__new_0() -> i64 {
 }
 recursive fn TrackedStrings__s_getInstance_0() -> i64 {
     TrackedStrings__clinit();
+    if jexc != 0 { return 0; }
         return TrackedStrings__sget_instance();
     return 0;
 }

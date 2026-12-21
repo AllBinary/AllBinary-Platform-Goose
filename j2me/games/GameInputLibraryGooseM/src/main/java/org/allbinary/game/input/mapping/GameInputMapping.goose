@@ -19,9 +19,10 @@
 // jfield GameInputMapping name gameKey
 var GameInputMapping__sinit: i64 = 0;
 recursive fn GameInputMapping__clinit() -> i64 {
-    if GameInputMapping__sinit != 0 { return 0; }
+    if jexc != 0 || GameInputMapping__sinit != 0 { return 0; }
     GameInputMapping__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameInputMapping__initFields(this: i64) -> i64 {
@@ -32,11 +33,13 @@ recursive fn GameInputMapping__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameInputMapping__init_2(this: i64, p_name: i64, p_gameKey: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     var l_gameKey: i64 = p_gameKey;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GameInputMapping__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setName_1__hS(this, l_name);
         if jexc != 0 { return 0; }
         jm_setGameKey_1__hO(this, l_gameKey);
@@ -45,26 +48,31 @@ recursive fn GameInputMapping__init_2(this: i64, p_name: i64, p_gameKey: i64) ->
 }
 recursive fn GameInputMapping__new_2(p_name: i64, p_gameKey: i64) -> i64 {
     GameInputMapping__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameInputMapping, jsize_GameInputMapping);
     GameInputMapping__init_2(this, p_name, p_gameKey);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GameInputMapping__m_setGameKey_1__pO(this: i64, p_gameKey: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameKey: i64 = p_gameKey;
         GameInputMapping__uset_gameKey(this, l_gameKey);
     return 0;
 }
 recursive fn GameInputMapping__m_getGameKey_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameInputMapping__uget_gameKey(this);
     return 0;
 }
 recursive fn GameInputMapping__m_setName_1__pS(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
         GameInputMapping__uset_name(this, l_name);
     return 0;
 }
 recursive fn GameInputMapping__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameInputMapping__uget_name(this);
     return 0;
 }

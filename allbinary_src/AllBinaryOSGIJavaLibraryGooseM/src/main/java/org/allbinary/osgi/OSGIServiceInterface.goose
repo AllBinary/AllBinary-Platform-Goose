@@ -18,7 +18,7 @@
 // jinterface OSGIServiceInterface
 var OSGIServiceInterface__sinit: i64 = 0;
 recursive fn OSGIServiceInterface__clinit() -> i64 {
-    if OSGIServiceInterface__sinit != 0 { return 0; }
+    if jexc != 0 || OSGIServiceInterface__sinit != 0 { return 0; }
     OSGIServiceInterface__sinit = 1;
     return 0;
 }

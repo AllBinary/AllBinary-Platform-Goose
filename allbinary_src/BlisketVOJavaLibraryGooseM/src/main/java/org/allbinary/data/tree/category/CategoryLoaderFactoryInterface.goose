@@ -18,7 +18,7 @@
 // jinterface CategoryLoaderFactoryInterface
 var CategoryLoaderFactoryInterface__sinit: i64 = 0;
 recursive fn CategoryLoaderFactoryInterface__clinit() -> i64 {
-    if CategoryLoaderFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CategoryLoaderFactoryInterface__sinit != 0 { return 0; }
     CategoryLoaderFactoryInterface__sinit = 1;
     return 0;
 }

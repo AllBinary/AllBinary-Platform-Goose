@@ -19,34 +19,38 @@
 // jfield OrderHistoryEntity logUtil tableName
 var OrderHistoryEntity__sinit: i64 = 0;
 recursive fn OrderHistoryEntity__clinit() -> i64 {
-    if OrderHistoryEntity__sinit != 0 { return 0; }
+    if jexc != 0 || OrderHistoryEntity__sinit != 0 { return 0; }
     OrderHistoryEntity__sinit = 1;
     AbSqlBean__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrderHistoryEntity__initFields(this: i64) -> i64 {
     OrderHistoryEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     OrderHistoryEntity__uset_tableName(this, jr_str("orderhistory"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrderHistoryEntity__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         AbSqlBean__init_1(this, HistoryDbInitInfo__new_0());
         if jexc != 0 { return 0; }
         OrderHistoryEntity__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setTableName_1__hS(this, OrderHistoryEntity__uget_tableName(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrderHistoryEntity__new_0() -> i64 {
     OrderHistoryEntity__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OrderHistoryEntity, jsize_OrderHistoryEntity);
     OrderHistoryEntity__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OrderHistoryEntity__m_insert_2__pSO(this: i64, p_userName: i64, p_order: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userName: i64 = p_userName;
     var l_order: i64 = p_order;
         var l_vector: i64 = BasicArrayListD__new_0();
@@ -119,11 +123,11 @@ recursive fn OrderHistoryEntity__m_insert_2__pSO(this: i64, p_userName: i64, p_o
                 if jexc != 0 { break; }
                 jm_add_1__hS(l_vector, jm_getType_0(l_paymentInterface));
                 if jexc != 0 { break; }
-                jm_add_1__hU(l_vector, jm_getExpiration_0(l_paymentInterface));
+                jm_add_1__hS(l_vector, jm_getExpiration_0(l_paymentInterface));
                 if jexc != 0 { break; }
                 var l_random: i64 = jm_nextInt_1__hI(Random__new_0(), SuperCrypt__sget_KEYMAX());
                 if jexc != 0 { break; }
-                jm_add_1__hU(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), jm_getNumber_0(l_paymentInterface)));
+                jm_add_1__hS(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), jm_getNumber_0(l_paymentInterface)));
                 if jexc != 0 { break; }
                 jm_add_1__hS(l_vector, jm_toString_0(Integer__new_1(l_random)));
                 if jexc != 0 { break; }
@@ -215,8 +219,10 @@ recursive fn OrderHistoryEntity__m_insert_2__pSO(this: i64, p_userName: i64, p_o
             if jexc != 0 { break; }
             jm_insert_1__hO(this, l_vector);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_putF_3__hSOU(OrderHistoryEntity__uget_logUtil(this), jgetf_SUCCESS(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this));
+            let jcond_N84726: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N84726) {
+                jm_putF_3__hSOS(OrderHistoryEntity__uget_logUtil(this), jgetf_SUCCESS(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this));
                 if jexc != 0 { break; }
             }
             break;
@@ -224,8 +230,10 @@ recursive fn OrderHistoryEntity__m_insert_2__pSO(this: i64, p_userName: i64, p_o
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOUU(OrderHistoryEntity__uget_logUtil(this), jr_concat(jr_str("Command Failed: "), jr_strOf(l_vector)), this, OrderHistoryEntity__uget_INSERT(this), l_e);
+            let jcond_N84876: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N84876) {
+                jm_put_4__hSOSO(OrderHistoryEntity__uget_logUtil(this), jr_concat(jr_str("Command Failed: "), jr_strOf(l_vector)), this, OrderHistoryEntity__uget_INSERT(this), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -233,12 +241,15 @@ recursive fn OrderHistoryEntity__m_insert_2__pSO(this: i64, p_userName: i64, p_o
     return 0;
 }
 recursive fn OrderHistoryEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_values: i64 = p_values;
         loop {
             AbSqlBean__m_insert_1__hO(this, l_values);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_putF_3__hSOU(OrderHistoryEntity__uget_logUtil(this), jgetf_SUCCESS(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this));
+            let jcond_N85144: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N85144) {
+                jm_putF_3__hSOS(OrderHistoryEntity__uget_logUtil(this), jgetf_SUCCESS(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this));
                 if jexc != 0 { break; }
             }
             break;
@@ -246,8 +257,10 @@ recursive fn OrderHistoryEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOUU(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this), l_e);
+            let jcond_N85294: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N85294) {
+                jm_put_4__hSOSO(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -255,6 +268,7 @@ recursive fn OrderHistoryEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64
     return 0;
 }
 recursive fn OrderHistoryEntity__m_setStatus_2__pSS(this: i64, p_orderId: i64, p_status: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_orderId: i64 = p_orderId;
     var l_status: i64 = p_status;
         loop {
@@ -266,12 +280,18 @@ recursive fn OrderHistoryEntity__m_setStatus_2__pSS(this: i64, p_orderId: i64, p
             if jexc != 0 { break; }
             jm_put_2__hSS(l_updateHashMap, OrderHistoryData__sget_STATUS(), l_status);
             if jexc != 0 { break; }
-            if jt(jb(jm_compareTo_1__hS(l_status, OrderHistoryData__sget_CANCELLED()) == 0)) {
+            let jcond_N85772: i64 = jb(jm_compareTo_1__hS(l_status, OrderHistoryData__sget_CANCELLED()) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N85772) {
                 jm_put_2__hSS(l_updateHashMap, OrderHistoryData__sget_CANCELDATE(), l_time);
                 if jexc != 0 { break; }
-            } else if jt(jb(jm_compareTo_1__hS(l_status, OrderHistoryData__sget_SHIPPED()) == 0)) {
+            } else {
+            let jcond_N85826: i64 = jb(jm_compareTo_1__hS(l_status, OrderHistoryData__sget_SHIPPED()) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N85826) {
                 jm_put_2__hSS(l_updateHashMap, OrderHistoryData__sget_SHIPPEDDATE(), l_time);
                 if jexc != 0 { break; }
+            }
             }
             AbSqlBean__m_updateWhere_3__hSSO(this, OrderData__sget_ID(), l_orderId, l_updateHashMap);
             if jexc != 0 { break; }
@@ -280,8 +300,10 @@ recursive fn OrderHistoryEntity__m_setStatus_2__pSS(this: i64, p_orderId: i64, p
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, jr_str("setStatus"), l_e);
+            let jcond_N86068: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N86068) {
+                jm_put_4__hSOSO(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, jr_str("setStatus"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -289,6 +311,7 @@ recursive fn OrderHistoryEntity__m_setStatus_2__pSS(this: i64, p_orderId: i64, p
     return 0;
 }
 recursive fn OrderHistoryEntity__m_setPaymentMethod_2__pSS(this: i64, p_orderId: i64, p_paymentMethod: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_orderId: i64 = p_orderId;
     var l_paymentMethod: i64 = p_paymentMethod;
         loop {
@@ -309,8 +332,10 @@ recursive fn OrderHistoryEntity__m_setPaymentMethod_2__pSS(this: i64, p_orderId:
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, jr_str("setPaymentMethod"), l_e);
+            let jcond_N86679: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N86679) {
+                jm_put_4__hSOSO(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, jr_str("setPaymentMethod"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -318,6 +343,7 @@ recursive fn OrderHistoryEntity__m_setPaymentMethod_2__pSS(this: i64, p_orderId:
     return 0;
 }
 recursive fn OrderHistoryEntity__m_getStoreOrders_1__pO(this: i64, p_storeFrontInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeFrontInterface: i64 = p_storeFrontInterface;
         var l_orderReviewVector: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
@@ -331,12 +357,12 @@ recursive fn OrderHistoryEntity__m_getStoreOrders_1__pO(this: i64, p_storeFrontI
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N86374 = true;
+            var jfirst_N87187 = true;
             loop {
-                if !jfirst_N86374 {
+                if !jfirst_N87187 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N86374 = false;
+                jfirst_N87187 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_orderReviewHashMap: i64 = jm_get_1__hI(l_orderHashMapVector, l_i);
             if jexc != 0 { break; }
@@ -351,6 +377,7 @@ recursive fn OrderHistoryEntity__m_getStoreOrders_1__pO(this: i64, p_storeFrontI
     return 0;
 }
 recursive fn OrderHistoryEntity__m_getOrders_1__pS(this: i64, p_userName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userName: i64 = p_userName;
         var l_orderReviewVector: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
@@ -364,12 +391,12 @@ recursive fn OrderHistoryEntity__m_getOrders_1__pS(this: i64, p_userName: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N86916 = true;
+            var jfirst_N87795 = true;
             loop {
-                if !jfirst_N86916 {
+                if !jfirst_N87795 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N86916 = false;
+                jfirst_N87795 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_orderReviewHashMap: i64 = jm_get_1__hI(l_orderHashMapVector, l_index);
             if jexc != 0 { break; }
@@ -384,6 +411,7 @@ recursive fn OrderHistoryEntity__m_getOrders_1__pS(this: i64, p_userName: i64) -
     return 0;
 }
 recursive fn OrderHistoryEntity__m_getOrders_3__pSSS(this: i64, p_status: i64, p_fromDate: i64, p_toDate: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_status: i64 = p_status;
     var l_fromDate: i64 = p_fromDate;
     var l_toDate: i64 = p_toDate;
@@ -399,12 +427,12 @@ recursive fn OrderHistoryEntity__m_getOrders_3__pSSS(this: i64, p_status: i64, p
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N87486 = true;
+            var jfirst_N88434 = true;
             loop {
-                if !jfirst_N87486 {
+                if !jfirst_N88434 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N87486 = false;
+                jfirst_N88434 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_orderReviewHashMap: i64 = jm_get_1__hI(l_orderHashMapVector, l_index);
             if jexc != 0 { break; }
@@ -419,6 +447,7 @@ recursive fn OrderHistoryEntity__m_getOrders_3__pSSS(this: i64, p_status: i64, p
     return 0;
 }
 recursive fn OrderHistoryEntity__m_getOrders_2__pSS(this: i64, p_fromDate: i64, p_toDate: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fromDate: i64 = p_fromDate;
     var l_toDate: i64 = p_toDate;
         var l_orderReviewVector: i64 = BasicArrayListD__new_0();
@@ -429,12 +458,12 @@ recursive fn OrderHistoryEntity__m_getOrders_2__pSS(this: i64, p_fromDate: i64, 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N87984 = true;
+            var jfirst_N88987 = true;
             loop {
-                if !jfirst_N87984 {
+                if !jfirst_N88987 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N87984 = false;
+                jfirst_N88987 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_orderReviewHashMap: i64 = jm_get_1__hI(l_orderHashMapVector, l_index);
             if jexc != 0 { break; }
@@ -449,6 +478,7 @@ recursive fn OrderHistoryEntity__m_getOrders_2__pSS(this: i64, p_fromDate: i64, 
     return 0;
 }
 recursive fn OrderHistoryEntity__m_getOrder_1__pS(this: i64, p_id: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_id: i64 = p_id;
         var l_whereHashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -466,6 +496,7 @@ recursive fn OrderHistoryEntity__m_getOrder_1__pS(this: i64, p_id: i64) -> i64 {
     return 0;
 }
 recursive fn OrderHistoryEntity__m_createTableStatement_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_entryData: i64 = EntryData__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -596,7 +627,7 @@ recursive fn OrderHistoryEntity__m_createTableStatement_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this)));
         if jexc != 0 { return 0; }
-        jm_append_1__hU(l_stringBuffer, OrderHistoryData__sget_TAX());
+        jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_TAX());
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this)));
         if jexc != 0 { return 0; }
@@ -634,14 +665,17 @@ recursive fn OrderHistoryEntity__m_createTableStatement_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn OrderHistoryEntity__m_createTable_0(this: i64) -> i64 {
-        return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
+    if jexc != 0 { return 0; }
+        return AbSqlBean__m_createTable_1__hS(this, jm_createTableStatement_0(this));
     return 0;
 }
 recursive fn OrderHistoryEntity__m_dropTable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AbSqlBean__m_dropTable_0(this);
     return 0;
 }
 recursive fn OrderHistoryEntity__m_update_2__pOO(this: i64, p_whereHashMap: i64, p_orderHashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_whereHashMap: i64 = p_whereHashMap;
     var l_orderHashMap: i64 = p_orderHashMap;
         loop {

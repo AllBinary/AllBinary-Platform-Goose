@@ -19,9 +19,10 @@
 // jfield AndroidHardware logUtil commonStrings componentInterfaceVector PROC_BUS_INPUT_DIRECTORY DEVICES MINHARDWARE
 var AndroidHardware__sinit: i64 = 0;
 recursive fn AndroidHardware__clinit() -> i64 {
-    if AndroidHardware__sinit != 0 { return 0; }
+    if jexc != 0 || AndroidHardware__sinit != 0 { return 0; }
     AndroidHardware__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidHardware__initFields(this: i64) -> i64 {
@@ -32,17 +33,16 @@ recursive fn AndroidHardware__initFields(this: i64) -> i64 {
     AndroidHardware__uset_componentInterfaceVector(this, BasicArrayListD__new_0());
     if jexc != 0 { return 0; }
     AndroidHardware__uset_PROC_BUS_INPUT_DIRECTORY(this, jr_str("/proc/bus/input/"));
-    if jexc != 0 { return 0; }
     AndroidHardware__uset_DEVICES(this, jr_concat(AndroidHardware__uget_PROC_BUS_INPUT_DIRECTORY(this), jr_str("devices/")));
-    if jexc != 0 { return 0; }
     AndroidHardware__uset_MINHARDWARE(this, 3);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidHardware__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AndroidHardware__initFields(this);
+    if jexc != 0 { return 0; }
         jm_init_1__hS(this, AndroidHardware__uget_DEVICES(this));
         if jexc != 0 { return 0; }
         var l_size: i64 = jm_size_0(AndroidHardware__uget_componentInterfaceVector(this));
@@ -55,40 +55,47 @@ recursive fn AndroidHardware__init_0(this: i64) -> i64 {
 }
 recursive fn AndroidHardware__new_0() -> i64 {
     AndroidHardware__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AndroidHardware, jsize_AndroidHardware);
     AndroidHardware__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AndroidHardware__m_init_1__pS(this: i64, p_filePath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_filePath: i64 = p_filePath;
         var l_lineNumberReader: i64 = NullCloseable__sget_NULL_CLOSEABLE();
+        if jexc != 0 { return 0; }
         loop {
-            l_lineNumberReader = jm_get_1__hS(this, l_filePath);
+            jasg(l_lineNumberReader, jm_get_1__hS(this, l_filePath));
             if jexc != 0 { break; }
             break;
         }
+        loop {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(AndroidHardware__uget_logUtil(this), jr_concat(jr_str("Hardware Data: "), jm_toString_0(this)), this, jgetf_INIT(AndroidHardware__uget_commonStrings(this)), l_e);
-            if jexc != 0 { return 0; }
+            jm_put_4__hSOSO(AndroidHardware__uget_logUtil(this), jr_concat(jr_str("Hardware Data: "), jm_toString_0(this)), this, jgetf_INIT(AndroidHardware__uget_commonStrings(this)), l_e);
+            if jexc != 0 { break; }
             jthrow(l_e);
-            if jexc != 0 { return 0; }
+            if jexc != 0 { break; }
+        }
+        break;
         }
         if true {
-            let jsave_N69982 = jexc;
+            let jsave_N70026 = jexc;
             jexc = 0;
             if jt(jb(l_lineNumberReader != 0)) {
                 jm_close_0(l_lineNumberReader);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N69982; }
+            if jexc == 0 { jexc = jsave_N70026; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidHardware__m_get_1__pS(this: i64, p_filePath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_filePath: i64 = p_filePath;
         AndroidHardware__uset_componentInterfaceVector(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
@@ -101,7 +108,7 @@ recursive fn AndroidHardware__m_get_1__pS(this: i64, p_filePath: i64) -> i64 {
         var l_nextLine: i64 = jm_readLine_0(l_lineNumberReader);
         if jexc != 0 { return 0; }
         while jt(jb(l_nextLine != 0)) {
-            l_nextLine = jm_readLine_0(l_lineNumberReader);
+            jasg(l_nextLine, jm_readLine_0(l_lineNumberReader));
             if jexc != 0 { break; }
             jm_add_1__hO(AndroidHardware__uget_componentInterfaceVector(this), UnknownHardware__new_1(l_nextLine));
             if jexc != 0 { break; }
@@ -111,23 +118,25 @@ recursive fn AndroidHardware__m_get_1__pS(this: i64, p_filePath: i64) -> i64 {
     return 0;
 }
 recursive fn AndroidHardware__m_getComponent_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(AndroidHardware__uget_componentInterfaceVector(this), l_index);
     return 0;
 }
 recursive fn AndroidHardware__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuilder: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         var l_size: i64 = jm_size_0(AndroidHardware__uget_componentInterfaceVector(this));
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70916 = true;
+            var jfirst_N71068 = true;
             loop {
-                if !jfirst_N70916 {
+                if !jfirst_N71068 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70916 = false;
+                jfirst_N71068 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_componentInterface: i64 = jm_get_1__hI(AndroidHardware__uget_componentInterfaceVector(this), l_index);
             if jexc != 0 { break; }
@@ -142,11 +151,13 @@ recursive fn AndroidHardware__m_toString_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn AndroidHardware__m_compareTo_1__pO(this: i64, p_hardwareInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hardwareInterface: i64 = p_hardwareInterface;
         return 1;
     return 0;
 }
 recursive fn AndroidHardware__m_difference_1__pO(this: i64, p_hardwareInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hardwareInterface: i64 = p_hardwareInterface;
         return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
     return 0;

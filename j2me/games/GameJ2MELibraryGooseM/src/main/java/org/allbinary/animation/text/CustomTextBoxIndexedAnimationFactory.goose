@@ -19,9 +19,10 @@
 // jfield CustomTextBoxIndexedAnimationFactory logUtil scaleProperties maxLength
 var CustomTextBoxIndexedAnimationFactory__sinit: i64 = 0;
 recursive fn CustomTextBoxIndexedAnimationFactory__clinit() -> i64 {
-    if CustomTextBoxIndexedAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || CustomTextBoxIndexedAnimationFactory__sinit != 0 { return 0; }
     CustomTextBoxIndexedAnimationFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimationFactory__initFields(this: i64) -> i64 {
@@ -30,29 +31,35 @@ recursive fn CustomTextBoxIndexedAnimationFactory__initFields(this: i64) -> i64 
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimationFactory__init_2(this: i64, p_fontSize: i64, p_maxLength: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fontSize: i64 = p_fontSize;
     var l_maxLength: i64 = p_maxLength;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CustomTextBoxIndexedAnimationFactory__initFields(this);
+    if jexc != 0 { return 0; }
         CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(this, ScaleProperties__new_0());
         if jexc != 0 { return 0; }
         jsetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this), l_fontSize);
+        if jexc != 0 { return 0; }
         CustomTextBoxIndexedAnimationFactory__uset_maxLength(this, l_maxLength);
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimationFactory__new_2(p_fontSize: i64, p_maxLength: i64) -> i64 {
     CustomTextBoxIndexedAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CustomTextBoxIndexedAnimationFactory, jsize_CustomTextBoxIndexedAnimationFactory);
     CustomTextBoxIndexedAnimationFactory__init_2(this, p_fontSize, p_maxLength);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CustomTextBoxIndexedAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_instanceId: i64 = p_instanceId;
         var l_abToGBUtil: i64 = ABToGBUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_abCanvas: i64 = jgetf_abCanvas(l_abToGBUtil);
+        if jexc != 0 { return 0; }
         var l_font: i64 = Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this)));
         if jexc != 0 { return 0; }
         var l_customTextBox: i64 = CustomTextBox2__new_8(jm_getCustomCommandListener_0(l_abCanvas), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), CustomTextBoxIndexedAnimationFactory__uget_maxLength(this), TextField__sget_ANY(), l_font, jm_getBackgroundBasicColor_0(jm_getLayerManager_0(l_abCanvas)), jm_getForegroundBasicColor_0(jm_getLayerManager_0(l_abCanvas)));
@@ -61,11 +68,16 @@ recursive fn CustomTextBoxIndexedAnimationFactory__m_getInstance_1__pI(this: i64
     return 0;
 }
 recursive fn CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_scaleProperties: i64 = p_scaleProperties;
         var l_fontSize: i64 = jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this));
+        if jexc != 0 { return 0; }
         CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(this, l_scaleProperties);
-        if jt(jb(jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this)) < 6)) {
+        let jcond_N90015: i64 = jb(jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this)) < 6);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N90015) {
             jsetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this), l_fontSize);
+            if jexc != 0 { return 0; }
         }
     return 0;
 }

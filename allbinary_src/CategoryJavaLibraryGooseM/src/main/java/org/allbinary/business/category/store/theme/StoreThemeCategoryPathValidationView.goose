@@ -18,42 +18,50 @@
 // jclass StoreThemeCategoryPathValidationView extends StoreThemeCategoryPathView implements ValidationInterface
 var StoreThemeCategoryPathValidationView__sinit: i64 = 0;
 recursive fn StoreThemeCategoryPathValidationView__clinit() -> i64 {
-    if StoreThemeCategoryPathValidationView__sinit != 0 { return 0; }
+    if jexc != 0 || StoreThemeCategoryPathValidationView__sinit != 0 { return 0; }
     StoreThemeCategoryPathValidationView__sinit = 1;
     StoreThemeCategoryPathView__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreThemeCategoryPathValidationView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreThemeCategoryPathValidationView__init_1(this: i64, p_categoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_categoryInterface: i64 = p_categoryInterface;
         StoreThemeCategoryPathView__init_1(this, l_categoryInterface);
         if jexc != 0 { return 0; }
         StoreThemeCategoryPathValidationView__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreThemeCategoryPathValidationView__new_1(p_categoryInterface: i64) -> i64 {
     StoreThemeCategoryPathValidationView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreThemeCategoryPathValidationView, jsize_StoreThemeCategoryPathValidationView);
     StoreThemeCategoryPathValidationView__init_1(this, p_categoryInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StoreThemeCategoryPathValidationView__m_isValid_0(this: i64) -> i64 {
-        return 1;
+    if jexc != 0 { return 0; }
+        return Boolean__s_valueOf_1(1);
     return 0;
 }
 recursive fn StoreThemeCategoryPathValidationView__m_toValidationInfoDoc_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn StoreThemeCategoryPathValidationView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         return 0;
     return 0;
 }
 recursive fn StoreThemeCategoryPathValidationView__m_validationInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jr_str("Error");
     return 0;
 }

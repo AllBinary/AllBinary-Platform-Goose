@@ -19,7 +19,7 @@
 // jabstract HighScoresResultsListener setHighScoresArray_1
 var HighScoresResultsListener__sinit: i64 = 0;
 recursive fn HighScoresResultsListener__clinit() -> i64 {
-    if HighScoresResultsListener__sinit != 0 { return 0; }
+    if jexc != 0 || HighScoresResultsListener__sinit != 0 { return 0; }
     HighScoresResultsListener__sinit = 1;
     return 0;
 }

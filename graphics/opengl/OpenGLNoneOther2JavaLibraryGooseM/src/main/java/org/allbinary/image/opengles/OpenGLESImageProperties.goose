@@ -19,39 +19,33 @@
 // jfield OpenGLESImageProperties textureID scaleX scaleY scaleX2 scaleY2 angle redf greenf bluef alphaf
 var OpenGLESImageProperties__sinit: i64 = 0;
 recursive fn OpenGLESImageProperties__clinit() -> i64 {
-    if OpenGLESImageProperties__sinit != 0 { return 0; }
+    if jexc != 0 || OpenGLESImageProperties__sinit != 0 { return 0; }
     OpenGLESImageProperties__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESImageProperties__initFields(this: i64) -> i64 {
     OpenGLESImageProperties__uset_textureID(this, (-1));
-    if jexc != 0 { return 0; }
     OpenGLESImageProperties__uset_scaleX(this, jd(1.0));
-    if jexc != 0 { return 0; }
     OpenGLESImageProperties__uset_scaleY(this, jd(1.0));
-    if jexc != 0 { return 0; }
     OpenGLESImageProperties__uset_scaleX2(this, jd(1.0));
-    if jexc != 0 { return 0; }
     OpenGLESImageProperties__uset_scaleY2(this, jd(1.0));
-    if jexc != 0 { return 0; }
     OpenGLESImageProperties__uset_redf(this, jd(1.0));
-    if jexc != 0 { return 0; }
     OpenGLESImageProperties__uset_greenf(this, jd(1.0));
-    if jexc != 0 { return 0; }
     OpenGLESImageProperties__uset_bluef(this, jd(1.0));
-    if jexc != 0 { return 0; }
     OpenGLESImageProperties__uset_alphaf(this, jd(1.0));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESImageProperties__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return OpenGLESImageProperties__initFields(this);
 }
 recursive fn OpenGLESImageProperties__new_0() -> i64 {
     OpenGLESImageProperties__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OpenGLESImageProperties, jsize_OpenGLESImageProperties);
     OpenGLESImageProperties__init_0(this);
     if jexc != 0 { return 0; }

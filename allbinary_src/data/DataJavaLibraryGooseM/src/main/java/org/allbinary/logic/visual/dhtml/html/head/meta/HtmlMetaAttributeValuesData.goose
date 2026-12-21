@@ -20,36 +20,38 @@
 var HtmlMetaAttributeValuesData__sinit: i64 = 0;
 var HtmlMetaAttributeValuesData__sv_instance: i64 = 0;
 recursive fn HtmlMetaAttributeValuesData__sget_instance() -> i64 { HtmlMetaAttributeValuesData__clinit(); return HtmlMetaAttributeValuesData__sv_instance; }
-recursive fn HtmlMetaAttributeValuesData__sset_instance(v: i64) -> i64 { HtmlMetaAttributeValuesData__clinit(); HtmlMetaAttributeValuesData__sv_instance = v; return v; }
+recursive fn HtmlMetaAttributeValuesData__sset_instance(v: i64) -> i64 { HtmlMetaAttributeValuesData__clinit(); if jexc != 0 { return 0; } HtmlMetaAttributeValuesData__sv_instance = v; return v; }
 recursive fn HtmlMetaAttributeValuesData__clinit() -> i64 {
-    if HtmlMetaAttributeValuesData__sinit != 0 { return 0; }
+    if jexc != 0 || HtmlMetaAttributeValuesData__sinit != 0 { return 0; }
     HtmlMetaAttributeValuesData__sinit = 1;
     Object__clinit();
-    HtmlMetaAttributeValuesData__sv_instance = HtmlMetaAttributeValuesData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = HtmlMetaAttributeValuesData__new_0(); if jexc != 0 { return 0; } HtmlMetaAttributeValuesData__sv_instance = jv; }
     return 0;
 }
 recursive fn HtmlMetaAttributeValuesData__initFields(this: i64) -> i64 {
     HtmlMetaAttributeValuesData__uset_ABSTRACT(this, jr_str("abstract"));
-    if jexc != 0 { return 0; }
     HtmlMetaAttributeValuesData__uset_DESCRIPTION(this, jr_str("description"));
-    if jexc != 0 { return 0; }
     HtmlMetaAttributeValuesData__uset_KEYWORDS(this, jr_str("keywords"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlMetaAttributeValuesData__s_getInstance_0() -> i64 {
     HtmlMetaAttributeValuesData__clinit();
+    if jexc != 0 { return 0; }
         return HtmlMetaAttributeValuesData__sget_instance();
     return 0;
 }
 recursive fn HtmlMetaAttributeValuesData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HtmlMetaAttributeValuesData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlMetaAttributeValuesData__new_0() -> i64 {
     HtmlMetaAttributeValuesData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HtmlMetaAttributeValuesData, jsize_HtmlMetaAttributeValuesData);
     HtmlMetaAttributeValuesData__init_0(this);
     if jexc != 0 { return 0; }

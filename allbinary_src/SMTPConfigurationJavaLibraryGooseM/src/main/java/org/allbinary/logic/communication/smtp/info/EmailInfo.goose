@@ -19,9 +19,10 @@
 // jfield EmailInfo logUtil basicEmailInfo htmlAttachment contentBase
 var EmailInfo__sinit: i64 = 0;
 recursive fn EmailInfo__clinit() -> i64 {
-    if EmailInfo__sinit != 0 { return 0; }
+    if jexc != 0 || EmailInfo__sinit != 0 { return 0; }
     EmailInfo__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn EmailInfo__initFields(this: i64) -> i64 {
@@ -30,11 +31,15 @@ recursive fn EmailInfo__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn EmailInfo__init_1(this: i64, p_basicEmailInfo: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicEmailInfo: i64 = p_basicEmailInfo;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     EmailInfo__initFields(this);
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N68413: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68413) {
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(EmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings));
@@ -46,19 +51,24 @@ recursive fn EmailInfo__init_1(this: i64, p_basicEmailInfo: i64) -> i64 {
 }
 recursive fn EmailInfo__new_1(p_basicEmailInfo: i64) -> i64 {
     EmailInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_EmailInfo, jsize_EmailInfo);
     EmailInfo__init_1(this, p_basicEmailInfo);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn EmailInfo__init_3(this: i64, p_basicEmailInfo: i64, p_htmlAttachment: i64, p_contentBase: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicEmailInfo: i64 = p_basicEmailInfo;
     var l_htmlAttachment: i64 = p_htmlAttachment;
     var l_contentBase: i64 = p_contentBase;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     EmailInfo__initFields(this);
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N68704: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68704) {
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(EmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings));
@@ -70,12 +80,14 @@ recursive fn EmailInfo__init_3(this: i64, p_basicEmailInfo: i64, p_htmlAttachmen
 }
 recursive fn EmailInfo__new_3(p_basicEmailInfo: i64, p_htmlAttachment: i64, p_contentBase: i64) -> i64 {
     EmailInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_EmailInfo, jsize_EmailInfo);
     EmailInfo__init_3(this, p_basicEmailInfo, p_htmlAttachment, p_contentBase);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn EmailInfo__m_init_3__pOSS(this: i64, p_basicEmailInfo: i64, p_htmlAttachment: i64, p_contentBase: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicEmailInfo: i64 = p_basicEmailInfo;
     var l_htmlAttachment: i64 = p_htmlAttachment;
     var l_contentBase: i64 = p_contentBase;
@@ -85,18 +97,22 @@ recursive fn EmailInfo__m_init_3__pOSS(this: i64, p_basicEmailInfo: i64, p_htmlA
     return 0;
 }
 recursive fn EmailInfo__m_getBasicEmailInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return EmailInfo__uget_basicEmailInfo(this);
     return 0;
 }
 recursive fn EmailInfo__m_getHtmlAttachment_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return EmailInfo__uget_htmlAttachment(this);
     return 0;
 }
 recursive fn EmailInfo__m_getContentBase_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return EmailInfo__uget_contentBase(this);
     return 0;
 }
 recursive fn EmailInfo__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jr_concat(jr_str("Email Info: \n "), jm_toString_0(jm_getBasicEmailInfo_0(this)));
     return 0;
 }

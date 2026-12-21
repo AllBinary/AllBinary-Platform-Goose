@@ -19,20 +19,18 @@
 // jfield TechnologyRTSInterfaceImageItem rtsInterface primitiveLongUtil LEVEL COST DOLLAR myFontProcessor costString costLength levelString levelLength adjustedCostLabelY adjustedCostX adjustedCostY adjustedLevelX adjustedLevelY
 var TechnologyRTSInterfaceImageItem__sinit: i64 = 0;
 recursive fn TechnologyRTSInterfaceImageItem__clinit() -> i64 {
-    if TechnologyRTSInterfaceImageItem__sinit != 0 { return 0; }
+    if jexc != 0 || TechnologyRTSInterfaceImageItem__sinit != 0 { return 0; }
     TechnologyRTSInterfaceImageItem__sinit = 1;
     ABCustomImageItem__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TechnologyRTSInterfaceImageItem__initFields(this: i64) -> i64 {
     TechnologyRTSInterfaceImageItem__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(10000));
     if jexc != 0 { return 0; }
     TechnologyRTSInterfaceImageItem__uset_LEVEL(this, jr_str("Level"));
-    if jexc != 0 { return 0; }
     TechnologyRTSInterfaceImageItem__uset_COST(this, jr_str("Cost"));
-    if jexc != 0 { return 0; }
     TechnologyRTSInterfaceImageItem__uset_DOLLAR(this, jr_str("$"));
-    if jexc != 0 { return 0; }
     TechnologyRTSInterfaceImageItem__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
     if jexc != 0 { return 0; }
     TechnologyRTSInterfaceImageItem__uset_costString(this, jm_getZeroCharArray_0(CharArrayFactory__s_getInstance_0()));
@@ -42,6 +40,7 @@ recursive fn TechnologyRTSInterfaceImageItem__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TechnologyRTSInterfaceImageItem__init_6(this: i64, p_label: i64, p_img: i64, p_layout: i64, p_altText: i64, p_basicColor: i64, p_rtsInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_label: i64 = p_label;
     var l_img: i64 = p_img;
     var l_layout: i64 = p_layout;
@@ -51,6 +50,7 @@ recursive fn TechnologyRTSInterfaceImageItem__init_6(this: i64, p_label: i64, p_
         ABCustomImageItem__init_6(this, l_label, l_img, l_layout, l_altText, l_basicColor, 0);
         if jexc != 0 { return 0; }
         TechnologyRTSInterfaceImageItem__initFields(this);
+        if jexc != 0 { return 0; }
         TechnologyRTSInterfaceImageItem__uset_rtsInterface(this, l_rtsInterface);
         jm_update_0(this);
         if jexc != 0 { return 0; }
@@ -58,12 +58,14 @@ recursive fn TechnologyRTSInterfaceImageItem__init_6(this: i64, p_label: i64, p_
 }
 recursive fn TechnologyRTSInterfaceImageItem__new_6(p_label: i64, p_img: i64, p_layout: i64, p_altText: i64, p_basicColor: i64, p_rtsInterface: i64) -> i64 {
     TechnologyRTSInterfaceImageItem__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TechnologyRTSInterfaceImageItem, jsize_TechnologyRTSInterfaceImageItem);
     TechnologyRTSInterfaceImageItem__init_6(this, p_label, p_img, p_layout, p_altText, p_basicColor, p_rtsInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -72,8 +74,10 @@ recursive fn TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO(this: i6
         var l_imageHeight: i64 = 0;
         var l_image: i64 = jm_getImage_0(this);
         if jexc != 0 { return 0; }
-        if jt(jb(l_image != NullImage__sget_NULL_IMAGE())) {
-            l_imageHeight = jm_getHeight_0(l_image);
+        let jcond_N76772: i64 = jb(l_image != NullImage__sget_NULL_IMAGE());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N76772) {
+            jasg(l_imageHeight, jm_getHeight_0(l_image));
             if jexc != 0 { return 0; }
         }
         TechnologyRTSInterfaceImageItem__uset_adjustedCostLabelY(this, ji(ji(ji(0 - TechnologyRTSInterfaceImageItem__uget_yOffset(this)) + l_imageHeight) - (ji(3 * l_fontHeight))));
@@ -88,10 +92,12 @@ recursive fn TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO(this: i6
     return 0;
 }
 recursive fn TechnologyRTSInterfaceImageItem__m_getRtsInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TechnologyRTSInterfaceImageItem__uget_rtsInterface(this);
     return 0;
 }
 recursive fn TechnologyRTSInterfaceImageItem__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         TechnologyRTSInterfaceImageItem__uset_costString(this, jm_getCharArray_1__hI(TechnologyRTSInterfaceImageItem__uget_primitiveLongUtil(this), jm_getUpgradeCost_0(jm_getRtsInterface_0(this))));
         if jexc != 0 { return 0; }
         TechnologyRTSInterfaceImageItem__uset_levelString(this, jm_getCharArray_1__hI(TechnologyRTSInterfaceImageItem__uget_primitiveLongUtil(this), jm_getLevel_0(jm_getRtsInterface_0(this))));
@@ -99,6 +105,7 @@ recursive fn TechnologyRTSInterfaceImageItem__m_update_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

@@ -22,7 +22,7 @@
 // jabstract CompoundAnimationInterface getCurrentAnimation_0
 var CompoundAnimationInterface__sinit: i64 = 0;
 recursive fn CompoundAnimationInterface__clinit() -> i64 {
-    if CompoundAnimationInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CompoundAnimationInterface__sinit != 0 { return 0; }
     CompoundAnimationInterface__sinit = 1;
     return 0;
 }

@@ -19,15 +19,17 @@
 // jfield LogConfig isEnabled name description path fileName
 var LogConfig__sinit: i64 = 0;
 recursive fn LogConfig__clinit() -> i64 {
-    if LogConfig__sinit != 0 { return 0; }
+    if jexc != 0 || LogConfig__sinit != 0 { return 0; }
     LogConfig__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogConfig__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LogConfig__init_4(this: i64, p_aName: i64, p_aDescription: i64, p_aPath: i64, p_aFileName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_aName: i64 = p_aName;
     var l_aDescription: i64 = p_aDescription;
     var l_aPath: i64 = p_aPath;
@@ -35,6 +37,7 @@ recursive fn LogConfig__init_4(this: i64, p_aName: i64, p_aDescription: i64, p_a
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LogConfig__initFields(this);
+    if jexc != 0 { return 0; }
         LogConfig__uset_isEnabled(this, 0);
         LogConfig__uset_name(this, l_aName);
         LogConfig__uset_description(this, l_aDescription);
@@ -44,17 +47,20 @@ recursive fn LogConfig__init_4(this: i64, p_aName: i64, p_aDescription: i64, p_a
 }
 recursive fn LogConfig__new_4(p_aName: i64, p_aDescription: i64, p_aPath: i64, p_aFileName: i64) -> i64 {
     LogConfig__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LogConfig, jsize_LogConfig);
     LogConfig__init_4(this, p_aName, p_aDescription, p_aPath, p_aFileName);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LogConfig__init_1(this: i64, p_node: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_node: i64 = p_node;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LogConfig__initFields(this);
-        var l_enabledValueNode: i64 = DomSearchHelper__s_getNode_2__hSU(jgetf_ENABLE(EntryData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+    if jexc != 0 { return 0; }
+        var l_enabledValueNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_ENABLE(EntryData__s_getInstance_0()), jm_getChildNodes_0(l_node));
         if jexc != 0 { return 0; }
         var l_isEnabledString: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_enabledValueNode);
         if jexc != 0 { return 0; }
@@ -62,15 +68,15 @@ recursive fn LogConfig__init_1(this: i64, p_node: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_logConfigData: i64 = LogConfigData__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_nameValueNode: i64 = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(l_logConfigData), jm_getChildNodes_0(l_node));
+        var l_nameValueNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_NAME(l_logConfigData), jm_getChildNodes_0(l_node));
         if jexc != 0 { return 0; }
         LogConfig__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode));
         if jexc != 0 { return 0; }
-        var l_descriptionValueNode: i64 = DomSearchHelper__s_getNode_2__hSU(jgetf_DESCRIPTION(l_logConfigData), jm_getChildNodes_0(l_node));
+        var l_descriptionValueNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_DESCRIPTION(l_logConfigData), jm_getChildNodes_0(l_node));
         if jexc != 0 { return 0; }
         LogConfig__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode));
         if jexc != 0 { return 0; }
-        var l_fileValueNode: i64 = DomSearchHelper__s_getNode_2__hSU(jgetf_FILE(l_logConfigData), jm_getChildNodes_0(l_node));
+        var l_fileValueNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_FILE(l_logConfigData), jm_getChildNodes_0(l_node));
         if jexc != 0 { return 0; }
         LogConfig__uset_fileName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_fileValueNode));
         if jexc != 0 { return 0; }
@@ -78,56 +84,68 @@ recursive fn LogConfig__init_1(this: i64, p_node: i64) -> i64 {
 }
 recursive fn LogConfig__new_1(p_node: i64) -> i64 {
     LogConfig__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LogConfig, jsize_LogConfig);
     LogConfig__init_1(this, p_node);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LogConfig__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return LogConfig__uget_name(this);
     return 0;
 }
 recursive fn LogConfig__m_isEnabled_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return LogConfig__uget_isEnabled(this);
     return 0;
 }
 recursive fn LogConfig__m_enable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         LogConfig__uset_isEnabled(this, 1);
     return 0;
 }
 recursive fn LogConfig__m_disable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         LogConfig__uset_isEnabled(this, 0);
     return 0;
 }
 recursive fn LogConfig__m_getDescription_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return LogConfig__uget_description(this);
     return 0;
 }
 recursive fn LogConfig__m_getFileName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return LogConfig__uget_fileName(this);
     return 0;
 }
 recursive fn LogConfig__m_setName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         LogConfig__uset_name(this, l_value);
     return 0;
 }
 recursive fn LogConfig__m_setDescription_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         LogConfig__uset_description(this, l_value);
     return 0;
 }
 recursive fn LogConfig__m_setPath_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         LogConfig__uset_path(this, l_value);
     return 0;
 }
 recursive fn LogConfig__m_setFileName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         LogConfig__uset_fileName(this, l_value);
     return 0;
 }
 recursive fn LogConfig__m_getTypeVector_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_logKeyVector: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
         return l_logKeyVector;

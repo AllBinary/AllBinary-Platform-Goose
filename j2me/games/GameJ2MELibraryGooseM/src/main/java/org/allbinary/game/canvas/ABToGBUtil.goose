@@ -20,12 +20,13 @@
 var ABToGBUtil__sinit: i64 = 0;
 var ABToGBUtil__sv_instance: i64 = 0;
 recursive fn ABToGBUtil__sget_instance() -> i64 { ABToGBUtil__clinit(); return ABToGBUtil__sv_instance; }
-recursive fn ABToGBUtil__sset_instance(v: i64) -> i64 { ABToGBUtil__clinit(); ABToGBUtil__sv_instance = v; return v; }
+recursive fn ABToGBUtil__sset_instance(v: i64) -> i64 { ABToGBUtil__clinit(); if jexc != 0 { return 0; } ABToGBUtil__sv_instance = v; return v; }
 recursive fn ABToGBUtil__clinit() -> i64 {
-    if ABToGBUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ABToGBUtil__sinit != 0 { return 0; }
     ABToGBUtil__sinit = 1;
     Object__clinit();
-    ABToGBUtil__sv_instance = ABToGBUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ABToGBUtil__new_0(); if jexc != 0 { return 0; } ABToGBUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn ABToGBUtil__initFields(this: i64) -> i64 {
@@ -36,12 +37,14 @@ recursive fn ABToGBUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ABToGBUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ABToGBUtil__initFields(this);
 }
 recursive fn ABToGBUtil__new_0() -> i64 {
     ABToGBUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ABToGBUtil, jsize_ABToGBUtil);
     ABToGBUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -49,6 +52,7 @@ recursive fn ABToGBUtil__new_0() -> i64 {
 }
 recursive fn ABToGBUtil__s_getInstance_0() -> i64 {
     ABToGBUtil__clinit();
+    if jexc != 0 { return 0; }
         return ABToGBUtil__sget_instance();
     return 0;
 }

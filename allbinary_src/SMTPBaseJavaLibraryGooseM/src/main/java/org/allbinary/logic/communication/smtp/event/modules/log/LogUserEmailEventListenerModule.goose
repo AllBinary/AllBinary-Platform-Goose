@@ -19,9 +19,10 @@
 // jfield LogUserEmailEventListenerModule logUtil
 var LogUserEmailEventListenerModule__sinit: i64 = 0;
 recursive fn LogUserEmailEventListenerModule__clinit() -> i64 {
-    if LogUserEmailEventListenerModule__sinit != 0 { return 0; }
+    if jexc != 0 || LogUserEmailEventListenerModule__sinit != 0 { return 0; }
     LogUserEmailEventListenerModule__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogUserEmailEventListenerModule__initFields(this: i64) -> i64 {
@@ -30,21 +31,27 @@ recursive fn LogUserEmailEventListenerModule__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LogUserEmailEventListenerModule__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LogUserEmailEventListenerModule__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogUserEmailEventListenerModule__new_0() -> i64 {
     LogUserEmailEventListenerModule__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LogUserEmailEventListenerModule, jsize_LogUserEmailEventListenerModule);
     LogUserEmailEventListenerModule__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO(this: i64, p_userEmailInfoEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userEmailInfoEvent: i64 = p_userEmailInfoEvent;
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N68258: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68258) {
             var l_message: i64 = jr_concat(jr_str("Logging EmailEvent - Temporary Listener for debugging.\n\n"), jm_toString_0(l_userEmailInfoEvent));
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(LogUserEmailEventListenerModule__uget_logUtil(this), l_message, this, jr_str("onEmailSendRequest"));

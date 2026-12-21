@@ -19,9 +19,10 @@
 // jfield Aggression ram projectile drops
 var Aggression__sinit: i64 = 0;
 recursive fn Aggression__clinit() -> i64 {
-    if Aggression__sinit != 0 { return 0; }
+    if jexc != 0 || Aggression__sinit != 0 { return 0; }
     Aggression__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Aggression__initFields(this: i64) -> i64 {
@@ -34,12 +35,14 @@ recursive fn Aggression__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Aggression__init_3(this: i64, p_ram: i64, p_projectile: i64, p_drops: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ram: i64 = p_ram;
     var l_projectile: i64 = p_projectile;
     var l_drops: i64 = p_drops;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Aggression__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setRam_1__hO(this, l_ram);
         if jexc != 0 { return 0; }
         jm_setProjectile_1__hO(this, l_projectile);
@@ -50,34 +53,41 @@ recursive fn Aggression__init_3(this: i64, p_ram: i64, p_projectile: i64, p_drop
 }
 recursive fn Aggression__new_3(p_ram: i64, p_projectile: i64, p_drops: i64) -> i64 {
     Aggression__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Aggression, jsize_Aggression);
     Aggression__init_3(this, p_ram, p_projectile, p_drops);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Aggression__m_getRam_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Aggression__uget_ram(this);
     return 0;
 }
 recursive fn Aggression__m_setRam_1__pO(this: i64, p_ram: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ram: i64 = p_ram;
         Aggression__uset_ram(this, l_ram);
     return 0;
 }
 recursive fn Aggression__m_getProjectile_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Aggression__uget_projectile(this);
     return 0;
 }
 recursive fn Aggression__m_setProjectile_1__pO(this: i64, p_projectile: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_projectile: i64 = p_projectile;
         Aggression__uset_projectile(this, l_projectile);
     return 0;
 }
 recursive fn Aggression__m_getDrops_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Aggression__uget_drops(this);
     return 0;
 }
 recursive fn Aggression__m_setDrops_1__pO(this: i64, p_drops: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_drops: i64 = p_drops;
         Aggression__uset_drops(this, l_drops);
     return 0;

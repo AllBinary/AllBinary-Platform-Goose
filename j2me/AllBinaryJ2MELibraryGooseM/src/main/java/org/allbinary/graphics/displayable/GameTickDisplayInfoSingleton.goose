@@ -20,12 +20,13 @@
 var GameTickDisplayInfoSingleton__sinit: i64 = 0;
 var GameTickDisplayInfoSingleton__sv_instance: i64 = 0;
 recursive fn GameTickDisplayInfoSingleton__sget_instance() -> i64 { GameTickDisplayInfoSingleton__clinit(); return GameTickDisplayInfoSingleton__sv_instance; }
-recursive fn GameTickDisplayInfoSingleton__sset_instance(v: i64) -> i64 { GameTickDisplayInfoSingleton__clinit(); GameTickDisplayInfoSingleton__sv_instance = v; return v; }
+recursive fn GameTickDisplayInfoSingleton__sset_instance(v: i64) -> i64 { GameTickDisplayInfoSingleton__clinit(); if jexc != 0 { return 0; } GameTickDisplayInfoSingleton__sv_instance = v; return v; }
 recursive fn GameTickDisplayInfoSingleton__clinit() -> i64 {
-    if GameTickDisplayInfoSingleton__sinit != 0 { return 0; }
+    if jexc != 0 || GameTickDisplayInfoSingleton__sinit != 0 { return 0; }
     GameTickDisplayInfoSingleton__sinit = 1;
     Object__clinit();
-    GameTickDisplayInfoSingleton__sv_instance = GameTickDisplayInfoSingleton__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = GameTickDisplayInfoSingleton__new_0(); if jexc != 0 { return 0; } GameTickDisplayInfoSingleton__sv_instance = jv; }
     return 0;
 }
 recursive fn GameTickDisplayInfoSingleton__initFields(this: i64) -> i64 {
@@ -42,12 +43,14 @@ recursive fn GameTickDisplayInfoSingleton__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameTickDisplayInfoSingleton__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return GameTickDisplayInfoSingleton__initFields(this);
 }
 recursive fn GameTickDisplayInfoSingleton__new_0() -> i64 {
     GameTickDisplayInfoSingleton__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameTickDisplayInfoSingleton, jsize_GameTickDisplayInfoSingleton);
     GameTickDisplayInfoSingleton__init_0(this);
     if jexc != 0 { return 0; }
@@ -55,10 +58,12 @@ recursive fn GameTickDisplayInfoSingleton__new_0() -> i64 {
 }
 recursive fn GameTickDisplayInfoSingleton__s_getInstance_0() -> i64 {
     GameTickDisplayInfoSingleton__clinit();
+    if jexc != 0 { return 0; }
         return GameTickDisplayInfoSingleton__sget_instance();
     return 0;
 }
 recursive fn GameTickDisplayInfoSingleton__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         GameTickDisplayInfoSingleton__uset_lastWidth(this, jm_getLastWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this)));
         if jexc != 0 { return 0; }
         GameTickDisplayInfoSingleton__uset_lastHeight(this, jm_getLastHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this)));
@@ -70,18 +75,22 @@ recursive fn GameTickDisplayInfoSingleton__m_update_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameTickDisplayInfoSingleton__m_getLastWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameTickDisplayInfoSingleton__uget_lastWidth(this);
     return 0;
 }
 recursive fn GameTickDisplayInfoSingleton__m_getLastHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameTickDisplayInfoSingleton__uget_lastHeight(this);
     return 0;
 }
 recursive fn GameTickDisplayInfoSingleton__m_getLastHalfWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameTickDisplayInfoSingleton__uget_lastHalfWidth(this);
     return 0;
 }
 recursive fn GameTickDisplayInfoSingleton__m_getLastHalfHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameTickDisplayInfoSingleton__uget_lastHalfHeight(this);
     return 0;
 }

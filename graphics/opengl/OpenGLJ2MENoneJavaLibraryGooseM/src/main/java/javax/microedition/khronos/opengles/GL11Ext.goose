@@ -4,7 +4,7 @@
 // jinterface GL11Ext extends GL
 var GL11Ext__sinit: i64 = 0;
 recursive fn GL11Ext__clinit() -> i64 {
-    if GL11Ext__sinit != 0 { return 0; }
+    if jexc != 0 || GL11Ext__sinit != 0 { return 0; }
     GL11Ext__sinit = 1;
     return 0;
 }

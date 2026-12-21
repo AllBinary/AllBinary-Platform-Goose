@@ -21,7 +21,7 @@
 // jabstract BasicGroupItemsEntityInterface update_1
 var BasicGroupItemsEntityInterface__sinit: i64 = 0;
 recursive fn BasicGroupItemsEntityInterface__clinit() -> i64 {
-    if BasicGroupItemsEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BasicGroupItemsEntityInterface__sinit != 0 { return 0; }
     BasicGroupItemsEntityInterface__sinit = 1;
     return 0;
 }

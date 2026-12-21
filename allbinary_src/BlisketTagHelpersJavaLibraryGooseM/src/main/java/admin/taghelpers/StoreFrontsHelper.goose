@@ -20,14 +20,15 @@
 var StoreFrontsHelper__sinit: i64 = 0;
 var StoreFrontsHelper__sv_CLASS: i64 = 0;
 recursive fn StoreFrontsHelper__sget_CLASS() -> i64 { StoreFrontsHelper__clinit(); return StoreFrontsHelper__sv_CLASS; }
-recursive fn StoreFrontsHelper__sset_CLASS(v: i64) -> i64 { StoreFrontsHelper__clinit(); StoreFrontsHelper__sv_CLASS = v; return v; }
+recursive fn StoreFrontsHelper__sset_CLASS(v: i64) -> i64 { StoreFrontsHelper__clinit(); if jexc != 0 { return 0; } StoreFrontsHelper__sv_CLASS = v; return v; }
 var StoreFrontsHelper__sv_TEXT: i64 = 0;
 recursive fn StoreFrontsHelper__sget_TEXT() -> i64 { StoreFrontsHelper__clinit(); return StoreFrontsHelper__sv_TEXT; }
-recursive fn StoreFrontsHelper__sset_TEXT(v: i64) -> i64 { StoreFrontsHelper__clinit(); StoreFrontsHelper__sv_TEXT = v; return v; }
+recursive fn StoreFrontsHelper__sset_TEXT(v: i64) -> i64 { StoreFrontsHelper__clinit(); if jexc != 0 { return 0; } StoreFrontsHelper__sv_TEXT = v; return v; }
 recursive fn StoreFrontsHelper__clinit() -> i64 {
-    if StoreFrontsHelper__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontsHelper__sinit != 0 { return 0; }
     StoreFrontsHelper__sinit = 1;
     BasicTable__clinit();
+    if jexc != 0 { return 0; }
     StoreFrontsHelper__sv_CLASS = jr_str("class");
     StoreFrontsHelper__sv_TEXT = jr_str("text");
     return 0;
@@ -40,27 +41,33 @@ recursive fn StoreFrontsHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreFrontsHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
     BasicTable__init_0(this);
     if jexc != 0 { return 0; }
     StoreFrontsHelper__initFields(this);
+    if jexc != 0 { return 0; }
         StoreFrontsHelper__uset_portion(this, Portion__new_1(l_hashMap));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreFrontsHelper__new_2(p_hashMap: i64, p_pageContext: i64) -> i64 {
     StoreFrontsHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreFrontsHelper, jsize_StoreFrontsHelper);
     StoreFrontsHelper__init_2(this, p_hashMap, p_pageContext);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StoreFrontsHelper__m_drop_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_success: i64 = jm_dropTable_0(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N70848: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N70848) {
                 jm_putF_3__hSOS(StoreFrontsHelper__uget_logUtil(this), l_success, this, jgetf_DROP(StoreFrontsHelper__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
@@ -71,8 +78,10 @@ recursive fn StoreFrontsHelper__m_drop_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to drop storefronts table");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(StoreFrontsHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsHelper__uget_commonStrings(this)), this, jgetf_DROP(StoreFrontsHelper__uget_commonStrings(this)), l_e);
+            let jcond_N71044: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71044) {
+                jm_put_4__hSOSO(StoreFrontsHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsHelper__uget_commonStrings(this)), this, jgetf_DROP(StoreFrontsHelper__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -81,10 +90,13 @@ recursive fn StoreFrontsHelper__m_drop_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreFrontsHelper__m_create_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_success: i64 = jm_createTable_0(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N71347: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N71347) {
                 jm_putF_3__hSOS(StoreFrontsHelper__uget_logUtil(this), l_success, this, jr_str("create()"));
                 if jexc != 0 { break; }
             }
@@ -95,8 +107,10 @@ recursive fn StoreFrontsHelper__m_create_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to create new storefronts table");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(StoreFrontsHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsHelper__uget_commonStrings(this)), this, jr_str("create()"), l_e);
+            let jcond_N71524: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71524) {
+                jm_put_4__hSOSO(StoreFrontsHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsHelper__uget_commonStrings(this)), this, jr_str("create()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -105,11 +119,14 @@ recursive fn StoreFrontsHelper__m_create_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreFrontsHelper__m_restore_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_success: i64 = jr_str("Restore Successful");
-            var l_result: i64 = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), StoreFrontsHelper__uget_portion(this));
+            var l_result: i64 = jm_restoreTable_2__hOO(AbSqlTableUtil__s_getInstance_0(), jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), StoreFrontsHelper__uget_portion(this));
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N71887: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N71887) {
                 jm_putF_3__hSOS(StoreFrontsHelper__uget_logUtil(this), l_success, this, jr_str("restore()"));
                 if jexc != 0 { break; }
             }
@@ -120,8 +137,10 @@ recursive fn StoreFrontsHelper__m_restore_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to restore backup");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(StoreFrontsHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsHelper__uget_commonStrings(this)), this, jr_str("restore()"), l_e);
+            let jcond_N72064: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N72064) {
+                jm_put_4__hSOSO(StoreFrontsHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsHelper__uget_commonStrings(this)), this, jr_str("restore()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -130,11 +149,14 @@ recursive fn StoreFrontsHelper__m_restore_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreFrontsHelper__m_backup_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_success: i64 = jr_str("Restore Successful");
-            var l_result: i64 = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()));
+            var l_result: i64 = jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N72414: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N72414) {
                 jm_putF_3__hSOS(StoreFrontsHelper__uget_logUtil(this), l_success, this, jr_str("backup()"));
                 if jexc != 0 { break; }
             }
@@ -145,8 +167,10 @@ recursive fn StoreFrontsHelper__m_backup_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to make backup");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(StoreFrontsHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsHelper__uget_commonStrings(this)), this, jr_str("backup()"), l_e);
+            let jcond_N72591: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N72591) {
+                jm_put_4__hSOSO(StoreFrontsHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsHelper__uget_commonStrings(this)), this, jr_str("backup()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -155,6 +179,7 @@ recursive fn StoreFrontsHelper__m_backup_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreFrontsHelper__m_generateSelect_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_success: i64 = jgetf_SPACE(CommonSeps__s_getInstance_0());
             if jexc != 0 { break; }
@@ -168,12 +193,12 @@ recursive fn StoreFrontsHelper__m_generateSelect_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N73050 = true;
+                var jfirst_N73340 = true;
                 loop {
-                    if !jfirst_N73050 {
+                    if !jfirst_N73340 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N73050 = false;
+                    jfirst_N73340 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_storeName: i64 = jm_get_1__hI(l_storeNamesVector, l_index);
                 if jexc != 0 { break; }
@@ -182,8 +207,11 @@ recursive fn StoreFrontsHelper__m_generateSelect_0(this: i64) -> i64 {
                 }
             }
             if jexc != 0 { break; }
-            l_success = jr_concat(l_success, jr_strOf(l_storeSelect));
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jasg(l_success, jr_concat(l_success, jr_strOf(l_storeSelect)));
+            if jexc != 0 { break; }
+            let jcond_N73562: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N73562) {
                 jm_putF_3__hSOS(StoreFrontsHelper__uget_logUtil(this), l_success, this, jr_str("generateSelect()"));
                 if jexc != 0 { break; }
             }
@@ -194,8 +222,10 @@ recursive fn StoreFrontsHelper__m_generateSelect_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to generate storefronts select");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(StoreFrontsHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsHelper__uget_commonStrings(this)), this, jr_str("generateSelect()"), l_e);
+            let jcond_N73739: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73739) {
+                jm_put_4__hSOSO(StoreFrontsHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsHelper__uget_commonStrings(this)), this, jr_str("generateSelect()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;

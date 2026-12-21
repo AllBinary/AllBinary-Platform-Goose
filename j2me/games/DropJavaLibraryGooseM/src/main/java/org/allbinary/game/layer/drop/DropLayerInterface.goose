@@ -19,7 +19,7 @@
 // jabstract DropLayerInterface getDroppedLayer_0
 var DropLayerInterface__sinit: i64 = 0;
 recursive fn DropLayerInterface__clinit() -> i64 {
-    if DropLayerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || DropLayerInterface__sinit != 0 { return 0; }
     DropLayerInterface__sinit = 1;
     return 0;
 }

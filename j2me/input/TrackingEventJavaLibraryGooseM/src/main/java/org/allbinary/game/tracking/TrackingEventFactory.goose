@@ -18,28 +18,33 @@
 // jclass TrackingEventFactory extends Object implements AllBinaryEventObjectFactoryInterface
 var TrackingEventFactory__sinit: i64 = 0;
 recursive fn TrackingEventFactory__clinit() -> i64 {
-    if TrackingEventFactory__sinit != 0 { return 0; }
+    if jexc != 0 || TrackingEventFactory__sinit != 0 { return 0; }
     TrackingEventFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TrackingEventFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TrackingEventFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TrackingEventFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TrackingEventFactory__new_0() -> i64 {
     TrackingEventFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TrackingEventFactory, jsize_TrackingEventFactory);
     TrackingEventFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TrackingEventFactory__m_getInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TrackingEvent__new_1(TrackingEventHandler__s_getInstance_0());
     return 0;
 }

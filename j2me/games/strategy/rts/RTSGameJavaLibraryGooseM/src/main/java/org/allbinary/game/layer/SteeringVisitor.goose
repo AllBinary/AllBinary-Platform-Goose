@@ -19,9 +19,10 @@
 // jfield SteeringVisitor list
 var SteeringVisitor__sinit: i64 = 0;
 recursive fn SteeringVisitor__clinit() -> i64 {
-    if SteeringVisitor__sinit != 0 { return 0; }
+    if jexc != 0 || SteeringVisitor__sinit != 0 { return 0; }
     SteeringVisitor__sinit = 1;
     Visitor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SteeringVisitor__initFields(this: i64) -> i64 {
@@ -30,18 +31,21 @@ recursive fn SteeringVisitor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SteeringVisitor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Visitor__init_0(this);
     if jexc != 0 { return 0; }
     return SteeringVisitor__initFields(this);
 }
 recursive fn SteeringVisitor__new_0() -> i64 {
     SteeringVisitor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SteeringVisitor, jsize_SteeringVisitor);
     SteeringVisitor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SteeringVisitor__m_getList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SteeringVisitor__uget_list(this);
     return 0;
 }

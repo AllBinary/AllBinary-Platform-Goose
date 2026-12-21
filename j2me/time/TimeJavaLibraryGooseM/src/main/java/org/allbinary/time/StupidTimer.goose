@@ -5,9 +5,10 @@
 // jfield StupidTimer logUtil commonStrings nullUtil threadObjectUtil
 var StupidTimer__sinit: i64 = 0;
 recursive fn StupidTimer__clinit() -> i64 {
-    if StupidTimer__sinit != 0 { return 0; }
+    if jexc != 0 || StupidTimer__sinit != 0 { return 0; }
     StupidTimer__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StupidTimer__initFields(this: i64) -> i64 {
@@ -22,20 +23,23 @@ recursive fn StupidTimer__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StupidTimer__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return StupidTimer__initFields(this);
 }
 recursive fn StupidTimer__new_0() -> i64 {
     StupidTimer__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StupidTimer, jsize_StupidTimer);
     StupidTimer__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StupidTimer__m_visitBool_1__pO(this: i64, p_visitorInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_visitorInterface: i64 = p_visitorInterface;
-        var l_result: i64 = jm_visit_1__hU(l_visitorInterface, jgetf_NULL_OBJECT(StupidTimer__uget_nullUtil(this)));
+        var l_result: i64 = jm_visit_1__hO(l_visitorInterface, jgetf_NULL_OBJECT(StupidTimer__uget_nullUtil(this)));
         if jexc != 0 { return 0; }
         var l_result2: i64 = jm_booleanValue_0(l_result);
         if jexc != 0 { return 0; }
@@ -43,6 +47,7 @@ recursive fn StupidTimer__m_visitBool_1__pO(this: i64, p_visitorInterface: i64) 
     return 0;
 }
 recursive fn StupidTimer__m_visit_2__pOO(this: i64, p_visitorInterface: i64, p_timeDelayHelper: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_visitorInterface: i64 = p_visitorInterface;
     var l_timeDelayHelper: i64 = p_timeDelayHelper;
         var l_tookTooLong: i64 = 0;
@@ -50,8 +55,11 @@ recursive fn StupidTimer__m_visit_2__pOO(this: i64, p_visitorInterface: i64, p_t
         PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface))), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         var l_index: i64 = 0;
-        while jt(jm_visitBool_1__hO(this, l_visitorInterface)) {
-            if jt(jb(jirem(l_index, 10) == 0)) {
+        loop {
+            let jcond_N68927: i64 = jm_visitBool_1__hO(this, l_visitorInterface); if jexc != 0 || !jt(jcond_N68927) { break; }
+            let jcond_N68630: i64 = jb(jirem(l_index, 10) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N68630) {
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), l_index)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
@@ -60,7 +68,9 @@ recursive fn StupidTimer__m_visit_2__pOO(this: i64, p_visitorInterface: i64, p_t
                 jm_waitObjectFor_2__hOI(StupidTimer__uget_threadObjectUtil(this), this, 1800);
                 if jexc != 0 { break; }
             }
-            if jt(jm_isTimeTNT_0(l_timeDelayHelper)) {
+            let jcond_N68868: i64 = jm_isTimeTNT_0(l_timeDelayHelper);
+            if jexc != 0 { break; }
+            if jt(jcond_N68868) {
                 l_tookTooLong = 1;
                 break;
             }
@@ -76,6 +86,7 @@ recursive fn StupidTimer__m_visit_2__pOO(this: i64, p_visitorInterface: i64, p_t
     return 0;
 }
 recursive fn StupidTimer__m_stopWaiting_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if true {
             jm_notifyObject_1__hO(StupidTimer__uget_threadObjectUtil(this), this);
             if jexc != 0 { return 0; }

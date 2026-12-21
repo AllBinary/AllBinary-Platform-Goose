@@ -19,7 +19,7 @@
 // jabstract TransformInfoObjectConfigGeneratorInterface process_1
 var TransformInfoObjectConfigGeneratorInterface__sinit: i64 = 0;
 recursive fn TransformInfoObjectConfigGeneratorInterface__clinit() -> i64 {
-    if TransformInfoObjectConfigGeneratorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInfoObjectConfigGeneratorInterface__sinit != 0 { return 0; }
     TransformInfoObjectConfigGeneratorInterface__sinit = 1;
     return 0;
 }

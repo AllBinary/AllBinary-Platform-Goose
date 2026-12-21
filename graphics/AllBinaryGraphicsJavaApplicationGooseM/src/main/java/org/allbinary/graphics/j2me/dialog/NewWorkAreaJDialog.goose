@@ -19,15 +19,17 @@
 // jfield NewWorkAreaJDialog parent dimension xSizeJTextField ySizeJTextField nameJTextField
 var NewWorkAreaJDialog__sinit: i64 = 0;
 recursive fn NewWorkAreaJDialog__clinit() -> i64 {
-    if NewWorkAreaJDialog__sinit != 0 { return 0; }
+    if jexc != 0 || NewWorkAreaJDialog__sinit != 0 { return 0; }
     NewWorkAreaJDialog__sinit = 1;
     JDialog__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NewWorkAreaJDialog__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NewWorkAreaJDialog__init_4(this: i64, p_parent: i64, p_modal: i64, p_dimension: i64, p_newName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_parent: i64 = p_parent;
     var l_modal: i64 = p_modal;
     var l_dimension: i64 = p_dimension;
@@ -35,6 +37,7 @@ recursive fn NewWorkAreaJDialog__init_4(this: i64, p_parent: i64, p_modal: i64, 
         JDialog__init_2(this, l_parent, l_modal);
         if jexc != 0 { return 0; }
         NewWorkAreaJDialog__initFields(this);
+        if jexc != 0 { return 0; }
         loop {
             jm_initComponents_0(this);
             if jexc != 0 { break; }
@@ -87,12 +90,14 @@ recursive fn NewWorkAreaJDialog__init_4(this: i64, p_parent: i64, p_modal: i64, 
 }
 recursive fn NewWorkAreaJDialog__new_4(p_parent: i64, p_modal: i64, p_dimension: i64, p_newName: i64) -> i64 {
     NewWorkAreaJDialog__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NewWorkAreaJDialog, jsize_NewWorkAreaJDialog);
     NewWorkAreaJDialog__init_4(this, p_parent, p_modal, p_dimension, p_newName);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NewWorkAreaJDialog__m_disposeNewDialog_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_canvasWidth: i64 = Integer__new_1(jm_getText_0(NewWorkAreaJDialog__uget_xSizeJTextField(this)));
             if jexc != 0 { break; }
@@ -124,6 +129,7 @@ recursive fn NewWorkAreaJDialog__m_disposeNewDialog_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn NewWorkAreaJDialog__m_initComponents_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         NewWorkAreaJDialog__u_addWindowListener_1__hO(this, NewWorkAreaJDialog_2__new_1(this));
         if jexc != 0 { return 0; }
         NewWorkAreaJDialog__u_pack_0(this);
@@ -131,6 +137,7 @@ recursive fn NewWorkAreaJDialog__m_initComponents_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn NewWorkAreaJDialog__m_closeDialog_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         NewWorkAreaJDialog__u_setVisible_1__hZ(this, 0);
         if jexc != 0 { return 0; }
@@ -140,6 +147,7 @@ recursive fn NewWorkAreaJDialog__m_closeDialog_1__pO(this: i64, p_evt: i64) -> i
 }
 recursive fn NewWorkAreaJDialog__s_main_1__pA(p_args: i64) -> i64 {
     NewWorkAreaJDialog__clinit();
+    if jexc != 0 { return 0; }
     var l_args: i64 = p_args;
         loop {
             jm_show_0(NewWorkAreaJDialog__new_4(MyFrame__new_0(), 1, Dimension__new_2(100, 100), jr_str("testing")));
@@ -162,6 +170,7 @@ recursive fn NewWorkAreaJDialog_1__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NewWorkAreaJDialog_1__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NewWorkAreaJDialog_1, jsize_NewWorkAreaJDialog_1);
     NewWorkAreaJDialog_1__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -171,6 +180,7 @@ recursive fn NewWorkAreaJDialog_1__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn NewWorkAreaJDialog_1__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
                     loop {
                         NewWorkAreaJDialog_1__u_disposeNewDialog_0(this);
@@ -193,6 +203,7 @@ recursive fn NewWorkAreaJDialog_2__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NewWorkAreaJDialog_2__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NewWorkAreaJDialog_2, jsize_NewWorkAreaJDialog_2);
     NewWorkAreaJDialog_2__uset_jouter(this, p_jouter);
     WindowAdapter__init_0(this);
@@ -202,8 +213,9 @@ recursive fn NewWorkAreaJDialog_2__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn NewWorkAreaJDialog_2__m_windowClosing_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                NewWorkAreaJDialog_2__u_closeDialog_1__hU(this, l_evt);
+                NewWorkAreaJDialog_2__u_closeDialog_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }

@@ -21,7 +21,7 @@
 // jabstract TransformInfoHttpInterface getPropertiesHashMap_0
 var TransformInfoHttpInterface__sinit: i64 = 0;
 recursive fn TransformInfoHttpInterface__clinit() -> i64 {
-    if TransformInfoHttpInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInfoHttpInterface__sinit != 0 { return 0; }
     TransformInfoHttpInterface__sinit = 1;
     return 0;
 }

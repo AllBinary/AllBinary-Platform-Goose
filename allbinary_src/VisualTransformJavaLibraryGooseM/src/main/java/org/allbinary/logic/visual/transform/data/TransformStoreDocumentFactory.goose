@@ -18,22 +18,26 @@
 // jclass TransformStoreDocumentFactory extends Object
 var TransformStoreDocumentFactory__sinit: i64 = 0;
 recursive fn TransformStoreDocumentFactory__clinit() -> i64 {
-    if TransformStoreDocumentFactory__sinit != 0 { return 0; }
+    if jexc != 0 || TransformStoreDocumentFactory__sinit != 0 { return 0; }
     TransformStoreDocumentFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformStoreDocumentFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TransformStoreDocumentFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TransformStoreDocumentFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformStoreDocumentFactory__new_0() -> i64 {
     TransformStoreDocumentFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TransformStoreDocumentFactory, jsize_TransformStoreDocumentFactory);
     TransformStoreDocumentFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn TransformStoreDocumentFactory__new_0() -> i64 {
 }
 recursive fn TransformStoreDocumentFactory__s_getInstance_2__pOO(p_pageContext: i64, p_weblisketSession: i64) -> i64 {
     TransformStoreDocumentFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_pageContext: i64 = p_pageContext;
     var l_weblisketSession: i64 = p_weblisketSession;
         return TransformStoreDocument__new_2(l_pageContext, l_weblisketSession);
@@ -48,6 +53,7 @@ recursive fn TransformStoreDocumentFactory__s_getInstance_2__pOO(p_pageContext: 
 }
 recursive fn TransformStoreDocumentFactory__s_getInstance_1__pO(p_searchRequest: i64) -> i64 {
     TransformStoreDocumentFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_searchRequest: i64 = p_searchRequest;
         return TransformStoreDocument__new_1(l_searchRequest);
     return 0;

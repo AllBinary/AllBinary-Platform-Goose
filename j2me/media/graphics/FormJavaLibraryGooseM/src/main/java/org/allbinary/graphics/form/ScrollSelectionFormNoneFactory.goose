@@ -18,21 +18,24 @@
 // jclass ScrollSelectionFormNoneFactory extends Object
 var ScrollSelectionFormNoneFactory__sinit: i64 = 0;
 recursive fn ScrollSelectionFormNoneFactory__clinit() -> i64 {
-    if ScrollSelectionFormNoneFactory__sinit != 0 { return 0; }
+    if jexc != 0 || ScrollSelectionFormNoneFactory__sinit != 0 { return 0; }
     ScrollSelectionFormNoneFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScrollSelectionFormNoneFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ScrollSelectionFormNoneFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ScrollSelectionFormNoneFactory__initFields(this);
 }
 recursive fn ScrollSelectionFormNoneFactory__new_0() -> i64 {
     ScrollSelectionFormNoneFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ScrollSelectionFormNoneFactory, jsize_ScrollSelectionFormNoneFactory);
     ScrollSelectionFormNoneFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn ScrollSelectionFormNoneFactory__new_0() -> i64 {
 }
 recursive fn ScrollSelectionFormNoneFactory__s_getInstance_0() -> i64 {
     ScrollSelectionFormNoneFactory__clinit();
+    if jexc != 0 { return 0; }
         return ScrollSelectionForm__s_getNullScrollSelectionFormHorizontal_0();
     return 0;
 }

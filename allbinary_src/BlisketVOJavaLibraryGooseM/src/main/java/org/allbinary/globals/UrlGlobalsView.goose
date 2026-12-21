@@ -18,28 +18,33 @@
 // jclass UrlGlobalsView extends Object implements DomNodeInterface
 var UrlGlobalsView__sinit: i64 = 0;
 recursive fn UrlGlobalsView__clinit() -> i64 {
-    if UrlGlobalsView__sinit != 0 { return 0; }
+    if jexc != 0 || UrlGlobalsView__sinit != 0 { return 0; }
     UrlGlobalsView__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UrlGlobalsView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UrlGlobalsView__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     UrlGlobalsView__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UrlGlobalsView__new_0() -> i64 {
     UrlGlobalsView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UrlGlobalsView, jsize_UrlGlobalsView);
     UrlGlobalsView__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UrlGlobalsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }

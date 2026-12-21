@@ -19,7 +19,7 @@
 // jabstract LifeInterfaceCompositeInterface getLifeInterface_0
 var LifeInterfaceCompositeInterface__sinit: i64 = 0;
 recursive fn LifeInterfaceCompositeInterface__clinit() -> i64 {
-    if LifeInterfaceCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || LifeInterfaceCompositeInterface__sinit != 0 { return 0; }
     LifeInterfaceCompositeInterface__sinit = 1;
     return 0;
 }

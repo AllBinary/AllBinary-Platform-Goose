@@ -19,26 +19,30 @@
 // jfield GameInputMotionInfo MAX_API MAX_POINTERS
 var GameInputMotionInfo__sinit: i64 = 0;
 recursive fn GameInputMotionInfo__clinit() -> i64 {
-    if GameInputMotionInfo__sinit != 0 { return 0; }
+    if jexc != 0 || GameInputMotionInfo__sinit != 0 { return 0; }
     GameInputMotionInfo__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameInputMotionInfo__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameInputMotionInfo__init_2(this: i64, p_maxApi: i64, p_maxPointers: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_maxApi: i64 = p_maxApi;
     var l_maxPointers: i64 = p_maxPointers;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GameInputMotionInfo__initFields(this);
+    if jexc != 0 { return 0; }
         GameInputMotionInfo__uset_MAX_API(this, l_maxApi);
         GameInputMotionInfo__uset_MAX_POINTERS(this, l_maxPointers);
     return 0;
 }
 recursive fn GameInputMotionInfo__new_2(p_maxApi: i64, p_maxPointers: i64) -> i64 {
     GameInputMotionInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameInputMotionInfo, jsize_GameInputMotionInfo);
     GameInputMotionInfo__init_2(this, p_maxApi, p_maxPointers);
     if jexc != 0 { return 0; }

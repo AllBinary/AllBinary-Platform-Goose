@@ -19,7 +19,7 @@
 // jabstract PaymentProcessorInterfaceFactoryInterface getInstance_2
 var PaymentProcessorInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn PaymentProcessorInterfaceFactoryInterface__clinit() -> i64 {
-    if PaymentProcessorInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentProcessorInterfaceFactoryInterface__sinit != 0 { return 0; }
     PaymentProcessorInterfaceFactoryInterface__sinit = 1;
     return 0;
 }

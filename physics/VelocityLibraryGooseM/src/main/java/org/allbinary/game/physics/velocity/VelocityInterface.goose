@@ -26,7 +26,7 @@
 // jabstract VelocityInterface setMaxReverseVelocity_1
 var VelocityInterface__sinit: i64 = 0;
 recursive fn VelocityInterface__clinit() -> i64 {
-    if VelocityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || VelocityInterface__sinit != 0 { return 0; }
     VelocityInterface__sinit = 1;
     return 0;
 }

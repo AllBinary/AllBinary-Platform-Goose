@@ -21,7 +21,7 @@
 // jabstract HighScoresFactoryInterface createHighScoresHelper_0
 var HighScoresFactoryInterface__sinit: i64 = 0;
 recursive fn HighScoresFactoryInterface__clinit() -> i64 {
-    if HighScoresFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || HighScoresFactoryInterface__sinit != 0 { return 0; }
     HighScoresFactoryInterface__sinit = 1;
     return 0;
 }

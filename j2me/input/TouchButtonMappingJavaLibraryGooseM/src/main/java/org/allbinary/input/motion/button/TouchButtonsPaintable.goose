@@ -19,9 +19,10 @@
 // jfield TouchButtonsPaintable foregroundBasicColor foregroundColor basicSetColorUtil touchButtonFactory
 var TouchButtonsPaintable__sinit: i64 = 0;
 recursive fn TouchButtonsPaintable__clinit() -> i64 {
-    if TouchButtonsPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || TouchButtonsPaintable__sinit != 0 { return 0; }
     TouchButtonsPaintable__sinit = 1;
     Paintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButtonsPaintable__initFields(this: i64) -> i64 {
@@ -32,10 +33,12 @@ recursive fn TouchButtonsPaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TouchButtonsPaintable__init_1(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
     Paintable__init_0(this);
     if jexc != 0 { return 0; }
     TouchButtonsPaintable__initFields(this);
+    if jexc != 0 { return 0; }
         TouchButtonsPaintable__uset_foregroundBasicColor(this, l_basicColor);
         TouchButtonsPaintable__uset_foregroundColor(this, jm_intValue_0(l_basicColor));
         if jexc != 0 { return 0; }
@@ -43,12 +46,14 @@ recursive fn TouchButtonsPaintable__init_1(this: i64, p_basicColor: i64) -> i64 
 }
 recursive fn TouchButtonsPaintable__new_1(p_basicColor: i64) -> i64 {
     TouchButtonsPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TouchButtonsPaintable, jsize_TouchButtonsPaintable);
     TouchButtonsPaintable__init_1(this, p_basicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TouchButtonsPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_list: i64 = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this));
         if jexc != 0 { return 0; }
@@ -57,11 +62,12 @@ recursive fn TouchButtonsPaintable__m_paint_1__pO(this: i64, p_graphics: i64) ->
         var l_touchButton: i64 = 0;
         if true {
             var l_index: i64 = jm_size_0(l_list);
-            var jfirst_N68982 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N69019 = true;
             loop {
-                jfirst_N68982 = false;
+                jfirst_N69019 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
-            l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
+            jasg(l_touchButton, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }
             jm_paint_1__hO(l_touchButton, l_graphics);
             if jexc != 0 { break; }
@@ -70,11 +76,12 @@ recursive fn TouchButtonsPaintable__m_paint_1__pO(this: i64, p_graphics: i64) ->
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = jm_size_0(l_list);
-            var jfirst_N69141 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N69206 = true;
             loop {
-                jfirst_N69141 = false;
+                jfirst_N69206 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
-            l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
+            jasg(l_touchButton, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }
             jm_paintHint_1__hO(l_touchButton, l_graphics);
             if jexc != 0 { break; }

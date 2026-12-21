@@ -19,7 +19,7 @@
 // jabstract TransformInfoObjectConfigGeneratorFactoryInterface getInstance_1
 var TransformInfoObjectConfigGeneratorFactoryInterface__sinit: i64 = 0;
 recursive fn TransformInfoObjectConfigGeneratorFactoryInterface__clinit() -> i64 {
-    if TransformInfoObjectConfigGeneratorFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInfoObjectConfigGeneratorFactoryInterface__sinit != 0 { return 0; }
     TransformInfoObjectConfigGeneratorFactoryInterface__sinit = 1;
     return 0;
 }

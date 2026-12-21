@@ -20,40 +20,40 @@
 var HtmlNameMathData__sinit: i64 = 0;
 var HtmlNameMathData__sv_instance: i64 = 0;
 recursive fn HtmlNameMathData__sget_instance() -> i64 { HtmlNameMathData__clinit(); return HtmlNameMathData__sv_instance; }
-recursive fn HtmlNameMathData__sset_instance(v: i64) -> i64 { HtmlNameMathData__clinit(); HtmlNameMathData__sv_instance = v; return v; }
+recursive fn HtmlNameMathData__sset_instance(v: i64) -> i64 { HtmlNameMathData__clinit(); if jexc != 0 { return 0; } HtmlNameMathData__sv_instance = v; return v; }
 recursive fn HtmlNameMathData__clinit() -> i64 {
-    if HtmlNameMathData__sinit != 0 { return 0; }
+    if jexc != 0 || HtmlNameMathData__sinit != 0 { return 0; }
     HtmlNameMathData__sinit = 1;
     Object__clinit();
-    HtmlNameMathData__sv_instance = HtmlNameMathData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = HtmlNameMathData__new_0(); if jexc != 0 { return 0; } HtmlNameMathData__sv_instance = jv; }
     return 0;
 }
 recursive fn HtmlNameMathData__initFields(this: i64) -> i64 {
     HtmlNameMathData__uset_EQUALS(this, jr_str("_EQUALS_"));
-    if jexc != 0 { return 0; }
     HtmlNameMathData__uset_PLUS(this, jr_str("_PLUS_"));
-    if jexc != 0 { return 0; }
     HtmlNameMathData__uset_MINUS(this, jr_str("_MINUS_"));
-    if jexc != 0 { return 0; }
     HtmlNameMathData__uset_DIVIDE(this, jr_str("_DIVIDE_"));
-    if jexc != 0 { return 0; }
     HtmlNameMathData__uset_MULTIPLY(this, jr_str("_MULTIPLY_"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlNameMathData__s_getInstance_0() -> i64 {
     HtmlNameMathData__clinit();
+    if jexc != 0 { return 0; }
         return HtmlNameMathData__sget_instance();
     return 0;
 }
 recursive fn HtmlNameMathData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HtmlNameMathData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlNameMathData__new_0() -> i64 {
     HtmlNameMathData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HtmlNameMathData, jsize_HtmlNameMathData);
     HtmlNameMathData__init_0(this);
     if jexc != 0 { return 0; }

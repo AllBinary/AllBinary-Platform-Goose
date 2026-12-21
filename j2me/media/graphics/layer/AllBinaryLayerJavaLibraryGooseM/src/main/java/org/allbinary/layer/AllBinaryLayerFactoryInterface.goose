@@ -19,7 +19,7 @@
 // jabstract AllBinaryLayerFactoryInterface getInstance_0
 var AllBinaryLayerFactoryInterface__sinit: i64 = 0;
 recursive fn AllBinaryLayerFactoryInterface__clinit() -> i64 {
-    if AllBinaryLayerFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AllBinaryLayerFactoryInterface__sinit != 0 { return 0; }
     AllBinaryLayerFactoryInterface__sinit = 1;
     return 0;
 }

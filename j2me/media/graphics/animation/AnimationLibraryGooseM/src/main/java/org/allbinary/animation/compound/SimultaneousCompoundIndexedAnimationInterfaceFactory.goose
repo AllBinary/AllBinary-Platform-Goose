@@ -18,35 +18,41 @@
 // jclass SimultaneousCompoundIndexedAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
 var SimultaneousCompoundIndexedAnimationInterfaceFactory__sinit: i64 = 0;
 recursive fn SimultaneousCompoundIndexedAnimationInterfaceFactory__clinit() -> i64 {
-    if SimultaneousCompoundIndexedAnimationInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 || SimultaneousCompoundIndexedAnimationInterfaceFactory__sinit != 0 { return 0; }
     SimultaneousCompoundIndexedAnimationInterfaceFactory__sinit = 1;
     CompoundAnimationInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SimultaneousCompoundIndexedAnimationInterfaceFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SimultaneousCompoundIndexedAnimationInterfaceFactory__init_2(this: i64, p_basicAnimationInterfaceFactoryInterfaceArray: i64, p_animationBehaviorFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicAnimationInterfaceFactoryInterfaceArray: i64 = p_basicAnimationInterfaceFactoryInterfaceArray;
     var l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
         CompoundAnimationInterfaceFactory__init_2(this, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory);
         if jexc != 0 { return 0; }
         SimultaneousCompoundIndexedAnimationInterfaceFactory__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SimultaneousCompoundIndexedAnimationInterfaceFactory__new_2(p_basicAnimationInterfaceFactoryInterfaceArray: i64, p_animationBehaviorFactory: i64) -> i64 {
     SimultaneousCompoundIndexedAnimationInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SimultaneousCompoundIndexedAnimationInterfaceFactory, jsize_SimultaneousCompoundIndexedAnimationInterfaceFactory);
     SimultaneousCompoundIndexedAnimationInterfaceFactory__init_2(this, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI(this: i64, p_size: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_size: i64 = p_size;
         return jr_newArray(l_size);
     return 0;
 }
 recursive fn SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(this: i64, p_animationArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationArray: i64 = p_animationArray;
         return SimultaneousCompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
     return 0;

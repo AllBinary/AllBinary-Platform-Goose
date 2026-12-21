@@ -23,7 +23,7 @@
 // jabstract StoreFrontsEntityInterface update_1
 var StoreFrontsEntityInterface__sinit: i64 = 0;
 recursive fn StoreFrontsEntityInterface__clinit() -> i64 {
-    if StoreFrontsEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontsEntityInterface__sinit != 0 { return 0; }
     StoreFrontsEntityInterface__sinit = 1;
     return 0;
 }

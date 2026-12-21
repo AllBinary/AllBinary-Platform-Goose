@@ -20,46 +20,48 @@
 var RaceTrackRandomDropCellPositionGenerator__sinit: i64 = 0;
 var RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON: i64 = 0;
 recursive fn RaceTrackRandomDropCellPositionGenerator__sget_SINGLETON() -> i64 { RaceTrackRandomDropCellPositionGenerator__clinit(); return RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON; }
-recursive fn RaceTrackRandomDropCellPositionGenerator__sset_SINGLETON(v: i64) -> i64 { RaceTrackRandomDropCellPositionGenerator__clinit(); RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = v; return v; }
+recursive fn RaceTrackRandomDropCellPositionGenerator__sset_SINGLETON(v: i64) -> i64 { RaceTrackRandomDropCellPositionGenerator__clinit(); if jexc != 0 { return 0; } RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = v; return v; }
 recursive fn RaceTrackRandomDropCellPositionGenerator__clinit() -> i64 {
-    if RaceTrackRandomDropCellPositionGenerator__sinit != 0 { return 0; }
+    if jexc != 0 || RaceTrackRandomDropCellPositionGenerator__sinit != 0 { return 0; }
     RaceTrackRandomDropCellPositionGenerator__sinit = 1;
     RaceTrackDropCellPositionGenerator__clinit();
-    RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = RaceTrackRandomDropCellPositionGenerator__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = RaceTrackRandomDropCellPositionGenerator__new_0(); if jexc != 0 { return 0; } RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn RaceTrackRandomDropCellPositionGenerator__initFields(this: i64) -> i64 {
     RaceTrackRandomDropCellPositionGenerator__uset_myRandomFactory(this, MyRandomFactory__s_getInstance_0());
     if jexc != 0 { return 0; }
     RaceTrackRandomDropCellPositionGenerator__uset_cellsPerRowOrColumn(this, 3);
-    if jexc != 0 { return 0; }
     RaceTrackRandomDropCellPositionGenerator__uset_totalCells(this, ji(RaceTrackRandomDropCellPositionGenerator__uget_cellsPerRowOrColumn(this) * RaceTrackRandomDropCellPositionGenerator__uget_cellsPerRowOrColumn(this)));
-    if jexc != 0 { return 0; }
     RaceTrackRandomDropCellPositionGenerator__uset_rowArray(this, jr_arrayOf([0, 1, 2, 0, 1, 2, 0, 1, 2]));
-    if jexc != 0 { return 0; }
     RaceTrackRandomDropCellPositionGenerator__uset_columnArray(this, jr_arrayOf([0, 0, 0, 1, 1, 1, 2, 2, 2]));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RaceTrackRandomDropCellPositionGenerator__s_getInstance_0() -> i64 {
     RaceTrackRandomDropCellPositionGenerator__clinit();
+    if jexc != 0 { return 0; }
         return RaceTrackRandomDropCellPositionGenerator__sget_SINGLETON();
     return 0;
 }
 recursive fn RaceTrackRandomDropCellPositionGenerator__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     RaceTrackDropCellPositionGenerator__init_0(this);
     if jexc != 0 { return 0; }
     RaceTrackRandomDropCellPositionGenerator__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RaceTrackRandomDropCellPositionGenerator__new_0() -> i64 {
     RaceTrackRandomDropCellPositionGenerator__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RaceTrackRandomDropCellPositionGenerator, jsize_RaceTrackRandomDropCellPositionGenerator);
     RaceTrackRandomDropCellPositionGenerator__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(this: i64, p_allBinaryGameLayerManager: i64, p_geographicMapInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
     var l_geographicMapInterface: i64 = p_geographicMapInterface;
         RaceTrackDropCellPositionGenerator__m_update_2__hOO(this, l_allBinaryGameLayerManager, l_geographicMapInterface);
@@ -73,6 +75,7 @@ recursive fn RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(this: i64
     return 0;
 }
 recursive fn RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI(this: i64, p_allBinaryLayerManager: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     var l_index: i64 = p_index;
         var l_geographicMapCellPosition: i64 = jm_get_1__hI(RaceTrackRandomDropCellPositionGenerator__uget_list(this), l_index);

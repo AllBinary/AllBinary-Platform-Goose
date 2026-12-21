@@ -26,7 +26,7 @@
 // jabstract FtpConfigurationInterface setPassword_1
 var FtpConfigurationInterface__sinit: i64 = 0;
 recursive fn FtpConfigurationInterface__clinit() -> i64 {
-    if FtpConfigurationInterface__sinit != 0 { return 0; }
+    if jexc != 0 || FtpConfigurationInterface__sinit != 0 { return 0; }
     FtpConfigurationInterface__sinit = 1;
     return 0;
 }

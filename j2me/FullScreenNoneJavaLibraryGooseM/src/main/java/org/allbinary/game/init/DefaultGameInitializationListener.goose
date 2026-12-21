@@ -19,9 +19,10 @@
 // jfield DefaultGameInitializationListener logUtil swtJOGLProcessor firstTime
 var DefaultGameInitializationListener__sinit: i64 = 0;
 recursive fn DefaultGameInitializationListener__clinit() -> i64 {
-    if DefaultGameInitializationListener__sinit != 0 { return 0; }
+    if jexc != 0 || DefaultGameInitializationListener__sinit != 0 { return 0; }
     DefaultGameInitializationListener__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DefaultGameInitializationListener__initFields(this: i64) -> i64 {
@@ -30,13 +31,14 @@ recursive fn DefaultGameInitializationListener__initFields(this: i64) -> i64 {
     DefaultGameInitializationListener__uset_swtJOGLProcessor(this, SWTJOGLProcessor__s_getInstance_0());
     if jexc != 0 { return 0; }
     DefaultGameInitializationListener__uset_firstTime(this, 1);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DefaultGameInitializationListener__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     DefaultGameInitializationListener__initFields(this);
+    if jexc != 0 { return 0; }
         var l_gameInitializedEventHandler: i64 = GameInitializedEventHandler__s_getInstance_0();
         if jexc != 0 { return 0; }
         jm_removeAllListeners_0(l_gameInitializedEventHandler);
@@ -47,18 +49,21 @@ recursive fn DefaultGameInitializationListener__init_0(this: i64) -> i64 {
 }
 recursive fn DefaultGameInitializationListener__new_0() -> i64 {
     DefaultGameInitializationListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DefaultGameInitializationListener, jsize_DefaultGameInitializationListener);
     DefaultGameInitializationListener__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn DefaultGameInitializationListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DefaultGameInitializationListener__m_onGameInitialized_1__pO(this: i64, p_gameInitializedEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameInitializedEvent: i64 = p_gameInitializedEvent;
         var l_ON_GAME_INITIALIZED: i64 = jr_str("onGameInitialized");
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
@@ -66,7 +71,8 @@ recursive fn DefaultGameInitializationListener__m_onGameInitialized_1__pO(this: 
         loop {
             jm_putF_3__hSOS(DefaultGameInitializationListener__uget_logUtil(this), jgetf_START(l_commonStrings), this, l_ON_GAME_INITIALIZED);
             if jexc != 0 { break; }
-            while jt(jnot(jm_isHolderCreated_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(this)))) {
+            loop {
+                let jcond_N77680: i64 = jnot(jm_isHolderCreated_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(this))); if jexc != 0 || !jt(jcond_N77680) { break; }
                 jm_putF_3__hSOS(DefaultGameInitializationListener__uget_logUtil(this), jgetf_UPDATE(l_commonStrings), this, l_ON_GAME_INITIALIZED);
                 if jexc != 0 { break; }
                 Thread__s_sleep_1__hI(20);
@@ -86,7 +92,7 @@ recursive fn DefaultGameInitializationListener__m_onGameInitialized_1__pO(this: 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(DefaultGameInitializationListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_ON_GAME_INITIALIZED, l_e);
+            jm_put_4__hSOSO(DefaultGameInitializationListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_ON_GAME_INITIALIZED, l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

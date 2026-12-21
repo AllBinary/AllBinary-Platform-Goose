@@ -20,12 +20,13 @@
 var TransformTemplateCustomizerUtil__sinit: i64 = 0;
 var TransformTemplateCustomizerUtil__sv_instance: i64 = 0;
 recursive fn TransformTemplateCustomizerUtil__sget_instance() -> i64 { TransformTemplateCustomizerUtil__clinit(); return TransformTemplateCustomizerUtil__sv_instance; }
-recursive fn TransformTemplateCustomizerUtil__sset_instance(v: i64) -> i64 { TransformTemplateCustomizerUtil__clinit(); TransformTemplateCustomizerUtil__sv_instance = v; return v; }
+recursive fn TransformTemplateCustomizerUtil__sset_instance(v: i64) -> i64 { TransformTemplateCustomizerUtil__clinit(); if jexc != 0 { return 0; } TransformTemplateCustomizerUtil__sv_instance = v; return v; }
 recursive fn TransformTemplateCustomizerUtil__clinit() -> i64 {
-    if TransformTemplateCustomizerUtil__sinit != 0 { return 0; }
+    if jexc != 0 || TransformTemplateCustomizerUtil__sinit != 0 { return 0; }
     TransformTemplateCustomizerUtil__sinit = 1;
     Object__clinit();
-    TransformTemplateCustomizerUtil__sv_instance = TransformTemplateCustomizerUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = TransformTemplateCustomizerUtil__new_0(); if jexc != 0 { return 0; } TransformTemplateCustomizerUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn TransformTemplateCustomizerUtil__initFields(this: i64) -> i64 {
@@ -35,13 +36,16 @@ recursive fn TransformTemplateCustomizerUtil__initFields(this: i64) -> i64 {
 }
 recursive fn TransformTemplateCustomizerUtil__s_getInstance_0() -> i64 {
     TransformTemplateCustomizerUtil__clinit();
+    if jexc != 0 { return 0; }
         return TransformTemplateCustomizerUtil__sget_instance();
     return 0;
 }
 recursive fn TransformTemplateCustomizerUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TransformTemplateCustomizerUtil__initFields(this);
+    if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_SPACE: i64 = jgetf_SPACE(CommonSeps__s_getInstance_0());
@@ -53,19 +57,24 @@ recursive fn TransformTemplateCustomizerUtil__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         TransformTemplateCustomizerUtil__uset_GLOBALS_NEW(this, jr_concat(GLOBALS2__sget_NEW(), l_SPACE));
         TransformTemplateCustomizerUtil__uset_GLOBALS_INSERT(this, jr_concat(jgetf_INSERT(l_commonStrings), l_SPACE));
+        if jexc != 0 { return 0; }
         TransformTemplateCustomizerUtil__uset_GLOBALS_DELETE(this, jr_concat(jgetf_DELETE(l_commonStrings), l_SPACE));
+        if jexc != 0 { return 0; }
         TransformTemplateCustomizerUtil__uset_GLOBALS_EDIT(this, jr_concat(GLOBALS2__sget_EDIT(), l_SPACE));
         TransformTemplateCustomizerUtil__uset_GLOBALS_UPDATE(this, jr_concat(jgetf_UPDATE(l_commonStrings), l_SPACE));
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformTemplateCustomizerUtil__new_0() -> i64 {
     TransformTemplateCustomizerUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TransformTemplateCustomizerUtil, jsize_TransformTemplateCustomizerUtil);
     TransformTemplateCustomizerUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS(this: i64, p_viewName: i64, p_storeName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_viewName: i64 = p_viewName;
     var l_storeName: i64 = p_storeName;
         var l_SPACE: i64 = jgetf_SPACE(CommonSeps__s_getInstance_0());
@@ -97,7 +106,9 @@ recursive fn TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS(this: i64
         var l_replace: i64 = 0;
         var l_rootViewName: i64 = jm_all_1__hS(l_replace, l_viewName);
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N72138: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72138) {
             jm_putF_3__hSOS(TransformTemplateCustomizerUtil__uget_logUtil(this), jr_concat(jr_str("RootViewName for ObjectConfig: "), l_rootViewName), this, jr_str("getPageNameHack"));
             if jexc != 0 { return 0; }
         }

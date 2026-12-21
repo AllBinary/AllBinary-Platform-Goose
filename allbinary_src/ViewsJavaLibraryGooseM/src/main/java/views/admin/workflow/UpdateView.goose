@@ -19,9 +19,10 @@
 // jfield UpdateView logUtil
 var UpdateView__sinit: i64 = 0;
 recursive fn UpdateView__clinit() -> i64 {
-    if UpdateView__sinit != 0 { return 0; }
+    if jexc != 0 || UpdateView__sinit != 0 { return 0; }
     UpdateView__sinit = 1;
     WorkFlowView__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpdateView__initFields(this: i64) -> i64 {
@@ -30,48 +31,57 @@ recursive fn UpdateView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UpdateView__init_1(this: i64, p_transformInfoInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
         WorkFlowView__init_1(this, l_transformInfoInterface);
         if jexc != 0 { return 0; }
         UpdateView__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpdateView__new_1(p_transformInfoInterface: i64) -> i64 {
     UpdateView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UpdateView, jsize_UpdateView);
     UpdateView__init_1(this, p_transformInfoInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UpdateView__m_isValid_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            return 1;
+            return Boolean__s_valueOf_1(1);
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(UpdateView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(UpdateView__uget_commonStrings(this)), l_e);
+            let jcond_N71337: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71337) {
+                jm_put_4__hSOSO(UpdateView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(UpdateView__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
-            return 0;
+            return Boolean__s_valueOf_1(0);
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpdateView__m_validationInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
-            return jm_toString_0(l_stringBuffer);
+            if true { let jrv: i64 = jm_toString_0(l_stringBuffer); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(UpdateView__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
+            let jcond_N71647: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71647) {
+                jm_put_4__hSOSO(UpdateView__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return jr_str("Error Getting Validation Info");
@@ -80,15 +90,18 @@ recursive fn UpdateView__m_validationInfo_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn UpdateView__m_toValidationInfoDoc_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn UpdateView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         return 0;
     return 0;
 }
 recursive fn UpdateView__m_getTransformInfoInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return WorkFlowView__m_getTransformInfoInterface_0(this);
     return 0;
 }

@@ -23,7 +23,7 @@
 // jabstract TextInterface getWidth_0
 var TextInterface__sinit: i64 = 0;
 recursive fn TextInterface__clinit() -> i64 {
-    if TextInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TextInterface__sinit != 0 { return 0; }
     TextInterface__sinit = 1;
     return 0;
 }

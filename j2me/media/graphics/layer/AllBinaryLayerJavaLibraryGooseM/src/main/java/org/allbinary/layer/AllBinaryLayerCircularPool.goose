@@ -18,28 +18,33 @@
 // jclass AllBinaryLayerCircularPool extends BaseCircularPool
 var AllBinaryLayerCircularPool__sinit: i64 = 0;
 recursive fn AllBinaryLayerCircularPool__clinit() -> i64 {
-    if AllBinaryLayerCircularPool__sinit != 0 { return 0; }
+    if jexc != 0 || AllBinaryLayerCircularPool__sinit != 0 { return 0; }
     AllBinaryLayerCircularPool__sinit = 1;
     BaseCircularPool__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryLayerCircularPool__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AllBinaryLayerCircularPool__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BaseCircularPool__init_0(this);
     if jexc != 0 { return 0; }
     AllBinaryLayerCircularPool__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryLayerCircularPool__new_0() -> i64 {
     AllBinaryLayerCircularPool__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AllBinaryLayerCircularPool, jsize_AllBinaryLayerCircularPool);
     AllBinaryLayerCircularPool__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI(this: i64, p_allbinaryLayerFactoryInterface: i64, p_total: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allbinaryLayerFactoryInterface: i64 = p_allbinaryLayerFactoryInterface;
     var l_total: i64 = p_total;
         AllBinaryLayerCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_total));
@@ -48,12 +53,12 @@ recursive fn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI
         if jexc != 0 { return 0; }
         if true {
             var l_localIndex: i64 = 0;
-            var jfirst_N66939 = true;
+            var jfirst_N66956 = true;
             loop {
-                if !jfirst_N66939 {
+                if !jfirst_N66956 {
                     l_localIndex = ji(l_localIndex + 1);
                 }
-                jfirst_N66939 = false;
+                jfirst_N66956 = false;
                 if !jt(jb(l_localIndex < l_total)) { break; }
             jr_aset(AllBinaryLayerCircularPool__uget_OBJECT_ARRAY(this), l_localIndex, jm_getInstance_0(l_allbinaryLayerFactoryInterface));
             if jexc != 0 { break; }

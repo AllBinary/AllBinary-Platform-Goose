@@ -32,7 +32,7 @@
 // jabstract GameCanvasRunnableInterface getType_0
 var GameCanvasRunnableInterface__sinit: i64 = 0;
 recursive fn GameCanvasRunnableInterface__clinit() -> i64 {
-    if GameCanvasRunnableInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GameCanvasRunnableInterface__sinit != 0 { return 0; }
     GameCanvasRunnableInterface__sinit = 1;
     return 0;
 }

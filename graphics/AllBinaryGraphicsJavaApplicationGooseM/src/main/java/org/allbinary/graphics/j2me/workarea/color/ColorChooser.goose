@@ -19,35 +19,40 @@
 // jfield ColorChooser jColorChooser1
 var ColorChooser__sinit: i64 = 0;
 recursive fn ColorChooser__clinit() -> i64 {
-    if ColorChooser__sinit != 0 { return 0; }
+    if jexc != 0 || ColorChooser__sinit != 0 { return 0; }
     ColorChooser__sinit = 1;
     JPanel__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ColorChooser__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ColorChooser__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     JPanel__init_0(this);
     if jexc != 0 { return 0; }
     ColorChooser__initFields(this);
+    if jexc != 0 { return 0; }
         jm_initComponents_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ColorChooser__new_0() -> i64 {
     ColorChooser__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ColorChooser, jsize_ColorChooser);
     ColorChooser__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ColorChooser__m_initComponents_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ColorChooser__uset_jColorChooser1(this, JColorChooser__new_0());
         if jexc != 0 { return 0; }
         ColorChooser__u_setLayout_1__hO(this, BorderLayout__new_0());
         if jexc != 0 { return 0; }
-        ColorChooser__u_add_2__hOU(this, ColorChooser__uget_jColorChooser1(this), BorderLayout__sget_CENTER());
+        ColorChooser__u_add_2__hOS(this, ColorChooser__uget_jColorChooser1(this), BorderLayout__sget_CENTER());
         if jexc != 0 { return 0; }
     return 0;
 }

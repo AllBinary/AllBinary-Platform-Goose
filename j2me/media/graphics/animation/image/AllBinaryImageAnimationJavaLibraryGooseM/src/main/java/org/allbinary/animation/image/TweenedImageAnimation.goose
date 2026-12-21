@@ -19,9 +19,10 @@
 // jfield TweenedImageAnimation image dx dy totalFrames circularIndexUtil anchor
 var TweenedImageAnimation__sinit: i64 = 0;
 recursive fn TweenedImageAnimation__clinit() -> i64 {
-    if TweenedImageAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || TweenedImageAnimation__sinit != 0 { return 0; }
     TweenedImageAnimation__sinit = 1;
     IndexedAnimation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TweenedImageAnimation__initFields(this: i64) -> i64 {
@@ -30,6 +31,7 @@ recursive fn TweenedImageAnimation__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TweenedImageAnimation__init_5(this: i64, p_image: i64, p_dx: i64, p_dy: i64, p_totalFrames: i64, p_animationBehavior: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
@@ -38,6 +40,7 @@ recursive fn TweenedImageAnimation__init_5(this: i64, p_image: i64, p_dx: i64, p
         IndexedAnimation__init_1(this, l_animationBehavior);
         if jexc != 0 { return 0; }
         TweenedImageAnimation__initFields(this);
+        if jexc != 0 { return 0; }
         TweenedImageAnimation__uset_image(this, l_image);
         TweenedImageAnimation__uset_dx(this, l_dx);
         TweenedImageAnimation__uset_dy(this, l_dy);
@@ -48,48 +51,58 @@ recursive fn TweenedImageAnimation__init_5(this: i64, p_image: i64, p_dx: i64, p
 }
 recursive fn TweenedImageAnimation__new_5(p_image: i64, p_dx: i64, p_dy: i64, p_totalFrames: i64, p_animationBehavior: i64) -> i64 {
     TweenedImageAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TweenedImageAnimation, jsize_TweenedImageAnimation);
     TweenedImageAnimation__init_5(this, p_image, p_dx, p_dy, p_totalFrames, p_animationBehavior);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TweenedImageAnimation__m_getAnimationSize_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getSize_0(this);
     return 0;
 }
 recursive fn TweenedImageAnimation__m_nextFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_next_0(TweenedImageAnimation__uget_circularIndexUtil(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TweenedImageAnimation__m_previousFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_previous_0(TweenedImageAnimation__uget_circularIndexUtil(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TweenedImageAnimation__m_setFrame_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         jm_setIndex_1__hI(TweenedImageAnimation__uget_circularIndexUtil(this), l_index);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TweenedImageAnimation__m_getFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getIndex_0(TweenedImageAnimation__uget_circularIndexUtil(this));
     return 0;
 }
 recursive fn TweenedImageAnimation__m_getSize_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TweenedImageAnimation__uget_totalFrames(this);
     return 0;
 }
 recursive fn TweenedImageAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sequence: i64 = p_sequence;
     return 0;
 }
 recursive fn TweenedImageAnimation__m_getSequence_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PrimitiveIntUtil__s_getArrayInstance_0();
     return 0;
 }
 recursive fn TweenedImageAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -102,11 +115,13 @@ recursive fn TweenedImageAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64
     return 0;
 }
 recursive fn TweenedImageAnimation__m_close_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), TweenedImageAnimation__uget_image(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TweenedImageAnimation__m_finalize_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), TweenedImageAnimation__uget_image(this));
         if jexc != 0 { return 0; }
     return 0;

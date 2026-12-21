@@ -19,25 +19,27 @@
 // jfield HighScores orderedHighScoresList name heading columnOneHeading columnTwoHeading
 var HighScores__sinit: i64 = 0;
 recursive fn HighScores__clinit() -> i64 {
-    if HighScores__sinit != 0 { return 0; }
+    if jexc != 0 || HighScores__sinit != 0 { return 0; }
     HighScores__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScores__initFields(this: i64) -> i64 {
     HighScores__uset_orderedHighScoresList(this, BasicArrayListD__new_0());
     if jexc != 0 { return 0; }
     HighScores__uset_columnOneHeading(this, jr_str("Name"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScores__init_3(this: i64, p_name: i64, p_heading: i64, p_columnTwoHeading: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     var l_heading: i64 = p_heading;
     var l_columnTwoHeading: i64 = p_columnTwoHeading;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HighScores__initFields(this);
+    if jexc != 0 { return 0; }
         HighScores__uset_name(this, l_name);
         HighScores__uset_heading(this, l_heading);
         HighScores__uset_columnTwoHeading(this, l_columnTwoHeading);
@@ -45,52 +47,63 @@ recursive fn HighScores__init_3(this: i64, p_name: i64, p_heading: i64, p_column
 }
 recursive fn HighScores__new_3(p_name: i64, p_heading: i64, p_columnTwoHeading: i64) -> i64 {
     HighScores__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HighScores, jsize_HighScores);
     HighScores__init_3(this, p_name, p_heading, p_columnTwoHeading);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HighScores__m_setList_1__pO(this: i64, p_orderedHighScoresList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_orderedHighScoresList: i64 = p_orderedHighScoresList;
         HighScores__uset_orderedHighScoresList(this, l_orderedHighScoresList);
     return 0;
 }
 recursive fn HighScores__m_getList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HighScores__uget_orderedHighScoresList(this);
     return 0;
 }
 recursive fn HighScores__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HighScores__uget_name(this);
     return 0;
 }
 recursive fn HighScores__m_getTotal_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_size_0(jm_getList_0(this));
     return 0;
 }
 recursive fn HighScores__m_addHighScore_1__pO(this: i64, p_newHighScore: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_newHighScore: i64 = p_newHighScore;
         jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScores__m_getHeading_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HighScores__uget_heading(this);
     return 0;
 }
 recursive fn HighScores__m_getColumnOneHeading_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HighScores__uget_columnOneHeading(this);
     return 0;
 }
 recursive fn HighScores__m_getColumnTwoHeading_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HighScores__uget_columnTwoHeading(this);
     return 0;
 }
 recursive fn HighScores__m_isBestScore_1__pO(this: i64, p_newHighScore: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_newHighScore: i64 = p_newHighScore;
         return 0;
     return 0;
 }
 recursive fn HighScores__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str("HighScores: "));

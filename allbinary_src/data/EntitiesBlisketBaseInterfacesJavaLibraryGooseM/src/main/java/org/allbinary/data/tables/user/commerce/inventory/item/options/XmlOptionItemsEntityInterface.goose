@@ -21,7 +21,7 @@
 // jabstract XmlOptionItemsEntityInterface update_1
 var XmlOptionItemsEntityInterface__sinit: i64 = 0;
 recursive fn XmlOptionItemsEntityInterface__clinit() -> i64 {
-    if XmlOptionItemsEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || XmlOptionItemsEntityInterface__sinit != 0 { return 0; }
     XmlOptionItemsEntityInterface__sinit = 1;
     return 0;
 }

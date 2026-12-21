@@ -19,11 +19,12 @@
 var AdminConfigurationData__sinit: i64 = 0;
 var AdminConfigurationData__sv_CONTEXTNAME: i64 = 0;
 recursive fn AdminConfigurationData__sget_CONTEXTNAME() -> i64 { AdminConfigurationData__clinit(); return AdminConfigurationData__sv_CONTEXTNAME; }
-recursive fn AdminConfigurationData__sset_CONTEXTNAME(v: i64) -> i64 { AdminConfigurationData__clinit(); AdminConfigurationData__sv_CONTEXTNAME = v; return v; }
+recursive fn AdminConfigurationData__sset_CONTEXTNAME(v: i64) -> i64 { AdminConfigurationData__clinit(); if jexc != 0 { return 0; } AdminConfigurationData__sv_CONTEXTNAME = v; return v; }
 recursive fn AdminConfigurationData__clinit() -> i64 {
-    if AdminConfigurationData__sinit != 0 { return 0; }
+    if jexc != 0 || AdminConfigurationData__sinit != 0 { return 0; }
     AdminConfigurationData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     AdminConfigurationData__sv_CONTEXTNAME = jr_str("Admin");
     return 0;
 }
@@ -31,12 +32,14 @@ recursive fn AdminConfigurationData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AdminConfigurationData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return AdminConfigurationData__initFields(this);
 }
 recursive fn AdminConfigurationData__new_0() -> i64 {
     AdminConfigurationData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdminConfigurationData, jsize_AdminConfigurationData);
     AdminConfigurationData__init_0(this);
     if jexc != 0 { return 0; }

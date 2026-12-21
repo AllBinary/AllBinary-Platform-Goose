@@ -19,7 +19,7 @@
 // jabstract AllBinarySensorListener onSensorChange_0
 var AllBinarySensorListener__sinit: i64 = 0;
 recursive fn AllBinarySensorListener__clinit() -> i64 {
-    if AllBinarySensorListener__sinit != 0 { return 0; }
+    if jexc != 0 || AllBinarySensorListener__sinit != 0 { return 0; }
     AllBinarySensorListener__sinit = 1;
     return 0;
 }

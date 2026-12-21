@@ -19,9 +19,10 @@
 // jfield GeographicMapCellPositionTracking currentGeographicMapCellPosition previousGeographicMapCellPosition newGeographicMapCellPosition currentCellType
 var GeographicMapCellPositionTracking__sinit: i64 = 0;
 recursive fn GeographicMapCellPositionTracking__clinit() -> i64 {
-    if GeographicMapCellPositionTracking__sinit != 0 { return 0; }
+    if jexc != 0 || GeographicMapCellPositionTracking__sinit != 0 { return 0; }
     GeographicMapCellPositionTracking__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GeographicMapCellPositionTracking__initFields(this: i64) -> i64 {
@@ -36,19 +37,23 @@ recursive fn GeographicMapCellPositionTracking__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GeographicMapCellPositionTracking__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GeographicMapCellPositionTracking__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GeographicMapCellPositionTracking__new_0() -> i64 {
     GeographicMapCellPositionTracking__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GeographicMapCellPositionTracking, jsize_GeographicMapCellPositionTracking);
     GeographicMapCellPositionTracking__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(this: i64, p_geographicMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMap: i64 = p_geographicMap;
         var l_geographicMapCellPosition: i64 = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this);
         if jt(jb(l_geographicMapCellPosition != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this))) {
@@ -59,9 +64,12 @@ recursive fn GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(t
     return 0;
 }
 recursive fn GeographicMapCellPositionTracking__m_updateStart_2__pOO(this: i64, p_gameCanvasInterface: i64, p_layer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameCanvasInterface: i64 = p_gameCanvasInterface;
     var l_layer: i64 = p_layer;
-        if jt(jb(l_gameCanvasInterface != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())) {
+        let jcond_N70617: i64 = jb(l_gameCanvasInterface != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70617) {
             var l_geographicMapCompositeInterface: i64 = jm_getLayerManager_0(l_gameCanvasInterface);
             if jexc != 0 { return 0; }
             var l_geographicMapInterface: i64 = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0);
@@ -77,6 +85,7 @@ recursive fn GeographicMapCellPositionTracking__m_updateStart_2__pOO(this: i64, 
     return 0;
 }
 recursive fn GeographicMapCellPositionTracking__m_updateEnd_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if jt(jb(GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this) != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this))) {
             GeographicMapCellPositionTracking__uset_previousGeographicMapCellPosition(this, GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this));
             return 1;
@@ -85,10 +94,12 @@ recursive fn GeographicMapCellPositionTracking__m_updateEnd_0(this: i64) -> i64 
     return 0;
 }
 recursive fn GeographicMapCellPositionTracking__m_getPreviousGeographicMapCellPosition_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this);
     return 0;
 }
 recursive fn GeographicMapCellPositionTracking__m_getCurrentGeographicMapCellPosition_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this);
     return 0;
 }

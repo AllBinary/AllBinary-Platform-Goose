@@ -19,18 +19,21 @@
 // jfield BasicOptionItemsTag propertiesHashMap
 var BasicOptionItemsTag__sinit: i64 = 0;
 recursive fn BasicOptionItemsTag__clinit() -> i64 {
-    if BasicOptionItemsTag__sinit != 0 { return 0; }
+    if jexc != 0 || BasicOptionItemsTag__sinit != 0 { return 0; }
     BasicOptionItemsTag__sinit = 1;
     TableTag__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicOptionItemsTag__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicOptionItemsTag__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     TableTag__init_0(this);
     if jexc != 0 { return 0; }
     BasicOptionItemsTag__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setTagHelperFactory_1__hO(this, BasicOptionItemsHelperFactory__new_0());
         if jexc != 0 { return 0; }
         jm_setTagRequestHelperFactory_1__hO(this, BasicOptionItemsRequestHelperFactory__new_0());
@@ -39,6 +42,7 @@ recursive fn BasicOptionItemsTag__init_0(this: i64) -> i64 {
 }
 recursive fn BasicOptionItemsTag__new_0() -> i64 {
     BasicOptionItemsTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicOptionItemsTag, jsize_BasicOptionItemsTag);
     BasicOptionItemsTag__init_0(this);
     if jexc != 0 { return 0; }

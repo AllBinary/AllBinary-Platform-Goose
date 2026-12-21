@@ -19,15 +19,17 @@
 // jfield AdjustedSpriteIndexedAnimation dx dy
 var AdjustedSpriteIndexedAnimation__sinit: i64 = 0;
 recursive fn AdjustedSpriteIndexedAnimation__clinit() -> i64 {
-    if AdjustedSpriteIndexedAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || AdjustedSpriteIndexedAnimation__sinit != 0 { return 0; }
     AdjustedSpriteIndexedAnimation__sinit = 1;
     SpriteIndexedAnimation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdjustedSpriteIndexedAnimation__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AdjustedSpriteIndexedAnimation__init_6(this: i64, p_sprite: i64, p_image: i64, p_basicColorArray: i64, p_dx: i64, p_dy: i64, p_animationBehavior: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sprite: i64 = p_sprite;
     var l_image: i64 = p_image;
     var l_basicColorArray: i64 = p_basicColorArray;
@@ -37,18 +39,21 @@ recursive fn AdjustedSpriteIndexedAnimation__init_6(this: i64, p_sprite: i64, p_
         SpriteIndexedAnimation__init_4(this, l_sprite, l_image, l_basicColorArray, l_animationBehavior);
         if jexc != 0 { return 0; }
         AdjustedSpriteIndexedAnimation__initFields(this);
+        if jexc != 0 { return 0; }
         AdjustedSpriteIndexedAnimation__uset_dx(this, l_dx);
         AdjustedSpriteIndexedAnimation__uset_dy(this, l_dy);
     return 0;
 }
 recursive fn AdjustedSpriteIndexedAnimation__new_6(p_sprite: i64, p_image: i64, p_basicColorArray: i64, p_dx: i64, p_dy: i64, p_animationBehavior: i64) -> i64 {
     AdjustedSpriteIndexedAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdjustedSpriteIndexedAnimation, jsize_AdjustedSpriteIndexedAnimation);
     AdjustedSpriteIndexedAnimation__init_6(this, p_sprite, p_image, p_basicColorArray, p_dx, p_dy, p_animationBehavior);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this: i64, p_graphics: i64, p_frame: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_frame: i64 = p_frame;
     var l_x: i64 = p_x;
@@ -62,6 +67,7 @@ recursive fn AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this: i64, p_
     return 0;
 }
 recursive fn AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this: i64, p_g: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_g: i64 = p_g;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -72,6 +78,7 @@ recursive fn AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this: i64, p_g: i
     return 0;
 }
 recursive fn AdjustedSpriteIndexedAnimation__m_paint_1__pO(this: i64, p_g: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_g: i64 = p_g;
         jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), AdjustedSpriteIndexedAnimation__uget_dx(this), AdjustedSpriteIndexedAnimation__uget_dy(this));
         if jexc != 0 { return 0; }

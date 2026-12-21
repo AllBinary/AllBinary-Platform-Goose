@@ -18,21 +18,24 @@
 // jclass CommandCurrentSelectionFormFactory extends Object
 var CommandCurrentSelectionFormFactory__sinit: i64 = 0;
 recursive fn CommandCurrentSelectionFormFactory__clinit() -> i64 {
-    if CommandCurrentSelectionFormFactory__sinit != 0 { return 0; }
+    if jexc != 0 || CommandCurrentSelectionFormFactory__sinit != 0 { return 0; }
     CommandCurrentSelectionFormFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CommandCurrentSelectionFormFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CommandCurrentSelectionFormFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return CommandCurrentSelectionFormFactory__initFields(this);
 }
 recursive fn CommandCurrentSelectionFormFactory__new_0() -> i64 {
     CommandCurrentSelectionFormFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CommandCurrentSelectionFormFactory, jsize_CommandCurrentSelectionFormFactory);
     CommandCurrentSelectionFormFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn CommandCurrentSelectionFormFactory__new_0() -> i64 {
 }
 recursive fn CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO(p_title: i64, p_items: i64, p_rectangle: i64, p_formType: i64, p_border: i64, p_moveForSmallScreen: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
     CommandCurrentSelectionFormFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_title: i64 = p_title;
     var l_items: i64 = p_items;
     var l_rectangle: i64 = p_rectangle;
@@ -48,7 +52,9 @@ recursive fn CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO(p_ti
     var l_moveForSmallScreen: i64 = p_moveForSmallScreen;
     var l_backgroundBasicColor: i64 = p_backgroundBasicColor;
     var l_foregroundBasicColor: i64 = p_foregroundBasicColor;
-        if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_TOUCH_ENABLED(TouchFeatureFactory__s_getInstance_0()))) {
+        let jcond_N73165: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_TOUCH_ENABLED(TouchFeatureFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N73165) {
             var l_scrollSelectionForm: i64 = CommandCurrentSelectionForm__new_6(l_title, l_items, l_border, l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor);
             if jexc != 0 { return 0; }
             jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType);

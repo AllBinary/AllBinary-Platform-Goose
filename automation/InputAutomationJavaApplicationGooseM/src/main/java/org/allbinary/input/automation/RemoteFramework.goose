@@ -21,7 +21,7 @@
 // jabstract RemoteFramework getSystemProperties_1
 var RemoteFramework__sinit: i64 = 0;
 recursive fn RemoteFramework__clinit() -> i64 {
-    if RemoteFramework__sinit != 0 { return 0; }
+    if jexc != 0 || RemoteFramework__sinit != 0 { return 0; }
     RemoteFramework__sinit = 1;
     return 0;
 }

@@ -19,9 +19,10 @@
 // jfield AdjustedImageArrayRotationAnimation dx dy
 var AdjustedImageArrayRotationAnimation__sinit: i64 = 0;
 recursive fn AdjustedImageArrayRotationAnimation__clinit() -> i64 {
-    if AdjustedImageArrayRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || AdjustedImageArrayRotationAnimation__sinit != 0 { return 0; }
     AdjustedImageArrayRotationAnimation__sinit = 1;
     ImageArrayRotationAnimation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdjustedImageArrayRotationAnimation__initFields(this: i64) -> i64 {
@@ -29,6 +30,7 @@ recursive fn AdjustedImageArrayRotationAnimation__initFields(this: i64) -> i64 {
 }
 recursive fn AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__pOO(p_anyType: i64, p_animationBehavior: i64) -> i64 {
     AdjustedImageArrayRotationAnimation__clinit();
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
     var l_animationBehavior: i64 = p_animationBehavior;
         var l_imageRotationAnimationInfo: i64 = l_anyType;
@@ -37,6 +39,7 @@ recursive fn AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRota
 }
 recursive fn AdjustedImageArrayRotationAnimation__s_createAnimation_4__pAOIO(p_imageArray: i64, p_angleInfo: i64, p_totalAngle: i64, p_animationBehavior: i64) -> i64 {
     AdjustedImageArrayRotationAnimation__clinit();
+    if jexc != 0 { return 0; }
     var l_imageArray: i64 = p_imageArray;
     var l_angleInfo: i64 = p_angleInfo;
     var l_totalAngle: i64 = p_totalAngle;
@@ -45,6 +48,7 @@ recursive fn AdjustedImageArrayRotationAnimation__s_createAnimation_4__pAOIO(p_i
     return 0;
 }
 recursive fn AdjustedImageArrayRotationAnimation__init_6(this: i64, p_imageArray: i64, p_angleInfo: i64, p_totalAngle: i64, p_dx: i64, p_dy: i64, p_animationBehavior: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageArray: i64 = p_imageArray;
     var l_angleInfo: i64 = p_angleInfo;
     var l_totalAngle: i64 = p_totalAngle;
@@ -54,18 +58,21 @@ recursive fn AdjustedImageArrayRotationAnimation__init_6(this: i64, p_imageArray
         ImageArrayRotationAnimation__init_4(this, l_imageArray, l_angleInfo, l_totalAngle, l_animationBehavior);
         if jexc != 0 { return 0; }
         AdjustedImageArrayRotationAnimation__initFields(this);
+        if jexc != 0 { return 0; }
         jm_init_2__hII(this, l_dx, l_dy);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdjustedImageArrayRotationAnimation__new_6(p_imageArray: i64, p_angleInfo: i64, p_totalAngle: i64, p_dx: i64, p_dy: i64, p_animationBehavior: i64) -> i64 {
     AdjustedImageArrayRotationAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdjustedImageArrayRotationAnimation, jsize_AdjustedImageArrayRotationAnimation);
     AdjustedImageArrayRotationAnimation__init_6(this, p_imageArray, p_angleInfo, p_totalAngle, p_dx, p_dy, p_animationBehavior);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdjustedImageArrayRotationAnimation__m_init_2__pII(this: i64, p_dx: i64, p_dy: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
         jm_setDx_1__hI(this, l_dx);
@@ -75,6 +82,7 @@ recursive fn AdjustedImageArrayRotationAnimation__m_init_2__pII(this: i64, p_dx:
     return 0;
 }
 recursive fn AdjustedImageArrayRotationAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -83,20 +91,24 @@ recursive fn AdjustedImageArrayRotationAnimation__m_paintXY_3__pOII(this: i64, p
     return 0;
 }
 recursive fn AdjustedImageArrayRotationAnimation__m_setDx_1__pI(this: i64, p_dx: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_dx: i64 = p_dx;
         AdjustedImageArrayRotationAnimation__uset_dx(this, l_dx);
     return 0;
 }
 recursive fn AdjustedImageArrayRotationAnimation__m_getDx_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdjustedImageArrayRotationAnimation__uget_dx(this);
     return 0;
 }
 recursive fn AdjustedImageArrayRotationAnimation__m_setDy_1__pI(this: i64, p_dy: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_dy: i64 = p_dy;
         AdjustedImageArrayRotationAnimation__uset_dy(this, l_dy);
     return 0;
 }
 recursive fn AdjustedImageArrayRotationAnimation__m_getDy_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdjustedImageArrayRotationAnimation__uget_dy(this);
     return 0;
 }

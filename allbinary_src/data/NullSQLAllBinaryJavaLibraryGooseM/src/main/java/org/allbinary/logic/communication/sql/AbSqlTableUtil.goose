@@ -20,17 +20,17 @@
 var AbSqlTableUtil__sinit: i64 = 0;
 var AbSqlTableUtil__sv_instance: i64 = 0;
 recursive fn AbSqlTableUtil__sget_instance() -> i64 { AbSqlTableUtil__clinit(); return AbSqlTableUtil__sv_instance; }
-recursive fn AbSqlTableUtil__sset_instance(v: i64) -> i64 { AbSqlTableUtil__clinit(); AbSqlTableUtil__sv_instance = v; return v; }
+recursive fn AbSqlTableUtil__sset_instance(v: i64) -> i64 { AbSqlTableUtil__clinit(); if jexc != 0 { return 0; } AbSqlTableUtil__sv_instance = v; return v; }
 recursive fn AbSqlTableUtil__clinit() -> i64 {
-    if AbSqlTableUtil__sinit != 0 { return 0; }
+    if jexc != 0 || AbSqlTableUtil__sinit != 0 { return 0; }
     AbSqlTableUtil__sinit = 1;
     Object__clinit();
-    AbSqlTableUtil__sv_instance = AbSqlTableUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = AbSqlTableUtil__new_0(); if jexc != 0 { return 0; } AbSqlTableUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn AbSqlTableUtil__initFields(this: i64) -> i64 {
     AbSqlTableUtil__uset_TABLE_LABEL(this, jr_str("Table: "));
-    if jexc != 0 { return 0; }
     AbSqlTableUtil__uset_stringUtil(this, StringUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     AbSqlTableUtil__uset_commonStrings(this, CommonStrings__s_getInstance_0());
@@ -42,12 +42,14 @@ recursive fn AbSqlTableUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AbSqlTableUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return AbSqlTableUtil__initFields(this);
 }
 recursive fn AbSqlTableUtil__new_0() -> i64 {
     AbSqlTableUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AbSqlTableUtil, jsize_AbSqlTableUtil);
     AbSqlTableUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -55,10 +57,12 @@ recursive fn AbSqlTableUtil__new_0() -> i64 {
 }
 recursive fn AbSqlTableUtil__s_getInstance_0() -> i64 {
     AbSqlTableUtil__clinit();
+    if jexc != 0 { return 0; }
         return AbSqlTableUtil__sget_instance();
     return 0;
 }
 recursive fn AbSqlTableUtil__m_backupTable_1__pO(this: i64, p_abSqlTable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abSqlTable: i64 = p_abSqlTable;
         var l_tableName: i64 = jm_getTableName_0(l_abSqlTable);
         if jexc != 0 { return 0; }
@@ -66,6 +70,7 @@ recursive fn AbSqlTableUtil__m_backupTable_1__pO(this: i64, p_abSqlTable: i64) -
     return 0;
 }
 recursive fn AbSqlTableUtil__m_restoreTable_2__pOO(this: i64, p_abSqlTable: i64, p_portion: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abSqlTable: i64 = p_abSqlTable;
     var l_portion: i64 = p_portion;
         var l_tableName: i64 = jm_getTableName_0(l_abSqlTable);

@@ -19,7 +19,7 @@
 // jabstract RequestMapInterface getRequestHashMap_0
 var RequestMapInterface__sinit: i64 = 0;
 recursive fn RequestMapInterface__clinit() -> i64 {
-    if RequestMapInterface__sinit != 0 { return 0; }
+    if jexc != 0 || RequestMapInterface__sinit != 0 { return 0; }
     RequestMapInterface__sinit = 1;
     return 0;
 }

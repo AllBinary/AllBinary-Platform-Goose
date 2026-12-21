@@ -6,7 +6,7 @@
 // jabstract ServiceReference getPropertyKeys_0
 var ServiceReference__sinit: i64 = 0;
 recursive fn ServiceReference__clinit() -> i64 {
-    if ServiceReference__sinit != 0 { return 0; }
+    if jexc != 0 || ServiceReference__sinit != 0 { return 0; }
     ServiceReference__sinit = 1;
     return 0;
 }

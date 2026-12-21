@@ -19,9 +19,10 @@
 // jfield GameCanvasInputProcessor logUtil allBinaryGameCanvas downGameKeyEventHandler upGameKeyEventHandler downKeyEventHandler smallIntegerSingletonFactory inputToGameKeyMapping NONE gameKeyEventFactory
 var GameCanvasInputProcessor__sinit: i64 = 0;
 recursive fn GameCanvasInputProcessor__clinit() -> i64 {
-    if GameCanvasInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || GameCanvasInputProcessor__sinit != 0 { return 0; }
     GameCanvasInputProcessor__sinit = 1;
     InputProcessor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameCanvasInputProcessor__initFields(this: i64) -> i64 {
@@ -44,10 +45,12 @@ recursive fn GameCanvasInputProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameCanvasInputProcessor__init_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     InputProcessor__init_0(this);
     if jexc != 0 { return 0; }
     GameCanvasInputProcessor__initFields(this);
+    if jexc != 0 { return 0; }
         GameCanvasInputProcessor__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas);
         jm_init_1__hO(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this), GameCanvasInputProcessor__uget_allBinaryGameCanvas(this));
         if jexc != 0 { return 0; }
@@ -55,12 +58,14 @@ recursive fn GameCanvasInputProcessor__init_1(this: i64, p_allBinaryGameCanvas: 
 }
 recursive fn GameCanvasInputProcessor__new_1(p_allBinaryGameCanvas: i64) -> i64 {
     GameCanvasInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameCanvasInputProcessor, jsize_GameCanvasInputProcessor);
     GameCanvasInputProcessor__init_1(this, p_allBinaryGameCanvas);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GameCanvasInputProcessor__m_keyPressedByDevice_2__pII(this: i64, p_keyCode: i64, p_deviceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
         loop {
@@ -88,13 +93,14 @@ recursive fn GameCanvasInputProcessor__m_keyPressedByDevice_2__pII(this: i64, p_
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(GameCanvasInputProcessor__uget_logUtil(this), jr_str("Key Event Error"), this, jgetf_ADD_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this)), l_e);
+            jm_put_4__hSOSO(GameCanvasInputProcessor__uget_logUtil(this), jr_str("Key Event Error"), this, jgetf_ADD_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this: i64, p_canvas: i64, p_keyCode: i64, p_deviceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_canvas: i64 = p_canvas;
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
@@ -103,6 +109,7 @@ recursive fn GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this: i64, 
     return 0;
 }
 recursive fn GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ(this: i64, p_canvas: i64, p_keyCode: i64, p_deviceId: i64, p_repeated: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_canvas: i64 = p_canvas;
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
@@ -127,7 +134,7 @@ recursive fn GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ(this: i64, 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(GameCanvasInputProcessor__uget_logUtil(this), jr_str("Key Event Error"), this, jgetf_REMOVE_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this)), l_e);
+            jm_put_4__hSOSO(GameCanvasInputProcessor__uget_logUtil(this), jr_str("Key Event Error"), this, jgetf_REMOVE_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

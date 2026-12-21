@@ -28,7 +28,7 @@
 // jabstract MotionGestureEventListener released_1
 var MotionGestureEventListener__sinit: i64 = 0;
 recursive fn MotionGestureEventListener__clinit() -> i64 {
-    if MotionGestureEventListener__sinit != 0 { return 0; }
+    if jexc != 0 || MotionGestureEventListener__sinit != 0 { return 0; }
     MotionGestureEventListener__sinit = 1;
     return 0;
 }

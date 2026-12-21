@@ -30,7 +30,7 @@
 // jabstract WorkAreaJPanelInterface toDocument_0
 var WorkAreaJPanelInterface__sinit: i64 = 0;
 recursive fn WorkAreaJPanelInterface__clinit() -> i64 {
-    if WorkAreaJPanelInterface__sinit != 0 { return 0; }
+    if jexc != 0 || WorkAreaJPanelInterface__sinit != 0 { return 0; }
     WorkAreaJPanelInterface__sinit = 1;
     return 0;
 }

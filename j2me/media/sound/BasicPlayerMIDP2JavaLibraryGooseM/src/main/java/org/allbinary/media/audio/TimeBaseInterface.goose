@@ -20,7 +20,7 @@
 // jabstract TimeBaseInterface setTimeBase_1
 var TimeBaseInterface__sinit: i64 = 0;
 recursive fn TimeBaseInterface__clinit() -> i64 {
-    if TimeBaseInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TimeBaseInterface__sinit != 0 { return 0; }
     TimeBaseInterface__sinit = 1;
     return 0;
 }

@@ -19,41 +19,45 @@
 var ChangedPixelsUtil__sinit: i64 = 0;
 var ChangedPixelsUtil__sv_START_X: i64 = 0;
 recursive fn ChangedPixelsUtil__sget_START_X() -> i64 { ChangedPixelsUtil__clinit(); return ChangedPixelsUtil__sv_START_X; }
-recursive fn ChangedPixelsUtil__sset_START_X(v: i64) -> i64 { ChangedPixelsUtil__clinit(); ChangedPixelsUtil__sv_START_X = v; return v; }
+recursive fn ChangedPixelsUtil__sset_START_X(v: i64) -> i64 { ChangedPixelsUtil__clinit(); if jexc != 0 { return 0; } ChangedPixelsUtil__sv_START_X = v; return v; }
 var ChangedPixelsUtil__sv_START_Y: i64 = 0;
 recursive fn ChangedPixelsUtil__sget_START_Y() -> i64 { ChangedPixelsUtil__clinit(); return ChangedPixelsUtil__sv_START_Y; }
-recursive fn ChangedPixelsUtil__sset_START_Y(v: i64) -> i64 { ChangedPixelsUtil__clinit(); ChangedPixelsUtil__sv_START_Y = v; return v; }
+recursive fn ChangedPixelsUtil__sset_START_Y(v: i64) -> i64 { ChangedPixelsUtil__clinit(); if jexc != 0 { return 0; } ChangedPixelsUtil__sv_START_Y = v; return v; }
 var ChangedPixelsUtil__sv_OFFSET: i64 = 0;
 recursive fn ChangedPixelsUtil__sget_OFFSET() -> i64 { ChangedPixelsUtil__clinit(); return ChangedPixelsUtil__sv_OFFSET; }
-recursive fn ChangedPixelsUtil__sset_OFFSET(v: i64) -> i64 { ChangedPixelsUtil__clinit(); ChangedPixelsUtil__sv_OFFSET = v; return v; }
+recursive fn ChangedPixelsUtil__sset_OFFSET(v: i64) -> i64 { ChangedPixelsUtil__clinit(); if jexc != 0 { return 0; } ChangedPixelsUtil__sv_OFFSET = v; return v; }
 var ChangedPixelsUtil__sv_SCAN_SIZE: i64 = 0;
 recursive fn ChangedPixelsUtil__sget_SCAN_SIZE() -> i64 { ChangedPixelsUtil__clinit(); return ChangedPixelsUtil__sv_SCAN_SIZE; }
-recursive fn ChangedPixelsUtil__sset_SCAN_SIZE(v: i64) -> i64 { ChangedPixelsUtil__clinit(); ChangedPixelsUtil__sv_SCAN_SIZE = v; return v; }
+recursive fn ChangedPixelsUtil__sset_SCAN_SIZE(v: i64) -> i64 { ChangedPixelsUtil__clinit(); if jexc != 0 { return 0; } ChangedPixelsUtil__sv_SCAN_SIZE = v; return v; }
 var ChangedPixelsUtil__sv_CLEAR_INT_ARRAY: i64 = 0;
 recursive fn ChangedPixelsUtil__sget_CLEAR_INT_ARRAY() -> i64 { ChangedPixelsUtil__clinit(); return ChangedPixelsUtil__sv_CLEAR_INT_ARRAY; }
-recursive fn ChangedPixelsUtil__sset_CLEAR_INT_ARRAY(v: i64) -> i64 { ChangedPixelsUtil__clinit(); ChangedPixelsUtil__sv_CLEAR_INT_ARRAY = v; return v; }
+recursive fn ChangedPixelsUtil__sset_CLEAR_INT_ARRAY(v: i64) -> i64 { ChangedPixelsUtil__clinit(); if jexc != 0 { return 0; } ChangedPixelsUtil__sv_CLEAR_INT_ARRAY = v; return v; }
 recursive fn ChangedPixelsUtil__clinit() -> i64 {
-    if ChangedPixelsUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ChangedPixelsUtil__sinit != 0 { return 0; }
     ChangedPixelsUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     ChangedPixelsUtil__sv_START_X = 0;
     ChangedPixelsUtil__sv_START_Y = 0;
     ChangedPixelsUtil__sv_OFFSET = 0;
     ChangedPixelsUtil__sv_SCAN_SIZE = 0;
-    ChangedPixelsUtil__sv_CLEAR_INT_ARRAY = jr_newArray(ji(1800 * 1600));
+    if true { let jv: i64 = jr_newArray(ji(1800 * 1600)); if jexc != 0 { return 0; } ChangedPixelsUtil__sv_CLEAR_INT_ARRAY = jv; }
     return 0;
 }
 recursive fn ChangedPixelsUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ChangedPixelsUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ChangedPixelsUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ChangedPixelsUtil__new_0() -> i64 {
     ChangedPixelsUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ChangedPixelsUtil, jsize_ChangedPixelsUtil);
     ChangedPixelsUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -61,11 +65,12 @@ recursive fn ChangedPixelsUtil__new_0() -> i64 {
 }
 recursive fn ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO(p_imageComparisonInfo: i64) -> i64 {
     ChangedPixelsUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_imageComparisonInfo: i64 = p_imageComparisonInfo;
         var l_bufferedImageCacheables: i64 = 0;
         var l_originalBufferedImage: i64 = jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 0);
         if jexc != 0 { return 0; }
-        l_bufferedImageCacheables = jr_newArray(2);
+        jasg(l_bufferedImageCacheables, jr_newArray(2));
         if jexc != 0 { return 0; }
         var l_bufferedImageInfo: i64 = BufferedImageInfoFactory__s_getInstance_3__hIII(jgetf_imageWidth(l_imageComparisonInfo), jgetf_imageHeight(l_imageComparisonInfo), jm_getType_0(l_originalBufferedImage));
         if jexc != 0 { return 0; }
@@ -73,13 +78,13 @@ recursive fn ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO(p_image
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68472 = true;
+            var jfirst_N68527 = true;
             loop {
-                if !jfirst_N68472 {
+                if !jfirst_N68527 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68472 = false;
-                if !jt(jb(l_index < jr_alen(l_bufferedImageCacheables))) { break; }
+                jfirst_N68527 = false;
+                let jcond_N68840: i64 = jb(l_index < jr_alen(l_bufferedImageCacheables)); if jexc != 0 || !jt(jcond_N68840) { break; }
             var l_bufferedImageCacheable: i64 = jm_remove_1__hO(l_poolInterface, l_bufferedImageInfo);
             if jexc != 0 { break; }
             jr_aset(l_bufferedImageCacheables, l_index, l_bufferedImageCacheable);
@@ -95,16 +100,18 @@ recursive fn ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO(p_image
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68912 = true;
+            var jfirst_N69033 = true;
             loop {
-                if !jfirst_N68912 {
+                if !jfirst_N69033 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68912 = false;
+                jfirst_N69033 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_pixelDelta: i64 = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }
-            if jt(jb(jm_getColorDelta_0(l_pixelDelta) == 0)) {
+            let jcond_N69117: i64 = jb(jm_getColorDelta_0(l_pixelDelta) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N69117) {
                 jr_print(jr_str("ColorDelta"));
                 if jexc != 0 { break; }
                 System__s_exit_1__hI(0);

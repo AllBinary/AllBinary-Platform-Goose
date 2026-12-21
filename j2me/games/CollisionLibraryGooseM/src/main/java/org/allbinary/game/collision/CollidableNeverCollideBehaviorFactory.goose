@@ -20,12 +20,13 @@
 var CollidableNeverCollideBehaviorFactory__sinit: i64 = 0;
 var CollidableNeverCollideBehaviorFactory__sv_instanceC: i64 = 0;
 recursive fn CollidableNeverCollideBehaviorFactory__sget_instanceC() -> i64 { CollidableNeverCollideBehaviorFactory__clinit(); return CollidableNeverCollideBehaviorFactory__sv_instanceC; }
-recursive fn CollidableNeverCollideBehaviorFactory__sset_instanceC(v: i64) -> i64 { CollidableNeverCollideBehaviorFactory__clinit(); CollidableNeverCollideBehaviorFactory__sv_instanceC = v; return v; }
+recursive fn CollidableNeverCollideBehaviorFactory__sset_instanceC(v: i64) -> i64 { CollidableNeverCollideBehaviorFactory__clinit(); if jexc != 0 { return 0; } CollidableNeverCollideBehaviorFactory__sv_instanceC = v; return v; }
 recursive fn CollidableNeverCollideBehaviorFactory__clinit() -> i64 {
-    if CollidableNeverCollideBehaviorFactory__sinit != 0 { return 0; }
+    if jexc != 0 || CollidableNeverCollideBehaviorFactory__sinit != 0 { return 0; }
     CollidableNeverCollideBehaviorFactory__sinit = 1;
     CollidableBaseBehaviorFactory__clinit();
-    CollidableNeverCollideBehaviorFactory__sv_instanceC = CollidableNeverCollideBehaviorFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = CollidableNeverCollideBehaviorFactory__new_0(); if jexc != 0 { return 0; } CollidableNeverCollideBehaviorFactory__sv_instanceC = jv; }
     return 0;
 }
 recursive fn CollidableNeverCollideBehaviorFactory__initFields(this: i64) -> i64 {
@@ -34,12 +35,14 @@ recursive fn CollidableNeverCollideBehaviorFactory__initFields(this: i64) -> i64
     return 0;
 }
 recursive fn CollidableNeverCollideBehaviorFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     CollidableBaseBehaviorFactory__init_0(this);
     if jexc != 0 { return 0; }
     return CollidableNeverCollideBehaviorFactory__initFields(this);
 }
 recursive fn CollidableNeverCollideBehaviorFactory__new_0() -> i64 {
     CollidableNeverCollideBehaviorFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CollidableNeverCollideBehaviorFactory, jsize_CollidableNeverCollideBehaviorFactory);
     CollidableNeverCollideBehaviorFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -47,10 +50,12 @@ recursive fn CollidableNeverCollideBehaviorFactory__new_0() -> i64 {
 }
 recursive fn CollidableNeverCollideBehaviorFactory__s_getInstance_0() -> i64 {
     CollidableNeverCollideBehaviorFactory__clinit();
+    if jexc != 0 { return 0; }
         return CollidableNeverCollideBehaviorFactory__sget_instanceC();
     return 0;
 }
 recursive fn CollidableNeverCollideBehaviorFactory__m_createBehavior_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CollidableNeverCollideBehaviorFactory__uget_instance(this);
     return 0;
 }

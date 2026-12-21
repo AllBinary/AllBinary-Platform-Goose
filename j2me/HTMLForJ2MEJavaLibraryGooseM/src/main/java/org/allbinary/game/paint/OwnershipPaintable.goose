@@ -19,9 +19,10 @@
 // jfield OwnershipPaintable displayInfo myFontProcessor COPYRIGHT basicColor color anchor COPYRIGHT_Y beginWidth
 var OwnershipPaintable__sinit: i64 = 0;
 recursive fn OwnershipPaintable__clinit() -> i64 {
-    if OwnershipPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || OwnershipPaintable__sinit != 0 { return 0; }
     OwnershipPaintable__sinit = 1;
     Paintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OwnershipPaintable__initFields(this: i64) -> i64 {
@@ -30,7 +31,6 @@ recursive fn OwnershipPaintable__initFields(this: i64) -> i64 {
     OwnershipPaintable__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
     if jexc != 0 { return 0; }
     OwnershipPaintable__uset_COPYRIGHT(this, jr_str("AllBinary Copyright (c) 2011"));
-    if jexc != 0 { return 0; }
     OwnershipPaintable__uset_basicColor(this, jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
     if jexc != 0 { return 0; }
     OwnershipPaintable__uset_color(this, jm_intValue_0(OwnershipPaintable__uget_basicColor(this)));
@@ -41,23 +41,28 @@ recursive fn OwnershipPaintable__initFields(this: i64) -> i64 {
 }
 recursive fn OwnershipPaintable__s_getInstance_0() -> i64 {
     OwnershipPaintable__clinit();
+    if jexc != 0 { return 0; }
         return OwnershipPaintable__new_0();
     return 0;
 }
 recursive fn OwnershipPaintable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Paintable__init_0(this);
     if jexc != 0 { return 0; }
     OwnershipPaintable__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OwnershipPaintable__new_0() -> i64 {
     OwnershipPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OwnershipPaintable, jsize_OwnershipPaintable);
     OwnershipPaintable__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OwnershipPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -70,6 +75,7 @@ recursive fn OwnershipPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics
     return 0;
 }
 recursive fn OwnershipPaintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         OwnershipPaintable__uset_basicColor(this, l_basicColor);
         OwnershipPaintable__uset_color(this, jm_intValue_0(l_basicColor));
@@ -77,10 +83,12 @@ recursive fn OwnershipPaintable__m_setBasicColorP_1__pO(this: i64, p_basicColor:
     return 0;
 }
 recursive fn OwnershipPaintable__m_getBasicColorP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OwnershipPaintable__uget_basicColor(this);
     return 0;
 }
 recursive fn OwnershipPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_process_1__hO(OwnershipPaintable__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }

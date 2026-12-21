@@ -18,29 +18,34 @@
 // jclass GraphicsPipeline extends BasicGraphicsPipeline
 var GraphicsPipeline__sinit: i64 = 0;
 recursive fn GraphicsPipeline__clinit() -> i64 {
-    if GraphicsPipeline__sinit != 0 { return 0; }
+    if jexc != 0 || GraphicsPipeline__sinit != 0 { return 0; }
     GraphicsPipeline__sinit = 1;
     BasicGraphicsPipeline__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GraphicsPipeline__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GraphicsPipeline__init_1(this: i64, p_points: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_points: i64 = p_points;
         BasicGraphicsPipeline__init_1(this, l_points);
         if jexc != 0 { return 0; }
         GraphicsPipeline__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GraphicsPipeline__new_1(p_points: i64) -> i64 {
     GraphicsPipeline__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GraphicsPipeline, jsize_GraphicsPipeline);
     GraphicsPipeline__init_1(this, p_points);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GraphicsPipeline__m_rotateTheta_1__pD(this: i64, p_aTheta: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_aTheta: i64 = p_aTheta;
         var l_newVector: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
@@ -48,12 +53,12 @@ recursive fn GraphicsPipeline__m_rotateTheta_1__pD(this: i64, p_aTheta: i64) -> 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67010 = true;
+            var jfirst_N67025 = true;
             loop {
-                if !jfirst_N67010 {
+                if !jfirst_N67025 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67010 = false;
+                jfirst_N67025 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_secondPoint: i64 = jm_get_1__hI(GraphicsPipeline__uget_pointBasicArrayList(this), l_index);
             if jexc != 0 { break; }

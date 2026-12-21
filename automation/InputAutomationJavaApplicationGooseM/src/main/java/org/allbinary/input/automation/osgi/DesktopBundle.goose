@@ -20,11 +20,12 @@
 var DesktopBundle__sinit: i64 = 0;
 var DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME: i64 = 0;
 recursive fn DesktopBundle__sget_DESKTOP_SYMBOLIC_NAME() -> i64 { DesktopBundle__clinit(); return DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME; }
-recursive fn DesktopBundle__sset_DESKTOP_SYMBOLIC_NAME(v: i64) -> i64 { DesktopBundle__clinit(); DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME = v; return v; }
+recursive fn DesktopBundle__sset_DESKTOP_SYMBOLIC_NAME(v: i64) -> i64 { DesktopBundle__clinit(); if jexc != 0 { return 0; } DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME = v; return v; }
 recursive fn DesktopBundle__clinit() -> i64 {
-    if DesktopBundle__sinit != 0 { return 0; }
+    if jexc != 0 || DesktopBundle__sinit != 0 { return 0; }
     DesktopBundle__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     DesktopBundle__sv_DESKTOP_SYMBOLIC_NAME = jr_str("org.knopflerfish.bundle.desktop");
     return 0;
 }
@@ -32,9 +33,11 @@ recursive fn DesktopBundle__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DesktopBundle__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     DesktopBundle__initFields(this);
+    if jexc != 0 { return 0; }
         var l_bundleContext: i64 = InputAutomationBundleActivator__s_getBundleContext_0();
         if jexc != 0 { return 0; }
         if jt(jb(l_bundleContext != 0)) {
@@ -42,18 +45,20 @@ recursive fn DesktopBundle__init_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N67271 = true;
+                var jfirst_N67300 = true;
                 loop {
-                    if !jfirst_N67271 {
+                    if !jfirst_N67300 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N67271 = false;
-                    if !jt(jb(l_index < jr_alen(l_bundleArray))) { break; }
+                    jfirst_N67300 = false;
+                    let jcond_N67510: i64 = jb(l_index < jr_alen(l_bundleArray)); if jexc != 0 || !jt(jcond_N67510) { break; }
                 var l_bundle: i64 = jr_aget(l_bundleArray, l_index);
                 if jexc != 0 { break; }
                 var l_symbolicName: i64 = jm_getSymbolicName_0(l_bundle);
                 if jexc != 0 { break; }
-                if jt(jb(jm_compareTo_1__hS(l_symbolicName, DesktopBundle__sget_DESKTOP_SYMBOLIC_NAME()) == 0)) {
+                let jcond_N67414: i64 = jb(jm_compareTo_1__hS(l_symbolicName, DesktopBundle__sget_DESKTOP_SYMBOLIC_NAME()) == 0);
+                if jexc != 0 { break; }
+                if jt(jcond_N67414) {
                     DesktopBundle__uset_bundle(this, l_bundle);
                 }
                 }
@@ -69,12 +74,14 @@ recursive fn DesktopBundle__init_0(this: i64) -> i64 {
 }
 recursive fn DesktopBundle__new_0() -> i64 {
     DesktopBundle__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DesktopBundle, jsize_DesktopBundle);
     DesktopBundle__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn DesktopBundle__m_start_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_start_0(DesktopBundle__uget_bundle(this));
         if jexc != 0 { return 0; }
     return 0;

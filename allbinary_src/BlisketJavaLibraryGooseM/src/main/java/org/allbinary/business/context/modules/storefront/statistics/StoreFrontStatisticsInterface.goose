@@ -22,7 +22,7 @@
 // jabstract StoreFrontStatisticsInterface getOrders_0
 var StoreFrontStatisticsInterface__sinit: i64 = 0;
 recursive fn StoreFrontStatisticsInterface__clinit() -> i64 {
-    if StoreFrontStatisticsInterface__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontStatisticsInterface__sinit != 0 { return 0; }
     StoreFrontStatisticsInterface__sinit = 1;
     return 0;
 }

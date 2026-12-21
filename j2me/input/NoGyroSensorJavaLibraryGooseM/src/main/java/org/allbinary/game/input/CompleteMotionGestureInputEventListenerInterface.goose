@@ -19,7 +19,7 @@
 // jabstract CompleteMotionGestureInputEventListenerInterface onCompleteMotionGestureInputEvent_1
 var CompleteMotionGestureInputEventListenerInterface__sinit: i64 = 0;
 recursive fn CompleteMotionGestureInputEventListenerInterface__clinit() -> i64 {
-    if CompleteMotionGestureInputEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CompleteMotionGestureInputEventListenerInterface__sinit != 0 { return 0; }
     CompleteMotionGestureInputEventListenerInterface__sinit = 1;
     return 0;
 }

@@ -18,21 +18,24 @@
 // jclass IconLayerFactory extends Object
 var IconLayerFactory__sinit: i64 = 0;
 recursive fn IconLayerFactory__clinit() -> i64 {
-    if IconLayerFactory__sinit != 0 { return 0; }
+    if jexc != 0 || IconLayerFactory__sinit != 0 { return 0; }
     IconLayerFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn IconLayerFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn IconLayerFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return IconLayerFactory__initFields(this);
 }
 recursive fn IconLayerFactory__new_0() -> i64 {
     IconLayerFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_IconLayerFactory, jsize_IconLayerFactory);
     IconLayerFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn IconLayerFactory__new_0() -> i64 {
 }
 recursive fn IconLayerFactory__s_getInstance_3__pOII(p_animationInterface: i64, p_width: i64, p_height: i64) -> i64 {
     IconLayerFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;

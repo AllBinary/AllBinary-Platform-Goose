@@ -19,7 +19,7 @@
 // jabstract AnimationInterfaceCompositeInterface getAnimationInterface_0
 var AnimationInterfaceCompositeInterface__sinit: i64 = 0;
 recursive fn AnimationInterfaceCompositeInterface__clinit() -> i64 {
-    if AnimationInterfaceCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AnimationInterfaceCompositeInterface__sinit != 0 { return 0; }
     AnimationInterfaceCompositeInterface__sinit = 1;
     return 0;
 }

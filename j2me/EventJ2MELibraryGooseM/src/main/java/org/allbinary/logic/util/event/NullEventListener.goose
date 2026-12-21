@@ -19,30 +19,34 @@
 var NullEventListener__sinit: i64 = 0;
 var NullEventListener__sv_NULL_EVENT_LISTENER: i64 = 0;
 recursive fn NullEventListener__sget_NULL_EVENT_LISTENER() -> i64 { NullEventListener__clinit(); return NullEventListener__sv_NULL_EVENT_LISTENER; }
-recursive fn NullEventListener__sset_NULL_EVENT_LISTENER(v: i64) -> i64 { NullEventListener__clinit(); NullEventListener__sv_NULL_EVENT_LISTENER = v; return v; }
+recursive fn NullEventListener__sset_NULL_EVENT_LISTENER(v: i64) -> i64 { NullEventListener__clinit(); if jexc != 0 { return 0; } NullEventListener__sv_NULL_EVENT_LISTENER = v; return v; }
 recursive fn NullEventListener__clinit() -> i64 {
-    if NullEventListener__sinit != 0 { return 0; }
+    if jexc != 0 || NullEventListener__sinit != 0 { return 0; }
     NullEventListener__sinit = 1;
     Object__clinit();
-    NullEventListener__sv_NULL_EVENT_LISTENER = NullEventListener__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = NullEventListener__new_0(); if jexc != 0 { return 0; } NullEventListener__sv_NULL_EVENT_LISTENER = jv; }
     return 0;
 }
 recursive fn NullEventListener__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NullEventListener__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return NullEventListener__initFields(this);
 }
 recursive fn NullEventListener__new_0() -> i64 {
     NullEventListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NullEventListener, jsize_NullEventListener);
     NullEventListener__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NullEventListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
     return 0;
 }

@@ -19,46 +19,52 @@
 // jfield TransactionResultEntity logUtil tableName
 var TransactionResultEntity__sinit: i64 = 0;
 recursive fn TransactionResultEntity__clinit() -> i64 {
-    if TransactionResultEntity__sinit != 0 { return 0; }
+    if jexc != 0 || TransactionResultEntity__sinit != 0 { return 0; }
     TransactionResultEntity__sinit = 1;
     AbSqlBean__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransactionResultEntity__initFields(this: i64) -> i64 {
     TransactionResultEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     TransactionResultEntity__uset_tableName(this, jr_str("vresults"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransactionResultEntity__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         AbSqlBean__init_1(this, UserDbInitInfo__new_0());
         if jexc != 0 { return 0; }
         TransactionResultEntity__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setTableName_1__hS(this, TransactionResultEntity__uget_tableName(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransactionResultEntity__new_0() -> i64 {
     TransactionResultEntity__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TransactionResultEntity, jsize_TransactionResultEntity);
     TransactionResultEntity__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TransactionResultEntity__m_remove_2__pSS(this: i64, p_userName: i64, p_orderNumber: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userName: i64 = p_userName;
     var l_orderNumber: i64 = p_orderNumber;
         loop {
             var l_whereHashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
             if jexc != 0 { break; }
-            jm_put_2__hSO(l_whereHashMap, OrderData__sget_ID(), l_orderNumber);
+            jm_put_2__hSS(l_whereHashMap, OrderData__sget_ID(), l_orderNumber);
             if jexc != 0 { break; }
             jm_put_2__hSS(l_whereHashMap, UserData__sget_USERNAME(), l_userName);
             if jexc != 0 { break; }
             AbSqlBean__m_deleteWhere_1__hO(this, l_whereHashMap);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N74648: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N74648) {
                 jm_putF_3__hSOS(TransactionResultEntity__uget_logUtil(this), jgetf_SUCCESS(TransactionResultEntity__uget_commonStrings(this)), this, jr_str("remove"));
                 if jexc != 0 { break; }
             }
@@ -67,8 +73,10 @@ recursive fn TransactionResultEntity__m_remove_2__pSS(this: i64, p_userName: i64
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(TransactionResultEntity__uget_logUtil(this), jgetf_FAILURE(TransactionResultEntity__uget_commonStrings(this)), this, jr_str("remove"), l_e);
+            let jcond_N74794: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N74794) {
+                jm_put_4__hSOSO(TransactionResultEntity__uget_logUtil(this), jgetf_FAILURE(TransactionResultEntity__uget_commonStrings(this)), this, jr_str("remove"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -76,6 +84,7 @@ recursive fn TransactionResultEntity__m_remove_2__pSS(this: i64, p_userName: i64
     return 0;
 }
 recursive fn TransactionResultEntity__m_add_3__pSSO(this: i64, p_userName: i64, p_orderNumber: i64, p_transactionResultInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userName: i64 = p_userName;
     var l_orderNumber: i64 = p_orderNumber;
     var l_transactionResultInterface: i64 = p_transactionResultInterface;
@@ -86,7 +95,7 @@ recursive fn TransactionResultEntity__m_add_3__pSSO(this: i64, p_userName: i64, 
             if jexc != 0 { break; }
             jm_add_1__hS(l_values, l_userName);
             if jexc != 0 { break; }
-            jm_addAllList_1__hU(l_values, jm_getValues_0(l_transactionResultInterface));
+            jm_addAllList_1__hO(l_values, jm_getValues_0(l_transactionResultInterface));
             if jexc != 0 { break; }
             var l_calendar: i64 = Calendar__s_getInstance_0();
             if jexc != 0 { break; }
@@ -98,7 +107,9 @@ recursive fn TransactionResultEntity__m_add_3__pSSO(this: i64, p_userName: i64, 
             if jexc != 0 { break; }
             AbSqlBean__m_insert_1__hO(this, l_values);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N75417: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N75417) {
                 jm_putF_3__hSOS(TransactionResultEntity__uget_logUtil(this), jgetf_SUCCESS(TransactionResultEntity__uget_commonStrings(this)), this, jr_str("add"));
                 if jexc != 0 { break; }
             }
@@ -107,8 +118,10 @@ recursive fn TransactionResultEntity__m_add_3__pSSO(this: i64, p_userName: i64, 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(TransactionResultEntity__uget_logUtil(this), jgetf_FAILURE(TransactionResultEntity__uget_commonStrings(this)), this, jr_str("add"), l_e);
+            let jcond_N75563: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N75563) {
+                jm_put_4__hSOSO(TransactionResultEntity__uget_logUtil(this), jgetf_FAILURE(TransactionResultEntity__uget_commonStrings(this)), this, jr_str("add"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -116,6 +129,7 @@ recursive fn TransactionResultEntity__m_add_3__pSSO(this: i64, p_userName: i64, 
     return 0;
 }
 recursive fn TransactionResultEntity__m_getTransactionResultInterface_1__pS(this: i64, p_orderNumber: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_orderNumber: i64 = p_orderNumber;
         loop {
             var l_resultHashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
@@ -124,12 +138,14 @@ recursive fn TransactionResultEntity__m_getTransactionResultInterface_1__pS(this
             if jexc != 0 { break; }
             jm_put_2__hSS(l_updateKeyAndValue, OrderData__sget_ID(), l_orderNumber);
             if jexc != 0 { break; }
-            l_resultHashMap = AbSqlBean__m_getRow_1__hO(this, l_updateKeyAndValue);
+            jasg(l_resultHashMap, AbSqlBean__m_getRow_1__hO(this, l_updateKeyAndValue));
             if jexc != 0 { break; }
             if jt(jb(l_resultHashMap != 0)) {
                 var l_transactionResult: i64 = TransactionResult__new_b_1(l_resultHashMap);
                 if jexc != 0 { break; }
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+                let jcond_N76130: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { break; }
+                if jt(jcond_N76130) {
                     jm_putF_3__hSOS(TransactionResultEntity__uget_logUtil(this), jgetf_SUCCESS(TransactionResultEntity__uget_commonStrings(this)), this, jr_str("getTransactionResultInterface"));
                     if jexc != 0 { break; }
                 }
@@ -142,8 +158,10 @@ recursive fn TransactionResultEntity__m_getTransactionResultInterface_1__pS(this
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(TransactionResultEntity__uget_logUtil(this), jgetf_FAILURE(TransactionResultEntity__uget_commonStrings(this)), this, jr_str("getTransactionResultInterface"), l_e);
+            let jcond_N76305: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N76305) {
+                jm_put_4__hSOSO(TransactionResultEntity__uget_logUtil(this), jgetf_FAILURE(TransactionResultEntity__uget_commonStrings(this)), this, jr_str("getTransactionResultInterface"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -152,6 +170,7 @@ recursive fn TransactionResultEntity__m_getTransactionResultInterface_1__pS(this
     return 0;
 }
 recursive fn TransactionResultEntity__m_createTableStatement_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_paymentTransactionKeysFactory: i64 = PaymentTransactionKeysFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -180,10 +199,12 @@ recursive fn TransactionResultEntity__m_createTableStatement_0(this: i64) -> i64
     return 0;
 }
 recursive fn TransactionResultEntity__m_createTable_0(this: i64) -> i64 {
-        return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
+    if jexc != 0 { return 0; }
+        return AbSqlBean__m_createTable_1__hS(this, jm_createTableStatement_0(this));
     return 0;
 }
 recursive fn TransactionResultEntity__m_dropTable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AbSqlBean__m_dropTable_0(this);
     return 0;
 }

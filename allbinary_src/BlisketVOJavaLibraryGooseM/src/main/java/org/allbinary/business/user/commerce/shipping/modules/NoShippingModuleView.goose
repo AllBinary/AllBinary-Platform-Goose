@@ -19,9 +19,10 @@
 // jfield NoShippingModuleView logUtil
 var NoShippingModuleView__sinit: i64 = 0;
 recursive fn NoShippingModuleView__clinit() -> i64 {
-    if NoShippingModuleView__sinit != 0 { return 0; }
+    if jexc != 0 || NoShippingModuleView__sinit != 0 { return 0; }
     NoShippingModuleView__sinit = 1;
     NoShippingModule__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoShippingModuleView__initFields(this: i64) -> i64 {
@@ -30,43 +31,51 @@ recursive fn NoShippingModuleView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NoShippingModuleView__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     NoShippingModule__init_0(this);
     if jexc != 0 { return 0; }
     NoShippingModuleView__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoShippingModuleView__new_0() -> i64 {
     NoShippingModuleView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoShippingModuleView, jsize_NoShippingModuleView);
     NoShippingModuleView__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoShippingModuleView__m_isValid_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn NoShippingModuleView__m_toValidationInfoDoc_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn NoShippingModuleView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         return 0;
     return 0;
 }
 recursive fn NoShippingModuleView__m_toXmlDoc_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn NoShippingModuleView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         loop {
             var l_shippingMethodNode: i64 = jm_createElement_1__hS(l_document, ShippingMethodData__sget_NAME());
             if jexc != 0 { break; }
-            jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)));
+            jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)));
             if jexc != 0 { break; }
-            jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)));
+            jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)));
             if jexc != 0 { break; }
             return l_shippingMethodNode;
             break;
@@ -74,8 +83,10 @@ recursive fn NoShippingModuleView__m_toXmlNode_1__pO(this: i64, p_document: i64)
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(NoShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(NoShippingModuleView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
+            let jcond_N70935: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70935) {
+                jm_put_4__hSOSO(NoShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(NoShippingModuleView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -84,10 +95,12 @@ recursive fn NoShippingModuleView__m_toXmlNode_1__pO(this: i64, p_document: i64)
     return 0;
 }
 recursive fn NoShippingModuleView__m_validationInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn NoShippingModuleView__m_view_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }

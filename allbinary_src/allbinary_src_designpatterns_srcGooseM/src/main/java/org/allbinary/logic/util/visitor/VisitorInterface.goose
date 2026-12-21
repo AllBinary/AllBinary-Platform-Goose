@@ -19,7 +19,7 @@
 // jabstract VisitorInterface visit_1
 var VisitorInterface__sinit: i64 = 0;
 recursive fn VisitorInterface__clinit() -> i64 {
-    if VisitorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || VisitorInterface__sinit != 0 { return 0; }
     VisitorInterface__sinit = 1;
     return 0;
 }

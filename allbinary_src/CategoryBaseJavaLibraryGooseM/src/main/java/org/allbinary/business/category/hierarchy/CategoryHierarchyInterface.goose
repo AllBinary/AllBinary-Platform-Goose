@@ -25,7 +25,7 @@
 // jabstract CategoryHierarchyInterface setParent_1
 var CategoryHierarchyInterface__sinit: i64 = 0;
 recursive fn CategoryHierarchyInterface__clinit() -> i64 {
-    if CategoryHierarchyInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CategoryHierarchyInterface__sinit != 0 { return 0; }
     CategoryHierarchyInterface__sinit = 1;
     return 0;
 }

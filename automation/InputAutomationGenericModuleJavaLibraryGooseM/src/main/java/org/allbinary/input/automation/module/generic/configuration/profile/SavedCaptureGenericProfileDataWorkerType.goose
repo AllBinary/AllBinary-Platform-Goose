@@ -20,24 +20,27 @@
 var SavedCaptureGenericProfileDataWorkerType__sinit: i64 = 0;
 var SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE: i64 = 0;
 recursive fn SavedCaptureGenericProfileDataWorkerType__sget_SAVED_CAPTURE() -> i64 { SavedCaptureGenericProfileDataWorkerType__clinit(); return SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE; }
-recursive fn SavedCaptureGenericProfileDataWorkerType__sset_SAVED_CAPTURE(v: i64) -> i64 { SavedCaptureGenericProfileDataWorkerType__clinit(); SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = v; return v; }
+recursive fn SavedCaptureGenericProfileDataWorkerType__sset_SAVED_CAPTURE(v: i64) -> i64 { SavedCaptureGenericProfileDataWorkerType__clinit(); if jexc != 0 { return 0; } SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = v; return v; }
 recursive fn SavedCaptureGenericProfileDataWorkerType__clinit() -> i64 {
-    if SavedCaptureGenericProfileDataWorkerType__sinit != 0 { return 0; }
+    if jexc != 0 || SavedCaptureGenericProfileDataWorkerType__sinit != 0 { return 0; }
     SavedCaptureGenericProfileDataWorkerType__sinit = 1;
     GenericProfileDataWorkerType__clinit();
-    SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = SavedCaptureGenericProfileDataWorkerType__new_3(jr_concat(jr_str("Saved "), jm_getName_0(InputImageType__sget_CAPTURE())), jr_str("c:\\share\\captures\\2\\"), 100);
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = SavedCaptureGenericProfileDataWorkerType__new_3(jr_concat(jr_str("Saved "), jm_getName_0(InputImageType__sget_CAPTURE())), jr_str("c:\\share\\captures\\2\\"), 100); if jexc != 0 { return 0; } SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = jv; }
     return 0;
 }
 recursive fn SavedCaptureGenericProfileDataWorkerType__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SavedCaptureGenericProfileDataWorkerType__init_3(this: i64, p_name: i64, p_path: i64, p_lastFrame: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     var l_path: i64 = p_path;
     var l_lastFrame: i64 = p_lastFrame;
         GenericProfileDataWorkerType__init_1(this, l_name);
         if jexc != 0 { return 0; }
         SavedCaptureGenericProfileDataWorkerType__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setPath_1__hS(this, l_path);
         if jexc != 0 { return 0; }
         jm_setLastFrame_1__hI(this, l_lastFrame);
@@ -46,25 +49,30 @@ recursive fn SavedCaptureGenericProfileDataWorkerType__init_3(this: i64, p_name:
 }
 recursive fn SavedCaptureGenericProfileDataWorkerType__new_3(p_name: i64, p_path: i64, p_lastFrame: i64) -> i64 {
     SavedCaptureGenericProfileDataWorkerType__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SavedCaptureGenericProfileDataWorkerType, jsize_SavedCaptureGenericProfileDataWorkerType);
     SavedCaptureGenericProfileDataWorkerType__init_3(this, p_name, p_path, p_lastFrame);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SavedCaptureGenericProfileDataWorkerType__m_getPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SavedCaptureGenericProfileDataWorkerType__uget_path(this);
     return 0;
 }
 recursive fn SavedCaptureGenericProfileDataWorkerType__m_setPath_1__pS(this: i64, p_path: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_path: i64 = p_path;
         SavedCaptureGenericProfileDataWorkerType__uset_path(this, l_path);
     return 0;
 }
 recursive fn SavedCaptureGenericProfileDataWorkerType__m_getLastFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SavedCaptureGenericProfileDataWorkerType__uget_lastFrame(this);
     return 0;
 }
 recursive fn SavedCaptureGenericProfileDataWorkerType__m_setLastFrame_1__pI(this: i64, p_lastFrame: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_lastFrame: i64 = p_lastFrame;
         SavedCaptureGenericProfileDataWorkerType__uset_lastFrame(this, l_lastFrame);
     return 0;

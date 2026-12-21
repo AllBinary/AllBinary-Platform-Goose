@@ -20,12 +20,13 @@
 var CollidableWeaponBehavior__sinit: i64 = 0;
 var CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR: i64 = 0;
 recursive fn CollidableWeaponBehavior__sget_NULL_COLLIDABLE_WEAPON_BEHAVIOR() -> i64 { CollidableWeaponBehavior__clinit(); return CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR; }
-recursive fn CollidableWeaponBehavior__sset_NULL_COLLIDABLE_WEAPON_BEHAVIOR(v: i64) -> i64 { CollidableWeaponBehavior__clinit(); CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR = v; return v; }
+recursive fn CollidableWeaponBehavior__sset_NULL_COLLIDABLE_WEAPON_BEHAVIOR(v: i64) -> i64 { CollidableWeaponBehavior__clinit(); if jexc != 0 { return 0; } CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR = v; return v; }
 recursive fn CollidableWeaponBehavior__clinit() -> i64 {
-    if CollidableWeaponBehavior__sinit != 0 { return 0; }
+    if jexc != 0 || CollidableWeaponBehavior__sinit != 0 { return 0; }
     CollidableWeaponBehavior__sinit = 1;
     CollidableDestroyableDamageableBehavior__clinit();
-    CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } CollidableWeaponBehavior__sv_NULL_COLLIDABLE_WEAPON_BEHAVIOR = jv; }
     return 0;
 }
 recursive fn CollidableWeaponBehavior__initFields(this: i64) -> i64 {
@@ -33,7 +34,10 @@ recursive fn CollidableWeaponBehavior__initFields(this: i64) -> i64 {
 }
 recursive fn CollidableWeaponBehavior__s_getNullInstance_0() -> i64 {
     CollidableWeaponBehavior__clinit();
-        if jt(jb(CollidableWeaponBehavior__sget_NULL_COLLIDABLE_WEAPON_BEHAVIOR() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N69996: i64 = jb(CollidableWeaponBehavior__sget_NULL_COLLIDABLE_WEAPON_BEHAVIOR() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69996) {
             CollidableWeaponBehavior__sset_NULL_COLLIDABLE_WEAPON_BEHAVIOR(CollidableWeaponBehavior__new_1(0));
             if jexc != 0 { return 0; }
         }
@@ -41,10 +45,12 @@ recursive fn CollidableWeaponBehavior__s_getNullInstance_0() -> i64 {
     return 0;
 }
 recursive fn CollidableWeaponBehavior__init_1(this: i64, p_collidable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_collidable: i64 = p_collidable;
         CollidableDestroyableDamageableBehavior__init_1(this, l_collidable);
         if jexc != 0 { return 0; }
         CollidableWeaponBehavior__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setCollided_1__hZ(this, 0);
         if jexc != 0 { return 0; }
         jm_setCollidable_1__hZ(this, 1);
@@ -55,12 +61,14 @@ recursive fn CollidableWeaponBehavior__init_1(this: i64, p_collidable: i64) -> i
 }
 recursive fn CollidableWeaponBehavior__new_1(p_collidable: i64) -> i64 {
     CollidableWeaponBehavior__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CollidableWeaponBehavior, jsize_CollidableWeaponBehavior);
     CollidableWeaponBehavior__init_1(this, p_collidable);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CollidableWeaponBehavior__m_init_1__pO(this: i64, p_sourceLayerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
         jm_setCollided_1__hZ(this, 0);
         if jexc != 0 { return 0; }
@@ -69,10 +77,15 @@ recursive fn CollidableWeaponBehavior__m_init_1__pO(this: i64, p_sourceLayerInte
     return 0;
 }
 recursive fn CollidableWeaponBehavior__m_isCollision_2__pOO(this: i64, p_ownerLayer: i64, p_collisionLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collisionLayer: i64 = p_collisionLayer;
-        if jt(jm_isCollidable_1__hO(CollidableWeaponBehavior__uget_collisionHelper(this), l_collisionLayer)) {
-            if jt(jb(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0))) {
+        let jcond_N70510: i64 = jm_isCollidable_1__hO(CollidableWeaponBehavior__uget_collisionHelper(this), l_collisionLayer);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70510) {
+            let jcond_N70553: i64 = jb(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70553) {
                 return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer);
             }
         }
@@ -80,6 +93,7 @@ recursive fn CollidableWeaponBehavior__m_isCollision_2__pOO(this: i64, p_ownerLa
     return 0;
 }
 recursive fn CollidableWeaponBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i64, p_collisionLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collisionLayer: i64 = p_collisionLayer;
         CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collisionLayer);
@@ -88,12 +102,19 @@ recursive fn CollidableWeaponBehavior__m_collide_2__pOO(this: i64, p_ownerLayer:
     return 0;
 }
 recursive fn CollidableWeaponBehavior__m_isCollisionInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
-        if jt(jm_isCollidable_1__hO(CollidableWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface)) {
+        let jcond_N70953: i64 = jm_isCollidable_1__hO(CollidableWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70953) {
             var l_layerInterface: i64 = l_collidableInterfaceCompositeInterface;
-            if jt(jb(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_layerInterface), 0))) {
-                if jt(jm_isCollision_2__hOO(CollidableWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface)) {
+            let jcond_N71070: i64 = jb(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_layerInterface), 0));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71070) {
+                let jcond_N71147: i64 = jm_isCollision_2__hOO(CollidableWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface);
+                if jexc != 0 { return 0; }
+                if jt(jcond_N71147) {
                     return 1;
                 }
             }
@@ -102,6 +123,7 @@ recursive fn CollidableWeaponBehavior__m_isCollisionInterface_2__pOO(this: i64, 
     return 0;
 }
 recursive fn CollidableWeaponBehavior__m_collideInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ownerLayer: i64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
         var l_ownerDamageableInterface: i64 = l_ownerLayer;
@@ -112,15 +134,18 @@ recursive fn CollidableWeaponBehavior__m_collideInterface_2__pOO(this: i64, p_ow
     return 0;
 }
 recursive fn CollidableWeaponBehavior__m_getCollisionTypeWith_1__pO(this: i64, p_layerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerInterface: i64 = p_layerInterface;
         return jgetf_COLLISION(CollisionTypeFactory__s_getInstance_0());
     return 0;
 }
 recursive fn CollidableWeaponBehavior__m_isCollided_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CollidableWeaponBehavior__uget_collided(this);
     return 0;
 }
 recursive fn CollidableWeaponBehavior__m_setCollided_1__pZ(this: i64, p_collided: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_collided: i64 = p_collided;
         CollidableWeaponBehavior__uset_collided(this, l_collided);
     return 0;

@@ -19,9 +19,10 @@
 // jfield PreGameScrollSelectionTouchButtonsBuilder logUtil
 var PreGameScrollSelectionTouchButtonsBuilder__sinit: i64 = 0;
 recursive fn PreGameScrollSelectionTouchButtonsBuilder__clinit() -> i64 {
-    if PreGameScrollSelectionTouchButtonsBuilder__sinit != 0 { return 0; }
+    if jexc != 0 || PreGameScrollSelectionTouchButtonsBuilder__sinit != 0 { return 0; }
     PreGameScrollSelectionTouchButtonsBuilder__sinit = 1;
     BaseTouchInput__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PreGameScrollSelectionTouchButtonsBuilder__initFields(this: i64) -> i64 {
@@ -30,18 +31,21 @@ recursive fn PreGameScrollSelectionTouchButtonsBuilder__initFields(this: i64) ->
     return 0;
 }
 recursive fn PreGameScrollSelectionTouchButtonsBuilder__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BaseTouchInput__init_0(this);
     if jexc != 0 { return 0; }
     return PreGameScrollSelectionTouchButtonsBuilder__initFields(this);
 }
 recursive fn PreGameScrollSelectionTouchButtonsBuilder__new_0() -> i64 {
     PreGameScrollSelectionTouchButtonsBuilder__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PreGameScrollSelectionTouchButtonsBuilder, jsize_PreGameScrollSelectionTouchButtonsBuilder);
     PreGameScrollSelectionTouchButtonsBuilder__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PreGameScrollSelectionTouchButtonsBuilder__m_getList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_putF_3__hSOS(PreGameScrollSelectionTouchButtonsBuilder__uget_logUtil(this), jgetf_START(PreGameScrollSelectionTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_GET_LIST(PreGameScrollSelectionTouchButtonsBuilder__uget_commonStrings(this)));
             if jexc != 0 { break; }
@@ -53,11 +57,11 @@ recursive fn PreGameScrollSelectionTouchButtonsBuilder__m_getList_0(this: i64) -
             if jexc != 0 { break; }
             var l_basicTouchButtonCellPositionFactory: i64 = BasicTouchButtonCellPositionFactory__new_0();
             if jexc != 0 { break; }
-            var l_LEFT: i64 = TouchButton__s_createButton_6__hUUUUII(jgetf_LEFT(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStrafeLeftResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_TOP_LEFT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+            var l_LEFT: i64 = TouchButton__s_createButton_6__hOOOOII(jgetf_LEFT(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStrafeLeftResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_TOP_LEFT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
             if jexc != 0 { break; }
-            var l_RIGHT: i64 = TouchButton__s_createButton_6__hUUUUII(jgetf_RIGHT(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStrafeRightResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_TOP_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+            var l_RIGHT: i64 = TouchButton__s_createButton_6__hOOOOII(jgetf_RIGHT(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStrafeRightResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_TOP_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
             if jexc != 0 { break; }
-            var l_START: i64 = TouchButton__s_createButton_6__hUUUUII(jgetf_SPECIAL_BUTTON_FIVE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStartResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_BOTTOM_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+            var l_START: i64 = TouchButton__s_createButton_6__hOOOOII(jgetf_SPECIAL_BUTTON_FIVE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStartResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_BOTTOM_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
             if jexc != 0 { break; }
             jm_add_1__hO(l_list, l_LEFT);
             if jexc != 0 { break; }
@@ -71,7 +75,7 @@ recursive fn PreGameScrollSelectionTouchButtonsBuilder__m_getList_0(this: i64) -
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(PreGameScrollSelectionTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(PreGameScrollSelectionTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_GET_LIST(PreGameScrollSelectionTouchButtonsBuilder__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(PreGameScrollSelectionTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(PreGameScrollSelectionTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_GET_LIST(PreGameScrollSelectionTouchButtonsBuilder__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
             return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
         }

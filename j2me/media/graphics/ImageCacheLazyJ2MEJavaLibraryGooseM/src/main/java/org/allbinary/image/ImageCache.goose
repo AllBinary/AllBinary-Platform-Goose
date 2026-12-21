@@ -20,12 +20,13 @@
 var ImageCache__sinit: i64 = 0;
 var ImageCache__sv_NULL_IMAGE_CACHE: i64 = 0;
 recursive fn ImageCache__sget_NULL_IMAGE_CACHE() -> i64 { ImageCache__clinit(); return ImageCache__sv_NULL_IMAGE_CACHE; }
-recursive fn ImageCache__sset_NULL_IMAGE_CACHE(v: i64) -> i64 { ImageCache__clinit(); ImageCache__sv_NULL_IMAGE_CACHE = v; return v; }
+recursive fn ImageCache__sset_NULL_IMAGE_CACHE(v: i64) -> i64 { ImageCache__clinit(); if jexc != 0 { return 0; } ImageCache__sv_NULL_IMAGE_CACHE = v; return v; }
 recursive fn ImageCache__clinit() -> i64 {
-    if ImageCache__sinit != 0 { return 0; }
+    if jexc != 0 || ImageCache__sinit != 0 { return 0; }
     ImageCache__sinit = 1;
     ImageCacheBase__clinit();
-    ImageCache__sv_NULL_IMAGE_CACHE = ImageCache__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ImageCache__new_0(); if jexc != 0 { return 0; } ImageCache__sv_NULL_IMAGE_CACHE = jv; }
     return 0;
 }
 recursive fn ImageCache__initFields(this: i64) -> i64 {
@@ -54,35 +55,34 @@ recursive fn ImageCache__initFields(this: i64) -> i64 {
     ImageCache__uset_lock(this, SynchObject__new_0());
     if jexc != 0 { return 0; }
     ImageCache__uset_firstTime(this, 1);
-    if jexc != 0 { return 0; }
     ImageCache__uset_totalLoaded(this, 0);
-    if jexc != 0 { return 0; }
     ImageCache__uset_progressEnded(this, 0);
-    if jexc != 0 { return 0; }
     ImageCache__uset_hasAnyLazyAnimationFactories(this, 0);
-    if jexc != 0 { return 0; }
     ImageCache__uset_processor(this, FirstProcessor__new_1(this));
     if jexc != 0 { return 0; }
     ImageCache__uset_endProcessor(this, Processor__s_getInstance_0());
     if jexc != 0 { return 0; }
     ImageCache__uset_LOAD_IMAGE_FOR_ANIMATION(this, jr_str("Load Image Animation"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageCache__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     ImageCacheBase__init_0(this);
     if jexc != 0 { return 0; }
     ImageCache__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageCache__new_0() -> i64 {
     ImageCache__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageCache, jsize_ImageCache);
     ImageCache__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageCache__m_firstProcess_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_isHTML: i64 = J2MEUtil__s_isHTML_0();
@@ -113,15 +113,19 @@ recursive fn ImageCache__m_firstProcess_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageCache__m_addListener_1__pO(this: i64, p_renderer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_renderer: i64 = p_renderer;
     return 0;
 }
 recursive fn ImageCache__m_waitForLoadNow_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if jt(ImageCache__uget_firstTime(this)) {
             var l_abToGBUtil: i64 = ABToGBUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_abCanvas: i64 = jgetf_abCanvas(l_abToGBUtil);
-            while jt(jb((jt(jm_isEmpty_0(ImageCache__uget_loadNowList(this))) && (jt(jnot(jm_isInitialized_0(l_abCanvas))) || (jt(jm_isInitialized_0(l_abCanvas)) && jt(ImageCache__uget_hasAnyLazyAnimationFactories(this))))) && jt(jnot(ImageCache__uget_progressEnded(this))))) {
+            if jexc != 0 { return 0; }
+            loop {
+                let jcond_N94821: i64 = jb((jt(jm_isEmpty_0(ImageCache__uget_loadNowList(this))) && (jt(jnot(jm_isInitialized_0(l_abCanvas))) || (jt(jm_isInitialized_0(l_abCanvas)) && jt(ImageCache__uget_hasAnyLazyAnimationFactories(this))))) && jt(jnot(ImageCache__uget_progressEnded(this)))); if jexc != 0 || !jt(jcond_N94821) { break; }
                 Thread__s_sleep_1__hI(120);
                 if jexc != 0 { break; }
             }
@@ -131,47 +135,66 @@ recursive fn ImageCache__m_waitForLoadNow_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageCache__m_loadImageForAnimation_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_lazyImageRotationAnimation: i64 = 0;
         if true {
-            if jt(jm_isEmpty_0(ImageCache__uget_loadNowList(this))) {
+            let jcond_N95112: i64 = jm_isEmpty_0(ImageCache__uget_loadNowList(this));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N95112) {
                 jm_process_0(ImageCache__uget_endProcessor(this));
                 if jexc != 0 { return 0; }
-                if jt(jm_isEmpty_0(ImageCache__uget_loadSoonList(this))) {
-                    if jt(jm_isEmpty_0(ImageCache__uget_loadAfterList(this))) {
+                let jcond_N95170: i64 = jm_isEmpty_0(ImageCache__uget_loadSoonList(this));
+                if jexc != 0 { return 0; }
+                if jt(jcond_N95170) {
+                    let jcond_N95357: i64 = jm_isEmpty_0(ImageCache__uget_loadAfterList(this));
+                    if jexc != 0 { return 0; }
+                    if jt(jcond_N95357) {
                         if jt(ImageCache__uget_firstTime(this)) {
-                        } else if jt(jgetf_newCanvas(ImageCache__uget_gameGlobalsFactory(this))) {
+                        } else {
+                        let jcond_N95560: i64 = jgetf_newCanvas(ImageCache__uget_gameGlobalsFactory(this));
+                        if jexc != 0 { return 0; }
+                        if jt(jcond_N95560) {
                         } else {
                             jm_loadNextImage_0(this);
                             if jexc != 0 { return 0; }
                         }
+                        }
                         return 0;
                     } else {
-                        l_lazyImageRotationAnimation = jm_get_1__hI(ImageCache__uget_loadAfterList(this), 0);
+                        jasg(l_lazyImageRotationAnimation, jm_get_1__hI(ImageCache__uget_loadAfterList(this), 0));
                         if jexc != 0 { return 0; }
-                        if jt(jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation)) {
+                        let jcond_N95453: i64 = jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation);
+                        if jexc != 0 { return 0; }
+                        if jt(jcond_N95453) {
                             jm_remove_1__hO(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation);
                             if jexc != 0 { return 0; }
                         }
                     }
                 } else {
-                    l_lazyImageRotationAnimation = jm_get_1__hI(ImageCache__uget_loadSoonList(this), 0);
+                    jasg(l_lazyImageRotationAnimation, jm_get_1__hI(ImageCache__uget_loadSoonList(this), 0));
                     if jexc != 0 { return 0; }
-                    if jt(jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation)) {
+                    let jcond_N95266: i64 = jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation);
+                    if jexc != 0 { return 0; }
+                    if jt(jcond_N95266) {
                         jm_remove_1__hO(ImageCache__uget_loadSoonList(this), l_lazyImageRotationAnimation);
                         if jexc != 0 { return 0; }
                     }
                 }
                 return 0;
             }
-            l_lazyImageRotationAnimation = jm_get_1__hI(ImageCache__uget_loadNowList(this), 0);
+            jasg(l_lazyImageRotationAnimation, jm_get_1__hI(ImageCache__uget_loadNowList(this), 0));
             if jexc != 0 { return 0; }
         }
-        if jt(jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation)) {
+        let jcond_N95719: i64 = jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N95719) {
             if true {
                 jm_remove_1__hO(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation);
                 if jexc != 0 { return 0; }
             }
-            if jt(jb(jgetf_layoutIndex(l_lazyImageRotationAnimation) != 0)) {
+            let jcond_N95820: i64 = jb(jgetf_layoutIndex(l_lazyImageRotationAnimation) != 0);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N95820) {
                 var l_list: i64 = jm_getAssociated_1__hO(this, l_lazyImageRotationAnimation);
                 if jexc != 0 { return 0; }
                 if true {
@@ -187,11 +210,15 @@ recursive fn ImageCache__m_loadImageForAnimation_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             var l_isHTML: i64 = J2MEUtil__s_isHTML_0();
             if jexc != 0 { return 0; }
-            if jt(jb(jt(jm_isEmpty_0(ImageCache__uget_loadNowList(this))) && (jt(jnot(l_isHTML)) || jt(ImageCache__uget_firstTime(this))))) {
+            let jcond_N96193: i64 = jb(jt(jm_isEmpty_0(ImageCache__uget_loadNowList(this))) && (jt(jnot(l_isHTML)) || jt(ImageCache__uget_firstTime(this))));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N96193) {
                 jm_endFromInitialLazyLoadingComplete_0(l_progressCanvas);
                 if jexc != 0 { return 0; }
             } else {
-                if jt(jb(jirem(ImageCache__uget_totalLoaded(this), 10) == 0)) {
+                let jcond_N96270: i64 = jb(jirem(ImageCache__uget_totalLoaded(this), 10) == 0);
+                if jexc != 0 { return 0; }
+                if jt(jcond_N96270) {
                     jm_addNormalPortion_2__hIS(l_progressCanvas, 1, ImageCache__uget_LOAD_IMAGE_FOR_ANIMATION(this));
                     if jexc != 0 { return 0; }
                 }
@@ -200,7 +227,9 @@ recursive fn ImageCache__m_loadImageForAnimation_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageCache__m_loadImages_0(this: i64) -> i64 {
-        while jt(jb(jt(jnot(jm_isEmpty_0(ImageCache__uget_loadList(this)))) || jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this)))))) {
+    if jexc != 0 { return 0; }
+        loop {
+            let jcond_N96488: i64 = jb(jt(jnot(jm_isEmpty_0(ImageCache__uget_loadList(this)))) || jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this))))); if jexc != 0 || !jt(jcond_N96488) { break; }
             jm_loadImageForAnimations_0(this);
             if jexc != 0 { break; }
             jm_loadNextImage_0(this);
@@ -210,7 +239,9 @@ recursive fn ImageCache__m_loadImages_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageCache__m_loadImageForAnimations_0(this: i64) -> i64 {
-        while jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this)))) {
+    if jexc != 0 { return 0; }
+        loop {
+            let jcond_N96628: i64 = jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this))); if jexc != 0 || !jt(jcond_N96628) { break; }
             jm_loadImageForAnimation_0(this);
             if jexc != 0 { break; }
         }
@@ -218,16 +249,21 @@ recursive fn ImageCache__m_loadImageForAnimations_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageCache__m_loadRemainingAnimations_0(this: i64) -> i64 {
-        while jt(jb(jt(jnot(jm_isEmpty_0(ImageCache__uget_loadAfterList(this)))) || jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this)))))) {
-            while jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this)))) {
+    if jexc != 0 { return 0; }
+        loop {
+            let jcond_N96987: i64 = jb(jt(jnot(jm_isEmpty_0(ImageCache__uget_loadAfterList(this)))) || jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this))))); if jexc != 0 || !jt(jcond_N96987) { break; }
+            loop {
+                let jcond_N96735: i64 = jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this))); if jexc != 0 || !jt(jcond_N96735) { break; }
                 jm_loadImageForAnimation_0(this);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
             var l_lazyImageRotationAnimation: i64 = 0;
             if true {
-                if jt(jnot(jm_isEmpty_0(ImageCache__uget_loadAfterList(this)))) {
-                    l_lazyImageRotationAnimation = jm_removeAt_1__hI(ImageCache__uget_loadAfterList(this), 0);
+                let jcond_N96806: i64 = jnot(jm_isEmpty_0(ImageCache__uget_loadAfterList(this)));
+                if jexc != 0 { break; }
+                if jt(jcond_N96806) {
+                    jasg(l_lazyImageRotationAnimation, jm_removeAt_1__hI(ImageCache__uget_loadAfterList(this), 0));
                 if jexc != 0 { break; }
                 }
             }
@@ -240,10 +276,13 @@ recursive fn ImageCache__m_loadRemainingAnimations_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageCache__m_loadImageForLazyAnimation_1__pO(this: i64, p_lazyImageRotationAnimation: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_lazyImageRotationAnimation: i64 = p_lazyImageRotationAnimation;
         var l_image: i64 = jm_getImage_0(jgetf_animationInterfaceFactoryInterface(l_lazyImageRotationAnimation));
         if jexc != 0 { return 0; }
-        if jt(jm_loadImage_1__hO(this, l_image)) {
+        let jcond_N97162: i64 = jm_loadImage_1__hO(this, l_image);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N97162) {
             jm_setRealAnimation_0(l_lazyImageRotationAnimation);
             if jexc != 0 { return 0; }
             return 1;
@@ -252,12 +291,15 @@ recursive fn ImageCache__m_loadImageForLazyAnimation_1__pO(this: i64, p_lazyImag
     return 0;
 }
 recursive fn ImageCache__m_loadNextImage_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_image: i64 = 0;
         if true {
-            if jt(jb(jm_size_0(ImageCache__uget_loadList(this)) == 0)) {
+            let jcond_N97348: i64 = jb(jm_size_0(ImageCache__uget_loadList(this)) == 0);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N97348) {
                 return 0;
             }
-            l_image = jm_removeAt_1__hI(ImageCache__uget_loadList(this), 0);
+            jasg(l_image, jm_removeAt_1__hI(ImageCache__uget_loadList(this), 0));
             if jexc != 0 { return 0; }
         }
         jm_loadImage_1__hO(this, l_image);
@@ -265,13 +307,22 @@ recursive fn ImageCache__m_loadNextImage_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageCache__m_loadImage_1__pO(this: i64, p_image: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
-        if jt(jm_isReady_0(l_image)) {
+        let jcond_N97544: i64 = jm_isReady_0(l_image);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N97544) {
             return 1;
         } else {
-            if jt(jb(jm_getImage_0(l_image) != 0)) {
-                if jt(jm_setReady_0(l_image)) {
-                    if jt(jm_isReady_0(l_image)) {
+            let jcond_N97571: i64 = jb(jm_getImage_0(l_image) != 0);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N97571) {
+                let jcond_N97880: i64 = jm_setReady_0(l_image);
+                if jexc != 0 { return 0; }
+                if jt(jcond_N97880) {
+                    let jcond_N97907: i64 = jm_isReady_0(l_image);
+                    if jexc != 0 { return 0; }
+                    if jt(jcond_N97907) {
                         ImageCache__uset_totalLoaded(this, ji(ImageCache__uget_totalLoaded(this) + 1));
                         return 1;
                     }
@@ -281,12 +332,14 @@ recursive fn ImageCache__m_loadImage_1__pO(this: i64, p_image: i64) -> i64 {
                 if jexc != 0 { return 0; }
                 var l_image2: i64 = jm_creatImage_1__hS(this, l_key);
                 if jexc != 0 { return 0; }
-                if jt(jm_isReady_0(l_image2)) {
+                let jcond_N97734: i64 = jm_isReady_0(l_image2);
+                if jexc != 0 { return 0; }
+                if jt(jcond_N97734) {
                     jm_init_2__hOO(this, l_image, l_image2);
                     if jexc != 0 { return 0; }
                     return 1;
                 } else {
-                    jm_setImage_1__hU(l_image, jm_getImage_0(l_image2));
+                    jm_setImage_1__hO(l_image, jm_getImage_0(l_image2));
                     if jexc != 0 { return 0; }
                 }
             }
@@ -295,13 +348,15 @@ recursive fn ImageCache__m_loadImage_1__pO(this: i64, p_image: i64) -> i64 {
     return 0;
 }
 recursive fn ImageCache__m_init_2__pOO(this: i64, p_image: i64, p_image2: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_image2: i64 = p_image2;
-        jm_init_1__hU(l_image, jm_getImage_0(l_image2));
+        jm_init_1__hO(l_image, jm_getImage_0(l_image2));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageCache__m_creatImage_1__pS(this: i64, p_key: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
         var l_inputStream: i64 = jm_getResourceAsStream_1__hS(ImageCache__uget_resourceUtil(this), l_key);
         if jexc != 0 { return 0; }
@@ -313,6 +368,7 @@ recursive fn ImageCache__m_creatImage_1__pS(this: i64, p_key: i64) -> i64 {
     return 0;
 }
 recursive fn ImageCache__m_get_3__pSII(this: i64, p_caller: i64, p_width: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_caller: i64 = p_caller;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -320,16 +376,20 @@ recursive fn ImageCache__m_get_3__pSII(this: i64, p_caller: i64, p_width: i64, p
         if jexc != 0 { return 0; }
         var l_image: i64 = jm_getFromAvailable_3__hIII(this, l_foundIndex, l_width, l_height);
         if jexc != 0 { return 0; }
-        if jt(jb(l_image == NullImage__sget_NULL_IMAGE())) {
-            ImageCache__uset_volume(this, jladd(ImageCache__uget_volume(this), ji(l_width * l_height)));
+        let jcond_N98620: i64 = jb(l_image == NullImage__sget_NULL_IMAGE());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N98620) {
+            ImageCache__uset_volume(this, ji(ImageCache__uget_volume(this) + ji(l_width * l_height)));
             if jt(jb(ImageCache__uget_volume(this) > 32000)) {
                 jm_gc_0(ImageCache__uget_tsUtil(this));
                 if jexc != 0 { return 0; }
                 ImageCache__uset_volume(this, 0);
             }
-            l_image = jm_createImage_3__hSII(this, l_caller, l_width, l_height);
+            jasg(l_image, jm_createImage_3__hSII(this, l_caller, l_width, l_height));
             if jexc != 0 { return 0; }
-            if jt(jb(ImageCache__uget_nextIndex(this) > ji(jr_alen(ImageCache__uget_widths(this)) - 1))) {
+            let jcond_N98871: i64 = jb(ImageCache__uget_nextIndex(this) > ji(jr_alen(ImageCache__uget_widths(this)) - 1));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N98871) {
                 if jt(jb(l_foundIndex == (-1))) {
                     l_foundIndex = ImageCache__uget_nextIndex(this);
                     jr_aset(ImageCache__uget_widths(this), ImageCache__uget_nextIndex(this), l_width);
@@ -346,20 +406,23 @@ recursive fn ImageCache__m_get_3__pSII(this: i64, p_caller: i64, p_width: i64, p
     return 0;
 }
 recursive fn ImageCache__m_getWithKey_1__pO(this: i64, p_key: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
         var l_image: i64 = jm_getImage_1__hO(this, l_key);
         if jexc != 0 { return 0; }
-        if jt(jb(l_image == NullImage__sget_NULL_IMAGE())) {
+        let jcond_N99387: i64 = jb(l_image == NullImage__sget_NULL_IMAGE());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N99387) {
             var l_inputStream: i64 = 0;
             loop {
-                l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream);
+                jasg(l_image, jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream));
                 if jexc != 0 { break; }
                 break;
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e: i64 = jexc;
                 jexc = 0;
-                jm_put_4__hSOSU(ImageCache__uget_logUtil(this), jr_str("Exception: Trying Again After GC"), this, jgetf_GET(ImageCache__uget_commonStrings(this)), l_e);
+                jm_put_4__hSOSO(ImageCache__uget_logUtil(this), jr_str("Exception: Trying Again After GC"), this, jgetf_GET(ImageCache__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
                 jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("InputStream: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_inputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
@@ -371,7 +434,7 @@ recursive fn ImageCache__m_getWithKey_1__pO(this: i64, p_key: i64) -> i64 {
                 if jexc != 0 { return 0; }
                 Thread__s_sleep_1__hI(100);
                 if jexc != 0 { return 0; }
-                l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream);
+                jasg(l_image, jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream));
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }
@@ -382,21 +445,26 @@ recursive fn ImageCache__m_getWithKey_1__pO(this: i64, p_key: i64) -> i64 {
     return 0;
 }
 recursive fn ImageCache__m_getIndex_1__pO(this: i64, p_key: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
         var l_gdResources: i64 = GDResources__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_resourceStringArray: i64 = jgetf_resourceStringArray(l_gdResources);
+        if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_resourceStringArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N99492 = true;
+            var jfirst_N100342 = true;
             loop {
-                if !jfirst_N99492 {
+                if !jfirst_N100342 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N99492 = false;
+                jfirst_N100342 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            if jt(jb(jr_aget(l_resourceStringArray, l_index) == l_key)) {
+            let jcond_N100350: i64 = jb(jr_aget(l_resourceStringArray, l_index) == l_key);
+            if jexc != 0 { break; }
+            if jt(jcond_N100350) {
                 return l_index;
             }
             }
@@ -409,23 +477,28 @@ recursive fn ImageCache__m_getIndex_1__pO(this: i64, p_key: i64) -> i64 {
     return 0;
 }
 recursive fn ImageCache__m_createImageFromInputStream_2__pOO(this: i64, p_key: i64, p_inputStream: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
     var l_inputStream: i64 = p_inputStream;
         var l_gdLazyResources: i64 = GDLazyResources__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_resourceStringArray: i64 = jgetf_requiredResourcesBeforeLoadingArray(l_gdLazyResources);
+        if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_resourceStringArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N99964 = true;
+            var jfirst_N100879 = true;
             loop {
-                if !jfirst_N99964 {
+                if !jfirst_N100879 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N99964 = false;
+                jfirst_N100879 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            if jt(jb(l_key == jr_aget(l_resourceStringArray, l_index))) {
-                return jm_creatImage_1__hO(this, l_key);
+            let jcond_N100887: i64 = jb(l_key == jr_aget(l_resourceStringArray, l_index));
+            if jexc != 0 { break; }
+            if jt(jcond_N100887) {
+                return jm_creatImage_1__hS(this, l_key);
             }
             }
         }
@@ -438,7 +511,7 @@ recursive fn ImageCache__m_createImageFromInputStream_2__pOO(this: i64, p_key: i
         if jexc != 0 { return 0; }
         var l_height: i64 = jr_aget(jgetf_imageResourceHeightArray(l_gdLazyResources), l_index);
         if jexc != 0 { return 0; }
-        var l_image: i64 = jm_createImageLater_3__hOII(this, l_key, l_width, l_height);
+        var l_image: i64 = jm_createImageLater_3__hSII(this, l_key, l_width, l_height);
         if jexc != 0 { return 0; }
         if true {
             jm_add_1__hO(ImageCache__uget_loadList(this), l_image);
@@ -448,6 +521,7 @@ recursive fn ImageCache__m_createImageFromInputStream_2__pOO(this: i64, p_key: i
     return 0;
 }
 recursive fn ImageCache__m_createImageLater_3__pSII(this: i64, p_key: i64, p_width: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -455,6 +529,7 @@ recursive fn ImageCache__m_createImageLater_3__pSII(this: i64, p_key: i64, p_wid
     return 0;
 }
 recursive fn ImageCache__m_getAssociated_1__pO(this: i64, p_lazyImageRotationAnimation: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_lazyImageRotationAnimation: i64 = p_lazyImageRotationAnimation;
         var l_list: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
@@ -464,16 +539,18 @@ recursive fn ImageCache__m_getAssociated_1__pO(this: i64, p_lazyImageRotationAni
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N100858 = true;
+                var jfirst_N101866 = true;
                 loop {
-                    if !jfirst_N100858 {
+                    if !jfirst_N101866 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N100858 = false;
+                    jfirst_N101866 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                l_lazyImageRotationAnimation2 = jm_get_1__hI(ImageCache__uget_loadAfterList(this), l_index);
+                jasg(l_lazyImageRotationAnimation2, jm_get_1__hI(ImageCache__uget_loadAfterList(this), l_index));
                 if jexc != 0 { break; }
-                if jt(jb(jgetf_instanceId(l_lazyImageRotationAnimation2) == jgetf_instanceId(l_lazyImageRotationAnimation))) {
+                let jcond_N101943: i64 = jb(jgetf_instanceId(l_lazyImageRotationAnimation2) == jgetf_instanceId(l_lazyImageRotationAnimation));
+                if jexc != 0 { break; }
+                if jt(jcond_N101943) {
                     jm_add_1__hO(l_list, l_lazyImageRotationAnimation2);
                     if jexc != 0 { break; }
                 }
@@ -484,14 +561,14 @@ recursive fn ImageCache__m_getAssociated_1__pO(this: i64, p_lazyImageRotationAni
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N101116 = true;
+                var jfirst_N102160 = true;
                 loop {
-                    if !jfirst_N101116 {
+                    if !jfirst_N102160 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N101116 = false;
+                    jfirst_N102160 = false;
                     if !jt(jb(l_index < l_size2)) { break; }
-                jm_remove_1__hU(ImageCache__uget_loadAfterList(this), jm_get_1__hI(l_list, l_index));
+                jm_remove_1__hO(ImageCache__uget_loadAfterList(this), jm_get_1__hI(l_list, l_index));
                 if jexc != 0 { break; }
                 }
             }
@@ -501,6 +578,7 @@ recursive fn ImageCache__m_getAssociated_1__pO(this: i64, p_lazyImageRotationAni
     return 0;
 }
 recursive fn ImageCache__m_add_1__pO(this: i64, p_lazyImageRotationAnimation: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_lazyImageRotationAnimation: i64 = p_lazyImageRotationAnimation;
         if true {
             jm_add_1__hO(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation);
@@ -509,8 +587,11 @@ recursive fn ImageCache__m_add_1__pO(this: i64, p_lazyImageRotationAnimation: i6
     return 0;
 }
 recursive fn ImageCache__m_insertFirst_1__pO(this: i64, p_lazyImageRotationAnimation: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_lazyImageRotationAnimation: i64 = p_lazyImageRotationAnimation;
-        if jt(jm_contains_1__hO(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation)) {
+        let jcond_N102508: i64 = jm_contains_1__hO(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N102508) {
         } else {
             if true {
                 jm_add_1__hO(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation);
@@ -524,21 +605,25 @@ recursive fn ImageCache__m_insertFirst_1__pO(this: i64, p_lazyImageRotationAnima
     return 0;
 }
 recursive fn ImageCache__m_progressEnded_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ImageCache__uset_progressEnded(this, 1);
     return 0;
 }
 recursive fn ImageCache__m_runTask_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_process_0(ImageCache__uget_processor(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageCache__m_initProgress_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if jt(ImageCache__uget_firstTime(this)) {
             ImageCache__uset_firstTime(this, 0);
         }
     return 0;
 }
 recursive fn ImageCache__m_isLazy_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 1;
     return 0;
 }
@@ -548,15 +633,17 @@ recursive fn ImageCache__m_isLazy_0(this: i64) -> i64 {
 // jouter NotHTMLProcessor ImageCache
 var NotHTMLProcessor__sinit: i64 = 0;
 recursive fn NotHTMLProcessor__clinit() -> i64 {
-    if NotHTMLProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || NotHTMLProcessor__sinit != 0 { return 0; }
     NotHTMLProcessor__sinit = 1;
     Processor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NotHTMLProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NotHTMLProcessor__init_1(this: i64, p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     NotHTMLProcessor__uset_jouter(this, p_jouter);
     Processor__init_0(this);
     if jexc != 0 { return 0; }
@@ -564,12 +651,14 @@ recursive fn NotHTMLProcessor__init_1(this: i64, p_jouter: i64) -> i64 {
 }
 recursive fn NotHTMLProcessor__new_1(p_jouter: i64) -> i64 {
     NotHTMLProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NotHTMLProcessor, jsize_NotHTMLProcessor);
     NotHTMLProcessor__init_1(this, p_jouter);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NotHTMLProcessor__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
             jm_runTask_0(NotHTMLProcessor__uget_concurrentImageLoadingProcessor(this));
             if jexc != 0 { return 0; }
     return 0;
@@ -580,15 +669,17 @@ recursive fn NotHTMLProcessor__m_process_0(this: i64) -> i64 {
 // jouter NotHTMLEndProcessor ImageCache
 var NotHTMLEndProcessor__sinit: i64 = 0;
 recursive fn NotHTMLEndProcessor__clinit() -> i64 {
-    if NotHTMLEndProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || NotHTMLEndProcessor__sinit != 0 { return 0; }
     NotHTMLEndProcessor__sinit = 1;
     Processor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NotHTMLEndProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NotHTMLEndProcessor__init_1(this: i64, p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     NotHTMLEndProcessor__uset_jouter(this, p_jouter);
     Processor__init_0(this);
     if jexc != 0 { return 0; }
@@ -596,12 +687,14 @@ recursive fn NotHTMLEndProcessor__init_1(this: i64, p_jouter: i64) -> i64 {
 }
 recursive fn NotHTMLEndProcessor__new_1(p_jouter: i64) -> i64 {
     NotHTMLEndProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NotHTMLEndProcessor, jsize_NotHTMLEndProcessor);
     NotHTMLEndProcessor__init_1(this, p_jouter);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NotHTMLEndProcessor__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
             var l_progressCanvas: i64 = ProgressCanvasFactory__s_getInstance_0();
             if jexc != 0 { return 0; }
             jm_endIfPaintedSinceStart_0(l_progressCanvas);
@@ -614,15 +707,17 @@ recursive fn NotHTMLEndProcessor__m_process_0(this: i64) -> i64 {
 // jouter HTMLEndProcessor ImageCache
 var HTMLEndProcessor__sinit: i64 = 0;
 recursive fn HTMLEndProcessor__clinit() -> i64 {
-    if HTMLEndProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || HTMLEndProcessor__sinit != 0 { return 0; }
     HTMLEndProcessor__sinit = 1;
     Processor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HTMLEndProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HTMLEndProcessor__init_1(this: i64, p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     HTMLEndProcessor__uset_jouter(this, p_jouter);
     Processor__init_0(this);
     if jexc != 0 { return 0; }
@@ -630,25 +725,32 @@ recursive fn HTMLEndProcessor__init_1(this: i64, p_jouter: i64) -> i64 {
 }
 recursive fn HTMLEndProcessor__new_1(p_jouter: i64) -> i64 {
     HTMLEndProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HTMLEndProcessor, jsize_HTMLEndProcessor);
     HTMLEndProcessor__init_1(this, p_jouter);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HTMLEndProcessor__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
             var l_size: i64 = jgetf_currentLayoutRequiredTotal(HTMLEndProcessor__uget_gdResources(this));
+            if jexc != 0 { return 0; }
             if jt(jb(l_size == 0)) {
                 var l_progressCanvas: i64 = ProgressCanvasFactory__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_endIfPaintedSinceStart_0(l_progressCanvas);
                 if jexc != 0 { return 0; }
-            } else if jt(jb(HTMLEndProcessor__uget_totalLoaded(this) > jidiv(l_size, 12))) {
+            } else {
+            let jcond_N93606: i64 = jb(HTMLEndProcessor__uget_totalLoaded(this) > jidiv(l_size, 12));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N93606) {
                 var l_progressCanvas: i64 = ProgressCanvasFactory__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_endIfPaintedSinceStart_0(l_progressCanvas);
                 if jexc != 0 { return 0; }
                 HTMLEndProcessor__uset_endProcessor(this, NotHTMLEndProcessor__new_1(this));
                 if jexc != 0 { return 0; }
+            }
             }
     return 0;
 }
@@ -658,15 +760,17 @@ recursive fn HTMLEndProcessor__m_process_0(this: i64) -> i64 {
 // jouter FirstProcessor ImageCache
 var FirstProcessor__sinit: i64 = 0;
 recursive fn FirstProcessor__clinit() -> i64 {
-    if FirstProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || FirstProcessor__sinit != 0 { return 0; }
     FirstProcessor__sinit = 1;
     Processor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FirstProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FirstProcessor__init_1(this: i64, p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     FirstProcessor__uset_jouter(this, p_jouter);
     Processor__init_0(this);
     if jexc != 0 { return 0; }
@@ -674,12 +778,14 @@ recursive fn FirstProcessor__init_1(this: i64, p_jouter: i64) -> i64 {
 }
 recursive fn FirstProcessor__new_1(p_jouter: i64) -> i64 {
     FirstProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FirstProcessor, jsize_FirstProcessor);
     FirstProcessor__init_1(this, p_jouter);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FirstProcessor__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
             jm_firstProcess_0(FirstProcessor__uget_jouter(this));
             if jexc != 0 { return 0; }
     return 0;

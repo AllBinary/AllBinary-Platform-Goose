@@ -18,28 +18,33 @@
 // jclass BufferedImageCacheableFactory extends Object implements CacheableInterfaceFactoryInterface
 var BufferedImageCacheableFactory__sinit: i64 = 0;
 recursive fn BufferedImageCacheableFactory__clinit() -> i64 {
-    if BufferedImageCacheableFactory__sinit != 0 { return 0; }
+    if jexc != 0 || BufferedImageCacheableFactory__sinit != 0 { return 0; }
     BufferedImageCacheableFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BufferedImageCacheableFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BufferedImageCacheableFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BufferedImageCacheableFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BufferedImageCacheableFactory__new_0() -> i64 {
     BufferedImageCacheableFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BufferedImageCacheableFactory, jsize_BufferedImageCacheableFactory);
     BufferedImageCacheableFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BufferedImageCacheableFactory__m_getInstance_1__pO(this: i64, p_key: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
         return BufferedImageCacheable__new_1(l_key);
     return 0;

@@ -19,9 +19,10 @@
 // jfield TextItemUserIdentifierVisitor logUtil
 var TextItemUserIdentifierVisitor__sinit: i64 = 0;
 recursive fn TextItemUserIdentifierVisitor__clinit() -> i64 {
-    if TextItemUserIdentifierVisitor__sinit != 0 { return 0; }
+    if jexc != 0 || TextItemUserIdentifierVisitor__sinit != 0 { return 0; }
     TextItemUserIdentifierVisitor__sinit = 1;
     Visitor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TextItemUserIdentifierVisitor__initFields(this: i64) -> i64 {
@@ -30,29 +31,40 @@ recursive fn TextItemUserIdentifierVisitor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TextItemUserIdentifierVisitor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Visitor__init_0(this);
     if jexc != 0 { return 0; }
     TextItemUserIdentifierVisitor__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TextItemUserIdentifierVisitor__new_0() -> i64 {
     TextItemUserIdentifierVisitor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TextItemUserIdentifierVisitor, jsize_TextItemUserIdentifierVisitor);
     TextItemUserIdentifierVisitor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TextItemUserIdentifierVisitor__m_visit_1__pO(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         var l_value: i64 = l_anyType;
-        if jt(jb(jm_length_0(l_value) < 2)) {
+        let jcond_N68495: i64 = jb(jm_length_0(l_value) < 2);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68495) {
             var l_charValue: i64 = jm_charAt_1__hI(l_value, 0);
             if jexc != 0 { return 0; }
             var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
-            if jt(jm_isNumber_1__hS(l_stringValidationUtil, l_value)) {
+            let jcond_N68683: i64 = jm_isNumber_1__hS(l_stringValidationUtil, l_value);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N68683) {
                 return jgetf_TRUE(BooleanFactory__s_getInstance_0());
-            } else if jt(jm_isLetter_1__hC(this, l_charValue)) {
+            } else {
+            let jcond_N68717: i64 = jm_isLetter_1__hC(this, l_charValue);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N68717) {
                 return jgetf_TRUE(BooleanFactory__s_getInstance_0());
             } else {
                 loop {
@@ -65,11 +77,12 @@ recursive fn TextItemUserIdentifierVisitor__m_visit_1__pO(this: i64, p_anyType: 
                     jexc = 0;
                     var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                     if jexc != 0 { return 0; }
-                    jm_put_4__hSOSU(TextItemUserIdentifierVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e);
+                    jm_put_4__hSOSO(TextItemUserIdentifierVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e);
                     if jexc != 0 { return 0; }
                 }
                 if jexc != 0 { return 0; }
                 return jgetf_FALSE(BooleanFactory__s_getInstance_0());
+            }
             }
         } else {
             return jgetf_FALSE(BooleanFactory__s_getInstance_0());
@@ -77,6 +90,7 @@ recursive fn TextItemUserIdentifierVisitor__m_visit_1__pO(this: i64, p_anyType: 
     return 0;
 }
 recursive fn TextItemUserIdentifierVisitor__m_isLetter_1__pC(this: i64, p_charValue: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_charValue: i64 = p_charValue;
         var l_value: i64 = l_charValue;
         return jb((jt(jb(l_value > 64)) && jt(jb(l_value < 91))) || (jt(jb(l_value > 96)) && jt(jb(l_value < 123))));

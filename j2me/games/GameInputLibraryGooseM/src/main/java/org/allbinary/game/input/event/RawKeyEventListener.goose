@@ -19,7 +19,7 @@
 // jabstract RawKeyEventListener onEventRaw_3
 var RawKeyEventListener__sinit: i64 = 0;
 recursive fn RawKeyEventListener__clinit() -> i64 {
-    if RawKeyEventListener__sinit != 0 { return 0; }
+    if jexc != 0 || RawKeyEventListener__sinit != 0 { return 0; }
     RawKeyEventListener__sinit = 1;
     return 0;
 }

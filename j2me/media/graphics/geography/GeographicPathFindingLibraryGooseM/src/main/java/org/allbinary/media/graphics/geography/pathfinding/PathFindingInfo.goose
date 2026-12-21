@@ -20,12 +20,13 @@
 var PathFindingInfo__sinit: i64 = 0;
 var PathFindingInfo__sv_NULL_PATH_FINDING_INFO: i64 = 0;
 recursive fn PathFindingInfo__sget_NULL_PATH_FINDING_INFO() -> i64 { PathFindingInfo__clinit(); return PathFindingInfo__sv_NULL_PATH_FINDING_INFO; }
-recursive fn PathFindingInfo__sset_NULL_PATH_FINDING_INFO(v: i64) -> i64 { PathFindingInfo__clinit(); PathFindingInfo__sv_NULL_PATH_FINDING_INFO = v; return v; }
+recursive fn PathFindingInfo__sset_NULL_PATH_FINDING_INFO(v: i64) -> i64 { PathFindingInfo__clinit(); if jexc != 0 { return 0; } PathFindingInfo__sv_NULL_PATH_FINDING_INFO = v; return v; }
 recursive fn PathFindingInfo__clinit() -> i64 {
-    if PathFindingInfo__sinit != 0 { return 0; }
+    if jexc != 0 || PathFindingInfo__sinit != 0 { return 0; }
     PathFindingInfo__sinit = 1;
     Object__clinit();
-    PathFindingInfo__sv_NULL_PATH_FINDING_INFO = PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__sget_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE(), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__sget_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE(), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())); if jexc != 0 { return 0; } PathFindingInfo__sv_NULL_PATH_FINDING_INFO = jv; }
     return 0;
 }
 recursive fn PathFindingInfo__initFields(this: i64) -> i64 {
@@ -34,12 +35,14 @@ recursive fn PathFindingInfo__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PathFindingInfo__init_3(this: i64, p_pathFindingNodeCostInfoFactoryInterface: i64, p_startPathFindingNodeList: i64, p_endPathFindingNodeList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pathFindingNodeCostInfoFactoryInterface: i64 = p_pathFindingNodeCostInfoFactoryInterface;
     var l_startPathFindingNodeList: i64 = p_startPathFindingNodeList;
     var l_endPathFindingNodeList: i64 = p_endPathFindingNodeList;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PathFindingInfo__initFields(this);
+    if jexc != 0 { return 0; }
         PathFindingInfo__uset_pathFindingNodeCostInfoFactoryInterface(this, l_pathFindingNodeCostInfoFactoryInterface);
         PathFindingInfo__uset_startPathFindingNodeList(this, l_startPathFindingNodeList);
         PathFindingInfo__uset_endPathFindingNodeList(this, l_endPathFindingNodeList);
@@ -47,41 +50,49 @@ recursive fn PathFindingInfo__init_3(this: i64, p_pathFindingNodeCostInfoFactory
 }
 recursive fn PathFindingInfo__new_3(p_pathFindingNodeCostInfoFactoryInterface: i64, p_startPathFindingNodeList: i64, p_endPathFindingNodeList: i64) -> i64 {
     PathFindingInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PathFindingInfo, jsize_PathFindingInfo);
     PathFindingInfo__init_3(this, p_pathFindingNodeCostInfoFactoryInterface, p_startPathFindingNodeList, p_endPathFindingNodeList);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PathFindingInfo__m_getStartPathFindingNodeList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PathFindingInfo__uget_startPathFindingNodeList(this);
     return 0;
 }
 recursive fn PathFindingInfo__m_getEndPathFindingNodeList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PathFindingInfo__uget_endPathFindingNodeList(this);
     return 0;
 }
 recursive fn PathFindingInfo__m_getPathFinder_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PathFindingInfo__uget_pathFinder(this);
     return 0;
 }
 recursive fn PathFindingInfo__m_addStartPathFindingNode_1__pO(this: i64, p_startPathFindingNode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_startPathFindingNode: i64 = p_startPathFindingNode;
         jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PathFindingInfo__m_addEndPathFindingNode_1__pO(this: i64, p_endPathFindingNode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_endPathFindingNode: i64 = p_endPathFindingNode;
         jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PathFindingInfo__m_setPathFinder_1__pO(this: i64, p_pathFinder: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pathFinder: i64 = p_pathFinder;
         PathFindingInfo__uset_pathFinder(this, l_pathFinder);
     return 0;
 }
 recursive fn PathFindingInfo__m_getPathFindingNodeCostInfoFactoryInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PathFindingInfo__uget_pathFindingNodeCostInfoFactoryInterface(this);
     return 0;
 }

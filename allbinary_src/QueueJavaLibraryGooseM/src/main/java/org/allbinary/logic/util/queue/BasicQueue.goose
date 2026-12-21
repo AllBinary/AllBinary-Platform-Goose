@@ -19,9 +19,10 @@
 // jfield BasicQueue queueVector
 var BasicQueue__sinit: i64 = 0;
 recursive fn BasicQueue__clinit() -> i64 {
-    if BasicQueue__sinit != 0 { return 0; }
+    if jexc != 0 || BasicQueue__sinit != 0 { return 0; }
     BasicQueue__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicQueue__initFields(this: i64) -> i64 {
@@ -30,19 +31,23 @@ recursive fn BasicQueue__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicQueue__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicQueue__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicQueue__new_0() -> i64 {
     BasicQueue__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicQueue, jsize_BasicQueue);
     BasicQueue__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicQueue__m_offer_1__pO(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         jm_add_1__hO(BasicQueue__uget_queueVector(this), l_anyType);
         if jexc != 0 { return 0; }
@@ -50,12 +55,14 @@ recursive fn BasicQueue__m_offer_1__pO(this: i64, p_anyType: i64) -> i64 {
     return 0;
 }
 recursive fn BasicQueue__m_remove_1__pO(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         jm_remove_1__hO(BasicQueue__uget_queueVector(this), l_anyType);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicQueue__m_removeLast_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_anyType: i64 = jm_get_1__hI(BasicQueue__uget_queueVector(this), ji(jm_size_0(BasicQueue__uget_queueVector(this)) - 1));
         if jexc != 0 { return 0; }
         jm_remove_1__hO(BasicQueue__uget_queueVector(this), l_anyType);

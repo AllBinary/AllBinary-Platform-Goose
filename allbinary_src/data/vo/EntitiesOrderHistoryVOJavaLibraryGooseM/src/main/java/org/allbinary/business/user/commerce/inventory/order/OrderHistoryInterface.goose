@@ -45,7 +45,7 @@
 // jabstract OrderHistoryInterface getPaymentMethod_0
 var OrderHistoryInterface__sinit: i64 = 0;
 recursive fn OrderHistoryInterface__clinit() -> i64 {
-    if OrderHistoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || OrderHistoryInterface__sinit != 0 { return 0; }
     OrderHistoryInterface__sinit = 1;
     return 0;
 }

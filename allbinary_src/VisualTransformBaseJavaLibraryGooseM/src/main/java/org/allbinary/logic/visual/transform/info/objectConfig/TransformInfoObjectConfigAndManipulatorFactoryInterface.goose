@@ -21,7 +21,7 @@
 // jabstract TransformInfoObjectConfigAndManipulatorFactoryInterface getInstance_3
 var TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit: i64 = 0;
 recursive fn TransformInfoObjectConfigAndManipulatorFactoryInterface__clinit() -> i64 {
-    if TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit != 0 { return 0; }
     TransformInfoObjectConfigAndManipulatorFactoryInterface__sinit = 1;
     return 0;
 }

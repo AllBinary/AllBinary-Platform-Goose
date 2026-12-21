@@ -20,24 +20,27 @@
 var GameConfigurationCentral__sinit: i64 = 0;
 var GameConfigurationCentral__sv_SINGLETON: i64 = 0;
 recursive fn GameConfigurationCentral__sget_SINGLETON() -> i64 { GameConfigurationCentral__clinit(); return GameConfigurationCentral__sv_SINGLETON; }
-recursive fn GameConfigurationCentral__sset_SINGLETON(v: i64) -> i64 { GameConfigurationCentral__clinit(); GameConfigurationCentral__sv_SINGLETON = v; return v; }
+recursive fn GameConfigurationCentral__sset_SINGLETON(v: i64) -> i64 { GameConfigurationCentral__clinit(); if jexc != 0 { return 0; } GameConfigurationCentral__sv_SINGLETON = v; return v; }
 recursive fn GameConfigurationCentral__clinit() -> i64 {
-    if GameConfigurationCentral__sinit != 0 { return 0; }
+    if jexc != 0 || GameConfigurationCentral__sinit != 0 { return 0; }
     GameConfigurationCentral__sinit = 1;
     Object__clinit();
-    GameConfigurationCentral__sv_SINGLETON = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameConfigurationCentral__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn GameConfigurationCentral__initFields(this: i64) -> i64 {
     GameConfigurationCentral__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     GameConfigurationCentral__uset_gameControlFidelity(this, 36);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameConfigurationCentral__s_getInstance_0() -> i64 {
     GameConfigurationCentral__clinit();
-        if jt(jb(GameConfigurationCentral__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N69842: i64 = jb(GameConfigurationCentral__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69842) {
             GameConfigurationCentral__sset_SINGLETON(GameConfigurationCentral__new_0());
             if jexc != 0 { return 0; }
         }
@@ -45,9 +48,11 @@ recursive fn GameConfigurationCentral__s_getInstance_0() -> i64 {
     return 0;
 }
 recursive fn GameConfigurationCentral__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GameConfigurationCentral__initFields(this);
+    if jexc != 0 { return 0; }
         var l_smallIntegerSingletonFactory: i64 = SmallIntegerSingletonFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         GameConfigurationCentral__uset_SCALE(this, GameConfiguration__new_4(jr_str("Scale"), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 3)));
@@ -84,12 +89,14 @@ recursive fn GameConfigurationCentral__init_0(this: i64) -> i64 {
 }
 recursive fn GameConfigurationCentral__new_0() -> i64 {
     GameConfigurationCentral__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameConfigurationCentral, jsize_GameConfigurationCentral);
     GameConfigurationCentral__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GameConfigurationCentral__m_load_1__pO(this: i64, p_abeClientInformation: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -104,14 +111,16 @@ recursive fn GameConfigurationCentral__m_load_1__pO(this: i64, p_abeClientInform
             if jexc != 0 { break; }
             var l_list: i64 = jm_getIds_0(l_keyValuePersistance);
             if jexc != 0 { break; }
-            if jt(jb(jm_size_0(l_list) > 0)) {
+            let jcond_N72927: i64 = jb(jm_size_0(l_list) > 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N72927) {
                 var l_hashtable: i64 = jm_get_1__hI(l_keyValuePersistance, 0);
                 if jexc != 0 { break; }
                 var l_anyType: i64 = jm_getName_0(GameConfigurationCentral__uget_SCALE(this));
                 if jexc != 0 { break; }
                 var l_value: i64 = jm_get_1__hO(l_hashtable, l_anyType);
                 if jexc != 0 { break; }
-                jm_setValue_1__hU(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))));
+                jm_setValue_1__hO(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))));
                 if jexc != 0 { break; }
             } else {
                 jm_putF_3__hSOS(GameConfigurationCentral__uget_logUtil(this), jr_str("No Game Configuration To Load"), this, jgetf_LOAD(l_commonStrings));
@@ -122,22 +131,25 @@ recursive fn GameConfigurationCentral__m_load_1__pO(this: i64, p_abeClientInform
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(GameConfigurationCentral__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_LOAD(l_commonStrings), l_e);
+            jm_put_4__hSOSO(GameConfigurationCentral__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_LOAD(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameConfigurationCentral__m_setGameControlFidelity_1__pI(this: i64, p_gameControlFidelity: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameControlFidelity: i64 = p_gameControlFidelity;
         GameConfigurationCentral__uset_gameControlFidelity(this, l_gameControlFidelity);
     return 0;
 }
 recursive fn GameConfigurationCentral__m_getGameControlFidelity_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameConfigurationCentral__uget_gameControlFidelity(this);
     return 0;
 }
 recursive fn GameConfigurationCentral__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonSeps__s_getInstance_0();

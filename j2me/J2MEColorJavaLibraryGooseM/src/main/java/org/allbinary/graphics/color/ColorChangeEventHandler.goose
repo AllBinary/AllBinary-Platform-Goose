@@ -19,25 +19,29 @@
 var ColorChangeEventHandler__sinit: i64 = 0;
 var ColorChangeEventHandler__sv_eventHandler: i64 = 0;
 recursive fn ColorChangeEventHandler__sget_eventHandler() -> i64 { ColorChangeEventHandler__clinit(); return ColorChangeEventHandler__sv_eventHandler; }
-recursive fn ColorChangeEventHandler__sset_eventHandler(v: i64) -> i64 { ColorChangeEventHandler__clinit(); ColorChangeEventHandler__sv_eventHandler = v; return v; }
+recursive fn ColorChangeEventHandler__sset_eventHandler(v: i64) -> i64 { ColorChangeEventHandler__clinit(); if jexc != 0 { return 0; } ColorChangeEventHandler__sv_eventHandler = v; return v; }
 recursive fn ColorChangeEventHandler__clinit() -> i64 {
-    if ColorChangeEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 || ColorChangeEventHandler__sinit != 0 { return 0; }
     ColorChangeEventHandler__sinit = 1;
     BasicEventHandler__clinit();
-    ColorChangeEventHandler__sv_eventHandler = ColorChangeEventHandler__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ColorChangeEventHandler__new_0(); if jexc != 0 { return 0; } ColorChangeEventHandler__sv_eventHandler = jv; }
     return 0;
 }
 recursive fn ColorChangeEventHandler__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ColorChangeEventHandler__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BasicEventHandler__init_0(this);
     if jexc != 0 { return 0; }
     ColorChangeEventHandler__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ColorChangeEventHandler__new_0() -> i64 {
     ColorChangeEventHandler__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ColorChangeEventHandler, jsize_ColorChangeEventHandler);
     ColorChangeEventHandler__init_0(this);
     if jexc != 0 { return 0; }
@@ -45,6 +49,7 @@ recursive fn ColorChangeEventHandler__new_0() -> i64 {
 }
 recursive fn ColorChangeEventHandler__s_getInstance_0() -> i64 {
     ColorChangeEventHandler__clinit();
+    if jexc != 0 { return 0; }
         return ColorChangeEventHandler__sget_eventHandler();
     return 0;
 }

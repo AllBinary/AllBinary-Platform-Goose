@@ -7,7 +7,7 @@
 // jabstract AllBinaryMidletViewInterface onDestroy_0
 var AllBinaryMidletViewInterface__sinit: i64 = 0;
 recursive fn AllBinaryMidletViewInterface__clinit() -> i64 {
-    if AllBinaryMidletViewInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AllBinaryMidletViewInterface__sinit != 0 { return 0; }
     AllBinaryMidletViewInterface__sinit = 1;
     return 0;
 }

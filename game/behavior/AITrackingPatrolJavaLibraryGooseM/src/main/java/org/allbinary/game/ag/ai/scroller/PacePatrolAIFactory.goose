@@ -18,31 +18,35 @@
 // jclass PacePatrolAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var PacePatrolAIFactory__sinit: i64 = 0;
 recursive fn PacePatrolAIFactory__clinit() -> i64 {
-    if PacePatrolAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 || PacePatrolAIFactory__sinit != 0 { return 0; }
     PacePatrolAIFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PacePatrolAIFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PacePatrolAIFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return PacePatrolAIFactory__initFields(this);
 }
 recursive fn PacePatrolAIFactory__new_0() -> i64 {
     PacePatrolAIFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PacePatrolAIFactory, jsize_PacePatrolAIFactory);
     PacePatrolAIFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PacePatrolAIFactory__m_getInstance_3__pOOO(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashtable: i64 = p_hashtable;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;
-        jm_put_2__hUU(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 220));
+        jm_put_2__hOO(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 220));
         if jexc != 0 { return 0; }
         return PacePatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput);
     return 0;

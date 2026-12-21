@@ -18,28 +18,33 @@
 // jclass TickableLayerProcessor extends LayerProcessor
 var TickableLayerProcessor__sinit: i64 = 0;
 recursive fn TickableLayerProcessor__clinit() -> i64 {
-    if TickableLayerProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || TickableLayerProcessor__sinit != 0 { return 0; }
     TickableLayerProcessor__sinit = 1;
     LayerProcessor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TickableLayerProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TickableLayerProcessor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         LayerProcessor__init_1(this, TickableLayerManager__new_0());
         if jexc != 0 { return 0; }
         TickableLayerProcessor__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TickableLayerProcessor__new_0() -> i64 {
     TickableLayerProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TickableLayerProcessor, jsize_TickableLayerProcessor);
     TickableLayerProcessor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TickableLayerProcessor__m_processAt_3__pOOI(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     var l_layerInterface: i64 = p_layerInterface;
     var l_index: i64 = p_index;
@@ -49,8 +54,11 @@ recursive fn TickableLayerProcessor__m_processAt_3__pOOI(this: i64, p_allBinaryL
     return 0;
 }
 recursive fn TickableLayerProcessor__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerInterface: i64 = p_layerInterface;
-        if jt(jm_implmentsTickableInterface_0(l_layerInterface)) {
+        let jcond_N69852: i64 = jm_implmentsTickableInterface_0(l_layerInterface);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69852) {
             return 1;
         } else {
             return 0;

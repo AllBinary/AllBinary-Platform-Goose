@@ -19,9 +19,10 @@
 // jfield InventoryRequestHelper logUtil basicItemData itemInterface
 var InventoryRequestHelper__sinit: i64 = 0;
 recursive fn InventoryRequestHelper__clinit() -> i64 {
-    if InventoryRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 || InventoryRequestHelper__sinit != 0 { return 0; }
     InventoryRequestHelper__sinit = 1;
     ModifyTable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InventoryRequestHelper__initFields(this: i64) -> i64 {
@@ -32,11 +33,13 @@ recursive fn InventoryRequestHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryRequestHelper__init_2(this: i64, p_propertiesHashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_propertiesHashMap: i64 = p_propertiesHashMap;
     var l_pageContext: i64 = p_pageContext;
     ModifyTable__init_0(this);
     if jexc != 0 { return 0; }
     InventoryRequestHelper__initFields(this);
+    if jexc != 0 { return 0; }
         var l_inventoryTag: i64 = jm_get_1__hS(l_propertiesHashMap, AbTagData__sget_PARENT());
         if jexc != 0 { return 0; }
         var l_itemView: i64 = jm_getInventoryItemView_1__hO(InventoryItemViewParentTagHelper__s_getInstance_0(), l_inventoryTag);
@@ -47,12 +50,14 @@ recursive fn InventoryRequestHelper__init_2(this: i64, p_propertiesHashMap: i64,
 }
 recursive fn InventoryRequestHelper__new_2(p_propertiesHashMap: i64, p_pageContext: i64) -> i64 {
     InventoryRequestHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InventoryRequestHelper, jsize_InventoryRequestHelper);
     InventoryRequestHelper__init_2(this, p_propertiesHashMap, p_pageContext);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InventoryRequestHelper__m_insert_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_dataMappingInterface: i64 = jm_getItemInterface_0(this);
             if jexc != 0 { break; }
@@ -61,7 +66,9 @@ recursive fn InventoryRequestHelper__m_insert_0(this: i64) -> i64 {
             jm_insert_1__hO(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), l_values);
             if jexc != 0 { break; }
             var l_success: i64 = jr_str("Successfully Added Product");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N72283: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N72283) {
                 jm_putF_3__hSOS(InventoryRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"));
                 if jexc != 0 { break; }
             }
@@ -72,8 +79,10 @@ recursive fn InventoryRequestHelper__m_insert_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to add item to Inventory");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(InventoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryRequestHelper__uget_commonStrings(this)), this, jr_str("insert()"), l_e);
+            let jcond_N72460: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N72460) {
+                jm_put_4__hSOSO(InventoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryRequestHelper__uget_commonStrings(this)), this, jr_str("insert()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -82,6 +91,7 @@ recursive fn InventoryRequestHelper__m_insert_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryRequestHelper__m_delete_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_dataMappingInterface: i64 = jm_getItemInterface_0(this);
             if jexc != 0 { break; }
@@ -103,7 +113,9 @@ recursive fn InventoryRequestHelper__m_delete_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_success: i64 = jm_toString_0(l_stringBuffer);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N73153: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N73153) {
                 jm_putF_3__hSOS(InventoryRequestHelper__uget_logUtil(this), l_success, this, jgetf_DO_START_TAG(InventoryRequestHelper__uget_tagStrings(this)));
                 if jexc != 0 { break; }
             }
@@ -114,8 +126,10 @@ recursive fn InventoryRequestHelper__m_delete_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to remove item with from Inventory");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(InventoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryRequestHelper__uget_commonStrings(this)), this, jgetf_DO_START_TAG(InventoryRequestHelper__uget_tagStrings(this)), l_e);
+            let jcond_N73345: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73345) {
+                jm_put_4__hSOSO(InventoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryRequestHelper__uget_commonStrings(this)), this, jgetf_DO_START_TAG(InventoryRequestHelper__uget_tagStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -124,13 +138,16 @@ recursive fn InventoryRequestHelper__m_delete_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryRequestHelper__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_delete_0(this);
             if jexc != 0 { break; }
             jm_insert_0(this);
             if jexc != 0 { break; }
             var l_success: i64 = jr_str("Item Successfully Updated");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N73652: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N73652) {
                 jm_putF_3__hSOS(InventoryRequestHelper__uget_logUtil(this), l_success, this, jr_str("update()"));
                 if jexc != 0 { break; }
             }
@@ -141,8 +158,10 @@ recursive fn InventoryRequestHelper__m_update_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed To Update Item");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(InventoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryRequestHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
+            let jcond_N73829: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73829) {
+                jm_put_4__hSOSO(InventoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryRequestHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -151,6 +170,7 @@ recursive fn InventoryRequestHelper__m_update_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryRequestHelper__m_getItemInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return InventoryRequestHelper__uget_itemInterface(this);
     return 0;
 }

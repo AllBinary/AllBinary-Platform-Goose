@@ -19,7 +19,7 @@
 // jabstract UpdateInterface update_0
 var UpdateInterface__sinit: i64 = 0;
 recursive fn UpdateInterface__clinit() -> i64 {
-    if UpdateInterface__sinit != 0 { return 0; }
+    if jexc != 0 || UpdateInterface__sinit != 0 { return 0; }
     UpdateInterface__sinit = 1;
     return 0;
 }

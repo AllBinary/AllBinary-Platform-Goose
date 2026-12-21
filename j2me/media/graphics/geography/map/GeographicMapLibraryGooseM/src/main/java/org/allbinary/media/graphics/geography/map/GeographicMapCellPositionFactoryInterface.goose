@@ -19,7 +19,7 @@
 // jabstract GeographicMapCellPositionFactoryInterface getInstance_7
 var GeographicMapCellPositionFactoryInterface__sinit: i64 = 0;
 recursive fn GeographicMapCellPositionFactoryInterface__clinit() -> i64 {
-    if GeographicMapCellPositionFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GeographicMapCellPositionFactoryInterface__sinit != 0 { return 0; }
     GeographicMapCellPositionFactoryInterface__sinit = 1;
     return 0;
 }

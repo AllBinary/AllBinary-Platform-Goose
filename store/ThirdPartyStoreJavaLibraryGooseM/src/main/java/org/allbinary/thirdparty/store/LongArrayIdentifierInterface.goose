@@ -19,7 +19,7 @@
 // jabstract LongArrayIdentifierInterface getLongArrayIdentifier_0
 var LongArrayIdentifierInterface__sinit: i64 = 0;
 recursive fn LongArrayIdentifierInterface__clinit() -> i64 {
-    if LongArrayIdentifierInterface__sinit != 0 { return 0; }
+    if jexc != 0 || LongArrayIdentifierInterface__sinit != 0 { return 0; }
     LongArrayIdentifierInterface__sinit = 1;
     return 0;
 }

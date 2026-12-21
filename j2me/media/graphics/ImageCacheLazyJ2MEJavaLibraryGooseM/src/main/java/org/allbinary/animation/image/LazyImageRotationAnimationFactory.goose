@@ -19,9 +19,10 @@
 // jfield LazyImageRotationAnimationFactory layoutIndex animationInterfaceFactoryInterface scaleProperties
 var LazyImageRotationAnimationFactory__sinit: i64 = 0;
 recursive fn LazyImageRotationAnimationFactory__clinit() -> i64 {
-    if LazyImageRotationAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || LazyImageRotationAnimationFactory__sinit != 0 { return 0; }
     LazyImageRotationAnimationFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LazyImageRotationAnimationFactory__initFields(this: i64) -> i64 {
@@ -30,17 +31,21 @@ recursive fn LazyImageRotationAnimationFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LazyImageRotationAnimationFactory__init_3(this: i64, p_layoutIndex: i64, p_associatedLazyAnimationId: i64, p_animationInterfaceFactoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layoutIndex: i64 = p_layoutIndex;
     var l_associatedLazyAnimationId: i64 = p_associatedLazyAnimationId;
     var l_animationInterfaceFactoryInterface: i64 = p_animationInterfaceFactoryInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LazyImageRotationAnimationFactory__initFields(this);
+    if jexc != 0 { return 0; }
         LazyImageRotationAnimationFactory__uset_layoutIndex(this, l_layoutIndex);
         LazyImageRotationAnimationFactory__uset_animationInterfaceFactoryInterface(this, l_animationInterfaceFactoryInterface);
         jsetf_hasAnyLazyAnimationFactories(ImageCacheFactory__s_getInstance_0(), 1);
         if jexc != 0 { return 0; }
-        if jt(jb(jgetf_animationBehaviorFactory(LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface(this)) == AnimationBehaviorFactory__s_getInstance_0())) {
+        let jcond_N69527: i64 = jb(jgetf_animationBehaviorFactory(LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface(this)) == AnimationBehaviorFactory__s_getInstance_0());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69527) {
             ForcedLogUtil__s_log_2__hSO(jr_str("Using default AnimationBehaviorFactory with IndexedAnimationFactory"), this);
             if jexc != 0 { return 0; }
         }
@@ -48,14 +53,18 @@ recursive fn LazyImageRotationAnimationFactory__init_3(this: i64, p_layoutIndex:
 }
 recursive fn LazyImageRotationAnimationFactory__new_3(p_layoutIndex: i64, p_associatedLazyAnimationId: i64, p_animationInterfaceFactoryInterface: i64) -> i64 {
     LazyImageRotationAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LazyImageRotationAnimationFactory, jsize_LazyImageRotationAnimationFactory);
     LazyImageRotationAnimationFactory__init_3(this, p_layoutIndex, p_associatedLazyAnimationId, p_animationInterfaceFactoryInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LazyImageRotationAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_instanceId: i64 = p_instanceId;
-        if jt(jm_isReady_0(jm_getImage_0(LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface(this)))) {
+        let jcond_N69709: i64 = jm_isReady_0(jm_getImage_0(LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface(this)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69709) {
             jm_setInitialScale_1__hO(LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimationFactory__uget_scaleProperties(this));
             if jexc != 0 { return 0; }
             return jm_getInstance_1__hI(LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface(this), l_instanceId);
@@ -65,6 +74,7 @@ recursive fn LazyImageRotationAnimationFactory__m_getInstance_1__pI(this: i64, p
     return 0;
 }
 recursive fn LazyImageRotationAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_scaleProperties: i64 = p_scaleProperties;
         LazyImageRotationAnimationFactory__uset_scaleProperties(this, l_scaleProperties);
     return 0;

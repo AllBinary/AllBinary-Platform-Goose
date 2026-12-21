@@ -18,7 +18,7 @@
 // jabstract BuildingEventListenerInterface onBuildingEvent_1
 var BuildingEventListenerInterface__sinit: i64 = 0;
 recursive fn BuildingEventListenerInterface__clinit() -> i64 {
-    if BuildingEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BuildingEventListenerInterface__sinit != 0 { return 0; }
     BuildingEventListenerInterface__sinit = 1;
     return 0;
 }

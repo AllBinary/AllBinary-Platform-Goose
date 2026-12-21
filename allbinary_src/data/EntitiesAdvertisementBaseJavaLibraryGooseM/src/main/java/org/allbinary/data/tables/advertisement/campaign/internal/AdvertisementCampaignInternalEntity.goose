@@ -19,39 +19,45 @@
 // jfield AdvertisementCampaignInternalEntity logUtil tableName
 var AdvertisementCampaignInternalEntity__sinit: i64 = 0;
 recursive fn AdvertisementCampaignInternalEntity__clinit() -> i64 {
-    if AdvertisementCampaignInternalEntity__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementCampaignInternalEntity__sinit != 0 { return 0; }
     AdvertisementCampaignInternalEntity__sinit = 1;
     AbSqlBean__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvertisementCampaignInternalEntity__initFields(this: i64) -> i64 {
     AdvertisementCampaignInternalEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     AdvertisementCampaignInternalEntity__uset_tableName(this, jr_str("adCampaignInternal"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvertisementCampaignInternalEntity__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         AbSqlBean__init_1(this, UserDbInitInfo__new_0());
         if jexc != 0 { return 0; }
         AdvertisementCampaignInternalEntity__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setTableName_1__hS(this, AdvertisementCampaignInternalEntity__uget_tableName(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvertisementCampaignInternalEntity__new_0() -> i64 {
     AdvertisementCampaignInternalEntity__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdvertisementCampaignInternalEntity, jsize_AdvertisementCampaignInternalEntity);
     AdvertisementCampaignInternalEntity__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdvertisementCampaignInternalEntity__m_delete_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         loop {
             AbSqlBean__m_deleteWhere_2__hSS(this, jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N73712: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N73712) {
                 jm_putF_3__hSOS(AdvertisementCampaignInternalEntity__uget_logUtil(this), jgetf_SUCCESS(AdvertisementCampaignInternalEntity__uget_commonStrings(this)), this, jgetf_delete(AdvertisementCampaignInternalEntity__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
@@ -60,8 +66,10 @@ recursive fn AdvertisementCampaignInternalEntity__m_delete_1__pS(this: i64, p_va
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(AdvertisementCampaignInternalEntity__uget_logUtil(this), jgetf_FAILURE(AdvertisementCampaignInternalEntity__uget_commonStrings(this)), this, jgetf_delete(AdvertisementCampaignInternalEntity__uget_commonStrings(this)), l_e);
+            let jcond_N73876: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73876) {
+                jm_put_4__hSOSO(AdvertisementCampaignInternalEntity__uget_logUtil(this), jgetf_FAILURE(AdvertisementCampaignInternalEntity__uget_commonStrings(this)), this, jgetf_delete(AdvertisementCampaignInternalEntity__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -69,6 +77,7 @@ recursive fn AdvertisementCampaignInternalEntity__m_delete_1__pS(this: i64, p_va
     return 0;
 }
 recursive fn AdvertisementCampaignInternalEntity__m_getCampaignsInStore_1__pS(this: i64, p_storeName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeName: i64 = p_storeName;
         var l_keysAndValues: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -82,12 +91,12 @@ recursive fn AdvertisementCampaignInternalEntity__m_getCampaignsInStore_1__pS(th
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74279 = true;
+            var jfirst_N74386 = true;
             loop {
-                if !jfirst_N74279 {
+                if !jfirst_N74386 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74279 = false;
+                jfirst_N74386 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_hashMap: i64 = jm_get_1__hI(l_hashMapVector, l_index);
             if jexc != 0 { break; }
@@ -102,6 +111,7 @@ recursive fn AdvertisementCampaignInternalEntity__m_getCampaignsInStore_1__pS(th
     return 0;
 }
 recursive fn AdvertisementCampaignInternalEntity__m_get_2__pSS(this: i64, p_storeName: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeName: i64 = p_storeName;
     var l_name: i64 = p_name;
         var l_keysAndValues: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
@@ -120,12 +130,14 @@ recursive fn AdvertisementCampaignInternalEntity__m_get_2__pSS(this: i64, p_stor
     return 0;
 }
 recursive fn AdvertisementCampaignInternalEntity__m_update_1__pO(this: i64, p_updatedValues: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_updatedValues: i64 = p_updatedValues;
-        AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0())), jm_get_1__hS(l_updatedValues, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0()))), l_updatedValues);
+        AbSqlBean__m_updateWhere_3__hSSO(this, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0())), jm_get_1__hS(l_updatedValues, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0()))), l_updatedValues);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvertisementCampaignInternalEntity__m_createTableStatement_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_entryData: i64 = jm_getInstance_0(EntryData__s_getInstance_0());
         if jexc != 0 { return 0; }
         var l_advertisementCampaignData: i64 = AdvertisementCampaignData__s_getInstance_0();
@@ -134,7 +146,7 @@ recursive fn AdvertisementCampaignInternalEntity__m_createTableStatement_0(this:
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_CREATE_TABLE(AdvertisementCampaignInternalEntity__uget_sqlStrings(this)));
         if jexc != 0 { return 0; }
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this));
+        jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_START(AdvertisementCampaignInternalEntity__uget_sqlStrings(this)));
         if jexc != 0 { return 0; }
@@ -144,16 +156,19 @@ recursive fn AdvertisementCampaignInternalEntity__m_createTableStatement_0(this:
     return 0;
 }
 recursive fn AdvertisementCampaignInternalEntity__m_createTable_0(this: i64) -> i64 {
-        var l_returnStr: i64 = AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
+    if jexc != 0 { return 0; }
+        var l_returnStr: i64 = AbSqlBean__m_createTable_1__hS(this, jm_createTableStatement_0(this));
         if jexc != 0 { return 0; }
         return l_returnStr;
     return 0;
 }
 recursive fn AdvertisementCampaignInternalEntity__m_dropTable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AbSqlBean__m_dropTable_0(this);
     return 0;
 }
 recursive fn AdvertisementCampaignInternalEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_values: i64 = p_values;
         AbSqlBean__m_insert_1__hO(this, l_values);
         if jexc != 0 { return 0; }

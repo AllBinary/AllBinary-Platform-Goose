@@ -20,7 +20,7 @@
 // jabstract StoreFrontInventoryStatisticsInterface getTotal_0
 var StoreFrontInventoryStatisticsInterface__sinit: i64 = 0;
 recursive fn StoreFrontInventoryStatisticsInterface__clinit() -> i64 {
-    if StoreFrontInventoryStatisticsInterface__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontInventoryStatisticsInterface__sinit != 0 { return 0; }
     StoreFrontInventoryStatisticsInterface__sinit = 1;
     return 0;
 }

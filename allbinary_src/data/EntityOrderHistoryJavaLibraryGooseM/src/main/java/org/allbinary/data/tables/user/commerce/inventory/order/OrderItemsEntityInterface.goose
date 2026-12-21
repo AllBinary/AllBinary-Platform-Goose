@@ -23,7 +23,7 @@
 // jabstract OrderItemsEntityInterface insert_1
 var OrderItemsEntityInterface__sinit: i64 = 0;
 recursive fn OrderItemsEntityInterface__clinit() -> i64 {
-    if OrderItemsEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || OrderItemsEntityInterface__sinit != 0 { return 0; }
     OrderItemsEntityInterface__sinit = 1;
     return 0;
 }

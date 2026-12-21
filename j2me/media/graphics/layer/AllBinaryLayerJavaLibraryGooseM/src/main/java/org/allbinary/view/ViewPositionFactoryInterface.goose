@@ -19,7 +19,7 @@
 // jabstract ViewPositionFactoryInterface getInstance_0
 var ViewPositionFactoryInterface__sinit: i64 = 0;
 recursive fn ViewPositionFactoryInterface__clinit() -> i64 {
-    if ViewPositionFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ViewPositionFactoryInterface__sinit != 0 { return 0; }
     ViewPositionFactoryInterface__sinit = 1;
     return 0;
 }

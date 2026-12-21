@@ -20,28 +20,30 @@
 var CellPositionsUtil__sinit: i64 = 0;
 var CellPositionsUtil__sv_instance: i64 = 0;
 recursive fn CellPositionsUtil__sget_instance() -> i64 { CellPositionsUtil__clinit(); return CellPositionsUtil__sv_instance; }
-recursive fn CellPositionsUtil__sset_instance(v: i64) -> i64 { CellPositionsUtil__clinit(); CellPositionsUtil__sv_instance = v; return v; }
+recursive fn CellPositionsUtil__sset_instance(v: i64) -> i64 { CellPositionsUtil__clinit(); if jexc != 0 { return 0; } CellPositionsUtil__sv_instance = v; return v; }
 recursive fn CellPositionsUtil__clinit() -> i64 {
-    if CellPositionsUtil__sinit != 0 { return 0; }
+    if jexc != 0 || CellPositionsUtil__sinit != 0 { return 0; }
     CellPositionsUtil__sinit = 1;
     Object__clinit();
-    CellPositionsUtil__sv_instance = CellPositionsUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = CellPositionsUtil__new_0(); if jexc != 0 { return 0; } CellPositionsUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn CellPositionsUtil__initFields(this: i64) -> i64 {
     CellPositionsUtil__uset_reusableSingleThreadedSurroundingList(this, BasicArrayListS__new_1(8));
     if jexc != 0 { return 0; }
     CellPositionsUtil__uset_surroundArray(this, jr_arrayOf([jr_arrayOf([(-1), (-1)]), jr_arrayOf([0, (-1)]), jr_arrayOf([1, (-1)]), jr_arrayOf([(-1), 1]), jr_arrayOf([0, 1]), jr_arrayOf([1, 1]), jr_arrayOf([1, 0]), jr_arrayOf([(-1), 0])]));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CellPositionsUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return CellPositionsUtil__initFields(this);
 }
 recursive fn CellPositionsUtil__new_0() -> i64 {
     CellPositionsUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CellPositionsUtil, jsize_CellPositionsUtil);
     CellPositionsUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -49,10 +51,12 @@ recursive fn CellPositionsUtil__new_0() -> i64 {
 }
 recursive fn CellPositionsUtil__s_getInstance_0() -> i64 {
     CellPositionsUtil__clinit();
+    if jexc != 0 { return 0; }
         return CellPositionsUtil__sget_instance();
     return 0;
 }
 recursive fn CellPositionsUtil__m_getAll_5__pOOIIO(this: i64, p_geographicMapInterface: i64, p_topRightGeographicMapCellPosition: i64, p_columns: i64, p_rows: i64, p_reusableList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterface: i64 = p_geographicMapInterface;
     var l_topRightGeographicMapCellPosition: i64 = p_topRightGeographicMapCellPosition;
     var l_columns: i64 = p_columns;
@@ -66,26 +70,28 @@ recursive fn CellPositionsUtil__m_getAll_5__pOOIIO(this: i64, p_geographicMapInt
         if jexc != 0 { return 0; }
         var l_lastRow: i64 = ji(jm_getRow_0(l_topRightGeographicMapCellPosition) + l_rows);
         if jexc != 0 { return 0; }
-        if jt(jb((jt(jb(l_columns > 1)) && jt(jb(l_lastColumn > jm_getColumns_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))) || (jt(jb(l_rows > 1)) && jt(jb(l_lastRow > jm_getRows_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))))) {
+        let jcond_N69295: i64 = jb((jt(jb(l_columns > 1)) && jt(jb(l_lastColumn > jm_getColumns_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))) || (jt(jb(l_rows > 1)) && jt(jb(l_lastRow > jm_getRows_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69295) {
             return l_reusableList;
         }
         if true {
             var l_rowIndex: i64 = 0;
-            var jfirst_N69417 = true;
+            var jfirst_N69486 = true;
             loop {
-                if !jfirst_N69417 {
+                if !jfirst_N69486 {
                     l_rowIndex = ji(l_rowIndex + 1);
                 }
-                jfirst_N69417 = false;
+                jfirst_N69486 = false;
                 if !jt(jb(l_rowIndex < l_rows)) { break; }
             if true {
                 var l_columnIndex: i64 = 0;
-                var jfirst_N69425 = true;
+                var jfirst_N69494 = true;
                 loop {
-                    if !jfirst_N69425 {
+                    if !jfirst_N69494 {
                         l_columnIndex = ji(l_columnIndex + 1);
                     }
-                    jfirst_N69425 = false;
+                    jfirst_N69494 = false;
                     if !jt(jb(l_columnIndex < l_columns)) { break; }
                 var l_geographicMapCellPosition: i64 = jm_getAt_2__hII(l_geographicMapCellPositionFactory, ji(jm_getColumn_0(l_topRightGeographicMapCellPosition) + l_columnIndex), ji(jm_getRow_0(l_topRightGeographicMapCellPosition) + l_rowIndex));
                 if jexc != 0 { break; }
@@ -101,6 +107,7 @@ recursive fn CellPositionsUtil__m_getAll_5__pOOIIO(this: i64, p_geographicMapInt
     return 0;
 }
 recursive fn CellPositionsUtil__m_getAllSurrounding_3__pOOO(this: i64, p_geographicMapInterface: i64, p_occupyList: i64, p_reusableList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterface: i64 = p_geographicMapInterface;
     var l_occupyList: i64 = p_occupyList;
     var l_reusableList: i64 = p_reusableList;
@@ -108,12 +115,13 @@ recursive fn CellPositionsUtil__m_getAllSurrounding_3__pOOO(this: i64, p_geograp
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(jm_size_0(l_occupyList) - 1);
-            var jfirst_N69957 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N70073 = true;
             loop {
-                if !jfirst_N69957 {
+                if !jfirst_N70073 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N69957 = false;
+                jfirst_N70073 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_layerGeographicMapCellPosition: i64 = jm_get_1__hI(l_occupyList, l_index);
             if jexc != 0 { break; }
@@ -121,16 +129,19 @@ recursive fn CellPositionsUtil__m_getAllSurrounding_3__pOOO(this: i64, p_geograp
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = ji(jm_size_0(l_surroundingGeographicMapCellPositionList) - 1);
-                var jfirst_N70113 = true;
+                if jexc != 0 { break; }
+                var jfirst_N70250 = true;
                 loop {
-                    if !jfirst_N70113 {
+                    if !jfirst_N70250 {
                         l_index2 = ji(l_index2 - 1);
                     }
-                    jfirst_N70113 = false;
+                    jfirst_N70250 = false;
                     if !jt(jb(l_index2 >= 0)) { break; }
                 var l_geographicMapCellPosition: i64 = jm_get_1__hI(l_surroundingGeographicMapCellPositionList, l_index2);
                 if jexc != 0 { break; }
-                if jt(jb(jt(jnot(jm_contains_1__hO(l_reusableList, l_geographicMapCellPosition))) && jt(jnot(jm_contains_1__hO(l_occupyList, l_geographicMapCellPosition))))) {
+                let jcond_N70341: i64 = jb(jt(jnot(jm_contains_1__hO(l_reusableList, l_geographicMapCellPosition))) && jt(jnot(jm_contains_1__hO(l_occupyList, l_geographicMapCellPosition))));
+                if jexc != 0 { break; }
+                if jt(jcond_N70341) {
                     jm_add_1__hO(l_reusableList, l_geographicMapCellPosition);
                     if jexc != 0 { break; }
                 }
@@ -144,6 +155,7 @@ recursive fn CellPositionsUtil__m_getAllSurrounding_3__pOOO(this: i64, p_geograp
     return 0;
 }
 recursive fn CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(this: i64, p_geographicMapInterface: i64, p_layerGeographicMapCellPosition: i64, p_reusableSurroundingList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterface: i64 = p_geographicMapInterface;
     var l_layerGeographicMapCellPosition: i64 = p_layerGeographicMapCellPosition;
     var l_reusableSurroundingList: i64 = p_reusableSurroundingList;
@@ -157,18 +169,20 @@ recursive fn CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(this: i64, p_geogr
         var l_column: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70967 = true;
+            var jfirst_N71224 = true;
             loop {
-                if !jfirst_N70967 {
+                if !jfirst_N71224 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70967 = false;
+                jfirst_N71224 = false;
                 if !jt(jb(l_index < 8)) { break; }
-            l_column = ji(jm_getColumn_0(l_layerGeographicMapCellPosition) + jr_aget(jr_aget(CellPositionsUtil__uget_surroundArray(this), l_index), 0));
+            jasg(l_column, ji(jm_getColumn_0(l_layerGeographicMapCellPosition) + jr_aget(jr_aget(CellPositionsUtil__uget_surroundArray(this), l_index), 0)));
             if jexc != 0 { break; }
-            l_row = ji(jm_getRow_0(l_layerGeographicMapCellPosition) + jr_aget(jr_aget(CellPositionsUtil__uget_surroundArray(this), l_index), 1));
+            jasg(l_row, ji(jm_getRow_0(l_layerGeographicMapCellPosition) + jr_aget(jr_aget(CellPositionsUtil__uget_surroundArray(this), l_index), 1)));
             if jexc != 0 { break; }
-            if jt(jm_isOnTileLayer_2__hII(l_tiledLayer, l_column, l_row)) {
+            let jcond_N71406: i64 = jm_isOnTileLayer_2__hII(l_tiledLayer, l_column, l_row);
+            if jexc != 0 { break; }
+            if jt(jcond_N71406) {
                 var l_geographicMapCellPosition: i64 = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row);
                 if jexc != 0 { break; }
                 jm_add_1__hO(l_reusableSurroundingList, l_geographicMapCellPosition);

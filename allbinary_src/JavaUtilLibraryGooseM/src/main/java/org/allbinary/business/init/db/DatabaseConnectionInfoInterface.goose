@@ -36,7 +36,7 @@
 // jabstract DatabaseConnectionInfoInterface getPasswordKey_0
 var DatabaseConnectionInfoInterface__sinit: i64 = 0;
 recursive fn DatabaseConnectionInfoInterface__clinit() -> i64 {
-    if DatabaseConnectionInfoInterface__sinit != 0 { return 0; }
+    if jexc != 0 || DatabaseConnectionInfoInterface__sinit != 0 { return 0; }
     DatabaseConnectionInfoInterface__sinit = 1;
     return 0;
 }

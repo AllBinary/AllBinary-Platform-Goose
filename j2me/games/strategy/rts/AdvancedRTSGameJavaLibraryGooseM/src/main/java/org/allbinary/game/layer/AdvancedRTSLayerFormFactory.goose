@@ -19,9 +19,10 @@
 // jfield AdvancedRTSLayerFormFactory logUtil scrollSelectionForm
 var AdvancedRTSLayerFormFactory__sinit: i64 = 0;
 recursive fn AdvancedRTSLayerFormFactory__clinit() -> i64 {
-    if AdvancedRTSLayerFormFactory__sinit != 0 { return 0; }
+    if jexc != 0 || AdvancedRTSLayerFormFactory__sinit != 0 { return 0; }
     AdvancedRTSLayerFormFactory__sinit = 1;
     RTSLayerFormFactory__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvancedRTSLayerFormFactory__initFields(this: i64) -> i64 {
@@ -30,17 +31,19 @@ recursive fn AdvancedRTSLayerFormFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AdvancedRTSLayerFormFactory__init_2(this: i64, p_label: i64, p_itemArrayFactoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_label: i64 = p_label;
     var l_itemArrayFactoryInterface: i64 = p_itemArrayFactoryInterface;
     RTSLayerFormFactory__init_0(this);
     if jexc != 0 { return 0; }
     AdvancedRTSLayerFormFactory__initFields(this);
+    if jexc != 0 { return 0; }
         var l_scrollSelectionForm: i64 = ScrollSelectionForm__s_getNullScrollSelectionForm_0();
         if jexc != 0 { return 0; }
         loop {
             var l_items: i64 = jm_getItems_0(l_itemArrayFactoryInterface);
             if jexc != 0 { break; }
-            l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items);
+            jasg(l_scrollSelectionForm, RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items));
             if jexc != 0 { break; }
             break;
         }
@@ -49,7 +52,7 @@ recursive fn AdvancedRTSLayerFormFactory__init_2(this: i64, p_label: i64, p_item
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(AdvancedRTSLayerFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+            jm_put_4__hSOSO(AdvancedRTSLayerFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -58,12 +61,14 @@ recursive fn AdvancedRTSLayerFormFactory__init_2(this: i64, p_label: i64, p_item
 }
 recursive fn AdvancedRTSLayerFormFactory__new_2(p_label: i64, p_itemArrayFactoryInterface: i64) -> i64 {
     AdvancedRTSLayerFormFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdvancedRTSLayerFormFactory, jsize_AdvancedRTSLayerFormFactory);
     AdvancedRTSLayerFormFactory__init_2(this, p_label, p_itemArrayFactoryInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdvancedRTSLayerFormFactory__m_getInstance_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsLayer: i64 = p_rtsLayer;
         return AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(this);
     return 0;

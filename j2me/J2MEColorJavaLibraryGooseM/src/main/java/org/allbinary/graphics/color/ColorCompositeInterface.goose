@@ -19,7 +19,7 @@
 // jabstract ColorCompositeInterface getBasicColorP_0
 var ColorCompositeInterface__sinit: i64 = 0;
 recursive fn ColorCompositeInterface__clinit() -> i64 {
-    if ColorCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ColorCompositeInterface__sinit != 0 { return 0; }
     ColorCompositeInterface__sinit = 1;
     return 0;
 }

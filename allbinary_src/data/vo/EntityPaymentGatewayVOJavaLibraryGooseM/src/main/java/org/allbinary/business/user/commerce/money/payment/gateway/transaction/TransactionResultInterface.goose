@@ -41,7 +41,7 @@
 // jabstract TransactionResultInterface getException7_0
 var TransactionResultInterface__sinit: i64 = 0;
 recursive fn TransactionResultInterface__clinit() -> i64 {
-    if TransactionResultInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TransactionResultInterface__sinit != 0 { return 0; }
     TransactionResultInterface__sinit = 1;
     return 0;
 }

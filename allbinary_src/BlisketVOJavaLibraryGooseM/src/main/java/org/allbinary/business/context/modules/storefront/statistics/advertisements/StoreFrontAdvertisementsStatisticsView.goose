@@ -19,30 +19,35 @@
 // jfield StoreFrontAdvertisementsStatisticsView storeFrontAdvertisementsStatisticsInterface
 var StoreFrontAdvertisementsStatisticsView__sinit: i64 = 0;
 recursive fn StoreFrontAdvertisementsStatisticsView__clinit() -> i64 {
-    if StoreFrontAdvertisementsStatisticsView__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontAdvertisementsStatisticsView__sinit != 0 { return 0; }
     StoreFrontAdvertisementsStatisticsView__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreFrontAdvertisementsStatisticsView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreFrontAdvertisementsStatisticsView__init_1(this: i64, p_storeFrontAdvertisementsStatisticsInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeFrontAdvertisementsStatisticsInterface: i64 = p_storeFrontAdvertisementsStatisticsInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     StoreFrontAdvertisementsStatisticsView__initFields(this);
+    if jexc != 0 { return 0; }
         StoreFrontAdvertisementsStatisticsView__uset_storeFrontAdvertisementsStatisticsInterface(this, l_storeFrontAdvertisementsStatisticsInterface);
     return 0;
 }
 recursive fn StoreFrontAdvertisementsStatisticsView__new_1(p_storeFrontAdvertisementsStatisticsInterface: i64) -> i64 {
     StoreFrontAdvertisementsStatisticsView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreFrontAdvertisementsStatisticsView, jsize_StoreFrontAdvertisementsStatisticsView);
     StoreFrontAdvertisementsStatisticsView__init_1(this, p_storeFrontAdvertisementsStatisticsInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMap_0(StoreFrontAdvertisementsStatisticsView__uget_storeFrontAdvertisementsStatisticsInterface(this));
         if jexc != 0 { return 0; }

@@ -19,9 +19,10 @@
 // jfield AbContext logUtil commonStrings propertiesHashMap pageContext
 var AbContext__sinit: i64 = 0;
 recursive fn AbContext__clinit() -> i64 {
-    if AbContext__sinit != 0 { return 0; }
+    if jexc != 0 || AbContext__sinit != 0 { return 0; }
     AbContext__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbContext__initFields(this: i64) -> i64 {
@@ -32,12 +33,16 @@ recursive fn AbContext__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AbContext__init_2(this: i64, p_propertiesHashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_propertiesHashMap: i64 = p_propertiesHashMap;
     var l_pageContext: i64 = p_pageContext;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AbContext__initFields(this);
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N68991: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68991) {
             jm_putF_3__hSOS(AbContext__uget_logUtil(this), jr_concat(jr_str("Properties HashMap: "), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(AbContext__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
@@ -47,20 +52,24 @@ recursive fn AbContext__init_2(this: i64, p_propertiesHashMap: i64, p_pageContex
 }
 recursive fn AbContext__new_2(p_propertiesHashMap: i64, p_pageContext: i64) -> i64 {
     AbContext__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AbContext, jsize_AbContext);
     AbContext__init_2(this, p_propertiesHashMap, p_pageContext);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AbContext__m_getWeblisketSession_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return WeblisketSession__new_2(AbContext__uget_propertiesHashMap(this), AbContext__uget_pageContext(this));
     return 0;
 }
 recursive fn AbContext__m_getPageContext_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AbContext__uget_pageContext(this);
     return 0;
 }
 recursive fn AbContext__m_getPropertiesHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AbContext__uget_propertiesHashMap(this);
     return 0;
 }

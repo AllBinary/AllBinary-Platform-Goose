@@ -19,7 +19,7 @@
 // jabstract AnalogControllerConfigurationEventListenerInterface onAnalogControllerConfigurationEvent_1
 var AnalogControllerConfigurationEventListenerInterface__sinit: i64 = 0;
 recursive fn AnalogControllerConfigurationEventListenerInterface__clinit() -> i64 {
-    if AnalogControllerConfigurationEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AnalogControllerConfigurationEventListenerInterface__sinit != 0 { return 0; }
     AnalogControllerConfigurationEventListenerInterface__sinit = 1;
     return 0;
 }

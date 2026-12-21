@@ -18,22 +18,26 @@
 // jclass InputAutomationClientInformation extends AbeClientInformation
 var InputAutomationClientInformation__sinit: i64 = 0;
 recursive fn InputAutomationClientInformation__clinit() -> i64 {
-    if InputAutomationClientInformation__sinit != 0 { return 0; }
+    if jexc != 0 || InputAutomationClientInformation__sinit != 0 { return 0; }
     InputAutomationClientInformation__sinit = 1;
     AbeClientInformation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputAutomationClientInformation__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InputAutomationClientInformation__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         AbeClientInformation__init_4(this, jr_str("InputAutomationTool"), jr_str("0.0.1"), jr_str("InputAutomationTool 0.0.1"), jr_str("IA"));
         if jexc != 0 { return 0; }
         InputAutomationClientInformation__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputAutomationClientInformation__new_0() -> i64 {
     InputAutomationClientInformation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InputAutomationClientInformation, jsize_InputAutomationClientInformation);
     InputAutomationClientInformation__init_0(this);
     if jexc != 0 { return 0; }

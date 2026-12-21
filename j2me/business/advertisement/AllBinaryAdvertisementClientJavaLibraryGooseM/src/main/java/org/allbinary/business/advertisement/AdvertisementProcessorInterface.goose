@@ -18,33 +18,39 @@
 // jclass AdvertisementProcessorInterface extends Object
 var AdvertisementProcessorInterface__sinit: i64 = 0;
 recursive fn AdvertisementProcessorInterface__clinit() -> i64 {
-    if AdvertisementProcessorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementProcessorInterface__sinit != 0 { return 0; }
     AdvertisementProcessorInterface__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvertisementProcessorInterface__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AdvertisementProcessorInterface__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return AdvertisementProcessorInterface__initFields(this);
 }
 recursive fn AdvertisementProcessorInterface__new_0() -> i64 {
     AdvertisementProcessorInterface__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdvertisementProcessorInterface, jsize_AdvertisementProcessorInterface);
     AdvertisementProcessorInterface__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdvertisementProcessorInterface__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvertisementProcessorInterface__m_start_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvertisementProcessorInterface__m_stop_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

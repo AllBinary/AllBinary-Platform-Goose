@@ -18,7 +18,7 @@
 // jinterface AdvertisementThumbnailInterface extends AdvertisementImageInterface
 var AdvertisementThumbnailInterface__sinit: i64 = 0;
 recursive fn AdvertisementThumbnailInterface__clinit() -> i64 {
-    if AdvertisementThumbnailInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementThumbnailInterface__sinit != 0 { return 0; }
     AdvertisementThumbnailInterface__sinit = 1;
     return 0;
 }

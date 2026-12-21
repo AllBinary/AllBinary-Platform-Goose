@@ -19,19 +19,22 @@
 // jfield PlayerGameInputGameLayer playerGameInput
 var PlayerGameInputGameLayer__sinit: i64 = 0;
 recursive fn PlayerGameInputGameLayer__clinit() -> i64 {
-    if PlayerGameInputGameLayer__sinit != 0 { return 0; }
+    if jexc != 0 || PlayerGameInputGameLayer__sinit != 0 { return 0; }
     PlayerGameInputGameLayer__sinit = 1;
     AllBinaryGameLayer__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PlayerGameInputGameLayer__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PlayerGameInputGameLayer__init_1(this: i64, p_playerInputId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_playerInputId: i64 = p_playerInputId;
         AllBinaryGameLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), StaticViewPosition__new_3(0, 0, 0));
         if jexc != 0 { return 0; }
         PlayerGameInputGameLayer__initFields(this);
+        if jexc != 0 { return 0; }
         PlayerGameInputGameLayer__uset_playerGameInput(this, PlayerGameInput__new_3(jm_getGameKeyEventList_0(this), BasicArrayListD__new_0(), l_playerInputId));
         if jexc != 0 { return 0; }
         var l_canvasStrings: i64 = CanvasStrings__s_getInstance_0();
@@ -42,23 +45,28 @@ recursive fn PlayerGameInputGameLayer__init_1(this: i64, p_playerInputId: i64) -
 }
 recursive fn PlayerGameInputGameLayer__new_1(p_playerInputId: i64) -> i64 {
     PlayerGameInputGameLayer__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PlayerGameInputGameLayer, jsize_PlayerGameInputGameLayer);
     PlayerGameInputGameLayer__init_1(this, p_playerInputId);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PlayerGameInputGameLayer__m_getPlayerGameInput_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PlayerGameInputGameLayer__uget_playerGameInput(this);
     return 0;
 }
 recursive fn PlayerGameInputGameLayer__m_initInputProcessors_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PlayerGameInputGameLayer__m_processInput_1__pO(this: i64, p_myManager: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_myManager: i64 = p_myManager;
     return 0;
 }
 recursive fn PlayerGameInputGameLayer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     return 0;
 }

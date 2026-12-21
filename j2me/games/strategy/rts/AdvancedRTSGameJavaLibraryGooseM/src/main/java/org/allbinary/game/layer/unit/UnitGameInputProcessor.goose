@@ -19,24 +19,28 @@
 // jfield UnitGameInputProcessor unitLayer
 var UnitGameInputProcessor__sinit: i64 = 0;
 recursive fn UnitGameInputProcessor__clinit() -> i64 {
-    if UnitGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || UnitGameInputProcessor__sinit != 0 { return 0; }
     UnitGameInputProcessor__sinit = 1;
     GameInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UnitGameInputProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UnitGameInputProcessor__init_1(this: i64, p_unitLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_unitLayer: i64 = p_unitLayer;
     GameInputProcessor__init_0(this);
     if jexc != 0 { return 0; }
     UnitGameInputProcessor__initFields(this);
+    if jexc != 0 { return 0; }
         UnitGameInputProcessor__uset_unitLayer(this, l_unitLayer);
     return 0;
 }
 recursive fn UnitGameInputProcessor__new_1(p_unitLayer: i64) -> i64 {
     UnitGameInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UnitGameInputProcessor, jsize_UnitGameInputProcessor);
     UnitGameInputProcessor__init_1(this, p_unitLayer);
     if jexc != 0 { return 0; }

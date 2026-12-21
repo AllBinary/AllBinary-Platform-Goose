@@ -19,9 +19,10 @@
 // jfield TouchButtonInput logUtil gameKeyEventFactory TOUCH_BUTTON_SOURCE_ID gameKeyEvent
 var TouchButtonInput__sinit: i64 = 0;
 recursive fn TouchButtonInput__clinit() -> i64 {
-    if TouchButtonInput__sinit != 0 { return 0; }
+    if jexc != 0 || TouchButtonInput__sinit != 0 { return 0; }
     TouchButtonInput__sinit = 1;
     Input__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButtonInput__initFields(this: i64) -> i64 {
@@ -36,11 +37,13 @@ recursive fn TouchButtonInput__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TouchButtonInput__init_2(this: i64, p_id: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_id: i64 = p_id;
     var l_name: i64 = p_name;
         Input__init_2(this, l_id, l_name);
         if jexc != 0 { return 0; }
         TouchButtonInput__initFields(this);
+        if jexc != 0 { return 0; }
         var l_inputFactory: i64 = InputFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         jm_add_2__hIO(l_inputFactory, jm_getId_0(this), this);
@@ -49,12 +52,14 @@ recursive fn TouchButtonInput__init_2(this: i64, p_id: i64, p_name: i64) -> i64 
 }
 recursive fn TouchButtonInput__new_2(p_id: i64, p_name: i64) -> i64 {
     TouchButtonInput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TouchButtonInput, jsize_TouchButtonInput);
     TouchButtonInput__init_2(this, p_id, p_name);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TouchButtonInput__m_update_1__pO(this: i64, p_inputToGameKeyMapping: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
         loop {
             var l_gameKey: i64 = jm_getInstance_1__hI(l_inputToGameKeyMapping, jm_getId_0(this));
@@ -68,17 +73,19 @@ recursive fn TouchButtonInput__m_update_1__pO(this: i64, p_inputToGameKeyMapping
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(TouchButtonInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e);
+            jm_put_4__hSOSO(TouchButtonInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButtonInput__m_getSourceId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TouchButtonInput__uget_TOUCH_BUTTON_SOURCE_ID(this);
     return 0;
 }
 recursive fn TouchButtonInput__m_getGameKeyEvent_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TouchButtonInput__uget_gameKeyEvent(this);
     return 0;
 }

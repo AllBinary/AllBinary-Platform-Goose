@@ -20,12 +20,13 @@
 var LogFormatUtil__sinit: i64 = 0;
 var LogFormatUtil__sv_instance: i64 = 0;
 recursive fn LogFormatUtil__sget_instance() -> i64 { LogFormatUtil__clinit(); return LogFormatUtil__sv_instance; }
-recursive fn LogFormatUtil__sset_instance(v: i64) -> i64 { LogFormatUtil__clinit(); LogFormatUtil__sv_instance = v; return v; }
+recursive fn LogFormatUtil__sset_instance(v: i64) -> i64 { LogFormatUtil__clinit(); if jexc != 0 { return 0; } LogFormatUtil__sv_instance = v; return v; }
 recursive fn LogFormatUtil__clinit() -> i64 {
-    if LogFormatUtil__sinit != 0 { return 0; }
+    if jexc != 0 || LogFormatUtil__sinit != 0 { return 0; }
     LogFormatUtil__sinit = 1;
     Object__clinit();
-    LogFormatUtil__sv_instance = LogFormatUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = LogFormatUtil__new_0(); if jexc != 0 { return 0; } LogFormatUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn LogFormatUtil__initFields(this: i64) -> i64 {
@@ -34,21 +35,15 @@ recursive fn LogFormatUtil__initFields(this: i64) -> i64 {
     LogFormatUtil__uset_commonSeps(this, CommonSeps__s_getInstance_0());
     if jexc != 0 { return 0; }
     LogFormatUtil__uset_NONE(this, jr_str("None"));
-    if jexc != 0 { return 0; }
     LogFormatUtil__uset_LOG_ERROR(this, jr_str("\nLog-Error: "));
-    if jexc != 0 { return 0; }
     LogFormatUtil__uset_EMPTY(this, jr_str("Empty"));
-    if jexc != 0 { return 0; }
     LogFormatUtil__uset_STACK_TRACE(this, jr_str("\nStack Trace: "));
-    if jexc != 0 { return 0; }
     LogFormatUtil__uset_TIME(this, jr_str("Time: "));
-    if jexc != 0 { return 0; }
     LogFormatUtil__uset_CLASS_NAME(this, jgetf_SPACE(LogFormatUtil__uget_commonSeps(this)));
     if jexc != 0 { return 0; }
     LogFormatUtil__uset_FUNCTION_CALL(this, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()));
     if jexc != 0 { return 0; }
     LogFormatUtil__uset_SPECIAL_MESSAGE(this, jr_str("> "));
-    if jexc != 0 { return 0; }
     LogFormatUtil__uset_stringUtil(this, StringUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     LogFormatUtil__uset_exceptionUtil(this, ExceptionUtil__s_getInstance_0());
@@ -59,30 +54,35 @@ recursive fn LogFormatUtil__initFields(this: i64) -> i64 {
 }
 recursive fn LogFormatUtil__s_getInstance_0() -> i64 {
     LogFormatUtil__clinit();
+    if jexc != 0 { return 0; }
         return LogFormatUtil__sget_instance();
     return 0;
 }
 recursive fn LogFormatUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LogFormatUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogFormatUtil__new_0() -> i64 {
     LogFormatUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LogFormatUtil, jsize_LogFormatUtil);
     LogFormatUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LogFormatUtil__m_get_4__pSSSO(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64, p_exception: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
     var l_specialMessage: i64 = p_specialMessage;
     var l_exception: i64 = p_exception;
         var l_stringBuffer: i64 = jm_getF_2__hSS(this, l_className, l_functionName);
         if jexc != 0 { return 0; }
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO(this, l_exception)));
+        jm_append_1__hS(l_stringBuffer, jm_getO_1__hO(this, l_exception));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this));
         if jexc != 0 { return 0; }
@@ -94,6 +94,7 @@ recursive fn LogFormatUtil__m_get_4__pSSSO(this: i64, p_className: i64, p_functi
     return 0;
 }
 recursive fn LogFormatUtil__m_getS_3__pSSS(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
     var l_specialMessage: i64 = p_specialMessage;
@@ -109,6 +110,7 @@ recursive fn LogFormatUtil__m_getS_3__pSSS(this: i64, p_className: i64, p_functi
     return 0;
 }
 recursive fn LogFormatUtil__m_getF_2__pSS(this: i64, p_className: i64, p_functionName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
         if jt(jb(l_functionName == 0)) {
@@ -132,8 +134,11 @@ recursive fn LogFormatUtil__m_getF_2__pSS(this: i64, p_className: i64, p_functio
     return 0;
 }
 recursive fn LogFormatUtil__m_getO_1__pO(this: i64, p_exception: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_exception: i64 = p_exception;
-        if jt(jb(l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))) {
+        let jcond_N68893: i64 = jb(l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68893) {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_LOG_ERROR(this));
@@ -149,7 +154,9 @@ recursive fn LogFormatUtil__m_getO_1__pO(this: i64, p_exception: i64) -> i64 {
             }
             jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_STACK_TRACE(this));
             if jexc != 0 { return 0; }
-            if jt(jb(l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))) {
+            let jcond_N69277: i64 = jb(l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N69277) {
                 jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO(LogFormatUtil__uget_exceptionUtil(this), l_exception));
                 if jexc != 0 { return 0; }
             } else {

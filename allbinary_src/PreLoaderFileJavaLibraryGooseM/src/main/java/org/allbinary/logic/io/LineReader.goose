@@ -19,9 +19,10 @@
 // jfield LineReader logUtil commonStrings fileName string index idFile idData
 var LineReader__sinit: i64 = 0;
 recursive fn LineReader__clinit() -> i64 {
-    if LineReader__sinit != 0 { return 0; }
+    if jexc != 0 || LineReader__sinit != 0 { return 0; }
     LineReader__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LineReader__initFields(this: i64) -> i64 {
@@ -30,14 +31,15 @@ recursive fn LineReader__initFields(this: i64) -> i64 {
     LineReader__uset_commonStrings(this, CommonStrings__s_getInstance_0());
     if jexc != 0 { return 0; }
     LineReader__uset_index(this, 0);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LineReader__init_1(this: i64, p_fileName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fileName: i64 = p_fileName;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LineReader__initFields(this);
+    if jexc != 0 { return 0; }
         loop {
             var l_bytes: i64 = jr_newArray(100000);
             if jexc != 0 { break; }
@@ -53,7 +55,7 @@ recursive fn LineReader__init_1(this: i64, p_fileName: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(LineReader__uget_logUtil(this), jr_concat(jr_str("File: "), l_fileName), this, jr_str("LineReader"), l_e);
+            jm_put_4__hSOSO(LineReader__uget_logUtil(this), jr_concat(jr_str("File: "), l_fileName), this, jr_str("LineReader"), l_e);
             if jexc != 0 { return 0; }
             if true {
             }
@@ -63,12 +65,14 @@ recursive fn LineReader__init_1(this: i64, p_fileName: i64) -> i64 {
 }
 recursive fn LineReader__new_1(p_fileName: i64) -> i64 {
     LineReader__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LineReader, jsize_LineReader);
     LineReader__init_1(this, p_fileName);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LineReader__m_hasNext_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_nextIndex: i64 = jm_indexOf_2__hSI(LineReader__uget_string(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()), LineReader__uget_index(this));
             if jexc != 0 { break; }
@@ -81,7 +85,7 @@ recursive fn LineReader__m_hasNext_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(LineReader__uget_logUtil(this), jgetf_EXCEPTION(LineReader__uget_commonStrings(this)), this, jr_str("hasNext"), l_e);
+            jm_put_4__hSOSO(LineReader__uget_logUtil(this), jgetf_EXCEPTION(LineReader__uget_commonStrings(this)), this, jr_str("hasNext"), l_e);
             if jexc != 0 { return 0; }
             if true {
             }
@@ -91,6 +95,7 @@ recursive fn LineReader__m_hasNext_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn LineReader__m_next_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_nextIndex: i64 = jm_indexOf_2__hSI(LineReader__uget_string(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()), LineReader__uget_index(this));
             if jexc != 0 { break; }
@@ -107,7 +112,7 @@ recursive fn LineReader__m_next_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(LineReader__uget_logUtil(this), jgetf_EXCEPTION(LineReader__uget_commonStrings(this)), this, jr_str("next"), l_e);
+            jm_put_4__hSOSO(LineReader__uget_logUtil(this), jgetf_EXCEPTION(LineReader__uget_commonStrings(this)), this, jr_str("next"), l_e);
             if jexc != 0 { return 0; }
             if true {
             }

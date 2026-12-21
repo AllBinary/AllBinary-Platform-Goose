@@ -18,21 +18,24 @@
 // jclass DemoCanvasProgressUtil extends Object
 var DemoCanvasProgressUtil__sinit: i64 = 0;
 recursive fn DemoCanvasProgressUtil__clinit() -> i64 {
-    if DemoCanvasProgressUtil__sinit != 0 { return 0; }
+    if jexc != 0 || DemoCanvasProgressUtil__sinit != 0 { return 0; }
     DemoCanvasProgressUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DemoCanvasProgressUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DemoCanvasProgressUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return DemoCanvasProgressUtil__initFields(this);
 }
 recursive fn DemoCanvasProgressUtil__new_0() -> i64 {
     DemoCanvasProgressUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DemoCanvasProgressUtil, jsize_DemoCanvasProgressUtil);
     DemoCanvasProgressUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn DemoCanvasProgressUtil__new_0() -> i64 {
 }
 recursive fn DemoCanvasProgressUtil__s_showProgress_1__pO(p_demoCanvas: i64) -> i64 {
     DemoCanvasProgressUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_demoCanvas: i64 = p_demoCanvas;
         DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas, 0);
         if jexc != 0 { return 0; }
@@ -47,6 +51,7 @@ recursive fn DemoCanvasProgressUtil__s_showProgress_1__pO(p_demoCanvas: i64) -> 
 }
 recursive fn DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ(p_demoCanvas: i64, p_background: i64) -> i64 {
     DemoCanvasProgressUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_demoCanvas: i64 = p_demoCanvas;
     var l_background: i64 = p_background;
         var l_progressCanvas: i64 = ProgressCanvasFactory__s_getInstance_0();
@@ -61,7 +66,7 @@ recursive fn DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__
         if jexc != 0 { return 0; }
         jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, PaintableComposite__new_1(l_paintableArray));
         if jexc != 0 { return 0; }
-        jm_setPaintableInterface_1__hU(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas));
+        jm_setPaintableInterface_1__hO(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas));
         if jexc != 0 { return 0; }
     return 0;
 }

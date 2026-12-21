@@ -19,31 +19,36 @@
 var GenericModuleFactory__sinit: i64 = 0;
 var GenericModuleFactory__sv_NAME: i64 = 0;
 recursive fn GenericModuleFactory__sget_NAME() -> i64 { GenericModuleFactory__clinit(); return GenericModuleFactory__sv_NAME; }
-recursive fn GenericModuleFactory__sset_NAME(v: i64) -> i64 { GenericModuleFactory__clinit(); GenericModuleFactory__sv_NAME = v; return v; }
+recursive fn GenericModuleFactory__sset_NAME(v: i64) -> i64 { GenericModuleFactory__clinit(); if jexc != 0 { return 0; } GenericModuleFactory__sv_NAME = v; return v; }
 recursive fn GenericModuleFactory__clinit() -> i64 {
-    if GenericModuleFactory__sinit != 0 { return 0; }
+    if jexc != 0 || GenericModuleFactory__sinit != 0 { return 0; }
     GenericModuleFactory__sinit = 1;
     AbstractInputAutomationFactory__clinit();
-    GenericModuleFactory__sv_NAME = jr_concat(jr_str("Generic"), InputAutomationModuleData__sget_MODULE_NAME_END());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jr_concat(jr_str("Generic"), InputAutomationModuleData__sget_MODULE_NAME_END()); if jexc != 0 { return 0; } GenericModuleFactory__sv_NAME = jv; }
     return 0;
 }
 recursive fn GenericModuleFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GenericModuleFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         AbstractInputAutomationFactory__init_2(this, GenericModuleFactory__uget_NAME(this), GenericModuleConfigurationJPanel__new_0());
         if jexc != 0 { return 0; }
         GenericModuleFactory__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GenericModuleFactory__new_0() -> i64 {
     GenericModuleFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GenericModuleFactory, jsize_GenericModuleFactory);
     GenericModuleFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GenericModuleFactory__m_getInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_genericProfile: i64 = jm_getSelectedGenericProfile_0((jm_getConfigurationJPanel_0(this)));
         if jexc != 0 { return 0; }
         var l_inputAutomationActionInterface: i64 = GenericInputAutomationAction__new_0();

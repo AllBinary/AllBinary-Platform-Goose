@@ -20,14 +20,15 @@
 var InitializeCloud__sinit: i64 = 0;
 var InitializeCloud__sv_CLOUD: i64 = 0;
 recursive fn InitializeCloud__sget_CLOUD() -> i64 { InitializeCloud__clinit(); return InitializeCloud__sv_CLOUD; }
-recursive fn InitializeCloud__sset_CLOUD(v: i64) -> i64 { InitializeCloud__clinit(); InitializeCloud__sv_CLOUD = v; return v; }
+recursive fn InitializeCloud__sset_CLOUD(v: i64) -> i64 { InitializeCloud__clinit(); if jexc != 0 { return 0; } InitializeCloud__sv_CLOUD = v; return v; }
 var InitializeCloud__sv_CLOUD_UPDATE: i64 = 0;
 recursive fn InitializeCloud__sget_CLOUD_UPDATE() -> i64 { InitializeCloud__clinit(); return InitializeCloud__sv_CLOUD_UPDATE; }
-recursive fn InitializeCloud__sset_CLOUD_UPDATE(v: i64) -> i64 { InitializeCloud__clinit(); InitializeCloud__sv_CLOUD_UPDATE = v; return v; }
+recursive fn InitializeCloud__sset_CLOUD_UPDATE(v: i64) -> i64 { InitializeCloud__clinit(); if jexc != 0 { return 0; } InitializeCloud__sv_CLOUD_UPDATE = v; return v; }
 recursive fn InitializeCloud__clinit() -> i64 {
-    if InitializeCloud__sinit != 0 { return 0; }
+    if jexc != 0 || InitializeCloud__sinit != 0 { return 0; }
     InitializeCloud__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     InitializeCloud__sv_CLOUD = jr_str("cloud/");
     InitializeCloud__sv_CLOUD_UPDATE = jr_str("cloudupdate/");
     return 0;
@@ -38,26 +39,32 @@ recursive fn InitializeCloud__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InitializeCloud__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     InitializeCloud__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InitializeCloud__new_0() -> i64 {
     InitializeCloud__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InitializeCloud, jsize_InitializeCloud);
     InitializeCloud__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InitializeCloud__m_initialize_5__pSZZII(this: i64, p_cloud: i64, p_overwriteNewer: i64, p_overwriteAll: i64, p_current: i64, p_total: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cloud: i64 = p_cloud;
     var l_overwriteNewer: i64 = p_overwriteNewer;
     var l_overwriteAll: i64 = p_overwriteAll;
     var l_current: i64 = p_current;
     var l_total: i64 = p_total;
         loop {
-            if jt(jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str("com.vobject.appengine.java.io"))) {
+            let jcond_N70327: i64 = jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str("com.vobject.appengine.java.io"));
+            if jexc != 0 { break; }
+            if jt(jcond_N70327) {
                 var l_stringBuffer: i64 = StringMaker__new_0();
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
@@ -91,6 +98,7 @@ recursive fn InitializeCloud__m_initialize_5__pSZZII(this: i64, p_cloud: i64, p_
                 jm_appendint_1__hI(l_stringBuffer, l_size);
                 if jexc != 0 { break; }
                 var l_portion: i64 = ji(jidiv(l_size, l_total) + 1);
+                if jexc != 0 { break; }
                 var l_start: i64 = ji(l_portion * l_current);
                 var l_end: i64 = ji(l_start + l_portion);
                 if jt(jb(l_end > l_size)) {
@@ -109,16 +117,18 @@ recursive fn InitializeCloud__m_initialize_5__pSZZII(this: i64, p_cloud: i64, p_
                 var l_nextFile: i64 = 0;
                 if true {
                     var l_index: i64 = l_start;
-                    var jfirst_N71550 = true;
+                    var jfirst_N71730 = true;
                     loop {
-                        if !jfirst_N71550 {
+                        if !jfirst_N71730 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N71550 = false;
+                        jfirst_N71730 = false;
                         if !jt(jb(l_index < l_end)) { break; }
-                    l_nextFile = jm_get_1__hI(l_fileBasicArrayList, l_index);
+                    jasg(l_nextFile, jm_get_1__hI(l_fileBasicArrayList, l_index));
                     if jexc != 0 { break; }
-                    if jt(jm_isDirectory_0(l_nextFile)) {
+                    let jcond_N71803: i64 = jm_isDirectory_0(l_nextFile);
+                    if jexc != 0 { break; }
+                    if jt(jcond_N71803) {
                     } else {
                         jm_copyToCloud_6__hOOOSZZ(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll);
                         if jexc != 0 { break; }
@@ -135,7 +145,7 @@ recursive fn InitializeCloud__m_initialize_5__pSZZII(this: i64, p_cloud: i64, p_
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(InitializeCloud__uget_logUtil(this), jr_str("Unable to copy installer files into cloud"), this, jr_str("initialize()"), l_e);
+            jm_put_4__hSOSO(InitializeCloud__uget_logUtil(this), jr_str("Unable to copy installer files into cloud"), this, jr_str("initialize()"), l_e);
             if jexc != 0 { return 0; }
             return 0;
         }

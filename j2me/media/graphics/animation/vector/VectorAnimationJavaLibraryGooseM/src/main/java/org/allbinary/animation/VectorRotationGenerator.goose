@@ -20,12 +20,13 @@
 var VectorRotationGenerator__sinit: i64 = 0;
 var VectorRotationGenerator__sv_instance: i64 = 0;
 recursive fn VectorRotationGenerator__sget_instance() -> i64 { VectorRotationGenerator__clinit(); return VectorRotationGenerator__sv_instance; }
-recursive fn VectorRotationGenerator__sset_instance(v: i64) -> i64 { VectorRotationGenerator__clinit(); VectorRotationGenerator__sv_instance = v; return v; }
+recursive fn VectorRotationGenerator__sset_instance(v: i64) -> i64 { VectorRotationGenerator__clinit(); if jexc != 0 { return 0; } VectorRotationGenerator__sv_instance = v; return v; }
 recursive fn VectorRotationGenerator__clinit() -> i64 {
-    if VectorRotationGenerator__sinit != 0 { return 0; }
+    if jexc != 0 || VectorRotationGenerator__sinit != 0 { return 0; }
     VectorRotationGenerator__sinit = 1;
     Object__clinit();
-    VectorRotationGenerator__sv_instance = VectorRotationGenerator__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = VectorRotationGenerator__new_0(); if jexc != 0 { return 0; } VectorRotationGenerator__sv_instance = jv; }
     return 0;
 }
 recursive fn VectorRotationGenerator__initFields(this: i64) -> i64 {
@@ -39,35 +40,43 @@ recursive fn VectorRotationGenerator__initFields(this: i64) -> i64 {
 }
 recursive fn VectorRotationGenerator__s_getInstance_0() -> i64 {
     VectorRotationGenerator__clinit();
+    if jexc != 0 { return 0; }
         return VectorRotationGenerator__sget_instance();
     return 0;
 }
 recursive fn VectorRotationGenerator__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     VectorRotationGenerator__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn VectorRotationGenerator__new_0() -> i64 {
     VectorRotationGenerator__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_VectorRotationGenerator, jsize_VectorRotationGenerator);
     VectorRotationGenerator__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn VectorRotationGenerator__m_getInstance_1__pO(this: i64, p_vectorRotationInfo: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_vectorRotationInfo: i64 = p_vectorRotationInfo;
-        return jm_getInstanceFrames_4__hIIUI(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo));
+        return jm_getInstanceFrames_4__hIIAI(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo));
     return 0;
 }
 recursive fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_width: i64, p_height: i64, p_points: i64, p_frames: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_points: i64 = p_points;
     var l_frames: i64 = p_frames;
         loop {
             var l_totalAngle: i64 = jgetf_TOTAL_ANGLE(VectorRotationGenerator__uget_angleFactory(this));
+            if jexc != 0 { break; }
             var l_angleIncrement: i64 = jidiv(l_totalAngle, l_frames);
+            if jexc != 0 { break; }
             var l_pointsBasicArrayList: i64 = BasicArrayListS__new_1(jidiv(l_totalAngle, l_angleIncrement));
             if jexc != 0 { break; }
             var l_pointBasicArrayList: i64 = BasicArrayListS__new_1(jr_alen(l_points));
@@ -75,23 +84,24 @@ recursive fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_
             var l_pointFactory: i64 = PointFactory__s_getInstance_0();
             if jexc != 0 { break; }
             var l_size: i64 = jr_alen(l_points);
+            if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N69311 = true;
+                var jfirst_N69399 = true;
                 loop {
-                    if !jfirst_N69311 {
+                    if !jfirst_N69399 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69311 = false;
+                    jfirst_N69399 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
+                jm_add_1__hO(l_pointBasicArrayList, jm_createXY_2__hII(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
                 if jexc != 0 { break; }
                 }
             }
             if jexc != 0 { break; }
             var l_index: i64 = 0;
             while jt(jb(l_index < l_totalAngle)) {
-                jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOU(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index)));
+                jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOO(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index)));
                 if jexc != 0 { break; }
                 l_index = ji(l_index + l_angleIncrement);
             }
@@ -106,7 +116,7 @@ recursive fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(VectorRotationGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            jm_put_4__hSOSO(VectorRotationGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
             return jgetf_NULL_INT_ARRAY_ARRAY_ARRAY(NullUtil__s_getInstance_0());
         }
@@ -114,6 +124,7 @@ recursive fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_
     return 0;
 }
 recursive fn VectorRotationGenerator__m_getListAtAngle_4__pIIOO(this: i64, p_width: i64, p_height: i64, p_pointBasicArrayList: i64, p_angle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_pointBasicArrayList: i64 = p_pointBasicArrayList;

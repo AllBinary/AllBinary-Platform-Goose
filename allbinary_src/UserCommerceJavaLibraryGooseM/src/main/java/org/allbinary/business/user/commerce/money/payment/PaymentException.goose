@@ -18,23 +18,27 @@
 // jclass PaymentException extends Exception
 var PaymentException__sinit: i64 = 0;
 recursive fn PaymentException__clinit() -> i64 {
-    if PaymentException__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentException__sinit != 0 { return 0; }
     PaymentException__sinit = 1;
     Exception__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PaymentException__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PaymentException__init_1(this: i64, p_error: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_error: i64 = p_error;
         Exception__init_1(this, l_error);
         if jexc != 0 { return 0; }
         PaymentException__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PaymentException__new_1(p_error: i64) -> i64 {
     PaymentException__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PaymentException, jsize_PaymentException);
     PaymentException__init_1(this, p_error);
     if jexc != 0 { return 0; }

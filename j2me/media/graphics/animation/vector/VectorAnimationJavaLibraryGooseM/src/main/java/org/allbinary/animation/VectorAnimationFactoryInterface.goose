@@ -19,7 +19,7 @@
 // jabstract VectorAnimationFactoryInterface getInstance_2
 var VectorAnimationFactoryInterface__sinit: i64 = 0;
 recursive fn VectorAnimationFactoryInterface__clinit() -> i64 {
-    if VectorAnimationFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || VectorAnimationFactoryInterface__sinit != 0 { return 0; }
     VectorAnimationFactoryInterface__sinit = 1;
     return 0;
 }

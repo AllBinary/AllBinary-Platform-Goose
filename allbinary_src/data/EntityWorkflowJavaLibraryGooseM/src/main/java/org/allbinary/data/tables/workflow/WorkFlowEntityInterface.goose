@@ -23,7 +23,7 @@
 // jabstract WorkFlowEntityInterface update_1
 var WorkFlowEntityInterface__sinit: i64 = 0;
 recursive fn WorkFlowEntityInterface__clinit() -> i64 {
-    if WorkFlowEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || WorkFlowEntityInterface__sinit != 0 { return 0; }
     WorkFlowEntityInterface__sinit = 1;
     return 0;
 }

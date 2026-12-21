@@ -19,9 +19,10 @@
 // jfield LineAnimation newLine tempLine line
 var LineAnimation__sinit: i64 = 0;
 recursive fn LineAnimation__clinit() -> i64 {
-    if LineAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || LineAnimation__sinit != 0 { return 0; }
     LineAnimation__sinit = 1;
     Animation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LineAnimation__initFields(this: i64) -> i64 {
@@ -34,22 +35,26 @@ recursive fn LineAnimation__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LineAnimation__init_1(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
     Animation__init_0(this);
     if jexc != 0 { return 0; }
     LineAnimation__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setBasicColorP_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LineAnimation__new_1(p_basicColor: i64) -> i64 {
     LineAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LineAnimation, jsize_LineAnimation);
     LineAnimation__init_1(this, p_basicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LineAnimation__m_init_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
         jr_aset(jr_aget(LineAnimation__uget_newLine(this), 0), 0, l_x);
@@ -66,6 +71,7 @@ recursive fn LineAnimation__m_init_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 
     return 0;
 }
 recursive fn LineAnimation__m_setPosition_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;
@@ -83,24 +89,28 @@ recursive fn LineAnimation__m_setPosition_3__pIII(this: i64, p_x: i64, p_y: i64,
     return 0;
 }
 recursive fn LineAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
         var l_currentLine: i64 = LineAnimation__uget_line(this);
         jm_setBasicColorP3_3__hOOI(LineAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this));
         if jexc != 0 { return 0; }
-        jm_drawLine_4__hUUUU(l_graphics, jr_aget(jr_aget(l_currentLine, 0), 0), jr_aget(jr_aget(l_currentLine, 0), 1), jr_aget(jr_aget(l_currentLine, 1), 0), jr_aget(jr_aget(l_currentLine, 1), 1));
+        jm_drawLine_4__hIIII(l_graphics, jr_aget(jr_aget(l_currentLine, 0), 0), jr_aget(jr_aget(l_currentLine, 0), 1), jr_aget(jr_aget(l_currentLine, 1), 0), jr_aget(jr_aget(l_currentLine, 1), 1));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LineAnimation__m_nextFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LineAnimation__m_getBasicColorP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Animation__m_getBasicColorP_0(this);
     return 0;
 }
 recursive fn LineAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         Animation__m_setBasicColorP_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }

@@ -19,15 +19,17 @@
 // jfield RectangleAdjustedAnimation width height offsetX offsetY
 var RectangleAdjustedAnimation__sinit: i64 = 0;
 recursive fn RectangleAdjustedAnimation__clinit() -> i64 {
-    if RectangleAdjustedAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || RectangleAdjustedAnimation__sinit != 0 { return 0; }
     RectangleAdjustedAnimation__sinit = 1;
     Animation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RectangleAdjustedAnimation__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RectangleAdjustedAnimation__init_5(this: i64, p_width: i64, p_height: i64, p_offsetX: i64, p_offsetY: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_offsetX: i64 = p_offsetX;
@@ -36,6 +38,7 @@ recursive fn RectangleAdjustedAnimation__init_5(this: i64, p_width: i64, p_heigh
     Animation__init_0(this);
     if jexc != 0 { return 0; }
     RectangleAdjustedAnimation__initFields(this);
+    if jexc != 0 { return 0; }
         RectangleAdjustedAnimation__uset_width(this, l_width);
         RectangleAdjustedAnimation__uset_height(this, l_height);
         RectangleAdjustedAnimation__uset_offsetX(this, l_offsetX);
@@ -46,15 +49,18 @@ recursive fn RectangleAdjustedAnimation__init_5(this: i64, p_width: i64, p_heigh
 }
 recursive fn RectangleAdjustedAnimation__new_5(p_width: i64, p_height: i64, p_offsetX: i64, p_offsetY: i64, p_basicColor: i64) -> i64 {
     RectangleAdjustedAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RectangleAdjustedAnimation, jsize_RectangleAdjustedAnimation);
     RectangleAdjustedAnimation__init_5(this, p_width, p_height, p_offsetX, p_offsetY, p_basicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RectangleAdjustedAnimation__m_nextFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RectangleAdjustedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -65,30 +71,36 @@ recursive fn RectangleAdjustedAnimation__m_paintXY_3__pOII(this: i64, p_graphics
     return 0;
 }
 recursive fn RectangleAdjustedAnimation__m_setWidth_1__pI(this: i64, p_width: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
         RectangleAdjustedAnimation__uset_width(this, l_width);
     return 0;
 }
 recursive fn RectangleAdjustedAnimation__m_setHeight_1__pI(this: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_height: i64 = p_height;
         RectangleAdjustedAnimation__uset_height(this, l_height);
     return 0;
 }
 recursive fn RectangleAdjustedAnimation__m_setOffsetX_1__pI(this: i64, p_offsetX: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_offsetX: i64 = p_offsetX;
         RectangleAdjustedAnimation__uset_offsetX(this, l_offsetX);
     return 0;
 }
 recursive fn RectangleAdjustedAnimation__m_setOffsetY_1__pI(this: i64, p_offsetY: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_offsetY: i64 = p_offsetY;
         RectangleAdjustedAnimation__uset_offsetY(this, l_offsetY);
     return 0;
 }
 recursive fn RectangleAdjustedAnimation__m_getBasicColorP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Animation__m_getBasicColorP_0(this);
     return 0;
 }
 recursive fn RectangleAdjustedAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         Animation__m_setBasicColorP_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }

@@ -19,11 +19,12 @@
 var GlobalsData__sinit: i64 = 0;
 var GlobalsData__sv_NAME: i64 = 0;
 recursive fn GlobalsData__sget_NAME() -> i64 { GlobalsData__clinit(); return GlobalsData__sv_NAME; }
-recursive fn GlobalsData__sset_NAME(v: i64) -> i64 { GlobalsData__clinit(); GlobalsData__sv_NAME = v; return v; }
+recursive fn GlobalsData__sset_NAME(v: i64) -> i64 { GlobalsData__clinit(); if jexc != 0 { return 0; } GlobalsData__sv_NAME = v; return v; }
 recursive fn GlobalsData__clinit() -> i64 {
-    if GlobalsData__sinit != 0 { return 0; }
+    if jexc != 0 || GlobalsData__sinit != 0 { return 0; }
     GlobalsData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     GlobalsData__sv_NAME = jr_str("GLOBALS_NAME");
     return 0;
 }
@@ -31,13 +32,16 @@ recursive fn GlobalsData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GlobalsData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GlobalsData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GlobalsData__new_0() -> i64 {
     GlobalsData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GlobalsData, jsize_GlobalsData);
     GlobalsData__init_0(this);
     if jexc != 0 { return 0; }

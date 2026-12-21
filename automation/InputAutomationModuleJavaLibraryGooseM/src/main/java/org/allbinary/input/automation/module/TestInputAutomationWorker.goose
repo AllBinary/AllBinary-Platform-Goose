@@ -19,18 +19,21 @@
 // jfield TestInputAutomationWorker captureWorker imageComparisonWorker motionRectanglesWorker changedPixelsImageComparisonResultsWorker saveMotionRectanglesAsImagesWorker moveMouseToFirstMotionRectanglesResultsWorker
 var TestInputAutomationWorker__sinit: i64 = 0;
 recursive fn TestInputAutomationWorker__clinit() -> i64 {
-    if TestInputAutomationWorker__sinit != 0 { return 0; }
+    if jexc != 0 || TestInputAutomationWorker__sinit != 0 { return 0; }
     TestInputAutomationWorker__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TestInputAutomationWorker__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TestInputAutomationWorker__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TestInputAutomationWorker__initFields(this);
+    if jexc != 0 { return 0; }
         TestInputAutomationWorker__uset_captureWorker(this, ScreenCaptureImagesWorker__new_0());
         if jexc != 0 { return 0; }
         TestInputAutomationWorker__uset_changedPixelsImageComparisonResultsWorker(this, SaveImageComparisonWorker__new_0());
@@ -53,6 +56,7 @@ recursive fn TestInputAutomationWorker__init_0(this: i64) -> i64 {
 }
 recursive fn TestInputAutomationWorker__new_0() -> i64 {
     TestInputAutomationWorker__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TestInputAutomationWorker, jsize_TestInputAutomationWorker);
     TestInputAutomationWorker__init_0(this);
     if jexc != 0 { return 0; }

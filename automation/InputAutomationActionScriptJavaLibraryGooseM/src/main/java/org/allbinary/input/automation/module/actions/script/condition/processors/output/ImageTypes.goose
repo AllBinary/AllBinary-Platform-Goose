@@ -19,9 +19,10 @@
 // jfield ImageTypes vector
 var ImageTypes__sinit: i64 = 0;
 recursive fn ImageTypes__clinit() -> i64 {
-    if ImageTypes__sinit != 0 { return 0; }
+    if jexc != 0 || ImageTypes__sinit != 0 { return 0; }
     ImageTypes__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageTypes__initFields(this: i64) -> i64 {
@@ -30,40 +31,47 @@ recursive fn ImageTypes__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageTypes__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageTypes__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageTypes__new_0() -> i64 {
     ImageTypes__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageTypes, jsize_ImageTypes);
     ImageTypes__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageTypes__init_1(this: i64, p_node: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_node: i64 = p_node;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageTypes__initFields(this);
+    if jexc != 0 { return 0; }
         var l_nodeList: i64 = jm_getChildNodes_0(l_node);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69802 = true;
+            var jfirst_N69813 = true;
             loop {
-                if !jfirst_N69802 {
+                if !jfirst_N69813 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69802 = false;
-                if !jt(jb(l_index < jm_getLength_0(l_nodeList))) { break; }
+                jfirst_N69813 = false;
+                let jcond_N70115: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N70115) { break; }
             var l_childNode: i64 = jm_item_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
-            if jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_TYPE()) == 0)) {
+            let jcond_N69883: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_TYPE()) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N69883) {
                 var l_nextImageTypeString: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
                 if jexc != 0 { break; }
-                jm_add_1__hU(jm_getVector_0(this), InputImageType__s_getInstance_1__hS(l_nextImageTypeString));
+                jm_add_1__hO(jm_getVector_0(this), InputImageType__s_getInstance_1__hS(l_nextImageTypeString));
                 if jexc != 0 { break; }
             } else {
                 jthrow(Exception__new_1(jr_str("ImageTypes Unknown Node")));
@@ -76,6 +84,7 @@ recursive fn ImageTypes__init_1(this: i64, p_node: i64) -> i64 {
 }
 recursive fn ImageTypes__new_1(p_node: i64) -> i64 {
     ImageTypes__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageTypes, jsize_ImageTypes);
     ImageTypes__init_1(this, p_node);
     if jexc != 0 { return 0; }
@@ -83,19 +92,20 @@ recursive fn ImageTypes__new_1(p_node: i64) -> i64 {
 }
 recursive fn ImageTypes__s_valueOf_1__pA(p_anyType: i64) -> i64 {
     ImageTypes__clinit();
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         var l_imageTypes: i64 = ImageTypes__new_0();
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70230 = true;
+            var jfirst_N70295 = true;
             loop {
-                if !jfirst_N70230 {
+                if !jfirst_N70295 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70230 = false;
-                if !jt(jb(l_index < jr_alen(l_anyType))) { break; }
-            var l_imageType: i64 = InputImageType__s_getInstance_1__hO(jr_aget(l_anyType, l_index));
+                jfirst_N70295 = false;
+                let jcond_N70442: i64 = jb(l_index < jr_alen(l_anyType)); if jexc != 0 || !jt(jcond_N70442) { break; }
+            var l_imageType: i64 = InputImageType__s_getInstance_1__hS(jr_aget(l_anyType, l_index));
             if jexc != 0 { break; }
             jm_add_1__hO(jm_getVector_0(l_imageTypes), l_imageType);
             if jexc != 0 { break; }
@@ -106,10 +116,12 @@ recursive fn ImageTypes__s_valueOf_1__pA(p_anyType: i64) -> i64 {
     return 0;
 }
 recursive fn ImageTypes__m_getVector_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageTypes__uget_vector(this);
     return 0;
 }
 recursive fn ImageTypes__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_newNode: i64 = jm_createElement_1__hS(l_document, ImageActionScriptOutputData__sget_TYPES());
         if jexc != 0 { return 0; }
@@ -117,16 +129,16 @@ recursive fn ImageTypes__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70667 = true;
+            var jfirst_N70784 = true;
             loop {
-                if !jfirst_N70667 {
+                if !jfirst_N70784 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70667 = false;
+                jfirst_N70784 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_imageType: i64 = jm_get_1__hI(ImageTypes__uget_vector(this), l_index);
             if jexc != 0 { break; }
-            jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createTextNode_3__hOSS(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType)));
+            jm_appendChild_1__hO(l_newNode, ModDomHelper__s_createTextNode_3__hOSS(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType)));
             if jexc != 0 { break; }
             }
         }
@@ -135,6 +147,7 @@ recursive fn ImageTypes__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     return 0;
 }
 recursive fn ImageTypes__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str("ImageTypes: "));
@@ -143,12 +156,12 @@ recursive fn ImageTypes__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71087 = true;
+            var jfirst_N71254 = true;
             loop {
-                if !jfirst_N71087 {
+                if !jfirst_N71254 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71087 = false;
+                jfirst_N71254 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_imageType: i64 = jm_get_1__hI(ImageTypes__uget_vector(this), l_index);
             if jexc != 0 { break; }

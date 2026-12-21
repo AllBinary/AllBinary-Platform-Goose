@@ -19,24 +19,27 @@
 var MineLayerCircularStaticPool__sinit: i64 = 0;
 var MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL: i64 = 0;
 recursive fn MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL() -> i64 { MineLayerCircularStaticPool__clinit(); return MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL; }
-recursive fn MineLayerCircularStaticPool__sset_WEAPON_LAYER_CIRCULAR_STATIC_POOL(v: i64) -> i64 { MineLayerCircularStaticPool__clinit(); MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = v; return v; }
+recursive fn MineLayerCircularStaticPool__sset_WEAPON_LAYER_CIRCULAR_STATIC_POOL(v: i64) -> i64 { MineLayerCircularStaticPool__clinit(); if jexc != 0 { return 0; } MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = v; return v; }
 recursive fn MineLayerCircularStaticPool__clinit() -> i64 {
-    if MineLayerCircularStaticPool__sinit != 0 { return 0; }
+    if jexc != 0 || MineLayerCircularStaticPool__sinit != 0 { return 0; }
     MineLayerCircularStaticPool__sinit = 1;
     Object__clinit();
-    MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = WeaponLayerCircularPool__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = WeaponLayerCircularPool__new_0(); if jexc != 0 { return 0; } MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = jv; }
     return 0;
 }
 recursive fn MineLayerCircularStaticPool__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MineLayerCircularStaticPool__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return MineLayerCircularStaticPool__initFields(this);
 }
 recursive fn MineLayerCircularStaticPool__new_0() -> i64 {
     MineLayerCircularStaticPool__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MineLayerCircularStaticPool, jsize_MineLayerCircularStaticPool);
     MineLayerCircularStaticPool__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,6 +47,7 @@ recursive fn MineLayerCircularStaticPool__new_0() -> i64 {
 }
 recursive fn MineLayerCircularStaticPool__s_init_1__pO(p_viewPositionFactoryInterface: i64) -> i64 {
     MineLayerCircularStaticPool__clinit();
+    if jexc != 0 { return 0; }
     var l_viewPositionFactoryInterface: i64 = p_viewPositionFactoryInterface;
         MineCountedPickedUpLayerInterfaceFactory__s_init_0();
         if jexc != 0 { return 0; }
@@ -53,6 +57,7 @@ recursive fn MineLayerCircularStaticPool__s_init_1__pO(p_viewPositionFactoryInte
 }
 recursive fn MineLayerCircularStaticPool__s_getInstance_0() -> i64 {
     MineLayerCircularStaticPool__clinit();
+    if jexc != 0 { return 0; }
         return MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL();
     return 0;
 }

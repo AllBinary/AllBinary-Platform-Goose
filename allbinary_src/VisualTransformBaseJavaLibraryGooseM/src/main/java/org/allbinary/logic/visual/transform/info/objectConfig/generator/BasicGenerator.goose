@@ -19,9 +19,10 @@
 // jfield BasicGenerator logUtil
 var BasicGenerator__sinit: i64 = 0;
 recursive fn BasicGenerator__clinit() -> i64 {
-    if BasicGenerator__sinit != 0 { return 0; }
+    if jexc != 0 || BasicGenerator__sinit != 0 { return 0; }
     BasicGenerator__sinit = 1;
     TransformInfoObjectConfigGenerator__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicGenerator__initFields(this: i64) -> i64 {
@@ -30,21 +31,27 @@ recursive fn BasicGenerator__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicGenerator__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     TransformInfoObjectConfigGenerator__init_0(this);
     if jexc != 0 { return 0; }
     BasicGenerator__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicGenerator__new_0() -> i64 {
     BasicGenerator__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicGenerator, jsize_BasicGenerator);
     BasicGenerator__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicGenerator__m_process_1__pS(this: i64, p_input: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N68135: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N68135) {
             jm_putF_3__hSOS(BasicGenerator__uget_logUtil(this), jr_str("Processing"), this, jgetf_PROCESS(BasicGenerator__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }

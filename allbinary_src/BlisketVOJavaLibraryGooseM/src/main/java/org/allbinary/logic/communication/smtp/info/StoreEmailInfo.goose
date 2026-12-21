@@ -19,9 +19,10 @@
 // jfield StoreEmailInfo logUtil storeFrontInterface
 var StoreEmailInfo__sinit: i64 = 0;
 recursive fn StoreEmailInfo__clinit() -> i64 {
-    if StoreEmailInfo__sinit != 0 { return 0; }
+    if jexc != 0 || StoreEmailInfo__sinit != 0 { return 0; }
     StoreEmailInfo__sinit = 1;
     BasicEmailInfo__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreEmailInfo__initFields(this: i64) -> i64 {
@@ -30,13 +31,17 @@ recursive fn StoreEmailInfo__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreEmailInfo__init_3(this: i64, p_storeFrontInterface: i64, p_subject: i64, p_textBody: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeFrontInterface: i64 = p_storeFrontInterface;
     var l_subject: i64 = p_subject;
     var l_textBody: i64 = p_textBody;
         BasicEmailInfo__init_2(this, l_subject, l_textBody);
         if jexc != 0 { return 0; }
         StoreEmailInfo__initFields(this);
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        if jexc != 0 { return 0; }
+        let jcond_N69012: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69012) {
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(StoreEmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings));
@@ -49,12 +54,14 @@ recursive fn StoreEmailInfo__init_3(this: i64, p_storeFrontInterface: i64, p_sub
 }
 recursive fn StoreEmailInfo__new_3(p_storeFrontInterface: i64, p_subject: i64, p_textBody: i64) -> i64 {
     StoreEmailInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreEmailInfo, jsize_StoreEmailInfo);
     StoreEmailInfo__init_3(this, p_storeFrontInterface, p_subject, p_textBody);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StoreEmailInfo__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_contextConfigurationInterface: i64 = jm_getContextConfigurationInterface_0(StoreEmailInfo__uget_storeFrontInterface(this));
         if jexc != 0 { return 0; }
         var l_emailServerConfigurationInterface: i64 = jm_getEmailServerConfigurationInterface_0(l_contextConfigurationInterface);

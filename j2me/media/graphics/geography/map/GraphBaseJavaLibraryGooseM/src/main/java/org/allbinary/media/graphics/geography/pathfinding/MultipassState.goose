@@ -19,21 +19,24 @@
 // jfield MultipassState step iteration iteration2
 var MultipassState__sinit: i64 = 0;
 recursive fn MultipassState__clinit() -> i64 {
-    if MultipassState__sinit != 0 { return 0; }
+    if jexc != 0 || MultipassState__sinit != 0 { return 0; }
     MultipassState__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MultipassState__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MultipassState__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return MultipassState__initFields(this);
 }
 recursive fn MultipassState__new_0() -> i64 {
     MultipassState__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MultipassState, jsize_MultipassState);
     MultipassState__init_0(this);
     if jexc != 0 { return 0; }

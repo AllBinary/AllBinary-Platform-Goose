@@ -21,7 +21,7 @@
 // jabstract HitPointGameObjectInterface isDamaged_0
 var HitPointGameObjectInterface__sinit: i64 = 0;
 recursive fn HitPointGameObjectInterface__clinit() -> i64 {
-    if HitPointGameObjectInterface__sinit != 0 { return 0; }
+    if jexc != 0 || HitPointGameObjectInterface__sinit != 0 { return 0; }
     HitPointGameObjectInterface__sinit = 1;
     return 0;
 }

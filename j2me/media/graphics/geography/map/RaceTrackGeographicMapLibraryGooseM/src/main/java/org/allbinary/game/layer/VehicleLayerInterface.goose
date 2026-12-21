@@ -30,7 +30,7 @@
 // jabstract VehicleLayerInterface setGeographicMapCellHistoryArray_1
 var VehicleLayerInterface__sinit: i64 = 0;
 recursive fn VehicleLayerInterface__clinit() -> i64 {
-    if VehicleLayerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || VehicleLayerInterface__sinit != 0 { return 0; }
     VehicleLayerInterface__sinit = 1;
     return 0;
 }

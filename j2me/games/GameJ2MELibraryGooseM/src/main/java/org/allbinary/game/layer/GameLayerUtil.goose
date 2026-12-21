@@ -18,22 +18,26 @@
 // jclass GameLayerUtil extends Object
 var GameLayerUtil__sinit: i64 = 0;
 recursive fn GameLayerUtil__clinit() -> i64 {
-    if GameLayerUtil__sinit != 0 { return 0; }
+    if jexc != 0 || GameLayerUtil__sinit != 0 { return 0; }
     GameLayerUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameLayerUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameLayerUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GameLayerUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameLayerUtil__new_0() -> i64 {
     GameLayerUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameLayerUtil, jsize_GameLayerUtil);
     GameLayerUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn GameLayerUtil__new_0() -> i64 {
 }
 recursive fn GameLayerUtil__s_isOnScreen_1__pO(p_layer: i64) -> i64 {
     GameLayerUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_layer: i64 = p_layer;
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -51,6 +56,7 @@ recursive fn GameLayerUtil__s_isOnScreen_1__pO(p_layer: i64) -> i64 {
 }
 recursive fn GameLayerUtil__s_isInside_8__pIIIIIIII(p_rectX1: i64, p_rectY1: i64, p_rectX2: i64, p_rectY2: i64, p_rect2X1: i64, p_rect2Y1: i64, p_rect2X2: i64, p_rect2Y2: i64) -> i64 {
     GameLayerUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_rectX1: i64 = p_rectX1;
     var l_rectY1: i64 = p_rectY1;
     var l_rectX2: i64 = p_rectX2;

@@ -20,12 +20,13 @@
 var PaymentTransactionInterfaceFactory__sinit: i64 = 0;
 var PaymentTransactionInterfaceFactory__sv_instance: i64 = 0;
 recursive fn PaymentTransactionInterfaceFactory__sget_instance() -> i64 { PaymentTransactionInterfaceFactory__clinit(); return PaymentTransactionInterfaceFactory__sv_instance; }
-recursive fn PaymentTransactionInterfaceFactory__sset_instance(v: i64) -> i64 { PaymentTransactionInterfaceFactory__clinit(); PaymentTransactionInterfaceFactory__sv_instance = v; return v; }
+recursive fn PaymentTransactionInterfaceFactory__sset_instance(v: i64) -> i64 { PaymentTransactionInterfaceFactory__clinit(); if jexc != 0 { return 0; } PaymentTransactionInterfaceFactory__sv_instance = v; return v; }
 recursive fn PaymentTransactionInterfaceFactory__clinit() -> i64 {
-    if PaymentTransactionInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentTransactionInterfaceFactory__sinit != 0 { return 0; }
     PaymentTransactionInterfaceFactory__sinit = 1;
     Object__clinit();
-    PaymentTransactionInterfaceFactory__sv_instance = PaymentTransactionInterfaceFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = PaymentTransactionInterfaceFactory__new_0(); if jexc != 0 { return 0; } PaymentTransactionInterfaceFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn PaymentTransactionInterfaceFactory__initFields(this: i64) -> i64 {
@@ -35,23 +36,28 @@ recursive fn PaymentTransactionInterfaceFactory__initFields(this: i64) -> i64 {
 }
 recursive fn PaymentTransactionInterfaceFactory__s_getInstance_0() -> i64 {
     PaymentTransactionInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
         return PaymentTransactionInterfaceFactory__sget_instance();
     return 0;
 }
 recursive fn PaymentTransactionInterfaceFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PaymentTransactionInterfaceFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PaymentTransactionInterfaceFactory__new_0() -> i64 {
     PaymentTransactionInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PaymentTransactionInterfaceFactory, jsize_PaymentTransactionInterfaceFactory);
     PaymentTransactionInterfaceFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PaymentTransactionInterfaceFactory__m_getInstance_1__pO(this: i64, p_orderReview: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_orderReview: i64 = p_orderReview;
         loop {
             var l_gatewayName: i64 = jm_getPaymentMethod_0(l_orderReview);
@@ -72,10 +78,12 @@ recursive fn PaymentTransactionInterfaceFactory__m_getInstance_1__pO(this: i64, 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N71088: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71088) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_put_4__hSOSU(PaymentTransactionInterfaceFactory__uget_logUtil(this), jr_str("Failed to generate test data"), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+                jm_put_4__hSOSO(PaymentTransactionInterfaceFactory__uget_logUtil(this), jr_str("Failed to generate test data"), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);

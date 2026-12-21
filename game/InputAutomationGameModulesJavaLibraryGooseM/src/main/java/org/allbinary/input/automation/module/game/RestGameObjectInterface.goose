@@ -20,7 +20,7 @@
 // jabstract RestGameObjectInterface isAGoodTimeToRest_0
 var RestGameObjectInterface__sinit: i64 = 0;
 recursive fn RestGameObjectInterface__clinit() -> i64 {
-    if RestGameObjectInterface__sinit != 0 { return 0; }
+    if jexc != 0 || RestGameObjectInterface__sinit != 0 { return 0; }
     RestGameObjectInterface__sinit = 1;
     return 0;
 }

@@ -18,27 +18,31 @@
 // jclass RatioProcessor extends Object
 var RatioProcessor__sinit: i64 = 0;
 recursive fn RatioProcessor__clinit() -> i64 {
-    if RatioProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || RatioProcessor__sinit != 0 { return 0; }
     RatioProcessor__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RatioProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RatioProcessor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return RatioProcessor__initFields(this);
 }
 recursive fn RatioProcessor__new_0() -> i64 {
     RatioProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RatioProcessor, jsize_RatioProcessor);
     RatioProcessor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RatioProcessor__m_setCustom_3__pIID(this: i64, p_width: i64, p_height: i64, p_ratio: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_ratio: i64 = p_ratio;

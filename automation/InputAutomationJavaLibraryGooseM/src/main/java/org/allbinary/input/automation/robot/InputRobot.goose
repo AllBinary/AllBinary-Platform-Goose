@@ -20,11 +20,12 @@
 var InputRobot__sinit: i64 = 0;
 var InputRobot__sv_NAME: i64 = 0;
 recursive fn InputRobot__sget_NAME() -> i64 { InputRobot__clinit(); return InputRobot__sv_NAME; }
-recursive fn InputRobot__sset_NAME(v: i64) -> i64 { InputRobot__clinit(); InputRobot__sv_NAME = v; return v; }
+recursive fn InputRobot__sset_NAME(v: i64) -> i64 { InputRobot__clinit(); if jexc != 0 { return 0; } InputRobot__sv_NAME = v; return v; }
 recursive fn InputRobot__clinit() -> i64 {
-    if InputRobot__sinit != 0 { return 0; }
+    if jexc != 0 || InputRobot__sinit != 0 { return 0; }
     InputRobot__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     InputRobot__sv_NAME = jr_str("Java Robot");
     return 0;
 }
@@ -34,42 +35,49 @@ recursive fn InputRobot__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InputRobot__init_1(this: i64, p_graphicsDevice: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphicsDevice: i64 = p_graphicsDevice;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     InputRobot__initFields(this);
+    if jexc != 0 { return 0; }
         InputRobot__uset_robot(this, Robot__new_1(l_graphicsDevice));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__new_1(p_graphicsDevice: i64) -> i64 {
     InputRobot__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InputRobot, jsize_InputRobot);
     InputRobot__init_1(this, p_graphicsDevice);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InputRobot__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return InputRobot__sget_NAME();
     return 0;
 }
 recursive fn InputRobot__m_getHelpSet_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn InputRobot__m_getMousePoint_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_point: i64 = jm_getLocation_0(MouseInfo__s_getPointerInfo_0());
         if jexc != 0 { return 0; }
         return l_point;
     return 0;
 }
 recursive fn InputRobot__m_mouseMoveToTarget_3__pOOO(this: i64, p_rectangle: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rectangle: i64 = p_rectangle;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
         var l_point: i64 = PointHelper__s_getCenterPoint_1__hO(l_rectangle);
         if jexc != 0 { return 0; }
-        jm_mouseMove_2__hUU(InputRobot__uget_robot(this), jladd(jgetf_x(l_point), l_x), jladd(jgetf_y(l_point), l_y));
+        jm_mouseMove_2__hII(InputRobot__uget_robot(this), ji(jgetf_x(l_point) + jm_intValue_0(l_x)), ji(jgetf_y(l_point) + jm_intValue_0(l_y)));
         if jexc != 0 { return 0; }
         var l_message: i64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Moved Mouse To: x: ")), jgetf_x(l_point)), jr_str(" y: ")), jgetf_y(l_point)), jr_str(" in the middle of: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_rectangle)));
         if jexc != 0 { return 0; }
@@ -78,12 +86,14 @@ recursive fn InputRobot__m_mouseMoveToTarget_3__pOOO(this: i64, p_rectangle: i64
     return 0;
 }
 recursive fn InputRobot__m_mouseMove_1__pO(this: i64, p_point: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_point: i64 = p_point;
         jm_mouseMove_2__hII(this, jgetf_x(l_point), jgetf_y(l_point));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__m_mouseMove_2__pII(this: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
         jm_mouseMove_2__hII(InputRobot__uget_robot(this), l_x, l_y);
@@ -95,98 +105,116 @@ recursive fn InputRobot__m_mouseMove_2__pII(this: i64, p_x: i64, p_y: i64) -> i6
     return 0;
 }
 recursive fn InputRobot__m_mouseMoveToTarget_1__pO(this: i64, p_rectangle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rectangle: i64 = p_rectangle;
-        jm_mouseMoveToTarget_3__hOII(this, l_rectangle, 0, 0);
+        jm_mouseMoveToTarget_3__hOOO(this, l_rectangle, Integer__s_valueOf_1(0), Integer__s_valueOf_1(0));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__m_createScreenCapture_1__pO(this: i64, p_screenRect: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_screenRect: i64 = p_screenRect;
         return jm_createScreenCapture_1__hO(InputRobot__uget_robot(this), l_screenRect);
     return 0;
 }
 recursive fn InputRobot__m_delay_1__pO(this: i64, p_ms: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ms: i64 = p_ms;
-        jm_delay_1__hO(InputRobot__uget_robot(this), l_ms);
+        jm_delay_1__hI(InputRobot__uget_robot(this), jm_intValue_0(l_ms));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__m_getAutoDelay_0(this: i64) -> i64 {
-        return jm_getAutoDelay_0(InputRobot__uget_robot(this));
+    if jexc != 0 { return 0; }
+        return Integer__s_valueOf_1(jm_getAutoDelay_0(InputRobot__uget_robot(this)));
     return 0;
 }
 recursive fn InputRobot__m_getPixelColor_2__pOO(this: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        return jm_getPixelColor_2__hOO(InputRobot__uget_robot(this), l_x, l_y);
+        return jm_getPixelColor_2__hII(InputRobot__uget_robot(this), jm_intValue_0(l_x), jm_intValue_0(l_y));
     return 0;
 }
 recursive fn InputRobot__m_isAutoWaitForIdle_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_isAutoWaitForIdle_0(InputRobot__uget_robot(this));
     return 0;
 }
 recursive fn InputRobot__m_keyPress_1__pO(this: i64, p_keycode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keycode: i64 = p_keycode;
-        jm_keyPress_1__hO(InputRobot__uget_robot(this), l_keycode);
+        jm_keyPress_1__hI(InputRobot__uget_robot(this), jm_intValue_0(l_keycode));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__m_keyRelease_1__pO(this: i64, p_keycode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keycode: i64 = p_keycode;
-        jm_keyRelease_1__hO(InputRobot__uget_robot(this), l_keycode);
+        jm_keyRelease_1__hI(InputRobot__uget_robot(this), jm_intValue_0(l_keycode));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__m_mouseMove_2__pOO(this: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
-        jm_mouseMove_2__hOO(InputRobot__uget_robot(this), l_x, l_y);
+        jm_mouseMove_2__hII(InputRobot__uget_robot(this), jm_intValue_0(l_x), jm_intValue_0(l_y));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__m_mousePress_1__pO(this: i64, p_buttons: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_buttons: i64 = p_buttons;
-        jm_mousePress_1__hO(InputRobot__uget_robot(this), l_buttons);
+        jm_mousePress_1__hI(InputRobot__uget_robot(this), jm_intValue_0(l_buttons));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__m_mouseRelease_1__pO(this: i64, p_buttons: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_buttons: i64 = p_buttons;
-        jm_mouseRelease_1__hO(InputRobot__uget_robot(this), l_buttons);
+        jm_mouseRelease_1__hI(InputRobot__uget_robot(this), jm_intValue_0(l_buttons));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__m_mouseWheel_1__pO(this: i64, p_wheelAmt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_wheelAmt: i64 = p_wheelAmt;
-        jm_mouseWheel_1__hO(InputRobot__uget_robot(this), l_wheelAmt);
+        jm_mouseWheel_1__hI(InputRobot__uget_robot(this), jm_intValue_0(l_wheelAmt));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__m_setAutoDelay_1__pO(this: i64, p_ms: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ms: i64 = p_ms;
-        jm_setAutoDelay_1__hO(InputRobot__uget_robot(this), l_ms);
+        jm_setAutoDelay_1__hI(InputRobot__uget_robot(this), jm_intValue_0(l_ms));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__m_setAutoWaitForIdle_1__pZ(this: i64, p_isOn: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_isOn: i64 = p_isOn;
         jm_setAutoWaitForIdle_1__hZ(InputRobot__uget_robot(this), l_isOn);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_toString_0(InputRobot__uget_robot(this));
     return 0;
 }
 recursive fn InputRobot__m_waitForIdle_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_waitForIdle_0(InputRobot__uget_robot(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__m_on_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputRobot__m_off_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

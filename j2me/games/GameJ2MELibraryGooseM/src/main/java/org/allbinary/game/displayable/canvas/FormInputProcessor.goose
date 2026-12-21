@@ -19,9 +19,10 @@
 // jfield FormInputProcessor logUtil commonStrings gameKeyEventFactory downKeyEventHandler upGameKeyEventHandler inputFactory platformKeyFactory allBinaryGameCanvas
 var FormInputProcessor__sinit: i64 = 0;
 recursive fn FormInputProcessor__clinit() -> i64 {
-    if FormInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || FormInputProcessor__sinit != 0 { return 0; }
     FormInputProcessor__sinit = 1;
     InputProcessor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FormInputProcessor__initFields(this: i64) -> i64 {
@@ -42,25 +43,29 @@ recursive fn FormInputProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FormInputProcessor__init_1(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
     InputProcessor__init_0(this);
     if jexc != 0 { return 0; }
     FormInputProcessor__initFields(this);
+    if jexc != 0 { return 0; }
         FormInputProcessor__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas);
     return 0;
 }
 recursive fn FormInputProcessor__new_1(p_allBinaryGameCanvas: i64) -> i64 {
     FormInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FormInputProcessor, jsize_FormInputProcessor);
     FormInputProcessor__init_1(this, p_allBinaryGameCanvas);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FormInputProcessor__m_keyPressedByDevice_2__pII(this: i64, p_keyCode: i64, p_deviceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
         loop {
-            PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this))), l_deviceId)), this, jgetf_KEY_PRESSED(FormInputProcessor__uget_gameInputStrings(this)));
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this))), l_deviceId)), this, jgetf_KEY_PRESSED(FormInputProcessor__uget_gameInputStrings(this)));
             if jexc != 0 { break; }
             var l_input: i64 = jm_getInstanceById_1__hI(FormInputProcessor__uget_inputFactory(this), l_keyCode);
             if jexc != 0 { break; }
@@ -73,21 +78,24 @@ recursive fn FormInputProcessor__m_keyPressedByDevice_2__pII(this: i64, p_keyCod
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(FormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(FormInputProcessor__uget_commonStrings(this)), this, jgetf_ADD_KEY_EVENT(FormInputProcessor__uget_gameInputStrings(this)), l_e);
+            jm_put_4__hSOSO(FormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(FormInputProcessor__uget_commonStrings(this)), this, jgetf_ADD_KEY_EVENT(FormInputProcessor__uget_gameInputStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FormInputProcessor__m_keyReleasedByDevice_3__pOII(this: i64, p_canvas: i64, p_keyCode: i64, p_deviceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_canvas: i64 = p_canvas;
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
         loop {
             var l_input: i64 = jm_getInstanceById_1__hI(FormInputProcessor__uget_inputFactory(this), l_keyCode);
             if jexc != 0 { break; }
-            if jt(jm_isEnter_1__hO(FormInputProcessor__uget_platformKeyFactory(this), l_input)) {
-                PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this))), l_deviceId)), this, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(this)));
+            let jcond_N84732: i64 = jm_isEnter_1__hO(FormInputProcessor__uget_platformKeyFactory(this), l_input);
+            if jexc != 0 { break; }
+            if jt(jcond_N84732) {
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this))), l_deviceId)), this, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(this)));
                 if jexc != 0 { break; }
                 var l_gameKey: i64 = jgetf_KEY_NUM0(GameKeyFactory__s_getInstance_0());
                 if jexc != 0 { break; }
@@ -104,7 +112,7 @@ recursive fn FormInputProcessor__m_keyReleasedByDevice_3__pOII(this: i64, p_canv
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(FormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(FormInputProcessor__uget_commonStrings(this)), this, jgetf_ADD_KEY_EVENT(FormInputProcessor__uget_gameInputStrings(this)), l_e);
+            jm_put_4__hSOSO(FormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(FormInputProcessor__uget_commonStrings(this)), this, jgetf_ADD_KEY_EVENT(FormInputProcessor__uget_gameInputStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

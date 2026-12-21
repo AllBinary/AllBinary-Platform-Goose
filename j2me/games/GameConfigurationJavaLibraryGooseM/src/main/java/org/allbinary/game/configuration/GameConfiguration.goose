@@ -20,12 +20,13 @@
 var GameConfiguration__sinit: i64 = 0;
 var GameConfiguration__sv_MIN_VALUE: i64 = 0;
 recursive fn GameConfiguration__sget_MIN_VALUE() -> i64 { GameConfiguration__clinit(); return GameConfiguration__sv_MIN_VALUE; }
-recursive fn GameConfiguration__sset_MIN_VALUE(v: i64) -> i64 { GameConfiguration__clinit(); GameConfiguration__sv_MIN_VALUE = v; return v; }
+recursive fn GameConfiguration__sset_MIN_VALUE(v: i64) -> i64 { GameConfiguration__clinit(); if jexc != 0 { return 0; } GameConfiguration__sv_MIN_VALUE = v; return v; }
 recursive fn GameConfiguration__clinit() -> i64 {
-    if GameConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 || GameConfiguration__sinit != 0 { return 0; }
     GameConfiguration__sinit = 1;
     Object__clinit();
-    GameConfiguration__sv_MIN_VALUE = Integer__new_1(Integer__sget_MIN_VALUE());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = Integer__new_1(Integer__sget_MIN_VALUE()); if jexc != 0 { return 0; } GameConfiguration__sv_MIN_VALUE = jv; }
     return 0;
 }
 recursive fn GameConfiguration__initFields(this: i64) -> i64 {
@@ -36,14 +37,13 @@ recursive fn GameConfiguration__initFields(this: i64) -> i64 {
     GameConfiguration__uset_value(this, GameConfiguration__sget_MIN_VALUE());
     if jexc != 0 { return 0; }
     GameConfiguration__uset_minValue(this, GameConfiguration__uget_defaultValue(this));
-    if jexc != 0 { return 0; }
     GameConfiguration__uset_maxValue(this, GameConfiguration__uget_defaultValue(this));
-    if jexc != 0 { return 0; }
     GameConfiguration__uset_modifiable(this, jgetf_TRUE(BooleanFactory__s_getInstance_0()));
     if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameConfiguration__init_4(this: i64, p_name: i64, p_defaultValue: i64, p_minValue: i64, p_maxValue: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     var l_defaultValue: i64 = p_defaultValue;
     var l_minValue: i64 = p_minValue;
@@ -51,6 +51,7 @@ recursive fn GameConfiguration__init_4(this: i64, p_name: i64, p_defaultValue: i
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GameConfiguration__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setName_1__hS(this, l_name);
         if jexc != 0 { return 0; }
         jm_setDefaultValue_1__hO(this, l_defaultValue);
@@ -67,12 +68,14 @@ recursive fn GameConfiguration__init_4(this: i64, p_name: i64, p_defaultValue: i
 }
 recursive fn GameConfiguration__new_4(p_name: i64, p_defaultValue: i64, p_minValue: i64, p_maxValue: i64) -> i64 {
     GameConfiguration__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameConfiguration, jsize_GameConfiguration);
     GameConfiguration__init_4(this, p_name, p_defaultValue, p_minValue, p_maxValue);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GameConfiguration__m_setValue_1__pO(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         if jt(jb(GameConfiguration__uget_value(this) != l_value)) {
             var l_oldValue: i64 = GameConfiguration__uget_value(this);
@@ -83,51 +86,62 @@ recursive fn GameConfiguration__m_setValue_1__pO(this: i64, p_value: i64) -> i64
     return 0;
 }
 recursive fn GameConfiguration__m_getValue_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameConfiguration__uget_value(this);
     return 0;
 }
 recursive fn GameConfiguration__m_setMaxValue_1__pO(this: i64, p_maxValue: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_maxValue: i64 = p_maxValue;
         GameConfiguration__uset_maxValue(this, l_maxValue);
     return 0;
 }
 recursive fn GameConfiguration__m_getMaxValue_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameConfiguration__uget_maxValue(this);
     return 0;
 }
 recursive fn GameConfiguration__m_setMinValue_1__pO(this: i64, p_minValue: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_minValue: i64 = p_minValue;
         GameConfiguration__uset_minValue(this, l_minValue);
     return 0;
 }
 recursive fn GameConfiguration__m_getMinValue_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameConfiguration__uget_minValue(this);
     return 0;
 }
 recursive fn GameConfiguration__m_setName_1__pS(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
         GameConfiguration__uset_name(this, l_name);
     return 0;
 }
 recursive fn GameConfiguration__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameConfiguration__uget_name(this);
     return 0;
 }
 recursive fn GameConfiguration__m_setDefaultValue_1__pO(this: i64, p_defaultValue: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_defaultValue: i64 = p_defaultValue;
         GameConfiguration__uset_defaultValue(this, l_defaultValue);
     return 0;
 }
 recursive fn GameConfiguration__m_getDefaultValue_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameConfiguration__uget_defaultValue(this);
     return 0;
 }
 recursive fn GameConfiguration__m_setDefault_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_setValue_1__hO(this, jm_getDefaultValue_0(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameConfiguration__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str("Name: "));
@@ -158,11 +172,13 @@ recursive fn GameConfiguration__m_toString_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameConfiguration__m_setModifiable_1__pO(this: i64, p_modifiable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_modifiable: i64 = p_modifiable;
         GameConfiguration__uset_modifiable(this, l_modifiable);
     return 0;
 }
 recursive fn GameConfiguration__m_isModifiable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameConfiguration__uget_modifiable(this);
     return 0;
 }

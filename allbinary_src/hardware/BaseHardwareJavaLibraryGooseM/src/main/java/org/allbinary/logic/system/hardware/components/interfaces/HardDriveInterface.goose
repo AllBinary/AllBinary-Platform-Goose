@@ -18,7 +18,7 @@
 // jinterface HardDriveInterface
 var HardDriveInterface__sinit: i64 = 0;
 recursive fn HardDriveInterface__clinit() -> i64 {
-    if HardDriveInterface__sinit != 0 { return 0; }
+    if jexc != 0 || HardDriveInterface__sinit != 0 { return 0; }
     HardDriveInterface__sinit = 1;
     return 0;
 }

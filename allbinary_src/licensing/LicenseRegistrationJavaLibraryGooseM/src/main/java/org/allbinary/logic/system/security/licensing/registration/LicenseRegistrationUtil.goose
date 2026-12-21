@@ -18,22 +18,26 @@
 // jclass LicenseRegistrationUtil extends Object
 var LicenseRegistrationUtil__sinit: i64 = 0;
 recursive fn LicenseRegistrationUtil__clinit() -> i64 {
-    if LicenseRegistrationUtil__sinit != 0 { return 0; }
+    if jexc != 0 || LicenseRegistrationUtil__sinit != 0 { return 0; }
     LicenseRegistrationUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LicenseRegistrationUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LicenseRegistrationUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LicenseRegistrationUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LicenseRegistrationUtil__new_0() -> i64 {
     LicenseRegistrationUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LicenseRegistrationUtil, jsize_LicenseRegistrationUtil);
     LicenseRegistrationUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn LicenseRegistrationUtil__new_0() -> i64 {
 }
 recursive fn LicenseRegistrationUtil__s_process_2__pOS(p_abeClientInformation: i64, p_registrationId: i64) -> i64 {
     LicenseRegistrationUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_registrationId: i64 = p_registrationId;
         loop {
@@ -67,7 +72,7 @@ recursive fn LicenseRegistrationUtil__s_process_2__pOS(p_abeClientInformation: i
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4__hSSSU(jr_str("License Registration Exception"), jr_str("LicenseRegistrationUtil"), jr_str("License Registration"), l_e);
+            PreLogUtil__s_putOE_4__hSSSO(jr_str("License Registration Exception"), jr_str("LicenseRegistrationUtil"), jr_str("License Registration"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

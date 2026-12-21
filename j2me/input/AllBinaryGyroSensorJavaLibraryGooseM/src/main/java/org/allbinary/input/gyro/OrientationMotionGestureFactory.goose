@@ -20,12 +20,13 @@
 var OrientationMotionGestureFactory__sinit: i64 = 0;
 var OrientationMotionGestureFactory__sv_instance: i64 = 0;
 recursive fn OrientationMotionGestureFactory__sget_instance() -> i64 { OrientationMotionGestureFactory__clinit(); return OrientationMotionGestureFactory__sv_instance; }
-recursive fn OrientationMotionGestureFactory__sset_instance(v: i64) -> i64 { OrientationMotionGestureFactory__clinit(); OrientationMotionGestureFactory__sv_instance = v; return v; }
+recursive fn OrientationMotionGestureFactory__sset_instance(v: i64) -> i64 { OrientationMotionGestureFactory__clinit(); if jexc != 0 { return 0; } OrientationMotionGestureFactory__sv_instance = v; return v; }
 recursive fn OrientationMotionGestureFactory__clinit() -> i64 {
-    if OrientationMotionGestureFactory__sinit != 0 { return 0; }
+    if jexc != 0 || OrientationMotionGestureFactory__sinit != 0 { return 0; }
     OrientationMotionGestureFactory__sinit = 1;
     Object__clinit();
-    OrientationMotionGestureFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } OrientationMotionGestureFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn OrientationMotionGestureFactory__initFields(this: i64) -> i64 {
@@ -33,7 +34,10 @@ recursive fn OrientationMotionGestureFactory__initFields(this: i64) -> i64 {
 }
 recursive fn OrientationMotionGestureFactory__s_getInstance_0() -> i64 {
     OrientationMotionGestureFactory__clinit();
-        if jt(jb(OrientationMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N66792: i64 = jb(OrientationMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66792) {
             OrientationMotionGestureFactory__sset_instance(OrientationMotionGestureFactory__new_0());
             if jexc != 0 { return 0; }
         }
@@ -41,9 +45,11 @@ recursive fn OrientationMotionGestureFactory__s_getInstance_0() -> i64 {
     return 0;
 }
 recursive fn OrientationMotionGestureFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     OrientationMotionGestureFactory__initFields(this);
+    if jexc != 0 { return 0; }
         var l_MAX: i64 = jgetf_MAX(InputFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
         OrientationMotionGestureFactory__uset_LEFT(this, MotionGestureInput__new_2(ji(l_MAX - 20), jr_str("Left Orient")));
@@ -62,6 +68,7 @@ recursive fn OrientationMotionGestureFactory__init_0(this: i64) -> i64 {
 }
 recursive fn OrientationMotionGestureFactory__new_0() -> i64 {
     OrientationMotionGestureFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OrientationMotionGestureFactory, jsize_OrientationMotionGestureFactory);
     OrientationMotionGestureFactory__init_0(this);
     if jexc != 0 { return 0; }

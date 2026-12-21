@@ -19,9 +19,10 @@
 // jfield Advertisements bannerList pageList myRandomFactory
 var Advertisements__sinit: i64 = 0;
 recursive fn Advertisements__clinit() -> i64 {
-    if Advertisements__sinit != 0 { return 0; }
+    if jexc != 0 || Advertisements__sinit != 0 { return 0; }
     Advertisements__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Advertisements__initFields(this: i64) -> i64 {
@@ -34,26 +35,32 @@ recursive fn Advertisements__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Advertisements__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return Advertisements__initFields(this);
 }
 recursive fn Advertisements__new_0() -> i64 {
     Advertisements__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Advertisements, jsize_Advertisements);
     Advertisements__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Advertisements__m_addPage_1__pO(this: i64, p_advertisementProcessorInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_advertisementProcessorInterface: i64 = p_advertisementProcessorInterface;
-        if jt(jnot(jm_contains_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))) {
+        let jcond_N66843: i64 = jnot(jm_contains_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66843) {
             jm_add_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn Advertisements__m_startRandomPage_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_size: i64 = jm_size_0(Advertisements__uget_pageList(this));
         if jexc != 0 { return 0; }
         if jt(jb(l_size > 0)) {
@@ -67,7 +74,10 @@ recursive fn Advertisements__m_startRandomPage_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn Advertisements__m_processRandomPage_0(this: i64) -> i64 {
-        if jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) {
+    if jexc != 0 { return 0; }
+        let jcond_N67309: i64 = jm_isLocked_0(LockedUtil__s_getInstance_0());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67309) {
             var l_size: i64 = jm_size_0(Advertisements__uget_pageList(this));
             if jexc != 0 { return 0; }
             if jt(jb(l_size > 0)) {
@@ -82,11 +92,13 @@ recursive fn Advertisements__m_processRandomPage_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn Advertisements__m_stopAllPage_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = jm_size_0(Advertisements__uget_pageList(this));
-            var jfirst_N67521 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N67623 = true;
             loop {
-                jfirst_N67521 = false;
+                jfirst_N67623 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             var l_advertisementProcessorInterface: i64 = jr_aget(jgetf_objectArray(Advertisements__uget_pageList(this)), l_index);
             if jexc != 0 { break; }
@@ -98,19 +110,24 @@ recursive fn Advertisements__m_stopAllPage_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn Advertisements__m_addBanner_1__pO(this: i64, p_advertisementProcessorInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_advertisementProcessorInterface: i64 = p_advertisementProcessorInterface;
-        if jt(jnot(jm_contains_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))) {
+        let jcond_N67842: i64 = jnot(jm_contains_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67842) {
             jm_add_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn Advertisements__m_startAll_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = jm_size_0(Advertisements__uget_bannerList(this));
-            var jfirst_N67835 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N67979 = true;
             loop {
-                jfirst_N67835 = false;
+                jfirst_N67979 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             var l_advertisementProcessorInterface: i64 = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index);
             if jexc != 0 { break; }
@@ -122,11 +139,13 @@ recursive fn Advertisements__m_startAll_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn Advertisements__m_stopAllBanner_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = jm_size_0(Advertisements__uget_bannerList(this));
-            var jfirst_N68024 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N68198 = true;
             loop {
-                jfirst_N68024 = false;
+                jfirst_N68198 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             var l_advertisementProcessorInterface: i64 = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index);
             if jexc != 0 { break; }
@@ -138,6 +157,7 @@ recursive fn Advertisements__m_stopAllBanner_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn Advertisements__m_getBanner_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         var l_advertisementProcessorInterface: i64 = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index);
         if jexc != 0 { return 0; }
@@ -145,6 +165,7 @@ recursive fn Advertisements__m_getBanner_1__pI(this: i64, p_index: i64) -> i64 {
     return 0;
 }
 recursive fn Advertisements__m_stopAll_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_stopAllBanner_0(this);
         if jexc != 0 { return 0; }
         jm_stopAllPage_0(this);

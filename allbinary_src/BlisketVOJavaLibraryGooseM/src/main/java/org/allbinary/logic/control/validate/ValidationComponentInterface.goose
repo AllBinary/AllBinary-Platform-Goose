@@ -18,7 +18,7 @@
 // jinterface ValidationComponentInterface extends TransformInterface ValidationInterface
 var ValidationComponentInterface__sinit: i64 = 0;
 recursive fn ValidationComponentInterface__clinit() -> i64 {
-    if ValidationComponentInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ValidationComponentInterface__sinit != 0 { return 0; }
     ValidationComponentInterface__sinit = 1;
     return 0;
 }

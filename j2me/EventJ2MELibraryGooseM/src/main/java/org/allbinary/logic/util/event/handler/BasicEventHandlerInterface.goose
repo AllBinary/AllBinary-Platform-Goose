@@ -23,7 +23,7 @@
 // jabstract BasicEventHandlerInterface removeListener_1
 var BasicEventHandlerInterface__sinit: i64 = 0;
 recursive fn BasicEventHandlerInterface__clinit() -> i64 {
-    if BasicEventHandlerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BasicEventHandlerInterface__sinit != 0 { return 0; }
     BasicEventHandlerInterface__sinit = 1;
     return 0;
 }

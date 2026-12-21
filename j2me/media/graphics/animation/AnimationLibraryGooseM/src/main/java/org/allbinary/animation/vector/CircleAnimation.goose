@@ -19,23 +19,26 @@
 // jfield CircleAnimation TOTAL_ANGLE width height
 var CircleAnimation__sinit: i64 = 0;
 recursive fn CircleAnimation__clinit() -> i64 {
-    if CircleAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || CircleAnimation__sinit != 0 { return 0; }
     CircleAnimation__sinit = 1;
     Animation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CircleAnimation__initFields(this: i64) -> i64 {
-    CircleAnimation__uset_TOTAL_ANGLE(this, ji(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())));
+    CircleAnimation__uset_TOTAL_ANGLE(this, jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()));
     if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CircleAnimation__init_3(this: i64, p_width: i64, p_height: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_basicColor: i64 = p_basicColor;
     Animation__init_0(this);
     if jexc != 0 { return 0; }
     CircleAnimation__initFields(this);
+    if jexc != 0 { return 0; }
         CircleAnimation__uset_width(this, l_width);
         CircleAnimation__uset_height(this, l_height);
         jm_setBasicColorP_1__hO(this, l_basicColor);
@@ -44,15 +47,18 @@ recursive fn CircleAnimation__init_3(this: i64, p_width: i64, p_height: i64, p_b
 }
 recursive fn CircleAnimation__new_3(p_width: i64, p_height: i64, p_basicColor: i64) -> i64 {
     CircleAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CircleAnimation, jsize_CircleAnimation);
     CircleAnimation__init_3(this, p_width, p_height, p_basicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CircleAnimation__m_nextFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CircleAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -63,10 +69,12 @@ recursive fn CircleAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x:
     return 0;
 }
 recursive fn CircleAnimation__m_getBasicColorP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Animation__m_getBasicColorP_0(this);
     return 0;
 }
 recursive fn CircleAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         Animation__m_setBasicColorP_1__hO(this, l_basicColor);
         if jexc != 0 { return 0; }

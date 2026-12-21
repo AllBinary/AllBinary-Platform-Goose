@@ -19,30 +19,35 @@
 // jfield CategoryPropertiesView categoryPropertiesInterface
 var CategoryPropertiesView__sinit: i64 = 0;
 recursive fn CategoryPropertiesView__clinit() -> i64 {
-    if CategoryPropertiesView__sinit != 0 { return 0; }
+    if jexc != 0 || CategoryPropertiesView__sinit != 0 { return 0; }
     CategoryPropertiesView__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CategoryPropertiesView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CategoryPropertiesView__init_1(this: i64, p_categoryPropertiesInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_categoryPropertiesInterface: i64 = p_categoryPropertiesInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CategoryPropertiesView__initFields(this);
+    if jexc != 0 { return 0; }
         CategoryPropertiesView__uset_categoryPropertiesInterface(this, l_categoryPropertiesInterface);
     return 0;
 }
 recursive fn CategoryPropertiesView__new_1(p_categoryPropertiesInterface: i64) -> i64 {
     CategoryPropertiesView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CategoryPropertiesView, jsize_CategoryPropertiesView);
     CategoryPropertiesView__init_1(this, p_categoryPropertiesInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CategoryPropertiesView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_categoryNode: i64 = jm_createElement_1__hS(l_document, jgetf_NAME(CategoryData__s_getInstance_0()));
         if jexc != 0 { return 0; }

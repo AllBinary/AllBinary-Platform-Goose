@@ -19,40 +19,47 @@
 // jfield MathVector magnitudeBasicDecimal direction resultBasicDecimal
 var MathVector__sinit: i64 = 0;
 recursive fn MathVector__clinit() -> i64 {
-    if MathVector__sinit != 0 { return 0; }
+    if jexc != 0 || MathVector__sinit != 0 { return 0; }
     MathVector__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MathVector__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MathVector__init_2(this: i64, p_magnitudeBasicDecimal: i64, p_direction: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
     var l_direction: i64 = p_direction;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MathVector__initFields(this);
+    if jexc != 0 { return 0; }
         MathVector__uset_magnitudeBasicDecimal(this, l_magnitudeBasicDecimal);
         MathVector__uset_direction(this, l_direction);
     return 0;
 }
 recursive fn MathVector__new_2(p_magnitudeBasicDecimal: i64, p_direction: i64) -> i64 {
     MathVector__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MathVector, jsize_MathVector);
     MathVector__init_2(this, p_magnitudeBasicDecimal, p_direction);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MathVector__m_getMagnitude_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return MathVector__uget_magnitudeBasicDecimal(this);
     return 0;
 }
 recursive fn MathVector__m_getDirection_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return MathVector__uget_direction(this);
     return 0;
 }
 recursive fn MathVector__m_getResult_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return MathVector__uget_resultBasicDecimal(this);
     return 0;
 }

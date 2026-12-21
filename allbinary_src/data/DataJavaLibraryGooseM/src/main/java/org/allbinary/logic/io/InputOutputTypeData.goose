@@ -20,52 +20,46 @@
 var InputOutputTypeData__sinit: i64 = 0;
 var InputOutputTypeData__sv_instance: i64 = 0;
 recursive fn InputOutputTypeData__sget_instance() -> i64 { InputOutputTypeData__clinit(); return InputOutputTypeData__sv_instance; }
-recursive fn InputOutputTypeData__sset_instance(v: i64) -> i64 { InputOutputTypeData__clinit(); InputOutputTypeData__sv_instance = v; return v; }
+recursive fn InputOutputTypeData__sset_instance(v: i64) -> i64 { InputOutputTypeData__clinit(); if jexc != 0 { return 0; } InputOutputTypeData__sv_instance = v; return v; }
 recursive fn InputOutputTypeData__clinit() -> i64 {
-    if InputOutputTypeData__sinit != 0 { return 0; }
+    if jexc != 0 || InputOutputTypeData__sinit != 0 { return 0; }
     InputOutputTypeData__sinit = 1;
     Object__clinit();
-    InputOutputTypeData__sv_instance = InputOutputTypeData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = InputOutputTypeData__new_0(); if jexc != 0 { return 0; } InputOutputTypeData__sv_instance = jv; }
     return 0;
 }
 recursive fn InputOutputTypeData__initFields(this: i64) -> i64 {
     InputOutputTypeData__uset_NAME(this, jr_str("INPUT_OUTPUT_TYPE_NAME"));
-    if jexc != 0 { return 0; }
     InputOutputTypeData__uset_FILE(this, jr_str("INPUT_OUTPUT_TYPE_FILE"));
-    if jexc != 0 { return 0; }
     InputOutputTypeData__uset_RESPONSE(this, jr_str("INPUT_OUTPUT_TYPE_RESPONSE"));
-    if jexc != 0 { return 0; }
     InputOutputTypeData__uset_DB(this, jr_str("INPUT_OUTPUT_TYPE_DB"));
-    if jexc != 0 { return 0; }
     InputOutputTypeData__uset_JSP(this, jr_str("jsp"));
-    if jexc != 0 { return 0; }
     InputOutputTypeData__uset_JSP_FRAGMENT(this, jr_str("jspf"));
-    if jexc != 0 { return 0; }
     InputOutputTypeData__uset_PHP(this, jr_str("php"));
-    if jexc != 0 { return 0; }
     InputOutputTypeData__uset_ASP(this, jr_str("asp"));
-    if jexc != 0 { return 0; }
     InputOutputTypeData__uset_PL(this, jr_str("pl"));
-    if jexc != 0 { return 0; }
     InputOutputTypeData__uset_DEFAULT(this, InputOutputTypeData__uget_JSP(this));
-    if jexc != 0 { return 0; }
     InputOutputTypeData__uset_DEFAULT_FRAGMENT(this, InputOutputTypeData__uget_JSP_FRAGMENT(this));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputOutputTypeData__s_getInstance_0() -> i64 {
     InputOutputTypeData__clinit();
+    if jexc != 0 { return 0; }
         return InputOutputTypeData__sget_instance();
     return 0;
 }
 recursive fn InputOutputTypeData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     InputOutputTypeData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputOutputTypeData__new_0() -> i64 {
     InputOutputTypeData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InputOutputTypeData, jsize_InputOutputTypeData);
     InputOutputTypeData__init_0(this);
     if jexc != 0 { return 0; }

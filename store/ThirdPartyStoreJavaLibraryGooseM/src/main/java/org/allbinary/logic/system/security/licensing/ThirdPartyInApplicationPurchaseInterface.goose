@@ -30,7 +30,7 @@
 // jabstract ThirdPartyInApplicationPurchaseInterface isEnabled_0
 var ThirdPartyInApplicationPurchaseInterface__sinit: i64 = 0;
 recursive fn ThirdPartyInApplicationPurchaseInterface__clinit() -> i64 {
-    if ThirdPartyInApplicationPurchaseInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ThirdPartyInApplicationPurchaseInterface__sinit != 0 { return 0; }
     ThirdPartyInApplicationPurchaseInterface__sinit = 1;
     return 0;
 }

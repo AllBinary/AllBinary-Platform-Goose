@@ -19,9 +19,10 @@
 // jfield KeylessBasicArrayListCache logUtil basicArrayListUtil
 var KeylessBasicArrayListCache__sinit: i64 = 0;
 recursive fn KeylessBasicArrayListCache__clinit() -> i64 {
-    if KeylessBasicArrayListCache__sinit != 0 { return 0; }
+    if jexc != 0 || KeylessBasicArrayListCache__sinit != 0 { return 0; }
     KeylessBasicArrayListCache__sinit = 1;
     IndexedBasicArrayListCache__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn KeylessBasicArrayListCache__initFields(this: i64) -> i64 {
@@ -32,25 +33,31 @@ recursive fn KeylessBasicArrayListCache__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn KeylessBasicArrayListCache__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     IndexedBasicArrayListCache__init_0(this);
     if jexc != 0 { return 0; }
     KeylessBasicArrayListCache__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn KeylessBasicArrayListCache__new_0() -> i64 {
     KeylessBasicArrayListCache__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_KeylessBasicArrayListCache, jsize_KeylessBasicArrayListCache);
     KeylessBasicArrayListCache__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn KeylessBasicArrayListCache__m_get_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            if jt(jb(KeylessBasicArrayListCache__uget_index(this) >= jm_size_0(KeylessBasicArrayListCache__uget_list(this)))) {
+            let jcond_N68077: i64 = jb(KeylessBasicArrayListCache__uget_index(this) >= jm_size_0(KeylessBasicArrayListCache__uget_list(this)));
+            if jexc != 0 { break; }
+            if jt(jcond_N68077) {
                 jm_addDefault_0(this);
                 if jexc != 0 { break; }
             }
-            var l_list: i64 = jm_getAt_1__hU(this, ji(KeylessBasicArrayListCache__uset_index(this, ji(KeylessBasicArrayListCache__uget_index(this) + 1)) - 1));
+            var l_list: i64 = jm_getAt_1__hI(this, ji(KeylessBasicArrayListCache__uset_index(this, ji(KeylessBasicArrayListCache__uget_index(this) + 1)) - 1));
             if jexc != 0 { break; }
             return l_list;
             break;
@@ -58,7 +65,7 @@ recursive fn KeylessBasicArrayListCache__m_get_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(KeylessBasicArrayListCache__uget_logUtil(this), jgetf_EXCEPTION(KeylessBasicArrayListCache__uget_commonStrings(this)), this, jgetf_GET(KeylessBasicArrayListCache__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(KeylessBasicArrayListCache__uget_logUtil(this), jgetf_EXCEPTION(KeylessBasicArrayListCache__uget_commonStrings(this)), this, jgetf_GET(KeylessBasicArrayListCache__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
             return jm_getImmutableInstance_0(KeylessBasicArrayListCache__uget_basicArrayListUtil(this));
         }
@@ -66,19 +73,21 @@ recursive fn KeylessBasicArrayListCache__m_get_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn KeylessBasicArrayListCache__m_clear_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         IndexedBasicArrayListCache__m_clear_0(this);
         if jexc != 0 { return 0; }
         var l_basicArrayList: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1);
-            var jfirst_N68422 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N68477 = true;
             loop {
-                if !jfirst_N68422 {
+                if !jfirst_N68477 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68422 = false;
+                jfirst_N68477 = false;
                 if !jt(jb(l_index >= 0)) { break; }
-            l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index));
+            jasg(l_basicArrayList, (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index)));
             if jexc != 0 { break; }
             jm_clear_0(l_basicArrayList);
             if jexc != 0 { break; }
@@ -88,6 +97,7 @@ recursive fn KeylessBasicArrayListCache__m_clear_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn KeylessBasicArrayListCache__m_log_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str("S: "));
@@ -98,16 +108,17 @@ recursive fn KeylessBasicArrayListCache__m_log_0(this: i64) -> i64 {
         var l_basicArrayList: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1);
-            var jfirst_N68816 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N68927 = true;
             loop {
-                if !jfirst_N68816 {
+                if !jfirst_N68927 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N68816 = false;
+                jfirst_N68927 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_append_1__hS(l_stringBuffer, l_S_LABEL);
             if jexc != 0 { break; }
-            l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index));
+            jasg(l_basicArrayList, (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index)));
             if jexc != 0 { break; }
             jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_basicArrayList));
             if jexc != 0 { break; }

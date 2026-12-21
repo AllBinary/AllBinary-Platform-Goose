@@ -19,19 +19,22 @@
 // jfield StoreFrontUsersStatistics totalNumberOfUsers totalUsersByRoleHashMap
 var StoreFrontUsersStatistics__sinit: i64 = 0;
 recursive fn StoreFrontUsersStatistics__clinit() -> i64 {
-    if StoreFrontUsersStatistics__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontUsersStatistics__sinit != 0 { return 0; }
     StoreFrontUsersStatistics__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreFrontUsersStatistics__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreFrontUsersStatistics__init_1(this: i64, p_storeFrontInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeFrontInterface: i64 = p_storeFrontInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     StoreFrontUsersStatistics__initFields(this);
+    if jexc != 0 { return 0; }
         StoreFrontUsersStatistics__uset_totalUsersByRoleHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
         var l_userEntityInterface: i64 = UserEntityFactory__s_getInstance_0();
@@ -44,12 +47,12 @@ recursive fn StoreFrontUsersStatistics__init_1(this: i64, p_storeFrontInterface:
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70131 = true;
+            var jfirst_N70169 = true;
             loop {
-                if !jfirst_N70131 {
+                if !jfirst_N70169 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70131 = false;
+                jfirst_N70169 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_userInterface: i64 = jm_get_1__hI(l_userVector, l_index);
             if jexc != 0 { break; }
@@ -66,27 +69,31 @@ recursive fn StoreFrontUsersStatistics__init_1(this: i64, p_storeFrontInterface:
 }
 recursive fn StoreFrontUsersStatistics__new_1(p_storeFrontInterface: i64) -> i64 {
     StoreFrontUsersStatistics__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreFrontUsersStatistics, jsize_StoreFrontUsersStatistics);
     StoreFrontUsersStatistics__init_1(this, p_storeFrontInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StoreFrontUsersStatistics__m_getNewTotal_1__pO(this: i64, p_userRole: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userRole: i64 = p_userRole;
         var l_numberOfUsersForRoleLong: i64 = jm_get_1__hO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_userRole);
         if jexc != 0 { return 0; }
         if jt(jb(l_numberOfUsersForRoleLong == 0)) {
-            l_numberOfUsersForRoleLong = Long__new_1(0);
+            jasg(l_numberOfUsersForRoleLong, Long__new_1(0));
             if jexc != 0 { return 0; }
         }
         return Long__new_1(jladd(jm_longValue_0(l_numberOfUsersForRoleLong), 1));
     return 0;
 }
 recursive fn StoreFrontUsersStatistics__m_getNumberOfUsers_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return StoreFrontUsersStatistics__uget_totalNumberOfUsers(this);
     return 0;
 }
 recursive fn StoreFrontUsersStatistics__m_getNumberOfUsersByRole_1__pS(this: i64, p_role: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_role: i64 = p_role;
         var l_totalForRole: i64 = jm_get_1__hS(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_role);
         if jexc != 0 { return 0; }
@@ -94,6 +101,7 @@ recursive fn StoreFrontUsersStatistics__m_getNumberOfUsersByRole_1__pS(this: i64
     return 0;
 }
 recursive fn StoreFrontUsersStatistics__m_toHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, jgetf_NUMBEROFUSERS(StoreFrontUsersStatisticsData__s_getInstance_0()), jm_toString_0(jm_getNumberOfUsers_0(this)));
@@ -104,16 +112,17 @@ recursive fn StoreFrontUsersStatistics__m_toHashMap_0(this: i64) -> i64 {
         var l_userRoleArray: i64 = jm_toArray_0(l_setOfUserRoles);
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_userRoleArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71151 = true;
+            var jfirst_N71316 = true;
             loop {
-                if !jfirst_N71151 {
+                if !jfirst_N71316 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71151 = false;
+                jfirst_N71316 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_nextUserRole = jr_aget(l_userRoleArray, l_index);
+            jasg(l_nextUserRole, jr_aget(l_userRoleArray, l_index));
             if jexc != 0 { break; }
             var l_totalForRole: i64 = jm_get_1__hO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole);
             if jexc != 0 { break; }
@@ -126,10 +135,12 @@ recursive fn StoreFrontUsersStatistics__m_toHashMap_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreFrontUsersStatistics__m_toVector_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn StoreFrontUsersStatistics__m_getKey_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }

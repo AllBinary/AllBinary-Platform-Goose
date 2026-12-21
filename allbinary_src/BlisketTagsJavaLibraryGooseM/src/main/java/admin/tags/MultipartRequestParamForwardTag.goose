@@ -19,42 +19,49 @@
 // jfield MultipartRequestParamForwardTag page command paramVector
 var MultipartRequestParamForwardTag__sinit: i64 = 0;
 recursive fn MultipartRequestParamForwardTag__clinit() -> i64 {
-    if MultipartRequestParamForwardTag__sinit != 0 { return 0; }
+    if jexc != 0 || MultipartRequestParamForwardTag__sinit != 0 { return 0; }
     MultipartRequestParamForwardTag__sinit = 1;
     CustomTagSupport__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MultipartRequestParamForwardTag__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MultipartRequestParamForwardTag__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     CustomTagSupport__init_0(this);
     if jexc != 0 { return 0; }
     return MultipartRequestParamForwardTag__initFields(this);
 }
 recursive fn MultipartRequestParamForwardTag__new_0() -> i64 {
     MultipartRequestParamForwardTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MultipartRequestParamForwardTag, jsize_MultipartRequestParamForwardTag);
     MultipartRequestParamForwardTag__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MultipartRequestParamForwardTag__m_setPage_1__pS(this: i64, p_page: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_page: i64 = p_page;
         MultipartRequestParamForwardTag__uset_page(this, l_page);
     return 0;
 }
 recursive fn MultipartRequestParamForwardTag__m_setCommand_1__pS(this: i64, p_command: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_command: i64 = p_command;
         MultipartRequestParamForwardTag__uset_command(this, l_command);
     return 0;
 }
 recursive fn MultipartRequestParamForwardTag__m_setParamVector_1__pO(this: i64, p_paramVector: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_paramVector: i64 = p_paramVector;
         MultipartRequestParamForwardTag__uset_paramVector(this, l_paramVector);
     return 0;
 }
 recursive fn MultipartRequestParamForwardTag__m_doStartTag_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_parentTag: i64 = jm_getParent_0(this);
             if jexc != 0 { break; }
@@ -68,22 +75,22 @@ recursive fn MultipartRequestParamForwardTag__m_doStartTag_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_forward_0(l_multipartRequestParamForwardHelper);
             if jexc != 0 { break; }
-            return Tag__sget_SKIP_BODY();
+            return /* junknown CONVERT */ Tag__sget_SKIP_BODY();
             break;
         }
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(MultipartRequestParamForwardTag__uget_pageContext(this), l_e);
+            AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUO(MultipartRequestParamForwardTag__uget_pageContext(this), l_e);
             if jexc != 0 { return 0; }
-            return Tag__sget_SKIP_BODY();
+            return /* junknown CONVERT */ Tag__sget_SKIP_BODY();
         }
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            AbResponseHandler__s_sendJspTagRedirect_2__hUU(MultipartRequestParamForwardTag__uget_pageContext(this), l_e);
+            AbResponseHandler__s_sendJspTagRedirect_2__hUO(MultipartRequestParamForwardTag__uget_pageContext(this), l_e);
             if jexc != 0 { return 0; }
-            return Tag__sget_SKIP_BODY();
+            return /* junknown CONVERT */ Tag__sget_SKIP_BODY();
         }
         if jexc != 0 { return 0; }
     return 0;

@@ -19,9 +19,10 @@
 // jfield UpdateOrderHelperFactory logUtil
 var UpdateOrderHelperFactory__sinit: i64 = 0;
 recursive fn UpdateOrderHelperFactory__clinit() -> i64 {
-    if UpdateOrderHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 || UpdateOrderHelperFactory__sinit != 0 { return 0; }
     UpdateOrderHelperFactory__sinit = 1;
     TagHelperFactory__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpdateOrderHelperFactory__initFields(this: i64) -> i64 {
@@ -30,30 +31,36 @@ recursive fn UpdateOrderHelperFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UpdateOrderHelperFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     TagHelperFactory__init_0(this);
     if jexc != 0 { return 0; }
     UpdateOrderHelperFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpdateOrderHelperFactory__new_0() -> i64 {
     UpdateOrderHelperFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UpdateOrderHelperFactory, jsize_UpdateOrderHelperFactory);
     UpdateOrderHelperFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UpdateOrderHelperFactory__m_getInstance_2__pOO(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
         loop {
-            return UpdateOrderHelper__new_2(l_hashMap, l_pageContext);
+            if true { let jrv: i64 = UpdateOrderHelper__new_2(l_hashMap, l_pageContext); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(UpdateOrderHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(UpdateOrderHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(UpdateOrderHelperFactory__uget_commonStrings(this)), l_e);
+            let jcond_N68702: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N68702) {
+                jm_put_4__hSOSO(UpdateOrderHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(UpdateOrderHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(UpdateOrderHelperFactory__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;

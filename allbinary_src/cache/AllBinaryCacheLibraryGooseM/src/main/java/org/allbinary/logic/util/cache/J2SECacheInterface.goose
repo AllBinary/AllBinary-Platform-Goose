@@ -19,7 +19,7 @@
 // jabstract J2SECacheInterface keySet_0
 var J2SECacheInterface__sinit: i64 = 0;
 recursive fn J2SECacheInterface__clinit() -> i64 {
-    if J2SECacheInterface__sinit != 0 { return 0; }
+    if jexc != 0 || J2SECacheInterface__sinit != 0 { return 0; }
     J2SECacheInterface__sinit = 1;
     return 0;
 }

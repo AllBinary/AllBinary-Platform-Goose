@@ -19,19 +19,22 @@
 // jfield FtpConfigurationView ftpConfigurationInterface
 var FtpConfigurationView__sinit: i64 = 0;
 recursive fn FtpConfigurationView__clinit() -> i64 {
-    if FtpConfigurationView__sinit != 0 { return 0; }
+    if jexc != 0 || FtpConfigurationView__sinit != 0 { return 0; }
     FtpConfigurationView__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FtpConfigurationView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FtpConfigurationView__init_1(this: i64, p_node: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_node: i64 = p_node;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     FtpConfigurationView__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setFtpConfigurationInterface_1__hO(this, FtpConfiguration__new_0());
         if jexc != 0 { return 0; }
         var l_chileNodeList: i64 = jm_getChildNodes_0(l_node);
@@ -56,28 +59,33 @@ recursive fn FtpConfigurationView__init_1(this: i64, p_node: i64) -> i64 {
 }
 recursive fn FtpConfigurationView__new_1(p_node: i64) -> i64 {
     FtpConfigurationView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FtpConfigurationView, jsize_FtpConfigurationView);
     FtpConfigurationView__init_1(this, p_node);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FtpConfigurationView__init_b_1(this: i64, p_ftpConfigurationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ftpConfigurationInterface: i64 = p_ftpConfigurationInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     FtpConfigurationView__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setFtpConfigurationInterface_1__hO(this, l_ftpConfigurationInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FtpConfigurationView__new_b_1(p_ftpConfigurationInterface: i64) -> i64 {
     FtpConfigurationView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FtpConfigurationView, jsize_FtpConfigurationView);
     FtpConfigurationView__init_b_1(this, p_ftpConfigurationInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FtpConfigurationView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_ftpConfigurationMapping: i64 = FtpConfigurationMapping__new_1(jm_getFtpConfigurationInterface_0(this));
         if jexc != 0 { return 0; }
@@ -89,10 +97,12 @@ recursive fn FtpConfigurationView__m_toXmlNode_1__pO(this: i64, p_document: i64)
     return 0;
 }
 recursive fn FtpConfigurationView__m_getFtpConfigurationInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return FtpConfigurationView__uget_ftpConfigurationInterface(this);
     return 0;
 }
 recursive fn FtpConfigurationView__m_setFtpConfigurationInterface_1__pO(this: i64, p_ftpConfigurationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ftpConfigurationInterface: i64 = p_ftpConfigurationInterface;
         FtpConfigurationView__uset_ftpConfigurationInterface(this, l_ftpConfigurationInterface);
     return 0;

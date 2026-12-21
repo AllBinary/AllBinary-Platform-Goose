@@ -19,9 +19,10 @@
 // jfield StoreWorkFlowWrapper logUtil
 var StoreWorkFlowWrapper__sinit: i64 = 0;
 recursive fn StoreWorkFlowWrapper__clinit() -> i64 {
-    if StoreWorkFlowWrapper__sinit != 0 { return 0; }
+    if jexc != 0 || StoreWorkFlowWrapper__sinit != 0 { return 0; }
     StoreWorkFlowWrapper__sinit = 1;
     WorkFlowWrapper__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreWorkFlowWrapper__initFields(this: i64) -> i64 {
@@ -30,26 +31,30 @@ recursive fn StoreWorkFlowWrapper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StoreWorkFlowWrapper__init_1(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         WorkFlowWrapper__init_1(this, l_anyType);
         if jexc != 0 { return 0; }
         StoreWorkFlowWrapper__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreWorkFlowWrapper__new_1(p_anyType: i64) -> i64 {
     StoreWorkFlowWrapper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreWorkFlowWrapper, jsize_StoreWorkFlowWrapper);
     StoreWorkFlowWrapper__init_1(this, p_anyType);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StoreWorkFlowWrapper__m_getStoreName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_helperClass: i64 = jr_classNameOf(jm_getWorkFlowObject_0(this));
             if jexc != 0 { break; }
             var l_method: i64 = jm_getMethod_2__hSN(l_helperClass, jr_str("getStoreName"), 0);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_invoke_2__hUN(l_method, jm_getWorkFlowObject_0(this), 0);
+            var l_result: i64 = jm_invoke_2__hON(l_method, jm_getWorkFlowObject_0(this), 0);
             if jexc != 0 { break; }
             return l_result;
             break;
@@ -58,10 +63,12 @@ recursive fn StoreWorkFlowWrapper__m_getStoreName_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Reflection Exception");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N69651: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N69651) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_put_4__hSOSU(StoreWorkFlowWrapper__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("getStoreName()"), l_e);
+                jm_put_4__hSOSO(StoreWorkFlowWrapper__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("getStoreName()"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(Exception__new_1(l_error));

@@ -19,9 +19,10 @@
 // jfield BasicOptionItemsRequestHelper logUtil basicItemData request id optionOneTitle defaultOptionItem defaultOptionValue optionItem optionValue timeEntered lastModified
 var BasicOptionItemsRequestHelper__sinit: i64 = 0;
 recursive fn BasicOptionItemsRequestHelper__clinit() -> i64 {
-    if BasicOptionItemsRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 || BasicOptionItemsRequestHelper__sinit != 0 { return 0; }
     BasicOptionItemsRequestHelper__sinit = 1;
     ModifyTable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicOptionItemsRequestHelper__initFields(this: i64) -> i64 {
@@ -32,11 +33,13 @@ recursive fn BasicOptionItemsRequestHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicOptionItemsRequestHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
     ModifyTable__init_0(this);
     if jexc != 0 { return 0; }
     BasicOptionItemsRequestHelper__initFields(this);
+    if jexc != 0 { return 0; }
         BasicOptionItemsRequestHelper__uset_request(this, jm_getRequest_0(l_pageContext));
         if jexc != 0 { return 0; }
         jm_getFormData_0(this);
@@ -45,12 +48,14 @@ recursive fn BasicOptionItemsRequestHelper__init_2(this: i64, p_hashMap: i64, p_
 }
 recursive fn BasicOptionItemsRequestHelper__new_2(p_hashMap: i64, p_pageContext: i64) -> i64 {
     BasicOptionItemsRequestHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicOptionItemsRequestHelper, jsize_BasicOptionItemsRequestHelper);
     BasicOptionItemsRequestHelper__init_2(this, p_hashMap, p_pageContext);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicOptionItemsRequestHelper__m_getFormData_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         BasicOptionItemsRequestHelper__uset_optionItem(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
         BasicOptionItemsRequestHelper__uset_optionValue(this, BasicArrayListD__new_0());
@@ -106,45 +111,46 @@ recursive fn BasicOptionItemsRequestHelper__m_getFormData_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicOptionItemsRequestHelper__m_getHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_values: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_values, jgetf_ID(BasicOptionItemsRequestHelper__uget_basicItemData(this)), BasicOptionItemsRequestHelper__uget_id(this));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_ONE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 0));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_ONE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 0));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_ONE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 0));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_ONE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 0));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_TWO_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 1));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_TWO_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 1));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_TWO_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 1));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_TWO_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 1));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_THREE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 2));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_THREE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 2));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_THREE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 2));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_THREE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 2));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_FOUR_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 3));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_FOUR_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 3));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_FOUR_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 3));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_FOUR_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 3));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_FIVE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 4));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_FIVE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 4));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_FIVE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 4));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_FIVE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 4));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_SIX_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 5));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_SIX_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 5));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_SIX_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 5));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_SIX_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 5));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_SEVEN_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 6));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_SEVEN_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 6));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_SEVEN_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 6));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_SEVEN_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 6));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_EIGHT_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 7));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_EIGHT_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 7));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_EIGHT_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 7));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_EIGHT_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 7));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_NINE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 8));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_NINE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 8));
         if jexc != 0 { return 0; }
-        jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_NINE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 8));
+        jm_put_2__hSO(l_values, BasicOptionItemData__sget_OPTION_ONE_NINE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 8));
         if jexc != 0 { return 0; }
         var l_calendar: i64 = Calendar__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -156,6 +162,7 @@ recursive fn BasicOptionItemsRequestHelper__m_getHashMap_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicOptionItemsRequestHelper__m_insert_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_calendar: i64 = Calendar__s_getInstance_0();
             if jexc != 0 { break; }
@@ -169,16 +176,16 @@ recursive fn BasicOptionItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N75182 = true;
+                var jfirst_N75726 = true;
                 loop {
-                    if !jfirst_N75182 {
+                    if !jfirst_N75726 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N75182 = false;
+                    jfirst_N75726 = false;
                     if !jt(jb(l_index < l_size)) { break; }
-                jm_add_1__hU(l_values, jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), l_index));
+                jm_add_1__hO(l_values, jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), l_index));
                 if jexc != 0 { break; }
-                jm_add_1__hU(l_values, jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), l_index));
+                jm_add_1__hO(l_values, jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), l_index));
                 if jexc != 0 { break; }
                 }
             }
@@ -190,7 +197,9 @@ recursive fn BasicOptionItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             jm_insert_1__hO(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values);
             if jexc != 0 { break; }
             var l_success: i64 = jr_concat(jr_concat(jr_str("Successfully inserted "), BasicOptionItemsRequestHelper__uget_id(this)), jr_str(" into items table"));
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N76125: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N76125) {
                 jm_putF_3__hSOS(BasicOptionItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"));
                 if jexc != 0 { break; }
             }
@@ -201,8 +210,10 @@ recursive fn BasicOptionItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_concat(jr_concat(jr_str("Failed to insert "), BasicOptionItemsRequestHelper__uget_id(this)), jr_str(" into items table"));
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(BasicOptionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("inserts()"), l_e);
+            let jcond_N76332: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N76332) {
+                jm_put_4__hSOSO(BasicOptionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("inserts()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -211,11 +222,14 @@ recursive fn BasicOptionItemsRequestHelper__m_insert_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicOptionItemsRequestHelper__m_delete_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_delete_1__hS(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), BasicOptionItemsRequestHelper__uget_id(this));
             if jexc != 0 { break; }
             var l_success: i64 = jr_str("Successfully deleted");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N76639: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N76639) {
                 jm_putF_3__hSOS(BasicOptionItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"));
                 if jexc != 0 { break; }
             }
@@ -226,8 +240,10 @@ recursive fn BasicOptionItemsRequestHelper__m_delete_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to delete");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(BasicOptionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("delete()"), l_e);
+            let jcond_N76816: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N76816) {
+                jm_put_4__hSOSO(BasicOptionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("delete()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -236,13 +252,16 @@ recursive fn BasicOptionItemsRequestHelper__m_delete_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicOptionItemsRequestHelper__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_success: i64 = jr_str("Update Pricing Successful");
             var l_values: i64 = jm_getHashMap_0(this);
             if jexc != 0 { break; }
             jm_update_1__hO(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N77164: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N77164) {
                 jm_putF_3__hSOS(BasicOptionItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BasicOptionItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str("update()"));
                 if jexc != 0 { break; }
             }
@@ -253,8 +272,10 @@ recursive fn BasicOptionItemsRequestHelper__m_update_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_concat(jr_str("Failed to update: "), BasicOptionItemsRequestHelper__uget_id(this));
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(BasicOptionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
+            let jcond_N77466: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N77466) {
+                jm_put_4__hSOSO(BasicOptionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;

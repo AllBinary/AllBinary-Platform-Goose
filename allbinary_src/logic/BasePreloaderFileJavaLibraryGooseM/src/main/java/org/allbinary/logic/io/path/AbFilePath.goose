@@ -18,19 +18,22 @@
 // jclass AbFilePath extends AbPath
 var AbFilePath__sinit: i64 = 0;
 recursive fn AbFilePath__clinit() -> i64 {
-    if AbFilePath__sinit != 0 { return 0; }
+    if jexc != 0 || AbFilePath__sinit != 0 { return 0; }
     AbFilePath__sinit = 1;
     AbPath__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbFilePath__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AbFilePath__init_1(this: i64, p_aPath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_aPath: i64 = p_aPath;
         AbPath__init_2(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
         AbFilePath__initFields(this);
+        if jexc != 0 { return 0; }
         var l_pathData: i64 = AbPathData__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_abPathUtil: i64 = PathUtil__s_getInstance_0();
@@ -39,12 +42,13 @@ recursive fn AbFilePath__init_1(this: i64, p_aPath: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setName_1__hS(this, jm_getNameFromPath_1__hS(l_pathData, l_aPath));
         if jexc != 0 { return 0; }
-        jm_setPath_1__hS(this, jm_adjust_1__hU(l_abPathUtil, jm_getPathFromPath_1__hS(this, jm_toString_0(jm_removeNameFromPath_1__hS(l_abPathUtil, l_aPath)))));
+        jm_setPath_1__hS(this, jm_adjust_1__hS(l_abPathUtil, jm_getPathFromPath_1__hS(this, jm_toString_0(jm_removeNameFromPath_1__hS(l_abPathUtil, l_aPath)))));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbFilePath__new_1(p_aPath: i64) -> i64 {
     AbFilePath__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AbFilePath, jsize_AbFilePath);
     AbFilePath__init_1(this, p_aPath);
     if jexc != 0 { return 0; }

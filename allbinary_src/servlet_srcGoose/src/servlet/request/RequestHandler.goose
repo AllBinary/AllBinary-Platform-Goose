@@ -19,9 +19,10 @@
 // jfield RequestHandler logUtil
 var RequestHandler__sinit: i64 = 0;
 recursive fn RequestHandler__clinit() -> i64 {
-    if RequestHandler__sinit != 0 { return 0; }
+    if jexc != 0 || RequestHandler__sinit != 0 { return 0; }
     RequestHandler__sinit = 1;
     HttpServlet__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RequestHandler__initFields(this: i64) -> i64 {
@@ -30,27 +31,32 @@ recursive fn RequestHandler__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RequestHandler__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     HttpServlet__init_0(this);
     if jexc != 0 { return 0; }
     return RequestHandler__initFields(this);
 }
 recursive fn RequestHandler__new_0() -> i64 {
     RequestHandler__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RequestHandler, jsize_RequestHandler);
     RequestHandler__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RequestHandler__m_init_1__pO(this: i64, p_config: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_config: i64 = p_config;
         HttpServlet__m_init_1__hO(this, l_config);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RequestHandler__m_destroy_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RequestHandler__m_processRequest_2__pOO(this: i64, p_request: i64, p_response: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_request: i64 = p_request;
     var l_response: i64 = p_response;
         loop {
@@ -61,7 +67,7 @@ recursive fn RequestHandler__m_processRequest_2__pOO(this: i64, p_request: i64, 
             var l_workflowInterface: i64 = RequestWorkFlowFactory__s_getInstance_4__hOOUU(l_request, l_response, jm_getServletConfig_0(this), jm_getServletContext_0(this));
             if jexc != 0 { break; }
             if jt(jb(l_workflowInterface != 0)) {
-                jm_print_1__hU(l_out, jm_process_0(l_workflowInterface));
+                jm_print_1(l_out, jr_strOf(jm_process_0(l_workflowInterface)));
                 if jexc != 0 { break; }
             }
             jm_flush_0(l_out);
@@ -73,8 +79,10 @@ recursive fn RequestHandler__m_processRequest_2__pOO(this: i64, p_request: i64, 
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(RequestHandler__uget_logUtil(this), jr_str("Servlet LicensingException"), this, jr_str("processRequest()"), l_e);
+            let jcond_N68788: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N68788) {
+                jm_put_4__hSOSO(RequestHandler__uget_logUtil(this), jr_str("Servlet LicensingException"), this, jr_str("processRequest()"), l_e);
                 if jexc != 0 { return 0; }
             }
             jm_sendRedirect_1__hU(l_response, jgetf_LICENSEERRORPAGE(jgetf_URLGLOBALS(jgetf_globals(RequestHandler__uget_abcs(this)))));
@@ -83,8 +91,10 @@ recursive fn RequestHandler__m_processRequest_2__pOO(this: i64, p_request: i64, 
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(RequestHandler__uget_logUtil(this), jr_str("Servlet Exception"), this, jr_str("processRequest()"), l_e);
+            let jcond_N68999: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N68999) {
+                jm_put_4__hSOSO(RequestHandler__uget_logUtil(this), jr_str("Servlet Exception"), this, jr_str("processRequest()"), l_e);
                 if jexc != 0 { return 0; }
             }
             jm_sendRedirect_1__hU(l_response, jgetf_ERRORPAGE(jgetf_URLGLOBALS(jgetf_globals(RequestHandler__uget_abcs(this)))));
@@ -94,6 +104,7 @@ recursive fn RequestHandler__m_processRequest_2__pOO(this: i64, p_request: i64, 
     return 0;
 }
 recursive fn RequestHandler__m_doGet_2__pOO(this: i64, p_request: i64, p_response: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_request: i64 = p_request;
     var l_response: i64 = p_response;
         jm_processRequest_2__hOO(this, l_request, l_response);
@@ -101,6 +112,7 @@ recursive fn RequestHandler__m_doGet_2__pOO(this: i64, p_request: i64, p_respons
     return 0;
 }
 recursive fn RequestHandler__m_doPost_2__pOO(this: i64, p_request: i64, p_response: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_request: i64 = p_request;
     var l_response: i64 = p_response;
         jm_processRequest_2__hOO(this, l_request, l_response);
@@ -108,6 +120,7 @@ recursive fn RequestHandler__m_doPost_2__pOO(this: i64, p_request: i64, p_respon
     return 0;
 }
 recursive fn RequestHandler__m_getServletInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jr_str("WorkFlow Request Handler");
     return 0;
 }

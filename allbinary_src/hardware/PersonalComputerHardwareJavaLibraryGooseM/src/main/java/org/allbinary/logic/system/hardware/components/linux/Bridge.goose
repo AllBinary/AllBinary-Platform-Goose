@@ -19,35 +19,41 @@
 // jfield Bridge data
 var Bridge__sinit: i64 = 0;
 recursive fn Bridge__clinit() -> i64 {
-    if Bridge__sinit != 0 { return 0; }
+    if jexc != 0 || Bridge__sinit != 0 { return 0; }
     Bridge__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Bridge__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Bridge__init_1(this: i64, p_data: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_data: i64 = p_data;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Bridge__initFields(this);
+    if jexc != 0 { return 0; }
         Bridge__uset_data(this, l_data);
     return 0;
 }
 recursive fn Bridge__new_1(p_data: i64) -> i64 {
     Bridge__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Bridge, jsize_Bridge);
     Bridge__init_1(this, p_data);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Bridge__m_compareTo_1__pO(this: i64, p_componentInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_componentInterface: i64 = p_componentInterface;
         return 1;
     return 0;
 }
 recursive fn Bridge__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Bridge__uget_data(this);
     return 0;
 }

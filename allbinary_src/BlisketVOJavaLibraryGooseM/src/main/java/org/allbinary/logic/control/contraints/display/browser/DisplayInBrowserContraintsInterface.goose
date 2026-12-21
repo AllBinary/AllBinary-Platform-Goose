@@ -26,7 +26,7 @@
 // jabstract DisplayInBrowserContraintsInterface getMountedLink_0
 var DisplayInBrowserContraintsInterface__sinit: i64 = 0;
 recursive fn DisplayInBrowserContraintsInterface__clinit() -> i64 {
-    if DisplayInBrowserContraintsInterface__sinit != 0 { return 0; }
+    if jexc != 0 || DisplayInBrowserContraintsInterface__sinit != 0 { return 0; }
     DisplayInBrowserContraintsInterface__sinit = 1;
     return 0;
 }

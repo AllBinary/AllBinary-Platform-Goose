@@ -18,21 +18,24 @@
 // jclass CenterViewPositionFactory extends CenterStaticViewPositionFactory
 var CenterViewPositionFactory__sinit: i64 = 0;
 recursive fn CenterViewPositionFactory__clinit() -> i64 {
-    if CenterViewPositionFactory__sinit != 0 { return 0; }
+    if jexc != 0 || CenterViewPositionFactory__sinit != 0 { return 0; }
     CenterViewPositionFactory__sinit = 1;
     CenterStaticViewPositionFactory__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CenterViewPositionFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CenterViewPositionFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     CenterStaticViewPositionFactory__init_0(this);
     if jexc != 0 { return 0; }
     return CenterViewPositionFactory__initFields(this);
 }
 recursive fn CenterViewPositionFactory__new_0() -> i64 {
     CenterViewPositionFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CenterViewPositionFactory, jsize_CenterViewPositionFactory);
     CenterViewPositionFactory__init_0(this);
     if jexc != 0 { return 0; }

@@ -19,9 +19,10 @@
 // jfield StaticPagesRequestHelper logUtil abeClientInformation request storeName searchParams xslFile
 var StaticPagesRequestHelper__sinit: i64 = 0;
 recursive fn StaticPagesRequestHelper__clinit() -> i64 {
-    if StaticPagesRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 || StaticPagesRequestHelper__sinit != 0 { return 0; }
     StaticPagesRequestHelper__sinit = 1;
     AbContext__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StaticPagesRequestHelper__initFields(this: i64) -> i64 {
@@ -32,11 +33,13 @@ recursive fn StaticPagesRequestHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StaticPagesRequestHelper__init_2(this: i64, p_propertiesHashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_propertiesHashMap: i64 = p_propertiesHashMap;
     var l_pageContext: i64 = p_pageContext;
         AbContext__init_2(this, l_propertiesHashMap, l_pageContext);
         if jexc != 0 { return 0; }
         StaticPagesRequestHelper__initFields(this);
+        if jexc != 0 { return 0; }
         StaticPagesRequestHelper__uset_request(this, jm_getRequest_0(l_pageContext));
         if jexc != 0 { return 0; }
         StaticPagesRequestHelper__uset_xslFile(this, jm_get_1__hS(l_propertiesHashMap, jgetf_TEMPLATEFILENAME(TransformInfoData__s_getInstance_0())));
@@ -47,12 +50,14 @@ recursive fn StaticPagesRequestHelper__init_2(this: i64, p_propertiesHashMap: i6
 }
 recursive fn StaticPagesRequestHelper__new_2(p_propertiesHashMap: i64, p_pageContext: i64) -> i64 {
     StaticPagesRequestHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StaticPagesRequestHelper, jsize_StaticPagesRequestHelper);
     StaticPagesRequestHelper__init_2(this, p_propertiesHashMap, p_pageContext);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StaticPagesRequestHelper__m_getFormData_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         StaticPagesRequestHelper__uset_storeName(this, jm_getParameter_1__hS(StaticPagesRequestHelper__uget_request(this), jgetf_NAME(StoreFrontData__s_getInstance_0())));
         if jexc != 0 { return 0; }
         StaticPagesRequestHelper__uset_searchParams(this, SearchParams__new_1(StaticPagesRequestHelper__uget_request(this)));
@@ -60,8 +65,11 @@ recursive fn StaticPagesRequestHelper__m_getFormData_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn StaticPagesRequestHelper__m_email_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N74260: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N74260) {
                 jm_putF_3__hSOS(StaticPagesRequestHelper__uget_logUtil(this), jr_str("Generated Static Pages Notification Email"), this, jr_str("email"));
                 if jexc != 0 { break; }
             }
@@ -77,21 +85,23 @@ recursive fn StaticPagesRequestHelper__m_email_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_adminEmailInfo: i64 = EmailInfo__new_1(l_adminBasicEmailInfo);
             if jexc != 0 { break; }
-            var l_adminUserEmailEventHandler: i64 = jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), StaticPagesRequestHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES());
+            var l_adminUserEmailEventHandler: i64 = jm_getInstance_2__hOO(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), StaticPagesRequestHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES());
             if jexc != 0 { break; }
-            var l_storeAdminUserEmailEventHandler: i64 = jm_getInstance_3__hUOO(StoreAdminUserEmailEventHandlerSingletons__s_getInstance_0(), UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES(), StaticPagesRequestHelper__uget_abeClientInformation(this), l_storeFrontInterface);
+            var l_storeAdminUserEmailEventHandler: i64 = jm_getInstance_3__hOOO(StoreAdminUserEmailEventHandlerSingletons__s_getInstance_0(), UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES(), StaticPagesRequestHelper__uget_abeClientInformation(this), l_storeFrontInterface);
             if jexc != 0 { break; }
-            jm_receiveEmailInfo_2__hUO(l_storeAdminUserEmailEventHandler, UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES(), l_storeAdminEmailInfo);
+            jm_receiveEmailInfo_2__hOO(l_storeAdminUserEmailEventHandler, UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES(), l_storeAdminEmailInfo);
             if jexc != 0 { break; }
-            jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES(), l_adminEmailInfo);
+            jm_receiveEmailInfo_2__hOO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES(), l_adminEmailInfo);
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(StaticPagesRequestHelper__uget_logUtil(this), jgetf_FAILURE(StaticPagesRequestHelper__uget_commonStrings(this)), this, jr_str("email"), l_e);
+            let jcond_N75129: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N75129) {
+                jm_put_4__hSOSO(StaticPagesRequestHelper__uget_logUtil(this), jgetf_FAILURE(StaticPagesRequestHelper__uget_commonStrings(this)), this, jr_str("email"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -99,6 +109,7 @@ recursive fn StaticPagesRequestHelper__m_email_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn StaticPagesRequestHelper__m_generateStaticPages_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_contentType: i64 = jm_get_1__hO(AcceptableResponseGenerator__s_getInstance_0(), StaticPagesRequestHelper__uget_request(this));
             if jexc != 0 { break; }
@@ -108,7 +119,9 @@ recursive fn StaticPagesRequestHelper__m_generateStaticPages_0(this: i64) -> i64
             if jexc != 0 { break; }
             jm_email_0(this);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N75638: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N75638) {
                 jm_putF_3__hSOS(StaticPagesRequestHelper__uget_logUtil(this), l_success, this, jr_str("generateStaticPages()"));
                 if jexc != 0 { break; }
             }
@@ -119,8 +132,10 @@ recursive fn StaticPagesRequestHelper__m_generateStaticPages_0(this: i64) -> i64
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to generate staticpages table");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hUOSU(StaticPagesRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesRequestHelper__uget_commonStrings(this)), this, jr_str("generateStaticPages()"), l_e);
+            let jcond_N75815: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N75815) {
+                jm_put_4__hSOSO(StaticPagesRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesRequestHelper__uget_commonStrings(this)), this, jr_str("generateStaticPages()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -129,6 +144,7 @@ recursive fn StaticPagesRequestHelper__m_generateStaticPages_0(this: i64) -> i64
     return 0;
 }
 recursive fn StaticPagesRequestHelper__m_makePublic_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_storeFrontInterface: i64 = StoreFrontFactory__s_getInstance_1__hS(StaticPagesRequestHelper__uget_storeName(this));
             if jexc != 0 { break; }
@@ -139,7 +155,9 @@ recursive fn StaticPagesRequestHelper__m_makePublic_0(this: i64) -> i64 {
             jm_copy_2__hOO(FileUtil__s_getInstance_0(), l_fromAbPath, l_toAbPath);
             if jexc != 0 { break; }
             var l_success: i64 = jr_str("Made Public");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N76486: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N76486) {
                 jm_putF_3__hSOS(StaticPagesRequestHelper__uget_logUtil(this), l_success, this, jr_str("makePublic()"));
                 if jexc != 0 { break; }
             }
@@ -150,8 +168,10 @@ recursive fn StaticPagesRequestHelper__m_makePublic_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to makePublic");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hUOSU(StaticPagesRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesRequestHelper__uget_commonStrings(this)), this, jr_str("makePublic()"), l_e);
+            let jcond_N76663: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N76663) {
+                jm_put_4__hSOSO(StaticPagesRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesRequestHelper__uget_commonStrings(this)), this, jr_str("makePublic()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;

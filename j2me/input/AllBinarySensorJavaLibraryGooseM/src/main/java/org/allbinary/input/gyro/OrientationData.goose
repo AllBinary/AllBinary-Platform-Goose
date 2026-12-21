@@ -20,29 +20,31 @@
 var OrientationData__sinit: i64 = 0;
 var OrientationData__sv_SINGLETON: i64 = 0;
 recursive fn OrientationData__sget_SINGLETON() -> i64 { OrientationData__clinit(); return OrientationData__sv_SINGLETON; }
-recursive fn OrientationData__sset_SINGLETON(v: i64) -> i64 { OrientationData__clinit(); OrientationData__sv_SINGLETON = v; return v; }
+recursive fn OrientationData__sset_SINGLETON(v: i64) -> i64 { OrientationData__clinit(); if jexc != 0 { return 0; } OrientationData__sv_SINGLETON = v; return v; }
 recursive fn OrientationData__clinit() -> i64 {
-    if OrientationData__sinit != 0 { return 0; }
+    if jexc != 0 || OrientationData__sinit != 0 { return 0; }
     OrientationData__sinit = 1;
     Object__clinit();
-    OrientationData__sv_SINGLETON = OrientationData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = OrientationData__new_0(); if jexc != 0 { return 0; } OrientationData__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn OrientationData__initFields(this: i64) -> i64 {
     OrientationData__uset_ORIENTATION_SENSOR_INPUT(this, jr_str("Orientation Sensor Input"));
-    if jexc != 0 { return 0; }
     OrientationData__uset_ORIENTATION_TYPE(this, jr_str("Orientation Type"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrientationData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     OrientationData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrientationData__new_0() -> i64 {
     OrientationData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OrientationData, jsize_OrientationData);
     OrientationData__init_0(this);
     if jexc != 0 { return 0; }
@@ -50,6 +52,7 @@ recursive fn OrientationData__new_0() -> i64 {
 }
 recursive fn OrientationData__s_getInstance_0() -> i64 {
     OrientationData__clinit();
+    if jexc != 0 { return 0; }
         return OrientationData__sget_SINGLETON();
     return 0;
 }

@@ -18,30 +18,35 @@
 // jclass ScrollOverXImmediateYStopAI extends BasicAI
 var ScrollOverXImmediateYStopAI__sinit: i64 = 0;
 recursive fn ScrollOverXImmediateYStopAI__clinit() -> i64 {
-    if ScrollOverXImmediateYStopAI__sinit != 0 { return 0; }
+    if jexc != 0 || ScrollOverXImmediateYStopAI__sinit != 0 { return 0; }
     ScrollOverXImmediateYStopAI__sinit = 1;
     BasicAI__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScrollOverXImmediateYStopAI__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ScrollOverXImmediateYStopAI__init_2(this: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;
         BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
         if jexc != 0 { return 0; }
         ScrollOverXImmediateYStopAI__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScrollOverXImmediateYStopAI__new_2(p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
     ScrollOverXImmediateYStopAI__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ScrollOverXImmediateYStopAI, jsize_ScrollOverXImmediateYStopAI);
     ScrollOverXImmediateYStopAI__init_2(this, p_ownerLayerInterface, p_gameInput);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ScrollOverXImmediateYStopAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         var l_ownerLayerInterface: i64 = jm_getOwnerLayerInterface_0(this);
         if jexc != 0 { return 0; }
@@ -59,11 +64,15 @@ recursive fn ScrollOverXImmediateYStopAI__m_processAI_1__pO(this: i64, p_allBina
         if jexc != 0 { return 0; }
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(l_x2 > jm_getLastWidth_0(l_displayInfo))) {
+        let jcond_N71178: i64 = jb(l_x2 > jm_getLastWidth_0(l_displayInfo));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71178) {
             jm_setPosition_3__hIII(l_ownerLayerInterface, 0, l_y, jm_getZP_0(l_ownerLayerInterface));
             if jexc != 0 { return 0; }
         }
-        if jt(jb(l_y2 > jm_getLastHeight_0(l_displayInfo))) {
+        let jcond_N71284: i64 = jb(l_y2 > jm_getLastHeight_0(l_displayInfo));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71284) {
             jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, ji(jm_getLastHeight_0(l_displayInfo) - l_height), jm_getZP_0(l_ownerLayerInterface));
             if jexc != 0 { return 0; }
         }

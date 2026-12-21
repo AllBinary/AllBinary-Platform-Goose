@@ -20,12 +20,13 @@
 var BooleanFactory__sinit: i64 = 0;
 var BooleanFactory__sv_instance: i64 = 0;
 recursive fn BooleanFactory__sget_instance() -> i64 { BooleanFactory__clinit(); return BooleanFactory__sv_instance; }
-recursive fn BooleanFactory__sset_instance(v: i64) -> i64 { BooleanFactory__clinit(); BooleanFactory__sv_instance = v; return v; }
+recursive fn BooleanFactory__sset_instance(v: i64) -> i64 { BooleanFactory__clinit(); if jexc != 0 { return 0; } BooleanFactory__sv_instance = v; return v; }
 recursive fn BooleanFactory__clinit() -> i64 {
-    if BooleanFactory__sinit != 0 { return 0; }
+    if jexc != 0 || BooleanFactory__sinit != 0 { return 0; }
     BooleanFactory__sinit = 1;
     Object__clinit();
-    BooleanFactory__sv_instance = BooleanFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = BooleanFactory__new_0(); if jexc != 0 { return 0; } BooleanFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn BooleanFactory__initFields(this: i64) -> i64 {
@@ -38,18 +39,18 @@ recursive fn BooleanFactory__initFields(this: i64) -> i64 {
     BooleanFactory__uset_FALSE_STRING(this, jm_toString_0(BooleanFactory__uget_FALSE(this)));
     if jexc != 0 { return 0; }
     BooleanFactory__uset_YES(this, jr_str("yes"));
-    if jexc != 0 { return 0; }
     BooleanFactory__uset_NO(this, jr_str("no"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BooleanFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return BooleanFactory__initFields(this);
 }
 recursive fn BooleanFactory__new_0() -> i64 {
     BooleanFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BooleanFactory, jsize_BooleanFactory);
     BooleanFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -57,10 +58,12 @@ recursive fn BooleanFactory__new_0() -> i64 {
 }
 recursive fn BooleanFactory__s_getInstance_0() -> i64 {
     BooleanFactory__clinit();
+    if jexc != 0 { return 0; }
         return BooleanFactory__sget_instance();
     return 0;
 }
 recursive fn BooleanFactory__m_toStringb_1__pZ(this: i64, p_bool: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bool: i64 = p_bool;
         if jt(l_bool) {
             return BooleanFactory__uget_TRUE_STRING(this);

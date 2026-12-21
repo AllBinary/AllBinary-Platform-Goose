@@ -19,9 +19,10 @@
 // jfield TitleProgressBarSetProgressRunnable logUtil
 var TitleProgressBarSetProgressRunnable__sinit: i64 = 0;
 recursive fn TitleProgressBarSetProgressRunnable__clinit() -> i64 {
-    if TitleProgressBarSetProgressRunnable__sinit != 0 { return 0; }
+    if jexc != 0 || TitleProgressBarSetProgressRunnable__sinit != 0 { return 0; }
     TitleProgressBarSetProgressRunnable__sinit = 1;
     ProgressRunnable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TitleProgressBarSetProgressRunnable__initFields(this: i64) -> i64 {
@@ -30,21 +31,25 @@ recursive fn TitleProgressBarSetProgressRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TitleProgressBarSetProgressRunnable__init_2(this: i64, p_midletActivity: i64, p_progressCanvas: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_midletActivity: i64 = p_midletActivity;
     var l_progressCanvas: i64 = p_progressCanvas;
         ProgressRunnable__init_2(this, l_midletActivity, l_progressCanvas);
         if jexc != 0 { return 0; }
         TitleProgressBarSetProgressRunnable__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TitleProgressBarSetProgressRunnable__new_2(p_midletActivity: i64, p_progressCanvas: i64) -> i64 {
     TitleProgressBarSetProgressRunnable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TitleProgressBarSetProgressRunnable, jsize_TitleProgressBarSetProgressRunnable);
     TitleProgressBarSetProgressRunnable__init_2(this, p_midletActivity, p_progressCanvas);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TitleProgressBarSetProgressRunnable__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_onSetProgress_2__hIS(TitleProgressBarSetProgressRunnable__uget_midletActivity(this), jr_d2i(jm_getValue_0(TitleProgressBarSetProgressRunnable__uget_progressCanvas(this))), jm_getText_0(TitleProgressBarSetProgressRunnable__uget_progressCanvas(this)));
             if jexc != 0 { break; }
@@ -55,7 +60,7 @@ recursive fn TitleProgressBarSetProgressRunnable__m_run_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(TitleProgressBarSetProgressRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSO(TitleProgressBarSetProgressRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

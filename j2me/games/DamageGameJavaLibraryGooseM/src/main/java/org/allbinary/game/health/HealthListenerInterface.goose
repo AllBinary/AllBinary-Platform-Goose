@@ -19,7 +19,7 @@
 // jabstract HealthListenerInterface onHealthChange_0
 var HealthListenerInterface__sinit: i64 = 0;
 recursive fn HealthListenerInterface__clinit() -> i64 {
-    if HealthListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || HealthListenerInterface__sinit != 0 { return 0; }
     HealthListenerInterface__sinit = 1;
     return 0;
 }

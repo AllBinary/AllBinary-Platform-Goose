@@ -19,9 +19,10 @@
 // jfield OverlayPaintable logUtil
 var OverlayPaintable__sinit: i64 = 0;
 recursive fn OverlayPaintable__clinit() -> i64 {
-    if OverlayPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || OverlayPaintable__sinit != 0 { return 0; }
     OverlayPaintable__sinit = 1;
     InitUpdatePaintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OverlayPaintable__initFields(this: i64) -> i64 {
@@ -30,19 +31,23 @@ recursive fn OverlayPaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OverlayPaintable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     InitUpdatePaintable__init_0(this);
     if jexc != 0 { return 0; }
     OverlayPaintable__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OverlayPaintable__new_0() -> i64 {
     OverlayPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OverlayPaintable, jsize_OverlayPaintable);
     OverlayPaintable__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OverlayPaintable__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             break;
         }
@@ -51,13 +56,14 @@ recursive fn OverlayPaintable__m_update_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(OverlayPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e);
+            jm_put_4__hSOSO(OverlayPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OverlayPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     return 0;
 }

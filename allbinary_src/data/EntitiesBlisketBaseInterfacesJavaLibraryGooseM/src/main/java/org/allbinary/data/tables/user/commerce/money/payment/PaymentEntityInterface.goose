@@ -25,7 +25,7 @@
 // jabstract PaymentEntityInterface insert_1
 var PaymentEntityInterface__sinit: i64 = 0;
 recursive fn PaymentEntityInterface__clinit() -> i64 {
-    if PaymentEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentEntityInterface__sinit != 0 { return 0; }
     PaymentEntityInterface__sinit = 1;
     return 0;
 }

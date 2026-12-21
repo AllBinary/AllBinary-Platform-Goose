@@ -19,9 +19,10 @@
 // jfield ScreenScavangerRobot logUtil commonStrings
 var ScreenScavangerRobot__sinit: i64 = 0;
 recursive fn ScreenScavangerRobot__clinit() -> i64 {
-    if ScreenScavangerRobot__sinit != 0 { return 0; }
+    if jexc != 0 || ScreenScavangerRobot__sinit != 0 { return 0; }
     ScreenScavangerRobot__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScreenScavangerRobot__initFields(this: i64) -> i64 {
@@ -32,19 +33,23 @@ recursive fn ScreenScavangerRobot__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ScreenScavangerRobot__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ScreenScavangerRobot__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScreenScavangerRobot__new_0() -> i64 {
     ScreenScavangerRobot__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ScreenScavangerRobot, jsize_ScreenScavangerRobot);
     ScreenScavangerRobot__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ScreenScavangerRobot__m_getScreenAsBufferedImages_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_putF_3__hSOS(ScreenScavangerRobot__uget_logUtil(this), jgetf_START(ScreenScavangerRobot__uget_commonStrings(this)), this, jr_str("getScreenAsBufferedImages"));
         if jexc != 0 { return 0; }
         var l_dimScreenSize: i64 = jm_getScreenSize_0(Toolkit__s_getDefaultToolkit_0());

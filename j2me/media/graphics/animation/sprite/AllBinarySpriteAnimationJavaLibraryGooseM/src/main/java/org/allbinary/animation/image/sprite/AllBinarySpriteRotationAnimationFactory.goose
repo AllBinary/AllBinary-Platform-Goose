@@ -19,9 +19,10 @@
 // jfield AllBinarySpriteRotationAnimationFactory animationFactorySpriteScaleUtil
 var AllBinarySpriteRotationAnimationFactory__sinit: i64 = 0;
 recursive fn AllBinarySpriteRotationAnimationFactory__clinit() -> i64 {
-    if AllBinarySpriteRotationAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || AllBinarySpriteRotationAnimationFactory__sinit != 0 { return 0; }
     AllBinarySpriteRotationAnimationFactory__sinit = 1;
     BaseImageAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinarySpriteRotationAnimationFactory__initFields(this: i64) -> i64 {
@@ -31,6 +32,7 @@ recursive fn AllBinarySpriteRotationAnimationFactory__initFields(this: i64) -> i
 }
 recursive fn AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__pOIIO(p_image: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
     AllBinarySpriteRotationAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
@@ -44,6 +46,7 @@ recursive fn AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__pOIIO(p_im
 }
 recursive fn AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO(p_image: i64, p_animationBehaviorFactory: i64) -> i64 {
     AllBinarySpriteRotationAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
         return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0, 0, l_animationBehaviorFactory);
@@ -51,6 +54,7 @@ recursive fn AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO(p_image:
 }
 recursive fn AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO(p_image: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
     AllBinarySpriteRotationAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
@@ -64,6 +68,7 @@ recursive fn AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO(p_ima
 }
 recursive fn AllBinarySpriteRotationAnimationFactory__s_createDXYQ_4__pOIIO(p_image: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
     AllBinarySpriteRotationAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
@@ -77,6 +82,7 @@ recursive fn AllBinarySpriteRotationAnimationFactory__s_createDXYQ_4__pOIIO(p_im
 }
 recursive fn AllBinarySpriteRotationAnimationFactory__s_createQ_2__pOO(p_image: i64, p_animationBehaviorFactory: i64) -> i64 {
     AllBinarySpriteRotationAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
         return AllBinarySpriteRotationAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), (jishr(jm_getHeight_0(l_image), 2)), (jishr(jm_getHeight_0(l_image), 2)), 0, 0, l_animationBehaviorFactory);
@@ -84,12 +90,14 @@ recursive fn AllBinarySpriteRotationAnimationFactory__s_createQ_2__pOO(p_image: 
 }
 recursive fn AllBinarySpriteRotationAnimationFactory__s_createWHF_2__pOO(p_image: i64, p_animationBehaviorFactory: i64) -> i64 {
     AllBinarySpriteRotationAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
         return AllBinarySpriteRotationAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jm_getHeight_0(l_image), jm_getHeight_0(l_image), 0, 0, l_animationBehaviorFactory);
     return 0;
 }
 recursive fn AllBinarySpriteRotationAnimationFactory__init_7(this: i64, p_image: i64, p_sequenceArray: i64, p_width: i64, p_height: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_sequenceArray: i64 = p_sequenceArray;
     var l_width: i64 = p_width;
@@ -100,7 +108,10 @@ recursive fn AllBinarySpriteRotationAnimationFactory__init_7(this: i64, p_image:
         BaseImageAnimationFactory__init_7(this, l_image, l_sequenceArray, l_width, l_height, l_dx, l_dy, l_animationBehaviorFactory);
         if jexc != 0 { return 0; }
         AllBinarySpriteRotationAnimationFactory__initFields(this);
-        if jt(jb(l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0())) {
+        if jexc != 0 { return 0; }
+        let jcond_N75804: i64 = jb(l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N75804) {
             ForcedLogUtil__s_log_2__hSO(jr_str("Using default AnimationBehaviorFactory with IndexedAnimationFactory"), this);
             if jexc != 0 { return 0; }
         }
@@ -108,32 +119,42 @@ recursive fn AllBinarySpriteRotationAnimationFactory__init_7(this: i64, p_image:
 }
 recursive fn AllBinarySpriteRotationAnimationFactory__new_7(p_image: i64, p_sequenceArray: i64, p_width: i64, p_height: i64, p_dx: i64, p_dy: i64, p_animationBehaviorFactory: i64) -> i64 {
     AllBinarySpriteRotationAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AllBinarySpriteRotationAnimationFactory, jsize_AllBinarySpriteRotationAnimationFactory);
     AllBinarySpriteRotationAnimationFactory__init_7(this, p_image, p_sequenceArray, p_width, p_height, p_dx, p_dy, p_animationBehaviorFactory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AllBinarySpriteRotationAnimationFactory__m_init_2__pII(this: i64, p_dx: i64, p_dy: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
         jsetf_dx(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dx);
+        if jexc != 0 { return 0; }
         jsetf_dy(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dy);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinarySpriteRotationAnimationFactory__m_initWH_2__pII(this: i64, p_dx: i64, p_dy: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
         jm_init_2__hII(this, l_dx, l_dy);
         if jexc != 0 { return 0; }
         jsetf_dx(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), ji(jgetf_dx(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) + jidiv(ji(0 - jgetf_width(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this))), 5)));
+        if jexc != 0 { return 0; }
         jsetf_dy(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), ji(jgetf_dy(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) + jidiv(ji(0 - jgetf_height(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this))), 5)));
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_instanceId: i64 = p_instanceId;
-        var l_sprite: i64 = jm_createImage_5__hUIIII(AllBinarySpriteRotationAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this)));
+        var l_sprite: i64 = jm_createImage_5__hOIIII(AllBinarySpriteRotationAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this)));
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jgetf_dx(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)) || jt(jb(jgetf_dy(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)))) {
+        let jcond_N76656: i64 = jb(jt(jb(jgetf_dx(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)) || jt(jb(jgetf_dy(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N76656) {
             return AllBinaryAdjustedSpriteRotationAnimation__new_5(l_sprite, jm_getImage_0(this), jgetf_dx(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(AllBinarySpriteRotationAnimationFactory__uget_animationBehaviorFactory(this)));
         } else {
             return AllBinarySpriteRotationAnimation__new_3(l_sprite, jm_getImage_0(this), jm_getOrCreateInstance_0(AllBinarySpriteRotationAnimationFactory__uget_animationBehaviorFactory(this)));
@@ -141,6 +162,7 @@ recursive fn AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI(this: 
     return 0;
 }
 recursive fn AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
         return jm_getInstance_1__hI(this, 0);
     return 0;

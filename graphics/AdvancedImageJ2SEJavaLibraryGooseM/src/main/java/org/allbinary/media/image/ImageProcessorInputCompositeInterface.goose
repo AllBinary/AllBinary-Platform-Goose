@@ -20,7 +20,7 @@
 // jabstract ImageProcessorInputCompositeInterface setImageProcessorInput_1
 var ImageProcessorInputCompositeInterface__sinit: i64 = 0;
 recursive fn ImageProcessorInputCompositeInterface__clinit() -> i64 {
-    if ImageProcessorInputCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ImageProcessorInputCompositeInterface__sinit != 0 { return 0; }
     ImageProcessorInputCompositeInterface__sinit = 1;
     return 0;
 }

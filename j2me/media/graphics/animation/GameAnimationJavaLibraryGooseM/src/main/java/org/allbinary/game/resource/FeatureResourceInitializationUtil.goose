@@ -20,12 +20,13 @@
 var FeatureResourceInitializationUtil__sinit: i64 = 0;
 var FeatureResourceInitializationUtil__sv_instance: i64 = 0;
 recursive fn FeatureResourceInitializationUtil__sget_instance() -> i64 { FeatureResourceInitializationUtil__clinit(); return FeatureResourceInitializationUtil__sv_instance; }
-recursive fn FeatureResourceInitializationUtil__sset_instance(v: i64) -> i64 { FeatureResourceInitializationUtil__clinit(); FeatureResourceInitializationUtil__sv_instance = v; return v; }
+recursive fn FeatureResourceInitializationUtil__sset_instance(v: i64) -> i64 { FeatureResourceInitializationUtil__clinit(); if jexc != 0 { return 0; } FeatureResourceInitializationUtil__sv_instance = v; return v; }
 recursive fn FeatureResourceInitializationUtil__clinit() -> i64 {
-    if FeatureResourceInitializationUtil__sinit != 0 { return 0; }
+    if jexc != 0 || FeatureResourceInitializationUtil__sinit != 0 { return 0; }
     FeatureResourceInitializationUtil__sinit = 1;
     Object__clinit();
-    FeatureResourceInitializationUtil__sv_instance = FeatureResourceInitializationUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = FeatureResourceInitializationUtil__new_0(); if jexc != 0 { return 0; } FeatureResourceInitializationUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn FeatureResourceInitializationUtil__initFields(this: i64) -> i64 {
@@ -34,12 +35,14 @@ recursive fn FeatureResourceInitializationUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FeatureResourceInitializationUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return FeatureResourceInitializationUtil__initFields(this);
 }
 recursive fn FeatureResourceInitializationUtil__new_0() -> i64 {
     FeatureResourceInitializationUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FeatureResourceInitializationUtil, jsize_FeatureResourceInitializationUtil);
     FeatureResourceInitializationUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -47,10 +50,12 @@ recursive fn FeatureResourceInitializationUtil__new_0() -> i64 {
 }
 recursive fn FeatureResourceInitializationUtil__s_getInstance_0() -> i64 {
     FeatureResourceInitializationUtil__clinit();
+    if jexc != 0 { return 0; }
         return FeatureResourceInitializationUtil__sget_instance();
     return 0;
 }
 recursive fn FeatureResourceInitializationUtil__m_init_1__pI(this: i64, p_level: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_level: i64 = p_level;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }

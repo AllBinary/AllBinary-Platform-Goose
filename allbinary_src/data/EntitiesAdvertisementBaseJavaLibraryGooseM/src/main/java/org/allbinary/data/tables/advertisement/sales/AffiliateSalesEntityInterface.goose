@@ -21,7 +21,7 @@
 // jabstract AffiliateSalesEntityInterface update_1
 var AffiliateSalesEntityInterface__sinit: i64 = 0;
 recursive fn AffiliateSalesEntityInterface__clinit() -> i64 {
-    if AffiliateSalesEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AffiliateSalesEntityInterface__sinit != 0 { return 0; }
     AffiliateSalesEntityInterface__sinit = 1;
     return 0;
 }

@@ -23,7 +23,7 @@
 // jabstract DebugInterface isRunning_0
 var DebugInterface__sinit: i64 = 0;
 recursive fn DebugInterface__clinit() -> i64 {
-    if DebugInterface__sinit != 0 { return 0; }
+    if jexc != 0 || DebugInterface__sinit != 0 { return 0; }
     DebugInterface__sinit = 1;
     return 0;
 }

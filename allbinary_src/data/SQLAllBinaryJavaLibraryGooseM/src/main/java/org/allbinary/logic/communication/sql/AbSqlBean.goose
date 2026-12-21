@@ -19,35 +19,38 @@
 // jfield AbSqlBean logUtil METHOD_GET_FIELD METHOD_IS_SUBSET_OF_ENTRY
 var AbSqlBean__sinit: i64 = 0;
 recursive fn AbSqlBean__clinit() -> i64 {
-    if AbSqlBean__sinit != 0 { return 0; }
+    if jexc != 0 || AbSqlBean__sinit != 0 { return 0; }
     AbSqlBean__sinit = 1;
     AbSqlRow__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbSqlBean__initFields(this: i64) -> i64 {
     AbSqlBean__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     AbSqlBean__uset_METHOD_GET_FIELD(this, jr_str("getField"));
-    if jexc != 0 { return 0; }
     AbSqlBean__uset_METHOD_IS_SUBSET_OF_ENTRY(this, jr_str("isSubsetOfEntry"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbSqlBean__init_1(this: i64, p_databaseConnectionInfoInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_databaseConnectionInfoInterface: i64 = p_databaseConnectionInfoInterface;
         AbSqlRow__init_1(this, l_databaseConnectionInfoInterface);
         if jexc != 0 { return 0; }
         AbSqlBean__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbSqlBean__new_1(p_databaseConnectionInfoInterface: i64) -> i64 {
     AbSqlBean__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AbSqlBean, jsize_AbSqlBean);
     AbSqlBean__init_1(this, p_databaseConnectionInfoInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AbSqlBean__m_getField_3__pSSS(this: i64, p_key: i64, p_value: i64, p_requestedField: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
     var l_value: i64 = p_value;
     var l_requestedField: i64 = p_requestedField;
@@ -59,7 +62,7 @@ recursive fn AbSqlBean__m_getField_3__pSSS(this: i64, p_key: i64, p_value: i64, 
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlBean__uget_sqlStrings(this)));
         if jexc != 0 { return 0; }
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this));
+        jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlBean__uget_sqlStrings(this)));
         if jexc != 0 { return 0; }
@@ -75,12 +78,16 @@ recursive fn AbSqlBean__m_getField_3__pSSS(this: i64, p_key: i64, p_value: i64, 
         if jexc != 0 { return 0; }
         loop {
             var l_field: i64 = jgetf_EMPTY_STRING(AbSqlBean__uget_stringUtil(this));
+            if jexc != 0 { break; }
             var l_rset: i64 = AbSqlBean__u_executeSQLStatement_1__hS(this, l_sqlStatement);
             if jexc != 0 { break; }
-            while jt(jm_next_0(l_rset)) {
-                l_field = jm_getString_1__hS(l_rset, l_requestedField);
+            loop {
+                let jcond_N72657: i64 = jm_next_0(l_rset); if jexc != 0 || !jt(jcond_N72657) { break; }
+                jasg(l_field, jm_getString_1__hS(l_rset, l_requestedField));
                 if jexc != 0 { break; }
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+                let jcond_N72283: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { break; }
+                if jt(jcond_N72283) {
                     jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, jgetf_SQL_STATEMENT_LABEL(AbSqlBean__uget_sqlStrings(this)));
@@ -103,16 +110,19 @@ recursive fn AbSqlBean__m_getField_3__pSSS(this: i64, p_key: i64, p_value: i64, 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(AbSqlBean__uget_logUtil(this), jr_concat(jr_strOf(AbSqlBean__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlBean__uget_METHOD_GET_FIELD(this), l_e);
+            let jcond_N72697: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N72697) {
+                jm_put_4__hSOSO(AbSqlBean__uget_logUtil(this), jr_concat(AbSqlBean__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlBean__uget_METHOD_GET_FIELD(this), l_e);
                 if jexc != 0 { return 0; }
             }
-            return jr_concat(jr_strOf(AbSqlBean__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement);
+            return jr_concat(AbSqlBean__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement);
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbSqlBean__m_getField_2__pOS(this: i64, p_keysAndValues: i64, p_requestedField: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keysAndValues: i64 = p_keysAndValues;
     var l_requestedField: i64 = p_requestedField;
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -123,31 +133,33 @@ recursive fn AbSqlBean__m_getField_2__pOS(this: i64, p_keysAndValues: i64, p_req
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlBean__uget_sqlStrings(this)));
         if jexc != 0 { return 0; }
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this));
+        jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlBean__uget_sqlStrings(this)));
         if jexc != 0 { return 0; }
         loop {
             var l_field: i64 = jgetf_EMPTY_STRING(AbSqlBean__uget_stringUtil(this));
+            if jexc != 0 { break; }
             var l_set: i64 = jm_keySet_0(l_keysAndValues);
             if jexc != 0 { break; }
             var l_keyArray: i64 = jm_toArray_0(l_set);
             if jexc != 0 { break; }
             var l_size: i64 = jr_alen(l_keyArray);
+            if jexc != 0 { break; }
             var l_key: i64 = 0;
             var l_value: i64 = 0;
             if true {
                 var l_i: i64 = 0;
-                var jfirst_N73321 = true;
+                var jfirst_N73577 = true;
                 loop {
-                    if !jfirst_N73321 {
+                    if !jfirst_N73577 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N73321 = false;
+                    jfirst_N73577 = false;
                     if !jt(jb(l_i < l_size)) { break; }
-                l_key = jr_aget(l_keyArray, l_i);
+                jasg(l_key, jr_aget(l_keyArray, l_i));
                 if jexc != 0 { break; }
-                l_value = jr_newString1(jm_get_1__hS(l_keysAndValues, l_key));
+                jasg(l_value, jr_newString1(jm_get_1__hS(l_keysAndValues, l_key)));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, l_key);
                 if jexc != 0 { break; }
@@ -168,10 +180,13 @@ recursive fn AbSqlBean__m_getField_2__pOS(this: i64, p_keysAndValues: i64, p_req
             if jexc != 0 { break; }
             var l_rset: i64 = AbSqlBean__u_executeSQLStatement_1__hS(this, l_sqlStatement);
             if jexc != 0 { break; }
-            while jt(jm_next_0(l_rset)) {
-                l_field = jm_getString_1__hS(l_rset, l_requestedField);
+            loop {
+                let jcond_N74616: i64 = jm_next_0(l_rset); if jexc != 0 || !jt(jcond_N74616) { break; }
+                jasg(l_field, jm_getString_1__hS(l_rset, l_requestedField));
                 if jexc != 0 { break; }
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+                let jcond_N74242: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { break; }
+                if jt(jcond_N74242) {
                     jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, jgetf_SQL_STATEMENT_LABEL(AbSqlBean__uget_sqlStrings(this)));
@@ -196,16 +211,19 @@ recursive fn AbSqlBean__m_getField_2__pOS(this: i64, p_keysAndValues: i64, p_req
             jexc = 0;
             var l_sqlStatement: i64 = jm_toString_0(l_stringBuffer);
             if jexc != 0 { return 0; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(AbSqlBean__uget_logUtil(this), jr_concat(jr_strOf(AbSqlBean__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlBean__uget_METHOD_GET_FIELD(this), l_e);
+            let jcond_N74713: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N74713) {
+                jm_put_4__hSOSO(AbSqlBean__uget_logUtil(this), jr_concat(AbSqlBean__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlBean__uget_METHOD_GET_FIELD(this), l_e);
                 if jexc != 0 { return 0; }
             }
-            return jr_concat(jr_strOf(AbSqlBean__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement);
+            return jr_concat(AbSqlBean__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement);
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbSqlBean__m_isSubsetOfEntry_3__pSSO(this: i64, p_key: i64, p_value: i64, p_columnsAndValues: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
     var l_value: i64 = p_value;
     var l_columnsAndValues: i64 = p_columnsAndValues;
@@ -217,18 +235,19 @@ recursive fn AbSqlBean__m_isSubsetOfEntry_3__pSSO(this: i64, p_key: i64, p_value
             var l_keyArray: i64 = jm_toArray_0(jm_keySet_0(l_columnsAndValues));
             if jexc != 0 { break; }
             var l_size: i64 = jr_alen(l_keyArray);
+            if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuffer, jgetf_SPACE(AbSqlBean__uget_commonSeps(this)));
             if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuffer, l_key);
             if jexc != 0 { break; }
             if true {
                 var l_i: i64 = 0;
-                var jfirst_N74846 = true;
+                var jfirst_N75321 = true;
                 loop {
-                    if !jfirst_N74846 {
+                    if !jfirst_N75321 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N74846 = false;
+                    jfirst_N75321 = false;
                     if !jt(jb(l_i < l_size)) { break; }
                 jm_append_1__hS(l_stringBuffer, jgetf_SPACE(AbSqlBean__uget_commonSeps(this)));
                 if jexc != 0 { break; }
@@ -239,7 +258,7 @@ recursive fn AbSqlBean__m_isSubsetOfEntry_3__pSSO(this: i64, p_key: i64, p_value
             if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlBean__uget_sqlStrings(this)));
             if jexc != 0 { break; }
-            jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this));
+            jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this));
             if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlBean__uget_sqlStrings(this)));
             if jexc != 0 { break; }
@@ -257,24 +276,28 @@ recursive fn AbSqlBean__m_isSubsetOfEntry_3__pSSO(this: i64, p_key: i64, p_value
             if jexc != 0 { break; }
             var l_columnName: i64 = 0;
             var l_field: i64 = 0;
-            while jt(jm_next_0(l_rset)) {
+            loop {
+                let jcond_N76430: i64 = jm_next_0(l_rset); if jexc != 0 || !jt(jcond_N76430) { break; }
                 var l_keyArray2: i64 = jm_toArray_0(jm_keySet_0(l_columnsAndValues));
                 if jexc != 0 { break; }
                 var l_size2: i64 = jr_alen(l_keyArray2);
+                if jexc != 0 { break; }
                 if true {
                     var l_i: i64 = 0;
-                    var jfirst_N75537 = true;
+                    var jfirst_N76119 = true;
                     loop {
-                        if !jfirst_N75537 {
+                        if !jfirst_N76119 {
                             l_i = ji(l_i + 1);
                         }
-                        jfirst_N75537 = false;
+                        jfirst_N76119 = false;
                         if !jt(jb(l_i < l_size2)) { break; }
-                    l_columnName = jm_toString_0(jr_aget(l_keyArray2, l_i));
+                    jasg(l_columnName, jm_toString_0(jr_aget(l_keyArray2, l_i)));
                     if jexc != 0 { break; }
-                    l_field = jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName));
+                    jasg(l_field, jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName)));
                     if jexc != 0 { break; }
-                    if jt(jb(jm_compareTo_1__hO(l_field, jm_get_1__hS(l_columnsAndValues, l_columnName)) != 0)) {
+                    let jcond_N76243: i64 = jb(jm_compareTo_1__hS(l_field, jm_get_1__hS(l_columnsAndValues, l_columnName)) != 0);
+                    if jexc != 0 { break; }
+                    if jt(jcond_N76243) {
                         return GLOBALS2__sget_NOTASUBSET();
                     }
                     }
@@ -282,7 +305,9 @@ recursive fn AbSqlBean__m_isSubsetOfEntry_3__pSSO(this: i64, p_key: i64, p_value
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
-            if jt(jb(jm_getRow_0(l_rset) != 1)) {
+            let jcond_N76450: i64 = jb(jm_getRow_0(l_rset) != 1);
+            if jexc != 0 { break; }
+            if jt(jcond_N76450) {
                 return GLOBALS2__sget_NOTASUBSET();
             } else {
                 return GLOBALS2__sget_ISASUBSET();
@@ -294,11 +319,13 @@ recursive fn AbSqlBean__m_isSubsetOfEntry_3__pSSO(this: i64, p_key: i64, p_value
             jexc = 0;
             var l_sqlStatement: i64 = jm_toString_0(l_stringBuffer);
             if jexc != 0 { return 0; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(AbSqlBean__uget_logUtil(this), jr_concat(jr_strOf(AbSqlBean__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlBean__uget_METHOD_IS_SUBSET_OF_ENTRY(this), l_e);
+            let jcond_N76610: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N76610) {
+                jm_put_4__hSOSO(AbSqlBean__uget_logUtil(this), jr_concat(AbSqlBean__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlBean__uget_METHOD_IS_SUBSET_OF_ENTRY(this), l_e);
                 if jexc != 0 { return 0; }
             }
-            return jr_concat(jr_strOf(AbSqlBean__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement);
+            return jr_concat(AbSqlBean__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement);
         }
         if jexc != 0 { return 0; }
     return 0;

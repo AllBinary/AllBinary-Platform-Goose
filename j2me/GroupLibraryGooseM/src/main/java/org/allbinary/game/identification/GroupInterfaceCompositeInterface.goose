@@ -19,7 +19,7 @@
 // jabstract GroupInterfaceCompositeInterface getGroupInterface_0
 var GroupInterfaceCompositeInterface__sinit: i64 = 0;
 recursive fn GroupInterfaceCompositeInterface__clinit() -> i64 {
-    if GroupInterfaceCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GroupInterfaceCompositeInterface__sinit != 0 { return 0; }
     GroupInterfaceCompositeInterface__sinit = 1;
     return 0;
 }

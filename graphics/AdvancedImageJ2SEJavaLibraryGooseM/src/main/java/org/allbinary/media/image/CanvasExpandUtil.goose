@@ -20,12 +20,13 @@
 var CanvasExpandUtil__sinit: i64 = 0;
 var CanvasExpandUtil__sv_instance: i64 = 0;
 recursive fn CanvasExpandUtil__sget_instance() -> i64 { CanvasExpandUtil__clinit(); return CanvasExpandUtil__sv_instance; }
-recursive fn CanvasExpandUtil__sset_instance(v: i64) -> i64 { CanvasExpandUtil__clinit(); CanvasExpandUtil__sv_instance = v; return v; }
+recursive fn CanvasExpandUtil__sset_instance(v: i64) -> i64 { CanvasExpandUtil__clinit(); if jexc != 0 { return 0; } CanvasExpandUtil__sv_instance = v; return v; }
 recursive fn CanvasExpandUtil__clinit() -> i64 {
-    if CanvasExpandUtil__sinit != 0 { return 0; }
+    if jexc != 0 || CanvasExpandUtil__sinit != 0 { return 0; }
     CanvasExpandUtil__sinit = 1;
     Object__clinit();
-    CanvasExpandUtil__sv_instance = CanvasExpandUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = CanvasExpandUtil__new_0(); if jexc != 0 { return 0; } CanvasExpandUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn CanvasExpandUtil__initFields(this: i64) -> i64 {
@@ -36,12 +37,14 @@ recursive fn CanvasExpandUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CanvasExpandUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return CanvasExpandUtil__initFields(this);
 }
 recursive fn CanvasExpandUtil__new_0() -> i64 {
     CanvasExpandUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CanvasExpandUtil, jsize_CanvasExpandUtil);
     CanvasExpandUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -49,10 +52,12 @@ recursive fn CanvasExpandUtil__new_0() -> i64 {
 }
 recursive fn CanvasExpandUtil__s_getInstance_0() -> i64 {
     CanvasExpandUtil__clinit();
+    if jexc != 0 { return 0; }
         return CanvasExpandUtil__sget_instance();
     return 0;
 }
 recursive fn CanvasExpandUtil__m_process_4__pOIIO(this: i64, p_imageProcessorInput: i64, p_increaseX: i64, p_increaseY: i64, p_visitor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageProcessorInput: i64 = p_imageProcessorInput;
     var l_increaseX: i64 = p_increaseX;
     var l_increaseY: i64 = p_increaseY;
@@ -64,17 +69,18 @@ recursive fn CanvasExpandUtil__m_process_4__pOIIO(this: i64, p_imageProcessorInp
         var l_subBufferedImageArray: i64 = jr_newArray(jr_alen(l_bufferedImageArray));
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_bufferedImageArray);
+        if jexc != 0 { return 0; }
         var l_bufferedImage: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69664 = true;
+            var jfirst_N69714 = true;
             loop {
-                if !jfirst_N69664 {
+                if !jfirst_N69714 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69664 = false;
+                jfirst_N69714 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_bufferedImage = jr_aget(l_bufferedImageArray, l_index);
+            jasg(l_bufferedImage, jr_aget(l_bufferedImageArray, l_index));
             if jexc != 0 { break; }
             jr_aset(l_subBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ(l_imageUtil, l_bufferedImage, ji(jm_getWidth_0(l_bufferedImage) + l_increaseX), ji(jm_getHeight_0(l_bufferedImage) + l_increaseY), 0));
             if jexc != 0 { break; }

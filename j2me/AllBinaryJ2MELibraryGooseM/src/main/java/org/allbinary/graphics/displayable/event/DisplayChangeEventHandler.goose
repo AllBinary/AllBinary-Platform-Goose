@@ -19,12 +19,13 @@
 var DisplayChangeEventHandler__sinit: i64 = 0;
 var DisplayChangeEventHandler__sv_SINGLETON: i64 = 0;
 recursive fn DisplayChangeEventHandler__sget_SINGLETON() -> i64 { DisplayChangeEventHandler__clinit(); return DisplayChangeEventHandler__sv_SINGLETON; }
-recursive fn DisplayChangeEventHandler__sset_SINGLETON(v: i64) -> i64 { DisplayChangeEventHandler__clinit(); DisplayChangeEventHandler__sv_SINGLETON = v; return v; }
+recursive fn DisplayChangeEventHandler__sset_SINGLETON(v: i64) -> i64 { DisplayChangeEventHandler__clinit(); if jexc != 0 { return 0; } DisplayChangeEventHandler__sv_SINGLETON = v; return v; }
 recursive fn DisplayChangeEventHandler__clinit() -> i64 {
-    if DisplayChangeEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 || DisplayChangeEventHandler__sinit != 0 { return 0; }
     DisplayChangeEventHandler__sinit = 1;
     BasicEventHandler__clinit();
-    DisplayChangeEventHandler__sv_SINGLETON = DisplayChangeEventHandler__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = DisplayChangeEventHandler__new_0(); if jexc != 0 { return 0; } DisplayChangeEventHandler__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn DisplayChangeEventHandler__initFields(this: i64) -> i64 {
@@ -32,23 +33,28 @@ recursive fn DisplayChangeEventHandler__initFields(this: i64) -> i64 {
 }
 recursive fn DisplayChangeEventHandler__s_getInstance_0() -> i64 {
     DisplayChangeEventHandler__clinit();
+    if jexc != 0 { return 0; }
         return DisplayChangeEventHandler__sget_SINGLETON();
     return 0;
 }
 recursive fn DisplayChangeEventHandler__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BasicEventHandler__init_0(this);
     if jexc != 0 { return 0; }
     DisplayChangeEventHandler__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DisplayChangeEventHandler__new_0() -> i64 {
     DisplayChangeEventHandler__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DisplayChangeEventHandler, jsize_DisplayChangeEventHandler);
     DisplayChangeEventHandler__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn DisplayChangeEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         var l_displayChangeEventListener: i64 = (l_eventListenerInterface);

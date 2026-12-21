@@ -19,15 +19,17 @@
 // jfield AbEmail email
 var AbEmail__sinit: i64 = 0;
 recursive fn AbEmail__clinit() -> i64 {
-    if AbEmail__sinit != 0 { return 0; }
+    if jexc != 0 || AbEmail__sinit != 0 { return 0; }
     AbEmail__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbEmail__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AbEmail__init_7(this: i64, p_server: i64, p_from: i64, p_to: i64, p_subject: i64, p_textBody: i64, p_htmlAttachment: i64, p_contentBase: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_server: i64 = p_server;
     var l_from: i64 = p_from;
     var l_to: i64 = p_to;
@@ -38,7 +40,10 @@ recursive fn AbEmail__init_7(this: i64, p_server: i64, p_from: i64, p_to: i64, p
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AbEmail__initFields(this);
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N69652: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69652) {
             AbEmail__uset_email(this, Email__new_8(l_from, l_to, l_subject, l_server, l_textBody, l_htmlAttachment, l_contentBase, 1));
             if jexc != 0 { return 0; }
         } else {
@@ -49,37 +54,45 @@ recursive fn AbEmail__init_7(this: i64, p_server: i64, p_from: i64, p_to: i64, p
 }
 recursive fn AbEmail__new_7(p_server: i64, p_from: i64, p_to: i64, p_subject: i64, p_textBody: i64, p_htmlAttachment: i64, p_contentBase: i64) -> i64 {
     AbEmail__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AbEmail, jsize_AbEmail);
     AbEmail__init_7(this, p_server, p_from, p_to, p_subject, p_textBody, p_htmlAttachment, p_contentBase);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AbEmail__m_getMimeMessage_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getMimeMessage_0(AbEmail__uget_email(this));
     return 0;
 }
 recursive fn AbEmail__m_getDebugInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getDebugInfo_0(AbEmail__uget_email(this));
     return 0;
 }
 recursive fn AbEmail__m_log_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_log_0(AbEmail__uget_email(this));
     return 0;
 }
 recursive fn AbEmail__m_toHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_toHashMap_0(AbEmail__uget_email(this));
     return 0;
 }
 recursive fn AbEmail__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         return jm_toXmlNode_1__hO(AbEmail__uget_email(this), l_document);
     return 0;
 }
 recursive fn AbEmail__m_getEmail_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AbEmail__uget_email(this);
     return 0;
 }
 recursive fn AbEmail__m_toXmlDoc_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_toXmlDoc_0(AbEmail__uget_email(this));
     return 0;
 }

@@ -20,28 +20,29 @@
 var LogConfigTypesData__sinit: i64 = 0;
 var LogConfigTypesData__sv_instance: i64 = 0;
 recursive fn LogConfigTypesData__sget_instance() -> i64 { LogConfigTypesData__clinit(); return LogConfigTypesData__sv_instance; }
-recursive fn LogConfigTypesData__sset_instance(v: i64) -> i64 { LogConfigTypesData__clinit(); LogConfigTypesData__sv_instance = v; return v; }
+recursive fn LogConfigTypesData__sset_instance(v: i64) -> i64 { LogConfigTypesData__clinit(); if jexc != 0 { return 0; } LogConfigTypesData__sv_instance = v; return v; }
 recursive fn LogConfigTypesData__clinit() -> i64 {
-    if LogConfigTypesData__sinit != 0 { return 0; }
+    if jexc != 0 || LogConfigTypesData__sinit != 0 { return 0; }
     LogConfigTypesData__sinit = 1;
     Object__clinit();
-    LogConfigTypesData__sv_instance = LogConfigTypesData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = LogConfigTypesData__new_0(); if jexc != 0 { return 0; } LogConfigTypesData__sv_instance = jv; }
     return 0;
 }
 recursive fn LogConfigTypesData__initFields(this: i64) -> i64 {
     LogConfigTypesData__uset_NAME(this, jr_str("LOG_CONFIG_TYPES_NAME"));
-    if jexc != 0 { return 0; }
     LogConfigTypesData__uset_DESCRIPTION(this, jr_str("LOG_CONFIG_TYPES_DESCRIPTION"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogConfigTypesData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return LogConfigTypesData__initFields(this);
 }
 recursive fn LogConfigTypesData__new_0() -> i64 {
     LogConfigTypesData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LogConfigTypesData, jsize_LogConfigTypesData);
     LogConfigTypesData__init_0(this);
     if jexc != 0 { return 0; }
@@ -49,6 +50,7 @@ recursive fn LogConfigTypesData__new_0() -> i64 {
 }
 recursive fn LogConfigTypesData__s_getInstance_0() -> i64 {
     LogConfigTypesData__clinit();
+    if jexc != 0 { return 0; }
         return LogConfigTypesData__sget_instance();
     return 0;
 }

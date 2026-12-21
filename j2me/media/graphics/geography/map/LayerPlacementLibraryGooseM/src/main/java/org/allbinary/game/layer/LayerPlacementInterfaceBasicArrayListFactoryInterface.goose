@@ -20,7 +20,7 @@
 // jabstract LayerPlacementInterfaceBasicArrayListFactoryInterface getOnDemandResources_0
 var LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit: i64 = 0;
 recursive fn LayerPlacementInterfaceBasicArrayListFactoryInterface__clinit() -> i64 {
-    if LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit != 0 { return 0; }
     LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit = 1;
     return 0;
 }

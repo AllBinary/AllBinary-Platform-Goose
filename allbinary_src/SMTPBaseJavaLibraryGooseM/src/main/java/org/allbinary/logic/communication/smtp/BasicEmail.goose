@@ -19,20 +19,23 @@
 // jfield BasicEmail email
 var BasicEmail__sinit: i64 = 0;
 recursive fn BasicEmail__clinit() -> i64 {
-    if BasicEmail__sinit != 0 { return 0; }
+    if jexc != 0 || BasicEmail__sinit != 0 { return 0; }
     BasicEmail__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicEmail__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicEmail__init_2(this: i64, p_emailInfo: i64, p_to: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_emailInfo: i64 = p_emailInfo;
     var l_to: i64 = p_to;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicEmail__initFields(this);
+    if jexc != 0 { return 0; }
         var l_basicEmailInfo: i64 = jm_getBasicEmailInfo_0(l_emailInfo);
         if jexc != 0 { return 0; }
         BasicEmail__uset_email(this, AbEmail__new_7(jm_getSmtpServer_0(jm_getEmailServerConfigurationInterface_0(l_basicEmailInfo)), jm_getAccountName_0(jm_getEmailServerConfigurationInterface_0(l_basicEmailInfo)), l_to, jm_getSubject_0(l_basicEmailInfo), jm_getTextBody_0(l_basicEmailInfo), jm_getHtmlAttachment_0(l_emailInfo), jm_getContentBase_0(l_emailInfo)));
@@ -41,37 +44,45 @@ recursive fn BasicEmail__init_2(this: i64, p_emailInfo: i64, p_to: i64) -> i64 {
 }
 recursive fn BasicEmail__new_2(p_emailInfo: i64, p_to: i64) -> i64 {
     BasicEmail__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicEmail, jsize_BasicEmail);
     BasicEmail__init_2(this, p_emailInfo, p_to);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicEmail__m_getEmail_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getEmail_0(BasicEmail__uget_email(this));
     return 0;
 }
 recursive fn BasicEmail__m_getMimeMessage_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getMimeMessage_0(BasicEmail__uget_email(this));
     return 0;
 }
 recursive fn BasicEmail__m_getDebugInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getDebugInfo_0(BasicEmail__uget_email(this));
     return 0;
 }
 recursive fn BasicEmail__m_log_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_log_0(BasicEmail__uget_email(this));
     return 0;
 }
 recursive fn BasicEmail__m_toHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_toHashMap_0(BasicEmail__uget_email(this));
     return 0;
 }
 recursive fn BasicEmail__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         return jm_toXmlNode_1__hO(BasicEmail__uget_email(this), l_document);
     return 0;
 }
 recursive fn BasicEmail__m_toXmlDoc_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_toXmlDoc_0(BasicEmail__uget_email(this));
     return 0;
 }

@@ -18,25 +18,29 @@
 var UpgradeSound__sinit: i64 = 0;
 var UpgradeSound__sv_soundInterface: i64 = 0;
 recursive fn UpgradeSound__sget_soundInterface() -> i64 { UpgradeSound__clinit(); return UpgradeSound__sv_soundInterface; }
-recursive fn UpgradeSound__sset_soundInterface(v: i64) -> i64 { UpgradeSound__clinit(); UpgradeSound__sv_soundInterface = v; return v; }
+recursive fn UpgradeSound__sset_soundInterface(v: i64) -> i64 { UpgradeSound__clinit(); if jexc != 0 { return 0; } UpgradeSound__sv_soundInterface = v; return v; }
 recursive fn UpgradeSound__clinit() -> i64 {
-    if UpgradeSound__sinit != 0 { return 0; }
+    if jexc != 0 || UpgradeSound__sinit != 0 { return 0; }
     UpgradeSound__sinit = 1;
     CompositeSound__clinit();
-    UpgradeSound__sv_soundInterface = UpgradeSound__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = UpgradeSound__new_0(); if jexc != 0 { return 0; } UpgradeSound__sv_soundInterface = jv; }
     return 0;
 }
 recursive fn UpgradeSound__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UpgradeSound__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         CompositeSound__init_1(this, jr_str("resource:/wav/upgrade.wav"));
         if jexc != 0 { return 0; }
         UpgradeSound__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpgradeSound__new_0() -> i64 {
     UpgradeSound__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UpgradeSound, jsize_UpgradeSound);
     UpgradeSound__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,6 +48,7 @@ recursive fn UpgradeSound__new_0() -> i64 {
 }
 recursive fn UpgradeSound__s_getInstance_0() -> i64 {
     UpgradeSound__clinit();
+    if jexc != 0 { return 0; }
         return UpgradeSound__sget_soundInterface();
     return 0;
 }

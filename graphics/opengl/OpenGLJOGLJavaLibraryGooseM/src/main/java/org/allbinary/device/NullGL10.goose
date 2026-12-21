@@ -19,58 +19,67 @@
 var NullGL10__sinit: i64 = 0;
 var NullGL10__sv_NULL_GL10: i64 = 0;
 recursive fn NullGL10__sget_NULL_GL10() -> i64 { NullGL10__clinit(); return NullGL10__sv_NULL_GL10; }
-recursive fn NullGL10__sset_NULL_GL10(v: i64) -> i64 { NullGL10__clinit(); NullGL10__sv_NULL_GL10 = v; return v; }
+recursive fn NullGL10__sset_NULL_GL10(v: i64) -> i64 { NullGL10__clinit(); if jexc != 0 { return 0; } NullGL10__sv_NULL_GL10 = v; return v; }
 recursive fn NullGL10__clinit() -> i64 {
-    if NullGL10__sinit != 0 { return 0; }
+    if jexc != 0 || NullGL10__sinit != 0 { return 0; }
     NullGL10__sinit = 1;
     Object__clinit();
-    NullGL10__sv_NULL_GL10 = NullGL10__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = NullGL10__new_0(); if jexc != 0 { return 0; } NullGL10__sv_NULL_GL10 = jv; }
     return 0;
 }
 recursive fn NullGL10__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NullGL10__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return NullGL10__initFields(this);
 }
 recursive fn NullGL10__new_0() -> i64 {
     NullGL10__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NullGL10, jsize_NullGL10);
     NullGL10__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NullGL10__m_glActiveTexture_1__pI(this: i64, p_texture: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_texture: i64 = p_texture;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glAlphaFunc_2__pID(this: i64, p_func: i64, p_ref: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_func: i64 = p_func;
     var l_ref: i64 = p_ref;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glBindTexture_2__pII(this: i64, p_target: i64, p_texture: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_texture: i64 = p_texture;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glBlendFunc_2__pII(this: i64, p_sfactor: i64, p_dfactor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sfactor: i64 = p_sfactor;
     var l_dfactor: i64 = p_dfactor;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glClear_1__pI(this: i64, p_mask: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mask: i64 = p_mask;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glClearColor_4__pDDDD(this: i64, p_red: i64, p_green: i64, p_blue: i64, p_alpha: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_red: i64 = p_red;
     var l_green: i64 = p_green;
     var l_blue: i64 = p_blue;
@@ -79,21 +88,25 @@ recursive fn NullGL10__m_glClearColor_4__pDDDD(this: i64, p_red: i64, p_green: i
     return 0;
 }
 recursive fn NullGL10__m_glClearDepthf_1__pD(this: i64, p_depth: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_depth: i64 = p_depth;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glClearStencil_1__pI(this: i64, p_s: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_s: i64 = p_s;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glClientActiveTexture_1__pI(this: i64, p_texture: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_texture: i64 = p_texture;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glColor4f_4__pDDDD(this: i64, p_red: i64, p_green: i64, p_blue: i64, p_alpha: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_red: i64 = p_red;
     var l_green: i64 = p_green;
     var l_blue: i64 = p_blue;
@@ -102,6 +115,7 @@ recursive fn NullGL10__m_glColor4f_4__pDDDD(this: i64, p_red: i64, p_green: i64,
     return 0;
 }
 recursive fn NullGL10__m_glColorMask_4__pZZZZ(this: i64, p_red: i64, p_green: i64, p_blue: i64, p_alpha: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_red: i64 = p_red;
     var l_green: i64 = p_green;
     var l_blue: i64 = p_blue;
@@ -110,6 +124,7 @@ recursive fn NullGL10__m_glColorMask_4__pZZZZ(this: i64, p_red: i64, p_green: i6
     return 0;
 }
 recursive fn NullGL10__m_glColorPointer_4__pIIIO(this: i64, p_size: i64, p_type: i64, p_stride: i64, p_pointer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_size: i64 = p_size;
     var l_type: i64 = p_type;
     var l_stride: i64 = p_stride;
@@ -118,6 +133,7 @@ recursive fn NullGL10__m_glColorPointer_4__pIIIO(this: i64, p_size: i64, p_type:
     return 0;
 }
 recursive fn NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(this: i64, p_target: i64, p_level: i64, p_internalformat: i64, p_width: i64, p_height: i64, p_border: i64, p_imageSize: i64, p_data: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_level: i64 = p_level;
     var l_internalformat: i64 = p_internalformat;
@@ -130,6 +146,7 @@ recursive fn NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(this: i64, p_target
     return 0;
 }
 recursive fn NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(this: i64, p_target: i64, p_level: i64, p_xoffset: i64, p_yoffset: i64, p_width: i64, p_height: i64, p_format: i64, p_imageSize: i64, p_data: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_level: i64 = p_level;
     var l_xoffset: i64 = p_xoffset;
@@ -143,6 +160,7 @@ recursive fn NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(this: i64, p_ta
     return 0;
 }
 recursive fn NullGL10__m_glCopyTexImage2D_8__pIIIIIIII(this: i64, p_target: i64, p_level: i64, p_internalformat: i64, p_x: i64, p_y: i64, p_width: i64, p_height: i64, p_border: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_level: i64 = p_level;
     var l_internalformat: i64 = p_internalformat;
@@ -155,6 +173,7 @@ recursive fn NullGL10__m_glCopyTexImage2D_8__pIIIIIIII(this: i64, p_target: i64,
     return 0;
 }
 recursive fn NullGL10__m_glCopyTexSubImage2D_8__pIIIIIIII(this: i64, p_target: i64, p_level: i64, p_xoffset: i64, p_yoffset: i64, p_x: i64, p_y: i64, p_width: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_level: i64 = p_level;
     var l_xoffset: i64 = p_xoffset;
@@ -167,11 +186,13 @@ recursive fn NullGL10__m_glCopyTexSubImage2D_8__pIIIIIIII(this: i64, p_target: i
     return 0;
 }
 recursive fn NullGL10__m_glCullFace_1__pI(this: i64, p_mode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mode: i64 = p_mode;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glDeleteTextures_3__pIAI(this: i64, p_n: i64, p_textures: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_n: i64 = p_n;
     var l_textures: i64 = p_textures;
     var l_offset: i64 = p_offset;
@@ -179,38 +200,45 @@ recursive fn NullGL10__m_glDeleteTextures_3__pIAI(this: i64, p_n: i64, p_texture
     return 0;
 }
 recursive fn NullGL10__m_glDeleteTextures_2__pIO(this: i64, p_n: i64, p_textures: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_n: i64 = p_n;
     var l_textures: i64 = p_textures;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glDepthFunc_1__pI(this: i64, p_func: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_func: i64 = p_func;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glDepthMask_1__pZ(this: i64, p_flag: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_flag: i64 = p_flag;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glDepthRangef_2__pDD(this: i64, p_zNear: i64, p_zFar: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_zNear: i64 = p_zNear;
     var l_zFar: i64 = p_zFar;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glDisable_1__pI(this: i64, p_cap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cap: i64 = p_cap;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glDisableClientState_1__pI(this: i64, p_array: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_array: i64 = p_array;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glDrawArrays_3__pIII(this: i64, p_mode: i64, p_first: i64, p_count: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mode: i64 = p_mode;
     var l_first: i64 = p_first;
     var l_count: i64 = p_count;
@@ -218,6 +246,7 @@ recursive fn NullGL10__m_glDrawArrays_3__pIII(this: i64, p_mode: i64, p_first: i
     return 0;
 }
 recursive fn NullGL10__m_glDrawElements_4__pIIIO(this: i64, p_mode: i64, p_count: i64, p_type: i64, p_indices: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mode: i64 = p_mode;
     var l_count: i64 = p_count;
     var l_type: i64 = p_type;
@@ -226,30 +255,36 @@ recursive fn NullGL10__m_glDrawElements_4__pIIIO(this: i64, p_mode: i64, p_count
     return 0;
 }
 recursive fn NullGL10__m_glEnable_1__pI(this: i64, p_cap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cap: i64 = p_cap;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glEnableClientState_1__pI(this: i64, p_array: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_array: i64 = p_array;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glFinish_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glFlush_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glFogf_2__pID(this: i64, p_pname: i64, p_param: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_param: i64 = p_param;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glFogfv_3__pIAI(this: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
     var l_offset: i64 = p_offset;
@@ -257,17 +292,20 @@ recursive fn NullGL10__m_glFogfv_3__pIAI(this: i64, p_pname: i64, p_params: i64,
     return 0;
 }
 recursive fn NullGL10__m_glFogfv_2__pIO(this: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glFrontFace_1__pI(this: i64, p_mode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mode: i64 = p_mode;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glFrustumf_6__pDDDDDD(this: i64, p_left: i64, p_right: i64, p_bottom: i64, p_top: i64, p_zNear: i64, p_zFar: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_left: i64 = p_left;
     var l_right: i64 = p_right;
     var l_bottom: i64 = p_bottom;
@@ -278,6 +316,7 @@ recursive fn NullGL10__m_glFrustumf_6__pDDDDDD(this: i64, p_left: i64, p_right: 
     return 0;
 }
 recursive fn NullGL10__m_glGenTextures_3__pIAI(this: i64, p_n: i64, p_textures: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_n: i64 = p_n;
     var l_textures: i64 = p_textures;
     var l_offset: i64 = p_offset;
@@ -285,16 +324,19 @@ recursive fn NullGL10__m_glGenTextures_3__pIAI(this: i64, p_n: i64, p_textures: 
     return 0;
 }
 recursive fn NullGL10__m_glGenTextures_2__pIO(this: i64, p_n: i64, p_textures: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_n: i64 = p_n;
     var l_textures: i64 = p_textures;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glGetError_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glGetIntegerv_3__pIAI(this: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
     var l_offset: i64 = p_offset;
@@ -302,29 +344,34 @@ recursive fn NullGL10__m_glGetIntegerv_3__pIAI(this: i64, p_pname: i64, p_params
     return 0;
 }
 recursive fn NullGL10__m_glGetIntegerv_2__pIO(this: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glGetString_1__pI(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     return 0;
 }
 recursive fn NullGL10__m_glHint_2__pII(this: i64, p_target: i64, p_mode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_mode: i64 = p_mode;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glLightModelf_2__pID(this: i64, p_pname: i64, p_param: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_param: i64 = p_param;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glLightModelfv_3__pIAI(this: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
     var l_offset: i64 = p_offset;
@@ -332,12 +379,14 @@ recursive fn NullGL10__m_glLightModelfv_3__pIAI(this: i64, p_pname: i64, p_param
     return 0;
 }
 recursive fn NullGL10__m_glLightModelfv_2__pIO(this: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glLightf_3__pIID(this: i64, p_light: i64, p_pname: i64, p_param: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_light: i64 = p_light;
     var l_pname: i64 = p_pname;
     var l_param: i64 = p_param;
@@ -345,6 +394,7 @@ recursive fn NullGL10__m_glLightf_3__pIID(this: i64, p_light: i64, p_pname: i64,
     return 0;
 }
 recursive fn NullGL10__m_glLightfv_4__pIIAI(this: i64, p_light: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_light: i64 = p_light;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -353,6 +403,7 @@ recursive fn NullGL10__m_glLightfv_4__pIIAI(this: i64, p_light: i64, p_pname: i6
     return 0;
 }
 recursive fn NullGL10__m_glLightfv_3__pIIO(this: i64, p_light: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_light: i64 = p_light;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -360,31 +411,37 @@ recursive fn NullGL10__m_glLightfv_3__pIIO(this: i64, p_light: i64, p_pname: i64
     return 0;
 }
 recursive fn NullGL10__m_glLineWidth_1__pD(this: i64, p_width: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glLoadIdentity_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glLoadMatrixf_2__pAI(this: i64, p_m: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_m: i64 = p_m;
     var l_offset: i64 = p_offset;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glLoadMatrixf_1__pO(this: i64, p_m: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_m: i64 = p_m;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glLogicOp_1__pI(this: i64, p_opcode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_opcode: i64 = p_opcode;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glMaterialf_3__pIID(this: i64, p_face: i64, p_pname: i64, p_param: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_face: i64 = p_face;
     var l_pname: i64 = p_pname;
     var l_param: i64 = p_param;
@@ -392,6 +449,7 @@ recursive fn NullGL10__m_glMaterialf_3__pIID(this: i64, p_face: i64, p_pname: i6
     return 0;
 }
 recursive fn NullGL10__m_glMaterialfv_4__pIIAI(this: i64, p_face: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_face: i64 = p_face;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -400,6 +458,7 @@ recursive fn NullGL10__m_glMaterialfv_4__pIIAI(this: i64, p_face: i64, p_pname: 
     return 0;
 }
 recursive fn NullGL10__m_glMaterialfv_3__pIIO(this: i64, p_face: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_face: i64 = p_face;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -407,22 +466,26 @@ recursive fn NullGL10__m_glMaterialfv_3__pIIO(this: i64, p_face: i64, p_pname: i
     return 0;
 }
 recursive fn NullGL10__m_glMatrixMode_1__pI(this: i64, p_mode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mode: i64 = p_mode;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glMultMatrixf_2__pAI(this: i64, p_m: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_m: i64 = p_m;
     var l_offset: i64 = p_offset;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glMultMatrixf_1__pO(this: i64, p_m: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_m: i64 = p_m;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glMultiTexCoord4f_5__pIDDDD(this: i64, p_target: i64, p_s: i64, p_t: i64, p_r: i64, p_q: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_s: i64 = p_s;
     var l_t: i64 = p_t;
@@ -432,6 +495,7 @@ recursive fn NullGL10__m_glMultiTexCoord4f_5__pIDDDD(this: i64, p_target: i64, p
     return 0;
 }
 recursive fn NullGL10__m_glNormal3f_3__pDDD(this: i64, p_nx: i64, p_ny: i64, p_nz: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_nx: i64 = p_nx;
     var l_ny: i64 = p_ny;
     var l_nz: i64 = p_nz;
@@ -439,6 +503,7 @@ recursive fn NullGL10__m_glNormal3f_3__pDDD(this: i64, p_nx: i64, p_ny: i64, p_n
     return 0;
 }
 recursive fn NullGL10__m_glNormalPointer_3__pIIO(this: i64, p_type: i64, p_stride: i64, p_pointer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_type: i64 = p_type;
     var l_stride: i64 = p_stride;
     var l_pointer: i64 = p_pointer;
@@ -446,6 +511,7 @@ recursive fn NullGL10__m_glNormalPointer_3__pIIO(this: i64, p_type: i64, p_strid
     return 0;
 }
 recursive fn NullGL10__m_glOrthof_6__pDDDDDD(this: i64, p_left: i64, p_right: i64, p_bottom: i64, p_top: i64, p_zNear: i64, p_zFar: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_left: i64 = p_left;
     var l_right: i64 = p_right;
     var l_bottom: i64 = p_bottom;
@@ -456,31 +522,37 @@ recursive fn NullGL10__m_glOrthof_6__pDDDDDD(this: i64, p_left: i64, p_right: i6
     return 0;
 }
 recursive fn NullGL10__m_glPixelStorei_2__pII(this: i64, p_pname: i64, p_param: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_pname: i64 = p_pname;
     var l_param: i64 = p_param;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glPointSize_1__pD(this: i64, p_size: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_size: i64 = p_size;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glPolygonOffset_2__pDD(this: i64, p_factor: i64, p_units: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_factor: i64 = p_factor;
     var l_units: i64 = p_units;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glPopMatrix_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glPushMatrix_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glReadPixels_7__pIIIIIIO(this: i64, p_x: i64, p_y: i64, p_width: i64, p_height: i64, p_format: i64, p_type: i64, p_pixels: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_width: i64 = p_width;
@@ -492,6 +564,7 @@ recursive fn NullGL10__m_glReadPixels_7__pIIIIIIO(this: i64, p_x: i64, p_y: i64,
     return 0;
 }
 recursive fn NullGL10__m_glRotatef_4__pDDDD(this: i64, p_angle: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_angle: i64 = p_angle;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -500,6 +573,7 @@ recursive fn NullGL10__m_glRotatef_4__pDDDD(this: i64, p_angle: i64, p_x: i64, p
     return 0;
 }
 recursive fn NullGL10__m_glRotatex_4__pIIII(this: i64, p_angle: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_angle: i64 = p_angle;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -508,12 +582,14 @@ recursive fn NullGL10__m_glRotatex_4__pIIII(this: i64, p_angle: i64, p_x: i64, p
     return 0;
 }
 recursive fn NullGL10__m_glSampleCoverage_2__pDZ(this: i64, p_value: i64, p_invert: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
     var l_invert: i64 = p_invert;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glScalef_3__pDDD(this: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;
@@ -521,6 +597,7 @@ recursive fn NullGL10__m_glScalef_3__pDDD(this: i64, p_x: i64, p_y: i64, p_z: i6
     return 0;
 }
 recursive fn NullGL10__m_glScalex_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;
@@ -528,6 +605,7 @@ recursive fn NullGL10__m_glScalex_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i6
     return 0;
 }
 recursive fn NullGL10__m_glScissor_4__pIIII(this: i64, p_x: i64, p_y: i64, p_width: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_width: i64 = p_width;
@@ -536,11 +614,13 @@ recursive fn NullGL10__m_glScissor_4__pIIII(this: i64, p_x: i64, p_y: i64, p_wid
     return 0;
 }
 recursive fn NullGL10__m_glShadeModel_1__pI(this: i64, p_mode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mode: i64 = p_mode;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glStencilFunc_3__pIII(this: i64, p_func: i64, p_ref: i64, p_mask: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_func: i64 = p_func;
     var l_ref: i64 = p_ref;
     var l_mask: i64 = p_mask;
@@ -548,11 +628,13 @@ recursive fn NullGL10__m_glStencilFunc_3__pIII(this: i64, p_func: i64, p_ref: i6
     return 0;
 }
 recursive fn NullGL10__m_glStencilMask_1__pI(this: i64, p_mask: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_mask: i64 = p_mask;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glStencilOp_3__pIII(this: i64, p_fail: i64, p_zfail: i64, p_zpass: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fail: i64 = p_fail;
     var l_zfail: i64 = p_zfail;
     var l_zpass: i64 = p_zpass;
@@ -560,6 +642,7 @@ recursive fn NullGL10__m_glStencilOp_3__pIII(this: i64, p_fail: i64, p_zfail: i6
     return 0;
 }
 recursive fn NullGL10__m_glTexCoordPointer_4__pIIIO(this: i64, p_size: i64, p_type: i64, p_stride: i64, p_pointer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_size: i64 = p_size;
     var l_type: i64 = p_type;
     var l_stride: i64 = p_stride;
@@ -568,6 +651,7 @@ recursive fn NullGL10__m_glTexCoordPointer_4__pIIIO(this: i64, p_size: i64, p_ty
     return 0;
 }
 recursive fn NullGL10__m_glTexEnvf_3__pIID(this: i64, p_target: i64, p_pname: i64, p_param: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_param: i64 = p_param;
@@ -575,6 +659,7 @@ recursive fn NullGL10__m_glTexEnvf_3__pIID(this: i64, p_target: i64, p_pname: i6
     return 0;
 }
 recursive fn NullGL10__m_glTexEnvfv_4__pIIAI(this: i64, p_target: i64, p_pname: i64, p_params: i64, p_offset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -583,6 +668,7 @@ recursive fn NullGL10__m_glTexEnvfv_4__pIIAI(this: i64, p_target: i64, p_pname: 
     return 0;
 }
 recursive fn NullGL10__m_glTexEnvfv_3__pIIO(this: i64, p_target: i64, p_pname: i64, p_params: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_params: i64 = p_params;
@@ -590,6 +676,7 @@ recursive fn NullGL10__m_glTexEnvfv_3__pIIO(this: i64, p_target: i64, p_pname: i
     return 0;
 }
 recursive fn NullGL10__m_glTexImage2D_9__pIIIIIIIIO(this: i64, p_target: i64, p_level: i64, p_internalformat: i64, p_width: i64, p_height: i64, p_border: i64, p_format: i64, p_type: i64, p_pixels: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_level: i64 = p_level;
     var l_internalformat: i64 = p_internalformat;
@@ -603,6 +690,7 @@ recursive fn NullGL10__m_glTexImage2D_9__pIIIIIIIIO(this: i64, p_target: i64, p_
     return 0;
 }
 recursive fn NullGL10__m_glTexParameterf_3__pIID(this: i64, p_target: i64, p_pname: i64, p_param: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_param: i64 = p_param;
@@ -610,6 +698,7 @@ recursive fn NullGL10__m_glTexParameterf_3__pIID(this: i64, p_target: i64, p_pna
     return 0;
 }
 recursive fn NullGL10__m_glTexParameteri_3__pIII(this: i64, p_target: i64, p_pname: i64, p_param: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_pname: i64 = p_pname;
     var l_param: i64 = p_param;
@@ -617,6 +706,7 @@ recursive fn NullGL10__m_glTexParameteri_3__pIII(this: i64, p_target: i64, p_pna
     return 0;
 }
 recursive fn NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO(this: i64, p_target: i64, p_level: i64, p_xoffset: i64, p_yoffset: i64, p_width: i64, p_height: i64, p_format: i64, p_type: i64, p_pixels: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_target: i64 = p_target;
     var l_level: i64 = p_level;
     var l_xoffset: i64 = p_xoffset;
@@ -630,6 +720,7 @@ recursive fn NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO(this: i64, p_target: i64,
     return 0;
 }
 recursive fn NullGL10__m_glTranslatef_3__pDDD(this: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;
@@ -637,6 +728,7 @@ recursive fn NullGL10__m_glTranslatef_3__pDDD(this: i64, p_x: i64, p_y: i64, p_z
     return 0;
 }
 recursive fn NullGL10__m_glVertexPointer_4__pIIIO(this: i64, p_size: i64, p_type: i64, p_stride: i64, p_pointer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_size: i64 = p_size;
     var l_type: i64 = p_type;
     var l_stride: i64 = p_stride;
@@ -645,6 +737,7 @@ recursive fn NullGL10__m_glVertexPointer_4__pIIIO(this: i64, p_size: i64, p_type
     return 0;
 }
 recursive fn NullGL10__m_glViewport_4__pIIII(this: i64, p_x: i64, p_y: i64, p_width: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_width: i64 = p_width;
@@ -653,15 +746,18 @@ recursive fn NullGL10__m_glViewport_4__pIIII(this: i64, p_x: i64, p_y: i64, p_wi
     return 0;
 }
 recursive fn NullGL10__m_glBegin_1__pI(this: i64, p_i: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_i: i64 = p_i;
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glEnd_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn NullGL10__m_glVertex3f_3__pDDD(this: i64, p_f: i64, p_f2: i64, p_f3: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_f: i64 = p_f;
     var l_f2: i64 = p_f2;
     var l_f3: i64 = p_f3;
@@ -669,6 +765,7 @@ recursive fn NullGL10__m_glVertex3f_3__pDDD(this: i64, p_f: i64, p_f2: i64, p_f3
     return 0;
 }
 recursive fn NullGL10__m_glPolygonMode_2__pII(this: i64, p_i: i64, p_i1: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_i: i64 = p_i;
     var l_i1: i64 = p_i1;
         return 0;

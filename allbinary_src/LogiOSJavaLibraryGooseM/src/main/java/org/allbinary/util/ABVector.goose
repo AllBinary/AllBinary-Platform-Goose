@@ -18,21 +18,24 @@
 // jclass ABVector extends Vector
 var ABVector__sinit: i64 = 0;
 recursive fn ABVector__clinit() -> i64 {
-    if ABVector__sinit != 0 { return 0; }
+    if jexc != 0 || ABVector__sinit != 0 { return 0; }
     ABVector__sinit = 1;
     Vector__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ABVector__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ABVector__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Vector__init_0(this);
     if jexc != 0 { return 0; }
     return ABVector__initFields(this);
 }
 recursive fn ABVector__new_0() -> i64 {
     ABVector__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ABVector, jsize_ABVector);
     ABVector__init_0(this);
     if jexc != 0 { return 0; }

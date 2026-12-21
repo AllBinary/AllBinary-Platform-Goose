@@ -19,9 +19,10 @@
 // jfield CssProperty logUtil propertyName cssPropertyValues
 var CssProperty__sinit: i64 = 0;
 recursive fn CssProperty__clinit() -> i64 {
-    if CssProperty__sinit != 0 { return 0; }
+    if jexc != 0 || CssProperty__sinit != 0 { return 0; }
     CssProperty__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CssProperty__initFields(this: i64) -> i64 {
@@ -30,10 +31,12 @@ recursive fn CssProperty__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CssProperty__init_1(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CssProperty__initFields(this);
+    if jexc != 0 { return 0; }
         CssProperty__uset_propertyName(this, l_name);
         CssProperty__uset_cssPropertyValues(this, CssPropertyValues__new_0());
         if jexc != 0 { return 0; }
@@ -41,25 +44,30 @@ recursive fn CssProperty__init_1(this: i64, p_name: i64) -> i64 {
 }
 recursive fn CssProperty__new_1(p_name: i64) -> i64 {
     CssProperty__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CssProperty, jsize_CssProperty);
     CssProperty__init_1(this, p_name);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CssProperty__init_b_1(this: i64, p_node: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_node: i64 = p_node;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CssProperty__initFields(this);
-        var l_propertyNode: i64 = DomSearchHelper__s_getNode_2__hSU(DomData__sget_VALUE(), jm_getChildNodes_0(l_node));
+    if jexc != 0 { return 0; }
+        var l_propertyNode: i64 = DomSearchHelper__s_getNode_2__hSO(DomData__sget_VALUE(), jm_getChildNodes_0(l_node));
         if jexc != 0 { return 0; }
         CssProperty__uset_propertyName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_propertyNode));
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N71455: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71455) {
             jm_putF_3__hSOS(CssProperty__uget_logUtil(this), jr_concat(jr_str("Name: "), jm_getName_0(this)), this, jr_str("CssProperty()"));
             if jexc != 0 { return 0; }
         }
-        var l_propertyValuesNode: i64 = DomSearchHelper__s_getNode_2__hSU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+        var l_propertyValuesNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node));
         if jexc != 0 { return 0; }
         CssProperty__uset_cssPropertyValues(this, CssPropertyValues__new_1(l_propertyValuesNode));
         if jexc != 0 { return 0; }
@@ -67,16 +75,19 @@ recursive fn CssProperty__init_b_1(this: i64, p_node: i64) -> i64 {
 }
 recursive fn CssProperty__new_b_1(p_node: i64) -> i64 {
     CssProperty__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CssProperty, jsize_CssProperty);
     CssProperty__init_b_1(this, p_node);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CssProperty__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CssProperty__uget_propertyName(this);
     return 0;
 }
 recursive fn CssProperty__m_toHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, jgetf_NAME(CssPropertyData__s_getInstance_0()), CssProperty__uget_propertyName(this));
@@ -85,16 +96,19 @@ recursive fn CssProperty__m_toHashMap_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn CssProperty__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMap_0(this);
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N72065: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72065) {
             jm_putF_3__hSOS(CssProperty__uget_logUtil(this), jr_concat(jr_str("CssView HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("toXmlNode()"));
             if jexc != 0 { return 0; }
         }
         var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(CssPropertyData__s_getInstance_0()), CssProperty__uget_propertyName(this));
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(CssProperty__uget_cssPropertyValues(this), l_document));
+        jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(CssProperty__uget_cssPropertyValues(this), l_document));
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

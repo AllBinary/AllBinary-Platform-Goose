@@ -18,18 +18,21 @@
 // jclass LogTag extends TableTag
 var LogTag__sinit: i64 = 0;
 recursive fn LogTag__clinit() -> i64 {
-    if LogTag__sinit != 0 { return 0; }
+    if jexc != 0 || LogTag__sinit != 0 { return 0; }
     LogTag__sinit = 1;
     TableTag__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogTag__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LogTag__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     TableTag__init_0(this);
     if jexc != 0 { return 0; }
     LogTag__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setTagHelperFactory_1__hO(this, LogHelperFactory__new_0());
         if jexc != 0 { return 0; }
         jm_setTagRequestHelperFactory_1__hO(this, LogHelperFactory__new_0());
@@ -38,6 +41,7 @@ recursive fn LogTag__init_0(this: i64) -> i64 {
 }
 recursive fn LogTag__new_0() -> i64 {
     LogTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LogTag, jsize_LogTag);
     LogTag__init_0(this);
     if jexc != 0 { return 0; }

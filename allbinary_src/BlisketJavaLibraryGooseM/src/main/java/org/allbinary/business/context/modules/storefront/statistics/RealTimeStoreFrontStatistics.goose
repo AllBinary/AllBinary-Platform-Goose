@@ -19,19 +19,22 @@
 // jfield RealTimeStoreFrontStatistics storeFrontAdvertisementsStatisticsInterface storeFrontUsersStatisticsInterface storeFrontInventoryStatisticsInterface storeFrontOrderHistoryStatisticsInterface
 var RealTimeStoreFrontStatistics__sinit: i64 = 0;
 recursive fn RealTimeStoreFrontStatistics__clinit() -> i64 {
-    if RealTimeStoreFrontStatistics__sinit != 0 { return 0; }
+    if jexc != 0 || RealTimeStoreFrontStatistics__sinit != 0 { return 0; }
     RealTimeStoreFrontStatistics__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RealTimeStoreFrontStatistics__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RealTimeStoreFrontStatistics__init_1(this: i64, p_storeFrontInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeFrontInterface: i64 = p_storeFrontInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RealTimeStoreFrontStatistics__initFields(this);
+    if jexc != 0 { return 0; }
         RealTimeStoreFrontStatistics__uset_storeFrontAdvertisementsStatisticsInterface(this, StoreFrontAdvertisementsStatistics__new_1(l_storeFrontInterface));
         if jexc != 0 { return 0; }
         RealTimeStoreFrontStatistics__uset_storeFrontUsersStatisticsInterface(this, StoreFrontUsersStatistics__new_1(l_storeFrontInterface));
@@ -44,24 +47,29 @@ recursive fn RealTimeStoreFrontStatistics__init_1(this: i64, p_storeFrontInterfa
 }
 recursive fn RealTimeStoreFrontStatistics__new_1(p_storeFrontInterface: i64) -> i64 {
     RealTimeStoreFrontStatistics__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RealTimeStoreFrontStatistics, jsize_RealTimeStoreFrontStatistics);
     RealTimeStoreFrontStatistics__init_1(this, p_storeFrontInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RealTimeStoreFrontStatistics__m_getAdvertisements_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RealTimeStoreFrontStatistics__uget_storeFrontAdvertisementsStatisticsInterface(this);
     return 0;
 }
 recursive fn RealTimeStoreFrontStatistics__m_getUsers_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RealTimeStoreFrontStatistics__uget_storeFrontUsersStatisticsInterface(this);
     return 0;
 }
 recursive fn RealTimeStoreFrontStatistics__m_getInventory_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RealTimeStoreFrontStatistics__uget_storeFrontInventoryStatisticsInterface(this);
     return 0;
 }
 recursive fn RealTimeStoreFrontStatistics__m_getOrders_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RealTimeStoreFrontStatistics__uget_storeFrontOrderHistoryStatisticsInterface(this);
     return 0;
 }

@@ -24,7 +24,7 @@
 // jabstract StreetAddressesEntityInterface setDefault_1
 var StreetAddressesEntityInterface__sinit: i64 = 0;
 recursive fn StreetAddressesEntityInterface__clinit() -> i64 {
-    if StreetAddressesEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || StreetAddressesEntityInterface__sinit != 0 { return 0; }
     StreetAddressesEntityInterface__sinit = 1;
     return 0;
 }

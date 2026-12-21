@@ -18,27 +18,31 @@
 // jclass MotionRecognizer extends Object
 var MotionRecognizer__sinit: i64 = 0;
 recursive fn MotionRecognizer__clinit() -> i64 {
-    if MotionRecognizer__sinit != 0 { return 0; }
+    if jexc != 0 || MotionRecognizer__sinit != 0 { return 0; }
     MotionRecognizer__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MotionRecognizer__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MotionRecognizer__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return MotionRecognizer__initFields(this);
 }
 recursive fn MotionRecognizer__new_0() -> i64 {
     MotionRecognizer__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MotionRecognizer, jsize_MotionRecognizer);
     MotionRecognizer__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MotionRecognizer__m_processStartMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
@@ -46,6 +50,7 @@ recursive fn MotionRecognizer__m_processStartMotionEvent_4__pIIII(this: i64, p_x
     return 0;
 }
 recursive fn MotionRecognizer__m_processEndMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
@@ -53,6 +58,7 @@ recursive fn MotionRecognizer__m_processEndMotionEvent_4__pIIII(this: i64, p_x: 
     return 0;
 }
 recursive fn MotionRecognizer__m_processDraggedMotionEvent_4__pIIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64, p_modifiers: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;

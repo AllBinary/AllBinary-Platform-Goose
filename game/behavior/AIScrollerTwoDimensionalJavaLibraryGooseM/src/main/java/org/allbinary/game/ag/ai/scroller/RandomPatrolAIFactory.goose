@@ -18,27 +18,31 @@
 // jclass RandomPatrolAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var RandomPatrolAIFactory__sinit: i64 = 0;
 recursive fn RandomPatrolAIFactory__clinit() -> i64 {
-    if RandomPatrolAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 || RandomPatrolAIFactory__sinit != 0 { return 0; }
     RandomPatrolAIFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RandomPatrolAIFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RandomPatrolAIFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return RandomPatrolAIFactory__initFields(this);
 }
 recursive fn RandomPatrolAIFactory__new_0() -> i64 {
     RandomPatrolAIFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RandomPatrolAIFactory, jsize_RandomPatrolAIFactory);
     RandomPatrolAIFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RandomPatrolAIFactory__m_getInstance_3__pOOO(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashtable: i64 = p_hashtable;
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;

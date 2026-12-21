@@ -21,7 +21,7 @@
 // jabstract RotationAnimationInterface previousRotation_0
 var RotationAnimationInterface__sinit: i64 = 0;
 recursive fn RotationAnimationInterface__clinit() -> i64 {
-    if RotationAnimationInterface__sinit != 0 { return 0; }
+    if jexc != 0 || RotationAnimationInterface__sinit != 0 { return 0; }
     RotationAnimationInterface__sinit = 1;
     return 0;
 }

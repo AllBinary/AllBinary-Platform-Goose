@@ -19,24 +19,27 @@
 var LicenseUtil__sinit: i64 = 0;
 var LicenseUtil__sv_instance: i64 = 0;
 recursive fn LicenseUtil__sget_instance() -> i64 { LicenseUtil__clinit(); return LicenseUtil__sv_instance; }
-recursive fn LicenseUtil__sset_instance(v: i64) -> i64 { LicenseUtil__clinit(); LicenseUtil__sv_instance = v; return v; }
+recursive fn LicenseUtil__sset_instance(v: i64) -> i64 { LicenseUtil__clinit(); if jexc != 0 { return 0; } LicenseUtil__sv_instance = v; return v; }
 recursive fn LicenseUtil__clinit() -> i64 {
-    if LicenseUtil__sinit != 0 { return 0; }
+    if jexc != 0 || LicenseUtil__sinit != 0 { return 0; }
     LicenseUtil__sinit = 1;
     Object__clinit();
-    LicenseUtil__sv_instance = LicenseUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = LicenseUtil__new_0(); if jexc != 0 { return 0; } LicenseUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn LicenseUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LicenseUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return LicenseUtil__initFields(this);
 }
 recursive fn LicenseUtil__new_0() -> i64 {
     LicenseUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LicenseUtil, jsize_LicenseUtil);
     LicenseUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,21 +47,26 @@ recursive fn LicenseUtil__new_0() -> i64 {
 }
 recursive fn LicenseUtil__s_getInstance_0() -> i64 {
     LicenseUtil__clinit();
+    if jexc != 0 { return 0; }
         return LicenseUtil__sget_instance();
     return 0;
 }
 recursive fn LicenseUtil__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LicenseUtil__m_isRunning_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn LicenseUtil__m_setRunning_1__pZ(this: i64, p_running: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_running: i64 = p_running;
     return 0;
 }
 recursive fn LicenseUtil__m_shouldWait_1__pO(this: i64, p_commandListener: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_commandListener: i64 = p_commandListener;
         return jm_isRunning_0(this);
     return 0;

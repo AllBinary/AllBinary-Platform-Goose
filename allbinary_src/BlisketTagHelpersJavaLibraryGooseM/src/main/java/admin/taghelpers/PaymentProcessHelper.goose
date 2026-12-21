@@ -19,20 +19,23 @@
 // jfield PaymentProcessHelper paymentProcessorComponent
 var PaymentProcessHelper__sinit: i64 = 0;
 recursive fn PaymentProcessHelper__clinit() -> i64 {
-    if PaymentProcessHelper__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentProcessHelper__sinit != 0 { return 0; }
     PaymentProcessHelper__sinit = 1;
     TagHelper__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PaymentProcessHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PaymentProcessHelper__init_2(this: i64, p_propertiesHashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_propertiesHashMap: i64 = p_propertiesHashMap;
     var l_pageContext: i64 = p_pageContext;
     TagHelper__init_0(this);
     if jexc != 0 { return 0; }
     PaymentProcessHelper__initFields(this);
+    if jexc != 0 { return 0; }
         var l_transformInfoInterface: i64 = TransformInfoHttpFactory__s_getInstance_2__hOO(l_propertiesHashMap, l_pageContext);
         if jexc != 0 { return 0; }
         PaymentProcessHelper__uset_paymentProcessorComponent(this, PaymentProcessorComponent__new_1(l_transformInfoInterface));
@@ -41,12 +44,14 @@ recursive fn PaymentProcessHelper__init_2(this: i64, p_propertiesHashMap: i64, p
 }
 recursive fn PaymentProcessHelper__new_2(p_propertiesHashMap: i64, p_pageContext: i64) -> i64 {
     PaymentProcessHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PaymentProcessHelper, jsize_PaymentProcessHelper);
     PaymentProcessHelper__init_2(this, p_propertiesHashMap, p_pageContext);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PaymentProcessHelper__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_view_0(PaymentProcessHelper__uget_paymentProcessorComponent(this));
     return 0;
 }

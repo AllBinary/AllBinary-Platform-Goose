@@ -19,7 +19,7 @@
 // jabstract ImageProcessedVisitor visit_3
 var ImageProcessedVisitor__sinit: i64 = 0;
 recursive fn ImageProcessedVisitor__clinit() -> i64 {
-    if ImageProcessedVisitor__sinit != 0 { return 0; }
+    if jexc != 0 || ImageProcessedVisitor__sinit != 0 { return 0; }
     ImageProcessedVisitor__sinit = 1;
     return 0;
 }

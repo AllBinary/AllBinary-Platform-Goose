@@ -19,9 +19,10 @@
 // jfield ModifyTable commonStrings tagStrings
 var ModifyTable__sinit: i64 = 0;
 recursive fn ModifyTable__clinit() -> i64 {
-    if ModifyTable__sinit != 0 { return 0; }
+    if jexc != 0 || ModifyTable__sinit != 0 { return 0; }
     ModifyTable__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ModifyTable__initFields(this: i64) -> i64 {
@@ -32,28 +33,33 @@ recursive fn ModifyTable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ModifyTable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ModifyTable__initFields(this);
 }
 recursive fn ModifyTable__new_0() -> i64 {
     ModifyTable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ModifyTable, jsize_ModifyTable);
     ModifyTable__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ModifyTable__m_insert_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ModifyTable__m_delete_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ModifyTable__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;

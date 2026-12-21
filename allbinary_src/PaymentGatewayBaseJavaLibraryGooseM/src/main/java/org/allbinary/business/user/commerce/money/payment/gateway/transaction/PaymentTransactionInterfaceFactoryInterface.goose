@@ -25,7 +25,7 @@
 // jabstract PaymentTransactionInterfaceFactoryInterface getInquiryTransaction_1
 var PaymentTransactionInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn PaymentTransactionInterfaceFactoryInterface__clinit() -> i64 {
-    if PaymentTransactionInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentTransactionInterfaceFactoryInterface__sinit != 0 { return 0; }
     PaymentTransactionInterfaceFactoryInterface__sinit = 1;
     return 0;
 }

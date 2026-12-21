@@ -19,9 +19,10 @@
 // jfield RemoveActionScriptItemJPanel logUtil genericProfileActionJPanel profileActionScriptConditionInterface removeJButton
 var RemoveActionScriptItemJPanel__sinit: i64 = 0;
 recursive fn RemoveActionScriptItemJPanel__clinit() -> i64 {
-    if RemoveActionScriptItemJPanel__sinit != 0 { return 0; }
+    if jexc != 0 || RemoveActionScriptItemJPanel__sinit != 0 { return 0; }
     RemoveActionScriptItemJPanel__sinit = 1;
     Panel__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RemoveActionScriptItemJPanel__initFields(this: i64) -> i64 {
@@ -30,11 +31,13 @@ recursive fn RemoveActionScriptItemJPanel__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RemoveActionScriptItemJPanel__init_2(this: i64, p_genericProfileActionJPanel: i64, p_profileActionScriptConditionInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_genericProfileActionJPanel: i64 = p_genericProfileActionJPanel;
     var l_profileActionScriptConditionInterface: i64 = p_profileActionScriptConditionInterface;
     Panel__init_0(this);
     if jexc != 0 { return 0; }
     RemoveActionScriptItemJPanel__initFields(this);
+    if jexc != 0 { return 0; }
         jm_initComponents_0(this);
         if jexc != 0 { return 0; }
         RemoveActionScriptItemJPanel__uset_genericProfileActionJPanel(this, l_genericProfileActionJPanel);
@@ -43,12 +46,14 @@ recursive fn RemoveActionScriptItemJPanel__init_2(this: i64, p_genericProfileAct
 }
 recursive fn RemoveActionScriptItemJPanel__new_2(p_genericProfileActionJPanel: i64, p_profileActionScriptConditionInterface: i64) -> i64 {
     RemoveActionScriptItemJPanel__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RemoveActionScriptItemJPanel, jsize_RemoveActionScriptItemJPanel);
     RemoveActionScriptItemJPanel__init_2(this, p_genericProfileActionJPanel, p_profileActionScriptConditionInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RemoveActionScriptItemJPanel__m_initComponents_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         RemoveActionScriptItemJPanel__uset_removeJButton(this, JButton__new_0());
         if jexc != 0 { return 0; }
         RemoveActionScriptItemJPanel__u_setLayout_1__hO(this, GridLayout__new_0());
@@ -62,6 +67,7 @@ recursive fn RemoveActionScriptItemJPanel__m_initComponents_0(this: i64) -> i64 
     return 0;
 }
 recursive fn RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         var l_genericProfileAction: i64 = jm_getGenericProfileAction_0(RemoveActionScriptItemJPanel__uget_genericProfileActionJPanel(this));
         if jexc != 0 { return 0; }
@@ -85,6 +91,7 @@ recursive fn RemoveActionScriptItemJPanel_1__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RemoveActionScriptItemJPanel_1__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RemoveActionScriptItemJPanel_1, jsize_RemoveActionScriptItemJPanel_1);
     RemoveActionScriptItemJPanel_1__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -94,8 +101,9 @@ recursive fn RemoveActionScriptItemJPanel_1__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU(this, l_evt);
+                RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }

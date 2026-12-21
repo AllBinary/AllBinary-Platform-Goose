@@ -18,18 +18,21 @@
 // jclass PermissionItemsTag extends TableTag
 var PermissionItemsTag__sinit: i64 = 0;
 recursive fn PermissionItemsTag__clinit() -> i64 {
-    if PermissionItemsTag__sinit != 0 { return 0; }
+    if jexc != 0 || PermissionItemsTag__sinit != 0 { return 0; }
     PermissionItemsTag__sinit = 1;
     TableTag__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PermissionItemsTag__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PermissionItemsTag__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     TableTag__init_0(this);
     if jexc != 0 { return 0; }
     PermissionItemsTag__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setTagHelperFactory_1__hO(this, PermissionItemsHelperFactory__new_0());
         if jexc != 0 { return 0; }
         jm_setTagRequestHelperFactory_1__hO(this, PermissionItemsRequestHelperFactory__new_0());
@@ -38,6 +41,7 @@ recursive fn PermissionItemsTag__init_0(this: i64) -> i64 {
 }
 recursive fn PermissionItemsTag__new_0() -> i64 {
     PermissionItemsTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PermissionItemsTag, jsize_PermissionItemsTag);
     PermissionItemsTag__init_0(this);
     if jexc != 0 { return 0; }

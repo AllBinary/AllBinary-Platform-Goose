@@ -18,36 +18,43 @@
 // jclass UserDbInitInfo extends DbInitInfo
 var UserDbInitInfo__sinit: i64 = 0;
 recursive fn UserDbInitInfo__clinit() -> i64 {
-    if UserDbInitInfo__sinit != 0 { return 0; }
+    if jexc != 0 || UserDbInitInfo__sinit != 0 { return 0; }
     UserDbInitInfo__sinit = 1;
     DbInitInfo__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserDbInitInfo__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UserDbInitInfo__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         DbInitInfo__init_2(this, 0, 0);
         if jexc != 0 { return 0; }
         UserDbInitInfo__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserDbInitInfo__new_0() -> i64 {
     UserDbInitInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UserDbInitInfo, jsize_UserDbInitInfo);
     UserDbInitInfo__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UserDbInitInfo__init_1(this: i64, p_read: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_read: i64 = p_read;
         DbInitInfo__init_2(this, 0, 0);
         if jexc != 0 { return 0; }
         UserDbInitInfo__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserDbInitInfo__new_1(p_read: i64) -> i64 {
     UserDbInitInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UserDbInitInfo, jsize_UserDbInitInfo);
     UserDbInitInfo__init_1(this, p_read);
     if jexc != 0 { return 0; }

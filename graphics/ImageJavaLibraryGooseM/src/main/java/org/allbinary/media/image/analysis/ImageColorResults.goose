@@ -19,18 +19,21 @@
 // jfield ImageColorResults colorRange colorAverage
 var ImageColorResults__sinit: i64 = 0;
 recursive fn ImageColorResults__clinit() -> i64 {
-    if ImageColorResults__sinit != 0 { return 0; }
+    if jexc != 0 || ImageColorResults__sinit != 0 { return 0; }
     ImageColorResults__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageColorResults__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageColorResults__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageColorResults__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setColorRange_1__hO(this, ColorRange__new_0());
         if jexc != 0 { return 0; }
         jm_setMaxRed_1__hI(jm_getColorRange_0(this), (-1));
@@ -51,25 +54,30 @@ recursive fn ImageColorResults__init_0(this: i64) -> i64 {
 }
 recursive fn ImageColorResults__new_0() -> i64 {
     ImageColorResults__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageColorResults, jsize_ImageColorResults);
     ImageColorResults__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageColorResults__m_getColorRange_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageColorResults__uget_colorRange(this);
     return 0;
 }
 recursive fn ImageColorResults__m_setColorRange_1__pO(this: i64, p_colorRange: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_colorRange: i64 = p_colorRange;
         ImageColorResults__uset_colorRange(this, l_colorRange);
     return 0;
 }
 recursive fn ImageColorResults__m_getColorAverage_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageColorResults__uget_colorAverage(this);
     return 0;
 }
 recursive fn ImageColorResults__m_setColorAverage_1__pO(this: i64, p_colorAverage: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_colorAverage: i64 = p_colorAverage;
         ImageColorResults__uset_colorAverage(this, l_colorAverage);
     return 0;

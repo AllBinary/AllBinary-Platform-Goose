@@ -18,32 +18,38 @@
 // jclass CustomerStoreAdminUserFactory extends Object implements UserFactoryInterface
 var CustomerStoreAdminUserFactory__sinit: i64 = 0;
 recursive fn CustomerStoreAdminUserFactory__clinit() -> i64 {
-    if CustomerStoreAdminUserFactory__sinit != 0 { return 0; }
+    if jexc != 0 || CustomerStoreAdminUserFactory__sinit != 0 { return 0; }
     CustomerStoreAdminUserFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomerStoreAdminUserFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CustomerStoreAdminUserFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CustomerStoreAdminUserFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomerStoreAdminUserFactory__new_0() -> i64 {
     CustomerStoreAdminUserFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CustomerStoreAdminUserFactory, jsize_CustomerStoreAdminUserFactory);
     CustomerStoreAdminUserFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CustomerStoreAdminUserFactory__m_getInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CustomerStoreAdminUser__new_0();
     return 0;
 }
 recursive fn CustomerStoreAdminUserFactory__m_getInstance_1__pO(this: i64, p_hashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
         return CustomerStoreAdminUser__new_1(l_hashMap);
     return 0;

@@ -20,12 +20,13 @@
 var AndroidInfoFactory__sinit: i64 = 0;
 var AndroidInfoFactory__sv_instance: i64 = 0;
 recursive fn AndroidInfoFactory__sget_instance() -> i64 { AndroidInfoFactory__clinit(); return AndroidInfoFactory__sv_instance; }
-recursive fn AndroidInfoFactory__sset_instance(v: i64) -> i64 { AndroidInfoFactory__clinit(); AndroidInfoFactory__sv_instance = v; return v; }
+recursive fn AndroidInfoFactory__sset_instance(v: i64) -> i64 { AndroidInfoFactory__clinit(); if jexc != 0 { return 0; } AndroidInfoFactory__sv_instance = v; return v; }
 recursive fn AndroidInfoFactory__clinit() -> i64 {
-    if AndroidInfoFactory__sinit != 0 { return 0; }
+    if jexc != 0 || AndroidInfoFactory__sinit != 0 { return 0; }
     AndroidInfoFactory__sinit = 1;
     Object__clinit();
-    AndroidInfoFactory__sv_instance = AndroidInfoFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = AndroidInfoFactory__new_0(); if jexc != 0 { return 0; } AndroidInfoFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn AndroidInfoFactory__initFields(this: i64) -> i64 {
@@ -34,12 +35,14 @@ recursive fn AndroidInfoFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AndroidInfoFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return AndroidInfoFactory__initFields(this);
 }
 recursive fn AndroidInfoFactory__new_0() -> i64 {
     AndroidInfoFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AndroidInfoFactory, jsize_AndroidInfoFactory);
     AndroidInfoFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -47,10 +50,12 @@ recursive fn AndroidInfoFactory__new_0() -> i64 {
 }
 recursive fn AndroidInfoFactory__s_getInstance_0() -> i64 {
     AndroidInfoFactory__clinit();
+    if jexc != 0 { return 0; }
         return AndroidInfoFactory__sget_instance();
     return 0;
 }
 recursive fn AndroidInfoFactory__m_getVersion_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AndroidInfoFactory__uget_version(this);
     return 0;
 }

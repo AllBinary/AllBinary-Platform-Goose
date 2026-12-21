@@ -19,20 +19,21 @@
 var RequestData__sinit: i64 = 0;
 var RequestData__sv_REQUEST: i64 = 0;
 recursive fn RequestData__sget_REQUEST() -> i64 { RequestData__clinit(); return RequestData__sv_REQUEST; }
-recursive fn RequestData__sset_REQUEST(v: i64) -> i64 { RequestData__clinit(); RequestData__sv_REQUEST = v; return v; }
+recursive fn RequestData__sset_REQUEST(v: i64) -> i64 { RequestData__clinit(); if jexc != 0 { return 0; } RequestData__sv_REQUEST = v; return v; }
 var RequestData__sv_PARAMETER: i64 = 0;
 recursive fn RequestData__sget_PARAMETER() -> i64 { RequestData__clinit(); return RequestData__sv_PARAMETER; }
-recursive fn RequestData__sset_PARAMETER(v: i64) -> i64 { RequestData__clinit(); RequestData__sv_PARAMETER = v; return v; }
+recursive fn RequestData__sset_PARAMETER(v: i64) -> i64 { RequestData__clinit(); if jexc != 0 { return 0; } RequestData__sv_PARAMETER = v; return v; }
 var RequestData__sv_VIEWS: i64 = 0;
 recursive fn RequestData__sget_VIEWS() -> i64 { RequestData__clinit(); return RequestData__sv_VIEWS; }
-recursive fn RequestData__sset_VIEWS(v: i64) -> i64 { RequestData__clinit(); RequestData__sv_VIEWS = v; return v; }
+recursive fn RequestData__sset_VIEWS(v: i64) -> i64 { RequestData__clinit(); if jexc != 0 { return 0; } RequestData__sv_VIEWS = v; return v; }
 var RequestData__sv_VISITORS: i64 = 0;
 recursive fn RequestData__sget_VISITORS() -> i64 { RequestData__clinit(); return RequestData__sv_VISITORS; }
-recursive fn RequestData__sset_VISITORS(v: i64) -> i64 { RequestData__clinit(); RequestData__sv_VISITORS = v; return v; }
+recursive fn RequestData__sset_VISITORS(v: i64) -> i64 { RequestData__clinit(); if jexc != 0 { return 0; } RequestData__sv_VISITORS = v; return v; }
 recursive fn RequestData__clinit() -> i64 {
-    if RequestData__sinit != 0 { return 0; }
+    if jexc != 0 || RequestData__sinit != 0 { return 0; }
     RequestData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     RequestData__sv_REQUEST = jr_str("REQUESTDATA_REQUEST");
     RequestData__sv_PARAMETER = jr_str("REQUESTDATA_PARAMETER");
     RequestData__sv_VIEWS = jr_str("REQUESTDATA_VIEWS");
@@ -43,13 +44,16 @@ recursive fn RequestData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RequestData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RequestData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RequestData__new_0() -> i64 {
     RequestData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RequestData, jsize_RequestData);
     RequestData__init_0(this);
     if jexc != 0 { return 0; }

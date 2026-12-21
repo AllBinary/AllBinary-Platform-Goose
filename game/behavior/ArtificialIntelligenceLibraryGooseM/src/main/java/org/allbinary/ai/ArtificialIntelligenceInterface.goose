@@ -19,7 +19,7 @@
 // jabstract ArtificialIntelligenceInterface processAI_1
 var ArtificialIntelligenceInterface__sinit: i64 = 0;
 recursive fn ArtificialIntelligenceInterface__clinit() -> i64 {
-    if ArtificialIntelligenceInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ArtificialIntelligenceInterface__sinit != 0 { return 0; }
     ArtificialIntelligenceInterface__sinit = 1;
     return 0;
 }

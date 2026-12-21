@@ -18,30 +18,35 @@
 // jclass LicenseServerInitFileUtil extends Object
 var LicenseServerInitFileUtil__sinit: i64 = 0;
 recursive fn LicenseServerInitFileUtil__clinit() -> i64 {
-    if LicenseServerInitFileUtil__sinit != 0 { return 0; }
+    if jexc != 0 || LicenseServerInitFileUtil__sinit != 0 { return 0; }
     LicenseServerInitFileUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LicenseServerInitFileUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LicenseServerInitFileUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return LicenseServerInitFileUtil__initFields(this);
 }
 recursive fn LicenseServerInitFileUtil__new_0() -> i64 {
     LicenseServerInitFileUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LicenseServerInitFileUtil, jsize_LicenseServerInitFileUtil);
     LicenseServerInitFileUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LicenseServerInitFileUtil__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LicenseServerInitFileUtil__m_write_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

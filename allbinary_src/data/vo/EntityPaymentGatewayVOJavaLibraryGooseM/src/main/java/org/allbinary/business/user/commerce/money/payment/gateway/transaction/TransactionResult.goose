@@ -19,9 +19,10 @@
 // jfield TransactionResult logUtil commonStrings keyValuePairs result
 var TransactionResult__sinit: i64 = 0;
 recursive fn TransactionResult__clinit() -> i64 {
-    if TransactionResult__sinit != 0 { return 0; }
+    if jexc != 0 || TransactionResult__sinit != 0 { return 0; }
     TransactionResult__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransactionResult__initFields(this: i64) -> i64 {
@@ -32,10 +33,12 @@ recursive fn TransactionResult__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TransactionResult__init_1(this: i64, p_result: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_result: i64 = p_result;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TransactionResult__initFields(this);
+    if jexc != 0 { return 0; }
         loop {
             TransactionResult__uset_result(this, l_result);
             var l_tokenizer: i64 = Tokenizer__new_1(jgetf_AMPERSAND(CommonSeps__s_getInstance_0()));
@@ -62,36 +65,43 @@ recursive fn TransactionResult__init_1(this: i64, p_result: i64) -> i64 {
 }
 recursive fn TransactionResult__new_1(p_result: i64) -> i64 {
     TransactionResult__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TransactionResult, jsize_TransactionResult);
     TransactionResult__init_1(this, p_result);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TransactionResult__init_b_1(this: i64, p_keyValuePairs: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyValuePairs: i64 = p_keyValuePairs;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TransactionResult__initFields(this);
+    if jexc != 0 { return 0; }
         l_keyValuePairs = l_keyValuePairs;
         TransactionResult__uset_result(this, jr_str("Needs to have the hashmap converted to string for other constructor"));
     return 0;
 }
 recursive fn TransactionResult__new_b_1(p_keyValuePairs: i64) -> i64 {
     TransactionResult__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TransactionResult, jsize_TransactionResult);
     TransactionResult__init_b_1(this, p_keyValuePairs);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TransactionResult__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TransactionResult__uget_result(this);
     return 0;
 }
 recursive fn TransactionResult__m_toHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TransactionResult__uget_keyValuePairs(this);
     return 0;
 }
 recursive fn TransactionResult__m_getAllPossibleKeys_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_paymentTransactionKeysFactory: i64 = PaymentTransactionKeysFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_verisignResponseKeys: i64 = BasicArrayListD__new_0();
@@ -144,6 +154,7 @@ recursive fn TransactionResult__m_getAllPossibleKeys_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn TransactionResult__m_getValues_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_keyVector: i64 = jm_getAllPossibleKeys_0(this);
         if jexc != 0 { return 0; }
         var l_valueVector: i64 = BasicArrayListD__new_0();
@@ -152,17 +163,19 @@ recursive fn TransactionResult__m_getValues_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N72777 = true;
+            var jfirst_N73090 = true;
             loop {
-                if !jfirst_N72777 {
+                if !jfirst_N73090 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N72777 = false;
+                jfirst_N73090 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_key: i64 = jm_get_1__hI(l_keyVector, l_i);
             if jexc != 0 { break; }
-            if jt(jm_containsKey_1__hS(TransactionResult__uget_keyValuePairs(this), l_key)) {
-                jm_add_1__hU(l_valueVector, jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), l_key));
+            let jcond_N73174: i64 = jm_containsKey_1__hS(TransactionResult__uget_keyValuePairs(this), l_key);
+            if jexc != 0 { break; }
+            if jt(jcond_N73174) {
+                jm_add_1__hO(l_valueVector, jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), l_key));
                 if jexc != 0 { break; }
             } else {
                 var l_stringUtil: i64 = StringUtil__s_getInstance_0();
@@ -177,86 +190,107 @@ recursive fn TransactionResult__m_getValues_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn TransactionResult__m_getPnRef_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_PNREF(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getRespMsg_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_RESPMSG(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getResult_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_RESULT(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getScore_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_SCORE(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getStatus_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_STATUS(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getFraudCode_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_FRAUDCODE(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getFraudMsg_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_FRAUDMSG(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getOrigResult_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_ORIGRESULT(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getAvsAddr_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_AVSADDR(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getAvsZip_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_AVSZIP(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getErrCode_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_ERRCODE(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getException1_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION1(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getException2_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION2(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getException3_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION3(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getException4_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION4(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getException5_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION5(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getException6_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION6(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getException7_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_EXCEPTION7(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getReason1_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_REASON1(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getReason2_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_REASON2(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }
 recursive fn TransactionResult__m_getReason3_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), jm_toString_0(jgetf_REASON3(PaymentTransactionKeysFactory__s_getInstance_0())));
     return 0;
 }

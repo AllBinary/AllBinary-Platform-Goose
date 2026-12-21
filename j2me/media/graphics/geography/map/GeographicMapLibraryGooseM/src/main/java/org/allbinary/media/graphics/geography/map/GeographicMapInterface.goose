@@ -32,7 +32,7 @@
 // jabstract GeographicMapInterface getBackgroundBasicColor_0
 var GeographicMapInterface__sinit: i64 = 0;
 recursive fn GeographicMapInterface__clinit() -> i64 {
-    if GeographicMapInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GeographicMapInterface__sinit != 0 { return 0; }
     GeographicMapInterface__sinit = 1;
     return 0;
 }

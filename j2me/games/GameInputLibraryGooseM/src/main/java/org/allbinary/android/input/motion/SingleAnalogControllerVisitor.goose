@@ -19,30 +19,35 @@
 // jfield SingleAnalogControllerVisitor playerInputId
 var SingleAnalogControllerVisitor__sinit: i64 = 0;
 recursive fn SingleAnalogControllerVisitor__clinit() -> i64 {
-    if SingleAnalogControllerVisitor__sinit != 0 { return 0; }
+    if jexc != 0 || SingleAnalogControllerVisitor__sinit != 0 { return 0; }
     SingleAnalogControllerVisitor__sinit = 1;
     AnalogControllerVisitor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SingleAnalogControllerVisitor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SingleAnalogControllerVisitor__init_1(this: i64, p_playerInputId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_playerInputId: i64 = p_playerInputId;
     AnalogControllerVisitor__init_0(this);
     if jexc != 0 { return 0; }
     SingleAnalogControllerVisitor__initFields(this);
+    if jexc != 0 { return 0; }
         SingleAnalogControllerVisitor__uset_playerInputId(this, l_playerInputId);
     return 0;
 }
 recursive fn SingleAnalogControllerVisitor__new_1(p_playerInputId: i64) -> i64 {
     SingleAnalogControllerVisitor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SingleAnalogControllerVisitor, jsize_SingleAnalogControllerVisitor);
     SingleAnalogControllerVisitor__init_1(this, p_playerInputId);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SingleAnalogControllerVisitor__m_process_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_analogLocationInputProcessor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_analogLocationInputProcessor: i64 = p_analogLocationInputProcessor;
         var l_analogLocationInput: i64 = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this));

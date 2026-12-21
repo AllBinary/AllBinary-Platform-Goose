@@ -26,54 +26,54 @@
 var GL11Ext__sinit: i64 = 0;
 var GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES; }
-recursive fn GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES = v; return v; }
 var GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_OES; }
-recursive fn GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_OES = v; return v; }
 var GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_POINTER_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_POINTER_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_POINTER_OES; }
-recursive fn GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_POINTER_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_POINTER_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_POINTER_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_POINTER_OES = v; return v; }
 var GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_SIZE_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_SIZE_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_SIZE_OES; }
-recursive fn GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_SIZE_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_SIZE_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_SIZE_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_SIZE_OES = v; return v; }
 var GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_STRIDE_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_STRIDE_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_STRIDE_OES; }
-recursive fn GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_STRIDE_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_STRIDE_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_STRIDE_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_STRIDE_OES = v; return v; }
 var GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_TYPE_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_TYPE_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_TYPE_OES; }
-recursive fn GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_TYPE_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_TYPE_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_TYPE_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_TYPE_OES = v; return v; }
 var GL11Ext__sv_GL_MATRIX_PALETTE_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_MATRIX_PALETTE_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_MATRIX_PALETTE_OES; }
-recursive fn GL11Ext__sset_GL_MATRIX_PALETTE_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_MATRIX_PALETTE_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_MATRIX_PALETTE_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_MATRIX_PALETTE_OES = v; return v; }
 var GL11Ext__sv_GL_MAX_PALETTE_MATRICES_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_MAX_PALETTE_MATRICES_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_MAX_PALETTE_MATRICES_OES; }
-recursive fn GL11Ext__sset_GL_MAX_PALETTE_MATRICES_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_MAX_PALETTE_MATRICES_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_MAX_PALETTE_MATRICES_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_MAX_PALETTE_MATRICES_OES = v; return v; }
 var GL11Ext__sv_GL_MAX_VERTEX_UNITS_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_MAX_VERTEX_UNITS_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_MAX_VERTEX_UNITS_OES; }
-recursive fn GL11Ext__sset_GL_MAX_VERTEX_UNITS_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_MAX_VERTEX_UNITS_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_MAX_VERTEX_UNITS_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_MAX_VERTEX_UNITS_OES = v; return v; }
 var GL11Ext__sv_GL_TEXTURE_CROP_RECT_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_TEXTURE_CROP_RECT_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_TEXTURE_CROP_RECT_OES; }
-recursive fn GL11Ext__sset_GL_TEXTURE_CROP_RECT_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_TEXTURE_CROP_RECT_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_TEXTURE_CROP_RECT_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_TEXTURE_CROP_RECT_OES = v; return v; }
 var GL11Ext__sv_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES; }
-recursive fn GL11Ext__sset_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES = v; return v; }
 var GL11Ext__sv_GL_WEIGHT_ARRAY_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_WEIGHT_ARRAY_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_WEIGHT_ARRAY_OES; }
-recursive fn GL11Ext__sset_GL_WEIGHT_ARRAY_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_WEIGHT_ARRAY_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_WEIGHT_ARRAY_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_WEIGHT_ARRAY_OES = v; return v; }
 var GL11Ext__sv_GL_WEIGHT_ARRAY_POINTER_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_WEIGHT_ARRAY_POINTER_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_WEIGHT_ARRAY_POINTER_OES; }
-recursive fn GL11Ext__sset_GL_WEIGHT_ARRAY_POINTER_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_WEIGHT_ARRAY_POINTER_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_WEIGHT_ARRAY_POINTER_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_WEIGHT_ARRAY_POINTER_OES = v; return v; }
 var GL11Ext__sv_GL_WEIGHT_ARRAY_SIZE_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_WEIGHT_ARRAY_SIZE_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_WEIGHT_ARRAY_SIZE_OES; }
-recursive fn GL11Ext__sset_GL_WEIGHT_ARRAY_SIZE_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_WEIGHT_ARRAY_SIZE_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_WEIGHT_ARRAY_SIZE_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_WEIGHT_ARRAY_SIZE_OES = v; return v; }
 var GL11Ext__sv_GL_WEIGHT_ARRAY_STRIDE_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_WEIGHT_ARRAY_STRIDE_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_WEIGHT_ARRAY_STRIDE_OES; }
-recursive fn GL11Ext__sset_GL_WEIGHT_ARRAY_STRIDE_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_WEIGHT_ARRAY_STRIDE_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_WEIGHT_ARRAY_STRIDE_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_WEIGHT_ARRAY_STRIDE_OES = v; return v; }
 var GL11Ext__sv_GL_WEIGHT_ARRAY_TYPE_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_WEIGHT_ARRAY_TYPE_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_WEIGHT_ARRAY_TYPE_OES; }
-recursive fn GL11Ext__sset_GL_WEIGHT_ARRAY_TYPE_OES(v: i64) -> i64 { GL11Ext__clinit(); GL11Ext__sv_GL_WEIGHT_ARRAY_TYPE_OES = v; return v; }
+recursive fn GL11Ext__sset_GL_WEIGHT_ARRAY_TYPE_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_WEIGHT_ARRAY_TYPE_OES = v; return v; }
 recursive fn GL11Ext__clinit() -> i64 {
-    if GL11Ext__sinit != 0 { return 0; }
+    if jexc != 0 || GL11Ext__sinit != 0 { return 0; }
     GL11Ext__sinit = 1;
     GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES = 35742;
     GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_OES = 34884;

@@ -19,9 +19,10 @@
 // jfield UserEmailConfigurationView logUtil commonStrings userEmailConfigurationInterface
 var UserEmailConfigurationView__sinit: i64 = 0;
 recursive fn UserEmailConfigurationView__clinit() -> i64 {
-    if UserEmailConfigurationView__sinit != 0 { return 0; }
+    if jexc != 0 || UserEmailConfigurationView__sinit != 0 { return 0; }
     UserEmailConfigurationView__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserEmailConfigurationView__initFields(this: i64) -> i64 {
@@ -32,11 +33,15 @@ recursive fn UserEmailConfigurationView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UserEmailConfigurationView__init_1(this: i64, p_node: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_node: i64 = p_node;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     UserEmailConfigurationView__initFields(this);
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N70781: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70781) {
             jm_putF_3__hSOS(UserEmailConfigurationView__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailConfigurationView__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UserEmailConfigurationView__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
@@ -48,37 +53,43 @@ recursive fn UserEmailConfigurationView__init_1(this: i64, p_node: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_userEmailEventsConfigurationView: i64 = UserEmailEventsConfigurationView__new_1(l_userEmailEventsConfigurationNode);
         if jexc != 0 { return 0; }
-        jm_setUserEmailEventsConfigurationInterface_1__hU(UserEmailConfigurationView__uget_userEmailConfigurationInterface(this), jm_getUserEmailEventsConfigurationInterface_0(l_userEmailEventsConfigurationView));
+        jm_setUserEmailEventsConfigurationInterface_1__hO(UserEmailConfigurationView__uget_userEmailConfigurationInterface(this), jm_getUserEmailEventsConfigurationInterface_0(l_userEmailEventsConfigurationView));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserEmailConfigurationView__new_1(p_node: i64) -> i64 {
     UserEmailConfigurationView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UserEmailConfigurationView, jsize_UserEmailConfigurationView);
     UserEmailConfigurationView__init_1(this, p_node);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UserEmailConfigurationView__init_b_1(this: i64, p_userEmailConfigurationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userEmailConfigurationInterface: i64 = p_userEmailConfigurationInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     UserEmailConfigurationView__initFields(this);
+    if jexc != 0 { return 0; }
         UserEmailConfigurationView__uset_userEmailConfigurationInterface(this, l_userEmailConfigurationInterface);
     return 0;
 }
 recursive fn UserEmailConfigurationView__new_b_1(p_userEmailConfigurationInterface: i64) -> i64 {
     UserEmailConfigurationView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UserEmailConfigurationView, jsize_UserEmailConfigurationView);
     UserEmailConfigurationView__init_b_1(this, p_userEmailConfigurationInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UserEmailConfigurationView__m_getEmailConfigurationInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return UserEmailConfigurationView__uget_userEmailConfigurationInterface(this);
     return 0;
 }
 recursive fn UserEmailConfigurationView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_emailConfigurationMapping: i64 = UserEmailConfigurationMapping__new_1(UserEmailConfigurationView__uget_userEmailConfigurationInterface(this));
         if jexc != 0 { return 0; }
@@ -92,7 +103,7 @@ recursive fn UserEmailConfigurationView__m_toXmlNode_1__pO(this: i64, p_document
         if jexc != 0 { return 0; }
         var l_userEmailEventsConfigurationView: i64 = UserEmailEventsConfigurationView__new_b_1(l_userEmailEventsConfigurationInterface);
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailEventsConfigurationView, l_document));
+        jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_userEmailEventsConfigurationView, l_document));
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

@@ -19,31 +19,36 @@
 // jfield GameState name
 var GameState__sinit: i64 = 0;
 recursive fn GameState__clinit() -> i64 {
-    if GameState__sinit != 0 { return 0; }
+    if jexc != 0 || GameState__sinit != 0 { return 0; }
     GameState__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameState__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameState__init_2(this: i64, p_name: i64, p_state: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     var l_state: i64 = p_state;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GameState__initFields(this);
+    if jexc != 0 { return 0; }
         GameState__uset_name(this, l_name);
     return 0;
 }
 recursive fn GameState__new_2(p_name: i64, p_state: i64) -> i64 {
     GameState__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameState, jsize_GameState);
     GameState__init_2(this, p_name, p_state);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GameState__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameState__uget_name(this);
     return 0;
 }

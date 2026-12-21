@@ -19,15 +19,17 @@
 // jfield LayerInterfaceFactoryImageItem animationArray layerInterfaceFactoryInterface
 var LayerInterfaceFactoryImageItem__sinit: i64 = 0;
 recursive fn LayerInterfaceFactoryImageItem__clinit() -> i64 {
-    if LayerInterfaceFactoryImageItem__sinit != 0 { return 0; }
+    if jexc != 0 || LayerInterfaceFactoryImageItem__sinit != 0 { return 0; }
     LayerInterfaceFactoryImageItem__sinit = 1;
     ABCustomImageItem__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LayerInterfaceFactoryImageItem__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LayerInterfaceFactoryImageItem__init_7(this: i64, p_label: i64, p_img: i64, p_layout: i64, p_altText: i64, p_basicColor: i64, p_animationArray: i64, p_layerInterfaceFactoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_label: i64 = p_label;
     var l_img: i64 = p_img;
     var l_layout: i64 = p_layout;
@@ -38,22 +40,26 @@ recursive fn LayerInterfaceFactoryImageItem__init_7(this: i64, p_label: i64, p_i
         ABCustomImageItem__init_6(this, l_label, l_img, l_layout, l_altText, l_basicColor, 0);
         if jexc != 0 { return 0; }
         LayerInterfaceFactoryImageItem__initFields(this);
+        if jexc != 0 { return 0; }
         LayerInterfaceFactoryImageItem__uset_animationArray(this, l_animationArray);
         LayerInterfaceFactoryImageItem__uset_layerInterfaceFactoryInterface(this, l_layerInterfaceFactoryInterface);
     return 0;
 }
 recursive fn LayerInterfaceFactoryImageItem__new_7(p_label: i64, p_img: i64, p_layout: i64, p_altText: i64, p_basicColor: i64, p_animationArray: i64, p_layerInterfaceFactoryInterface: i64) -> i64 {
     LayerInterfaceFactoryImageItem__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LayerInterfaceFactoryImageItem, jsize_LayerInterfaceFactoryImageItem);
     LayerInterfaceFactoryImageItem__init_7(this, p_label, p_img, p_layout, p_altText, p_basicColor, p_animationArray, p_layerInterfaceFactoryInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface(this);
     return 0;
 }
 recursive fn LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -61,9 +67,10 @@ recursive fn LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(this: i64, p_grap
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this));
-            var jfirst_N76038 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N76098 = true;
             loop {
-                jfirst_N76038 = false;
+                jfirst_N76098 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y);
             if jexc != 0 { break; }

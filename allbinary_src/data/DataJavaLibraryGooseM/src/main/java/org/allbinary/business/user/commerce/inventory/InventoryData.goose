@@ -19,11 +19,12 @@
 var InventoryData__sinit: i64 = 0;
 var InventoryData__sv_INVENTORY: i64 = 0;
 recursive fn InventoryData__sget_INVENTORY() -> i64 { InventoryData__clinit(); return InventoryData__sv_INVENTORY; }
-recursive fn InventoryData__sset_INVENTORY(v: i64) -> i64 { InventoryData__clinit(); InventoryData__sv_INVENTORY = v; return v; }
+recursive fn InventoryData__sset_INVENTORY(v: i64) -> i64 { InventoryData__clinit(); if jexc != 0 { return 0; } InventoryData__sv_INVENTORY = v; return v; }
 recursive fn InventoryData__clinit() -> i64 {
-    if InventoryData__sinit != 0 { return 0; }
+    if jexc != 0 || InventoryData__sinit != 0 { return 0; }
     InventoryData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     InventoryData__sv_INVENTORY = jr_str("INVENTORY");
     return 0;
 }
@@ -31,12 +32,14 @@ recursive fn InventoryData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return InventoryData__initFields(this);
 }
 recursive fn InventoryData__new_0() -> i64 {
     InventoryData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InventoryData, jsize_InventoryData);
     InventoryData__init_0(this);
     if jexc != 0 { return 0; }

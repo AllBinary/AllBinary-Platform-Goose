@@ -18,27 +18,31 @@
 // jclass OpenGLESGL11VBOImageFactory extends OpenGLImageFactory
 var OpenGLESGL11VBOImageFactory__sinit: i64 = 0;
 recursive fn OpenGLESGL11VBOImageFactory__clinit() -> i64 {
-    if OpenGLESGL11VBOImageFactory__sinit != 0 { return 0; }
+    if jexc != 0 || OpenGLESGL11VBOImageFactory__sinit != 0 { return 0; }
     OpenGLESGL11VBOImageFactory__sinit = 1;
     OpenGLImageFactory__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESGL11VBOImageFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OpenGLESGL11VBOImageFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     OpenGLImageFactory__init_0(this);
     if jexc != 0 { return 0; }
     return OpenGLESGL11VBOImageFactory__initFields(this);
 }
 recursive fn OpenGLESGL11VBOImageFactory__new_0() -> i64 {
     OpenGLESGL11VBOImageFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OpenGLESGL11VBOImageFactory, jsize_OpenGLESGL11VBOImageFactory);
     OpenGLESGL11VBOImageFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO(this: i64, p_image: i64, p_bitmapFactory: i64, p_textureFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_bitmapFactory: i64 = p_bitmapFactory;
     var l_textureFactory: i64 = p_textureFactory;

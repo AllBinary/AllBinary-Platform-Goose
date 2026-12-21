@@ -18,7 +18,7 @@
 // jinterface GameKeyEventListenerInterface extends DownGameKeyEventListenerInterface UpGameKeyEventListenerInterface PressGameKeyEventListenerInterface
 var GameKeyEventListenerInterface__sinit: i64 = 0;
 recursive fn GameKeyEventListenerInterface__clinit() -> i64 {
-    if GameKeyEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GameKeyEventListenerInterface__sinit != 0 { return 0; }
     GameKeyEventListenerInterface__sinit = 1;
     return 0;
 }

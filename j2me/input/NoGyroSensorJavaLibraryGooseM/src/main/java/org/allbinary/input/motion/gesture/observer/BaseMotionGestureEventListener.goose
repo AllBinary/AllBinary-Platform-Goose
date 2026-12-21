@@ -20,7 +20,7 @@
 // jabstract BaseMotionGestureEventListener onScrolledMotionGestureEvent_1
 var BaseMotionGestureEventListener__sinit: i64 = 0;
 recursive fn BaseMotionGestureEventListener__clinit() -> i64 {
-    if BaseMotionGestureEventListener__sinit != 0 { return 0; }
+    if jexc != 0 || BaseMotionGestureEventListener__sinit != 0 { return 0; }
     BaseMotionGestureEventListener__sinit = 1;
     return 0;
 }

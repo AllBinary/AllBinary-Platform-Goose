@@ -18,21 +18,24 @@
 // jclass Memory extends Object
 var Memory__sinit: i64 = 0;
 recursive fn Memory__clinit() -> i64 {
-    if Memory__sinit != 0 { return 0; }
+    if jexc != 0 || Memory__sinit != 0 { return 0; }
     Memory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Memory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Memory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return Memory__initFields(this);
 }
 recursive fn Memory__new_0() -> i64 {
     Memory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Memory, jsize_Memory);
     Memory__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn Memory__new_0() -> i64 {
 }
 recursive fn Memory__s_getInfo_0() -> i64 {
     Memory__clinit();
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;

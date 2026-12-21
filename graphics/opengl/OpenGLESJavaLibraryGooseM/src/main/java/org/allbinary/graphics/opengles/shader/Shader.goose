@@ -19,9 +19,10 @@
 // jfield Shader shaderName shaderStringList shaderAsString shaderHandle
 var Shader__sinit: i64 = 0;
 recursive fn Shader__clinit() -> i64 {
-    if Shader__sinit != 0 { return 0; }
+    if jexc != 0 || Shader__sinit != 0 { return 0; }
     Shader__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Shader__initFields(this: i64) -> i64 {
@@ -34,12 +35,14 @@ recursive fn Shader__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Shader__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return Shader__initFields(this);
 }
 recursive fn Shader__new_0() -> i64 {
     Shader__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Shader, jsize_Shader);
     Shader__init_0(this);
     if jexc != 0 { return 0; }

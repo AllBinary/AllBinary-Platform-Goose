@@ -30,7 +30,7 @@
 // jabstract RTSInterface upgrade_0
 var RTSInterface__sinit: i64 = 0;
 recursive fn RTSInterface__clinit() -> i64 {
-    if RTSInterface__sinit != 0 { return 0; }
+    if jexc != 0 || RTSInterface__sinit != 0 { return 0; }
     RTSInterface__sinit = 1;
     return 0;
 }

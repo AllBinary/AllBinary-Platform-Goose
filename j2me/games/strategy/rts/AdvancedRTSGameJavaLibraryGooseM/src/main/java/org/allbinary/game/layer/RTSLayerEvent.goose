@@ -18,9 +18,10 @@
 // jfield RTSLayerEvent rtsLayer
 var RTSLayerEvent__sinit: i64 = 0;
 recursive fn RTSLayerEvent__clinit() -> i64 {
-    if RTSLayerEvent__sinit != 0 { return 0; }
+    if jexc != 0 || RTSLayerEvent__sinit != 0 { return 0; }
     RTSLayerEvent__sinit = 1;
     AllBinaryEventObject__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerEvent__initFields(this: i64) -> i64 {
@@ -29,20 +30,24 @@ recursive fn RTSLayerEvent__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RTSLayerEvent__init_1(this: i64, p_rtsLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsLayer: i64 = p_rtsLayer;
         AllBinaryEventObject__init_1(this, l_rtsLayer);
         if jexc != 0 { return 0; }
         RTSLayerEvent__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerEvent__new_1(p_rtsLayer: i64) -> i64 {
     RTSLayerEvent__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RTSLayerEvent, jsize_RTSLayerEvent);
     RTSLayerEvent__init_1(this, p_rtsLayer);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RTSLayerEvent__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str("RTSLayerEvent: \n"));
@@ -55,10 +60,12 @@ recursive fn RTSLayerEvent__m_toString_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn RTSLayerEvent__m_getRtsLayer_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RTSLayerEvent__uget_rtsLayer(this);
     return 0;
 }
 recursive fn RTSLayerEvent__m_setRtsLayer_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsLayer: i64 = p_rtsLayer;
         RTSLayerEvent__uset_rtsLayer(this, l_rtsLayer);
     return 0;

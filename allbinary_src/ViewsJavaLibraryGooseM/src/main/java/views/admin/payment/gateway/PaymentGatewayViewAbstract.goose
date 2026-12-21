@@ -19,31 +19,36 @@
 // jfield PaymentGatewayViewAbstract paymentGatewayPrimaryKey
 var PaymentGatewayViewAbstract__sinit: i64 = 0;
 recursive fn PaymentGatewayViewAbstract__clinit() -> i64 {
-    if PaymentGatewayViewAbstract__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentGatewayViewAbstract__sinit != 0 { return 0; }
     PaymentGatewayViewAbstract__sinit = 1;
     TransformInfoHttpComposite__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PaymentGatewayViewAbstract__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PaymentGatewayViewAbstract__init_1(this: i64, p_transformInfoInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
         TransformInfoHttpComposite__init_1(this, l_transformInfoInterface);
         if jexc != 0 { return 0; }
         PaymentGatewayViewAbstract__initFields(this);
+        if jexc != 0 { return 0; }
         jm_getFormData_1__hO(this, jm_getRequest_0(jm_getPageContext_0(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PaymentGatewayViewAbstract__new_1(p_transformInfoInterface: i64) -> i64 {
     PaymentGatewayViewAbstract__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PaymentGatewayViewAbstract, jsize_PaymentGatewayViewAbstract);
     PaymentGatewayViewAbstract__init_1(this, p_transformInfoInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PaymentGatewayViewAbstract__m_getFormData_1__pO(this: i64, p_request: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_request: i64 = p_request;
         var l_storeName: i64 = jm_getStoreName_0(jm_getWeblisketSession_0(this));
         if jexc != 0 { return 0; }
@@ -54,10 +59,12 @@ recursive fn PaymentGatewayViewAbstract__m_getFormData_1__pO(this: i64, p_reques
     return 0;
 }
 recursive fn PaymentGatewayViewAbstract__m_getPaymentGatewayPrimaryKey_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PaymentGatewayViewAbstract__uget_paymentGatewayPrimaryKey(this);
     return 0;
 }
 recursive fn PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO(this: i64, p_paymentGatewayPrimaryKey: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_paymentGatewayPrimaryKey: i64 = p_paymentGatewayPrimaryKey;
         PaymentGatewayViewAbstract__uset_paymentGatewayPrimaryKey(this, l_paymentGatewayPrimaryKey);
     return 0;

@@ -18,29 +18,34 @@
 // jclass SpecialLeftGameInputInterfaceProcessor extends SpecialGameInputInterfaceProcessor
 var SpecialLeftGameInputInterfaceProcessor__sinit: i64 = 0;
 recursive fn SpecialLeftGameInputInterfaceProcessor__clinit() -> i64 {
-    if SpecialLeftGameInputInterfaceProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || SpecialLeftGameInputInterfaceProcessor__sinit != 0 { return 0; }
     SpecialLeftGameInputInterfaceProcessor__sinit = 1;
     SpecialGameInputInterfaceProcessor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SpecialLeftGameInputInterfaceProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SpecialLeftGameInputInterfaceProcessor__init_1(this: i64, p_collidableDestroyableDamageableLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
         SpecialGameInputInterfaceProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
         if jexc != 0 { return 0; }
         SpecialLeftGameInputInterfaceProcessor__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SpecialLeftGameInputInterfaceProcessor__new_1(p_collidableDestroyableDamageableLayer: i64) -> i64 {
     SpecialLeftGameInputInterfaceProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SpecialLeftGameInputInterfaceProcessor, jsize_SpecialLeftGameInputInterfaceProcessor);
     SpecialLeftGameInputInterfaceProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SpecialLeftGameInputInterfaceProcessor__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
         jm_left_0(SpecialLeftGameInputInterfaceProcessor__uget_specialGameInputInterface(this));

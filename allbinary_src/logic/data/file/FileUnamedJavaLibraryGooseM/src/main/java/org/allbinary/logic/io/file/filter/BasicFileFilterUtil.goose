@@ -18,22 +18,26 @@
 // jclass BasicFileFilterUtil extends Object
 var BasicFileFilterUtil__sinit: i64 = 0;
 recursive fn BasicFileFilterUtil__clinit() -> i64 {
-    if BasicFileFilterUtil__sinit != 0 { return 0; }
+    if jexc != 0 || BasicFileFilterUtil__sinit != 0 { return 0; }
     BasicFileFilterUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicFileFilterUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicFileFilterUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicFileFilterUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicFileFilterUtil__new_0() -> i64 {
     BasicFileFilterUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicFileFilterUtil, jsize_BasicFileFilterUtil);
     BasicFileFilterUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn BasicFileFilterUtil__new_0() -> i64 {
 }
 recursive fn BasicFileFilterUtil__s_getInstance_1__pS(p_extension: i64) -> i64 {
     BasicFileFilterUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_extension: i64 = p_extension;
         var l_vector: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }

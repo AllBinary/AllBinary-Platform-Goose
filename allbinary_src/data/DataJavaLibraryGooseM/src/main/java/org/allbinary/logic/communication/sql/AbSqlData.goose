@@ -19,26 +19,27 @@
 var AbSqlData__sinit: i64 = 0;
 var AbSqlData__sv_ANYSINGLECHARACTERMATCH: i64 = 0;
 recursive fn AbSqlData__sget_ANYSINGLECHARACTERMATCH() -> i64 { AbSqlData__clinit(); return AbSqlData__sv_ANYSINGLECHARACTERMATCH; }
-recursive fn AbSqlData__sset_ANYSINGLECHARACTERMATCH(v: i64) -> i64 { AbSqlData__clinit(); AbSqlData__sv_ANYSINGLECHARACTERMATCH = v; return v; }
+recursive fn AbSqlData__sset_ANYSINGLECHARACTERMATCH(v: i64) -> i64 { AbSqlData__clinit(); if jexc != 0 { return 0; } AbSqlData__sv_ANYSINGLECHARACTERMATCH = v; return v; }
 var AbSqlData__sv_ANYMULTICHARACTERMATCH: i64 = 0;
 recursive fn AbSqlData__sget_ANYMULTICHARACTERMATCH() -> i64 { AbSqlData__clinit(); return AbSqlData__sv_ANYMULTICHARACTERMATCH; }
-recursive fn AbSqlData__sset_ANYMULTICHARACTERMATCH(v: i64) -> i64 { AbSqlData__clinit(); AbSqlData__sv_ANYMULTICHARACTERMATCH = v; return v; }
+recursive fn AbSqlData__sset_ANYMULTICHARACTERMATCH(v: i64) -> i64 { AbSqlData__clinit(); if jexc != 0 { return 0; } AbSqlData__sv_ANYMULTICHARACTERMATCH = v; return v; }
 var AbSqlData__sv_MAXNUM: i64 = 0;
 recursive fn AbSqlData__sget_MAXNUM() -> i64 { AbSqlData__clinit(); return AbSqlData__sv_MAXNUM; }
-recursive fn AbSqlData__sset_MAXNUM(v: i64) -> i64 { AbSqlData__clinit(); AbSqlData__sv_MAXNUM = v; return v; }
+recursive fn AbSqlData__sset_MAXNUM(v: i64) -> i64 { AbSqlData__clinit(); if jexc != 0 { return 0; } AbSqlData__sv_MAXNUM = v; return v; }
 var AbSqlData__sv_MINSTRING: i64 = 0;
 recursive fn AbSqlData__sget_MINSTRING() -> i64 { AbSqlData__clinit(); return AbSqlData__sv_MINSTRING; }
-recursive fn AbSqlData__sset_MINSTRING(v: i64) -> i64 { AbSqlData__clinit(); AbSqlData__sv_MINSTRING = v; return v; }
+recursive fn AbSqlData__sset_MINSTRING(v: i64) -> i64 { AbSqlData__clinit(); if jexc != 0 { return 0; } AbSqlData__sv_MINSTRING = v; return v; }
 var AbSqlData__sv_MAXSTRING: i64 = 0;
 recursive fn AbSqlData__sget_MAXSTRING() -> i64 { AbSqlData__clinit(); return AbSqlData__sv_MAXSTRING; }
-recursive fn AbSqlData__sset_MAXSTRING(v: i64) -> i64 { AbSqlData__clinit(); AbSqlData__sv_MAXSTRING = v; return v; }
+recursive fn AbSqlData__sset_MAXSTRING(v: i64) -> i64 { AbSqlData__clinit(); if jexc != 0 { return 0; } AbSqlData__sv_MAXSTRING = v; return v; }
 var AbSqlData__sv_MAXBLOB: i64 = 0;
 recursive fn AbSqlData__sget_MAXBLOB() -> i64 { AbSqlData__clinit(); return AbSqlData__sv_MAXBLOB; }
-recursive fn AbSqlData__sset_MAXBLOB(v: i64) -> i64 { AbSqlData__clinit(); AbSqlData__sv_MAXBLOB = v; return v; }
+recursive fn AbSqlData__sset_MAXBLOB(v: i64) -> i64 { AbSqlData__clinit(); if jexc != 0 { return 0; } AbSqlData__sv_MAXBLOB = v; return v; }
 recursive fn AbSqlData__clinit() -> i64 {
-    if AbSqlData__sinit != 0 { return 0; }
+    if jexc != 0 || AbSqlData__sinit != 0 { return 0; }
     AbSqlData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     AbSqlData__sv_ANYSINGLECHARACTERMATCH = jr_str("_");
     AbSqlData__sv_ANYMULTICHARACTERMATCH = jr_str("%");
     AbSqlData__sv_MAXNUM = 19;
@@ -51,13 +52,16 @@ recursive fn AbSqlData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AbSqlData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AbSqlData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbSqlData__new_0() -> i64 {
     AbSqlData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AbSqlData, jsize_AbSqlData);
     AbSqlData__init_0(this);
     if jexc != 0 { return 0; }

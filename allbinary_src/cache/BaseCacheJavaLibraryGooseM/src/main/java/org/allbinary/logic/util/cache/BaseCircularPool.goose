@@ -19,9 +19,10 @@
 // jfield BaseCircularPool circularIndexUtil OBJECT_ARRAY
 var BaseCircularPool__sinit: i64 = 0;
 recursive fn BaseCircularPool__clinit() -> i64 {
-    if BaseCircularPool__sinit != 0 { return 0; }
+    if jexc != 0 || BaseCircularPool__sinit != 0 { return 0; }
     BaseCircularPool__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BaseCircularPool__initFields(this: i64) -> i64 {
@@ -32,18 +33,21 @@ recursive fn BaseCircularPool__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BaseCircularPool__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return BaseCircularPool__initFields(this);
 }
 recursive fn BaseCircularPool__new_0() -> i64 {
     BaseCircularPool__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BaseCircularPool, jsize_BaseCircularPool);
     BaseCircularPool__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BaseCircularPool__m_getNextInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_anyType: i64 = jr_aget(BaseCircularPool__uget_OBJECT_ARRAY(this), jm_getIndex_0(BaseCircularPool__uget_circularIndexUtil(this)));
         if jexc != 0 { return 0; }
         jm_next_0(BaseCircularPool__uget_circularIndexUtil(this));
@@ -52,6 +56,7 @@ recursive fn BaseCircularPool__m_getNextInstance_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BaseCircularPool__m_init_1__pO(this: i64, p_allBinaryObjectFactoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryObjectFactoryInterface: i64 = p_allBinaryObjectFactoryInterface;
         jm_setIndex_1__hI(BaseCircularPool__uget_circularIndexUtil(this), 0);
         if jexc != 0 { return 0; }
@@ -59,12 +64,12 @@ recursive fn BaseCircularPool__m_init_1__pO(this: i64, p_allBinaryObjectFactoryI
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66710 = true;
+            var jfirst_N66752 = true;
             loop {
-                if !jfirst_N66710 {
+                if !jfirst_N66752 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66710 = false;
+                jfirst_N66752 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(BaseCircularPool__uget_OBJECT_ARRAY(this), l_index, jm_getInstance_0(l_allBinaryObjectFactoryInterface));
             if jexc != 0 { break; }
@@ -74,6 +79,7 @@ recursive fn BaseCircularPool__m_init_1__pO(this: i64, p_allBinaryObjectFactoryI
     return 0;
 }
 recursive fn BaseCircularPool__m_getInstance_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jr_aget(BaseCircularPool__uget_OBJECT_ARRAY(this), l_index);
     return 0;

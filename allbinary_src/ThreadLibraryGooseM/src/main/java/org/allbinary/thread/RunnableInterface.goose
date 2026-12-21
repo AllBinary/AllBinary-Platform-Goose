@@ -21,7 +21,7 @@
 // jabstract RunnableInterface setThread_1
 var RunnableInterface__sinit: i64 = 0;
 recursive fn RunnableInterface__clinit() -> i64 {
-    if RunnableInterface__sinit != 0 { return 0; }
+    if jexc != 0 || RunnableInterface__sinit != 0 { return 0; }
     RunnableInterface__sinit = 1;
     return 0;
 }

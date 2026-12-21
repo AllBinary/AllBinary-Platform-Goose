@@ -18,21 +18,24 @@
 // jclass ABHashSet extends HashSet
 var ABHashSet__sinit: i64 = 0;
 recursive fn ABHashSet__clinit() -> i64 {
-    if ABHashSet__sinit != 0 { return 0; }
+    if jexc != 0 || ABHashSet__sinit != 0 { return 0; }
     ABHashSet__sinit = 1;
     HashSet__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ABHashSet__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ABHashSet__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     HashSet__init_0(this);
     if jexc != 0 { return 0; }
     return ABHashSet__initFields(this);
 }
 recursive fn ABHashSet__new_0() -> i64 {
     ABHashSet__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ABHashSet, jsize_ABHashSet);
     ABHashSet__init_0(this);
     if jexc != 0 { return 0; }

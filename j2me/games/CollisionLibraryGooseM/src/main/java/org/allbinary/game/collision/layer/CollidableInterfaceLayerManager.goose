@@ -18,22 +18,26 @@
 // jclass CollidableInterfaceLayerManager extends LayerManager
 var CollidableInterfaceLayerManager__sinit: i64 = 0;
 recursive fn CollidableInterfaceLayerManager__clinit() -> i64 {
-    if CollidableInterfaceLayerManager__sinit != 0 { return 0; }
+    if jexc != 0 || CollidableInterfaceLayerManager__sinit != 0 { return 0; }
     CollidableInterfaceLayerManager__sinit = 1;
     LayerManager__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CollidableInterfaceLayerManager__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CollidableInterfaceLayerManager__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0());
         if jexc != 0 { return 0; }
         CollidableInterfaceLayerManager__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CollidableInterfaceLayerManager__new_0() -> i64 {
     CollidableInterfaceLayerManager__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CollidableInterfaceLayerManager, jsize_CollidableInterfaceLayerManager);
     CollidableInterfaceLayerManager__init_0(this);
     if jexc != 0 { return 0; }

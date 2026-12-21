@@ -19,9 +19,10 @@
 // jfield ShowVirtualKeyboardRunnable logUtil activity
 var ShowVirtualKeyboardRunnable__sinit: i64 = 0;
 recursive fn ShowVirtualKeyboardRunnable__clinit() -> i64 {
-    if ShowVirtualKeyboardRunnable__sinit != 0 { return 0; }
+    if jexc != 0 || ShowVirtualKeyboardRunnable__sinit != 0 { return 0; }
     ShowVirtualKeyboardRunnable__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ShowVirtualKeyboardRunnable__initFields(this: i64) -> i64 {
@@ -30,21 +31,25 @@ recursive fn ShowVirtualKeyboardRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ShowVirtualKeyboardRunnable__init_1(this: i64, p_activity: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_activity: i64 = p_activity;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ShowVirtualKeyboardRunnable__initFields(this);
+    if jexc != 0 { return 0; }
         ShowVirtualKeyboardRunnable__uset_activity(this, l_activity);
     return 0;
 }
 recursive fn ShowVirtualKeyboardRunnable__new_1(p_activity: i64) -> i64 {
     ShowVirtualKeyboardRunnable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ShowVirtualKeyboardRunnable, jsize_ShowVirtualKeyboardRunnable);
     ShowVirtualKeyboardRunnable__init_1(this, p_activity);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ShowVirtualKeyboardRunnable__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_inputMethodManager: i64 = jm_getSystemService_1__hU(ShowVirtualKeyboardRunnable__uget_activity(this), Context__sget_INPUT_METHOD_SERVICE());
             if jexc != 0 { break; }
@@ -64,7 +69,7 @@ recursive fn ShowVirtualKeyboardRunnable__m_run_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(ShowVirtualKeyboardRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSO(ShowVirtualKeyboardRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

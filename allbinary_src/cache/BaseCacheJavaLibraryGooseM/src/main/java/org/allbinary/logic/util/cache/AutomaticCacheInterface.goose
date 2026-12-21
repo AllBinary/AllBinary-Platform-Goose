@@ -19,7 +19,7 @@
 // jabstract AutomaticCacheInterface get_1
 var AutomaticCacheInterface__sinit: i64 = 0;
 recursive fn AutomaticCacheInterface__clinit() -> i64 {
-    if AutomaticCacheInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AutomaticCacheInterface__sinit != 0 { return 0; }
     AutomaticCacheInterface__sinit = 1;
     return 0;
 }

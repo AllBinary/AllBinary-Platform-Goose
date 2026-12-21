@@ -19,7 +19,7 @@
 // jabstract InputAutomationModuleServiceInterface getInputAutomationModuleInterfaceArray_0
 var InputAutomationModuleServiceInterface__sinit: i64 = 0;
 recursive fn InputAutomationModuleServiceInterface__clinit() -> i64 {
-    if InputAutomationModuleServiceInterface__sinit != 0 { return 0; }
+    if jexc != 0 || InputAutomationModuleServiceInterface__sinit != 0 { return 0; }
     InputAutomationModuleServiceInterface__sinit = 1;
     return 0;
 }

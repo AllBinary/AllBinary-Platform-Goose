@@ -18,22 +18,26 @@
 // jclass ValidatorFactory extends Object
 var ValidatorFactory__sinit: i64 = 0;
 recursive fn ValidatorFactory__clinit() -> i64 {
-    if ValidatorFactory__sinit != 0 { return 0; }
+    if jexc != 0 || ValidatorFactory__sinit != 0 { return 0; }
     ValidatorFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ValidatorFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ValidatorFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ValidatorFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ValidatorFactory__new_0() -> i64 {
     ValidatorFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ValidatorFactory, jsize_ValidatorFactory);
     ValidatorFactory__init_0(this);
     if jexc != 0 { return 0; }

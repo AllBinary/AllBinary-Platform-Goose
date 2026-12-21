@@ -18,29 +18,34 @@
 // jclass BoundsChangeEvent extends AllBinaryEventObject
 var BoundsChangeEvent__sinit: i64 = 0;
 recursive fn BoundsChangeEvent__clinit() -> i64 {
-    if BoundsChangeEvent__sinit != 0 { return 0; }
+    if jexc != 0 || BoundsChangeEvent__sinit != 0 { return 0; }
     BoundsChangeEvent__sinit = 1;
     AllBinaryEventObject__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BoundsChangeEvent__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BoundsChangeEvent__init_1(this: i64, p_rectangle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rectangle: i64 = p_rectangle;
         AllBinaryEventObject__init_1(this, l_rectangle);
         if jexc != 0 { return 0; }
         BoundsChangeEvent__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BoundsChangeEvent__new_1(p_rectangle: i64) -> i64 {
     BoundsChangeEvent__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BoundsChangeEvent, jsize_BoundsChangeEvent);
     BoundsChangeEvent__init_1(this, p_rectangle);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BoundsChangeEvent__m_getRectangle_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getSource_0(this);
     return 0;
 }

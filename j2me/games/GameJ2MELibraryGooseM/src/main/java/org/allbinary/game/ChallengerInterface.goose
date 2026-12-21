@@ -11,7 +11,7 @@
 // jabstract ChallengerInterface setWinner_1
 var ChallengerInterface__sinit: i64 = 0;
 recursive fn ChallengerInterface__clinit() -> i64 {
-    if ChallengerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ChallengerInterface__sinit != 0 { return 0; }
     ChallengerInterface__sinit = 1;
     return 0;
 }

@@ -26,7 +26,7 @@
 // jabstract HealthInterface addListener_1
 var HealthInterface__sinit: i64 = 0;
 recursive fn HealthInterface__clinit() -> i64 {
-    if HealthInterface__sinit != 0 { return 0; }
+    if jexc != 0 || HealthInterface__sinit != 0 { return 0; }
     HealthInterface__sinit = 1;
     return 0;
 }

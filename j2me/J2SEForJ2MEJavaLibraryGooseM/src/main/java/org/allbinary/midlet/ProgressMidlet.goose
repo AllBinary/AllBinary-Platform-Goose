@@ -19,19 +19,22 @@
 // jfield ProgressMidlet abeClientInformation
 var ProgressMidlet__sinit: i64 = 0;
 recursive fn ProgressMidlet__clinit() -> i64 {
-    if ProgressMidlet__sinit != 0 { return 0; }
+    if jexc != 0 || ProgressMidlet__sinit != 0 { return 0; }
     ProgressMidlet__sinit = 1;
     AllBinaryMidlet__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ProgressMidlet__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ProgressMidlet__init_1(this: i64, p_clientInformationFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_clientInformationFactory: i64 = p_clientInformationFactory;
     AllBinaryMidlet__init_0(this);
     if jexc != 0 { return 0; }
     ProgressMidlet__initFields(this);
+    if jexc != 0 { return 0; }
         jm_preInit_0(this);
         if jexc != 0 { return 0; }
         ProgressMidlet__uset_abeClientInformation(this, jm_getInstance_0(l_clientInformationFactory));
@@ -40,15 +43,18 @@ recursive fn ProgressMidlet__init_1(this: i64, p_clientInformationFactory: i64) 
 }
 recursive fn ProgressMidlet__new_1(p_clientInformationFactory: i64) -> i64 {
     ProgressMidlet__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ProgressMidlet, jsize_ProgressMidlet);
     ProgressMidlet__init_1(this, p_clientInformationFactory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ProgressMidlet__m_preInit_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ProgressMidlet__m_exitProgress_1__pZ(this: i64, p_isProgress: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_isProgress: i64 = p_isProgress;
         var l_processor: i64 = jm_getExitInstance_1__hO(MidletExitProcessorFactory__s_getInstance_0(), this);
         if jexc != 0 { return 0; }
@@ -64,7 +70,7 @@ recursive fn ProgressMidlet__m_exitProgress_1__pZ(this: i64, p_isProgress: i64) 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str("exit"), l_e);
+            jm_put_4__hSOSO(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str("exit"), l_e);
             if jexc != 0 { return 0; }
             loop {
                 jm_process_0(l_processor);
@@ -74,7 +80,7 @@ recursive fn ProgressMidlet__m_exitProgress_1__pZ(this: i64, p_isProgress: i64) 
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e2: i64 = jexc;
                 jexc = 0;
-                jm_put_4__hSOSU(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str("exit"), l_e);
+                jm_put_4__hSOSO(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str("exit"), l_e);
                 if jexc != 0 { return 0; }
             }
             if jexc != 0 { return 0; }

@@ -19,9 +19,10 @@
 // jfield NullCompleteMotionGestureReceiver logUtil
 var NullCompleteMotionGestureReceiver__sinit: i64 = 0;
 recursive fn NullCompleteMotionGestureReceiver__clinit() -> i64 {
-    if NullCompleteMotionGestureReceiver__sinit != 0 { return 0; }
+    if jexc != 0 || NullCompleteMotionGestureReceiver__sinit != 0 { return 0; }
     NullCompleteMotionGestureReceiver__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullCompleteMotionGestureReceiver__initFields(this: i64) -> i64 {
@@ -30,9 +31,11 @@ recursive fn NullCompleteMotionGestureReceiver__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NullCompleteMotionGestureReceiver__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     NullCompleteMotionGestureReceiver__initFields(this);
+    if jexc != 0 { return 0; }
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
         jm_putF_3__hSOS(NullCompleteMotionGestureReceiver__uget_logUtil(this), jr_str("Null Gesture Reciever"), this, jgetf_CONSTRUCTOR(l_commonStrings));
@@ -41,12 +44,14 @@ recursive fn NullCompleteMotionGestureReceiver__init_0(this: i64) -> i64 {
 }
 recursive fn NullCompleteMotionGestureReceiver__new_0() -> i64 {
     NullCompleteMotionGestureReceiver__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NullCompleteMotionGestureReceiver, jsize_NullCompleteMotionGestureReceiver);
     NullCompleteMotionGestureReceiver__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO(this: i64, p_list: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_list: i64 = p_list;
     return 0;
 }

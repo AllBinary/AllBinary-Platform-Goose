@@ -19,9 +19,10 @@
 // jfield ImageCaptionIndexedAnimationFactory animationFactoryImageScaleUtil animationFactorySpriteScaleUtil captionImage spriteMovieImage frameWidth frameHeight captionDx captionDy dx dy time soundInterface scaleProperties animationBehaviorFactory
 var ImageCaptionIndexedAnimationFactory__sinit: i64 = 0;
 recursive fn ImageCaptionIndexedAnimationFactory__clinit() -> i64 {
-    if ImageCaptionIndexedAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || ImageCaptionIndexedAnimationFactory__sinit != 0 { return 0; }
     ImageCaptionIndexedAnimationFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageCaptionIndexedAnimationFactory__initFields(this: i64) -> i64 {
@@ -34,6 +35,7 @@ recursive fn ImageCaptionIndexedAnimationFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageCaptionIndexedAnimationFactory__init_11(this: i64, p_captionImage: i64, p_spriteMovieImage: i64, p_soundInterface: i64, p_frameWidth: i64, p_frameHeight: i64, p_captionDx: i64, p_captionDy: i64, p_dx: i64, p_dy: i64, p_time: i64, p_animationBehaviorFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_captionImage: i64 = p_captionImage;
     var l_spriteMovieImage: i64 = p_spriteMovieImage;
     var l_soundInterface: i64 = p_soundInterface;
@@ -48,7 +50,10 @@ recursive fn ImageCaptionIndexedAnimationFactory__init_11(this: i64, p_captionIm
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageCaptionIndexedAnimationFactory__initFields(this);
-        if jt(jb(l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0())) {
+    if jexc != 0 { return 0; }
+        let jcond_N77595: i64 = jb(l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N77595) {
             ForcedLogUtil__s_log_2__hSO(jr_str("Using default AnimationBehaviorFactory with IndexedAnimationFactory"), this);
             if jexc != 0 { return 0; }
         }
@@ -67,12 +72,14 @@ recursive fn ImageCaptionIndexedAnimationFactory__init_11(this: i64, p_captionIm
 }
 recursive fn ImageCaptionIndexedAnimationFactory__new_11(p_captionImage: i64, p_spriteMovieImage: i64, p_soundInterface: i64, p_frameWidth: i64, p_frameHeight: i64, p_captionDx: i64, p_captionDy: i64, p_dx: i64, p_dy: i64, p_time: i64, p_animationBehaviorFactory: i64) -> i64 {
     ImageCaptionIndexedAnimationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageCaptionIndexedAnimationFactory, jsize_ImageCaptionIndexedAnimationFactory);
     ImageCaptionIndexedAnimationFactory__init_11(this, p_captionImage, p_spriteMovieImage, p_soundInterface, p_frameWidth, p_frameHeight, p_captionDx, p_captionDy, p_dx, p_dy, p_time, p_animationBehaviorFactory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_instanceId: i64 = p_instanceId;
         var l_scaledImage: i64 = jm_createImage_5__hOIIII(ImageCaptionIndexedAnimationFactory__uget_animationFactoryImageScaleUtil(this), ImageCaptionIndexedAnimationFactory__uget_captionImage(this), jm_getWidth_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jm_getHeight_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)));
         if jexc != 0 { return 0; }
@@ -92,6 +99,7 @@ recursive fn ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI(this: i64,
     return 0;
 }
 recursive fn ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_scaleProperties: i64 = p_scaleProperties;
         ImageCaptionIndexedAnimationFactory__uset_scaleProperties(this, l_scaleProperties);
     return 0;

@@ -19,7 +19,7 @@
 // jabstract ProfileActionScriptItemInterface process_1
 var ProfileActionScriptItemInterface__sinit: i64 = 0;
 recursive fn ProfileActionScriptItemInterface__clinit() -> i64 {
-    if ProfileActionScriptItemInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ProfileActionScriptItemInterface__sinit != 0 { return 0; }
     ProfileActionScriptItemInterface__sinit = 1;
     return 0;
 }

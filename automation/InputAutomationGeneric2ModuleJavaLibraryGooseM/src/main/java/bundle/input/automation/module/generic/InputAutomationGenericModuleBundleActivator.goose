@@ -18,31 +18,36 @@
 // jclass InputAutomationGenericModuleBundleActivator extends InputAutomationModuleBundleActivator
 var InputAutomationGenericModuleBundleActivator__sinit: i64 = 0;
 recursive fn InputAutomationGenericModuleBundleActivator__clinit() -> i64 {
-    if InputAutomationGenericModuleBundleActivator__sinit != 0 { return 0; }
+    if jexc != 0 || InputAutomationGenericModuleBundleActivator__sinit != 0 { return 0; }
     InputAutomationGenericModuleBundleActivator__sinit = 1;
     InputAutomationModuleBundleActivator__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputAutomationGenericModuleBundleActivator__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InputAutomationGenericModuleBundleActivator__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     InputAutomationModuleBundleActivator__init_0(this);
     if jexc != 0 { return 0; }
     InputAutomationGenericModuleBundleActivator__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputAutomationGenericModuleBundleActivator__new_0() -> i64 {
     InputAutomationGenericModuleBundleActivator__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InputAutomationGenericModuleBundleActivator, jsize_InputAutomationGenericModuleBundleActivator);
     InputAutomationGenericModuleBundleActivator__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InputAutomationGenericModuleBundleActivator__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_inputAutomationGenericModuleServiceFactory: i64 = InputAutomationGenericModuleServiceFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_setInputAutomationModuleInterface_1__hU(this, jm_getInputAutomationModuleInterfaceArray_0(l_inputAutomationGenericModuleServiceFactory));
+        jm_setInputAutomationModuleInterface_1__hA(this, jm_getInputAutomationModuleInterfaceArray_0(l_inputAutomationGenericModuleServiceFactory));
         if jexc != 0 { return 0; }
         jm_setServiceFactory_1__hO(this, l_inputAutomationGenericModuleServiceFactory);
         if jexc != 0 { return 0; }

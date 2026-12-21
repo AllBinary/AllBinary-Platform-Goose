@@ -19,9 +19,10 @@
 // jfield RTSLayerInfoPaintable initUpdatePaintable
 var RTSLayerInfoPaintable__sinit: i64 = 0;
 recursive fn RTSLayerInfoPaintable__clinit() -> i64 {
-    if RTSLayerInfoPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || RTSLayerInfoPaintable__sinit != 0 { return 0; }
     RTSLayerInfoPaintable__sinit = 1;
     InitUpdatePaintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerInfoPaintable__initFields(this: i64) -> i64 {
@@ -30,35 +31,42 @@ recursive fn RTSLayerInfoPaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RTSLayerInfoPaintable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     InitUpdatePaintable__init_0(this);
     if jexc != 0 { return 0; }
     RTSLayerInfoPaintable__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerInfoPaintable__new_0() -> i64 {
     RTSLayerInfoPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RTSLayerInfoPaintable, jsize_RTSLayerInfoPaintable);
     RTSLayerInfoPaintable__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RTSLayerInfoPaintable__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_update_0(RTSLayerInfoPaintable__uget_initUpdatePaintable(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerInfoPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_paint_1__hO(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO(this: i64, p_hudPaintable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hudPaintable: i64 = p_hudPaintable;
         RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable);
     return 0;
 }
 recursive fn RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO(this: i64, p_hudPaintable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hudPaintable: i64 = p_hudPaintable;
         jm_updateSelectionInfo_0(l_hudPaintable);
         if jexc != 0 { return 0; }

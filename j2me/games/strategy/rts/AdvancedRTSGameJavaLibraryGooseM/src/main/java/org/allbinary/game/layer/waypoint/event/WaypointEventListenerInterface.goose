@@ -18,7 +18,7 @@
 // jabstract WaypointEventListenerInterface onWaypointEvent_1
 var WaypointEventListenerInterface__sinit: i64 = 0;
 recursive fn WaypointEventListenerInterface__clinit() -> i64 {
-    if WaypointEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || WaypointEventListenerInterface__sinit != 0 { return 0; }
     WaypointEventListenerInterface__sinit = 1;
     return 0;
 }

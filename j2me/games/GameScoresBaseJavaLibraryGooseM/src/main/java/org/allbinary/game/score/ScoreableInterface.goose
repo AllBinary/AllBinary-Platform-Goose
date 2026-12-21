@@ -21,7 +21,7 @@
 // jabstract ScoreableInterface removePoints_1
 var ScoreableInterface__sinit: i64 = 0;
 recursive fn ScoreableInterface__clinit() -> i64 {
-    if ScoreableInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ScoreableInterface__sinit != 0 { return 0; }
     ScoreableInterface__sinit = 1;
     return 0;
 }

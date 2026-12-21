@@ -22,7 +22,7 @@
 // jabstract GeographicMapCellPositionAreaInterface update_1
 var GeographicMapCellPositionAreaInterface__sinit: i64 = 0;
 recursive fn GeographicMapCellPositionAreaInterface__clinit() -> i64 {
-    if GeographicMapCellPositionAreaInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GeographicMapCellPositionAreaInterface__sinit != 0 { return 0; }
     GeographicMapCellPositionAreaInterface__sinit = 1;
     return 0;
 }

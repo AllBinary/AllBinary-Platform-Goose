@@ -19,7 +19,7 @@
 // jabstract DemoGameMidletJs createDemoGameCanvasRunnableInterface_0
 var DemoGameMidletJs__sinit: i64 = 0;
 recursive fn DemoGameMidletJs__clinit() -> i64 {
-    if DemoGameMidletJs__sinit != 0 { return 0; }
+    if jexc != 0 || DemoGameMidletJs__sinit != 0 { return 0; }
     DemoGameMidletJs__sinit = 1;
     return 0;
 }

@@ -19,36 +19,40 @@
 // jfield RTSLayerTextAnimation image text myFontProcessor fontHeight
 var RTSLayerTextAnimation__sinit: i64 = 0;
 recursive fn RTSLayerTextAnimation__clinit() -> i64 {
-    if RTSLayerTextAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || RTSLayerTextAnimation__sinit != 0 { return 0; }
     RTSLayerTextAnimation__sinit = 1;
     Animation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerTextAnimation__initFields(this: i64) -> i64 {
     RTSLayerTextAnimation__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
     if jexc != 0 { return 0; }
     RTSLayerTextAnimation__uset_fontHeight(this, 0);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RTSLayerTextAnimation__init_2(this: i64, p_text: i64, p_image: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_text: i64 = p_text;
     var l_image: i64 = p_image;
     Animation__init_0(this);
     if jexc != 0 { return 0; }
     RTSLayerTextAnimation__initFields(this);
+    if jexc != 0 { return 0; }
         RTSLayerTextAnimation__uset_text(this, l_text);
         RTSLayerTextAnimation__uset_image(this, l_image);
     return 0;
 }
 recursive fn RTSLayerTextAnimation__new_2(p_text: i64, p_image: i64) -> i64 {
     RTSLayerTextAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RTSLayerTextAnimation, jsize_RTSLayerTextAnimation);
     RTSLayerTextAnimation__init_2(this, p_text, p_image);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RTSLayerTextAnimation__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -59,6 +63,7 @@ recursive fn RTSLayerTextAnimation__m_updateMeasurement_1__pO(this: i64, p_graph
     return 0;
 }
 recursive fn RTSLayerTextAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

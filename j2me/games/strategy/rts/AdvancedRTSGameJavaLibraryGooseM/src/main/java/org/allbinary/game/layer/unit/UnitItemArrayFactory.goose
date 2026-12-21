@@ -20,12 +20,13 @@
 var UnitItemArrayFactory__sinit: i64 = 0;
 var UnitItemArrayFactory__sv_ITEMS: i64 = 0;
 recursive fn UnitItemArrayFactory__sget_ITEMS() -> i64 { UnitItemArrayFactory__clinit(); return UnitItemArrayFactory__sv_ITEMS; }
-recursive fn UnitItemArrayFactory__sset_ITEMS(v: i64) -> i64 { UnitItemArrayFactory__clinit(); UnitItemArrayFactory__sv_ITEMS = v; return v; }
+recursive fn UnitItemArrayFactory__sset_ITEMS(v: i64) -> i64 { UnitItemArrayFactory__clinit(); if jexc != 0 { return 0; } UnitItemArrayFactory__sv_ITEMS = v; return v; }
 recursive fn UnitItemArrayFactory__clinit() -> i64 {
-    if UnitItemArrayFactory__sinit != 0 { return 0; }
+    if jexc != 0 || UnitItemArrayFactory__sinit != 0 { return 0; }
     UnitItemArrayFactory__sinit = 1;
     Object__clinit();
-    UnitItemArrayFactory__sv_ITEMS = jgetf_CUSTOM_ITEM_ARRAY(CustomItemUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jgetf_CUSTOM_ITEM_ARRAY(CustomItemUtil__s_getInstance_0()); if jexc != 0 { return 0; } UnitItemArrayFactory__sv_ITEMS = jv; }
     return 0;
 }
 recursive fn UnitItemArrayFactory__initFields(this: i64) -> i64 {
@@ -36,34 +37,40 @@ recursive fn UnitItemArrayFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UnitItemArrayFactory__init_1(this: i64, p_resources: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_resources: i64 = p_resources;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     UnitItemArrayFactory__initFields(this);
+    if jexc != 0 { return 0; }
         UnitItemArrayFactory__uset_resources(this, l_resources);
     return 0;
 }
 recursive fn UnitItemArrayFactory__new_1(p_resources: i64) -> i64 {
     UnitItemArrayFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UnitItemArrayFactory, jsize_UnitItemArrayFactory);
     UnitItemArrayFactory__init_1(this, p_resources);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UnitItemArrayFactory__m_createFlagItem_2__pOO(this: i64, p_flagResources: i64, p_layerInterfaceFactoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_flagResources: i64 = p_flagResources;
     var l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
         var l_name: i64 = jgetf_NAME(l_flagResources);
+        if jexc != 0 { return 0; }
         var l_index: i64 = jm_indexOf_1__hS(l_name, jgetf_SPACE(UnitItemArrayFactory__uget_commonSeps(this)));
         if jexc != 0 { return 0; }
         if jt(jb(l_index >= 0)) {
-            l_name = jm_substring_1__hI(l_name, l_index);
+            jasg(l_name, jm_substring_1__hI(l_name, l_index));
             if jexc != 0 { return 0; }
         }
         return jm_createNamedFlagItem_3__hOSO(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface);
     return 0;
 }
 recursive fn UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(this: i64, p_flagResources: i64, p_name: i64, p_layerInterfaceFactoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_flagResources: i64 = p_flagResources;
     var l_name: i64 = p_name;
     var l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
@@ -77,25 +84,31 @@ recursive fn UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(this: i64, p_fl
     return 0;
 }
 recursive fn UnitItemArrayFactory__m_getItems_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return UnitItemArrayFactory__sget_ITEMS();
     return 0;
 }
 recursive fn UnitItemArrayFactory__m_getResources_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return UnitItemArrayFactory__uget_resources(this);
     return 0;
 }
 recursive fn UnitItemArrayFactory__m_indexOf_1__pO(this: i64, p_basicGameResources: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicGameResources: i64 = p_basicGameResources;
         if true {
             var l_index: i64 = ji(jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1);
-            var jfirst_N79045 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N79194 = true;
             loop {
-                if !jfirst_N79045 {
+                if !jfirst_N79194 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N79045 = false;
+                jfirst_N79194 = false;
                 if !jt(jb(l_index >= 0)) { break; }
-            if jt(jb(jr_aget(UnitItemArrayFactory__uget_resources(this), l_index) == l_basicGameResources)) {
+            let jcond_N79202: i64 = jb(jr_aget(UnitItemArrayFactory__uget_resources(this), l_index) == l_basicGameResources);
+            if jexc != 0 { break; }
+            if jt(jcond_N79202) {
                 return l_index;
             }
             }

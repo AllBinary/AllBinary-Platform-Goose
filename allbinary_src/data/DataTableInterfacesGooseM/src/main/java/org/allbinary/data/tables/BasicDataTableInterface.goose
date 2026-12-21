@@ -20,7 +20,7 @@
 // jabstract BasicDataTableInterface dropTable_0
 var BasicDataTableInterface__sinit: i64 = 0;
 recursive fn BasicDataTableInterface__clinit() -> i64 {
-    if BasicDataTableInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BasicDataTableInterface__sinit != 0 { return 0; }
     BasicDataTableInterface__sinit = 1;
     return 0;
 }

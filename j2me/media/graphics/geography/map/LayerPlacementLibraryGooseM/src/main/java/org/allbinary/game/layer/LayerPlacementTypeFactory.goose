@@ -20,12 +20,13 @@
 var LayerPlacementTypeFactory__sinit: i64 = 0;
 var LayerPlacementTypeFactory__sv_instance: i64 = 0;
 recursive fn LayerPlacementTypeFactory__sget_instance() -> i64 { LayerPlacementTypeFactory__clinit(); return LayerPlacementTypeFactory__sv_instance; }
-recursive fn LayerPlacementTypeFactory__sset_instance(v: i64) -> i64 { LayerPlacementTypeFactory__clinit(); LayerPlacementTypeFactory__sv_instance = v; return v; }
+recursive fn LayerPlacementTypeFactory__sset_instance(v: i64) -> i64 { LayerPlacementTypeFactory__clinit(); if jexc != 0 { return 0; } LayerPlacementTypeFactory__sv_instance = v; return v; }
 recursive fn LayerPlacementTypeFactory__clinit() -> i64 {
-    if LayerPlacementTypeFactory__sinit != 0 { return 0; }
+    if jexc != 0 || LayerPlacementTypeFactory__sinit != 0 { return 0; }
     LayerPlacementTypeFactory__sinit = 1;
     Object__clinit();
-    LayerPlacementTypeFactory__sv_instance = LayerPlacementTypeFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = LayerPlacementTypeFactory__new_0(); if jexc != 0 { return 0; } LayerPlacementTypeFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn LayerPlacementTypeFactory__initFields(this: i64) -> i64 {
@@ -42,12 +43,14 @@ recursive fn LayerPlacementTypeFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LayerPlacementTypeFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return LayerPlacementTypeFactory__initFields(this);
 }
 recursive fn LayerPlacementTypeFactory__new_0() -> i64 {
     LayerPlacementTypeFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LayerPlacementTypeFactory, jsize_LayerPlacementTypeFactory);
     LayerPlacementTypeFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -55,6 +58,7 @@ recursive fn LayerPlacementTypeFactory__new_0() -> i64 {
 }
 recursive fn LayerPlacementTypeFactory__s_getInstance_0() -> i64 {
     LayerPlacementTypeFactory__clinit();
+    if jexc != 0 { return 0; }
         return LayerPlacementTypeFactory__sget_instance();
     return 0;
 }

@@ -18,22 +18,26 @@
 // jclass RectangleCollisionUtil extends Object
 var RectangleCollisionUtil__sinit: i64 = 0;
 recursive fn RectangleCollisionUtil__clinit() -> i64 {
-    if RectangleCollisionUtil__sinit != 0 { return 0; }
+    if jexc != 0 || RectangleCollisionUtil__sinit != 0 { return 0; }
     RectangleCollisionUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RectangleCollisionUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RectangleCollisionUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RectangleCollisionUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RectangleCollisionUtil__new_0() -> i64 {
     RectangleCollisionUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RectangleCollisionUtil, jsize_RectangleCollisionUtil);
     RectangleCollisionUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,9 +45,12 @@ recursive fn RectangleCollisionUtil__new_0() -> i64 {
 }
 recursive fn RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint(p_rectangle: i64, p_point: i64) -> i64 {
     RectangleCollisionUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_rectangle: i64 = p_rectangle;
     var l_point: i64 = p_point;
-        if jt(jb(((jt(jb(jm_getX_0(l_point) > (ji(jgetf_x(l_rectangle) + jm_getWidth_0(l_rectangle))))) || jt(jb(jm_getY_0(l_point) > (ji(jgetf_y(l_rectangle) + jm_getHeight_0(l_rectangle)))))) || jt(jb(jm_getX_0(l_point) < jgetf_x(l_rectangle)))) || jt(jb(jm_getY_0(l_point) < jgetf_y(l_rectangle))))) {
+        let jcond_N66358: i64 = jb(((jt(jb(jf(jl2d(jm_getX_0(l_point))) > jf((jd(jf(jl2d(jgetf_x(l_rectangle))) + jf(jm_getWidth_0(l_rectangle))))))) || jt(jb(jf(jl2d(jm_getY_0(l_point))) > jf((jd(jf(jl2d(jgetf_y(l_rectangle))) + jf(jm_getHeight_0(l_rectangle)))))))) || jt(jb(jm_getX_0(l_point) < jgetf_x(l_rectangle)))) || jt(jb(jm_getY_0(l_point) < jgetf_y(l_rectangle))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66358) {
             return 0;
         } else {
             return 1;
@@ -52,6 +59,7 @@ recursive fn RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint(p_r
 }
 recursive fn RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle(p_rectangle1: i64, p_rectangle2: i64) -> i64 {
     RectangleCollisionUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_rectangle1: i64 = p_rectangle1;
     var l_rectangle2: i64 = p_rectangle2;
         return RectangleCollisionUtil__s_isCollision_8__hIIIIIIII(jgetf_x(l_rectangle1), jgetf_y(l_rectangle1), ji(jgetf_x(l_rectangle1) + jgetf_width(l_rectangle1)), ji(jgetf_y(l_rectangle1) + jgetf_height(l_rectangle1)), jgetf_x(l_rectangle2), jgetf_y(l_rectangle2), ji(jgetf_x(l_rectangle2) + jgetf_width(l_rectangle2)), ji(jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2)));
@@ -59,6 +67,7 @@ recursive fn RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle(
 }
 recursive fn RectangleCollisionUtil__s_isCollision_8__pIIIIIIII(p_rectX1: i64, p_rectY1: i64, p_rectX2: i64, p_rectY2: i64, p_rect2X1: i64, p_rect2Y1: i64, p_rect2X2: i64, p_rect2Y2: i64) -> i64 {
     RectangleCollisionUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_rectX1: i64 = p_rectX1;
     var l_rectY1: i64 = p_rectY1;
     var l_rectX2: i64 = p_rectX2;

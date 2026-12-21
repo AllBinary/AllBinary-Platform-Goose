@@ -24,7 +24,7 @@
 // jabstract InventoryEntityInterface update_1
 var InventoryEntityInterface__sinit: i64 = 0;
 recursive fn InventoryEntityInterface__clinit() -> i64 {
-    if InventoryEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || InventoryEntityInterface__sinit != 0 { return 0; }
     InventoryEntityInterface__sinit = 1;
     return 0;
 }

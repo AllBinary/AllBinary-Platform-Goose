@@ -20,12 +20,13 @@
 var BasicPaymentTypeUtil__sinit: i64 = 0;
 var BasicPaymentTypeUtil__sv_instance: i64 = 0;
 recursive fn BasicPaymentTypeUtil__sget_instance() -> i64 { BasicPaymentTypeUtil__clinit(); return BasicPaymentTypeUtil__sv_instance; }
-recursive fn BasicPaymentTypeUtil__sset_instance(v: i64) -> i64 { BasicPaymentTypeUtil__clinit(); BasicPaymentTypeUtil__sv_instance = v; return v; }
+recursive fn BasicPaymentTypeUtil__sset_instance(v: i64) -> i64 { BasicPaymentTypeUtil__clinit(); if jexc != 0 { return 0; } BasicPaymentTypeUtil__sv_instance = v; return v; }
 recursive fn BasicPaymentTypeUtil__clinit() -> i64 {
-    if BasicPaymentTypeUtil__sinit != 0 { return 0; }
+    if jexc != 0 || BasicPaymentTypeUtil__sinit != 0 { return 0; }
     BasicPaymentTypeUtil__sinit = 1;
     Object__clinit();
-    BasicPaymentTypeUtil__sv_instance = BasicPaymentTypeUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = BasicPaymentTypeUtil__new_0(); if jexc != 0 { return 0; } BasicPaymentTypeUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn BasicPaymentTypeUtil__initFields(this: i64) -> i64 {
@@ -35,44 +36,52 @@ recursive fn BasicPaymentTypeUtil__initFields(this: i64) -> i64 {
 }
 recursive fn BasicPaymentTypeUtil__s_getInstance_0() -> i64 {
     BasicPaymentTypeUtil__clinit();
+    if jexc != 0 { return 0; }
         return BasicPaymentTypeUtil__sget_instance();
     return 0;
 }
 recursive fn BasicPaymentTypeUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicPaymentTypeUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicPaymentTypeUtil__new_0() -> i64 {
     BasicPaymentTypeUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicPaymentTypeUtil, jsize_BasicPaymentTypeUtil);
     BasicPaymentTypeUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicPaymentTypeUtil__m_add_1__pO(this: i64, p_paymentType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_paymentType: i64 = p_paymentType;
         jm_add_1__hO(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicPaymentTypeUtil__m_get_1__pS(this: i64, p_paymentTypeString: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_paymentTypeString: i64 = p_paymentTypeString;
         var l_size: i64 = jm_size_0(BasicPaymentTypeUtil__uget_paymentTypeVector(this));
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N67760 = true;
+            var jfirst_N67783 = true;
             loop {
-                if !jfirst_N67760 {
+                if !jfirst_N67783 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N67760 = false;
+                jfirst_N67783 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_paymentType: i64 = jm_get_1__hI(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_i);
             if jexc != 0 { break; }
-            if jt(jb(jm_compareTo_1__hS(jm_getName_0(l_paymentType), l_paymentTypeString) == 0)) {
+            let jcond_N67871: i64 = jb(jm_compareTo_1__hS(jm_getName_0(l_paymentType), l_paymentTypeString) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N67871) {
                 return l_paymentType;
             }
             }
@@ -83,11 +92,13 @@ recursive fn BasicPaymentTypeUtil__m_get_1__pS(this: i64, p_paymentTypeString: i
     return 0;
 }
 recursive fn BasicPaymentTypeUtil__m_isContain_1__pO(this: i64, p_paymentType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_paymentType: i64 = p_paymentType;
         return jm_contains_1__hO(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType);
     return 0;
 }
 recursive fn BasicPaymentTypeUtil__m_difference_1__pO(this: i64, p_a_PaymentTypeVector: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_a_PaymentTypeVector: i64 = p_a_PaymentTypeVector;
         var l_diff: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
@@ -95,16 +106,18 @@ recursive fn BasicPaymentTypeUtil__m_difference_1__pO(this: i64, p_a_PaymentType
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N68228 = true;
+            var jfirst_N68303 = true;
             loop {
-                if !jfirst_N68228 {
+                if !jfirst_N68303 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N68228 = false;
+                jfirst_N68303 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_paymentType: i64 = jm_get_1__hI(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_i);
             if jexc != 0 { break; }
-            if jt(jnot(jm_contains_1__hO(l_a_PaymentTypeVector, l_paymentType))) {
+            let jcond_N68391: i64 = jnot(jm_contains_1__hO(l_a_PaymentTypeVector, l_paymentType));
+            if jexc != 0 { break; }
+            if jt(jcond_N68391) {
                 jm_add_1__hO(l_diff, l_paymentType);
             if jexc != 0 { break; }
             }

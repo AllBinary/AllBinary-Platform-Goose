@@ -19,7 +19,7 @@
 // jabstract ImageComparisonResultsListener onImageComparisonResultsEvent_1
 var ImageComparisonResultsListener__sinit: i64 = 0;
 recursive fn ImageComparisonResultsListener__clinit() -> i64 {
-    if ImageComparisonResultsListener__sinit != 0 { return 0; }
+    if jexc != 0 || ImageComparisonResultsListener__sinit != 0 { return 0; }
     ImageComparisonResultsListener__sinit = 1;
     return 0;
 }

@@ -19,9 +19,10 @@
 // jfield Intermission enabled timeElapsedHelper intermissionEnableListener
 var Intermission__sinit: i64 = 0;
 recursive fn Intermission__clinit() -> i64 {
-    if Intermission__sinit != 0 { return 0; }
+    if jexc != 0 || Intermission__sinit != 0 { return 0; }
     Intermission__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Intermission__initFields(this: i64) -> i64 {
@@ -32,31 +33,39 @@ recursive fn Intermission__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Intermission__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Intermission__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Intermission__new_0() -> i64 {
     Intermission__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Intermission, jsize_Intermission);
     Intermission__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Intermission__m_setListener_1__pO(this: i64, p_enableListener: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_enableListener: i64 = p_enableListener;
         Intermission__uset_intermissionEnableListener(this, l_enableListener);
     return 0;
 }
 recursive fn Intermission__m_getTimeDelayHelper_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Intermission__uget_timeElapsedHelper(this);
     return 0;
 }
 recursive fn Intermission__m_setEnabled_1__pZ(this: i64, p_enabled: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_enabled: i64 = p_enabled;
         Intermission__uset_enabled(this, l_enabled);
-        if jt(jm_isEnabled_0(this)) {
+        let jcond_N66462: i64 = jm_isEnabled_0(this);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66462) {
             jm_setStartTimeTNT_0(jm_getTimeDelayHelper_0(this));
             if jexc != 0 { return 0; }
         }
@@ -65,6 +74,7 @@ recursive fn Intermission__m_setEnabled_1__pZ(this: i64, p_enabled: i64) -> i64 
     return 0;
 }
 recursive fn Intermission__m_isEnabled_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Intermission__uget_enabled(this);
     return 0;
 }

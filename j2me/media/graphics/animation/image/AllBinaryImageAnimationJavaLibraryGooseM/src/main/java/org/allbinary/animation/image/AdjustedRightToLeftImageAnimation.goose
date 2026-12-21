@@ -19,15 +19,17 @@
 // jfield AdjustedRightToLeftImageAnimation dx dy
 var AdjustedRightToLeftImageAnimation__sinit: i64 = 0;
 recursive fn AdjustedRightToLeftImageAnimation__clinit() -> i64 {
-    if AdjustedRightToLeftImageAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || AdjustedRightToLeftImageAnimation__sinit != 0 { return 0; }
     AdjustedRightToLeftImageAnimation__sinit = 1;
     RightToLeftImageAnimation__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdjustedRightToLeftImageAnimation__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AdjustedRightToLeftImageAnimation__init_4(this: i64, p_image: i64, p_dx: i64, p_dy: i64, p_animationBehavior: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
@@ -35,18 +37,21 @@ recursive fn AdjustedRightToLeftImageAnimation__init_4(this: i64, p_image: i64, 
         RightToLeftImageAnimation__init_2(this, l_image, l_animationBehavior);
         if jexc != 0 { return 0; }
         AdjustedRightToLeftImageAnimation__initFields(this);
+        if jexc != 0 { return 0; }
         jm_init_2__hII(this, l_dx, l_dy);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdjustedRightToLeftImageAnimation__new_4(p_image: i64, p_dx: i64, p_dy: i64, p_animationBehavior: i64) -> i64 {
     AdjustedRightToLeftImageAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdjustedRightToLeftImageAnimation, jsize_AdjustedRightToLeftImageAnimation);
     AdjustedRightToLeftImageAnimation__init_4(this, p_image, p_dx, p_dy, p_animationBehavior);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdjustedRightToLeftImageAnimation__m_init_2__pII(this: i64, p_dx: i64, p_dy: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_dx: i64 = p_dx;
     var l_dy: i64 = p_dy;
         AdjustedRightToLeftImageAnimation__uset_dx(this, l_dx);
@@ -54,6 +59,7 @@ recursive fn AdjustedRightToLeftImageAnimation__m_init_2__pII(this: i64, p_dx: i
     return 0;
 }
 recursive fn AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

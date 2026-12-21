@@ -19,9 +19,10 @@
 // jfield StraightMultiProjectileWeaponPart weaponLayerCircularStaticPool total noDecimalTrigTable
 var StraightMultiProjectileWeaponPart__sinit: i64 = 0;
 recursive fn StraightMultiProjectileWeaponPart__clinit() -> i64 {
-    if StraightMultiProjectileWeaponPart__sinit != 0 { return 0; }
+    if jexc != 0 || StraightMultiProjectileWeaponPart__sinit != 0 { return 0; }
     StraightMultiProjectileWeaponPart__sinit = 1;
     BasicWeaponPart__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StraightMultiProjectileWeaponPart__initFields(this: i64) -> i64 {
@@ -31,12 +32,14 @@ recursive fn StraightMultiProjectileWeaponPart__initFields(this: i64) -> i64 {
 }
 recursive fn StraightMultiProjectileWeaponPart__s_createStraightMultiProjectileWeaponPart_2__pOO(p_animationInterface: i64, p_weaponLayerCircularStaticPool: i64) -> i64 {
     StraightMultiProjectileWeaponPart__clinit();
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
     var l_weaponLayerCircularStaticPool: i64 = p_weaponLayerCircularStaticPool;
         return StraightMultiProjectileWeaponPart__new_7(l_animationInterface, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER(), l_weaponLayerCircularStaticPool, 2, WeaponProperties__sget_NULL_WEAPON_PROPERTIES(), NoScoreable__s_getInstance_0(), RelativeRelationship__sget_NULL_RELATIVE_RELATIONSHIP());
     return 0;
 }
 recursive fn StraightMultiProjectileWeaponPart__init_7(this: i64, p_animationInterface: i64, p_sourceLayerInterface: i64, p_weaponLayerCircularStaticPool: i64, p_total: i64, p_weaponProperties: i64, p_scoreableInterface: i64, p_relativeRelationship: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
     var l_weaponLayerCircularStaticPool: i64 = p_weaponLayerCircularStaticPool;
@@ -47,18 +50,21 @@ recursive fn StraightMultiProjectileWeaponPart__init_7(this: i64, p_animationInt
         BasicWeaponPart__init_5(this, l_animationInterface, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship);
         if jexc != 0 { return 0; }
         StraightMultiProjectileWeaponPart__initFields(this);
+        if jexc != 0 { return 0; }
         StraightMultiProjectileWeaponPart__uset_total(this, l_total);
         StraightMultiProjectileWeaponPart__uset_weaponLayerCircularStaticPool(this, l_weaponLayerCircularStaticPool);
     return 0;
 }
 recursive fn StraightMultiProjectileWeaponPart__new_7(p_animationInterface: i64, p_sourceLayerInterface: i64, p_weaponLayerCircularStaticPool: i64, p_total: i64, p_weaponProperties: i64, p_scoreableInterface: i64, p_relativeRelationship: i64) -> i64 {
     StraightMultiProjectileWeaponPart__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StraightMultiProjectileWeaponPart, jsize_StraightMultiProjectileWeaponPart);
     StraightMultiProjectileWeaponPart__init_7(this, p_animationInterface, p_sourceLayerInterface, p_weaponLayerCircularStaticPool, p_total, p_weaponProperties, p_scoreableInterface, p_relativeRelationship);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this: i64, p_allbinaryLayerManager: i64, p_angle: i64, p_otherAngle: i64, p_weaponProperties: i64, p_scoreableInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
@@ -79,23 +85,26 @@ recursive fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this: i
         var l_beamY: i64 = 0;
         var l_weaponLayer: i64 = 0;
         var l_increment: i64 = jidiv(l_reducedWidth, (ji(StraightMultiProjectileWeaponPart__uget_total(this) - 1)));
+        if jexc != 0 { return 0; }
         var l_next: i64 = ji(0 - l_halfWidth);
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74375 = true;
+            var jfirst_N74469 = true;
             loop {
-                if !jfirst_N74375 {
+                if !jfirst_N74469 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74375 = false;
+                jfirst_N74469 = false;
                 if !jt(jb(l_index < StraightMultiProjectileWeaponPart__uget_total(this))) { break; }
-            l_sine = (jlmul(l_next, jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle)));
+            jasg(l_sine, (jlmul(l_next, jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle))));
             if jexc != 0 { break; }
-            l_beamX = ji((jldiv(l_sine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this)))));
-            l_cosine = (jlmul(l_next, jm_cos_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle)));
+            jasg(l_beamX, ji((jldiv(l_sine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this))))));
             if jexc != 0 { break; }
-            l_beamY = ji(0 - ji((jldiv(l_cosine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this))))));
-            l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji(l_x + l_beamX), ji(l_y + l_beamY), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
+            jasg(l_cosine, (jlmul(l_next, jm_cos_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle))));
+            if jexc != 0 { break; }
+            jasg(l_beamY, ji(0 - ji((jldiv(l_cosine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this)))))));
+            if jexc != 0 { break; }
+            jasg(l_weaponLayer, jm_getInstanceWeaponLayer_8__hOIIIIIOO(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji(l_x + l_beamX), ji(l_y + l_beamY), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface));
             if jexc != 0 { break; }
             jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
             if jexc != 0 { break; }

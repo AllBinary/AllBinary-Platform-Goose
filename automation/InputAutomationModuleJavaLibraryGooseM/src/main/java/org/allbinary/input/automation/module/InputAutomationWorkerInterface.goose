@@ -18,7 +18,7 @@
 // jinterface InputAutomationWorkerInterface
 var InputAutomationWorkerInterface__sinit: i64 = 0;
 recursive fn InputAutomationWorkerInterface__clinit() -> i64 {
-    if InputAutomationWorkerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || InputAutomationWorkerInterface__sinit != 0 { return 0; }
     InputAutomationWorkerInterface__sinit = 1;
     return 0;
 }

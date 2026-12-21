@@ -20,34 +20,38 @@
 var PathFindingNodeCostInfoData__sinit: i64 = 0;
 var PathFindingNodeCostInfoData__sv_instance: i64 = 0;
 recursive fn PathFindingNodeCostInfoData__sget_instance() -> i64 { PathFindingNodeCostInfoData__clinit(); return PathFindingNodeCostInfoData__sv_instance; }
-recursive fn PathFindingNodeCostInfoData__sset_instance(v: i64) -> i64 { PathFindingNodeCostInfoData__clinit(); PathFindingNodeCostInfoData__sv_instance = v; return v; }
+recursive fn PathFindingNodeCostInfoData__sset_instance(v: i64) -> i64 { PathFindingNodeCostInfoData__clinit(); if jexc != 0 { return 0; } PathFindingNodeCostInfoData__sv_instance = v; return v; }
 recursive fn PathFindingNodeCostInfoData__clinit() -> i64 {
-    if PathFindingNodeCostInfoData__sinit != 0 { return 0; }
+    if jexc != 0 || PathFindingNodeCostInfoData__sinit != 0 { return 0; }
     PathFindingNodeCostInfoData__sinit = 1;
     Object__clinit();
-    PathFindingNodeCostInfoData__sv_instance = PathFindingNodeCostInfoData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = PathFindingNodeCostInfoData__new_0(); if jexc != 0 { return 0; } PathFindingNodeCostInfoData__sv_instance = jv; }
     return 0;
 }
 recursive fn PathFindingNodeCostInfoData__initFields(this: i64) -> i64 {
     PathFindingNodeCostInfoData__uset_MAX_TOTAL_COST(this, Integer__sget_MAX_VALUE());
-    if jexc != 0 { return 0; }
     PathFindingNodeCostInfoData__uset_MAX_NODE_COST(this, jidiv(Integer__sget_MAX_VALUE(), 10000));
     if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PathFindingNodeCostInfoData__s_getInstance_0() -> i64 {
     PathFindingNodeCostInfoData__clinit();
+    if jexc != 0 { return 0; }
         return PathFindingNodeCostInfoData__sget_instance();
     return 0;
 }
 recursive fn PathFindingNodeCostInfoData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PathFindingNodeCostInfoData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PathFindingNodeCostInfoData__new_0() -> i64 {
     PathFindingNodeCostInfoData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PathFindingNodeCostInfoData, jsize_PathFindingNodeCostInfoData);
     PathFindingNodeCostInfoData__init_0(this);
     if jexc != 0 { return 0; }

@@ -19,15 +19,17 @@
 // jfield NumberStringHud primitiveLongUtil prependString PREPEND_STRING value max offset valueString valueTotalDigits
 var NumberStringHud__sinit: i64 = 0;
 recursive fn NumberStringHud__clinit() -> i64 {
-    if NumberStringHud__sinit != 0 { return 0; }
+    if jexc != 0 || NumberStringHud__sinit != 0 { return 0; }
     NumberStringHud__sinit = 1;
     BasicHud__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NumberStringHud__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NumberStringHud__init_6(this: i64, p_prependString: i64, p_max: i64, p_location: i64, p_direction: i64, p_bufferZone: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_prependString: i64 = p_prependString;
     var l_max: i64 = p_max;
     var l_location: i64 = p_location;
@@ -37,6 +39,7 @@ recursive fn NumberStringHud__init_6(this: i64, p_prependString: i64, p_max: i64
         BasicHud__init_4(this, l_location, l_direction, l_bufferZone, l_basicColor);
         if jexc != 0 { return 0; }
         NumberStringHud__initFields(this);
+        if jexc != 0 { return 0; }
         NumberStringHud__uset_prependString(this, l_prependString);
         NumberStringHud__uset_PREPEND_STRING(this, jm_toCharArray_0(l_prependString));
         if jexc != 0 { return 0; }
@@ -54,12 +57,14 @@ recursive fn NumberStringHud__init_6(this: i64, p_prependString: i64, p_max: i64
 }
 recursive fn NumberStringHud__new_6(p_prependString: i64, p_max: i64, p_location: i64, p_direction: i64, p_bufferZone: i64, p_basicColor: i64) -> i64 {
     NumberStringHud__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NumberStringHud, jsize_NumberStringHud);
     NumberStringHud__init_6(this, p_prependString, p_max, p_location, p_direction, p_bufferZone, p_basicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NumberStringHud__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -70,16 +75,19 @@ recursive fn NumberStringHud__m_updateMeasurement_1__pO(this: i64, p_graphics: i
     return 0;
 }
 recursive fn NumberStringHud__m_get_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return NumberStringHud__uget_value(this);
     return 0;
 }
 recursive fn NumberStringHud__m_add_1__pI(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         jm_set_1__hI(this, ji(NumberStringHud__uget_value(this) + l_value));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NumberStringHud__m_set_1__pI(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         NumberStringHud__uset_value(this, l_value);
         if jt(jb(NumberStringHud__uget_value(this) > NumberStringHud__uget_max(this))) {
@@ -92,18 +100,21 @@ recursive fn NumberStringHud__m_set_1__pI(this: i64, p_value: i64) -> i64 {
     return 0;
 }
 recursive fn NumberStringHud__m_reduce_1__pI(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         jm_set_1__hI(this, ji(NumberStringHud__uget_value(this) - l_value));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NumberStringHud__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, NumberStringHud__uget_PREPEND_STRING(this), 0, jr_alen(NumberStringHud__uget_PREPEND_STRING(this)), NumberStringHud__uget_valueString(this), 0, NumberStringHud__uget_valueTotalDigits(this), NumberStringHud__uget_offset(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NumberStringHud__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -111,9 +122,10 @@ recursive fn NumberStringHud__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x:
         if jexc != 0 { return 0; }
         var l_charArray: i64 = NumberStringHud__uget_PREPEND_STRING(this);
         var l_len: i64 = jr_alen(NumberStringHud__uget_PREPEND_STRING(this));
+        if jexc != 0 { return 0; }
         var l_charArray2: i64 = NumberStringHud__uget_valueString(this);
         var l_len2: i64 = NumberStringHud__uget_valueTotalDigits(this);
-        jm_setBasicColorP_2__hOU(NumberStringHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
+        jm_setBasicColorP_2__hOO(NumberStringHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
         if jexc != 0 { return 0; }
         jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0);
         if jexc != 0 { return 0; }
@@ -122,6 +134,7 @@ recursive fn NumberStringHud__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x:
     return 0;
 }
 recursive fn NumberStringHud__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     return 0;
 }

@@ -18,9 +18,10 @@
 // jfield FakeLayerManager geographicMapInterfaceArray cachedGeographicMapCellTypes
 var FakeLayerManager__sinit: i64 = 0;
 recursive fn FakeLayerManager__clinit() -> i64 {
-    if FakeLayerManager__sinit != 0 { return 0; }
+    if jexc != 0 || FakeLayerManager__sinit != 0 { return 0; }
     FakeLayerManager__sinit = 1;
     AllBinaryGameLayerManager__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FakeLayerManager__initFields(this: i64) -> i64 {
@@ -31,24 +32,29 @@ recursive fn FakeLayerManager__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FakeLayerManager__init_1(this: i64, p_gameInfo: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameInfo: i64 = p_gameInfo;
         AllBinaryGameLayerManager__init_3(this, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()), l_gameInfo);
         if jexc != 0 { return 0; }
         FakeLayerManager__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FakeLayerManager__new_1(p_gameInfo: i64) -> i64 {
     FakeLayerManager__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FakeLayerManager, jsize_FakeLayerManager);
     FakeLayerManager__init_1(this, p_gameInfo);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FakeLayerManager__m_getGeographicMapInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return FakeLayerManager__uget_geographicMapInterfaceArray(this);
     return 0;
 }
 recursive fn FakeLayerManager__m_setGeographicMapInterface_1__pA(this: i64, p_geographicMapInterfaceArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
         FakeLayerManager__uset_geographicMapInterfaceArray(this, l_geographicMapInterfaceArray);
         FakeLayerManager__uset_cachedGeographicMapCellTypes(this, jr_newArray(jr_alen(FakeLayerManager__uget_geographicMapInterfaceArray(this))));
@@ -56,6 +62,7 @@ recursive fn FakeLayerManager__m_setGeographicMapInterface_1__pA(this: i64, p_ge
     return 0;
 }
 recursive fn FakeLayerManager__m_geographicMapCellTypeArray_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return FakeLayerManager__uget_cachedGeographicMapCellTypes(this);
     return 0;
 }

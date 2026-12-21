@@ -19,30 +19,35 @@
 // jfield FormPlayerGameInputProcessor playerGameInputCompositeInterface
 var FormPlayerGameInputProcessor__sinit: i64 = 0;
 recursive fn FormPlayerGameInputProcessor__clinit() -> i64 {
-    if FormPlayerGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || FormPlayerGameInputProcessor__sinit != 0 { return 0; }
     FormPlayerGameInputProcessor__sinit = 1;
     Processor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FormPlayerGameInputProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FormPlayerGameInputProcessor__init_1(this: i64, p_playerGameInputCompositeInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_playerGameInputCompositeInterface: i64 = p_playerGameInputCompositeInterface;
     Processor__init_0(this);
     if jexc != 0 { return 0; }
     FormPlayerGameInputProcessor__initFields(this);
+    if jexc != 0 { return 0; }
         FormPlayerGameInputProcessor__uset_playerGameInputCompositeInterface(this, l_playerGameInputCompositeInterface);
     return 0;
 }
 recursive fn FormPlayerGameInputProcessor__new_1(p_playerGameInputCompositeInterface: i64) -> i64 {
     FormPlayerGameInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FormPlayerGameInputProcessor, jsize_FormPlayerGameInputProcessor);
     FormPlayerGameInputProcessor__init_1(this, p_playerGameInputCompositeInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FormPlayerGameInputProcessor__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_update_0(jm_getPlayerGameInput_0(FormPlayerGameInputProcessor__uget_playerGameInputCompositeInterface(this)));
         if jexc != 0 { return 0; }
     return 0;

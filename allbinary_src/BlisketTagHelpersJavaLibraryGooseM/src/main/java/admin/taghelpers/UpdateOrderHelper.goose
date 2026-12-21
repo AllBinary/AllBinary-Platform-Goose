@@ -19,9 +19,10 @@
 // jfield UpdateOrderHelper logUtil request entryId orderId userName storeName shipDate orderDate transDate cancelDate status paymentMethod name type expiration number encryption billingName billingStreet billingCity billingState billingCode billingCountry shippingName shippingStreet shippingCity shippingState shippingCode shippingCountry shippingMethodName subTotal shippingCost tax total special userComment userCancelComment storeComment storeCancelComment
 var UpdateOrderHelper__sinit: i64 = 0;
 recursive fn UpdateOrderHelper__clinit() -> i64 {
-    if UpdateOrderHelper__sinit != 0 { return 0; }
+    if jexc != 0 || UpdateOrderHelper__sinit != 0 { return 0; }
     UpdateOrderHelper__sinit = 1;
     TagHelper__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpdateOrderHelper__initFields(this: i64) -> i64 {
@@ -30,11 +31,13 @@ recursive fn UpdateOrderHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UpdateOrderHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
     TagHelper__init_0(this);
     if jexc != 0 { return 0; }
     UpdateOrderHelper__initFields(this);
+    if jexc != 0 { return 0; }
         UpdateOrderHelper__uset_request(this, jm_getRequest_0(l_pageContext));
         if jexc != 0 { return 0; }
         jm_getFormData_0(this);
@@ -43,12 +46,14 @@ recursive fn UpdateOrderHelper__init_2(this: i64, p_hashMap: i64, p_pageContext:
 }
 recursive fn UpdateOrderHelper__new_2(p_hashMap: i64, p_pageContext: i64) -> i64 {
     UpdateOrderHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UpdateOrderHelper, jsize_UpdateOrderHelper);
     UpdateOrderHelper__init_2(this, p_hashMap, p_pageContext);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UpdateOrderHelper__m_getFormData_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         UpdateOrderHelper__uset_entryId(this, jm_getParameter_1__hS(UpdateOrderHelper__uget_request(this), jgetf_ID(EntryData__s_getInstance_0())));
         if jexc != 0 { return 0; }
         UpdateOrderHelper__uset_orderId(this, jm_getParameter_1__hS(UpdateOrderHelper__uget_request(this), OrderData__sget_ID()));
@@ -109,7 +114,7 @@ recursive fn UpdateOrderHelper__m_getFormData_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         UpdateOrderHelper__uset_shippingCost(this, jm_getParameter_1__hS(UpdateOrderHelper__uget_request(this), OrderHistoryData__sget_SHIPPINGCOST()));
         if jexc != 0 { return 0; }
-        UpdateOrderHelper__uset_tax(this, jm_getParameter_1__hU(UpdateOrderHelper__uget_request(this), OrderHistoryData__sget_TAX()));
+        UpdateOrderHelper__uset_tax(this, jm_getParameter_1__hS(UpdateOrderHelper__uget_request(this), OrderHistoryData__sget_TAX()));
         if jexc != 0 { return 0; }
         UpdateOrderHelper__uset_total(this, jm_getParameter_1__hS(UpdateOrderHelper__uget_request(this), OrderHistoryData__sget_TOTAL()));
         if jexc != 0 { return 0; }
@@ -126,6 +131,7 @@ recursive fn UpdateOrderHelper__m_getFormData_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn UpdateOrderHelper__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_success: i64 = jr_str("Successful update");
             var l_orderHashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
@@ -188,7 +194,7 @@ recursive fn UpdateOrderHelper__m_update_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_put_2__hSS(l_orderHashMap, OrderHistoryData__sget_SHIPPINGCOST(), UpdateOrderHelper__uget_shippingCost(this));
             if jexc != 0 { break; }
-            jm_put_2__hUS(l_orderHashMap, OrderHistoryData__sget_TAX(), UpdateOrderHelper__uget_tax(this));
+            jm_put_2__hSS(l_orderHashMap, OrderHistoryData__sget_TAX(), UpdateOrderHelper__uget_tax(this));
             if jexc != 0 { break; }
             jm_put_2__hSS(l_orderHashMap, OrderHistoryData__sget_TOTAL(), UpdateOrderHelper__uget_total(this));
             if jexc != 0 { break; }
@@ -206,7 +212,9 @@ recursive fn UpdateOrderHelper__m_update_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_update_2__hOO(OrderHistoryEntityFactory__s_getInstance_0(), l_whereHashMap, l_orderHashMap);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N77408: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N77408) {
                 jm_putF_3__hSOS(UpdateOrderHelper__uget_logUtil(this), l_success, this, jr_str("update()"));
                 if jexc != 0 { break; }
             }
@@ -217,8 +225,10 @@ recursive fn UpdateOrderHelper__m_update_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to update order table");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(UpdateOrderHelper__uget_logUtil(this), jgetf_EXCEPTION(UpdateOrderHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
+            let jcond_N77585: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N77585) {
+                jm_put_4__hSOSO(UpdateOrderHelper__uget_logUtil(this), jgetf_EXCEPTION(UpdateOrderHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;

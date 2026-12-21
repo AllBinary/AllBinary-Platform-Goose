@@ -19,7 +19,7 @@
 // jabstract DestroyedEventListenerInterface onDestroyed_1
 var DestroyedEventListenerInterface__sinit: i64 = 0;
 recursive fn DestroyedEventListenerInterface__clinit() -> i64 {
-    if DestroyedEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || DestroyedEventListenerInterface__sinit != 0 { return 0; }
     DestroyedEventListenerInterface__sinit = 1;
     return 0;
 }

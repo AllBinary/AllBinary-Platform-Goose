@@ -19,9 +19,10 @@
 // jfield TrackingEvent layerInterface
 var TrackingEvent__sinit: i64 = 0;
 recursive fn TrackingEvent__clinit() -> i64 {
-    if TrackingEvent__sinit != 0 { return 0; }
+    if jexc != 0 || TrackingEvent__sinit != 0 { return 0; }
     TrackingEvent__sinit = 1;
     AllBinaryEventObject__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TrackingEvent__initFields(this: i64) -> i64 {
@@ -30,11 +31,15 @@ recursive fn TrackingEvent__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TrackingEvent__init_1(this: i64, p_allBinaryLayerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryLayerInterface: i64 = p_allBinaryLayerInterface;
         AllBinaryEventObject__init_1(this, l_allBinaryLayerInterface);
         if jexc != 0 { return 0; }
         TrackingEvent__initFields(this);
-        if jt(jb(l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0())) {
+        if jexc != 0 { return 0; }
+        let jcond_N69160: i64 = jb(l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69160) {
             jm_setLayerInterface_1__hO(this, l_allBinaryLayerInterface);
             if jexc != 0 { return 0; }
         }
@@ -42,32 +47,38 @@ recursive fn TrackingEvent__init_1(this: i64, p_allBinaryLayerInterface: i64) ->
 }
 recursive fn TrackingEvent__new_1(p_allBinaryLayerInterface: i64) -> i64 {
     TrackingEvent__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TrackingEvent, jsize_TrackingEvent);
     TrackingEvent__init_1(this, p_allBinaryLayerInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TrackingEvent__m_init_1__pO(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         jm_setSource_1__hO(this, l_anyType);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TrackingEvent__m_getLayerInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TrackingEvent__uget_layerInterface(this);
     return 0;
 }
 recursive fn TrackingEvent__m_setLayerInterface_1__pO(this: i64, p_layerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerInterface: i64 = p_layerInterface;
         TrackingEvent__uset_layerInterface(this, l_layerInterface);
     return 0;
 }
 recursive fn TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this: i64, p_layerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerInterface: i64 = p_layerInterface;
         TrackingEvent__uset_layerInterface(this, l_layerInterface);
     return 0;
 }
 recursive fn TrackingEvent__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str("TrackingEvent: \n"));

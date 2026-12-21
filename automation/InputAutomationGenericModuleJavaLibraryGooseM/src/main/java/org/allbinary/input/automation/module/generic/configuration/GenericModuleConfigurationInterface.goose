@@ -20,7 +20,7 @@
 // jabstract GenericModuleConfigurationInterface setSelectedGenericProfile_1
 var GenericModuleConfigurationInterface__sinit: i64 = 0;
 recursive fn GenericModuleConfigurationInterface__clinit() -> i64 {
-    if GenericModuleConfigurationInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GenericModuleConfigurationInterface__sinit != 0 { return 0; }
     GenericModuleConfigurationInterface__sinit = 1;
     return 0;
 }

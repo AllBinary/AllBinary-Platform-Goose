@@ -19,9 +19,10 @@
 // jfield BasicItem logUtil commonStrings basicItemData itemId number inBaskets weight enabled newOrUsed summary distributor idUsedByDistributor producedBy productionDate startProductionDate description keywords category type smallImage mediumImage largeImage price comment customs downloads groups options permissions specials downloadable timeEntered lastModified
 var BasicItem__sinit: i64 = 0;
 recursive fn BasicItem__clinit() -> i64 {
-    if BasicItem__sinit != 0 { return 0; }
+    if jexc != 0 || BasicItem__sinit != 0 { return 0; }
     BasicItem__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicItem__initFields(this: i64) -> i64 {
@@ -34,11 +35,15 @@ recursive fn BasicItem__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicItem__init_1(this: i64, p_itemHashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_itemHashMap: i64 = p_itemHashMap;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicItem__initFields(this);
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N74362: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N74362) {
             jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str("Constructor(HashMap)"));
             if jexc != 0 { return 0; }
         }
@@ -70,7 +75,7 @@ recursive fn BasicItem__init_1(this: i64, p_itemHashMap: i64) -> i64 {
         if jexc != 0 { return 0; }
         BasicItem__uset_keywords(this, jm_get_1__hS(l_itemHashMap, jgetf_KEYWORDS(BasicItem__uget_basicItemData(this))));
         if jexc != 0 { return 0; }
-        BasicItem__uset_category(this, jm_get_1__hU(l_itemHashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this))));
+        BasicItem__uset_category(this, jm_get_1__hS(l_itemHashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this))));
         if jexc != 0 { return 0; }
         BasicItem__uset_type(this, jm_get_1__hS(l_itemHashMap, jgetf_TYPE(BasicItem__uget_basicItemData(this))));
         if jexc != 0 { return 0; }
@@ -90,7 +95,7 @@ recursive fn BasicItem__init_1(this: i64, p_itemHashMap: i64) -> i64 {
         if jexc != 0 { return 0; }
         BasicItem__uset_customs(this, jm_get_1__hS(l_itemHashMap, jgetf_CUSTOMS(BasicItem__uget_basicItemData(this))));
         if jexc != 0 { return 0; }
-        jm_setDownloads_1__hO(this, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this))));
+        jm_setDownloads_1__hS(this, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this))));
         if jexc != 0 { return 0; }
         BasicItem__uset_groups(this, jm_get_1__hS(l_itemHashMap, jgetf_GROUPS(BasicItem__uget_basicItemData(this))));
         if jexc != 0 { return 0; }
@@ -104,16 +109,21 @@ recursive fn BasicItem__init_1(this: i64, p_itemHashMap: i64) -> i64 {
 }
 recursive fn BasicItem__new_1(p_itemHashMap: i64) -> i64 {
     BasicItem__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicItem, jsize_BasicItem);
     BasicItem__init_1(this, p_itemHashMap);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicItem__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicItem__initFields(this);
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N76916: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N76916) {
             jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicItem__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
@@ -156,133 +166,162 @@ recursive fn BasicItem__init_0(this: i64) -> i64 {
 }
 recursive fn BasicItem__new_0() -> i64 {
     BasicItem__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicItem, jsize_BasicItem);
     BasicItem__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicItem__m_setId_1__pS(this: i64, p_itemId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_itemId: i64 = p_itemId;
         BasicItem__uset_itemId(this, l_itemId);
     return 0;
 }
 recursive fn BasicItem__m_setNumber_1__pS(this: i64, p_number: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_number: i64 = p_number;
         BasicItem__uset_number(this, l_number);
     return 0;
 }
 recursive fn BasicItem__m_setInBaskets_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_inBaskets(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setWeight_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_weight(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setNewOrUsed_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_newOrUsed(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setSummary_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_summary(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setDistributor_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_distributor(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setIdUsedByDistributor_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_idUsedByDistributor(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setProducedBy_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_producedBy(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setProductionDate_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_productionDate(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setStartProductionDate_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_startProductionDate(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setDescription_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_description(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setKeywords_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_keywords(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setCategory_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_category(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setType_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_type(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setSmallImage_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_smallImage(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setMediumImage_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_mediumImage(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setLargeImage_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_largeImage(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setTimeEntered_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_timeEntered(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setLastModified_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_lastModified(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setPrice_1__pO(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_price(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setComment_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_comment(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setCustoms_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_customs(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setDownloads_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_downloads(this, l_value);
-        if jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), BasicItem__uget_downloads(this)))) {
+        let jcond_N79931: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), BasicItem__uget_downloads(this)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N79931) {
             var l_downloadInteger: i64 = Integer__s_valueOfString_1(BasicItem__uget_downloads(this));
             if jexc != 0 { return 0; }
-            if jt(jb(jm_intValue_0(l_downloadInteger) != 0)) {
+            let jcond_N80055: i64 = jb(jm_intValue_0(l_downloadInteger) != 0);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N80055) {
                 jm_setDownloadable_1__hZ(this, 1);
                 if jexc != 0 { return 0; }
             }
@@ -290,156 +329,193 @@ recursive fn BasicItem__m_setDownloads_1__pS(this: i64, p_value: i64) -> i64 {
     return 0;
 }
 recursive fn BasicItem__m_setGroups_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_groups(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setOptions_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_options(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setPermissions_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_permissions(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setSpecials_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_specials(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_setEnabled_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         BasicItem__uset_enabled(this, l_value);
     return 0;
 }
 recursive fn BasicItem__m_getId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_itemId(this);
     return 0;
 }
 recursive fn BasicItem__m_getNumber_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_number(this);
     return 0;
 }
 recursive fn BasicItem__m_getInBaskets_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_inBaskets(this);
     return 0;
 }
 recursive fn BasicItem__m_getWeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_weight(this);
     return 0;
 }
 recursive fn BasicItem__m_getNewOrUsed_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_newOrUsed(this);
     return 0;
 }
 recursive fn BasicItem__m_getSummary_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_summary(this);
     return 0;
 }
 recursive fn BasicItem__m_getDistributor_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_distributor(this);
     return 0;
 }
 recursive fn BasicItem__m_getIdUsedByDistributor_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_idUsedByDistributor(this);
     return 0;
 }
 recursive fn BasicItem__m_getProducedBy_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_producedBy(this);
     return 0;
 }
 recursive fn BasicItem__m_getProductionDate_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_productionDate(this);
     return 0;
 }
 recursive fn BasicItem__m_getStartProductionDate_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_startProductionDate(this);
     return 0;
 }
 recursive fn BasicItem__m_getDescription_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_description(this);
     return 0;
 }
 recursive fn BasicItem__m_getKeywords_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_keywords(this);
     return 0;
 }
 recursive fn BasicItem__m_getCategory_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_category(this);
     return 0;
 }
 recursive fn BasicItem__m_getType_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_type(this);
     return 0;
 }
 recursive fn BasicItem__m_getSmallImage_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_smallImage(this);
     return 0;
 }
 recursive fn BasicItem__m_getMediumImage_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_mediumImage(this);
     return 0;
 }
 recursive fn BasicItem__m_getLargeImage_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_largeImage(this);
     return 0;
 }
 recursive fn BasicItem__m_getTimeEntered_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_timeEntered(this);
     return 0;
 }
 recursive fn BasicItem__m_getLastModified_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_lastModified(this);
     return 0;
 }
 recursive fn BasicItem__m_getPrice_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_price(this);
     return 0;
 }
 recursive fn BasicItem__m_getComment_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_comment(this);
     return 0;
 }
 recursive fn BasicItem__m_getCustoms_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_customs(this);
     return 0;
 }
 recursive fn BasicItem__m_getDownloads_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_downloads(this);
     return 0;
 }
 recursive fn BasicItem__m_getGroups_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_groups(this);
     return 0;
 }
 recursive fn BasicItem__m_getOptions_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_options(this);
     return 0;
 }
 recursive fn BasicItem__m_getPermissions_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_permissions(this);
     return 0;
 }
 recursive fn BasicItem__m_getSpecials_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_specials(this);
     return 0;
 }
 recursive fn BasicItem__m_setDownloadable_1__pZ(this: i64, p_downloadable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_downloadable: i64 = p_downloadable;
         BasicItem__uset_downloadable(this, l_downloadable);
     return 0;
 }
 recursive fn BasicItem__m_isDownloadable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_downloadable(this);
     return 0;
 }
 recursive fn BasicItem__m_getEnabled_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicItem__uget_enabled(this);
     return 0;
 }
 recursive fn BasicItem__m_getTotal_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_itemTotal: i64 = Money__new_1(BasicItem__uget_price(this));
         if jexc != 0 { return 0; }
         jm_multiply_1__hI(l_itemTotal, jm_intValue_0(Integer__new_1(BasicItem__uget_number(this))));
@@ -448,7 +524,10 @@ recursive fn BasicItem__m_getTotal_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicItem__m_toHashMap_0(this: i64) -> i64 {
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N82210: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N82210) {
             jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str("toHashMap"));
             if jexc != 0 { return 0; }
         }
@@ -482,7 +561,7 @@ recursive fn BasicItem__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, jgetf_KEYWORDS(BasicItem__uget_basicItemData(this)), BasicItem__uget_keywords(this));
         if jexc != 0 { return 0; }
-        jm_put_2__hUS(l_hashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this)), BasicItem__uget_category(this));
+        jm_put_2__hSS(l_hashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this)), BasicItem__uget_category(this));
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, jgetf_TYPE(BasicItem__uget_basicItemData(this)), BasicItem__uget_type(this));
         if jexc != 0 { return 0; }
@@ -504,7 +583,7 @@ recursive fn BasicItem__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, jgetf_CUSTOMS(BasicItem__uget_basicItemData(this)), BasicItem__uget_customs(this));
         if jexc != 0 { return 0; }
-        jm_put_2__hSO(l_hashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this)), jm_getDownloads_0(this));
+        jm_put_2__hSS(l_hashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this)), jm_getDownloads_0(this));
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, jgetf_GROUPS(BasicItem__uget_basicItemData(this)), BasicItem__uget_groups(this));
         if jexc != 0 { return 0; }
@@ -518,7 +597,10 @@ recursive fn BasicItem__m_toHashMap_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicItem__m_toVector_0(this: i64) -> i64 {
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N84262: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N84262) {
             jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str("toVector"));
             if jexc != 0 { return 0; }
         }
@@ -556,11 +638,11 @@ recursive fn BasicItem__m_toVector_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_add_1__hS(l_values, BasicItem__uget_type(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(l_values, jm_getSmallImage_0(this));
+        jm_add_1__hS(l_values, jm_getSmallImage_0(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(l_values, jm_getMediumImage_0(this));
+        jm_add_1__hS(l_values, jm_getMediumImage_0(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(l_values, jm_getLargeImage_0(this));
+        jm_add_1__hS(l_values, jm_getLargeImage_0(this));
         if jexc != 0 { return 0; }
         var l_calendar: i64 = Calendar__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -576,7 +658,7 @@ recursive fn BasicItem__m_toVector_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_add_1__hS(l_values, BasicItem__uget_customs(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(l_values, jm_getDownloads_0(this));
+        jm_add_1__hS(l_values, jm_getDownloads_0(this));
         if jexc != 0 { return 0; }
         jm_add_1__hS(l_values, BasicItem__uget_groups(this));
         if jexc != 0 { return 0; }
@@ -590,6 +672,7 @@ recursive fn BasicItem__m_toVector_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicItem__m_getKey_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getId_0(this);
     return 0;
 }

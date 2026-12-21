@@ -20,7 +20,7 @@
 // jabstract InputAutomationRobotChangeListener onRemove_1
 var InputAutomationRobotChangeListener__sinit: i64 = 0;
 recursive fn InputAutomationRobotChangeListener__clinit() -> i64 {
-    if InputAutomationRobotChangeListener__sinit != 0 { return 0; }
+    if jexc != 0 || InputAutomationRobotChangeListener__sinit != 0 { return 0; }
     InputAutomationRobotChangeListener__sinit = 1;
     return 0;
 }

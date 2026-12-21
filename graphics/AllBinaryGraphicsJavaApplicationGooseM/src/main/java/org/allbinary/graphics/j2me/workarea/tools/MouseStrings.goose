@@ -20,25 +20,21 @@
 var MouseStrings__sinit: i64 = 0;
 var MouseStrings__sv_instance: i64 = 0;
 recursive fn MouseStrings__sget_instance() -> i64 { MouseStrings__clinit(); return MouseStrings__sv_instance; }
-recursive fn MouseStrings__sset_instance(v: i64) -> i64 { MouseStrings__clinit(); MouseStrings__sv_instance = v; return v; }
+recursive fn MouseStrings__sset_instance(v: i64) -> i64 { MouseStrings__clinit(); if jexc != 0 { return 0; } MouseStrings__sv_instance = v; return v; }
 recursive fn MouseStrings__clinit() -> i64 {
-    if MouseStrings__sinit != 0 { return 0; }
+    if jexc != 0 || MouseStrings__sinit != 0 { return 0; }
     MouseStrings__sinit = 1;
     Object__clinit();
-    MouseStrings__sv_instance = MouseStrings__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = MouseStrings__new_0(); if jexc != 0 { return 0; } MouseStrings__sv_instance = jv; }
     return 0;
 }
 recursive fn MouseStrings__initFields(this: i64) -> i64 {
     MouseStrings__uset_MOUSE_PRESSED(this, jr_str("mousePressed"));
-    if jexc != 0 { return 0; }
     MouseStrings__uset_MOUSE_RELEASED(this, jr_str("mouseReleased"));
-    if jexc != 0 { return 0; }
     MouseStrings__uset_MOUSE_CLICKED(this, jr_str("mouseClicked"));
-    if jexc != 0 { return 0; }
     MouseStrings__uset_MOUSE_DRAGGED(this, jr_str("mouseDragged"));
-    if jexc != 0 { return 0; }
     MouseStrings__uset_MOUSE_MOVED(this, jr_str("mouseMoved"));
-    if jexc != 0 { return 0; }
     MouseStrings__uset_MOUSE_PRESSED_LABEL(this, jr_concat(jr_str("MousePressed"), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())));
     if jexc != 0 { return 0; }
     MouseStrings__uset_MOUSE_RELEASED_LABEL(this, jr_concat(jr_str("MouseReleased"), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())));
@@ -52,12 +48,14 @@ recursive fn MouseStrings__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MouseStrings__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return MouseStrings__initFields(this);
 }
 recursive fn MouseStrings__new_0() -> i64 {
     MouseStrings__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MouseStrings, jsize_MouseStrings);
     MouseStrings__init_0(this);
     if jexc != 0 { return 0; }
@@ -65,6 +63,7 @@ recursive fn MouseStrings__new_0() -> i64 {
 }
 recursive fn MouseStrings__s_getInstance_0() -> i64 {
     MouseStrings__clinit();
+    if jexc != 0 { return 0; }
         return MouseStrings__sget_instance();
     return 0;
 }

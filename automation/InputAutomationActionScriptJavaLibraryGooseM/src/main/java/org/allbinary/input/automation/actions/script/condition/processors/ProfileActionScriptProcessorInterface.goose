@@ -18,7 +18,7 @@
 // jinterface ProfileActionScriptProcessorInterface extends CustomTreeNodeInterface DomNodeInterface MutableTreeNode ProfileActionScriptItemInterface
 var ProfileActionScriptProcessorInterface__sinit: i64 = 0;
 recursive fn ProfileActionScriptProcessorInterface__clinit() -> i64 {
-    if ProfileActionScriptProcessorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ProfileActionScriptProcessorInterface__sinit != 0 { return 0; }
     ProfileActionScriptProcessorInterface__sinit = 1;
     return 0;
 }

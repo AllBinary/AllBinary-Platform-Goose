@@ -18,21 +18,24 @@
 // jclass JNDIUtil extends Object
 var JNDIUtil__sinit: i64 = 0;
 recursive fn JNDIUtil__clinit() -> i64 {
-    if JNDIUtil__sinit != 0 { return 0; }
+    if jexc != 0 || JNDIUtil__sinit != 0 { return 0; }
     JNDIUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn JNDIUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn JNDIUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return JNDIUtil__initFields(this);
 }
 recursive fn JNDIUtil__new_0() -> i64 {
     JNDIUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_JNDIUtil, jsize_JNDIUtil);
     JNDIUtil__init_0(this);
     if jexc != 0 { return 0; }

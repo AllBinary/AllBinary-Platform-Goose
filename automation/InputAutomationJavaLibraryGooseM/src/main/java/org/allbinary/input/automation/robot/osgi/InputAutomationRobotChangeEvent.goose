@@ -19,35 +19,41 @@
 // jfield InputAutomationRobotChangeEvent inputAutomationRobotInterfaceWrapper
 var InputAutomationRobotChangeEvent__sinit: i64 = 0;
 recursive fn InputAutomationRobotChangeEvent__clinit() -> i64 {
-    if InputAutomationRobotChangeEvent__sinit != 0 { return 0; }
+    if jexc != 0 || InputAutomationRobotChangeEvent__sinit != 0 { return 0; }
     InputAutomationRobotChangeEvent__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputAutomationRobotChangeEvent__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InputAutomationRobotChangeEvent__init_1(this: i64, p_inputAutomationRobotInterfaceWrapper: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_inputAutomationRobotInterfaceWrapper: i64 = p_inputAutomationRobotInterfaceWrapper;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     InputAutomationRobotChangeEvent__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setInputAutomationRobotInterfaceWrapper_1__hO(this, l_inputAutomationRobotInterfaceWrapper);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputAutomationRobotChangeEvent__new_1(p_inputAutomationRobotInterfaceWrapper: i64) -> i64 {
     InputAutomationRobotChangeEvent__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InputAutomationRobotChangeEvent, jsize_InputAutomationRobotChangeEvent);
     InputAutomationRobotChangeEvent__init_1(this, p_inputAutomationRobotInterfaceWrapper);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InputAutomationRobotChangeEvent__m_getInputAutomationRobotInterfaceWrapper_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return InputAutomationRobotChangeEvent__uget_inputAutomationRobotInterfaceWrapper(this);
     return 0;
 }
 recursive fn InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO(this: i64, p_inputAutomationRobotInterfaceWrapper: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_inputAutomationRobotInterfaceWrapper: i64 = p_inputAutomationRobotInterfaceWrapper;
         InputAutomationRobotChangeEvent__uset_inputAutomationRobotInterfaceWrapper(this, l_inputAutomationRobotInterfaceWrapper);
     return 0;

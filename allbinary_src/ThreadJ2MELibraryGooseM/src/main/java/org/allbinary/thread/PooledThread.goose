@@ -19,9 +19,10 @@
 // jfield PooledThread logUtil commonStrings threadObjectUtil threadPool INTERRUPT_EXCEPTION
 var PooledThread__sinit: i64 = 0;
 recursive fn PooledThread__clinit() -> i64 {
-    if PooledThread__sinit != 0 { return 0; }
+    if jexc != 0 || PooledThread__sinit != 0 { return 0; }
     PooledThread__sinit = 1;
     Thread__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PooledThread__initFields(this: i64) -> i64 {
@@ -32,14 +33,15 @@ recursive fn PooledThread__initFields(this: i64) -> i64 {
     PooledThread__uset_threadObjectUtil(this, ThreadObjectUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     PooledThread__uset_INTERRUPT_EXCEPTION(this, jr_str("Exit InterruptedException"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PooledThread__init_1(this: i64, p_threadPool: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_threadPool: i64 = p_threadPool;
         Thread__init_1(this, jm_createName_0(l_threadPool));
         if jexc != 0 { return 0; }
         PooledThread__initFields(this);
+        if jexc != 0 { return 0; }
         jm_putF_3__hSOS(PooledThread__uget_logUtil(this), jgetf_CONSTRUCTOR(PooledThread__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(PooledThread__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
         PooledThread__uset_threadPool(this, l_threadPool);
@@ -47,20 +49,24 @@ recursive fn PooledThread__init_1(this: i64, p_threadPool: i64) -> i64 {
 }
 recursive fn PooledThread__new_1(p_threadPool: i64) -> i64 {
     PooledThread__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PooledThread, jsize_PooledThread);
     PooledThread__init_1(this, p_threadPool);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PooledThread__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_threadStarted_0(PooledThread__uget_threadPool(this));
         if jexc != 0 { return 0; }
         while jt(1) {
             var l_task2: i64 = jgetf_NULL_PRIORITY_RUNNABLE(PooledThread__uget_threadObjectUtil(this));
+            if jexc != 0 { break; }
             loop {
-                l_task2 = jm_getTask_0(PooledThread__uget_threadPool(this));
+                jasg(l_task2, jm_getTask_0(PooledThread__uget_threadPool(this)));
                 if jexc != 0 { break; }
                 jsetf_runningTask(PooledThread__uget_threadPool(this), 1);
+                if jexc != 0 { break; }
                 jm_startTask_1__hO(PooledThread__uget_threadPool(this), l_task2);
                 if jexc != 0 { break; }
                 break;
@@ -75,7 +81,9 @@ recursive fn PooledThread__m_run_0(this: i64) -> i64 {
                 break;
             }
             if jexc != 0 { break; }
-            if jt(jb(l_task2 == jgetf_NULL_PRIORITY_RUNNABLE(PooledThread__uget_threadObjectUtil(this)))) {
+            let jcond_N70354: i64 = jb(l_task2 == jgetf_NULL_PRIORITY_RUNNABLE(PooledThread__uget_threadObjectUtil(this)));
+            if jexc != 0 { break; }
+            if jt(jcond_N70354) {
                 break;
             }
             loop {
@@ -84,6 +92,7 @@ recursive fn PooledThread__m_run_0(this: i64) -> i64 {
                 jm_completedTask_1__hO(PooledThread__uget_threadPool(this), l_task2);
                 if jexc != 0 { break; }
                 jsetf_runningTask(PooledThread__uget_threadPool(this), 0);
+                if jexc != 0 { break; }
                 break;
             }
             if jexc != 0 && (jr_catch(jcid_Exception)) {
@@ -91,7 +100,7 @@ recursive fn PooledThread__m_run_0(this: i64) -> i64 {
                 jexc = 0;
                 var l_logUtil: i64 = LogUtil__s_getInstance_0();
                 if jexc != 0 { break; }
-                jm_put_4__hSOSU(l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task2))), this, jgetf_RUN(PooledThread__uget_commonStrings(this)), l_e);
+                jm_put_4__hSOSO(l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task2))), this, jgetf_RUN(PooledThread__uget_commonStrings(this)), l_e);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }

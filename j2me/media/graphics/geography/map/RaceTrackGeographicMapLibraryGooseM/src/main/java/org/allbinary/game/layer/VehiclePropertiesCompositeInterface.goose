@@ -19,7 +19,7 @@
 // jabstract VehiclePropertiesCompositeInterface getVehicleProperties_0
 var VehiclePropertiesCompositeInterface__sinit: i64 = 0;
 recursive fn VehiclePropertiesCompositeInterface__clinit() -> i64 {
-    if VehiclePropertiesCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || VehiclePropertiesCompositeInterface__sinit != 0 { return 0; }
     VehiclePropertiesCompositeInterface__sinit = 1;
     return 0;
 }

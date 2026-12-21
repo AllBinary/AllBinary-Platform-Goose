@@ -19,9 +19,10 @@
 // jfield TransformInfoRequestHelperFactory logUtil
 var TransformInfoRequestHelperFactory__sinit: i64 = 0;
 recursive fn TransformInfoRequestHelperFactory__clinit() -> i64 {
-    if TransformInfoRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInfoRequestHelperFactory__sinit != 0 { return 0; }
     TransformInfoRequestHelperFactory__sinit = 1;
     TagHelperFactory__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformInfoRequestHelperFactory__initFields(this: i64) -> i64 {
@@ -30,30 +31,36 @@ recursive fn TransformInfoRequestHelperFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TransformInfoRequestHelperFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     TagHelperFactory__init_0(this);
     if jexc != 0 { return 0; }
     TransformInfoRequestHelperFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformInfoRequestHelperFactory__new_0() -> i64 {
     TransformInfoRequestHelperFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TransformInfoRequestHelperFactory, jsize_TransformInfoRequestHelperFactory);
     TransformInfoRequestHelperFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TransformInfoRequestHelperFactory__m_getInstance_2__pOO(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
         loop {
-            return TransformInfoRequestHelper__new_2(l_hashMap, l_pageContext);
+            if true { let jrv: i64 = TransformInfoRequestHelper__new_2(l_hashMap, l_pageContext); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(TransformInfoRequestHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoRequestHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(TransformInfoRequestHelperFactory__uget_commonStrings(this)), l_e);
+            let jcond_N68817: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N68817) {
+                jm_put_4__hSOSO(TransformInfoRequestHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoRequestHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(TransformInfoRequestHelperFactory__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;

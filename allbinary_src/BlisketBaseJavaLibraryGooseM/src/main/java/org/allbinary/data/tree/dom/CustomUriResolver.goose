@@ -19,9 +19,10 @@
 // jfield CustomUriResolver logUtil uriResolverStrings path basicURIResolver
 var CustomUriResolver__sinit: i64 = 0;
 recursive fn CustomUriResolver__clinit() -> i64 {
-    if CustomUriResolver__sinit != 0 { return 0; }
+    if jexc != 0 || CustomUriResolver__sinit != 0 { return 0; }
     CustomUriResolver__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomUriResolver__initFields(this: i64) -> i64 {
@@ -32,23 +33,27 @@ recursive fn CustomUriResolver__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CustomUriResolver__init_2(this: i64, p_path: i64, p_basicURIResolver: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_path: i64 = p_path;
     var l_basicURIResolver: i64 = p_basicURIResolver;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CustomUriResolver__initFields(this);
+    if jexc != 0 { return 0; }
         CustomUriResolver__uset_path(this, l_path);
         CustomUriResolver__uset_basicURIResolver(this, l_basicURIResolver);
     return 0;
 }
 recursive fn CustomUriResolver__new_2(p_path: i64, p_basicURIResolver: i64) -> i64 {
     CustomUriResolver__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CustomUriResolver, jsize_CustomUriResolver);
     CustomUriResolver__init_2(this, p_path, p_basicURIResolver);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CustomUriResolver__m_resolve_2__pSS(this: i64, p_href: i64, p_base: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_href: i64 = p_href;
     var l_base: i64 = p_base;
         loop {
@@ -62,7 +67,9 @@ recursive fn CustomUriResolver__m_resolve_2__pSS(this: i64, p_href: i64, p_base:
             if jexc != 0 { break; }
             var l_fileAbPath: i64 = AbFilePath__new_1(jm_toString_0(l_stringBuffer));
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N70106: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N70106) {
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jgetf_ATTEMPT(CustomUriResolver__uget_uriResolverStrings(this)));
@@ -88,7 +95,7 @@ recursive fn CustomUriResolver__m_resolve_2__pSS(this: i64, p_href: i64, p_base:
                 jm_append_1__hS(l_stringBuffer, jm_getExtension_0(CustomUriResolver__uget_basicURIResolver(this)));
                 if jexc != 0 { break; }
             }
-            return StreamSource__new_1(jm_getInputStream_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath));
+            if true { let jrv: i64 = StreamSource__new_1(jm_getInputStream_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath)); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_TransformerException)) {
@@ -107,6 +114,7 @@ recursive fn CustomUriResolver__m_resolve_2__pSS(this: i64, p_href: i64, p_base:
     return 0;
 }
 recursive fn CustomUriResolver__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CustomUriResolver__uget_path(this);
     return 0;
 }

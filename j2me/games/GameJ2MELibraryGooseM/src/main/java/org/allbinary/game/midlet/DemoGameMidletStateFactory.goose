@@ -20,12 +20,13 @@
 var DemoGameMidletStateFactory__sinit: i64 = 0;
 var DemoGameMidletStateFactory__sv_STATE: i64 = 0;
 recursive fn DemoGameMidletStateFactory__sget_STATE() -> i64 { DemoGameMidletStateFactory__clinit(); return DemoGameMidletStateFactory__sv_STATE; }
-recursive fn DemoGameMidletStateFactory__sset_STATE(v: i64) -> i64 { DemoGameMidletStateFactory__clinit(); DemoGameMidletStateFactory__sv_STATE = v; return v; }
+recursive fn DemoGameMidletStateFactory__sset_STATE(v: i64) -> i64 { DemoGameMidletStateFactory__clinit(); if jexc != 0 { return 0; } DemoGameMidletStateFactory__sv_STATE = v; return v; }
 recursive fn DemoGameMidletStateFactory__clinit() -> i64 {
-    if DemoGameMidletStateFactory__sinit != 0 { return 0; }
+    if jexc != 0 || DemoGameMidletStateFactory__sinit != 0 { return 0; }
     DemoGameMidletStateFactory__sinit = 1;
     Object__clinit();
-    DemoGameMidletStateFactory__sv_STATE = DemoGameMidletStateFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = DemoGameMidletStateFactory__new_0(); if jexc != 0 { return 0; } DemoGameMidletStateFactory__sv_STATE = jv; }
     return 0;
 }
 recursive fn DemoGameMidletStateFactory__initFields(this: i64) -> i64 {
@@ -40,13 +41,16 @@ recursive fn DemoGameMidletStateFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DemoGameMidletStateFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     DemoGameMidletStateFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DemoGameMidletStateFactory__new_0() -> i64 {
     DemoGameMidletStateFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DemoGameMidletStateFactory, jsize_DemoGameMidletStateFactory);
     DemoGameMidletStateFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -54,6 +58,7 @@ recursive fn DemoGameMidletStateFactory__new_0() -> i64 {
 }
 recursive fn DemoGameMidletStateFactory__s_getInstance_0() -> i64 {
     DemoGameMidletStateFactory__clinit();
+    if jexc != 0 { return 0; }
         return DemoGameMidletStateFactory__sget_STATE();
     return 0;
 }

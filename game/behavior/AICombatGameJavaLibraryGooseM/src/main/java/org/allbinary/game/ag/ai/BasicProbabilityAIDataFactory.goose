@@ -18,27 +18,31 @@
 // jclass BasicProbabilityAIDataFactory extends Object
 var BasicProbabilityAIDataFactory__sinit: i64 = 0;
 recursive fn BasicProbabilityAIDataFactory__clinit() -> i64 {
-    if BasicProbabilityAIDataFactory__sinit != 0 { return 0; }
+    if jexc != 0 || BasicProbabilityAIDataFactory__sinit != 0 { return 0; }
     BasicProbabilityAIDataFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicProbabilityAIDataFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicProbabilityAIDataFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return BasicProbabilityAIDataFactory__initFields(this);
 }
 recursive fn BasicProbabilityAIDataFactory__new_0() -> i64 {
     BasicProbabilityAIDataFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicProbabilityAIDataFactory, jsize_BasicProbabilityAIDataFactory);
     BasicProbabilityAIDataFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicProbabilityAIDataFactory__m_getInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_likelyhoodIntegerArray: i64 = jr_newArray2(ji(Canvas__sget_KEY_NUM9() + 1), 2);
         if jexc != 0 { return 0; }
         var l_smallIntegerSingletonFactory: i64 = SmallIntegerSingletonFactory__s_getInstance_0();

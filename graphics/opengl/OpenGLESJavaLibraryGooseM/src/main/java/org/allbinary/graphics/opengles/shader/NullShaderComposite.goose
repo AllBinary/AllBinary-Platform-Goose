@@ -19,12 +19,13 @@
 var NullShaderComposite__sinit: i64 = 0;
 var NullShaderComposite__sv_instance: i64 = 0;
 recursive fn NullShaderComposite__sget_instance() -> i64 { NullShaderComposite__clinit(); return NullShaderComposite__sv_instance; }
-recursive fn NullShaderComposite__sset_instance(v: i64) -> i64 { NullShaderComposite__clinit(); NullShaderComposite__sv_instance = v; return v; }
+recursive fn NullShaderComposite__sset_instance(v: i64) -> i64 { NullShaderComposite__clinit(); if jexc != 0 { return 0; } NullShaderComposite__sv_instance = v; return v; }
 recursive fn NullShaderComposite__clinit() -> i64 {
-    if NullShaderComposite__sinit != 0 { return 0; }
+    if jexc != 0 || NullShaderComposite__sinit != 0 { return 0; }
     NullShaderComposite__sinit = 1;
     ShaderComposite__clinit();
-    NullShaderComposite__sv_instance = NullShaderComposite_1__new_9(0, jgetf_VERSION_2_0(OpenGLCapabilities__s_getInstance_0()), jr_arrayOf([Shader__new_0(), Shader__new_0()]), CompositeShaderUpdater__s_getInstance_0(), ShaderInitializer__s_getInstance_0(), ModelViewProjection__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = NullShaderComposite_1__new_9(0, jgetf_VERSION_2_0(OpenGLCapabilities__s_getInstance_0()), jr_arrayOf([Shader__new_0(), Shader__new_0()]), CompositeShaderUpdater__s_getInstance_0(), ShaderInitializer__s_getInstance_0(), ModelViewProjection__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0()); if jexc != 0 { return 0; } NullShaderComposite__sv_instance = jv; }
     return 0;
 }
 recursive fn NullShaderComposite__initFields(this: i64) -> i64 {
@@ -32,10 +33,12 @@ recursive fn NullShaderComposite__initFields(this: i64) -> i64 {
 }
 recursive fn NullShaderComposite__s_getInstance_0() -> i64 {
     NullShaderComposite__clinit();
+    if jexc != 0 { return 0; }
         return NullShaderComposite__sget_instance();
     return 0;
 }
 recursive fn NullShaderComposite__init_8(this: i64, p_requiresOpenGLVersion: i64, p_shaderArray: i64, p_compositeShaderUpdater: i64, p_shaderInitializer: i64, p_modelViewProjection: i64, p_colorOpenGLProcessor: i64, p_vertexOpenGLProcessor: i64, p_disableProgramShaderOpenGLProcessor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_requiresOpenGLVersion: i64 = p_requiresOpenGLVersion;
     var l_shaderArray: i64 = p_shaderArray;
     var l_compositeShaderUpdater: i64 = p_compositeShaderUpdater;
@@ -47,12 +50,14 @@ recursive fn NullShaderComposite__init_8(this: i64, p_requiresOpenGLVersion: i64
         ShaderComposite__init_8(this, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, l_disableProgramShaderOpenGLProcessor);
         if jexc != 0 { return 0; }
         NullShaderComposite__initFields(this);
+        if jexc != 0 { return 0; }
         NullShaderComposite__uset_useProgramShaderOpenGLProcessor(this, NullOpenGLProcessorFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullShaderComposite__new_8(p_requiresOpenGLVersion: i64, p_shaderArray: i64, p_compositeShaderUpdater: i64, p_shaderInitializer: i64, p_modelViewProjection: i64, p_colorOpenGLProcessor: i64, p_vertexOpenGLProcessor: i64, p_disableProgramShaderOpenGLProcessor: i64) -> i64 {
     NullShaderComposite__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NullShaderComposite, jsize_NullShaderComposite);
     NullShaderComposite__init_8(this, p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor, p_disableProgramShaderOpenGLProcessor);
     if jexc != 0 { return 0; }
@@ -67,6 +72,7 @@ recursive fn NullShaderComposite_1__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NullShaderComposite_1__new_9(p_jouter: i64, a1: i64, a2: i64, a3: i64, a4: i64, a5: i64, a6: i64, a7: i64, a8: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NullShaderComposite_1, jsize_NullShaderComposite_1);
     NullShaderComposite_1__uset_jouter(this, p_jouter);
     NullShaderComposite__init_8(this, a1, a2, a3, a4, a5, a6, a7, a8);
@@ -76,6 +82,7 @@ recursive fn NullShaderComposite_1__new_9(p_jouter: i64, a1: i64, a2: i64, a3: i
     return this;
 }
 recursive fn NullShaderComposite_1__m_init_1__pO(this: i64, p_gl: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     return 0;
 }

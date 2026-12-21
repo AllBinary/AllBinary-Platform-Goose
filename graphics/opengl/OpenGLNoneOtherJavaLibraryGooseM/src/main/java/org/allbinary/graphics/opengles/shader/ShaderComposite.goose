@@ -19,9 +19,10 @@
 // jfield ShaderComposite disableProgramShaderOpenGLProcessor requiresOpenGLVersion shaderArray shaderInitializer compositeShaderUpdater modelViewProjection colorOpenGLProcessor vertexOpenGLProcessor useProgramShaderOpenGLProcessor shaderMatrixOpenGLProcessor colorEnableVertexAttribArrayOpenGLProcessor normalEnableVertexAttribArrayOpenGLProcessor vertexEnableVertexAttribArrayOpenGLProcessor textureEnableVertexAttribArrayOpenGLProcessor colorDisableVertexAttribArrayOpenGLProcessor normalDisableVertexAttribArrayOpenGLProcessor vertexDisableVertexAttribArrayOpenGLProcessor textureDisableVertexAttribArrayOpenGLProcessor uniformLightPositionOpenGLProcessor uniformLightColorOpenGLProcessor uniformCameraPositionOpenGLProcessor uniformTextureUnitOpenGLProcessor programHandle
 var ShaderComposite__sinit: i64 = 0;
 recursive fn ShaderComposite__clinit() -> i64 {
-    if ShaderComposite__sinit != 0 { return 0; }
+    if jexc != 0 || ShaderComposite__sinit != 0 { return 0; }
     ShaderComposite__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ShaderComposite__initFields(this: i64) -> i64 {
@@ -56,6 +57,7 @@ recursive fn ShaderComposite__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ShaderComposite__init_8(this: i64, p_requiresOpenGLVersion: i64, p_shaderArray: i64, p_compositeShaderUpdater: i64, p_shaderInitializer: i64, p_modelViewProjection: i64, p_colorOpenGLProcessor: i64, p_vertexOpenGLProcessor: i64, p_disableProgramShaderOpenGLProcessor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_requiresOpenGLVersion: i64 = p_requiresOpenGLVersion;
     var l_shaderArray: i64 = p_shaderArray;
     var l_compositeShaderUpdater: i64 = p_compositeShaderUpdater;
@@ -67,6 +69,7 @@ recursive fn ShaderComposite__init_8(this: i64, p_requiresOpenGLVersion: i64, p_
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ShaderComposite__initFields(this);
+    if jexc != 0 { return 0; }
         ShaderComposite__uset_requiresOpenGLVersion(this, l_requiresOpenGLVersion);
         ShaderComposite__uset_shaderArray(this, l_shaderArray);
         ShaderComposite__uset_shaderInitializer(this, l_shaderInitializer);
@@ -79,14 +82,16 @@ recursive fn ShaderComposite__init_8(this: i64, p_requiresOpenGLVersion: i64, p_
 }
 recursive fn ShaderComposite__new_8(p_requiresOpenGLVersion: i64, p_shaderArray: i64, p_compositeShaderUpdater: i64, p_shaderInitializer: i64, p_modelViewProjection: i64, p_colorOpenGLProcessor: i64, p_vertexOpenGLProcessor: i64, p_disableProgramShaderOpenGLProcessor: i64) -> i64 {
     ShaderComposite__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ShaderComposite, jsize_ShaderComposite);
     ShaderComposite__init_8(this, p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor, p_disableProgramShaderOpenGLProcessor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ShaderComposite__m_init_1__pO(this: i64, p_gl: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
-        ShaderComposite__uset_programHandle(this, jm_init_3__hOAU(ShaderComposite__uget_shaderInitializer(this), l_gl, ShaderComposite__uget_shaderArray(this), jm_getArrayInstance_0(StringUtil__s_getInstance_0())));
+        ShaderComposite__uset_programHandle(this, jm_init_3__hOAA(ShaderComposite__uget_shaderInitializer(this), l_gl, ShaderComposite__uget_shaderArray(this), jm_getArrayInstance_0(StringUtil__s_getInstance_0())));
         if jexc != 0 { return 0; }
     return 0;
 }

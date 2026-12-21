@@ -18,22 +18,26 @@
 // jclass NewUserFactory extends Object
 var NewUserFactory__sinit: i64 = 0;
 recursive fn NewUserFactory__clinit() -> i64 {
-    if NewUserFactory__sinit != 0 { return 0; }
+    if jexc != 0 || NewUserFactory__sinit != 0 { return 0; }
     NewUserFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NewUserFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NewUserFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     NewUserFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NewUserFactory__new_0() -> i64 {
     NewUserFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NewUserFactory, jsize_NewUserFactory);
     NewUserFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,11 +45,13 @@ recursive fn NewUserFactory__new_0() -> i64 {
 }
 recursive fn NewUserFactory__s_getInstance_0() -> i64 {
     NewUserFactory__clinit();
+    if jexc != 0 { return 0; }
         return User__new_0();
     return 0;
 }
 recursive fn NewUserFactory__s_getInstance_1__pO(p_transformInfoInterface: i64) -> i64 {
     NewUserFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
         var l_httpTransformInfoInterface: i64 = l_transformInfoInterface;
         var l_httpServletRequest: i64 = jm_getRequest_0(jm_getPageContext_0(l_httpTransformInfoInterface));
@@ -61,6 +67,7 @@ recursive fn NewUserFactory__s_getInstance_1__pO(p_transformInfoInterface: i64) 
 }
 recursive fn NewUserFactory__s_getInstance_2__pOO(p_httpServletRequest: i64, p_propertiesHashMap: i64) -> i64 {
     NewUserFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_httpServletRequest: i64 = p_httpServletRequest;
     var l_propertiesHashMap: i64 = p_propertiesHashMap;
         if jt(jb(l_propertiesHashMap != 0)) {

@@ -24,7 +24,7 @@
 // jabstract ImageComparatorConstraintsInterface isFrameAllowed_1
 var ImageComparatorConstraintsInterface__sinit: i64 = 0;
 recursive fn ImageComparatorConstraintsInterface__clinit() -> i64 {
-    if ImageComparatorConstraintsInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ImageComparatorConstraintsInterface__sinit != 0 { return 0; }
     ImageComparatorConstraintsInterface__sinit = 1;
     return 0;
 }

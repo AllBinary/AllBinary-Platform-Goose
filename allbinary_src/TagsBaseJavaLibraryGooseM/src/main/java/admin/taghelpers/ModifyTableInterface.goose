@@ -21,7 +21,7 @@
 // jabstract ModifyTableInterface update_0
 var ModifyTableInterface__sinit: i64 = 0;
 recursive fn ModifyTableInterface__clinit() -> i64 {
-    if ModifyTableInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ModifyTableInterface__sinit != 0 { return 0; }
     ModifyTableInterface__sinit = 1;
     return 0;
 }

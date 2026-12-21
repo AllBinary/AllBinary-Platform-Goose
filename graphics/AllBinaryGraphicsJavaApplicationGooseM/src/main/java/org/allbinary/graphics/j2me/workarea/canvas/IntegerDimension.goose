@@ -19,20 +19,23 @@
 // jfield IntegerDimension width height
 var IntegerDimension__sinit: i64 = 0;
 recursive fn IntegerDimension__clinit() -> i64 {
-    if IntegerDimension__sinit != 0 { return 0; }
+    if jexc != 0 || IntegerDimension__sinit != 0 { return 0; }
     IntegerDimension__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn IntegerDimension__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn IntegerDimension__init_2(this: i64, p_width: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     IntegerDimension__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setWidth_1__hI(this, l_width);
         if jexc != 0 { return 0; }
         jm_setHeight_1__hI(this, l_height);
@@ -41,25 +44,30 @@ recursive fn IntegerDimension__init_2(this: i64, p_width: i64, p_height: i64) ->
 }
 recursive fn IntegerDimension__new_2(p_width: i64, p_height: i64) -> i64 {
     IntegerDimension__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_IntegerDimension, jsize_IntegerDimension);
     IntegerDimension__init_2(this, p_width, p_height);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn IntegerDimension__m_getWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return IntegerDimension__uget_width(this);
     return 0;
 }
 recursive fn IntegerDimension__m_setWidth_1__pI(this: i64, p_width: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
         IntegerDimension__uset_width(this, l_width);
     return 0;
 }
 recursive fn IntegerDimension__m_getHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return IntegerDimension__uget_height(this);
     return 0;
 }
 recursive fn IntegerDimension__m_setHeight_1__pI(this: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_height: i64 = p_height;
         IntegerDimension__uset_height(this, l_height);
     return 0;

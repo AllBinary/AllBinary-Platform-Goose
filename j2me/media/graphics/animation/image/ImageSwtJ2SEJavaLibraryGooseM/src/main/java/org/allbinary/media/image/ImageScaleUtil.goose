@@ -20,12 +20,13 @@
 var ImageScaleUtil__sinit: i64 = 0;
 var ImageScaleUtil__sv_instance: i64 = 0;
 recursive fn ImageScaleUtil__sget_instance() -> i64 { ImageScaleUtil__clinit(); return ImageScaleUtil__sv_instance; }
-recursive fn ImageScaleUtil__sset_instance(v: i64) -> i64 { ImageScaleUtil__clinit(); ImageScaleUtil__sv_instance = v; return v; }
+recursive fn ImageScaleUtil__sset_instance(v: i64) -> i64 { ImageScaleUtil__clinit(); if jexc != 0 { return 0; } ImageScaleUtil__sv_instance = v; return v; }
 recursive fn ImageScaleUtil__clinit() -> i64 {
-    if ImageScaleUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ImageScaleUtil__sinit != 0 { return 0; }
     ImageScaleUtil__sinit = 1;
     Object__clinit();
-    ImageScaleUtil__sv_instance = ImageScaleUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ImageScaleUtil__new_0(); if jexc != 0 { return 0; } ImageScaleUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn ImageScaleUtil__initFields(this: i64) -> i64 {
@@ -40,28 +41,32 @@ recursive fn ImageScaleUtil__initFields(this: i64) -> i64 {
     ImageScaleUtil__uset_features(this, Features__s_getInstance_0());
     if jexc != 0 { return 0; }
     ImageScaleUtil__uset_NO_COPY(this, jr_str("SWT should not copy images after initial loading as the alpha is not honored"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageScaleUtil__s_getInstance_0() -> i64 {
     ImageScaleUtil__clinit();
+    if jexc != 0 { return 0; }
         return ImageScaleUtil__sget_instance();
     return 0;
 }
 recursive fn ImageScaleUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageScaleUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageScaleUtil__new_0() -> i64 {
     ImageScaleUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageScaleUtil, jsize_ImageScaleUtil);
     ImageScaleUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageScaleUtil__m_createImage2_7__pOODDDDZ(this: i64, p_imageCache: i64, p_originalImage: i64, p_scaleNominatorX: i64, p_scaleDenominatorX: i64, p_scaleNominatorY: i64, p_scaleDenominatorY: i64, p_cached: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageCache: i64 = p_imageCache;
     var l_originalImage: i64 = p_originalImage;
     var l_scaleNominatorX: i64 = p_scaleNominatorX;
@@ -73,6 +78,7 @@ recursive fn ImageScaleUtil__m_createImage2_7__pOODDDDZ(this: i64, p_imageCache:
     return 0;
 }
 recursive fn ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this: i64, p_imageCache: i64, p_originalImage: i64, p_scaleNominatorX: i64, p_scaleDenominatorX: i64, p_scaleNominatorY: i64, p_scaleDenominatorY: i64, p_cached: i64, p_mutable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageCache: i64 = p_imageCache;
     var l_originalImage: i64 = p_originalImage;
     var l_scaleNominatorX: i64 = p_scaleNominatorX;
@@ -81,7 +87,9 @@ recursive fn ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this: i64, p_imageCache
     var l_scaleDenominatorY: i64 = p_scaleDenominatorY;
     var l_cached: i64 = p_cached;
     var l_mutable: i64 = p_mutable;
-        if jt(jnot(jm_isFeature_1__hU(ImageScaleUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageScaleUtil__uget_gameFeatureFactory(this))))) {
+        let jcond_N74620: i64 = jnot(jm_isFeature_1__hO(ImageScaleUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageScaleUtil__uget_gameFeatureFactory(this))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N74620) {
             jm_putF_3__hSOS(ImageScaleUtil__uget_logUtil(this), ImageScaleUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageScaleUtil__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
             return l_originalImage;
@@ -98,6 +106,7 @@ recursive fn ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this: i64, p_imageCache
     return 0;
 }
 recursive fn ImageScaleUtil__m_scale2_8__pOAAIDDDD(this: i64, p_originalImage: i64, p_originalImageArray: i64, p_ximageToShowArray: i64, p_unused: i64, p_scaleX: i64, p_scaleY: i64, p_maxScaleX: i64, p_maxScaleY: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_originalImage: i64 = p_originalImage;
     var l_originalImageArray: i64 = p_originalImageArray;
     var l_ximageToShowArray: i64 = p_ximageToShowArray;
@@ -111,6 +120,7 @@ recursive fn ImageScaleUtil__m_scale2_8__pOAAIDDDD(this: i64, p_originalImage: i
     return 0;
 }
 recursive fn ImageScaleUtil__m_scale_9__pOAAIDDDDZ(this: i64, p_originalImage: i64, p_originalImageArray: i64, p_ximageToShowArray: i64, p_unused: i64, p_scaleX: i64, p_scaleY: i64, p_maxScaleX: i64, p_maxScaleY: i64, p_mutable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_originalImage: i64 = p_originalImage;
     var l_originalImageArray: i64 = p_originalImageArray;
     var l_ximageToShowArray: i64 = p_ximageToShowArray;

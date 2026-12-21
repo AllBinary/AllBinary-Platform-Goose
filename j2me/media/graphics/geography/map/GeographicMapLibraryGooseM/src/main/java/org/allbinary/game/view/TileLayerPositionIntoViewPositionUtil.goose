@@ -18,21 +18,24 @@
 // jclass TileLayerPositionIntoViewPositionUtil extends Object
 var TileLayerPositionIntoViewPositionUtil__sinit: i64 = 0;
 recursive fn TileLayerPositionIntoViewPositionUtil__clinit() -> i64 {
-    if TileLayerPositionIntoViewPositionUtil__sinit != 0 { return 0; }
+    if jexc != 0 || TileLayerPositionIntoViewPositionUtil__sinit != 0 { return 0; }
     TileLayerPositionIntoViewPositionUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TileLayerPositionIntoViewPositionUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TileLayerPositionIntoViewPositionUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return TileLayerPositionIntoViewPositionUtil__initFields(this);
 }
 recursive fn TileLayerPositionIntoViewPositionUtil__new_0() -> i64 {
     TileLayerPositionIntoViewPositionUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TileLayerPositionIntoViewPositionUtil, jsize_TileLayerPositionIntoViewPositionUtil);
     TileLayerPositionIntoViewPositionUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn TileLayerPositionIntoViewPositionUtil__new_0() -> i64 {
 }
 recursive fn TileLayerPositionIntoViewPositionUtil__s_init_2__pOO(p_gameCanvasInterface: i64, p_viewPosition: i64) -> i64 {
     TileLayerPositionIntoViewPositionUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_gameCanvasInterface: i64 = p_gameCanvasInterface;
     var l_viewPosition: i64 = p_viewPosition;
         var l_geographicMapCompositeInterface: i64 = jm_getLayerManager_0(l_gameCanvasInterface);

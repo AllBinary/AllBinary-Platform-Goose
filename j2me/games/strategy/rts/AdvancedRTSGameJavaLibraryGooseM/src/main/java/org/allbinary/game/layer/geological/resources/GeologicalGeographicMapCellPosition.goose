@@ -19,15 +19,17 @@
 // jfield GeologicalGeographicMapCellPosition geologicalResource
 var GeologicalGeographicMapCellPosition__sinit: i64 = 0;
 recursive fn GeologicalGeographicMapCellPosition__clinit() -> i64 {
-    if GeologicalGeographicMapCellPosition__sinit != 0 { return 0; }
+    if jexc != 0 || GeologicalGeographicMapCellPosition__sinit != 0 { return 0; }
     GeologicalGeographicMapCellPosition__sinit = 1;
     GeographicMapCellPosition__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GeologicalGeographicMapCellPosition__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GeologicalGeographicMapCellPosition__init_7(this: i64, p_column: i64, p_row: i64, p_columns: i64, p_rows: i64, p_width: i64, p_height: i64, p_geologicalResource: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_column: i64 = p_column;
     var l_row: i64 = p_row;
     var l_columns: i64 = p_columns;
@@ -38,17 +40,20 @@ recursive fn GeologicalGeographicMapCellPosition__init_7(this: i64, p_column: i6
         GeographicMapCellPosition__init_6(this, l_column, l_row, l_columns, l_rows, l_width, l_height);
         if jexc != 0 { return 0; }
         GeologicalGeographicMapCellPosition__initFields(this);
+        if jexc != 0 { return 0; }
         GeologicalGeographicMapCellPosition__uset_geologicalResource(this, l_geologicalResource);
     return 0;
 }
 recursive fn GeologicalGeographicMapCellPosition__new_7(p_column: i64, p_row: i64, p_columns: i64, p_rows: i64, p_width: i64, p_height: i64, p_geologicalResource: i64) -> i64 {
     GeologicalGeographicMapCellPosition__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GeologicalGeographicMapCellPosition, jsize_GeologicalGeographicMapCellPosition);
     GeologicalGeographicMapCellPosition__init_7(this, p_column, p_row, p_columns, p_rows, p_width, p_height, p_geologicalResource);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GeologicalGeographicMapCellPosition__m_getGeologicalResource_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GeologicalGeographicMapCellPosition__uget_geologicalResource(this);
     return 0;
 }

@@ -18,21 +18,24 @@
 // jclass SynchObject extends Object
 var SynchObject__sinit: i64 = 0;
 recursive fn SynchObject__clinit() -> i64 {
-    if SynchObject__sinit != 0 { return 0; }
+    if jexc != 0 || SynchObject__sinit != 0 { return 0; }
     SynchObject__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SynchObject__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SynchObject__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return SynchObject__initFields(this);
 }
 recursive fn SynchObject__new_0() -> i64 {
     SynchObject__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SynchObject, jsize_SynchObject);
     SynchObject__init_0(this);
     if jexc != 0 { return 0; }

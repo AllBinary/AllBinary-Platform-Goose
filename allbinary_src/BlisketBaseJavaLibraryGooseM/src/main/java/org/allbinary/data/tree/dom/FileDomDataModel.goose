@@ -19,30 +19,35 @@
 // jfield FileDomDataModel file
 var FileDomDataModel__sinit: i64 = 0;
 recursive fn FileDomDataModel__clinit() -> i64 {
-    if FileDomDataModel__sinit != 0 { return 0; }
+    if jexc != 0 || FileDomDataModel__sinit != 0 { return 0; }
     FileDomDataModel__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FileDomDataModel__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FileDomDataModel__init_1(this: i64, p_file: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_file: i64 = p_file;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     FileDomDataModel__initFields(this);
+    if jexc != 0 { return 0; }
         FileDomDataModel__uset_file(this, l_file);
     return 0;
 }
 recursive fn FileDomDataModel__new_1(p_file: i64) -> i64 {
     FileDomDataModel__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FileDomDataModel, jsize_FileDomDataModel);
     FileDomDataModel__init_1(this, p_file);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FileDomDataModel__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_tableMappingInterface: i64 = FileTableMapping__new_1(FileDomDataModel__uget_file(this));
         if jexc != 0 { return 0; }

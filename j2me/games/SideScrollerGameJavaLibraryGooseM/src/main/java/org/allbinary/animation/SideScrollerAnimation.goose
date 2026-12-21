@@ -18,37 +18,45 @@
 // jclass SideScrollerAnimation extends Object
 var SideScrollerAnimation__sinit: i64 = 0;
 recursive fn SideScrollerAnimation__clinit() -> i64 {
-    if SideScrollerAnimation__sinit != 0 { return 0; }
+    if jexc != 0 || SideScrollerAnimation__sinit != 0 { return 0; }
     SideScrollerAnimation__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SideScrollerAnimation__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SideScrollerAnimation__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     SideScrollerAnimation__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SideScrollerAnimation__new_0() -> i64 {
     SideScrollerAnimation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SideScrollerAnimation, jsize_SideScrollerAnimation);
     SideScrollerAnimation__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SideScrollerAnimation__m_jump_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SideScrollerAnimation__m_walk_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SideScrollerAnimation__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SideScrollerAnimation__m_crouch_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

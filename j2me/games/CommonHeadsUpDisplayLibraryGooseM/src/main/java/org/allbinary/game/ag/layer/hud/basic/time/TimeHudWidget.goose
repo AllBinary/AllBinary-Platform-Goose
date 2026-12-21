@@ -19,24 +19,23 @@
 // jfield TimeHudWidget TIME_STRING TIME_CHAR_ARRAY offset string totalDigits timer
 var TimeHudWidget__sinit: i64 = 0;
 recursive fn TimeHudWidget__clinit() -> i64 {
-    if TimeHudWidget__sinit != 0 { return 0; }
+    if jexc != 0 || TimeHudWidget__sinit != 0 { return 0; }
     TimeHudWidget__sinit = 1;
     BasicHud__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TimeHudWidget__initFields(this: i64) -> i64 {
     TimeHudWidget__uset_TIME_STRING(this, jr_str("Time "));
-    if jexc != 0 { return 0; }
     TimeHudWidget__uset_TIME_CHAR_ARRAY(this, jr_arrayOf([84, 105, 109, 101, 32]));
-    if jexc != 0 { return 0; }
     TimeHudWidget__uset_string(this, jgetf_ZERO(PrimitiveLongSingleton__s_getInstance_0()));
     if jexc != 0 { return 0; }
     TimeHudWidget__uset_totalDigits(this, 1);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TimeHudWidget__s_getInstance_4__pIIOO(p_location: i64, p_direction: i64, p_basicColor: i64, p_timer: i64) -> i64 {
     TimeHudWidget__clinit();
+    if jexc != 0 { return 0; }
     var l_location: i64 = p_location;
     var l_direction: i64 = p_direction;
     var l_basicColor: i64 = p_basicColor;
@@ -45,6 +44,7 @@ recursive fn TimeHudWidget__s_getInstance_4__pIIOO(p_location: i64, p_direction:
     return 0;
 }
 recursive fn TimeHudWidget__init_5(this: i64, p_location: i64, p_direction: i64, p_bufferZone: i64, p_basicColor: i64, p_timer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_location: i64 = p_location;
     var l_direction: i64 = p_direction;
     var l_bufferZone: i64 = p_bufferZone;
@@ -53,6 +53,7 @@ recursive fn TimeHudWidget__init_5(this: i64, p_location: i64, p_direction: i64,
         BasicHud__init_4(this, l_location, l_direction, l_bufferZone, l_basicColor);
         if jexc != 0 { return 0; }
         TimeHudWidget__initFields(this);
+        if jexc != 0 { return 0; }
         TimeHudWidget__uset_timer(this, l_timer);
         jm_set_0(this);
         if jexc != 0 { return 0; }
@@ -61,12 +62,14 @@ recursive fn TimeHudWidget__init_5(this: i64, p_location: i64, p_direction: i64,
 }
 recursive fn TimeHudWidget__new_5(p_location: i64, p_direction: i64, p_bufferZone: i64, p_basicColor: i64, p_timer: i64) -> i64 {
     TimeHudWidget__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TimeHudWidget, jsize_TimeHudWidget);
     TimeHudWidget__init_5(this, p_location, p_direction, p_bufferZone, p_basicColor, p_timer);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TimeHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -79,6 +82,7 @@ recursive fn TimeHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64
     return 0;
 }
 recursive fn TimeHudWidget__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_update_0(TimeHudWidget__uget_timer(this));
         if jexc != 0 { return 0; }
         jm_set_0(this);
@@ -86,6 +90,7 @@ recursive fn TimeHudWidget__m_update_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn TimeHudWidget__m_set_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         TimeHudWidget__uset_string(this, jm_getTimeChars_0(TimeHudWidget__uget_timer(this)));
         if jexc != 0 { return 0; }
         TimeHudWidget__uset_totalDigits(this, jm_getCurrentTotalDigits_0(TimeHudWidget__uget_timer(this)));
@@ -93,10 +98,12 @@ recursive fn TimeHudWidget__m_set_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn TimeHudWidget__m_getTimer_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return TimeHudWidget__uget_timer(this);
     return 0;
 }
 recursive fn TimeHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(this), 0, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(this)), TimeHudWidget__uget_string(this), 0, TimeHudWidget__uget_totalDigits(this), TimeHudWidget__uget_offset(this));
         if jexc != 0 { return 0; }

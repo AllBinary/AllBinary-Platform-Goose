@@ -19,30 +19,35 @@
 // jfield AnimationFactoryInitializationVisitor width height dx dy originalDx originalDy
 var AnimationFactoryInitializationVisitor__sinit: i64 = 0;
 recursive fn AnimationFactoryInitializationVisitor__clinit() -> i64 {
-    if AnimationFactoryInitializationVisitor__sinit != 0 { return 0; }
+    if jexc != 0 || AnimationFactoryInitializationVisitor__sinit != 0 { return 0; }
     AnimationFactoryInitializationVisitor__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AnimationFactoryInitializationVisitor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AnimationFactoryInitializationVisitor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return AnimationFactoryInitializationVisitor__initFields(this);
 }
 recursive fn AnimationFactoryInitializationVisitor__new_0() -> i64 {
     AnimationFactoryInitializationVisitor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AnimationFactoryInitializationVisitor, jsize_AnimationFactoryInitializationVisitor);
     AnimationFactoryInitializationVisitor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AnimationFactoryInitializationVisitor__m_visit_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AnimationFactoryInitializationVisitor__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_commonLabels: i64 = CommonLabels__s_getInstance_0();

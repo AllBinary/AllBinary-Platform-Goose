@@ -19,9 +19,10 @@
 // jfield GameInitializedEvent resourceLoadingLevel level
 var GameInitializedEvent__sinit: i64 = 0;
 recursive fn GameInitializedEvent__clinit() -> i64 {
-    if GameInitializedEvent__sinit != 0 { return 0; }
+    if jexc != 0 || GameInitializedEvent__sinit != 0 { return 0; }
     GameInitializedEvent__sinit = 1;
     AllBinaryEventObject__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameInitializedEvent__initFields(this: i64) -> i64 {
@@ -30,20 +31,24 @@ recursive fn GameInitializedEvent__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameInitializedEvent__init_1(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         AllBinaryEventObject__init_1(this, l_anyType);
         if jexc != 0 { return 0; }
         GameInitializedEvent__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameInitializedEvent__new_1(p_anyType: i64) -> i64 {
     GameInitializedEvent__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameInitializedEvent, jsize_GameInitializedEvent);
     GameInitializedEvent__init_1(this, p_anyType);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GameInitializedEvent__m_setLevel_1__pI(this: i64, p_level: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_level: i64 = p_level;
         GameInitializedEvent__uset_level(this, l_level);
         GameInitializedEvent__uset_resourceLoadingLevel(this, jgetf_LEVEL(ResourceLoadingLevelFactory__s_getInstance_0()));
@@ -51,10 +56,12 @@ recursive fn GameInitializedEvent__m_setLevel_1__pI(this: i64, p_level: i64) -> 
     return 0;
 }
 recursive fn GameInitializedEvent__m_getLevel_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameInitializedEvent__uget_level(this);
     return 0;
 }
 recursive fn GameInitializedEvent__m_setResourceLoadingLevel_1__pO(this: i64, p_resourceLoadingLevel: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_resourceLoadingLevel: i64 = p_resourceLoadingLevel;
         GameInitializedEvent__uset_resourceLoadingLevel(this, l_resourceLoadingLevel);
         GameInitializedEvent__uset_level(this, jm_getLevel_0(GameInitializedEvent__uget_resourceLoadingLevel(this)));
@@ -62,6 +69,7 @@ recursive fn GameInitializedEvent__m_setResourceLoadingLevel_1__pO(this: i64, p_
     return 0;
 }
 recursive fn GameInitializedEvent__m_getResourceLoadingLevel_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameInitializedEvent__uget_resourceLoadingLevel(this);
     return 0;
 }

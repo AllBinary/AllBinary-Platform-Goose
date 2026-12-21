@@ -20,12 +20,13 @@
 var ImageJ2SERotationUtil__sinit: i64 = 0;
 var ImageJ2SERotationUtil__sv_instance: i64 = 0;
 recursive fn ImageJ2SERotationUtil__sget_instance() -> i64 { ImageJ2SERotationUtil__clinit(); return ImageJ2SERotationUtil__sv_instance; }
-recursive fn ImageJ2SERotationUtil__sset_instance(v: i64) -> i64 { ImageJ2SERotationUtil__clinit(); ImageJ2SERotationUtil__sv_instance = v; return v; }
+recursive fn ImageJ2SERotationUtil__sset_instance(v: i64) -> i64 { ImageJ2SERotationUtil__clinit(); if jexc != 0 { return 0; } ImageJ2SERotationUtil__sv_instance = v; return v; }
 recursive fn ImageJ2SERotationUtil__clinit() -> i64 {
-    if ImageJ2SERotationUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ImageJ2SERotationUtil__sinit != 0 { return 0; }
     ImageJ2SERotationUtil__sinit = 1;
     Object__clinit();
-    ImageJ2SERotationUtil__sv_instance = ImageJ2SERotationUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ImageJ2SERotationUtil__new_0(); if jexc != 0 { return 0; } ImageJ2SERotationUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn ImageJ2SERotationUtil__initFields(this: i64) -> i64 {
@@ -34,49 +35,55 @@ recursive fn ImageJ2SERotationUtil__initFields(this: i64) -> i64 {
     ImageJ2SERotationUtil__uset_imageJ2SEUtil(this, ImageJ2SEUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     ImageJ2SERotationUtil__uset_TWO_PIE(this, jd(jf(jd(2.0)) * jf(Math__sget_PI())));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageJ2SERotationUtil__s_getInstance_0() -> i64 {
     ImageJ2SERotationUtil__clinit();
+    if jexc != 0 { return 0; }
         return ImageJ2SERotationUtil__sget_instance();
     return 0;
 }
 recursive fn ImageJ2SERotationUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageJ2SERotationUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageJ2SERotationUtil__new_0() -> i64 {
     ImageJ2SERotationUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageJ2SERotationUtil, jsize_ImageJ2SERotationUtil);
     ImageJ2SERotationUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageJ2SERotationUtil__m_getRotatedImage_2__pOI(this: i64, p_bufferedImage: i64, p_totalAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_totalAngle: i64 = p_totalAngle;
         return jm_getRotatedImageRadians_2__hOD(this, l_bufferedImage, jd(jf(jd(jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle)))) / jf(jd(360.0))));
     return 0;
 }
 recursive fn ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD(this: i64, p_bufferedImage: i64, p_radians: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_radians: i64 = p_radians;
-        var l_newBufferedImage: i64 = jm_create_2__hUU(ImageJ2SERotationUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0));
+        var l_newBufferedImage: i64 = jm_create_2__hII(ImageJ2SERotationUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0));
         if jexc != 0 { return 0; }
-        return jm_drawRotatedImageRadians_4__hOOUD(this, l_bufferedImage, l_newBufferedImage, jm_createGraphics_0(l_newBufferedImage), l_radians);
+        return jm_drawRotatedImageRadians_4__hOOOD(this, l_bufferedImage, l_newBufferedImage, jm_createGraphics_0(l_newBufferedImage), l_radians);
     return 0;
 }
 recursive fn ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD(this: i64, p_bufferedImage: i64, p_newBufferedImage: i64, p_g: i64, p_radians: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_newBufferedImage: i64 = p_newBufferedImage;
     var l_g: i64 = p_g;
     var l_radians: i64 = p_radians;
-        jm_rotate_3__hDUU(l_g, l_radians, jidiv(jm_getWidth_1__hN(l_newBufferedImage, 0), 2), jidiv(jm_getHeight_1__hN(l_newBufferedImage, 0), 2));
+        jm_rotate_3__hDDD(l_g, l_radians, jl2d(jidiv(jm_getWidth_1__hN(l_newBufferedImage, 0), 2)), jl2d(jidiv(jm_getHeight_1__hN(l_newBufferedImage, 0), 2)));
         if jexc != 0 { return 0; }
-        jm_drawImage_6__hOIIUUN(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0);
+        jm_drawImage_6__hOIIIIN(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0);
         if jexc != 0 { return 0; }
         jm_dispose_0(l_g);
         if jexc != 0 { return 0; }
@@ -84,12 +91,13 @@ recursive fn ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD(this: i64
     return 0;
 }
 recursive fn ImageJ2SERotationUtil__m_rotateImage_3__pOOI(this: i64, p_bufferedImage: i64, p_newBufferedImage: i64, p_totalAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_newBufferedImage: i64 = p_newBufferedImage;
     var l_totalAngle: i64 = p_totalAngle;
         var l_g: i64 = jm_createGraphics_0(l_newBufferedImage);
         if jexc != 0 { return 0; }
-        jm_setBackground_1__hU(l_g, jgetf_TRANSPARENT_COLOR(ImageJ2SERotationUtil__uget_imageJ2SEUtil(this)));
+        jm_setBackground_1__hO(l_g, jgetf_TRANSPARENT_COLOR(ImageJ2SERotationUtil__uget_imageJ2SEUtil(this)));
         if jexc != 0 { return 0; }
         jm_clearRect_4__hIIII(l_g, 0, 0, jm_getWidth_0(l_newBufferedImage), jm_getHeight_0(l_newBufferedImage));
         if jexc != 0 { return 0; }
@@ -97,6 +105,7 @@ recursive fn ImageJ2SERotationUtil__m_rotateImage_3__pOOI(this: i64, p_bufferedI
     return 0;
 }
 recursive fn ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI(this: i64, p_bufferedImage: i64, p_newBufferedImage: i64, p_totalAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_newBufferedImage: i64 = p_newBufferedImage;
     var l_totalAngle: i64 = p_totalAngle;
@@ -106,6 +115,7 @@ recursive fn ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI(this: i64, p_bu
     return 0;
 }
 recursive fn ImageJ2SERotationUtil__m_getRotatedImages_3__pOII(this: i64, p_bufferedImage: i64, p_numberOfFrames: i64, p_totalAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_numberOfFrames: i64 = p_numberOfFrames;
     var l_totalAngle: i64 = p_totalAngle;
@@ -113,14 +123,15 @@ recursive fn ImageJ2SERotationUtil__m_getRotatedImages_3__pOII(this: i64, p_buff
         if jexc != 0 { return 0; }
         var l_arc: i64 = jd(jf(jd(jf((ImageJ2SERotationUtil__uget_TWO_PIE(this))) * jf(jl2d(l_totalAngle)))) / jf(jd(360.0)));
         var l_size: i64 = jr_alen(l_bufferedImageArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72938 = true;
+            var jfirst_N73156 = true;
             loop {
-                if !jfirst_N72938 {
+                if !jfirst_N73156 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72938 = false;
+                jfirst_N73156 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_radians: i64 = jd(jf((jd(jf(l_arc) / jf(jl2d(l_size))))) * jf(jl2d(l_index)));
             jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImageRadians_2__hOD(this, l_bufferedImage, l_radians));
@@ -132,20 +143,25 @@ recursive fn ImageJ2SERotationUtil__m_getRotatedImages_3__pOII(this: i64, p_buff
     return 0;
 }
 recursive fn ImageJ2SERotationUtil__m_createSpriteImage_1__pA(this: i64, p_bufferedImageArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImageArray: i64 = p_bufferedImageArray;
         var l_columns: i64 = 9;
         var l_rows: i64 = 0;
         var l_size: i64 = jr_alen(l_bufferedImageArray);
+        if jexc != 0 { return 0; }
         if jt(jb(l_size < l_columns)) {
             l_columns = l_size;
         }
-        l_rows = (jidiv(l_size, l_columns));
-        if jt(jb(jirem(l_size, l_columns) != 0)) {
+        jasg(l_rows, (jidiv(l_size, l_columns)));
+        if jexc != 0 { return 0; }
+        let jcond_N73727: i64 = jb(jirem(l_size, l_columns) != 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N73727) {
             l_rows = ji(l_rows + 1);
         }
         var l_firstBufferedImage: i64 = jr_aget(l_bufferedImageArray, 0);
         if jexc != 0 { return 0; }
-        var l_bufferedImage: i64 = jm_create_2__hUU(ImageJ2SERotationUtil__uget_imageUtil(this), ji(jm_getWidth_1__hN(l_firstBufferedImage, 0) * l_columns), ji(jm_getHeight_1__hN(l_firstBufferedImage, 0) * l_rows));
+        var l_bufferedImage: i64 = jm_create_2__hII(ImageJ2SERotationUtil__uget_imageUtil(this), ji(jm_getWidth_1__hN(l_firstBufferedImage, 0) * l_columns), ji(jm_getHeight_1__hN(l_firstBufferedImage, 0) * l_rows));
         if jexc != 0 { return 0; }
         var l_g: i64 = jm_createGraphics_0(l_bufferedImage);
         if jexc != 0 { return 0; }
@@ -154,20 +170,22 @@ recursive fn ImageJ2SERotationUtil__m_createSpriteImage_1__pA(this: i64, p_buffe
         var l_nextBufferedImage: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73825 = true;
+            var jfirst_N74153 = true;
             loop {
-                if !jfirst_N73825 {
+                if !jfirst_N74153 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73825 = false;
+                jfirst_N74153 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            if jt(jb(jt(jb(jidiv(l_index, 9) != 0)) && jt(jb(jirem(l_index, 9) == 0)))) {
+            let jcond_N74161: i64 = jb(jt(jb(jidiv(l_index, 9) != 0)) && jt(jb(jirem(l_index, 9) == 0)));
+            if jexc != 0 { break; }
+            if jt(jcond_N74161) {
                 l_rowIndex = ji(l_rowIndex + 1);
                 l_columnIndex = 0;
             }
-            l_nextBufferedImage = jr_aget(l_bufferedImageArray, l_index);
+            jasg(l_nextBufferedImage, jr_aget(l_bufferedImageArray, l_index));
             if jexc != 0 { break; }
-            jm_drawImage_6__hOUUUUN(l_g, l_nextBufferedImage, ji(jm_getWidth_1__hN(l_nextBufferedImage, 0) * l_columnIndex), ji(jm_getHeight_1__hN(l_nextBufferedImage, 0) * l_rowIndex), jm_getWidth_1__hN(l_nextBufferedImage, 0), jm_getHeight_1__hN(l_nextBufferedImage, 0), 0);
+            jm_drawImage_6__hOIIIIN(l_g, l_nextBufferedImage, ji(jm_getWidth_1__hN(l_nextBufferedImage, 0) * l_columnIndex), ji(jm_getHeight_1__hN(l_nextBufferedImage, 0) * l_rowIndex), jm_getWidth_1__hN(l_nextBufferedImage, 0), jm_getHeight_1__hN(l_nextBufferedImage, 0), 0);
             if jexc != 0 { break; }
             l_columnIndex = ji(l_columnIndex + 1);
             }

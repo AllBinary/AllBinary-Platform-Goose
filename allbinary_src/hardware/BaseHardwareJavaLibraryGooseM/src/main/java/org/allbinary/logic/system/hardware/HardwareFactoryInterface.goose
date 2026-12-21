@@ -18,7 +18,7 @@
 // jinterface HardwareFactoryInterface
 var HardwareFactoryInterface__sinit: i64 = 0;
 recursive fn HardwareFactoryInterface__clinit() -> i64 {
-    if HardwareFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || HardwareFactoryInterface__sinit != 0 { return 0; }
     HardwareFactoryInterface__sinit = 1;
     return 0;
 }

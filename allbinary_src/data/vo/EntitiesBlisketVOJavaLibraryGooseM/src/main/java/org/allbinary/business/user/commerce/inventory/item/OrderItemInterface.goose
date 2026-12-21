@@ -30,7 +30,7 @@
 // jabstract OrderItemInterface getSpecial_0
 var OrderItemInterface__sinit: i64 = 0;
 recursive fn OrderItemInterface__clinit() -> i64 {
-    if OrderItemInterface__sinit != 0 { return 0; }
+    if jexc != 0 || OrderItemInterface__sinit != 0 { return 0; }
     OrderItemInterface__sinit = 1;
     return 0;
 }

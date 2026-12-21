@@ -5,7 +5,7 @@
 // jabstract OpenGLSurfaceChangedInterface set_1
 var OpenGLSurfaceChangedInterface__sinit: i64 = 0;
 recursive fn OpenGLSurfaceChangedInterface__clinit() -> i64 {
-    if OpenGLSurfaceChangedInterface__sinit != 0 { return 0; }
+    if jexc != 0 || OpenGLSurfaceChangedInterface__sinit != 0 { return 0; }
     OpenGLSurfaceChangedInterface__sinit = 1;
     return 0;
 }

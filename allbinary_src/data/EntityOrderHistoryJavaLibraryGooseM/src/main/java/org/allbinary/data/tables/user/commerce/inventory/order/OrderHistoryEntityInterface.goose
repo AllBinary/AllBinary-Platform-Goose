@@ -26,7 +26,7 @@
 // jabstract OrderHistoryEntityInterface update_2
 var OrderHistoryEntityInterface__sinit: i64 = 0;
 recursive fn OrderHistoryEntityInterface__clinit() -> i64 {
-    if OrderHistoryEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 || OrderHistoryEntityInterface__sinit != 0 { return 0; }
     OrderHistoryEntityInterface__sinit = 1;
     return 0;
 }

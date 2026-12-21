@@ -20,23 +20,26 @@
 var RelativeRelationship__sinit: i64 = 0;
 var RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP: i64 = 0;
 recursive fn RelativeRelationship__sget_NULL_RELATIVE_RELATIONSHIP() -> i64 { RelativeRelationship__clinit(); return RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP; }
-recursive fn RelativeRelationship__sset_NULL_RELATIVE_RELATIONSHIP(v: i64) -> i64 { RelativeRelationship__clinit(); RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP = v; return v; }
+recursive fn RelativeRelationship__sset_NULL_RELATIVE_RELATIONSHIP(v: i64) -> i64 { RelativeRelationship__clinit(); if jexc != 0 { return 0; } RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP = v; return v; }
 recursive fn RelativeRelationship__clinit() -> i64 {
-    if RelativeRelationship__sinit != 0 { return 0; }
+    if jexc != 0 || RelativeRelationship__sinit != 0 { return 0; }
     RelativeRelationship__sinit = 1;
     Object__clinit();
-    RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP = RelativeRelationship__new_2(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = RelativeRelationship__new_2(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())); if jexc != 0 { return 0; } RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP = jv; }
     return 0;
 }
 recursive fn RelativeRelationship__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RelativeRelationship__init_2(this: i64, p_point: i64, p_typesAllowedList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_point: i64 = p_point;
     var l_typesAllowedList: i64 = p_typesAllowedList;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RelativeRelationship__initFields(this);
+    if jexc != 0 { return 0; }
         RelativeRelationship__uset_x(this, jm_getX_0(l_point));
         if jexc != 0 { return 0; }
         RelativeRelationship__uset_y(this, jm_getY_0(l_point));
@@ -48,28 +51,34 @@ recursive fn RelativeRelationship__init_2(this: i64, p_point: i64, p_typesAllowe
 }
 recursive fn RelativeRelationship__new_2(p_point: i64, p_typesAllowedList: i64) -> i64 {
     RelativeRelationship__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RelativeRelationship, jsize_RelativeRelationship);
     RelativeRelationship__init_2(this, p_point, p_typesAllowedList);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RelativeRelationship__m_getX_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RelativeRelationship__uget_x(this);
     return 0;
 }
 recursive fn RelativeRelationship__m_getY_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RelativeRelationship__uget_y(this);
     return 0;
 }
 recursive fn RelativeRelationship__m_getZ_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RelativeRelationship__uget_z(this);
     return 0;
 }
 recursive fn RelativeRelationship__m_getTypesAllowedList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RelativeRelationship__uget_typesAllowedList(this);
     return 0;
 }
 recursive fn RelativeRelationship__m_setTypesAllowedList_1__pO(this: i64, p_typesAllowedList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_typesAllowedList: i64 = p_typesAllowedList;
         RelativeRelationship__uset_typesAllowedList(this, l_typesAllowedList);
     return 0;

@@ -20,7 +20,7 @@
 // jabstract AnimationInterfaceFactoryInterface setInitialScale_1
 var AnimationInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn AnimationInterfaceFactoryInterface__clinit() -> i64 {
-    if AnimationInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || AnimationInterfaceFactoryInterface__sinit != 0 { return 0; }
     AnimationInterfaceFactoryInterface__sinit = 1;
     return 0;
 }

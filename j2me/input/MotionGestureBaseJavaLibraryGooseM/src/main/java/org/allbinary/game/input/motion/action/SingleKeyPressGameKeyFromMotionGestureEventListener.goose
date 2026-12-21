@@ -19,9 +19,10 @@
 // jfield SingleKeyPressGameKeyFromMotionGestureEventListener logUtil
 var SingleKeyPressGameKeyFromMotionGestureEventListener__sinit: i64 = 0;
 recursive fn SingleKeyPressGameKeyFromMotionGestureEventListener__clinit() -> i64 {
-    if SingleKeyPressGameKeyFromMotionGestureEventListener__sinit != 0 { return 0; }
+    if jexc != 0 || SingleKeyPressGameKeyFromMotionGestureEventListener__sinit != 0 { return 0; }
     SingleKeyPressGameKeyFromMotionGestureEventListener__sinit = 1;
     CompleteMotionGestureInputEventListener__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SingleKeyPressGameKeyFromMotionGestureEventListener__initFields(this: i64) -> i64 {
@@ -30,24 +31,28 @@ recursive fn SingleKeyPressGameKeyFromMotionGestureEventListener__initFields(thi
     return 0;
 }
 recursive fn SingleKeyPressGameKeyFromMotionGestureEventListener__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     CompleteMotionGestureInputEventListener__init_0(this);
     if jexc != 0 { return 0; }
     return SingleKeyPressGameKeyFromMotionGestureEventListener__initFields(this);
 }
 recursive fn SingleKeyPressGameKeyFromMotionGestureEventListener__new_0() -> i64 {
     SingleKeyPressGameKeyFromMotionGestureEventListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SingleKeyPressGameKeyFromMotionGestureEventListener, jsize_SingleKeyPressGameKeyFromMotionGestureEventListener);
     SingleKeyPressGameKeyFromMotionGestureEventListener__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this: i64, p_completeMotionGestureInputEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_completeMotionGestureInputEvent: i64 = p_completeMotionGestureInputEvent;
         loop {
             var l_gameKeyCompleteMotionGestureInputEvent: i64 = l_completeMotionGestureInputEvent;
@@ -62,7 +67,7 @@ recursive fn SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMo
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(SingleKeyPressGameKeyFromMotionGestureEventListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("onCompleteMotionGestureInputEvent"), l_e);
+            jm_put_4__hSOSO(SingleKeyPressGameKeyFromMotionGestureEventListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("onCompleteMotionGestureInputEvent"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

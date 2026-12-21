@@ -19,15 +19,17 @@
 // jfield RaceTrackGeographicMapCellType name travelCost
 var RaceTrackGeographicMapCellType__sinit: i64 = 0;
 recursive fn RaceTrackGeographicMapCellType__clinit() -> i64 {
-    if RaceTrackGeographicMapCellType__sinit != 0 { return 0; }
+    if jexc != 0 || RaceTrackGeographicMapCellType__sinit != 0 { return 0; }
     RaceTrackGeographicMapCellType__sinit = 1;
     GeographicMapCellType__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RaceTrackGeographicMapCellType__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RaceTrackGeographicMapCellType__init_4(this: i64, p_name: i64, p_type: i64, p_travelCost: i64, p_reset: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     var l_type: i64 = p_type;
     var l_travelCost: i64 = p_travelCost;
@@ -35,18 +37,21 @@ recursive fn RaceTrackGeographicMapCellType__init_4(this: i64, p_name: i64, p_ty
         GeographicMapCellType__init_2(this, l_type, l_reset);
         if jexc != 0 { return 0; }
         RaceTrackGeographicMapCellType__initFields(this);
+        if jexc != 0 { return 0; }
         RaceTrackGeographicMapCellType__uset_name(this, l_name);
         RaceTrackGeographicMapCellType__uset_travelCost(this, l_travelCost);
     return 0;
 }
 recursive fn RaceTrackGeographicMapCellType__new_4(p_name: i64, p_type: i64, p_travelCost: i64, p_reset: i64) -> i64 {
     RaceTrackGeographicMapCellType__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RaceTrackGeographicMapCellType, jsize_RaceTrackGeographicMapCellType);
     RaceTrackGeographicMapCellType__init_4(this, p_name, p_type, p_travelCost, p_reset);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn RaceTrackGeographicMapCellType__m_getTravelCost_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RaceTrackGeographicMapCellType__uget_travelCost(this);
     return 0;
 }

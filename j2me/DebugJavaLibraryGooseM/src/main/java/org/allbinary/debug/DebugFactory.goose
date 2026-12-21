@@ -18,21 +18,24 @@
 // jclass DebugFactory extends Object
 var DebugFactory__sinit: i64 = 0;
 recursive fn DebugFactory__clinit() -> i64 {
-    if DebugFactory__sinit != 0 { return 0; }
+    if jexc != 0 || DebugFactory__sinit != 0 { return 0; }
     DebugFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DebugFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DebugFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return DebugFactory__initFields(this);
 }
 recursive fn DebugFactory__new_0() -> i64 {
     DebugFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DebugFactory, jsize_DebugFactory);
     DebugFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn DebugFactory__new_0() -> i64 {
 }
 recursive fn DebugFactory__s_getInstance_0() -> i64 {
     DebugFactory__clinit();
+    if jexc != 0 { return 0; }
         return NoDebug__s_getInstance_0();
     return 0;
 }

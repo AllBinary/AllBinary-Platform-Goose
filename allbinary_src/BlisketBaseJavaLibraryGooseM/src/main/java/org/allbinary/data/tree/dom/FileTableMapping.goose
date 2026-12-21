@@ -19,34 +19,40 @@
 // jfield FileTableMapping file
 var FileTableMapping__sinit: i64 = 0;
 recursive fn FileTableMapping__clinit() -> i64 {
-    if FileTableMapping__sinit != 0 { return 0; }
+    if jexc != 0 || FileTableMapping__sinit != 0 { return 0; }
     FileTableMapping__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FileTableMapping__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FileTableMapping__init_1(this: i64, p_file: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_file: i64 = p_file;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     FileTableMapping__initFields(this);
+    if jexc != 0 { return 0; }
         FileTableMapping__uset_file(this, l_file);
     return 0;
 }
 recursive fn FileTableMapping__new_1(p_file: i64) -> i64 {
     FileTableMapping__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FileTableMapping, jsize_FileTableMapping);
     FileTableMapping__init_1(this, p_file);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FileTableMapping__m_getKey_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getPath_0(FileTableMapping__uget_file(this));
     return 0;
 }
 recursive fn FileTableMapping__m_toVector_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_filePropertyVector: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
         jm_add_1__hS(l_filePropertyVector, jm_getAbsolutePath_0(FileTableMapping__uget_file(this)));
@@ -63,6 +69,7 @@ recursive fn FileTableMapping__m_toVector_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn FileTableMapping__m_toHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_filePropertyHashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
         var l_pathData: i64 = AbPathData__s_getInstance_0();

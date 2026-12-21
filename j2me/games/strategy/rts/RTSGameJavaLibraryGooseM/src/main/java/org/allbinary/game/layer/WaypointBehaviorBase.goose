@@ -19,14 +19,14 @@
 // jfield WaypointBehaviorBase ownedWaypointList waypointOverridesAttacking waypoint steeringVisitorList
 var WaypointBehaviorBase__sinit: i64 = 0;
 recursive fn WaypointBehaviorBase__clinit() -> i64 {
-    if WaypointBehaviorBase__sinit != 0 { return 0; }
+    if jexc != 0 || WaypointBehaviorBase__sinit != 0 { return 0; }
     WaypointBehaviorBase__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__initFields(this: i64) -> i64 {
     WaypointBehaviorBase__uset_waypointOverridesAttacking(this, 1);
-    if jexc != 0 { return 0; }
     WaypointBehaviorBase__uset_waypoint(this, WaypointBase__sget_NULL_WAYPOINT_BASE());
     if jexc != 0 { return 0; }
     WaypointBehaviorBase__uset_steeringVisitorList(this, BasicArrayListD__new_0());
@@ -34,60 +34,73 @@ recursive fn WaypointBehaviorBase__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn WaypointBehaviorBase__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     WaypointBehaviorBase__initFields(this);
+    if jexc != 0 { return 0; }
         WaypointBehaviorBase__uset_ownedWaypointList(this, BasicArrayListS__new_1(1));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__new_0() -> i64 {
     WaypointBehaviorBase__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_WaypointBehaviorBase, jsize_WaypointBehaviorBase);
     WaypointBehaviorBase__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn WaypointBehaviorBase__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jr_classNameOf(this);
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_isRunning_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_processTick_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_getOwnedWaypointList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return WaypointBehaviorBase__uget_ownedWaypointList(this);
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_getWaypoint_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return WaypointBehaviorBase__uget_waypoint(this);
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_setWaypoint_1__pO(this: i64, p_waypoint: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_waypoint: i64 = p_waypoint;
         WaypointBehaviorBase__uset_waypoint(this, l_waypoint);
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_getSteeringVisitorList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return WaypointBehaviorBase__uget_steeringVisitorList(this);
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_getMovementLogicAsString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_isInSensorRange_2__pOI(this: i64, p_layerInterface: i64, p_targetDistance: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerInterface: i64 = p_layerInterface;
     var l_targetDistance: i64 = p_targetDistance;
         jthrow(RuntimeException__new_0());
@@ -95,62 +108,74 @@ recursive fn WaypointBehaviorBase__m_isInSensorRange_2__pOI(this: i64, p_layerIn
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_getCurrentTargetLayerInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_getCurrentTargetingStateString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_isTrackingWaypoint_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_getCurrentPathGeographicMapCellPosition_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_getCurrentGeographicMapCellHistory_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_isWaypointOverridesAttacking_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return WaypointBehaviorBase__uget_waypointOverridesAttacking(this);
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_getNextUnvisitedPathGeographicMapCellPosition_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_needToMove_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_setWaypointPathsList_1__pO(this: i64, p_waypointPathsList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_waypointPathsList: i64 = p_waypointPathsList;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_getWaypointPathsList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_setTarget_1__pO(this: i64, p_layerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerInterface: i64 = p_layerInterface;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_setTargetWithDistance_2__pOI(this: i64, p_layerInterface: i64, p_anotherTargetDistance: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerInterface: i64 = p_layerInterface;
     var l_anotherTargetDistance: i64 = p_anotherTargetDistance;
         jthrow(RuntimeException__new_0());
@@ -158,11 +183,13 @@ recursive fn WaypointBehaviorBase__m_setTargetWithDistance_2__pOI(this: i64, p_l
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_clearTarget_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBehaviorBase__m_updatePathOnTargetMove_1__pS(this: i64, p_reason: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_reason: i64 = p_reason;
     return 0;
 }

@@ -20,7 +20,7 @@
 // jabstract PaintableInterface paintThreed_1
 var PaintableInterface__sinit: i64 = 0;
 recursive fn PaintableInterface__clinit() -> i64 {
-    if PaintableInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PaintableInterface__sinit != 0 { return 0; }
     PaintableInterface__sinit = 1;
     return 0;
 }

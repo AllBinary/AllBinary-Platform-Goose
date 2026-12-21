@@ -19,9 +19,10 @@
 // jfield NoZBasicConstantVelocityMovement velocityProperties speedBasicDecimal axisMathVectorUtil
 var NoZBasicConstantVelocityMovement__sinit: i64 = 0;
 recursive fn NoZBasicConstantVelocityMovement__clinit() -> i64 {
-    if NoZBasicConstantVelocityMovement__sinit != 0 { return 0; }
+    if jexc != 0 || NoZBasicConstantVelocityMovement__sinit != 0 { return 0; }
     NoZBasicConstantVelocityMovement__sinit = 1;
     Movement__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoZBasicConstantVelocityMovement__initFields(this: i64) -> i64 {
@@ -32,11 +33,13 @@ recursive fn NoZBasicConstantVelocityMovement__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NoZBasicConstantVelocityMovement__init_2(this: i64, p_basicDecimal: i64, p_velocityProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicDecimal: i64 = p_basicDecimal;
     var l_velocityProperties: i64 = p_velocityProperties;
     Movement__init_0(this);
     if jexc != 0 { return 0; }
     NoZBasicConstantVelocityMovement__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal);
         if jexc != 0 { return 0; }
         NoZBasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties);
@@ -44,23 +47,26 @@ recursive fn NoZBasicConstantVelocityMovement__init_2(this: i64, p_basicDecimal:
 }
 recursive fn NoZBasicConstantVelocityMovement__new_2(p_basicDecimal: i64, p_velocityProperties: i64) -> i64 {
     NoZBasicConstantVelocityMovement__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoZBasicConstantVelocityMovement, jsize_NoZBasicConstantVelocityMovement);
     NoZBasicConstantVelocityMovement__init_2(this, p_basicDecimal, p_velocityProperties);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoZBasicConstantVelocityMovement__m_init_3__pOII(this: i64, p_speedBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_speedBasicDecimal: i64 = p_speedBasicDecimal;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
         NoZBasicConstantVelocityMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal);
         var l_angleFactory: i64 = AngleFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_setVelocityWithBigDecimal_3__hOUU(NoZBasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
+        jm_setVelocityWithBigDecimal_3__hOOO(NoZBasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this: i64, p_layer: i64, p_radius: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layer: i64 = p_layer;
     var l_radius: i64 = p_radius;
     var l_angle: i64 = p_angle;
@@ -76,35 +82,42 @@ recursive fn NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this
     return 0;
 }
 recursive fn NoZBasicConstantVelocityMovement__m_process_1__pO(this: i64, p_layer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layer: i64 = p_layer;
         jm_moveDXYZ_3__hIII(l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), 0);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoZBasicConstantVelocityMovement__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_toString_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this));
     return 0;
 }
 recursive fn NoZBasicConstantVelocityMovement__m_stop_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_zero_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoZBasicConstantVelocityMovement__m_getVelocityProperties_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return NoZBasicConstantVelocityMovement__uget_velocityProperties(this);
     return 0;
 }
 recursive fn NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO(this: i64, p_velocityProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_velocityProperties: i64 = p_velocityProperties;
         NoZBasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties);
     return 0;
 }
 recursive fn NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO(this: i64, p_speedBasicDecimal: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_speedBasicDecimal: i64 = p_speedBasicDecimal;
         NoZBasicConstantVelocityMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal);
     return 0;
 }
 recursive fn NoZBasicConstantVelocityMovement__m_getSpeedBasicDecimal_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return NoZBasicConstantVelocityMovement__uget_speedBasicDecimal(this);
     return 0;
 }

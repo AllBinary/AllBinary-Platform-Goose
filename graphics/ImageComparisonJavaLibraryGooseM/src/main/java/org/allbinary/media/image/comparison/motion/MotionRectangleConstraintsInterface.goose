@@ -26,7 +26,7 @@
 // jabstract MotionRectangleConstraintsInterface isValid_3
 var MotionRectangleConstraintsInterface__sinit: i64 = 0;
 recursive fn MotionRectangleConstraintsInterface__clinit() -> i64 {
-    if MotionRectangleConstraintsInterface__sinit != 0 { return 0; }
+    if jexc != 0 || MotionRectangleConstraintsInterface__sinit != 0 { return 0; }
     MotionRectangleConstraintsInterface__sinit = 1;
     return 0;
 }

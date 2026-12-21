@@ -19,9 +19,10 @@
 // jfield HighScoresHelper2 circularIndexUtil selectedHighScores
 var HighScoresHelper2__sinit: i64 = 0;
 recursive fn HighScoresHelper2__clinit() -> i64 {
-    if HighScoresHelper2__sinit != 0 { return 0; }
+    if jexc != 0 || HighScoresHelper2__sinit != 0 { return 0; }
     HighScoresHelper2__sinit = 1;
     HighScoresHelperBase__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoresHelper2__initFields(this: i64) -> i64 {
@@ -32,27 +33,32 @@ recursive fn HighScoresHelper2__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HighScoresHelper2__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     HighScoresHelperBase__init_0(this);
     if jexc != 0 { return 0; }
     return HighScoresHelper2__initFields(this);
 }
 recursive fn HighScoresHelper2__new_0() -> i64 {
     HighScoresHelper2__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HighScoresHelper2, jsize_HighScoresHelper2);
     HighScoresHelper2__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HighScoresHelper2__m_setSelectedHighScores_1__pO(this: i64, p_selectedHighScores: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_selectedHighScores: i64 = p_selectedHighScores;
         HighScoresHelper2__uset_selectedHighScores(this, l_selectedHighScores);
     return 0;
 }
 recursive fn HighScoresHelper2__m_getSelectedHighScores_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HighScoresHelper2__uget_selectedHighScores(this);
     return 0;
 }
 recursive fn HighScoresHelper2__m_setHighScoresArray_1__pA(this: i64, p_highScoresArrayP: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_highScoresArrayP: i64 = p_highScoresArrayP;
         HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP);
         if jexc != 0 { return 0; }
@@ -63,8 +69,11 @@ recursive fn HighScoresHelper2__m_setHighScoresArray_1__pA(this: i64, p_highScor
     return 0;
 }
 recursive fn HighScoresHelper2__m_selectHighScores_0(this: i64) -> i64 {
-        if jt(jb(jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)) == 0)) {
-            jm_setSelectedHighScores_1__hU(this, NullHighScoresSingletonFactory__s_getInstance_0());
+    if jexc != 0 { return 0; }
+        let jcond_N66996: i64 = jb(jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)) == 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66996) {
+            jm_setSelectedHighScores_1__hO(this, NullHighScoresSingletonFactory__s_getInstance_0());
             if jexc != 0 { return 0; }
             return 0;
         }
@@ -73,8 +82,9 @@ recursive fn HighScoresHelper2__m_selectHighScores_0(this: i64) -> i64 {
         var l_highScores: i64 = jr_aget(HighScoresHelper2__uget_highScoresArrayP(this), jm_getIndex_0(HighScoresHelper2__uget_circularIndexUtil(this)));
         if jexc != 0 { return 0; }
         var l_index: i64 = 0;
-        while jt(jb(jt(jb(jm_getTotal_0(l_highScores) < 1)) && jt(jb(l_index < jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)))))) {
-            l_highScores = jr_aget(HighScoresHelper2__uget_highScoresArrayP(this), jm_next_0(HighScoresHelper2__uget_circularIndexUtil(this)));
+        loop {
+            let jcond_N67308: i64 = jb(jt(jb(jm_getTotal_0(l_highScores) < 1)) && jt(jb(l_index < jr_alen(HighScoresHelper2__uget_highScoresArrayP(this))))); if jexc != 0 || !jt(jcond_N67308) { break; }
+            jasg(l_highScores, jr_aget(HighScoresHelper2__uget_highScoresArrayP(this), jm_next_0(HighScoresHelper2__uget_circularIndexUtil(this))));
             if jexc != 0 { break; }
             l_index = ji(l_index + 1);
         }

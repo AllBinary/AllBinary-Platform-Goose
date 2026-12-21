@@ -19,19 +19,22 @@
 // jfield PaymentType basicPaymentType paymentTransactionInterfaceFactoryInterface paymentProcessorInterfaceFactoryInterface
 var PaymentType__sinit: i64 = 0;
 recursive fn PaymentType__clinit() -> i64 {
-    if PaymentType__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentType__sinit != 0 { return 0; }
     PaymentType__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PaymentType__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PaymentType__init_1(this: i64, p_basicPaymentType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicPaymentType: i64 = p_basicPaymentType;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PaymentType__initFields(this);
+    if jexc != 0 { return 0; }
         PaymentType__uset_basicPaymentType(this, l_basicPaymentType);
         PaymentType__uset_paymentTransactionInterfaceFactoryInterface(this, 0);
         PaymentType__uset_paymentProcessorInterfaceFactoryInterface(this, 0);
@@ -41,18 +44,21 @@ recursive fn PaymentType__init_1(this: i64, p_basicPaymentType: i64) -> i64 {
 }
 recursive fn PaymentType__new_1(p_basicPaymentType: i64) -> i64 {
     PaymentType__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PaymentType, jsize_PaymentType);
     PaymentType__init_1(this, p_basicPaymentType);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PaymentType__init_3(this: i64, p_basicPaymentType: i64, p_paymentTransactionInterfaceFactoryInterface: i64, p_paymentProcessorInterfaceFactoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicPaymentType: i64 = p_basicPaymentType;
     var l_paymentTransactionInterfaceFactoryInterface: i64 = p_paymentTransactionInterfaceFactoryInterface;
     var l_paymentProcessorInterfaceFactoryInterface: i64 = p_paymentProcessorInterfaceFactoryInterface;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PaymentType__initFields(this);
+    if jexc != 0 { return 0; }
         PaymentType__uset_basicPaymentType(this, l_basicPaymentType);
         PaymentType__uset_paymentTransactionInterfaceFactoryInterface(this, l_paymentTransactionInterfaceFactoryInterface);
         PaymentType__uset_paymentProcessorInterfaceFactoryInterface(this, l_paymentProcessorInterfaceFactoryInterface);
@@ -62,12 +68,14 @@ recursive fn PaymentType__init_3(this: i64, p_basicPaymentType: i64, p_paymentTr
 }
 recursive fn PaymentType__new_3(p_basicPaymentType: i64, p_paymentTransactionInterfaceFactoryInterface: i64, p_paymentProcessorInterfaceFactoryInterface: i64) -> i64 {
     PaymentType__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PaymentType, jsize_PaymentType);
     PaymentType__init_3(this, p_basicPaymentType, p_paymentTransactionInterfaceFactoryInterface, p_paymentProcessorInterfaceFactoryInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PaymentType__m_getPaymentTransactionInterfaceFactoryInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if jt(jb(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this) == 0)) {
             jthrow(Exception__new_1(jr_str("PaymentTransactionInterfaceFactoryInterface is Null")));
             if jexc != 0 { return 0; }
@@ -76,6 +84,7 @@ recursive fn PaymentType__m_getPaymentTransactionInterfaceFactoryInterface_0(thi
     return 0;
 }
 recursive fn PaymentType__m_getPaymentProcessorInterfaceFactoryInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if jt(jb(PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this) == 0)) {
             jthrow(Exception__new_1(jr_str("PaymentProcessorInterfaceFactoryInterface is Null")));
             if jexc != 0 { return 0; }
@@ -84,9 +93,10 @@ recursive fn PaymentType__m_getPaymentProcessorInterfaceFactoryInterface_0(this:
     return 0;
 }
 recursive fn PaymentType__m_toVector_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_vector: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
-        jm_addAllList_1__hU(l_vector, jm_toVector_0(jm_getBasicPaymentType_0(this)));
+        jm_addAllList_1__hO(l_vector, jm_toVector_0(jm_getBasicPaymentType_0(this)));
         if jexc != 0 { return 0; }
         if jt(jb(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this) != 0)) {
             jm_add_1__hS(l_vector, jr_classNameOf(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this)));
@@ -100,9 +110,10 @@ recursive fn PaymentType__m_toVector_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn PaymentType__m_toHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        jm_putAll_1__hU(l_hashMap, jm_toHashMap_0(jm_getBasicPaymentType_0(this)));
+        jm_putAll_1__hO(l_hashMap, jm_toHashMap_0(jm_getBasicPaymentType_0(this)));
         if jexc != 0 { return 0; }
         if jt(jb(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this) != 0)) {
             jm_put_2__hSS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE()), jr_classNameOf(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this)));
@@ -116,6 +127,7 @@ recursive fn PaymentType__m_toHashMap_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn PaymentType__m_getBasicPaymentType_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PaymentType__uget_basicPaymentType(this);
     return 0;
 }

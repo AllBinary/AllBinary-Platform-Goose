@@ -19,7 +19,7 @@
 // jabstract MovementCompositeInterface getMovement_0
 var MovementCompositeInterface__sinit: i64 = 0;
 recursive fn MovementCompositeInterface__clinit() -> i64 {
-    if MovementCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || MovementCompositeInterface__sinit != 0 { return 0; }
     MovementCompositeInterface__sinit = 1;
     return 0;
 }

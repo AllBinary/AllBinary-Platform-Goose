@@ -20,12 +20,13 @@
 var LayerInterfaceFactory__sinit: i64 = 0;
 var LayerInterfaceFactory__sv_SINGLETON: i64 = 0;
 recursive fn LayerInterfaceFactory__sget_SINGLETON() -> i64 { LayerInterfaceFactory__clinit(); return LayerInterfaceFactory__sv_SINGLETON; }
-recursive fn LayerInterfaceFactory__sset_SINGLETON(v: i64) -> i64 { LayerInterfaceFactory__clinit(); LayerInterfaceFactory__sv_SINGLETON = v; return v; }
+recursive fn LayerInterfaceFactory__sset_SINGLETON(v: i64) -> i64 { LayerInterfaceFactory__clinit(); if jexc != 0 { return 0; } LayerInterfaceFactory__sv_SINGLETON = v; return v; }
 recursive fn LayerInterfaceFactory__clinit() -> i64 {
-    if LayerInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 || LayerInterfaceFactory__sinit != 0 { return 0; }
     LayerInterfaceFactory__sinit = 1;
     Object__clinit();
-    LayerInterfaceFactory__sv_SINGLETON = LayerInterfaceFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = LayerInterfaceFactory__new_0(); if jexc != 0 { return 0; } LayerInterfaceFactory__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn LayerInterfaceFactory__initFields(this: i64) -> i64 {
@@ -34,16 +35,17 @@ recursive fn LayerInterfaceFactory__initFields(this: i64) -> i64 {
     LayerInterfaceFactory__uset_list(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
     if jexc != 0 { return 0; }
     LayerInterfaceFactory__uset_HASHTABLE_LABEL(this, jr_str("Hashtable: "));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LayerInterfaceFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return LayerInterfaceFactory__initFields(this);
 }
 recursive fn LayerInterfaceFactory__new_0() -> i64 {
     LayerInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LayerInterfaceFactory, jsize_LayerInterfaceFactory);
     LayerInterfaceFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -51,15 +53,18 @@ recursive fn LayerInterfaceFactory__new_0() -> i64 {
 }
 recursive fn LayerInterfaceFactory__s_getInstance_0() -> i64 {
     LayerInterfaceFactory__clinit();
+    if jexc != 0 { return 0; }
         return LayerInterfaceFactory__sget_SINGLETON();
     return 0;
 }
 recursive fn LayerInterfaceFactory__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         LayerInterfaceFactory__uset_list(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LayerInterfaceFactory__m_getNexInstance_4__pOIII(this: i64, p_hashtable: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashtable: i64 = p_hashtable;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -76,6 +81,7 @@ recursive fn LayerInterfaceFactory__m_getNexInstance_4__pOIII(this: i64, p_hasht
     return 0;
 }
 recursive fn LayerInterfaceFactory__m_add_1__pO(this: i64, p_layerInterfaceFactoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
         jm_add_1__hO(LayerInterfaceFactory__uget_list(this), l_layerInterfaceFactoryInterface);
         if jexc != 0 { return 0; }

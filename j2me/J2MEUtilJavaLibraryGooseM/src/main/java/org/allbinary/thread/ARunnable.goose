@@ -18,27 +18,31 @@
 // jclass ARunnable extends Object implements Runnable
 var ARunnable__sinit: i64 = 0;
 recursive fn ARunnable__clinit() -> i64 {
-    if ARunnable__sinit != 0 { return 0; }
+    if jexc != 0 || ARunnable__sinit != 0 { return 0; }
     ARunnable__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ARunnable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ARunnable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ARunnable__initFields(this);
 }
 recursive fn ARunnable__new_0() -> i64 {
     ARunnable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ARunnable, jsize_ARunnable);
     ARunnable__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ARunnable__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

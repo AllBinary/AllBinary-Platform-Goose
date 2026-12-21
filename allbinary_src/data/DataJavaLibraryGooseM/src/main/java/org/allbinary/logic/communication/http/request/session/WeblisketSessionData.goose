@@ -19,32 +19,33 @@
 var WeblisketSessionData__sinit: i64 = 0;
 var WeblisketSessionData__sv_INVALIDATESESSION: i64 = 0;
 recursive fn WeblisketSessionData__sget_INVALIDATESESSION() -> i64 { WeblisketSessionData__clinit(); return WeblisketSessionData__sv_INVALIDATESESSION; }
-recursive fn WeblisketSessionData__sset_INVALIDATESESSION(v: i64) -> i64 { WeblisketSessionData__clinit(); WeblisketSessionData__sv_INVALIDATESESSION = v; return v; }
+recursive fn WeblisketSessionData__sset_INVALIDATESESSION(v: i64) -> i64 { WeblisketSessionData__clinit(); if jexc != 0 { return 0; } WeblisketSessionData__sv_INVALIDATESESSION = v; return v; }
 var WeblisketSessionData__sv_ATTEMPTS: i64 = 0;
 recursive fn WeblisketSessionData__sget_ATTEMPTS() -> i64 { WeblisketSessionData__clinit(); return WeblisketSessionData__sv_ATTEMPTS; }
-recursive fn WeblisketSessionData__sset_ATTEMPTS(v: i64) -> i64 { WeblisketSessionData__clinit(); WeblisketSessionData__sv_ATTEMPTS = v; return v; }
+recursive fn WeblisketSessionData__sset_ATTEMPTS(v: i64) -> i64 { WeblisketSessionData__clinit(); if jexc != 0 { return 0; } WeblisketSessionData__sv_ATTEMPTS = v; return v; }
 var WeblisketSessionData__sv_TIMEOUT: i64 = 0;
 recursive fn WeblisketSessionData__sget_TIMEOUT() -> i64 { WeblisketSessionData__clinit(); return WeblisketSessionData__sv_TIMEOUT; }
-recursive fn WeblisketSessionData__sset_TIMEOUT(v: i64) -> i64 { WeblisketSessionData__clinit(); WeblisketSessionData__sv_TIMEOUT = v; return v; }
+recursive fn WeblisketSessionData__sset_TIMEOUT(v: i64) -> i64 { WeblisketSessionData__clinit(); if jexc != 0 { return 0; } WeblisketSessionData__sv_TIMEOUT = v; return v; }
 var WeblisketSessionData__sv_REMOVABLEUSERNAME: i64 = 0;
 recursive fn WeblisketSessionData__sget_REMOVABLEUSERNAME() -> i64 { WeblisketSessionData__clinit(); return WeblisketSessionData__sv_REMOVABLEUSERNAME; }
-recursive fn WeblisketSessionData__sset_REMOVABLEUSERNAME(v: i64) -> i64 { WeblisketSessionData__clinit(); WeblisketSessionData__sv_REMOVABLEUSERNAME = v; return v; }
+recursive fn WeblisketSessionData__sset_REMOVABLEUSERNAME(v: i64) -> i64 { WeblisketSessionData__clinit(); if jexc != 0 { return 0; } WeblisketSessionData__sv_REMOVABLEUSERNAME = v; return v; }
 var WeblisketSessionData__sv_REMOVABLEPASSWORD: i64 = 0;
 recursive fn WeblisketSessionData__sget_REMOVABLEPASSWORD() -> i64 { WeblisketSessionData__clinit(); return WeblisketSessionData__sv_REMOVABLEPASSWORD; }
-recursive fn WeblisketSessionData__sset_REMOVABLEPASSWORD(v: i64) -> i64 { WeblisketSessionData__clinit(); WeblisketSessionData__sv_REMOVABLEPASSWORD = v; return v; }
+recursive fn WeblisketSessionData__sset_REMOVABLEPASSWORD(v: i64) -> i64 { WeblisketSessionData__clinit(); if jexc != 0 { return 0; } WeblisketSessionData__sv_REMOVABLEPASSWORD = v; return v; }
 var WeblisketSessionData__sv_REMOVABLENEWPASSWORD: i64 = 0;
 recursive fn WeblisketSessionData__sget_REMOVABLENEWPASSWORD() -> i64 { WeblisketSessionData__clinit(); return WeblisketSessionData__sv_REMOVABLENEWPASSWORD; }
-recursive fn WeblisketSessionData__sset_REMOVABLENEWPASSWORD(v: i64) -> i64 { WeblisketSessionData__clinit(); WeblisketSessionData__sv_REMOVABLENEWPASSWORD = v; return v; }
+recursive fn WeblisketSessionData__sset_REMOVABLENEWPASSWORD(v: i64) -> i64 { WeblisketSessionData__clinit(); if jexc != 0 { return 0; } WeblisketSessionData__sv_REMOVABLENEWPASSWORD = v; return v; }
 var WeblisketSessionData__sv_REMOVABLEREENTERNEWPASSWORD: i64 = 0;
 recursive fn WeblisketSessionData__sget_REMOVABLEREENTERNEWPASSWORD() -> i64 { WeblisketSessionData__clinit(); return WeblisketSessionData__sv_REMOVABLEREENTERNEWPASSWORD; }
-recursive fn WeblisketSessionData__sset_REMOVABLEREENTERNEWPASSWORD(v: i64) -> i64 { WeblisketSessionData__clinit(); WeblisketSessionData__sv_REMOVABLEREENTERNEWPASSWORD = v; return v; }
+recursive fn WeblisketSessionData__sset_REMOVABLEREENTERNEWPASSWORD(v: i64) -> i64 { WeblisketSessionData__clinit(); if jexc != 0 { return 0; } WeblisketSessionData__sv_REMOVABLEREENTERNEWPASSWORD = v; return v; }
 var WeblisketSessionData__sv_AUTHENTICATED: i64 = 0;
 recursive fn WeblisketSessionData__sget_AUTHENTICATED() -> i64 { WeblisketSessionData__clinit(); return WeblisketSessionData__sv_AUTHENTICATED; }
-recursive fn WeblisketSessionData__sset_AUTHENTICATED(v: i64) -> i64 { WeblisketSessionData__clinit(); WeblisketSessionData__sv_AUTHENTICATED = v; return v; }
+recursive fn WeblisketSessionData__sset_AUTHENTICATED(v: i64) -> i64 { WeblisketSessionData__clinit(); if jexc != 0 { return 0; } WeblisketSessionData__sv_AUTHENTICATED = v; return v; }
 recursive fn WeblisketSessionData__clinit() -> i64 {
-    if WeblisketSessionData__sinit != 0 { return 0; }
+    if jexc != 0 || WeblisketSessionData__sinit != 0 { return 0; }
     WeblisketSessionData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     WeblisketSessionData__sv_INVALIDATESESSION = jr_str("SESSION_INVALIDATE_SESSION");
     WeblisketSessionData__sv_ATTEMPTS = jr_str("SESSION_ATTEMPTS");
     WeblisketSessionData__sv_TIMEOUT = jr_str("SESSION_TIMEOUT");
@@ -59,13 +60,16 @@ recursive fn WeblisketSessionData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn WeblisketSessionData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     WeblisketSessionData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WeblisketSessionData__new_0() -> i64 {
     WeblisketSessionData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_WeblisketSessionData, jsize_WeblisketSessionData);
     WeblisketSessionData__init_0(this);
     if jexc != 0 { return 0; }

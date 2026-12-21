@@ -19,11 +19,12 @@
 var RootTransformInfoData__sinit: i64 = 0;
 var RootTransformInfoData__sv_NAME: i64 = 0;
 recursive fn RootTransformInfoData__sget_NAME() -> i64 { RootTransformInfoData__clinit(); return RootTransformInfoData__sv_NAME; }
-recursive fn RootTransformInfoData__sset_NAME(v: i64) -> i64 { RootTransformInfoData__clinit(); RootTransformInfoData__sv_NAME = v; return v; }
+recursive fn RootTransformInfoData__sset_NAME(v: i64) -> i64 { RootTransformInfoData__clinit(); if jexc != 0 { return 0; } RootTransformInfoData__sv_NAME = v; return v; }
 recursive fn RootTransformInfoData__clinit() -> i64 {
-    if RootTransformInfoData__sinit != 0 { return 0; }
+    if jexc != 0 || RootTransformInfoData__sinit != 0 { return 0; }
     RootTransformInfoData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     RootTransformInfoData__sv_NAME = jr_str("ROOT_TRANSFORM_INFO_NAME");
     return 0;
 }
@@ -31,13 +32,16 @@ recursive fn RootTransformInfoData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RootTransformInfoData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RootTransformInfoData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RootTransformInfoData__new_0() -> i64 {
     RootTransformInfoData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RootTransformInfoData, jsize_RootTransformInfoData);
     RootTransformInfoData__init_0(this);
     if jexc != 0 { return 0; }

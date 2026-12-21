@@ -19,53 +19,62 @@
 var NullWriter__sinit: i64 = 0;
 var NullWriter__sv_NULL_WRITER: i64 = 0;
 recursive fn NullWriter__sget_NULL_WRITER() -> i64 { NullWriter__clinit(); return NullWriter__sv_NULL_WRITER; }
-recursive fn NullWriter__sset_NULL_WRITER(v: i64) -> i64 { NullWriter__clinit(); NullWriter__sv_NULL_WRITER = v; return v; }
+recursive fn NullWriter__sset_NULL_WRITER(v: i64) -> i64 { NullWriter__clinit(); if jexc != 0 { return 0; } NullWriter__sv_NULL_WRITER = v; return v; }
 recursive fn NullWriter__clinit() -> i64 {
-    if NullWriter__sinit != 0 { return 0; }
+    if jexc != 0 || NullWriter__sinit != 0 { return 0; }
     NullWriter__sinit = 1;
     Writer__clinit();
-    NullWriter__sv_NULL_WRITER = NullWriter__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = NullWriter__new_0(); if jexc != 0 { return 0; } NullWriter__sv_NULL_WRITER = jv; }
     return 0;
 }
 recursive fn NullWriter__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NullWriter__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Writer__init_0(this);
     if jexc != 0 { return 0; }
     return NullWriter__initFields(this);
 }
 recursive fn NullWriter__new_0() -> i64 {
     NullWriter__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NullWriter, jsize_NullWriter);
     NullWriter__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NullWriter__m_write_1__pI(this: i64, p_c: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_c: i64 = p_c;
     return 0;
 }
 recursive fn NullWriter__m_write_3__pAII(this: i64, p_cbuf: i64, p_off: i64, p_len: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cbuf: i64 = p_cbuf;
     var l_off: i64 = p_off;
     var l_len: i64 = p_len;
     return 0;
 }
 recursive fn NullWriter__m_write_1__pS(this: i64, p_str: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_str: i64 = p_str;
     return 0;
 }
 recursive fn NullWriter__m_write_3__pSII(this: i64, p_str: i64, p_off: i64, p_len: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_str: i64 = p_str;
     var l_off: i64 = p_off;
     var l_len: i64 = p_len;
     return 0;
 }
 recursive fn NullWriter__m_flush_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NullWriter__m_close_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

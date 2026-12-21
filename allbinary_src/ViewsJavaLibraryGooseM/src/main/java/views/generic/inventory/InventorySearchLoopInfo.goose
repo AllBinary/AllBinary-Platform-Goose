@@ -19,41 +19,38 @@
 // jfield InventorySearchLoopInfo lastPage currentPage numberOfResultsOnCurrentPage numberOfResults CURRENT NUM LAST
 var InventorySearchLoopInfo__sinit: i64 = 0;
 recursive fn InventorySearchLoopInfo__clinit() -> i64 {
-    if InventorySearchLoopInfo__sinit != 0 { return 0; }
+    if jexc != 0 || InventorySearchLoopInfo__sinit != 0 { return 0; }
     InventorySearchLoopInfo__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InventorySearchLoopInfo__initFields(this: i64) -> i64 {
     InventorySearchLoopInfo__uset_lastPage(this, (-1));
-    if jexc != 0 { return 0; }
     InventorySearchLoopInfo__uset_currentPage(this, (-1));
-    if jexc != 0 { return 0; }
     InventorySearchLoopInfo__uset_numberOfResultsOnCurrentPage(this, 0);
-    if jexc != 0 { return 0; }
     InventorySearchLoopInfo__uset_numberOfResults(this, 0);
-    if jexc != 0 { return 0; }
     InventorySearchLoopInfo__uset_CURRENT(this, jr_str("current: "));
-    if jexc != 0 { return 0; }
     InventorySearchLoopInfo__uset_NUM(this, jr_str(" num: "));
-    if jexc != 0 { return 0; }
     InventorySearchLoopInfo__uset_LAST(this, jr_str(" last: "));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InventorySearchLoopInfo__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return InventorySearchLoopInfo__initFields(this);
 }
 recursive fn InventorySearchLoopInfo__new_0() -> i64 {
     InventorySearchLoopInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InventorySearchLoopInfo, jsize_InventorySearchLoopInfo);
     InventorySearchLoopInfo__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InventorySearchLoopInfo__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, InventorySearchLoopInfo__uget_CURRENT(this));

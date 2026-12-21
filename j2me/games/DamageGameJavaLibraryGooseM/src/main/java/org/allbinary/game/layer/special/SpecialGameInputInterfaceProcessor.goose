@@ -19,24 +19,28 @@
 // jfield SpecialGameInputInterfaceProcessor specialGameInputInterface
 var SpecialGameInputInterfaceProcessor__sinit: i64 = 0;
 recursive fn SpecialGameInputInterfaceProcessor__clinit() -> i64 {
-    if SpecialGameInputInterfaceProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || SpecialGameInputInterfaceProcessor__sinit != 0 { return 0; }
     SpecialGameInputInterfaceProcessor__sinit = 1;
     GameInputProcessor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SpecialGameInputInterfaceProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SpecialGameInputInterfaceProcessor__init_1(this: i64, p_collidableDestroyableDamageableLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
     GameInputProcessor__init_0(this);
     if jexc != 0 { return 0; }
     SpecialGameInputInterfaceProcessor__initFields(this);
+    if jexc != 0 { return 0; }
         SpecialGameInputInterfaceProcessor__uset_specialGameInputInterface(this, l_collidableDestroyableDamageableLayer);
     return 0;
 }
 recursive fn SpecialGameInputInterfaceProcessor__new_1(p_collidableDestroyableDamageableLayer: i64) -> i64 {
     SpecialGameInputInterfaceProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SpecialGameInputInterfaceProcessor, jsize_SpecialGameInputInterfaceProcessor);
     SpecialGameInputInterfaceProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
     if jexc != 0 { return 0; }

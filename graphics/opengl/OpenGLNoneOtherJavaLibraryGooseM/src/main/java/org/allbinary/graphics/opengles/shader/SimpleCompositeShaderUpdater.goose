@@ -18,15 +18,17 @@
 // jclass SimpleCompositeShaderUpdater extends CompositeShaderUpdater
 var SimpleCompositeShaderUpdater__sinit: i64 = 0;
 recursive fn SimpleCompositeShaderUpdater__clinit() -> i64 {
-    if SimpleCompositeShaderUpdater__sinit != 0 { return 0; }
+    if jexc != 0 || SimpleCompositeShaderUpdater__sinit != 0 { return 0; }
     SimpleCompositeShaderUpdater__sinit = 1;
     CompositeShaderUpdater__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SimpleCompositeShaderUpdater__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SimpleCompositeShaderUpdater__init_4(this: i64, p_uniformBlockArray: i64, p_uniformArray: i64, p_attributeArray: i64, p_attributeHandleArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_uniformBlockArray: i64 = p_uniformBlockArray;
     var l_uniformArray: i64 = p_uniformArray;
     var l_attributeArray: i64 = p_attributeArray;
@@ -34,10 +36,12 @@ recursive fn SimpleCompositeShaderUpdater__init_4(this: i64, p_uniformBlockArray
         CompositeShaderUpdater__init_4(this, l_uniformBlockArray, l_uniformArray, l_attributeArray, l_attributeHandleArray);
         if jexc != 0 { return 0; }
         SimpleCompositeShaderUpdater__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SimpleCompositeShaderUpdater__new_4(p_uniformBlockArray: i64, p_uniformArray: i64, p_attributeArray: i64, p_attributeHandleArray: i64) -> i64 {
     SimpleCompositeShaderUpdater__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SimpleCompositeShaderUpdater, jsize_SimpleCompositeShaderUpdater);
     SimpleCompositeShaderUpdater__init_4(this, p_uniformBlockArray, p_uniformArray, p_attributeArray, p_attributeHandleArray);
     if jexc != 0 { return 0; }

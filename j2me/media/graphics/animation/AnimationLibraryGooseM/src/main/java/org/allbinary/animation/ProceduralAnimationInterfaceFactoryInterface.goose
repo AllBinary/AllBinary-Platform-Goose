@@ -19,7 +19,7 @@
 // jabstract ProceduralAnimationInterfaceFactoryInterface getInstanceAnimation_1
 var ProceduralAnimationInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn ProceduralAnimationInterfaceFactoryInterface__clinit() -> i64 {
-    if ProceduralAnimationInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ProceduralAnimationInterfaceFactoryInterface__sinit != 0 { return 0; }
     ProceduralAnimationInterfaceFactoryInterface__sinit = 1;
     return 0;
 }

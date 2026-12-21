@@ -20,12 +20,13 @@
 var PaymentEntityFactory__sinit: i64 = 0;
 var PaymentEntityFactory__sv_instance: i64 = 0;
 recursive fn PaymentEntityFactory__sget_instance() -> i64 { PaymentEntityFactory__clinit(); return PaymentEntityFactory__sv_instance; }
-recursive fn PaymentEntityFactory__sset_instance(v: i64) -> i64 { PaymentEntityFactory__clinit(); PaymentEntityFactory__sv_instance = v; return v; }
+recursive fn PaymentEntityFactory__sset_instance(v: i64) -> i64 { PaymentEntityFactory__clinit(); if jexc != 0 { return 0; } PaymentEntityFactory__sv_instance = v; return v; }
 recursive fn PaymentEntityFactory__clinit() -> i64 {
-    if PaymentEntityFactory__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentEntityFactory__sinit != 0 { return 0; }
     PaymentEntityFactory__sinit = 1;
     Object__clinit();
-    PaymentEntityFactory__sv_instance = PaymentEntityFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = PaymentEntityFactory__new_0(); if jexc != 0 { return 0; } PaymentEntityFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn PaymentEntityFactory__initFields(this: i64) -> i64 {
@@ -35,25 +36,30 @@ recursive fn PaymentEntityFactory__initFields(this: i64) -> i64 {
 }
 recursive fn PaymentEntityFactory__s_getInstance_0() -> i64 {
     PaymentEntityFactory__clinit();
+    if jexc != 0 { return 0; }
         return PaymentEntityFactory__sget_instance();
     return 0;
 }
 recursive fn PaymentEntityFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PaymentEntityFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PaymentEntityFactory__new_0() -> i64 {
     PaymentEntityFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PaymentEntityFactory, jsize_PaymentEntityFactory);
     PaymentEntityFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PaymentEntityFactory__m_getPaymentEntityInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            return PaymentEntity__new_0();
+            if true { let jrv: i64 = PaymentEntity__new_0(); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
@@ -61,8 +67,10 @@ recursive fn PaymentEntityFactory__m_getPaymentEntityInstance_0(this: i64) -> i6
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(PaymentEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            let jcond_N71370: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71370) {
+                jm_put_4__hSOSO(PaymentEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;

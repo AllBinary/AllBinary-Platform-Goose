@@ -20,12 +20,13 @@
 var MirrorImageUtil__sinit: i64 = 0;
 var MirrorImageUtil__sv_instance: i64 = 0;
 recursive fn MirrorImageUtil__sget_instance() -> i64 { MirrorImageUtil__clinit(); return MirrorImageUtil__sv_instance; }
-recursive fn MirrorImageUtil__sset_instance(v: i64) -> i64 { MirrorImageUtil__clinit(); MirrorImageUtil__sv_instance = v; return v; }
+recursive fn MirrorImageUtil__sset_instance(v: i64) -> i64 { MirrorImageUtil__clinit(); if jexc != 0 { return 0; } MirrorImageUtil__sv_instance = v; return v; }
 recursive fn MirrorImageUtil__clinit() -> i64 {
-    if MirrorImageUtil__sinit != 0 { return 0; }
+    if jexc != 0 || MirrorImageUtil__sinit != 0 { return 0; }
     MirrorImageUtil__sinit = 1;
     Object__clinit();
-    MirrorImageUtil__sv_instance = MirrorImageUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = MirrorImageUtil__new_0(); if jexc != 0 { return 0; } MirrorImageUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn MirrorImageUtil__initFields(this: i64) -> i64 {
@@ -37,53 +38,58 @@ recursive fn MirrorImageUtil__initFields(this: i64) -> i64 {
 }
 recursive fn MirrorImageUtil__s_getInstance_0() -> i64 {
     MirrorImageUtil__clinit();
+    if jexc != 0 { return 0; }
         return MirrorImageUtil__sget_instance();
     return 0;
 }
 recursive fn MirrorImageUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MirrorImageUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MirrorImageUtil__new_0() -> i64 {
     MirrorImageUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MirrorImageUtil, jsize_MirrorImageUtil);
     MirrorImageUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MirrorImageUtil__m_getImage_3__pOZZ(this: i64, p_bufferedImage: i64, p_verticle: i64, p_horizontal: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_verticle: i64 = p_verticle;
     var l_horizontal: i64 = p_horizontal;
         jm_putF_3__hSOS(MirrorImageUtil__uget_logUtil(this), jr_str("Starting"), this, jr_str("getImage"));
         if jexc != 0 { return 0; }
-        var l_newBufferedImage: i64 = jm_create_2__hUU(MirrorImageUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0));
+        var l_newBufferedImage: i64 = jm_create_2__hII(MirrorImageUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0));
         if jexc != 0 { return 0; }
         var l_g: i64 = jm_createGraphics_0(l_newBufferedImage);
         if jexc != 0 { return 0; }
         if jt(l_verticle) {
-            var l_tx: i64 = AffineTransform__s_getScaleInstance_2__hII(1, (-1));
+            var l_tx: i64 = AffineTransform__s_getScaleInstance_2__hDD(jd(1.0), jl2d((-1)));
             if jexc != 0 { return 0; }
-            jm_translate_2__hIU(l_tx, 0, ji(0 - jm_getHeight_1__hN(l_bufferedImage, 0)));
+            jm_translate_2__hDD(l_tx, jd(0.0), jl2d(ji(0 - jm_getHeight_1__hN(l_bufferedImage, 0))));
             if jexc != 0 { return 0; }
             var l_op: i64 = AffineTransformOp__new_2(l_tx, AffineTransformOp__sget_TYPE_NEAREST_NEIGHBOR());
             if jexc != 0 { return 0; }
-            l_bufferedImage = jm_filter_2__hON(l_op, l_bufferedImage, 0);
+            jasg(l_bufferedImage, jm_filter_2__hON(l_op, l_bufferedImage, 0));
             if jexc != 0 { return 0; }
         }
         if jt(l_horizontal) {
-            var l_tx: i64 = AffineTransform__s_getScaleInstance_2__hII((-1), 1);
+            var l_tx: i64 = AffineTransform__s_getScaleInstance_2__hDD(jl2d((-1)), jd(1.0));
             if jexc != 0 { return 0; }
-            jm_translate_2__hUI(l_tx, ji(0 - jm_getWidth_1__hN(l_bufferedImage, 0)), 0);
+            jm_translate_2__hDD(l_tx, jl2d(ji(0 - jm_getWidth_1__hN(l_bufferedImage, 0))), jd(0.0));
             if jexc != 0 { return 0; }
             var l_op: i64 = AffineTransformOp__new_2(l_tx, AffineTransformOp__sget_TYPE_NEAREST_NEIGHBOR());
             if jexc != 0 { return 0; }
-            l_bufferedImage = jm_filter_2__hON(l_op, l_bufferedImage, 0);
+            jasg(l_bufferedImage, jm_filter_2__hON(l_op, l_bufferedImage, 0));
             if jexc != 0 { return 0; }
         }
-        jm_drawImage_6__hOIIUUN(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0);
+        jm_drawImage_6__hOIIIIN(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0);
         if jexc != 0 { return 0; }
         jm_dispose_0(l_g);
         if jexc != 0 { return 0; }
@@ -91,6 +97,7 @@ recursive fn MirrorImageUtil__m_getImage_3__pOZZ(this: i64, p_bufferedImage: i64
     return 0;
 }
 recursive fn MirrorImageUtil__m_getImages_3__pOZZ(this: i64, p_bufferedImage: i64, p_verticle: i64, p_horizontal: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_verticle: i64 = p_verticle;
     var l_horizontal: i64 = p_horizontal;
@@ -101,6 +108,7 @@ recursive fn MirrorImageUtil__m_getImages_3__pOZZ(this: i64, p_bufferedImage: i6
         var l_cellHeight: i64 = l_height;
         var l_cellWidth: i64 = l_height;
         var l_numberOfFramesPerOrientation: i64 = jidiv(l_width, l_cellWidth);
+        if jexc != 0 { return 0; }
         var l_numberOfFrames: i64 = l_numberOfFramesPerOrientation;
         if jt(l_verticle) {
             l_numberOfFrames = ji(l_numberOfFrames * 2);
@@ -115,12 +123,12 @@ recursive fn MirrorImageUtil__m_getImages_3__pOZZ(this: i64, p_bufferedImage: i6
         var l_y: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70448 = true;
+            var jfirst_N70654 = true;
             loop {
-                if !jfirst_N70448 {
+                if !jfirst_N70654 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70448 = false;
+                jfirst_N70654 = false;
                 if !jt(jb(l_index < l_numberOfFramesPerOrientation)) { break; }
             var l_x: i64 = ji(l_index * l_cellWidth);
             jr_aset(l_bufferedImageArray, l_index, jm_getSubimage_4__hIIII(l_bufferedImage, l_x, l_y, l_cellWidth, l_cellHeight));
@@ -130,12 +138,12 @@ recursive fn MirrorImageUtil__m_getImages_3__pOZZ(this: i64, p_bufferedImage: i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70646 = true;
+            var jfirst_N70877 = true;
             loop {
-                if !jfirst_N70646 {
+                if !jfirst_N70877 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70646 = false;
+                jfirst_N70877 = false;
                 if !jt(jb(l_index < l_numberOfFramesPerOrientation)) { break; }
             jr_aset(l_bufferedImageArray, ji(l_index + l_numberOfFramesPerOrientation), jm_getImage_3__hOZZ(this, jr_aget(l_bufferedImageArray, l_index), l_verticle, l_horizontal));
             if jexc != 0 { break; }

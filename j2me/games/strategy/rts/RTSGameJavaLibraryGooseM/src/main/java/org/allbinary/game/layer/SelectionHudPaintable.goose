@@ -19,9 +19,10 @@
 // jfield SelectionHudPaintable y primitiveLongUtil updateMyFontProcessor myFontProcessor x textX imageX basicColor color width height name animationInterface backgroundColor
 var SelectionHudPaintable__sinit: i64 = 0;
 recursive fn SelectionHudPaintable__clinit() -> i64 {
-    if SelectionHudPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || SelectionHudPaintable__sinit != 0 { return 0; }
     SelectionHudPaintable__sinit = 1;
     InitUpdatePaintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SelectionHudPaintable__initFields(this: i64) -> i64 {
@@ -30,7 +31,6 @@ recursive fn SelectionHudPaintable__initFields(this: i64) -> i64 {
     SelectionHudPaintable__uset_updateMyFontProcessor(this, UpdateMyFontProcessor__new_1(this));
     if jexc != 0 { return 0; }
     SelectionHudPaintable__uset_myFontProcessor(this, SelectionHudPaintable__uget_updateMyFontProcessor(this));
-    if jexc != 0 { return 0; }
     SelectionHudPaintable__uset_basicColor(this, jgetf_BLACK(BasicColorFactory__s_getInstance_0()));
     if jexc != 0 { return 0; }
     SelectionHudPaintable__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
@@ -42,9 +42,11 @@ recursive fn SelectionHudPaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SelectionHudPaintable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     InitUpdatePaintable__init_0(this);
     if jexc != 0 { return 0; }
     SelectionHudPaintable__initFields(this);
+    if jexc != 0 { return 0; }
         jm_update_0(this);
         if jexc != 0 { return 0; }
         SelectionHudPaintable__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(10000));
@@ -53,24 +55,27 @@ recursive fn SelectionHudPaintable__init_0(this: i64) -> i64 {
 }
 recursive fn SelectionHudPaintable__new_0() -> i64 {
     SelectionHudPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SelectionHudPaintable, jsize_SelectionHudPaintable);
     SelectionHudPaintable__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SelectionHudPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_commonButtons: i64 = CommonButtons__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
-        jm_setHeight_1__hU(this, ji(jgetf_STANDARD_BUTTON_SIZE(l_commonButtons) + jm_getHeight_0(l_font)));
+        jm_setHeight_1__hI(this, ji(jgetf_STANDARD_BUTTON_SIZE(l_commonButtons) + jm_getHeight_0(l_font)));
         if jexc != 0 { return 0; }
         SelectionHudPaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SelectionHudPaintable__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_commonButtons: i64 = CommonButtons__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_touchButtonLocationHelper: i64 = TouchButtonLocationHelper__new_0();
@@ -89,34 +94,42 @@ recursive fn SelectionHudPaintable__m_update_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn SelectionHudPaintable__m_updateSelectionInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SelectionHudPaintable__m_updateInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SelectionHudPaintable__m_getPrimitiveLongUtil_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SelectionHudPaintable__uget_primitiveLongUtil(this);
     return 0;
 }
 recursive fn SelectionHudPaintable__m_setAnimationInterface_1__pO(this: i64, p_animationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
         SelectionHudPaintable__uset_animationInterface(this, l_animationInterface);
     return 0;
 }
 recursive fn SelectionHudPaintable__m_getAnimationInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SelectionHudPaintable__uget_animationInterface(this);
     return 0;
 }
 recursive fn SelectionHudPaintable__m_setName_1__pS(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
         SelectionHudPaintable__uset_name(this, l_name);
     return 0;
 }
 recursive fn SelectionHudPaintable__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SelectionHudPaintable__uget_name(this);
     return 0;
 }
 recursive fn SelectionHudPaintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         SelectionHudPaintable__uset_basicColor(this, l_basicColor);
         jm_setColor_1__hI(this, jm_intValue_0(l_basicColor));
@@ -124,36 +137,44 @@ recursive fn SelectionHudPaintable__m_setBasicColorP_1__pO(this: i64, p_basicCol
     return 0;
 }
 recursive fn SelectionHudPaintable__m_getBasicColorP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SelectionHudPaintable__uget_basicColor(this);
     return 0;
 }
 recursive fn SelectionHudPaintable__m_setColor_1__pI(this: i64, p_color: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_color: i64 = p_color;
         SelectionHudPaintable__uset_color(this, l_color);
     return 0;
 }
 recursive fn SelectionHudPaintable__m_getColor_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SelectionHudPaintable__uget_color(this);
     return 0;
 }
 recursive fn SelectionHudPaintable__m_getWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SelectionHudPaintable__uget_width(this);
     return 0;
 }
 recursive fn SelectionHudPaintable__m_setHeight_1__pI(this: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_height: i64 = p_height;
         SelectionHudPaintable__uset_height(this, l_height);
     return 0;
 }
 recursive fn SelectionHudPaintable__m_getHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SelectionHudPaintable__uget_height(this);
     return 0;
 }
 recursive fn SelectionHudPaintable__m_getX_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SelectionHudPaintable__uget_x(this);
     return 0;
 }
 recursive fn SelectionHudPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_process_1__hO(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }

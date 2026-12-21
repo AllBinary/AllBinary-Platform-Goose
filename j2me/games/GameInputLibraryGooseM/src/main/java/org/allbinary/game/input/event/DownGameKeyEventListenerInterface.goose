@@ -19,7 +19,7 @@
 // jabstract DownGameKeyEventListenerInterface onDownGameKeyEvent_1
 var DownGameKeyEventListenerInterface__sinit: i64 = 0;
 recursive fn DownGameKeyEventListenerInterface__clinit() -> i64 {
-    if DownGameKeyEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || DownGameKeyEventListenerInterface__sinit != 0 { return 0; }
     DownGameKeyEventListenerInterface__sinit = 1;
     return 0;
 }

@@ -21,7 +21,7 @@
 // jabstract BuildMenuCompositeInterface getBuildingScrollSelectionForm_0
 var BuildMenuCompositeInterface__sinit: i64 = 0;
 recursive fn BuildMenuCompositeInterface__clinit() -> i64 {
-    if BuildMenuCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BuildMenuCompositeInterface__sinit != 0 { return 0; }
     BuildMenuCompositeInterface__sinit = 1;
     return 0;
 }

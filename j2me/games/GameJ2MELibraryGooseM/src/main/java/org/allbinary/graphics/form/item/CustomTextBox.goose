@@ -19,9 +19,10 @@
 // jfield CustomTextBox textFieldItem inputFactory
 var CustomTextBox__sinit: i64 = 0;
 recursive fn CustomTextBox__clinit() -> i64 {
-    if CustomTextBox__sinit != 0 { return 0; }
+    if jexc != 0 || CustomTextBox__sinit != 0 { return 0; }
     CustomTextBox__sinit = 1;
     GameCommandCanvas__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTextBox__initFields(this: i64) -> i64 {
@@ -30,6 +31,7 @@ recursive fn CustomTextBox__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CustomTextBox__init_8(this: i64, p_cmdListener: i64, p_label: i64, p_text: i64, p_maxSize: i64, p_constraints: i64, p_font: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cmdListener: i64 = p_cmdListener;
     var l_label: i64 = p_label;
     var l_text: i64 = p_text;
@@ -41,6 +43,7 @@ recursive fn CustomTextBox__init_8(this: i64, p_cmdListener: i64, p_label: i64, 
         GameCommandCanvas__init_4(this, l_cmdListener, l_label, l_backgroundBasicColor, l_foregroundBasicColor);
         if jexc != 0 { return 0; }
         CustomTextBox__initFields(this);
+        if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_textFieldItem: i64 = ABTextFieldItem__new_10(this, TextItemVisitor__new_0(), jgetf_EMPTY_STRING(l_stringUtil), jgetf_EMPTY_STRING(l_stringUtil), l_maxSize, 0, jgetf_EMPTY_STRING(l_stringUtil), l_font, l_backgroundBasicColor, l_foregroundBasicColor);
@@ -54,15 +57,18 @@ recursive fn CustomTextBox__init_8(this: i64, p_cmdListener: i64, p_label: i64, 
 }
 recursive fn CustomTextBox__new_8(p_cmdListener: i64, p_label: i64, p_text: i64, p_maxSize: i64, p_constraints: i64, p_font: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) -> i64 {
     CustomTextBox__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CustomTextBox, jsize_CustomTextBox);
     CustomTextBox__init_8(this, p_cmdListener, p_label, p_text, p_maxSize, p_constraints, p_font, p_backgroundBasicColor, p_foregroundBasicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CustomTextBox__m_submit_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTextBox__m_onEventRaw_3__pIIZ(this: i64, p_keyCode: i64, p_deviceId: i64, p_repeated: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
     var l_repeated: i64 = p_repeated;
@@ -73,34 +79,40 @@ recursive fn CustomTextBox__m_onEventRaw_3__pIIZ(this: i64, p_keyCode: i64, p_de
     return 0;
 }
 recursive fn CustomTextBox__m_keyPressed_1__pI(this: i64, p_keyCode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyCode: i64 = p_keyCode;
         jm_keyPressedByDevice_2__hII(this, l_keyCode, 0);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTextBox__m_keyReleased_1__pI(this: i64, p_keyCode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyCode: i64 = p_keyCode;
         jm_keyReleasedByDevice_2__hII(this, l_keyCode, 0);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTextBox__m_keyRepeated_1__pI(this: i64, p_keyCode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyCode: i64 = p_keyCode;
         jm_keyRepeatedByDevice_2__hII(this, l_keyCode, 0);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTextBox__m_keyPressedByDevice_2__pII(this: i64, p_keyCode: i64, p_deviceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
         loop {
-            jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)));
+            jm_putF_3__hSOS(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)));
             if jexc != 0 { break; }
             var l_platformKeyFactory: i64 = PlatformKeyFactory__s_getInstance_0();
             if jexc != 0 { break; }
             var l_input: i64 = jm_getInstanceById_1__hI(CustomTextBox__uget_inputFactory(this), l_keyCode);
             if jexc != 0 { break; }
-            if jt(jm_isSubmission_1__hO(l_platformKeyFactory, l_input)) {
+            let jcond_N84959: i64 = jm_isSubmission_1__hO(l_platformKeyFactory, l_input);
+            if jexc != 0 { break; }
+            if jt(jcond_N84959) {
                 jm_submit_0(this);
                 if jexc != 0 { break; }
             } else {
@@ -112,27 +124,31 @@ recursive fn CustomTextBox__m_keyPressedByDevice_2__pII(this: i64, p_keyCode: i6
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOUU(CustomTextBox__uget_logUtil(this), jgetf_EXCEPTION(CustomTextBox__uget_commonStrings(this)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)), l_e);
+            jm_put_4__hSOSO(CustomTextBox__uget_logUtil(this), jgetf_EXCEPTION(CustomTextBox__uget_commonStrings(this)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CustomTextBox__m_keyReleasedByDevice_2__pII(this: i64, p_keyCode: i64, p_deviceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_keyCode: i64 = p_keyCode;
     var l_deviceId: i64 = p_deviceId;
     return 0;
 }
 recursive fn CustomTextBox__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
-        jm_setColor_1__hU(l_graphics, CustomTextBox__uget_backgroundColor(this));
+        jm_setColor_1__hI(l_graphics, CustomTextBox__uget_backgroundColor(this));
         if jexc != 0 { return 0; }
         jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(CustomTextBox__uget_displayInfo(this)), jm_getLastHeight_0(CustomTextBox__uget_displayInfo(this)));
         if jexc != 0 { return 0; }
-        jm_setColor_1__hU(l_graphics, CustomTextBox__uget_foregroundColor(this));
+        jm_setColor_1__hI(l_graphics, CustomTextBox__uget_foregroundColor(this));
         if jexc != 0 { return 0; }
-        if jt(jnot(J2MEUtil__s_isJ2ME_0())) {
-            jm_drawString_4__hUIII(l_graphics, jm_getTitle_0(this), 8, 1, 0);
+        let jcond_N85512: i64 = jnot(J2MEUtil__s_isJ2ME_0());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N85512) {
+            jm_drawString_4__hSIII(l_graphics, jm_getTitle_0(this), 8, 1, 0);
             if jexc != 0 { return 0; }
         }
         jm_paintXY_3__hOII(this, l_graphics, 8, ji(jm_getHeight_0(jm_getFont_0(l_graphics)) + 2));
@@ -142,6 +158,7 @@ recursive fn CustomTextBox__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     return 0;
 }
 recursive fn CustomTextBox__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
@@ -150,6 +167,7 @@ recursive fn CustomTextBox__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i
     return 0;
 }
 recursive fn CustomTextBox__m_getTextFieldItem_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return CustomTextBox__uget_textFieldItem(this);
     return 0;
 }

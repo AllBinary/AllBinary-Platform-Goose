@@ -20,12 +20,13 @@
 var BasicWeaponPartCircularPool__sinit: i64 = 0;
 var BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL: i64 = 0;
 recursive fn BasicWeaponPartCircularPool__sget_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL() -> i64 { BasicWeaponPartCircularPool__clinit(); return BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL; }
-recursive fn BasicWeaponPartCircularPool__sset_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL(v: i64) -> i64 { BasicWeaponPartCircularPool__clinit(); BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = v; return v; }
+recursive fn BasicWeaponPartCircularPool__sset_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL(v: i64) -> i64 { BasicWeaponPartCircularPool__clinit(); if jexc != 0 { return 0; } BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = v; return v; }
 recursive fn BasicWeaponPartCircularPool__clinit() -> i64 {
-    if BasicWeaponPartCircularPool__sinit != 0 { return 0; }
+    if jexc != 0 || BasicWeaponPartCircularPool__sinit != 0 { return 0; }
     BasicWeaponPartCircularPool__sinit = 1;
     Object__clinit();
-    BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = BasicWeaponPartCircularPool__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = BasicWeaponPartCircularPool__new_0(); if jexc != 0 { return 0; } BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = jv; }
     return 0;
 }
 recursive fn BasicWeaponPartCircularPool__initFields(this: i64) -> i64 {
@@ -34,24 +35,28 @@ recursive fn BasicWeaponPartCircularPool__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicWeaponPartCircularPool__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return BasicWeaponPartCircularPool__initFields(this);
 }
 recursive fn BasicWeaponPartCircularPool__new_0() -> i64 {
     BasicWeaponPartCircularPool__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicWeaponPartCircularPool, jsize_BasicWeaponPartCircularPool);
     BasicWeaponPartCircularPool__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicWeaponPartCircularPool__m_init_1__pO(this: i64, p_basicWeaponPartFactoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicWeaponPartFactoryInterface: i64 = p_basicWeaponPartFactoryInterface;
         BasicWeaponPartCircularPool__uset_basicWeaponPart(this, jm_getInstance_0(l_basicWeaponPartFactoryInterface));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicWeaponPartCircularPool__m_getInstance_4__pOOOO(this: i64, p_sourceLayerInterface: i64, p_weaponProperties: i64, p_scoreableInterface: i64, p_relativeRelationship: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
     var l_weaponProperties: i64 = p_weaponProperties;
     var l_scoreableInterface: i64 = p_scoreableInterface;

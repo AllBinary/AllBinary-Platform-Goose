@@ -20,65 +20,60 @@
 var OperatingSystems__sinit: i64 = 0;
 var OperatingSystems__sv_instance: i64 = 0;
 recursive fn OperatingSystems__sget_instance() -> i64 { OperatingSystems__clinit(); return OperatingSystems__sv_instance; }
-recursive fn OperatingSystems__sset_instance(v: i64) -> i64 { OperatingSystems__clinit(); OperatingSystems__sv_instance = v; return v; }
+recursive fn OperatingSystems__sset_instance(v: i64) -> i64 { OperatingSystems__clinit(); if jexc != 0 { return 0; } OperatingSystems__sv_instance = v; return v; }
 recursive fn OperatingSystems__clinit() -> i64 {
-    if OperatingSystems__sinit != 0 { return 0; }
+    if jexc != 0 || OperatingSystems__sinit != 0 { return 0; }
     OperatingSystems__sinit = 1;
     Object__clinit();
-    OperatingSystems__sv_instance = OperatingSystems__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = OperatingSystems__new_0(); if jexc != 0 { return 0; } OperatingSystems__sv_instance = jv; }
     return 0;
 }
 recursive fn OperatingSystems__initFields(this: i64) -> i64 {
     OperatingSystems__uset_LINUX(this, jr_str("Linux"));
-    if jexc != 0 { return 0; }
     OperatingSystems__uset_WINDOWS(this, jr_str("Windows"));
-    if jexc != 0 { return 0; }
     OperatingSystems__uset_SOLARIS(this, jr_str("Solaris"));
-    if jexc != 0 { return 0; }
     OperatingSystems__uset_WINDOWS2000(this, jr_str("Windows 2000"));
-    if jexc != 0 { return 0; }
     OperatingSystems__uset_WINDOWS_NT(this, jr_str("Windows NT"));
-    if jexc != 0 { return 0; }
     OperatingSystems__uset_WINDOWS_10(this, jr_str("Windows 10"));
-    if jexc != 0 { return 0; }
     OperatingSystems__uset_WINDOWS_11(this, jr_str("Windows 11"));
-    if jexc != 0 { return 0; }
     OperatingSystems__uset_WINDOWS_VISTA(this, jr_str("Windows Vista"));
-    if jexc != 0 { return 0; }
     OperatingSystems__uset_WINDOWS_XP(this, jr_str("Windows XP"));
-    if jexc != 0 { return 0; }
     OperatingSystems__uset_ANDROID(this, OperatingSystems__uget_LINUX(this));
-    if jexc != 0 { return 0; }
     OperatingSystems__uset_HARMONY(this, jr_str("HarmonyOS"));
-    if jexc != 0 { return 0; }
     OperatingSystems__uset_unknownSpecificOSAllowed(this, 1);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OperatingSystems__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     OperatingSystems__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OperatingSystems__new_0() -> i64 {
     OperatingSystems__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OperatingSystems, jsize_OperatingSystems);
     OperatingSystems__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OperatingSystems__m_isUnknownSpecificOSAllowed_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OperatingSystems__uget_unknownSpecificOSAllowed(this);
     return 0;
 }
 recursive fn OperatingSystems__m_setUnknownSpecificOSAllowed_1__pZ(this: i64, p_aUnknownSpecificOSAllowed: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_aUnknownSpecificOSAllowed: i64 = p_aUnknownSpecificOSAllowed;
         OperatingSystems__uset_unknownSpecificOSAllowed(this, l_aUnknownSpecificOSAllowed);
     return 0;
 }
 recursive fn OperatingSystems__s_getInstance_0() -> i64 {
     OperatingSystems__clinit();
+    if jexc != 0 { return 0; }
         return OperatingSystems__sget_instance();
     return 0;
 }

@@ -19,27 +19,30 @@
 // jfield BillingAddressesEntity TABLENAME
 var BillingAddressesEntity__sinit: i64 = 0;
 recursive fn BillingAddressesEntity__clinit() -> i64 {
-    if BillingAddressesEntity__sinit != 0 { return 0; }
+    if jexc != 0 || BillingAddressesEntity__sinit != 0 { return 0; }
     BillingAddressesEntity__sinit = 1;
     StreetAddressesEntity__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BillingAddressesEntity__initFields(this: i64) -> i64 {
     BillingAddressesEntity__uset_TABLENAME(this, jr_str("billing"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BillingAddressesEntity__init_1(this: i64, p_userName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userName: i64 = p_userName;
         StreetAddressesEntity__init_1(this, l_userName);
         if jexc != 0 { return 0; }
         BillingAddressesEntity__initFields(this);
+        if jexc != 0 { return 0; }
         BillingAddressesEntity__u_setTableName_1__hS(this, BillingAddressesEntity__uget_TABLENAME(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BillingAddressesEntity__new_1(p_userName: i64) -> i64 {
     BillingAddressesEntity__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BillingAddressesEntity, jsize_BillingAddressesEntity);
     BillingAddressesEntity__init_1(this, p_userName);
     if jexc != 0 { return 0; }

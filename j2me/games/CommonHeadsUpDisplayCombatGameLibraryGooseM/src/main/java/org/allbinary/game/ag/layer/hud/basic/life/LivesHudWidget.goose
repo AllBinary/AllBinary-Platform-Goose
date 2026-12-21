@@ -19,15 +19,17 @@
 // jfield LivesHudWidget lifeInterface xArray animationInterface
 var LivesHudWidget__sinit: i64 = 0;
 recursive fn LivesHudWidget__clinit() -> i64 {
-    if LivesHudWidget__sinit != 0 { return 0; }
+    if jexc != 0 || LivesHudWidget__sinit != 0 { return 0; }
     LivesHudWidget__sinit = 1;
     BasicHud__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LivesHudWidget__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LivesHudWidget__init_4(this: i64, p_animationInterface: i64, p_lifeInterface: i64, p_location: i64, p_direction: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
     var l_lifeInterface: i64 = p_lifeInterface;
     var l_location: i64 = p_location;
@@ -35,6 +37,7 @@ recursive fn LivesHudWidget__init_4(this: i64, p_animationInterface: i64, p_life
         BasicHud__init_4(this, l_location, l_direction, 2, jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
         LivesHudWidget__initFields(this);
+        if jexc != 0 { return 0; }
         LivesHudWidget__uset_lifeInterface(this, l_lifeInterface);
         var l_size: i64 = jm_getMaxlives_0(jm_getLifeInterface_0(this));
         if jexc != 0 { return 0; }
@@ -48,12 +51,14 @@ recursive fn LivesHudWidget__init_4(this: i64, p_animationInterface: i64, p_life
 }
 recursive fn LivesHudWidget__new_4(p_animationInterface: i64, p_lifeInterface: i64, p_location: i64, p_direction: i64) -> i64 {
     LivesHudWidget__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LivesHudWidget, jsize_LivesHudWidget);
     LivesHudWidget__init_4(this, p_animationInterface, p_lifeInterface, p_location, p_direction);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LivesHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
         if jexc != 0 { return 0; }
@@ -61,12 +66,12 @@ recursive fn LivesHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69809 = true;
+            var jfirst_N69876 = true;
             loop {
-                if !jfirst_N69809 {
+                if !jfirst_N69876 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69809 = false;
+                jfirst_N69876 = false;
                 if !jt(jb(l_index < l_maxLives)) { break; }
             jr_aset(LivesHudWidget__uget_xArray(this), l_index, ji(jm_getX_0(this) + (ji(l_index * 16))));
             if jexc != 0 { break; }
@@ -76,6 +81,7 @@ recursive fn LivesHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i6
     return 0;
 }
 recursive fn LivesHudWidget__m_onDisplayChangeEvent_1__pO(this: i64, p_displayChangeEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_displayChangeEvent: i64 = p_displayChangeEvent;
         BasicHud__m_onDisplayChangeEvent_1__hO(this, l_displayChangeEvent);
         if jexc != 0 { return 0; }
@@ -83,6 +89,7 @@ recursive fn LivesHudWidget__m_onDisplayChangeEvent_1__pO(this: i64, p_displayCh
     return 0;
 }
 recursive fn LivesHudWidget__m_setX_1__pI(this: i64, p_x: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
         BasicHud__m_setX_1__hI(this, l_x);
         if jexc != 0 { return 0; }
@@ -90,14 +97,16 @@ recursive fn LivesHudWidget__m_setX_1__pI(this: i64, p_x: i64) -> i64 {
     return 0;
 }
 recursive fn LivesHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = jm_get_0(jm_getLifeInterface_0(this));
-            var jfirst_N70275 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N70389 = true;
             loop {
-                jfirst_N70275 = false;
+                jfirst_N70389 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
             if jexc != 0 { break; }
@@ -107,10 +116,12 @@ recursive fn LivesHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     return 0;
 }
 recursive fn LivesHudWidget__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     return 0;
 }
 recursive fn LivesHudWidget__m_getLifeInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return LivesHudWidget__uget_lifeInterface(this);
     return 0;
 }

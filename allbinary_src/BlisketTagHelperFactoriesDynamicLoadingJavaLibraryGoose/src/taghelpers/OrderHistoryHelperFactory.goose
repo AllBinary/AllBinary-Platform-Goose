@@ -19,14 +19,15 @@
 var OrderHistoryHelperFactory__sinit: i64 = 0;
 var OrderHistoryHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn OrderHistoryHelperFactory__sget_CLASSNAME() -> i64 { OrderHistoryHelperFactory__clinit(); return OrderHistoryHelperFactory__sv_CLASSNAME; }
-recursive fn OrderHistoryHelperFactory__sset_CLASSNAME(v: i64) -> i64 { OrderHistoryHelperFactory__clinit(); OrderHistoryHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn OrderHistoryHelperFactory__sset_CLASSNAME(v: i64) -> i64 { OrderHistoryHelperFactory__clinit(); if jexc != 0 { return 0; } OrderHistoryHelperFactory__sv_CLASSNAME = v; return v; }
 var OrderHistoryHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn OrderHistoryHelperFactory__sget_FACTORYNAME() -> i64 { OrderHistoryHelperFactory__clinit(); return OrderHistoryHelperFactory__sv_FACTORYNAME; }
-recursive fn OrderHistoryHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { OrderHistoryHelperFactory__clinit(); OrderHistoryHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn OrderHistoryHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { OrderHistoryHelperFactory__clinit(); if jexc != 0 { return 0; } OrderHistoryHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn OrderHistoryHelperFactory__clinit() -> i64 {
-    if OrderHistoryHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 || OrderHistoryHelperFactory__sinit != 0 { return 0; }
     OrderHistoryHelperFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     OrderHistoryHelperFactory__sv_CLASSNAME = jr_str("taghelpers.OrderHistoryHelper");
     OrderHistoryHelperFactory__sv_FACTORYNAME = jr_str("taghelpers.OrderHistoryHelperFactory");
     return 0;
@@ -35,13 +36,16 @@ recursive fn OrderHistoryHelperFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OrderHistoryHelperFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     OrderHistoryHelperFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrderHistoryHelperFactory__new_0() -> i64 {
     OrderHistoryHelperFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OrderHistoryHelperFactory, jsize_OrderHistoryHelperFactory);
     OrderHistoryHelperFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -49,6 +53,7 @@ recursive fn OrderHistoryHelperFactory__new_0() -> i64 {
 }
 recursive fn OrderHistoryHelperFactory__s_getInstance_2__pOO(p_hashMap: i64, p_pageContext: i64) -> i64 {
     OrderHistoryHelperFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
         return HelperFactory__s_getInstance_4__hSSOO(OrderHistoryHelperFactory__uget_FACTORYNAME(0), OrderHistoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext);

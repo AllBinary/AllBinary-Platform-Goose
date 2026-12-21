@@ -9,7 +9,7 @@
 // jabstract ABCustomItemInterface paintUnselected_3
 var ABCustomItemInterface__sinit: i64 = 0;
 recursive fn ABCustomItemInterface__clinit() -> i64 {
-    if ABCustomItemInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ABCustomItemInterface__sinit != 0 { return 0; }
     ABCustomItemInterface__sinit = 1;
     return 0;
 }

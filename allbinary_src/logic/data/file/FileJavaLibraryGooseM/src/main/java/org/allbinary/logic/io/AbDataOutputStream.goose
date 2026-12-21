@@ -18,23 +18,27 @@
 // jclass AbDataOutputStream extends DataOutputStream
 var AbDataOutputStream__sinit: i64 = 0;
 recursive fn AbDataOutputStream__clinit() -> i64 {
-    if AbDataOutputStream__sinit != 0 { return 0; }
+    if jexc != 0 || AbDataOutputStream__sinit != 0 { return 0; }
     AbDataOutputStream__sinit = 1;
     DataOutputStream__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbDataOutputStream__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AbDataOutputStream__init_1(this: i64, p_out: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_out: i64 = p_out;
         DataOutputStream__init_1(this, l_out);
         if jexc != 0 { return 0; }
         AbDataOutputStream__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AbDataOutputStream__new_1(p_out: i64) -> i64 {
     AbDataOutputStream__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AbDataOutputStream, jsize_AbDataOutputStream);
     AbDataOutputStream__init_1(this, p_out);
     if jexc != 0 { return 0; }

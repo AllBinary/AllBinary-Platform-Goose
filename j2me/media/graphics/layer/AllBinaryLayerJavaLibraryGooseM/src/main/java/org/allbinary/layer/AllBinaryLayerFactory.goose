@@ -19,30 +19,35 @@
 // jfield AllBinaryLayerFactory rectangle
 var AllBinaryLayerFactory__sinit: i64 = 0;
 recursive fn AllBinaryLayerFactory__clinit() -> i64 {
-    if AllBinaryLayerFactory__sinit != 0 { return 0; }
+    if jexc != 0 || AllBinaryLayerFactory__sinit != 0 { return 0; }
     AllBinaryLayerFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AllBinaryLayerFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AllBinaryLayerFactory__init_1(this: i64, p_rectangle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rectangle: i64 = p_rectangle;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AllBinaryLayerFactory__initFields(this);
+    if jexc != 0 { return 0; }
         AllBinaryLayerFactory__uset_rectangle(this, l_rectangle);
     return 0;
 }
 recursive fn AllBinaryLayerFactory__new_1(p_rectangle: i64) -> i64 {
     AllBinaryLayerFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AllBinaryLayerFactory, jsize_AllBinaryLayerFactory);
     AllBinaryLayerFactory__init_1(this, p_rectangle);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AllBinaryLayerFactory__m_getInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AllBinaryLayer__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), AllBinaryLayerFactory__uget_rectangle(this), ViewPosition__s_getInstanceD_0());
     return 0;
 }

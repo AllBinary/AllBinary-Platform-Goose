@@ -18,7 +18,7 @@
 // jinterface BridgeInterface
 var BridgeInterface__sinit: i64 = 0;
 recursive fn BridgeInterface__clinit() -> i64 {
-    if BridgeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BridgeInterface__sinit != 0 { return 0; }
     BridgeInterface__sinit = 1;
     return 0;
 }

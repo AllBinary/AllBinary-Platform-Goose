@@ -18,23 +18,27 @@
 // jclass AnalogControllerConfigurationEvent extends AllBinaryEventObject
 var AnalogControllerConfigurationEvent__sinit: i64 = 0;
 recursive fn AnalogControllerConfigurationEvent__clinit() -> i64 {
-    if AnalogControllerConfigurationEvent__sinit != 0 { return 0; }
+    if jexc != 0 || AnalogControllerConfigurationEvent__sinit != 0 { return 0; }
     AnalogControllerConfigurationEvent__sinit = 1;
     AllBinaryEventObject__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AnalogControllerConfigurationEvent__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AnalogControllerConfigurationEvent__init_1(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         AllBinaryEventObject__init_1(this, l_anyType);
         if jexc != 0 { return 0; }
         AnalogControllerConfigurationEvent__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AnalogControllerConfigurationEvent__new_1(p_anyType: i64) -> i64 {
     AnalogControllerConfigurationEvent__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AnalogControllerConfigurationEvent, jsize_AnalogControllerConfigurationEvent);
     AnalogControllerConfigurationEvent__init_1(this, p_anyType);
     if jexc != 0 { return 0; }

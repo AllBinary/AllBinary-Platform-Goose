@@ -19,7 +19,7 @@
 // jabstract GameInitializationInterfaceFactoryInterface getInstance_0
 var GameInitializationInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn GameInitializationInterfaceFactoryInterface__clinit() -> i64 {
-    if GameInitializationInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GameInitializationInterfaceFactoryInterface__sinit != 0 { return 0; }
     GameInitializationInterfaceFactoryInterface__sinit = 1;
     return 0;
 }

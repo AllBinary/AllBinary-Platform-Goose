@@ -19,7 +19,7 @@
 // jabstract GraphicsItemInterfaceFactoryInterface getInstance_1
 var GraphicsItemInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn GraphicsItemInterfaceFactoryInterface__clinit() -> i64 {
-    if GraphicsItemInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GraphicsItemInterfaceFactoryInterface__sinit != 0 { return 0; }
     GraphicsItemInterfaceFactoryInterface__sinit = 1;
     return 0;
 }

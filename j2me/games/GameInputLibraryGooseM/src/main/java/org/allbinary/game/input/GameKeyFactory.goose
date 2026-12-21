@@ -20,12 +20,13 @@
 var GameKeyFactory__sinit: i64 = 0;
 var GameKeyFactory__sv_instance: i64 = 0;
 recursive fn GameKeyFactory__sget_instance() -> i64 { GameKeyFactory__clinit(); return GameKeyFactory__sv_instance; }
-recursive fn GameKeyFactory__sset_instance(v: i64) -> i64 { GameKeyFactory__clinit(); GameKeyFactory__sv_instance = v; return v; }
+recursive fn GameKeyFactory__sset_instance(v: i64) -> i64 { GameKeyFactory__clinit(); if jexc != 0 { return 0; } GameKeyFactory__sv_instance = v; return v; }
 recursive fn GameKeyFactory__clinit() -> i64 {
-    if GameKeyFactory__sinit != 0 { return 0; }
+    if jexc != 0 || GameKeyFactory__sinit != 0 { return 0; }
     GameKeyFactory__sinit = 1;
     Object__clinit();
-    GameKeyFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameKeyFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn GameKeyFactory__initFields(this: i64) -> i64 {
@@ -80,12 +81,14 @@ recursive fn GameKeyFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameKeyFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return GameKeyFactory__initFields(this);
 }
 recursive fn GameKeyFactory__new_0() -> i64 {
     GameKeyFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameKeyFactory, jsize_GameKeyFactory);
     GameKeyFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -93,7 +96,10 @@ recursive fn GameKeyFactory__new_0() -> i64 {
 }
 recursive fn GameKeyFactory__s_getInstance_0() -> i64 {
     GameKeyFactory__clinit();
-        if jt(jb(GameKeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N73541: i64 = jb(GameKeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N73541) {
             GameKeyFactory__sset_instance(GameKeyFactory__new_0());
             if jexc != 0 { return 0; }
         }

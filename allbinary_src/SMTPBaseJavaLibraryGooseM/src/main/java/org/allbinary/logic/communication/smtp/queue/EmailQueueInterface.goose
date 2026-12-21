@@ -20,7 +20,7 @@
 // jabstract EmailQueueInterface remove_0
 var EmailQueueInterface__sinit: i64 = 0;
 recursive fn EmailQueueInterface__clinit() -> i64 {
-    if EmailQueueInterface__sinit != 0 { return 0; }
+    if jexc != 0 || EmailQueueInterface__sinit != 0 { return 0; }
     EmailQueueInterface__sinit = 1;
     return 0;
 }

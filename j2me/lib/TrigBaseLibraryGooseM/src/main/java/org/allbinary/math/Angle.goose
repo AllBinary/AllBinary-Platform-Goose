@@ -19,30 +19,35 @@
 // jfield Angle value
 var Angle__sinit: i64 = 0;
 recursive fn Angle__clinit() -> i64 {
-    if Angle__sinit != 0 { return 0; }
+    if jexc != 0 || Angle__sinit != 0 { return 0; }
     Angle__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Angle__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Angle__init_1(this: i64, p_angle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_angle: i64 = p_angle;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Angle__initFields(this);
+    if jexc != 0 { return 0; }
         Angle__uset_value(this, l_angle);
     return 0;
 }
 recursive fn Angle__new_1(p_angle: i64) -> i64 {
     Angle__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Angle, jsize_Angle);
     Angle__init_1(this, p_angle);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Angle__m_getValue_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Angle__uget_value(this);
     return 0;
 }

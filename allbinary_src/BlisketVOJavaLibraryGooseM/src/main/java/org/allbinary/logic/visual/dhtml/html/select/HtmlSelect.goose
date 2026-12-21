@@ -19,35 +19,27 @@
 // jfield HtmlSelect END STARTSELECT ENDSELECT SIZE NAME STARTOPTION SELETED ENDOPTION before name after size selected options multiple isMultipleSelect
 var HtmlSelect__sinit: i64 = 0;
 recursive fn HtmlSelect__clinit() -> i64 {
-    if HtmlSelect__sinit != 0 { return 0; }
+    if jexc != 0 || HtmlSelect__sinit != 0 { return 0; }
     HtmlSelect__sinit = 1;
     HtmlTag__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlSelect__initFields(this: i64) -> i64 {
     HtmlSelect__uset_END(this, jr_str(">"));
-    if jexc != 0 { return 0; }
     HtmlSelect__uset_STARTSELECT(this, jr_str("<SELECT "));
-    if jexc != 0 { return 0; }
     HtmlSelect__uset_ENDSELECT(this, jr_str("</SELECT>"));
-    if jexc != 0 { return 0; }
     HtmlSelect__uset_SIZE(this, jr_str("SIZE=\""));
-    if jexc != 0 { return 0; }
     HtmlSelect__uset_NAME(this, jr_str("NAME=\""));
-    if jexc != 0 { return 0; }
     HtmlSelect__uset_STARTOPTION(this, jr_str("<OPTION"));
-    if jexc != 0 { return 0; }
     HtmlSelect__uset_SELETED(this, jr_str("SELECTED"));
-    if jexc != 0 { return 0; }
     HtmlSelect__uset_ENDOPTION(this, jr_str("</OPTION>"));
-    if jexc != 0 { return 0; }
     HtmlSelect__uset_multiple(this, jr_str("multiple"));
-    if jexc != 0 { return 0; }
     HtmlSelect__uset_isMultipleSelect(this, 0);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlSelect__init_4(this: i64, p_before: i64, p_size: i64, p_name: i64, p_after: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_before: i64 = p_before;
     var l_size: i64 = p_size;
     var l_name: i64 = p_name;
@@ -55,6 +47,7 @@ recursive fn HtmlSelect__init_4(this: i64, p_before: i64, p_size: i64, p_name: i
     HtmlTag__init_0(this);
     if jexc != 0 { return 0; }
     HtmlSelect__initFields(this);
+    if jexc != 0 { return 0; }
         HtmlSelect__uset_before(this, l_before);
         HtmlSelect__uset_size(this, l_size);
         HtmlSelect__uset_name(this, l_name);
@@ -65,23 +58,27 @@ recursive fn HtmlSelect__init_4(this: i64, p_before: i64, p_size: i64, p_name: i
 }
 recursive fn HtmlSelect__new_4(p_before: i64, p_size: i64, p_name: i64, p_after: i64) -> i64 {
     HtmlSelect__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HtmlSelect, jsize_HtmlSelect);
     HtmlSelect__init_4(this, p_before, p_size, p_name, p_after);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HtmlSelect__m_addOption_1__pS(this: i64, p_key: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
         jm_add_1__hS(HtmlSelect__uget_options(this), l_key);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlSelect__m_addOptions_1__pS(this: i64, p_fileName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fileName: i64 = p_fileName;
         loop {
             var l_lineReader: i64 = LineReader__new_1(l_fileName);
             if jexc != 0 { break; }
-            while jt(jm_hasNext_0(l_lineReader)) {
+            loop {
+                let jcond_N69921: i64 = jm_hasNext_0(l_lineReader); if jexc != 0 || !jt(jcond_N69921) { break; }
                 var l_option: i64 = jm_next_0(l_lineReader);
                 if jexc != 0 { break; }
                 jm_addOption_1__hS(this, l_option);
@@ -100,38 +97,46 @@ recursive fn HtmlSelect__m_addOptions_1__pS(this: i64, p_fileName: i64) -> i64 {
     return 0;
 }
 recursive fn HtmlSelect__m_setSelected_1__pS(this: i64, p_selected: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_selected: i64 = p_selected;
         HtmlSelect__uset_selected(this, l_selected);
     return 0;
 }
 recursive fn HtmlSelect__m_isMultiple_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HtmlSelect__uget_isMultipleSelect(this);
     return 0;
 }
 recursive fn HtmlSelect__m_setMultiple_1__pZ(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         HtmlSelect__uset_isMultipleSelect(this, l_value);
     return 0;
 }
 recursive fn HtmlSelect__m_getOptions_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_result: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+        if jexc != 0 { return 0; }
         var l_optionsArray: i64 = jm_toArray_0(HtmlSelect__uget_options(this));
         if jexc != 0 { return 0; }
         var l_optionsSize: i64 = jr_alen(l_optionsArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N70350 = true;
+            var jfirst_N70452 = true;
             loop {
-                if !jfirst_N70350 {
+                if !jfirst_N70452 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N70350 = false;
+                jfirst_N70452 = false;
                 if !jt(jb(l_i < l_optionsSize)) { break; }
             var l_value: i64 = jr_aget(l_optionsArray, l_i);
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))) {
+            let jcond_N70530: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            if jexc != 0 { break; }
+            if jt(jcond_N70530) {
                 l_result = jr_concat(l_result, HtmlSelect__uget_STARTOPTION(this));
                 l_result = jr_concat(l_result, HtmlSelect__uget_END(this));
                 l_result = jr_concat(l_result, l_value);
@@ -144,12 +149,15 @@ recursive fn HtmlSelect__m_getOptions_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn HtmlSelect__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_result: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+        if jexc != 0 { return 0; }
         var l_attributeKeys: i64 = jm_toArray_0(jm_keySet_0(HtmlSelect__uget_otherAttributes(this)));
         if jexc != 0 { return 0; }
         var l_attributeSize: i64 = jr_alen(l_attributeKeys);
+        if jexc != 0 { return 0; }
         l_result = HtmlSelect__uget_before(this);
         l_result = jr_concat(l_result, HtmlSelect__uget_STARTSELECT(this));
         l_result = jr_concat(l_result, HtmlSelect__uget_NAME(this));
@@ -160,18 +168,20 @@ recursive fn HtmlSelect__m_toString_0(this: i64) -> i64 {
         l_result = jr_concat(l_result, jr_str("\" "));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N71111 = true;
+            var jfirst_N71324 = true;
             loop {
-                if !jfirst_N71111 {
+                if !jfirst_N71324 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N71111 = false;
+                jfirst_N71324 = false;
                 if !jt(jb(l_i < l_attributeSize)) { break; }
             var l_key: i64 = jr_aget(l_attributeKeys, l_i);
             if jexc != 0 { break; }
             var l_value: i64 = jm_get_1__hS(HtmlSelect__uget_otherAttributes(this), l_key);
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))) {
+            let jcond_N71478: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            if jexc != 0 { break; }
+            if jt(jcond_N71478) {
                 l_result = jr_concat(l_result, l_key);
                 l_result = jr_concat(l_result, jr_str("=\""));
                 l_result = jr_concat(l_result, l_value);
@@ -180,11 +190,13 @@ recursive fn HtmlSelect__m_toString_0(this: i64) -> i64 {
             }
         }
         if jexc != 0 { return 0; }
-        if jt(jm_isMultiple_0(this)) {
+        let jcond_N71746: i64 = jm_isMultiple_0(this);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71746) {
             l_result = jr_concat(l_result, jr_concat(jr_concat(jr_str(" "), HtmlSelect__uget_multiple(this)), jr_str(" ")));
         }
         l_result = jr_concat(l_result, HtmlSelect__uget_END(this));
-        l_result = jr_concat(l_result, jr_strOf(jm_getOptions_0(this)));
+        jasg(l_result, jr_concat(l_result, jm_getOptions_0(this)));
         if jexc != 0 { return 0; }
         l_result = jr_concat(l_result, HtmlSelect__uget_ENDSELECT(this));
         l_result = jr_concat(l_result, HtmlSelect__uget_after(this));

@@ -20,12 +20,13 @@
 var HttpFileUploadUtil__sinit: i64 = 0;
 var HttpFileUploadUtil__sv_instance: i64 = 0;
 recursive fn HttpFileUploadUtil__sget_instance() -> i64 { HttpFileUploadUtil__clinit(); return HttpFileUploadUtil__sv_instance; }
-recursive fn HttpFileUploadUtil__sset_instance(v: i64) -> i64 { HttpFileUploadUtil__clinit(); HttpFileUploadUtil__sv_instance = v; return v; }
+recursive fn HttpFileUploadUtil__sset_instance(v: i64) -> i64 { HttpFileUploadUtil__clinit(); if jexc != 0 { return 0; } HttpFileUploadUtil__sv_instance = v; return v; }
 recursive fn HttpFileUploadUtil__clinit() -> i64 {
-    if HttpFileUploadUtil__sinit != 0 { return 0; }
+    if jexc != 0 || HttpFileUploadUtil__sinit != 0 { return 0; }
     HttpFileUploadUtil__sinit = 1;
     Object__clinit();
-    HttpFileUploadUtil__sv_instance = HttpFileUploadUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = HttpFileUploadUtil__new_0(); if jexc != 0 { return 0; } HttpFileUploadUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn HttpFileUploadUtil__initFields(this: i64) -> i64 {
@@ -35,29 +36,34 @@ recursive fn HttpFileUploadUtil__initFields(this: i64) -> i64 {
 }
 recursive fn HttpFileUploadUtil__s_getInstance_0() -> i64 {
     HttpFileUploadUtil__clinit();
+    if jexc != 0 { return 0; }
         return HttpFileUploadUtil__sget_instance();
     return 0;
 }
 recursive fn HttpFileUploadUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HttpFileUploadUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HttpFileUploadUtil__new_0() -> i64 {
     HttpFileUploadUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HttpFileUploadUtil, jsize_HttpFileUploadUtil);
     HttpFileUploadUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HttpFileUploadUtil__m_isValid_1__pO(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         if jt(jb(jt(jb(l_anyType != 0)) && jt(jnot((jb(jisa(jclass(l_anyType), jcid_String))))))) {
             if jt(jb(jisa(jclass(l_anyType), jcid_FileItem))) {
                 return 1;
             } else {
-                jthrow(Exception__new_1(jr_concat(jr_str("Object Not Instance Of FileItem but is: "), ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))));
+                jthrow(Exception__new_1(/* junknown CONCAT */ jr_concat(jr_str("Object Not Instance Of FileItem but is: "), jr_strOf(ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))))));
                 if jexc != 0 { return 0; }
             }
         }
@@ -66,6 +72,7 @@ recursive fn HttpFileUploadUtil__m_isValid_1__pO(this: i64, p_anyType: i64) -> i
 }
 recursive fn HttpFileUploadUtil__s_log_1__pO__xFileItemStream(p_fileItem: i64) -> i64 {
     HttpFileUploadUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_fileItem: i64 = p_fileItem;
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -91,7 +98,7 @@ recursive fn HttpFileUploadUtil__s_log_1__pO__xFileItemStream(p_fileItem: i64) -
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str("Name:"));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_fileItem));
+        jm_append_1__hU(l_stringBuffer, jm_getName_0(l_fileItem));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
         if jexc != 0 { return 0; }
@@ -99,7 +106,9 @@ recursive fn HttpFileUploadUtil__s_log_1__pO__xFileItemStream(p_fileItem: i64) -
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str(" Not Calculated Yet"));
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N69279: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69279) {
             jm_putF_3__hSOS(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_str("log()"));
             if jexc != 0 { return 0; }
         }
@@ -107,6 +116,7 @@ recursive fn HttpFileUploadUtil__s_log_1__pO__xFileItemStream(p_fileItem: i64) -
 }
 recursive fn HttpFileUploadUtil__s_log_1__pO__xFileItem(p_fileItem: i64) -> i64 {
     HttpFileUploadUtil__clinit();
+    if jexc != 0 { return 0; }
     var l_fileItem: i64 = p_fileItem;
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -132,15 +142,17 @@ recursive fn HttpFileUploadUtil__s_log_1__pO__xFileItem(p_fileItem: i64) -> i64 
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str("Name:"));
         if jexc != 0 { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_fileItem));
+        jm_append_1__hU(l_stringBuffer, jm_getName_0(l_fileItem));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str("Size:"));
         if jexc != 0 { return 0; }
-        jm_appendlong_1__hU(l_stringBuffer, jm_getSize_0(l_fileItem));
+        jm_appendlong_1__hU(l_stringBuffer, /* junknown CONVERT */ jm_getSize_0(l_fileItem));
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) {
+        let jcond_N70159: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70159) {
             jm_putF_3__hSOS(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_str("log()"));
             if jexc != 0 { return 0; }
         }

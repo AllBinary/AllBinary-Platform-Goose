@@ -20,11 +20,12 @@
 var DemoGameStartupRunnable__sinit: i64 = 0;
 var DemoGameStartupRunnable__sv_TYPE: i64 = 0;
 recursive fn DemoGameStartupRunnable__sget_TYPE() -> i64 { DemoGameStartupRunnable__clinit(); return DemoGameStartupRunnable__sv_TYPE; }
-recursive fn DemoGameStartupRunnable__sset_TYPE(v: i64) -> i64 { DemoGameStartupRunnable__clinit(); DemoGameStartupRunnable__sv_TYPE = v; return v; }
+recursive fn DemoGameStartupRunnable__sset_TYPE(v: i64) -> i64 { DemoGameStartupRunnable__clinit(); if jexc != 0 { return 0; } DemoGameStartupRunnable__sv_TYPE = v; return v; }
 recursive fn DemoGameStartupRunnable__clinit() -> i64 {
-    if DemoGameStartupRunnable__sinit != 0 { return 0; }
+    if jexc != 0 || DemoGameStartupRunnable__sinit != 0 { return 0; }
     DemoGameStartupRunnable__sinit = 1;
     ABRunnable__clinit();
+    if jexc != 0 { return 0; }
     DemoGameStartupRunnable__sv_TYPE = 4;
     return 0;
 }
@@ -34,21 +35,25 @@ recursive fn DemoGameStartupRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DemoGameStartupRunnable__init_1(this: i64, p_demoCanvas: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_demoCanvas: i64 = p_demoCanvas;
     ABRunnable__init_0(this);
     if jexc != 0 { return 0; }
     DemoGameStartupRunnable__initFields(this);
+    if jexc != 0 { return 0; }
         DemoGameStartupRunnable__uset_demoCanvas(this, l_demoCanvas);
     return 0;
 }
 recursive fn DemoGameStartupRunnable__new_1(p_demoCanvas: i64) -> i64 {
     DemoGameStartupRunnable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DemoGameStartupRunnable, jsize_DemoGameStartupRunnable);
     DemoGameStartupRunnable__init_1(this, p_demoCanvas);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn DemoGameStartupRunnable__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_setRunning_1__hZ(this, 1);
             if jexc != 0 { break; }
@@ -69,13 +74,14 @@ recursive fn DemoGameStartupRunnable__m_run_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(DemoGameStartupRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSO(DemoGameStartupRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DemoGameStartupRunnable__m_getType_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return DemoGameStartupRunnable__sget_TYPE();
     return 0;
 }

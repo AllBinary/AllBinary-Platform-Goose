@@ -18,51 +18,62 @@
 // jclass UpdateValidationView extends BillingAddressView implements ValidationComponentInterface
 var UpdateValidationView__sinit: i64 = 0;
 recursive fn UpdateValidationView__clinit() -> i64 {
-    if UpdateValidationView__sinit != 0 { return 0; }
+    if jexc != 0 || UpdateValidationView__sinit != 0 { return 0; }
     UpdateValidationView__sinit = 1;
     BillingAddressView__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpdateValidationView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UpdateValidationView__init_1(this: i64, p_transformInfoInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
         BillingAddressView__init_1(this, l_transformInfoInterface);
         if jexc != 0 { return 0; }
         UpdateValidationView__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UpdateValidationView__new_1(p_transformInfoInterface: i64) -> i64 {
     UpdateValidationView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UpdateValidationView, jsize_UpdateValidationView);
     UpdateValidationView__init_1(this, p_transformInfoInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UpdateValidationView__m_isValid_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         UpdateValidationView__uset_streetAddress(this, StreetAddress__new_1(jm_getRequest_0(this)));
         if jexc != 0 { return 0; }
-        if jt(jb(jm_isValid_0(UpdateValidationView__uget_streetAddress(this)) == 0)) {
-            return 0;
+        let jcond_N70110: i64 = jb(jm_booleanValue_0(jm_isValid_0(UpdateValidationView__uget_streetAddress(this))) == 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70110) {
+            return Boolean__s_valueOf_1(0);
         }
         return jm_isValid_0(UpdateValidationView__uget_streetAddress(this));
     return 0;
 }
 recursive fn UpdateValidationView__m_validationInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_validationInfo_0(UpdateValidationView__uget_streetAddress(this));
     return 0;
 }
 recursive fn UpdateValidationView__m_toValidationInfoDoc_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn UpdateValidationView__m_toValidationInfoNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         return 0;
     return 0;
 }
 recursive fn UpdateValidationView__m_getTransformInfoInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BillingAddressView__m_getTransformInfoInterface_0(this);
     return 0;
 }

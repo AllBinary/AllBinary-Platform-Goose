@@ -49,7 +49,7 @@
 // jabstract GraphicItemInterface duplicate_0
 var GraphicItemInterface__sinit: i64 = 0;
 recursive fn GraphicItemInterface__clinit() -> i64 {
-    if GraphicItemInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GraphicItemInterface__sinit != 0 { return 0; }
     GraphicItemInterface__sinit = 1;
     return 0;
 }

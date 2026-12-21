@@ -18,34 +18,40 @@
 // jclass BasicArrayListPool extends AbstractArrayListPool
 var BasicArrayListPool__sinit: i64 = 0;
 recursive fn BasicArrayListPool__clinit() -> i64 {
-    if BasicArrayListPool__sinit != 0 { return 0; }
+    if jexc != 0 || BasicArrayListPool__sinit != 0 { return 0; }
     BasicArrayListPool__sinit = 1;
     AbstractArrayListPool__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicArrayListPool__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicArrayListPool__init_1(this: i64, p_cacheableInterfaceFactoryInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_cacheableInterfaceFactoryInterface: i64 = p_cacheableInterfaceFactoryInterface;
         AbstractArrayListPool__init_1(this, l_cacheableInterfaceFactoryInterface);
         if jexc != 0 { return 0; }
         BasicArrayListPool__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicArrayListPool__new_1(p_cacheableInterfaceFactoryInterface: i64) -> i64 {
     BasicArrayListPool__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicArrayListPool, jsize_BasicArrayListPool);
     BasicArrayListPool__init_1(this, p_cacheableInterfaceFactoryInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicArrayListPool__m_clear_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_clear_0(BasicArrayListPool__uget_buffers(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicArrayListPool__m_remove_1__pO(this: i64, p_key: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
         var l_size: i64 = jm_size_0(BasicArrayListPool__uget_buffers(this));
         if jexc != 0 { return 0; }
@@ -57,12 +63,14 @@ recursive fn BasicArrayListPool__m_remove_1__pO(this: i64, p_key: i64) -> i64 {
     return 0;
 }
 recursive fn BasicArrayListPool__m_addAll_1__pO(this: i64, p_usedList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_usedList: i64 = p_usedList;
         if true {
             var l_index: i64 = jm_size_0(l_usedList);
-            var jfirst_N67181 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N67211 = true;
             loop {
-                jfirst_N67181 = false;
+                jfirst_N67211 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             var l_anyType: i64 = jr_aget(jgetf_objectArray(l_usedList), l_index);
             if jexc != 0 { break; }
@@ -76,16 +84,20 @@ recursive fn BasicArrayListPool__m_addAll_1__pO(this: i64, p_usedList: i64) -> i
     return 0;
 }
 recursive fn BasicArrayListPool__m_releaseUsedBackToPool_1__pO(this: i64, p_usedList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_usedList: i64 = p_usedList;
         if true {
             var l_index: i64 = jm_size_0(l_usedList);
-            var jfirst_N67421 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N67483 = true;
             loop {
-                jfirst_N67421 = false;
+                jfirst_N67483 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             var l_list: i64 = jr_aget(jgetf_objectArray(l_usedList), l_index);
             if jexc != 0 { break; }
-            if jt(jb(jm_size_0(l_list) == 0)) {
+            let jcond_N67571: i64 = jb(jm_size_0(l_list) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N67571) {
                 jm_removeAt_1__hI(l_usedList, l_index);
                 if jexc != 0 { break; }
                 jm_add_1__hO(this, l_list);

@@ -19,9 +19,10 @@
 // jfield TouchButtonRecognizer logUtil rectangleCollisionUtil upGameKeyEventHandler downGameKeyEventHandler lastPressedTouchButtonInput currentlyPressedTouchButtonSingleton releaseHelper
 var TouchButtonRecognizer__sinit: i64 = 0;
 recursive fn TouchButtonRecognizer__clinit() -> i64 {
-    if TouchButtonRecognizer__sinit != 0 { return 0; }
+    if jexc != 0 || TouchButtonRecognizer__sinit != 0 { return 0; }
     TouchButtonRecognizer__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButtonRecognizer__initFields(this: i64) -> i64 {
@@ -40,10 +41,14 @@ recursive fn TouchButtonRecognizer__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TouchButtonRecognizer__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TouchButtonRecognizer__initFields(this);
-        if jt(jm_isMultiTouch_0(TouchScreenFactory__s_getInstance_0())) {
+    if jexc != 0 { return 0; }
+        let jcond_N70179: i64 = jm_isMultiTouch_0(TouchScreenFactory__s_getInstance_0());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70179) {
             TouchButtonRecognizer__uset_releaseHelper(this, MultitouchReleaseHelper__new_1(this));
             if jexc != 0 { return 0; }
         } else {
@@ -54,12 +59,14 @@ recursive fn TouchButtonRecognizer__init_0(this: i64) -> i64 {
 }
 recursive fn TouchButtonRecognizer__new_0() -> i64 {
     TouchButtonRecognizer__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TouchButtonRecognizer, jsize_TouchButtonRecognizer);
     TouchButtonRecognizer__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TouchButtonRecognizer__m_processRelease_2__pOI(this: i64, p_touchButtonInput: i64, p_deviceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_touchButtonInput: i64 = p_touchButtonInput;
     var l_deviceId: i64 = p_deviceId;
         jm_release_2__hOI(TouchButtonRecognizer__uget_releaseHelper(this), l_touchButtonInput, l_deviceId);
@@ -75,11 +82,14 @@ recursive fn TouchButtonRecognizer__m_processRelease_2__pOI(this: i64, p_touchBu
     return 0;
 }
 recursive fn TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
         var l_touchButtonInput: i64 = TouchButtonRecognizer__uget_lastPressedTouchButtonInput(this);
-        if jt(jm_contains_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput)) {
+        let jcond_N70722: i64 = jm_contains_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70722) {
             TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this, jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
             jm_processRelease_2__hOI(this, l_touchButtonInput, l_deviceId);
@@ -93,21 +103,24 @@ recursive fn TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(this: i64,
             var l_touchButton: i64 = 0;
             if true {
                 var l_index: i64 = ji(jm_size_0(l_list) - 1);
-                var jfirst_N70825 = true;
+                if jexc != 0 { return 0; }
+                var jfirst_N70919 = true;
                 loop {
-                    if !jfirst_N70825 {
+                    if !jfirst_N70919 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N70825 = false;
+                    jfirst_N70919 = false;
                     if !jt(jb(l_index >= 0)) { break; }
-                l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
+                jasg(l_touchButton, jr_aget(jgetf_objectArray(l_list), l_index));
                 if jexc != 0 { break; }
-                l_rectangle = jm_getRectangle_0(l_touchButton);
+                jasg(l_rectangle, jm_getRectangle_0(l_touchButton));
                 if jexc != 0 { break; }
-                l_point = jm_getPoint_0(l_rectangle);
+                jasg(l_point, jm_getPoint_0(l_rectangle));
                 if jexc != 0 { break; }
-                if jt(jm_isInside_6__hIIIIII(TouchButtonRecognizer__uget_rectangleCollisionUtil(this), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y)) {
-                    l_touchButtonInput = jm_getTouchButtonInput_0(l_touchButton);
+                let jcond_N71074: i64 = jm_isInside_6__hIIIIII(TouchButtonRecognizer__uget_rectangleCollisionUtil(this), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y);
+                if jexc != 0 { break; }
+                if jt(jcond_N71074) {
+                    jasg(l_touchButtonInput, jm_getTouchButtonInput_0(l_touchButton));
                     if jexc != 0 { break; }
                     jm_processRelease_2__hOI(this, l_touchButtonInput, l_deviceId);
                     if jexc != 0 { break; }
@@ -121,6 +134,7 @@ recursive fn TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(this: i64,
     return 0;
 }
 recursive fn TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII(this: i64, p_x: i64, p_y: i64, p_deviceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_deviceId: i64 = p_deviceId;
@@ -133,29 +147,34 @@ recursive fn TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII(this: i64, p
         var l_gameKeyEvent: i64 = 0;
         if true {
             var l_index: i64 = ji(jm_size_0(l_list) - 1);
-            var jfirst_N71623 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N71816 = true;
             loop {
-                if !jfirst_N71623 {
+                if !jfirst_N71816 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N71623 = false;
+                jfirst_N71816 = false;
                 if !jt(jb(l_index >= 0)) { break; }
-            l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
+            jasg(l_touchButton, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }
-            l_rectangle = jm_getRectangle_0(l_touchButton);
+            jasg(l_rectangle, jm_getRectangle_0(l_touchButton));
             if jexc != 0 { break; }
-            l_point = jm_getPoint_0(l_rectangle);
+            jasg(l_point, jm_getPoint_0(l_rectangle));
             if jexc != 0 { break; }
-            if jt(jm_isInside_6__hIIIIII(TouchButtonRecognizer__uget_rectangleCollisionUtil(this), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y)) {
-                l_touchButtonInput = jm_getTouchButtonInput_0(l_touchButton);
+            let jcond_N71971: i64 = jm_isInside_6__hIIIIII(TouchButtonRecognizer__uget_rectangleCollisionUtil(this), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y);
+            if jexc != 0 { break; }
+            if jt(jcond_N71971) {
+                jasg(l_touchButtonInput, jm_getTouchButtonInput_0(l_touchButton));
                 if jexc != 0 { break; }
-                if jt(jnot(jm_contains_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput))) {
+                let jcond_N72139: i64 = jnot(jm_contains_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput));
+                if jexc != 0 { break; }
+                if jt(jcond_N72139) {
                     jm_release_2__hOI(TouchButtonRecognizer__uget_releaseHelper(this), l_touchButtonInput, l_deviceId);
                     if jexc != 0 { break; }
                     TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this, l_touchButtonInput);
                     jm_add_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput);
                     if jexc != 0 { break; }
-                    l_gameKeyEvent = jm_getGameKeyEvent_0(l_touchButtonInput);
+                    jasg(l_gameKeyEvent, jm_getGameKeyEvent_0(l_touchButtonInput));
                     if jexc != 0 { break; }
                     jm_fireEvent_1__hO(TouchButtonRecognizer__uget_downGameKeyEventHandler(this), l_gameKeyEvent);
                     if jexc != 0 { break; }

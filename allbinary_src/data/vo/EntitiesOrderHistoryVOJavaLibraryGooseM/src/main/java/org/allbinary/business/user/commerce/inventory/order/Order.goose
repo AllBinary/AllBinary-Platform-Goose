@@ -19,19 +19,22 @@
 // jfield Order basket paymentMethod shippingType storeName special id userComment userCancelComment storeComment storeCancelComment
 var Order__sinit: i64 = 0;
 recursive fn Order__clinit() -> i64 {
-    if Order__sinit != 0 { return 0; }
+    if jexc != 0 || Order__sinit != 0 { return 0; }
     Order__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Order__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn Order__init_1(this: i64, p_basket: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basket: i64 = p_basket;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Order__initFields(this);
+    if jexc != 0 { return 0; }
         Order__uset_basket(this, l_basket);
         Order__uset_id(this, 0);
         Order__uset_shippingType(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
@@ -40,12 +43,14 @@ recursive fn Order__init_1(this: i64, p_basket: i64) -> i64 {
 }
 recursive fn Order__new_1(p_basket: i64) -> i64 {
     Order__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Order, jsize_Order);
     Order__init_1(this, p_basket);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Order__init_6(this: i64, p_storeName: i64, p_basket: i64, p_id: i64, p_shippingType: i64, p_special: i64, p_paymentMethod: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeName: i64 = p_storeName;
     var l_basket: i64 = p_basket;
     var l_id: i64 = p_id;
@@ -55,6 +60,7 @@ recursive fn Order__init_6(this: i64, p_storeName: i64, p_basket: i64, p_id: i64
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Order__initFields(this);
+    if jexc != 0 { return 0; }
         Order__uset_storeName(this, l_storeName);
         Order__uset_basket(this, l_basket);
         Order__uset_id(this, l_id);
@@ -65,127 +71,157 @@ recursive fn Order__init_6(this: i64, p_storeName: i64, p_basket: i64, p_id: i64
 }
 recursive fn Order__new_6(p_storeName: i64, p_basket: i64, p_id: i64, p_shippingType: i64, p_special: i64, p_paymentMethod: i64) -> i64 {
     Order__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Order, jsize_Order);
     Order__init_6(this, p_storeName, p_basket, p_id, p_shippingType, p_special, p_paymentMethod);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Order__m_isIdValid_0(this: i64) -> i64 {
-        if jt(jb(((jt(jb(jm_getId_0(this) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getId_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0))) || jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN()))) || jt(jnot(jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))))) {
-            return 0;
+    if jexc != 0 { return 0; }
+        let jcond_N72429: i64 = jb(((jt(jb(jm_getId_0(this) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getId_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0))) || jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN()))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72429) {
+            return Boolean__s_valueOf_1(0);
         }
-        return 1;
+        return Boolean__s_valueOf_1(1);
     return 0;
 }
 recursive fn Order__m_isValid_0(this: i64) -> i64 {
-        return 1;
+    if jexc != 0 { return 0; }
+        return Boolean__s_valueOf_1(1);
     return 0;
 }
 recursive fn Order__m_getIdValidationInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_EMPTY_STRING: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jb(((jt(jb(jm_getId_0(this) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getId_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN()))) || jt(jnot(jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))))) {
+        let jcond_N72855: i64 = jb(((jt(jb(jm_getId_0(this) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getId_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN()))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72855) {
             return jr_concat(jr_concat(jr_str("Please enter a valid order Id < "), jr_strOfLong(OrderHistoryData__sget_MAXIDLEN())), jr_str(" digits in length.<br>"));
         }
         return l_EMPTY_STRING;
     return 0;
 }
 recursive fn Order__m_setShippingMethod_1__pS(this: i64, p_shippingType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_shippingType: i64 = p_shippingType;
         Order__uset_shippingType(this, l_shippingType);
     return 0;
 }
 recursive fn Order__m_setPaymentMethod_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         Order__uset_paymentMethod(this, l_value);
     return 0;
 }
 recursive fn Order__m_setSpecial_1__pS(this: i64, p_special: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_special: i64 = p_special;
         Order__uset_special(this, l_special);
     return 0;
 }
 recursive fn Order__m_setId_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         Order__uset_id(this, l_value);
     return 0;
 }
 recursive fn Order__m_setStoreName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         Order__uset_storeName(this, l_value);
     return 0;
 }
 recursive fn Order__m_setUserComments_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         Order__uset_userComment(this, l_value);
     return 0;
 }
 recursive fn Order__m_setUserCancelComments_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         Order__uset_userCancelComment(this, l_value);
     return 0;
 }
 recursive fn Order__m_setStoreComments_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         Order__uset_storeComment(this, l_value);
     return 0;
 }
 recursive fn Order__m_setStoreCancelComments_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         Order__uset_storeCancelComment(this, l_value);
     return 0;
 }
 recursive fn Order__m_getBasket_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Order__uget_basket(this);
     return 0;
 }
 recursive fn Order__m_getShippingMethod_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Order__uget_shippingType(this);
     return 0;
 }
 recursive fn Order__m_getPaymentMethod_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Order__uget_paymentMethod(this);
     return 0;
 }
 recursive fn Order__m_getSpecial_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Order__uget_special(this);
     return 0;
 }
 recursive fn Order__m_getId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Order__uget_id(this);
     return 0;
 }
 recursive fn Order__m_getStoreName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Order__uget_storeName(this);
     return 0;
 }
 recursive fn Order__m_getUserComments_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Order__uget_userComment(this);
     return 0;
 }
 recursive fn Order__m_getUserCancelComments_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Order__uget_userCancelComment(this);
     return 0;
 }
 recursive fn Order__m_getStoreComments_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Order__uget_storeComment(this);
     return 0;
 }
 recursive fn Order__m_getStoreCancelComments_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Order__uget_storeCancelComment(this);
     return 0;
 }
 recursive fn Order__m_reviewOrder_1__pS(this: i64, p_paymentMethod: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_paymentMethod: i64 = p_paymentMethod;
         return jr_str("Create your own Order.reviewOrder");
     return 0;
 }
 recursive fn Order__m_viewOrder_1__pS(this: i64, p_paymentMethod: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_paymentMethod: i64 = p_paymentMethod;
         return jr_str("Create your own Order.viewOrder");
     return 0;
 }
 recursive fn Order__m_emailOrder_3__pSSO(this: i64, p_userName: i64, p_paymentMethod: i64, p_storeFrontInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userName: i64 = p_userName;
     var l_paymentMethod: i64 = p_paymentMethod;
     var l_storeFrontInterface: i64 = p_storeFrontInterface;
@@ -193,6 +229,7 @@ recursive fn Order__m_emailOrder_3__pSSO(this: i64, p_userName: i64, p_paymentMe
     return 0;
 }
 recursive fn Order__m_toHashMapOrder_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, PaymentData__sget_METHOD(), Order__uget_paymentMethod(this));
@@ -217,6 +254,7 @@ recursive fn Order__m_toHashMapOrder_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn Order__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMapOrder_0(this);
         if jexc != 0 { return 0; }
@@ -225,24 +263,25 @@ recursive fn Order__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         var l_keyArray: i64 = jm_toArray_0(l_keySet);
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_keyArray);
+        if jexc != 0 { return 0; }
         var l_node: i64 = jm_createElement_1__hS(l_document, OrderData__sget_ORDER());
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N75109 = true;
+            var jfirst_N75427 = true;
             loop {
-                if !jfirst_N75109 {
+                if !jfirst_N75427 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N75109 = false;
+                jfirst_N75427 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_name: i64 = jr_aget(l_keyArray, l_i);
             if jexc != 0 { break; }
             var l_value: i64 = jm_get_1__hS(l_hashMap, l_name);
             if jexc != 0 { break; }
-            l_value = jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), l_value);
+            jasg(l_value, jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), l_value));
             if jexc != 0 { break; }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
             if jexc != 0 { break; }
             }
         }

@@ -19,9 +19,10 @@
 // jfield PositionWidget position positionString
 var PositionWidget__sinit: i64 = 0;
 recursive fn PositionWidget__clinit() -> i64 {
-    if PositionWidget__sinit != 0 { return 0; }
+    if jexc != 0 || PositionWidget__sinit != 0 { return 0; }
     PositionWidget__sinit = 1;
     BasicHud__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PositionWidget__initFields(this: i64) -> i64 {
@@ -30,6 +31,7 @@ recursive fn PositionWidget__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PositionWidget__init_4(this: i64, p_position: i64, p_location: i64, p_direction: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_position: i64 = p_position;
     var l_location: i64 = p_location;
     var l_direction: i64 = p_direction;
@@ -37,22 +39,26 @@ recursive fn PositionWidget__init_4(this: i64, p_position: i64, p_location: i64,
         BasicHud__init_4(this, l_location, l_direction, 2, l_basicColor);
         if jexc != 0 { return 0; }
         PositionWidget__initFields(this);
+        if jexc != 0 { return 0; }
         PositionWidget__uset_updateMaxHeight(this, 10);
         PositionWidget__uset_updateMaxWidth(this, 40);
     return 0;
 }
 recursive fn PositionWidget__new_4(p_position: i64, p_location: i64, p_direction: i64, p_basicColor: i64) -> i64 {
     PositionWidget__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PositionWidget, jsize_PositionWidget);
     PositionWidget__init_4(this, p_position, p_location, p_direction, p_basicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PositionWidget__m_get_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PositionWidget__uget_position(this);
     return 0;
 }
 recursive fn PositionWidget__m_set_1__pI(this: i64, p_position: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_position: i64 = p_position;
         PositionWidget__uset_position(this, l_position);
         PositionWidget__uset_positionString(this, PositionWidget__s_toString_1__hI(jm_get_0(this)));
@@ -60,6 +66,7 @@ recursive fn PositionWidget__m_set_1__pI(this: i64, p_position: i64) -> i64 {
     return 0;
 }
 recursive fn PositionWidget__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         BasicHud__m_paintString_2__hOS(this, l_graphics, PositionWidget__uget_positionString(this));
         if jexc != 0 { return 0; }
@@ -67,6 +74,7 @@ recursive fn PositionWidget__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
 }
 recursive fn PositionWidget__s_toString_1__pI(p_position: i64) -> i64 {
     PositionWidget__clinit();
+    if jexc != 0 { return 0; }
     var l_position: i64 = p_position;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }

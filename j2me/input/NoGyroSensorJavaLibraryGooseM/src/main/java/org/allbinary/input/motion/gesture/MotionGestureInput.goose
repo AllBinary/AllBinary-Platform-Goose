@@ -18,20 +18,23 @@
 // jclass MotionGestureInput extends Input
 var MotionGestureInput__sinit: i64 = 0;
 recursive fn MotionGestureInput__clinit() -> i64 {
-    if MotionGestureInput__sinit != 0 { return 0; }
+    if jexc != 0 || MotionGestureInput__sinit != 0 { return 0; }
     MotionGestureInput__sinit = 1;
     Input__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MotionGestureInput__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MotionGestureInput__init_2(this: i64, p_id: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_id: i64 = p_id;
     var l_name: i64 = p_name;
         Input__init_2(this, l_id, l_name);
         if jexc != 0 { return 0; }
         MotionGestureInput__initFields(this);
+        if jexc != 0 { return 0; }
         var l_inputFactory: i64 = InputFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         jm_add_2__hIO(l_inputFactory, jm_getId_0(this), this);
@@ -40,6 +43,7 @@ recursive fn MotionGestureInput__init_2(this: i64, p_id: i64, p_name: i64) -> i6
 }
 recursive fn MotionGestureInput__new_2(p_id: i64, p_name: i64) -> i64 {
     MotionGestureInput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MotionGestureInput, jsize_MotionGestureInput);
     MotionGestureInput__init_2(this, p_id, p_name);
     if jexc != 0 { return 0; }

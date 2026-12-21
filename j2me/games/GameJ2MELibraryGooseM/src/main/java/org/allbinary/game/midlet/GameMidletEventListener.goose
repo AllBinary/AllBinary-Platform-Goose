@@ -19,7 +19,7 @@
 // jabstract GameMidletEventListener onGameEnd_1
 var GameMidletEventListener__sinit: i64 = 0;
 recursive fn GameMidletEventListener__clinit() -> i64 {
-    if GameMidletEventListener__sinit != 0 { return 0; }
+    if jexc != 0 || GameMidletEventListener__sinit != 0 { return 0; }
     GameMidletEventListener__sinit = 1;
     return 0;
 }

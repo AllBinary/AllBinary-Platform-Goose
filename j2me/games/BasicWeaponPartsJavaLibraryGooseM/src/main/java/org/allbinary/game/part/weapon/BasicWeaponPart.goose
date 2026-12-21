@@ -20,12 +20,13 @@
 var BasicWeaponPart__sinit: i64 = 0;
 var BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART: i64 = 0;
 recursive fn BasicWeaponPart__sget_NULL_BASIC_WEAPON_PART() -> i64 { BasicWeaponPart__clinit(); return BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART; }
-recursive fn BasicWeaponPart__sset_NULL_BASIC_WEAPON_PART(v: i64) -> i64 { BasicWeaponPart__clinit(); BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = v; return v; }
+recursive fn BasicWeaponPart__sset_NULL_BASIC_WEAPON_PART(v: i64) -> i64 { BasicWeaponPart__clinit(); if jexc != 0 { return 0; } BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = v; return v; }
 recursive fn BasicWeaponPart__clinit() -> i64 {
-    if BasicWeaponPart__sinit != 0 { return 0; }
+    if jexc != 0 || BasicWeaponPart__sinit != 0 { return 0; }
     BasicWeaponPart__sinit = 1;
     Object__clinit();
-    BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = BasicWeaponPart__s_createBasicWeaponPart_1__hU(jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = BasicWeaponPart__s_createBasicWeaponPart_1__hO(jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)); if jexc != 0 { return 0; } BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = jv; }
     return 0;
 }
 recursive fn BasicWeaponPart__initFields(this: i64) -> i64 {
@@ -43,11 +44,13 @@ recursive fn BasicWeaponPart__initFields(this: i64) -> i64 {
 }
 recursive fn BasicWeaponPart__s_createBasicWeaponPart_1__pO(p_animationInterface: i64) -> i64 {
     BasicWeaponPart__clinit();
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
         return BasicWeaponPart__new_5(l_animationInterface, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER(), WeaponProperties__sget_NULL_WEAPON_PROPERTIES(), NoScoreable__s_getInstance_0(), RelativeRelationship__sget_NULL_RELATIVE_RELATIONSHIP());
     return 0;
 }
 recursive fn BasicWeaponPart__init_5(this: i64, p_animationInterface: i64, p_sourceLayerInterface: i64, p_weaponProperties: i64, p_scoreableInterface: i64, p_relativeRelationship: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
     var l_weaponProperties: i64 = p_weaponProperties;
@@ -56,6 +59,7 @@ recursive fn BasicWeaponPart__init_5(this: i64, p_animationInterface: i64, p_sou
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicWeaponPart__initFields(this);
+    if jexc != 0 { return 0; }
         jm_init_4__hOOOO(this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship);
         if jexc != 0 { return 0; }
         jm_setAnimationInterface_1__hO(this, l_animationInterface);
@@ -64,12 +68,14 @@ recursive fn BasicWeaponPart__init_5(this: i64, p_animationInterface: i64, p_sou
 }
 recursive fn BasicWeaponPart__new_5(p_animationInterface: i64, p_sourceLayerInterface: i64, p_weaponProperties: i64, p_scoreableInterface: i64, p_relativeRelationship: i64) -> i64 {
     BasicWeaponPart__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicWeaponPart, jsize_BasicWeaponPart);
     BasicWeaponPart__init_5(this, p_animationInterface, p_sourceLayerInterface, p_weaponProperties, p_scoreableInterface, p_relativeRelationship);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicWeaponPart__m_init_4__pOOOO(this: i64, p_sourceLayerInterface: i64, p_weaponProperties: i64, p_scoreableInterface: i64, p_relativeRelationship: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sourceLayerInterface: i64 = p_sourceLayerInterface;
     var l_weaponProperties: i64 = p_weaponProperties;
     var l_scoreableInterface: i64 = p_scoreableInterface;
@@ -83,6 +89,7 @@ recursive fn BasicWeaponPart__m_init_4__pOOOO(this: i64, p_sourceLayerInterface:
     return 0;
 }
 recursive fn BasicWeaponPart__m_process_3__pOII(this: i64, p_allbinaryLayerManager: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
@@ -91,6 +98,7 @@ recursive fn BasicWeaponPart__m_process_3__pOII(this: i64, p_allbinaryLayerManag
     return 0;
 }
 recursive fn BasicWeaponPart__m_processScore_5__pOIIOO(this: i64, p_allbinaryLayerManager: i64, p_angle: i64, p_otherAngle: i64, p_weaponProperties: i64, p_scoreableInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
@@ -101,24 +109,29 @@ recursive fn BasicWeaponPart__m_processScore_5__pOIIOO(this: i64, p_allbinaryLay
     return 0;
 }
 recursive fn BasicWeaponPart__m_getOwnerLayerInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicWeaponPart__uget_ownerLayerInterface(this);
     return 0;
 }
 recursive fn BasicWeaponPart__m_setOwnerLayerInterface_1__pO(this: i64, p_ownerLayerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
         BasicWeaponPart__uset_ownerLayerInterface(this, l_ownerLayerInterface);
     return 0;
 }
 recursive fn BasicWeaponPart__m_getAnimationInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicWeaponPart__uget_animationInterface(this);
     return 0;
 }
 recursive fn BasicWeaponPart__m_setAnimationInterface_1__pO(this: i64, p_animationInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_animationInterface: i64 = p_animationInterface;
         BasicWeaponPart__uset_animationInterface(this, l_animationInterface);
     return 0;
 }
 recursive fn BasicWeaponPart__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_viewPosition: i64 = jm_getViewPosition_0(jm_getOwnerLayerInterface_0(this));
         if jexc != 0 { return 0; }
@@ -131,14 +144,17 @@ recursive fn BasicWeaponPart__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     return 0;
 }
 recursive fn BasicWeaponPart__m_paintThreed_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     return 0;
 }
 recursive fn BasicWeaponPart__m_getWeaponProperties_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicWeaponPart__uget_weaponProperties(this);
     return 0;
 }
 recursive fn BasicWeaponPart__m_setWeaponProperties_1__pO(this: i64, p_weaponProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_weaponProperties: i64 = p_weaponProperties;
         BasicWeaponPart__uset_weaponProperties(this, l_weaponProperties);
     return 0;

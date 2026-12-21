@@ -19,7 +19,7 @@
 // jabstract LayerInterfaceVisitor visit_1
 var LayerInterfaceVisitor__sinit: i64 = 0;
 recursive fn LayerInterfaceVisitor__clinit() -> i64 {
-    if LayerInterfaceVisitor__sinit != 0 { return 0; }
+    if jexc != 0 || LayerInterfaceVisitor__sinit != 0 { return 0; }
     LayerInterfaceVisitor__sinit = 1;
     return 0;
 }

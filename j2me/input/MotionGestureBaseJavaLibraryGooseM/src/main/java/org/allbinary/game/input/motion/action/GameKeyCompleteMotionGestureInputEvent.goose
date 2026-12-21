@@ -19,9 +19,10 @@
 // jfield GameKeyCompleteMotionGestureInputEvent gameKeyEventFactory SOURCE_ID gameKey gameKeyEvent inputToGameKeyMapping
 var GameKeyCompleteMotionGestureInputEvent__sinit: i64 = 0;
 recursive fn GameKeyCompleteMotionGestureInputEvent__clinit() -> i64 {
-    if GameKeyCompleteMotionGestureInputEvent__sinit != 0 { return 0; }
+    if jexc != 0 || GameKeyCompleteMotionGestureInputEvent__sinit != 0 { return 0; }
     GameKeyCompleteMotionGestureInputEvent__sinit = 1;
     CompleteMotionGestureInputEvent__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameKeyCompleteMotionGestureInputEvent__initFields(this: i64) -> i64 {
@@ -36,12 +37,14 @@ recursive fn GameKeyCompleteMotionGestureInputEvent__initFields(this: i64) -> i6
     return 0;
 }
 recursive fn GameKeyCompleteMotionGestureInputEvent__init_3(this: i64, p_name: i64, p_motionGestureInput: i64, p_inputToGameKeyMapping: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     var l_motionGestureInput: i64 = p_motionGestureInput;
     var l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
         CompleteMotionGestureInputEvent__init_2(this, l_name, l_motionGestureInput);
         if jexc != 0 { return 0; }
         GameKeyCompleteMotionGestureInputEvent__initFields(this);
+        if jexc != 0 { return 0; }
         GameKeyCompleteMotionGestureInputEvent__uset_inputToGameKeyMapping(this, l_inputToGameKeyMapping);
         jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0(), this);
         if jexc != 0 { return 0; }
@@ -51,20 +54,23 @@ recursive fn GameKeyCompleteMotionGestureInputEvent__init_3(this: i64, p_name: i
 }
 recursive fn GameKeyCompleteMotionGestureInputEvent__new_3(p_name: i64, p_motionGestureInput: i64, p_inputToGameKeyMapping: i64) -> i64 {
     GameKeyCompleteMotionGestureInputEvent__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameKeyCompleteMotionGestureInputEvent, jsize_GameKeyCompleteMotionGestureInputEvent);
     GameKeyCompleteMotionGestureInputEvent__init_3(this, p_name, p_motionGestureInput, p_inputToGameKeyMapping);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameKeyCompleteMotionGestureInputEvent__uget_SOURCE_ID(this);
     return 0;
 }
 recursive fn GameKeyCompleteMotionGestureInputEvent__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            jm_setGameKey_1__hU(this, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this), jm_getId_0(jm_getMotionGestureInput_0(this))));
+            jm_setGameKey_1__hO(this, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this), jm_getId_0(jm_getMotionGestureInput_0(this))));
             if jexc != 0 { break; }
-            jm_setGameKeyEvent_1__hU(this, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this), this, jm_getGameKey_0(this)));
+            jm_setGameKeyEvent_1__hO(this, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this), this, jm_getGameKey_0(this)));
             if jexc != 0 { break; }
             break;
         }
@@ -73,27 +79,31 @@ recursive fn GameKeyCompleteMotionGestureInputEvent__m_update_0(this: i64) -> i6
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(GameKeyCompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e);
+            jm_put_4__hSOSO(GameKeyCompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
         GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, l_gameKeyEvent);
     return 0;
 }
 recursive fn GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this);
     return 0;
 }
 recursive fn GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(this: i64, p_gameKey: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameKey: i64 = p_gameKey;
         GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, l_gameKey);
     return 0;
 }
 recursive fn GameKeyCompleteMotionGestureInputEvent__m_getGameKey_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GameKeyCompleteMotionGestureInputEvent__uget_gameKey(this);
     return 0;
 }

@@ -19,66 +19,82 @@
 // jfield ReloadTechnology level maxLevel
 var ReloadTechnology__sinit: i64 = 0;
 recursive fn ReloadTechnology__clinit() -> i64 {
-    if ReloadTechnology__sinit != 0 { return 0; }
+    if jexc != 0 || ReloadTechnology__sinit != 0 { return 0; }
     ReloadTechnology__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ReloadTechnology__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ReloadTechnology__init_1(this: i64, p_maxLevel: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_maxLevel: i64 = p_maxLevel;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ReloadTechnology__initFields(this);
+    if jexc != 0 { return 0; }
         ReloadTechnology__uset_maxLevel(this, l_maxLevel);
     return 0;
 }
 recursive fn ReloadTechnology__new_1(p_maxLevel: i64) -> i64 {
     ReloadTechnology__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ReloadTechnology, jsize_ReloadTechnology);
     ReloadTechnology__init_1(this, p_maxLevel);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ReloadTechnology__m_isCompleted_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn ReloadTechnology__m_getPercentComplete_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn ReloadTechnology__m_getLevel_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ReloadTechnology__uget_level(this);
     return 0;
 }
 recursive fn ReloadTechnology__m_getMaxLevel_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ReloadTechnology__uget_maxLevel(this);
     return 0;
 }
 recursive fn ReloadTechnology__m_getCost_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn ReloadTechnology__m_downgrade_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ReloadTechnology__m_getDowngradeCost_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn ReloadTechnology__m_isDowngradeable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn ReloadTechnology__m_getUpgradeCost_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ji((ji(jm_getLevel_0(this) * jm_getLevel_0(this))) * 1000);
     return 0;
 }
 recursive fn ReloadTechnology__m_isUpgradeable_0(this: i64) -> i64 {
-        if jt(jb(jm_getLevel_0(this) < jm_getMaxLevel_0(this))) {
+    if jexc != 0 { return 0; }
+        let jcond_N66514: i64 = jb(jm_getLevel_0(this) < jm_getMaxLevel_0(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66514) {
             return 1;
         } else {
             return 0;
@@ -86,6 +102,7 @@ recursive fn ReloadTechnology__m_isUpgradeable_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ReloadTechnology__m_upgrade_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         ReloadTechnology__uset_level(this, ji(ReloadTechnology__uget_level(this) + 1));
         var l_unitTechnologySingletonFactory: i64 = UnitTechnologySingletonFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -94,6 +111,7 @@ recursive fn ReloadTechnology__m_upgrade_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn ReloadTechnology__m_isSelfUpgradeable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }

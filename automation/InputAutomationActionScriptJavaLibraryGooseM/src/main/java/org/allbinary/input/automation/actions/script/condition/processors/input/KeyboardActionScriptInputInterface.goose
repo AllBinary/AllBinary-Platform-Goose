@@ -29,7 +29,7 @@
 // jabstract KeyboardActionScriptInputInterface log_0
 var KeyboardActionScriptInputInterface__sinit: i64 = 0;
 recursive fn KeyboardActionScriptInputInterface__clinit() -> i64 {
-    if KeyboardActionScriptInputInterface__sinit != 0 { return 0; }
+    if jexc != 0 || KeyboardActionScriptInputInterface__sinit != 0 { return 0; }
     KeyboardActionScriptInputInterface__sinit = 1;
     return 0;
 }

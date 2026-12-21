@@ -20,7 +20,7 @@
 // jabstract PickupCompositeInterface setPickupBehavior_1
 var PickupCompositeInterface__sinit: i64 = 0;
 recursive fn PickupCompositeInterface__clinit() -> i64 {
-    if PickupCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PickupCompositeInterface__sinit != 0 { return 0; }
     PickupCompositeInterface__sinit = 1;
     return 0;
 }

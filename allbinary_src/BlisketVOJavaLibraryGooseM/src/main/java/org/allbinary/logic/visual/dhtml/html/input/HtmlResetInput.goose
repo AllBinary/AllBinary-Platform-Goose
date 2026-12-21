@@ -18,22 +18,26 @@
 // jclass HtmlResetInput extends Object
 var HtmlResetInput__sinit: i64 = 0;
 recursive fn HtmlResetInput__clinit() -> i64 {
-    if HtmlResetInput__sinit != 0 { return 0; }
+    if jexc != 0 || HtmlResetInput__sinit != 0 { return 0; }
     HtmlResetInput__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlResetInput__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HtmlResetInput__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HtmlResetInput__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlResetInput__new_0() -> i64 {
     HtmlResetInput__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HtmlResetInput, jsize_HtmlResetInput);
     HtmlResetInput__init_0(this);
     if jexc != 0 { return 0; }

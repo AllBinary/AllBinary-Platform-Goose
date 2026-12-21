@@ -19,9 +19,10 @@
 // jfield OrderStatusEmail logUtil commonStrings abeClientInformation orderHistory storeFrontInterface user
 var OrderStatusEmail__sinit: i64 = 0;
 recursive fn OrderStatusEmail__clinit() -> i64 {
-    if OrderStatusEmail__sinit != 0 { return 0; }
+    if jexc != 0 || OrderStatusEmail__sinit != 0 { return 0; }
     OrderStatusEmail__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrderStatusEmail__initFields(this: i64) -> i64 {
@@ -32,11 +33,13 @@ recursive fn OrderStatusEmail__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OrderStatusEmail__init_2(this: i64, p_abeClientInformation: i64, p_orderHistory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_orderHistory: i64 = p_orderHistory;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     OrderStatusEmail__initFields(this);
+    if jexc != 0 { return 0; }
         OrderStatusEmail__uset_abeClientInformation(this, l_abeClientInformation);
         OrderStatusEmail__uset_orderHistory(this, l_orderHistory);
         var l_storeName: i64 = jm_getStoreName_0(l_orderHistory);
@@ -49,12 +52,14 @@ recursive fn OrderStatusEmail__init_2(this: i64, p_abeClientInformation: i64, p_
 }
 recursive fn OrderStatusEmail__new_2(p_abeClientInformation: i64, p_orderHistory: i64) -> i64 {
     OrderStatusEmail__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OrderStatusEmail, jsize_OrderStatusEmail);
     OrderStatusEmail__init_2(this, p_abeClientInformation, p_orderHistory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OrderStatusEmail__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_notifyStoreAdmin_0(this);
         if jexc != 0 { return 0; }
         jm_notifyUser_0(this);
@@ -62,8 +67,11 @@ recursive fn OrderStatusEmail__m_process_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn OrderStatusEmail__m_notifyStoreAdmin_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N74815: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N74815) {
                 jm_putF_3__hSOS(OrderStatusEmail__uget_logUtil(this), jr_str("Order Email"), this, jr_str("emailStoreAdmin"));
                 if jexc != 0 { break; }
             }
@@ -94,8 +102,10 @@ recursive fn OrderStatusEmail__m_notifyStoreAdmin_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hUOSU(OrderStatusEmail__uget_logUtil(this), jgetf_EXCEPTION(OrderStatusEmail__uget_commonStrings(this)), this, jr_str("emailAdmin"), l_e);
+            let jcond_N75764: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N75764) {
+                jm_put_4__hSOSO(OrderStatusEmail__uget_logUtil(this), jgetf_EXCEPTION(OrderStatusEmail__uget_commonStrings(this)), this, jr_str("emailAdmin"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -103,8 +113,11 @@ recursive fn OrderStatusEmail__m_notifyStoreAdmin_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn OrderStatusEmail__m_notifyUser_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N75973: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N75973) {
                 jm_putF_3__hSOS(OrderStatusEmail__uget_logUtil(this), jr_str("Email User"), this, jr_str("notifyUser()"));
                 if jexc != 0 { break; }
             }
@@ -127,8 +140,10 @@ recursive fn OrderStatusEmail__m_notifyUser_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hUOSU(OrderStatusEmail__uget_logUtil(this), jgetf_EXCEPTION(OrderStatusEmail__uget_commonStrings(this)), this, jr_str("notifyUser"), l_e);
+            let jcond_N76653: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N76653) {
+                jm_put_4__hSOSO(OrderStatusEmail__uget_logUtil(this), jgetf_EXCEPTION(OrderStatusEmail__uget_commonStrings(this)), this, jr_str("notifyUser"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);

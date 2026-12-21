@@ -19,7 +19,7 @@
 // jabstract RTSLayerFormFactoryInterface getInstance_1
 var RTSLayerFormFactoryInterface__sinit: i64 = 0;
 recursive fn RTSLayerFormFactoryInterface__clinit() -> i64 {
-    if RTSLayerFormFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || RTSLayerFormFactoryInterface__sinit != 0 { return 0; }
     RTSLayerFormFactoryInterface__sinit = 1;
     return 0;
 }

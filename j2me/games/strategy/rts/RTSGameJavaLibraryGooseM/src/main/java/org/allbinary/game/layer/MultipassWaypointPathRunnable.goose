@@ -19,9 +19,10 @@
 // jfield MultipassWaypointPathRunnable logUtil basicArrayListUtil multipassState done list pathFindingInfo FIRST_RUNNABLE SECOND_RUNNABLE END_RUNNABLE ALREADY_ENDED_RUNNABLE currentPassRunnable
 var MultipassWaypointPathRunnable__sinit: i64 = 0;
 recursive fn MultipassWaypointPathRunnable__clinit() -> i64 {
-    if MultipassWaypointPathRunnable__sinit != 0 { return 0; }
+    if jexc != 0 || MultipassWaypointPathRunnable__sinit != 0 { return 0; }
     MultipassWaypointPathRunnable__sinit = 1;
     WaypointPathRunnableBase__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MultipassWaypointPathRunnable__initFields(this: i64) -> i64 {
@@ -32,7 +33,6 @@ recursive fn MultipassWaypointPathRunnable__initFields(this: i64) -> i64 {
     MultipassWaypointPathRunnable__uset_multipassState(this, MultipassState__new_0());
     if jexc != 0 { return 0; }
     MultipassWaypointPathRunnable__uset_done(this, 0);
-    if jexc != 0 { return 0; }
     MultipassWaypointPathRunnable__uset_list(this, jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)));
     if jexc != 0 { return 0; }
     MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
@@ -46,23 +46,26 @@ recursive fn MultipassWaypointPathRunnable__initFields(this: i64) -> i64 {
     MultipassWaypointPathRunnable__uset_ALREADY_ENDED_RUNNABLE(this, MultipassWaypointPathRunnable_1__new_1(this));
     if jexc != 0 { return 0; }
     MultipassWaypointPathRunnable__uset_currentPassRunnable(this, MultipassWaypointPathRunnable__uget_FIRST_RUNNABLE(this));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MultipassWaypointPathRunnable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     WaypointPathRunnableBase__init_0(this);
     if jexc != 0 { return 0; }
     MultipassWaypointPathRunnable__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MultipassWaypointPathRunnable__new_0() -> i64 {
     MultipassWaypointPathRunnable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
     MultipassWaypointPathRunnable__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MultipassWaypointPathRunnable__m_setRunning_1__pZ(this: i64, p_isRunning: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_isRunning: i64 = p_isRunning;
         MultipassWaypointPathRunnable__uset_runningP(this, l_isRunning);
         if jt(MultipassWaypointPathRunnable__uget_runningP(this)) {
@@ -73,6 +76,7 @@ recursive fn MultipassWaypointPathRunnable__m_setRunning_1__pZ(this: i64, p_isRu
     return 0;
 }
 recursive fn MultipassWaypointPathRunnable__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         loop {
@@ -85,7 +89,7 @@ recursive fn MultipassWaypointPathRunnable__m_run_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
             jm_setRunning_1__hZ(this, 0);
             if jexc != 0 { return 0; }
@@ -94,14 +98,19 @@ recursive fn MultipassWaypointPathRunnable__m_run_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn MultipassWaypointPathRunnable__m_reset2_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jsetf_step(MultipassWaypointPathRunnable__uget_multipassState(this), 0);
+        if jexc != 0 { return 0; }
         jsetf_iteration(MultipassWaypointPathRunnable__uget_multipassState(this), 0);
+        if jexc != 0 { return 0; }
         jsetf_iteration2(MultipassWaypointPathRunnable__uget_multipassState(this), 0);
+        if jexc != 0 { return 0; }
         MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MultipassWaypointPathRunnable__m_finish_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_reset2_0(this);
         if jexc != 0 { return 0; }
         MultipassWaypointPathRunnable__uset_currentPassRunnable(this, MultipassWaypointPathRunnable__uget_ALREADY_ENDED_RUNNABLE(this));
@@ -109,10 +118,12 @@ recursive fn MultipassWaypointPathRunnable__m_finish_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn MultipassWaypointPathRunnable__m_isDone_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return MultipassWaypointPathRunnable__uget_done(this);
     return 0;
 }
 recursive fn MultipassWaypointPathRunnable__m_reset_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_reset2_0(this);
         if jexc != 0 { return 0; }
         MultipassWaypointPathRunnable__uset_currentPassRunnable(this, MultipassWaypointPathRunnable__uget_FIRST_RUNNABLE(this));
@@ -120,8 +131,9 @@ recursive fn MultipassWaypointPathRunnable__m_reset_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn MultipassWaypointPathRunnable__m_processFirstRunnable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            jm_start_1__hU(jm_getWaypointRunnableLogHelper_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this)), MultipassWaypointPathRunnable__uget_pathFindingLayer(this));
+            jm_start_1__hO(jm_getWaypointRunnableLogHelper_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this)), MultipassWaypointPathRunnable__uget_pathFindingLayer(this));
             if jexc != 0 { break; }
             jm_reset2_0(this);
             if jexc != 0 { break; }
@@ -136,7 +148,9 @@ recursive fn MultipassWaypointPathRunnable__m_processFirstRunnable_0(this: i64) 
             var l_localPathFindingInfo: i64 = MultipassWaypointPathRunnable__uget_pathFindingInfo(this);
             MultipassWaypointPathRunnable__uset_list(this, jm_getPathsList_3__hOOO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition, l_localPathFindingInfo, MultipassWaypointPathRunnable__uget_multipassState(this)));
             if jexc != 0 { break; }
-            if jt(jb(MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)))) {
+            let jcond_N73599: i64 = jb(MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)));
+            if jexc != 0 { break; }
+            if jt(jcond_N73599) {
                 jm_run_0(MultipassWaypointPathRunnable__uget_END_RUNNABLE(this));
                 if jexc != 0 { break; }
             } else {
@@ -149,7 +163,7 @@ recursive fn MultipassWaypointPathRunnable__m_processFirstRunnable_0(this: i64) 
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSO(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
             jm_setRunning_1__hZ(this, 0);
             if jexc != 0 { return 0; }
@@ -160,13 +174,16 @@ recursive fn MultipassWaypointPathRunnable__m_processFirstRunnable_0(this: i64) 
     return 0;
 }
 recursive fn MultipassWaypointPathRunnable__m_processSecondRunnable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_geographicMapCellPosition: i64 = jm_getCurrentGeographicMapCellPosition_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this));
             if jexc != 0 { break; }
             var l_localPathFindingInfo: i64 = MultipassWaypointPathRunnable__uget_pathFindingInfo(this);
             MultipassWaypointPathRunnable__uset_list(this, jm_getPathsList_3__hOOO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition, l_localPathFindingInfo, MultipassWaypointPathRunnable__uget_multipassState(this)));
             if jexc != 0 { break; }
-            if jt(jb(MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)))) {
+            let jcond_N74203: i64 = jb(MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)));
+            if jexc != 0 { break; }
+            if jt(jcond_N74203) {
                 jm_run_0(MultipassWaypointPathRunnable__uget_END_RUNNABLE(this));
                 if jexc != 0 { break; }
             }
@@ -177,7 +194,7 @@ recursive fn MultipassWaypointPathRunnable__m_processSecondRunnable_0(this: i64)
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSO(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
             jm_setRunning_1__hZ(this, 0);
             if jexc != 0 { return 0; }
@@ -188,12 +205,13 @@ recursive fn MultipassWaypointPathRunnable__m_processSecondRunnable_0(this: i64)
     return 0;
 }
 recursive fn MultipassWaypointPathRunnable__m_processEndRunnable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_waypointBehavior: i64 = jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this));
             if jexc != 0 { break; }
             jm_setWaypointPathsList_1__hO(l_waypointBehavior, MultipassWaypointPathRunnable__uget_list(this));
             if jexc != 0 { break; }
-            jm_end_1__hU(jm_getWaypointRunnableLogHelper_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this)), MultipassWaypointPathRunnable__uget_pathFindingLayer(this));
+            jm_end_1__hO(jm_getWaypointRunnableLogHelper_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this)), MultipassWaypointPathRunnable__uget_pathFindingLayer(this));
             if jexc != 0 { break; }
             break;
         }
@@ -202,7 +220,7 @@ recursive fn MultipassWaypointPathRunnable__m_processEndRunnable_0(this: i64) ->
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSO(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
             jm_setRunning_1__hZ(this, 0);
             if jexc != 0 { return 0; }
@@ -218,31 +236,36 @@ recursive fn MultipassWaypointPathRunnable__m_processEndRunnable_0(this: i64) ->
 // jouter FirstRunnable MultipassWaypointPathRunnable
 var FirstRunnable__sinit: i64 = 0;
 recursive fn FirstRunnable__clinit() -> i64 {
-    if FirstRunnable__sinit != 0 { return 0; }
+    if jexc != 0 || FirstRunnable__sinit != 0 { return 0; }
     FirstRunnable__sinit = 1;
     ARunnable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FirstRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FirstRunnable__init_2(this: i64, p_jouter: i64, p_multipassWaypointPathRunnable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     FirstRunnable__uset_jouter(this, p_jouter);
     var l_multipassWaypointPathRunnable: i64 = p_multipassWaypointPathRunnable;
     ARunnable__init_0(this);
     if jexc != 0 { return 0; }
     FirstRunnable__initFields(this);
+    if jexc != 0 { return 0; }
             FirstRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
     return 0;
 }
 recursive fn FirstRunnable__new_2(p_jouter: i64, p_multipassWaypointPathRunnable: i64) -> i64 {
     FirstRunnable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FirstRunnable, jsize_FirstRunnable);
     FirstRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FirstRunnable__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
             jm_processFirstRunnable_0(FirstRunnable__uget_multipassWaypointPathRunnable(this));
             if jexc != 0 { return 0; }
     return 0;
@@ -253,31 +276,36 @@ recursive fn FirstRunnable__m_run_0(this: i64) -> i64 {
 // jouter SecondRunnable MultipassWaypointPathRunnable
 var SecondRunnable__sinit: i64 = 0;
 recursive fn SecondRunnable__clinit() -> i64 {
-    if SecondRunnable__sinit != 0 { return 0; }
+    if jexc != 0 || SecondRunnable__sinit != 0 { return 0; }
     SecondRunnable__sinit = 1;
     ARunnable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SecondRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SecondRunnable__init_2(this: i64, p_jouter: i64, p_multipassWaypointPathRunnable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     SecondRunnable__uset_jouter(this, p_jouter);
     var l_multipassWaypointPathRunnable: i64 = p_multipassWaypointPathRunnable;
     ARunnable__init_0(this);
     if jexc != 0 { return 0; }
     SecondRunnable__initFields(this);
+    if jexc != 0 { return 0; }
             SecondRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
     return 0;
 }
 recursive fn SecondRunnable__new_2(p_jouter: i64, p_multipassWaypointPathRunnable: i64) -> i64 {
     SecondRunnable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SecondRunnable, jsize_SecondRunnable);
     SecondRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SecondRunnable__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
             jm_processSecondRunnable_0(SecondRunnable__uget_multipassWaypointPathRunnable(this));
             if jexc != 0 { return 0; }
     return 0;
@@ -288,31 +316,36 @@ recursive fn SecondRunnable__m_run_0(this: i64) -> i64 {
 // jouter EndRunnable MultipassWaypointPathRunnable
 var EndRunnable__sinit: i64 = 0;
 recursive fn EndRunnable__clinit() -> i64 {
-    if EndRunnable__sinit != 0 { return 0; }
+    if jexc != 0 || EndRunnable__sinit != 0 { return 0; }
     EndRunnable__sinit = 1;
     ARunnable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn EndRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn EndRunnable__init_2(this: i64, p_jouter: i64, p_multipassWaypointPathRunnable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     EndRunnable__uset_jouter(this, p_jouter);
     var l_multipassWaypointPathRunnable: i64 = p_multipassWaypointPathRunnable;
     ARunnable__init_0(this);
     if jexc != 0 { return 0; }
     EndRunnable__initFields(this);
+    if jexc != 0 { return 0; }
             EndRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
     return 0;
 }
 recursive fn EndRunnable__new_2(p_jouter: i64, p_multipassWaypointPathRunnable: i64) -> i64 {
     EndRunnable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_EndRunnable, jsize_EndRunnable);
     EndRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn EndRunnable__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
             jm_processEndRunnable_0(EndRunnable__uget_multipassWaypointPathRunnable(this));
             if jexc != 0 { return 0; }
     return 0;
@@ -326,6 +359,7 @@ recursive fn MultipassWaypointPathRunnable_1__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MultipassWaypointPathRunnable_1__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MultipassWaypointPathRunnable_1, jsize_MultipassWaypointPathRunnable_1);
     MultipassWaypointPathRunnable_1__uset_jouter(this, p_jouter);
     ARunnable__init_0(this);
@@ -335,6 +369,7 @@ recursive fn MultipassWaypointPathRunnable_1__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn MultipassWaypointPathRunnable_1__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
             jthrow(RuntimeException__new_0());
             if jexc != 0 { return 0; }
     return 0;

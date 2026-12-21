@@ -20,66 +20,73 @@
 var InitInfo__sinit: i64 = 0;
 var InitInfo__sv_instance: i64 = 0;
 recursive fn InitInfo__sget_instance() -> i64 { InitInfo__clinit(); return InitInfo__sv_instance; }
-recursive fn InitInfo__sset_instance(v: i64) -> i64 { InitInfo__clinit(); InitInfo__sv_instance = v; return v; }
+recursive fn InitInfo__sset_instance(v: i64) -> i64 { InitInfo__clinit(); if jexc != 0 { return 0; } InitInfo__sv_instance = v; return v; }
 recursive fn InitInfo__clinit() -> i64 {
-    if InitInfo__sinit != 0 { return 0; }
+    if jexc != 0 || InitInfo__sinit != 0 { return 0; }
     InitInfo__sinit = 1;
     Object__clinit();
-    InitInfo__sv_instance = InitInfo__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = InitInfo__new_0(); if jexc != 0 { return 0; } InitInfo__sv_instance = jv; }
     return 0;
 }
 recursive fn InitInfo__initFields(this: i64) -> i64 {
     InitInfo__uset_TESTING(this, jr_str("TESTING"));
-    if jexc != 0 { return 0; }
     InitInfo__uset_MAINPATH(this, jr_str("MAINPATH"));
-    if jexc != 0 { return 0; }
     InitInfo__uset_TESTHTMLPATH(this, jr_str("TESTHTMLPATH"));
-    if jexc != 0 { return 0; }
     InitInfo__uset_testing(this, 0);
-    if jexc != 0 { return 0; }
     InitInfo__uset_mainPath(this, 0);
-    if jexc != 0 { return 0; }
     InitInfo__uset_testHtmlPath(this, 0);
-    if jexc != 0 { return 0; }
     InitInfo__uset_hasRead(this, 0);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InitInfo__s_getInstance_0() -> i64 {
     InitInfo__clinit();
+    if jexc != 0 { return 0; }
         return InitInfo__sget_instance();
     return 0;
 }
 recursive fn InitInfo__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     InitInfo__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InitInfo__new_0() -> i64 {
     InitInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InitInfo, jsize_InitInfo);
     InitInfo__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InitInfo__m_set_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_initInfoEntity: i64 = InitInfoEntity__new_0();
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N71906: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N71906) {
                 PreLogUtil__s_put_3__hSSS(jr_str("created entity"), jr_str("InitInfo"), jr_str("set()"));
                 if jexc != 0 { break; }
             }
-            if jt(jnot(jm_is_0(l_initInfoEntity))) {
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N72017: i64 = jnot(jm_is_0(l_initInfoEntity));
+            if jexc != 0 { break; }
+            if jt(jcond_N72017) {
+                let jcond_N72192: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { break; }
+                if jt(jcond_N72192) {
                     PreLogUtil__s_put_3__hSSS(jr_str("adding"), jr_str("InitInfo"), jr_str("set()"));
                     if jexc != 0 { break; }
                 }
                 jm_add_0(l_initInfoEntity);
                 if jexc != 0 { break; }
             } else {
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) {
+                let jcond_N72051: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { break; }
+                if jt(jcond_N72051) {
                     PreLogUtil__s_put_3__hSSS(jr_str("update"), jr_str("InitInfo"), jr_str("set()"));
                     if jexc != 0 { break; }
                 }
@@ -92,8 +99,10 @@ recursive fn InitInfo__m_set_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                PreLogUtil__s_putOE_4__hSSSU(jr_str("error"), jr_str("InitInfo"), jr_str("set()"), l_e);
+            let jcond_N72369: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N72369) {
+                PreLogUtil__s_putOE_4__hSSSO(jr_str("error"), jr_str("InitInfo"), jr_str("set()"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -101,6 +110,7 @@ recursive fn InitInfo__m_set_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InitInfo__m_set_1__pO(this: i64, p_hashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
         loop {
             InitInfo__uset_testing(this, jm_get_1__hS(l_hashMap, InitInfo__uget_TESTING(this)));
@@ -114,8 +124,10 @@ recursive fn InitInfo__m_set_1__pO(this: i64, p_hashMap: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                PreLogUtil__s_putOE_4__hSSSU(jr_str("error"), jr_str("InitInfo"), jr_str("set()"), l_e);
+            let jcond_N72886: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N72886) {
+                PreLogUtil__s_putOE_4__hSSSO(jr_str("error"), jr_str("InitInfo"), jr_str("set()"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -123,6 +135,7 @@ recursive fn InitInfo__m_set_1__pO(this: i64, p_hashMap: i64) -> i64 {
     return 0;
 }
 recursive fn InitInfo__m_get_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             InitInfo__uset_testing(this, 0);
             InitInfo__uset_mainPath(this, 0);
@@ -136,8 +149,10 @@ recursive fn InitInfo__m_get_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                PreLogUtil__s_putOE_4__hSSSU(jr_str("error"), jr_str("InitInfo"), jr_str("set()"), l_e);
+            let jcond_N73246: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73246) {
+                PreLogUtil__s_putOE_4__hSSSO(jr_str("error"), jr_str("InitInfo"), jr_str("set()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -146,11 +161,13 @@ recursive fn InitInfo__m_get_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InitInfo__m_setHasRead_1__pZ(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         InitInfo__uset_hasRead(this, l_value);
     return 0;
 }
 recursive fn InitInfo__m_updateIfNeeded_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             if jt(jnot(InitInfo__uget_hasRead(this))) {
                 InitInfo__uset_hasRead(this, 1);
@@ -162,8 +179,10 @@ recursive fn InitInfo__m_updateIfNeeded_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                PreLogUtil__s_putOE_4__hSSSU(jr_str("error"), jr_str("InitInfo"), jr_str("updateIfNeeded()"), l_e);
+            let jcond_N73593: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73593) {
+                PreLogUtil__s_putOE_4__hSSSO(jr_str("error"), jr_str("InitInfo"), jr_str("updateIfNeeded()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -172,17 +191,20 @@ recursive fn InitInfo__m_updateIfNeeded_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InitInfo__m_isTesting_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_updateIfNeeded_0(this);
             if jexc != 0 { break; }
-            return jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), InitInfo__uget_testing(this));
+            if true { let jrv: i64 = jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), InitInfo__uget_testing(this)); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                PreLogUtil__s_putOE_4__hSSSU(jr_str("error"), jr_str("InitInfo"), jr_str("updateIfNeeded()"), l_e);
+            let jcond_N73853: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73853) {
+                PreLogUtil__s_putOE_4__hSSSO(jr_str("error"), jr_str("InitInfo"), jr_str("updateIfNeeded()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;
@@ -191,12 +213,14 @@ recursive fn InitInfo__m_isTesting_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InitInfo__m_getTesting_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_updateIfNeeded_0(this);
         if jexc != 0 { return 0; }
         return InitInfo__uget_testing(this);
     return 0;
 }
 recursive fn InitInfo__m_getTestHtmlPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_updateIfNeeded_0(this);
         if jexc != 0 { return 0; }
         if jt(jb(InitInfo__uget_testHtmlPath(this) != 0)) {
@@ -207,6 +231,7 @@ recursive fn InitInfo__m_getTestHtmlPath_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InitInfo__m_getMainPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_updateIfNeeded_0(this);
         if jexc != 0 { return 0; }
         if jt(jb(InitInfo__uget_mainPath(this) != 0)) {
@@ -217,43 +242,50 @@ recursive fn InitInfo__m_getMainPath_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InitInfo__m_setTesting_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         InitInfo__uset_testing(this, l_value);
     return 0;
 }
 recursive fn InitInfo__m_setTestHtmlPath_1__pO(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         InitInfo__uset_testHtmlPath(this, l_value);
     return 0;
 }
 recursive fn InitInfo__m_setMainPath_1__pO(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         InitInfo__uset_mainPath(this, l_value);
     return 0;
 }
 recursive fn InitInfo__m_isMainPathValid_1__pO(this: i64, p_abPath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abPath: i64 = p_abPath;
         return 1;
     return 0;
 }
 recursive fn InitInfo__m_isTestHtmlPathValid_1__pO(this: i64, p_abPath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abPath: i64 = p_abPath;
         return 1;
     return 0;
 }
 recursive fn InitInfo__m_isTestingValid_1__pS(this: i64, p_testing: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_testing: i64 = p_testing;
         return jm_isStringBoolean_1__hS(BooleanUtil__s_getInstance_0(), l_testing);
     return 0;
 }
 recursive fn InitInfo__m_toHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        jm_put_2__hSO(l_hashMap, InitInfo__uget_TESTING(this), jm_getTesting_0(this));
+        jm_put_2__hSS(l_hashMap, InitInfo__uget_TESTING(this), jm_getTesting_0(this));
         if jexc != 0 { return 0; }
-        jm_put_2__hSO(l_hashMap, InitInfo__uget_MAINPATH(this), jm_getMainPath_0(this));
+        jm_put_2__hSS(l_hashMap, InitInfo__uget_MAINPATH(this), jm_getMainPath_0(this));
         if jexc != 0 { return 0; }
-        jm_put_2__hSO(l_hashMap, InitInfo__uget_TESTHTMLPATH(this), jm_getTestHtmlPath_0(this));
+        jm_put_2__hSS(l_hashMap, InitInfo__uget_TESTHTMLPATH(this), jm_getTestHtmlPath_0(this));
         if jexc != 0 { return 0; }
         return l_hashMap;
     return 0;

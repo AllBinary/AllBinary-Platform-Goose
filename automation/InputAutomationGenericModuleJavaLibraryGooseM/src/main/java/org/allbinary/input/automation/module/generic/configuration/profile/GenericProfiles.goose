@@ -20,17 +20,18 @@
 var GenericProfiles__sinit: i64 = 0;
 var GenericProfiles__sv_DEFAULT_PROFILES_PATH: i64 = 0;
 recursive fn GenericProfiles__sget_DEFAULT_PROFILES_PATH() -> i64 { GenericProfiles__clinit(); return GenericProfiles__sv_DEFAULT_PROFILES_PATH; }
-recursive fn GenericProfiles__sset_DEFAULT_PROFILES_PATH(v: i64) -> i64 { GenericProfiles__clinit(); GenericProfiles__sv_DEFAULT_PROFILES_PATH = v; return v; }
+recursive fn GenericProfiles__sset_DEFAULT_PROFILES_PATH(v: i64) -> i64 { GenericProfiles__clinit(); if jexc != 0 { return 0; } GenericProfiles__sv_DEFAULT_PROFILES_PATH = v; return v; }
 var GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH: i64 = 0;
 recursive fn GenericProfiles__sget_DEFAULT_PROFILE_ACTIONS_PATH() -> i64 { GenericProfiles__clinit(); return GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH; }
-recursive fn GenericProfiles__sset_DEFAULT_PROFILE_ACTIONS_PATH(v: i64) -> i64 { GenericProfiles__clinit(); GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH = v; return v; }
+recursive fn GenericProfiles__sset_DEFAULT_PROFILE_ACTIONS_PATH(v: i64) -> i64 { GenericProfiles__clinit(); if jexc != 0 { return 0; } GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH = v; return v; }
 var GenericProfiles__sv_DEFAULT_FILE: i64 = 0;
 recursive fn GenericProfiles__sget_DEFAULT_FILE() -> i64 { GenericProfiles__clinit(); return GenericProfiles__sv_DEFAULT_FILE; }
-recursive fn GenericProfiles__sset_DEFAULT_FILE(v: i64) -> i64 { GenericProfiles__clinit(); GenericProfiles__sv_DEFAULT_FILE = v; return v; }
+recursive fn GenericProfiles__sset_DEFAULT_FILE(v: i64) -> i64 { GenericProfiles__clinit(); if jexc != 0 { return 0; } GenericProfiles__sv_DEFAULT_FILE = v; return v; }
 recursive fn GenericProfiles__clinit() -> i64 {
-    if GenericProfiles__sinit != 0 { return 0; }
+    if jexc != 0 || GenericProfiles__sinit != 0 { return 0; }
     GenericProfiles__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     GenericProfiles__sv_DEFAULT_PROFILES_PATH = jr_str("./modules/configs/profiles/");
     GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH = jr_concat(GenericProfiles__sget_DEFAULT_PROFILES_PATH(), jr_str("actions/"));
     GenericProfiles__sv_DEFAULT_FILE = jr_concat(GenericProfiles__sget_DEFAULT_PROFILES_PATH(), jr_str("profiles.xml"));
@@ -42,16 +43,20 @@ recursive fn GenericProfiles__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GenericProfiles__init_1(this: i64, p_fileName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fileName: i64 = p_fileName;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GenericProfiles__initFields(this);
+    if jexc != 0 { return 0; }
         GenericProfiles__uset_fileName(this, l_fileName);
         GenericProfiles__uset_profilesDefaultListModelHelper(this, DefaultListModelHelper__new_0());
         if jexc != 0 { return 0; }
         GenericProfiles__uset_hashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jm_isFile_0(File__new_1(l_fileName))) {
+        let jcond_N72233: i64 = jm_isFile_0(File__new_1(l_fileName));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72233) {
             var l_bytes: i64 = jr_newArray(100000);
             if jexc != 0 { return 0; }
             var l_idFile: i64 = FileInputStream__new_1(l_fileName);
@@ -66,10 +71,10 @@ recursive fn GenericProfiles__init_1(this: i64, p_fileName: i64) -> i64 {
             if jexc != 0 { return 0; }
             var l_nodeList: i64 = jm_getElementsByTagName_1__hS(l_document, GenericProfilesData__sget_NAME());
             if jexc != 0 { return 0; }
-            jm_putF_3__hSOS(GenericProfiles__uget_logUtil(this), jr_concat(jr_str("Number Of Profiles Specified: "), jr_strOf(jm_getLength_0(l_nodeList))), this, jr_str("Contructor"));
+            jm_putF_3__hSOS(GenericProfiles__uget_logUtil(this), jr_concat(jr_str("Number Of Profiles Specified: "), jr_strOfLong(jm_getLength_0(l_nodeList))), this, jr_str("Contructor"));
             if jexc != 0 { return 0; }
             if jt(jb(l_nodeList != 0)) {
-                jm_initProfiles_1__hU(this, jm_item_1__hI(l_nodeList, 0));
+                jm_initProfiles_1__hO(this, jm_item_1__hI(l_nodeList, 0));
                 if jexc != 0 { return 0; }
             } else {
                 jthrow(Exception__new_1(jr_concat(GenericProfileActionData__sget_NAME(), jr_str(" Name Node Node Children"))));
@@ -87,27 +92,31 @@ recursive fn GenericProfiles__init_1(this: i64, p_fileName: i64) -> i64 {
 }
 recursive fn GenericProfiles__new_1(p_fileName: i64) -> i64 {
     GenericProfiles__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GenericProfiles, jsize_GenericProfiles);
     GenericProfiles__init_1(this, p_fileName);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GenericProfiles__m_initProfiles_1__pO(this: i64, p_node: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_node: i64 = p_node;
         var l_nodeList: i64 = jm_getChildNodes_0(l_node);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73060 = true;
+            var jfirst_N73228 = true;
             loop {
-                if !jfirst_N73060 {
+                if !jfirst_N73228 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73060 = false;
-                if !jt(jb(l_index < jm_getLength_0(l_nodeList))) { break; }
+                jfirst_N73228 = false;
+                let jcond_N73541: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N73541) { break; }
             var l_profileNameNode: i64 = jm_item_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
-            if jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_profileNameNode), GenericProfileData__sget_NAME()) == 0)) {
+            let jcond_N73298: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_profileNameNode), GenericProfileData__sget_NAME()) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N73298) {
                 var l_genericProfile: i64 = GenericProfile__new_1(l_profileNameNode);
                 if jexc != 0 { break; }
                 jm_put_2__hSO(GenericProfiles__uget_hashMap(this), jm_getName_0(l_genericProfile), l_genericProfile);
@@ -121,10 +130,12 @@ recursive fn GenericProfiles__m_initProfiles_1__pO(this: i64, p_node: i64) -> i6
     return 0;
 }
 recursive fn GenericProfiles__m_getDefaultListModelHelper_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return GenericProfiles__uget_profilesDefaultListModelHelper(this);
     return 0;
 }
 recursive fn GenericProfiles__m_get_1__pS(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
         var l_genericProfile: i64 = jm_get_1__hS(GenericProfiles__uget_hashMap(this), l_name);
         if jexc != 0 { return 0; }
@@ -138,6 +149,7 @@ recursive fn GenericProfiles__m_get_1__pS(this: i64, p_name: i64) -> i64 {
     return 0;
 }
 recursive fn GenericProfiles__m_add_1__pS(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
         jm_put_2__hSO(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_b_1(l_name));
         if jexc != 0 { return 0; }
@@ -150,6 +162,7 @@ recursive fn GenericProfiles__m_add_1__pS(this: i64, p_name: i64) -> i64 {
     return 0;
 }
 recursive fn GenericProfiles__m_remove_1__pS(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
         jm_remove_1__hS(GenericProfiles__uget_hashMap(this), l_name);
         if jexc != 0 { return 0; }
@@ -162,6 +175,7 @@ recursive fn GenericProfiles__m_remove_1__pS(this: i64, p_name: i64) -> i64 {
     return 0;
 }
 recursive fn GenericProfiles__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_node: i64 = jm_createElement_1__hS(l_document, GenericProfilesData__sget_NAME());
         if jexc != 0 { return 0; }
@@ -170,18 +184,19 @@ recursive fn GenericProfiles__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i
         var l_nameArray: i64 = jm_toArray_0(l_set);
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_nameArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74364 = true;
+            var jfirst_N74704 = true;
             loop {
-                if !jfirst_N74364 {
+                if !jfirst_N74704 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74364 = false;
+                jfirst_N74704 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            var l_genericProfile: i64 = jm_get_1__hO(GenericProfiles__uget_hashMap(this), jr_aget(l_nameArray, l_index));
+            var l_genericProfile: i64 = jm_get_1__hS(GenericProfiles__uget_hashMap(this), jr_aget(l_nameArray, l_index));
             if jexc != 0 { break; }
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_genericProfile, l_document));
+            jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(l_genericProfile, l_document));
             if jexc != 0 { break; }
             }
         }
@@ -190,6 +205,7 @@ recursive fn GenericProfiles__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i
     return 0;
 }
 recursive fn GenericProfiles__m_toXmlDoc_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_document: i64 = DomDocumentHelper__s_create_0();
         if jexc != 0 { return 0; }
         var l_node: i64 = jm_toXmlNode_1__hO(this, l_document);
@@ -200,6 +216,7 @@ recursive fn GenericProfiles__m_toXmlDoc_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn GenericProfiles__m_save_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_idFile: i64 = FileOutputStream__new_1(GenericProfiles__uget_fileName(this));
         if jexc != 0 { return 0; }
         var l_idOutData: i64 = DataOutputStream__new_1(l_idFile);

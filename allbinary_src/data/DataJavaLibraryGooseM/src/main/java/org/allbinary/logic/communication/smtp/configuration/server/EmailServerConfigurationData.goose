@@ -19,20 +19,21 @@
 var EmailServerConfigurationData__sinit: i64 = 0;
 var EmailServerConfigurationData__sv_NAME: i64 = 0;
 recursive fn EmailServerConfigurationData__sget_NAME() -> i64 { EmailServerConfigurationData__clinit(); return EmailServerConfigurationData__sv_NAME; }
-recursive fn EmailServerConfigurationData__sset_NAME(v: i64) -> i64 { EmailServerConfigurationData__clinit(); EmailServerConfigurationData__sv_NAME = v; return v; }
+recursive fn EmailServerConfigurationData__sset_NAME(v: i64) -> i64 { EmailServerConfigurationData__clinit(); if jexc != 0 { return 0; } EmailServerConfigurationData__sv_NAME = v; return v; }
 var EmailServerConfigurationData__sv_SERVER: i64 = 0;
 recursive fn EmailServerConfigurationData__sget_SERVER() -> i64 { EmailServerConfigurationData__clinit(); return EmailServerConfigurationData__sv_SERVER; }
-recursive fn EmailServerConfigurationData__sset_SERVER(v: i64) -> i64 { EmailServerConfigurationData__clinit(); EmailServerConfigurationData__sv_SERVER = v; return v; }
+recursive fn EmailServerConfigurationData__sset_SERVER(v: i64) -> i64 { EmailServerConfigurationData__clinit(); if jexc != 0 { return 0; } EmailServerConfigurationData__sv_SERVER = v; return v; }
 var EmailServerConfigurationData__sv_ACCOUNT: i64 = 0;
 recursive fn EmailServerConfigurationData__sget_ACCOUNT() -> i64 { EmailServerConfigurationData__clinit(); return EmailServerConfigurationData__sv_ACCOUNT; }
-recursive fn EmailServerConfigurationData__sset_ACCOUNT(v: i64) -> i64 { EmailServerConfigurationData__clinit(); EmailServerConfigurationData__sv_ACCOUNT = v; return v; }
+recursive fn EmailServerConfigurationData__sset_ACCOUNT(v: i64) -> i64 { EmailServerConfigurationData__clinit(); if jexc != 0 { return 0; } EmailServerConfigurationData__sv_ACCOUNT = v; return v; }
 var EmailServerConfigurationData__sv_PASSWORD: i64 = 0;
 recursive fn EmailServerConfigurationData__sget_PASSWORD() -> i64 { EmailServerConfigurationData__clinit(); return EmailServerConfigurationData__sv_PASSWORD; }
-recursive fn EmailServerConfigurationData__sset_PASSWORD(v: i64) -> i64 { EmailServerConfigurationData__clinit(); EmailServerConfigurationData__sv_PASSWORD = v; return v; }
+recursive fn EmailServerConfigurationData__sset_PASSWORD(v: i64) -> i64 { EmailServerConfigurationData__clinit(); if jexc != 0 { return 0; } EmailServerConfigurationData__sv_PASSWORD = v; return v; }
 recursive fn EmailServerConfigurationData__clinit() -> i64 {
-    if EmailServerConfigurationData__sinit != 0 { return 0; }
+    if jexc != 0 || EmailServerConfigurationData__sinit != 0 { return 0; }
     EmailServerConfigurationData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     EmailServerConfigurationData__sv_NAME = jr_str("EMAIL_SERVER_CONFIGURATION_NAME");
     EmailServerConfigurationData__sv_SERVER = jr_str("EMAIL_SERVER_CONFIGURATION_SERVER");
     EmailServerConfigurationData__sv_ACCOUNT = jr_str("EMAIL_SERVER_CONFIGURATION_ACCOUNT");
@@ -43,13 +44,16 @@ recursive fn EmailServerConfigurationData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn EmailServerConfigurationData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     EmailServerConfigurationData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn EmailServerConfigurationData__new_0() -> i64 {
     EmailServerConfigurationData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_EmailServerConfigurationData, jsize_EmailServerConfigurationData);
     EmailServerConfigurationData__init_0(this);
     if jexc != 0 { return 0; }

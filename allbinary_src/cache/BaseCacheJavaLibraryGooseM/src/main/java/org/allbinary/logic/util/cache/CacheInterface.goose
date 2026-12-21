@@ -21,7 +21,7 @@
 // jabstract CacheInterface clear_0
 var CacheInterface__sinit: i64 = 0;
 recursive fn CacheInterface__clinit() -> i64 {
-    if CacheInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CacheInterface__sinit != 0 { return 0; }
     CacheInterface__sinit = 1;
     return 0;
 }

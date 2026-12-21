@@ -20,42 +20,41 @@
 var CharacterSetData__sinit: i64 = 0;
 var CharacterSetData__sv_instance: i64 = 0;
 recursive fn CharacterSetData__sget_instance() -> i64 { CharacterSetData__clinit(); return CharacterSetData__sv_instance; }
-recursive fn CharacterSetData__sset_instance(v: i64) -> i64 { CharacterSetData__clinit(); CharacterSetData__sv_instance = v; return v; }
+recursive fn CharacterSetData__sset_instance(v: i64) -> i64 { CharacterSetData__clinit(); if jexc != 0 { return 0; } CharacterSetData__sv_instance = v; return v; }
 recursive fn CharacterSetData__clinit() -> i64 {
-    if CharacterSetData__sinit != 0 { return 0; }
+    if jexc != 0 || CharacterSetData__sinit != 0 { return 0; }
     CharacterSetData__sinit = 1;
     Object__clinit();
-    CharacterSetData__sv_instance = CharacterSetData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = CharacterSetData__new_0(); if jexc != 0 { return 0; } CharacterSetData__sv_instance = jv; }
     return 0;
 }
 recursive fn CharacterSetData__initFields(this: i64) -> i64 {
     CharacterSetData__uset_US_ASCII(this, jr_str("US-ASCII"));
-    if jexc != 0 { return 0; }
     CharacterSetData__uset_ISO_8859_1(this, jr_str("ISO-8859-1"));
-    if jexc != 0 { return 0; }
     CharacterSetData__uset_UTF_8(this, jr_str("UTF-8"));
-    if jexc != 0 { return 0; }
     CharacterSetData__uset_UTF_16(this, jr_str("UTF-16"));
-    if jexc != 0 { return 0; }
     CharacterSetData__uset_UTF_16BE(this, jr_str("UTF-16BE"));
-    if jexc != 0 { return 0; }
     CharacterSetData__uset_UTF_16LE(this, jr_str("UTF-16LE"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CharacterSetData__s_getInstance_0() -> i64 {
     CharacterSetData__clinit();
+    if jexc != 0 { return 0; }
         return CharacterSetData__sget_instance();
     return 0;
 }
 recursive fn CharacterSetData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CharacterSetData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CharacterSetData__new_0() -> i64 {
     CharacterSetData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CharacterSetData, jsize_CharacterSetData);
     CharacterSetData__init_0(this);
     if jexc != 0 { return 0; }

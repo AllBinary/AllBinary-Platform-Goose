@@ -20,7 +20,7 @@
 // jabstract MagicCharacterGameObjectInterface getMagicGameObjectInterface_0
 var MagicCharacterGameObjectInterface__sinit: i64 = 0;
 recursive fn MagicCharacterGameObjectInterface__clinit() -> i64 {
-    if MagicCharacterGameObjectInterface__sinit != 0 { return 0; }
+    if jexc != 0 || MagicCharacterGameObjectInterface__sinit != 0 { return 0; }
     MagicCharacterGameObjectInterface__sinit = 1;
     return 0;
 }

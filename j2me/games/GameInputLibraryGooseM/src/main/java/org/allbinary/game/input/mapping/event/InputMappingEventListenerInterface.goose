@@ -19,7 +19,7 @@
 // jabstract InputMappingEventListenerInterface onInputMappingEvent_1
 var InputMappingEventListenerInterface__sinit: i64 = 0;
 recursive fn InputMappingEventListenerInterface__clinit() -> i64 {
-    if InputMappingEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || InputMappingEventListenerInterface__sinit != 0 { return 0; }
     InputMappingEventListenerInterface__sinit = 1;
     return 0;
 }

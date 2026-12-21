@@ -18,33 +18,39 @@
 // jclass ScreenCapture extends Object
 var ScreenCapture__sinit: i64 = 0;
 recursive fn ScreenCapture__clinit() -> i64 {
-    if ScreenCapture__sinit != 0 { return 0; }
+    if jexc != 0 || ScreenCapture__sinit != 0 { return 0; }
     ScreenCapture__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScreenCapture__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ScreenCapture__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ScreenCapture__initFields(this);
 }
 recursive fn ScreenCapture__new_0() -> i64 {
     ScreenCapture__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ScreenCapture, jsize_ScreenCapture);
     ScreenCapture__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ScreenCapture__m_saveFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScreenCapture__m_startRecording_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScreenCapture__m_endRecording_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

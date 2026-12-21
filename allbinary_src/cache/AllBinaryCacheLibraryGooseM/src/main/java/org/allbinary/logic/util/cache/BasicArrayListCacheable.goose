@@ -18,27 +18,31 @@
 // jclass BasicArrayListCacheable extends BasicArrayListD implements CacheableInterface
 var BasicArrayListCacheable__sinit: i64 = 0;
 recursive fn BasicArrayListCacheable__clinit() -> i64 {
-    if BasicArrayListCacheable__sinit != 0 { return 0; }
+    if jexc != 0 || BasicArrayListCacheable__sinit != 0 { return 0; }
     BasicArrayListCacheable__sinit = 1;
     BasicArrayListD__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicArrayListCacheable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicArrayListCacheable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BasicArrayListD__init_0(this);
     if jexc != 0 { return 0; }
     return BasicArrayListCacheable__initFields(this);
 }
 recursive fn BasicArrayListCacheable__new_0() -> i64 {
     BasicArrayListCacheable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicArrayListCacheable, jsize_BasicArrayListCacheable);
     BasicArrayListCacheable__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicArrayListCacheable__m_getKey_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     return 0;
 }

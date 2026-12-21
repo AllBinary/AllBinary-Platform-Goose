@@ -18,32 +18,38 @@
 // jclass HealthBarFactory extends Object
 var HealthBarFactory__sinit: i64 = 0;
 recursive fn HealthBarFactory__clinit() -> i64 {
-    if HealthBarFactory__sinit != 0 { return 0; }
+    if jexc != 0 || HealthBarFactory__sinit != 0 { return 0; }
     HealthBarFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HealthBarFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HealthBarFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return HealthBarFactory__initFields(this);
 }
 recursive fn HealthBarFactory__new_0() -> i64 {
     HealthBarFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HealthBarFactory, jsize_HealthBarFactory);
     HealthBarFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HealthBarFactory__m_getInstance_4__pOOII(this: i64, p_layerInterface: i64, p_healthInterface: i64, p_location: i64, p_direction: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerInterface: i64 = p_layerInterface;
     var l_healthInterface: i64 = p_healthInterface;
     var l_location: i64 = p_location;
     var l_direction: i64 = p_direction;
-        if jt(jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())) {
+        let jcond_N70019: i64 = jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70019) {
             var l_featuredAnimationInterfaceFactoryInterfaceFactory: i64 = FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_healthBarAnimationInterfaceFactory: i64 = jm_get_1__hS(l_featuredAnimationInterfaceFactoryInterfaceFactory, Health__sget_NAME());

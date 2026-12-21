@@ -18,22 +18,26 @@
 // jclass CategoryLoaderFactory extends Object
 var CategoryLoaderFactory__sinit: i64 = 0;
 recursive fn CategoryLoaderFactory__clinit() -> i64 {
-    if CategoryLoaderFactory__sinit != 0 { return 0; }
+    if jexc != 0 || CategoryLoaderFactory__sinit != 0 { return 0; }
     CategoryLoaderFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CategoryLoaderFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CategoryLoaderFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CategoryLoaderFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CategoryLoaderFactory__new_0() -> i64 {
     CategoryLoaderFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CategoryLoaderFactory, jsize_CategoryLoaderFactory);
     CategoryLoaderFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,11 +45,12 @@ recursive fn CategoryLoaderFactory__new_0() -> i64 {
 }
 recursive fn CategoryLoaderFactory__s_getInstance_1__pO(p_categoryFactoryInterface: i64) -> i64 {
     CategoryLoaderFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_categoryFactoryInterface: i64 = p_categoryFactoryInterface;
         var l_logUtil: i64 = LogUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         loop {
-            return CategoryLoader__new_1(l_categoryFactoryInterface);
+            if true { let jrv: i64 = CategoryLoader__new_1(l_categoryFactoryInterface); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
@@ -53,8 +58,10 @@ recursive fn CategoryLoaderFactory__s_getInstance_1__pO(p_categoryFactoryInterfa
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str("CategoryNodeFactory"), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            let jcond_N69074: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N69074) {
+                jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str("CategoryNodeFactory"), jgetf_GET_INSTANCE(l_commonStrings), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;

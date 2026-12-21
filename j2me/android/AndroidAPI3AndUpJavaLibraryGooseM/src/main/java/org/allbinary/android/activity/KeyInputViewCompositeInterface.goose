@@ -19,7 +19,7 @@
 // jabstract KeyInputViewCompositeInterface setKeyInputView_1
 var KeyInputViewCompositeInterface__sinit: i64 = 0;
 recursive fn KeyInputViewCompositeInterface__clinit() -> i64 {
-    if KeyInputViewCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || KeyInputViewCompositeInterface__sinit != 0 { return 0; }
     KeyInputViewCompositeInterface__sinit = 1;
     return 0;
 }

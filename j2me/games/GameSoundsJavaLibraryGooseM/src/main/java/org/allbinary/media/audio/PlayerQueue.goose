@@ -20,11 +20,12 @@
 var PlayerQueue__sinit: i64 = 0;
 var PlayerQueue__sv_TOTAL: i64 = 0;
 recursive fn PlayerQueue__sget_TOTAL() -> i64 { PlayerQueue__clinit(); return PlayerQueue__sv_TOTAL; }
-recursive fn PlayerQueue__sset_TOTAL(v: i64) -> i64 { PlayerQueue__clinit(); PlayerQueue__sv_TOTAL = v; return v; }
+recursive fn PlayerQueue__sset_TOTAL(v: i64) -> i64 { PlayerQueue__clinit(); if jexc != 0 { return 0; } PlayerQueue__sv_TOTAL = v; return v; }
 recursive fn PlayerQueue__clinit() -> i64 {
-    if PlayerQueue__sinit != 0 { return 0; }
+    if jexc != 0 || PlayerQueue__sinit != 0 { return 0; }
     PlayerQueue__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     PlayerQueue__sv_TOTAL = jr_str("Sounds In Queue: ");
     return 0;
 }
@@ -36,24 +37,30 @@ recursive fn PlayerQueue__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PlayerQueue__init_1(this: i64, p_max: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_max: i64 = p_max;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PlayerQueue__initFields(this);
+    if jexc != 0 { return 0; }
         PlayerQueue__uset_max(this, l_max);
     return 0;
 }
 recursive fn PlayerQueue__new_1(p_max: i64) -> i64 {
     PlayerQueue__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PlayerQueue, jsize_PlayerQueue);
     PlayerQueue__init_1(this, p_max);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PlayerQueue__m_add_1__pO(this: i64, p_sound: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sound: i64 = p_sound;
         loop {
-            if jt(jnot(jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound))) {
+            let jcond_N67788: i64 = jnot(jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound));
+            if jexc != 0 { break; }
+            if jt(jcond_N67788) {
                 jm_add_1__hO(PlayerQueue__uget_list(this), l_sound);
                 if jexc != 0 { break; }
             }
@@ -69,18 +76,22 @@ recursive fn PlayerQueue__m_add_1__pO(this: i64, p_sound: i64) -> i64 {
     return 0;
 }
 recursive fn PlayerQueue__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_sound: i64 = NoSound__s_getInstance_0();
         if jexc != 0 { return 0; }
         loop {
             var l_played: i64 = 0;
-            if jt(jb(jm_size_0(PlayerQueue__uget_list(this)) > 0)) {
-                l_sound = jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0);
+            let jcond_N68125: i64 = jb(jm_size_0(PlayerQueue__uget_list(this)) > 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N68125) {
+                jasg(l_sound, jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0));
                 if jexc != 0 { break; }
                 if jt(jb(l_sound != 0)) {
                     jm_start_0(jm_getPlayerP_0(l_sound));
                     if jexc != 0 { break; }
                 }
-                while jt(jb(jm_size_0(PlayerQueue__uget_list(this)) > PlayerQueue__uget_max(this))) {
+                loop {
+                    let jcond_N68349: i64 = jb(jm_size_0(PlayerQueue__uget_list(this)) > PlayerQueue__uget_max(this)); if jexc != 0 || !jt(jcond_N68349) { break; }
                     jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0);
                     if jexc != 0 { break; }
                 }
@@ -96,7 +107,7 @@ recursive fn PlayerQueue__m_process_0(this: i64) -> i64 {
             var l_resource: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
             if jexc != 0 { return 0; }
             if jt(jb(l_sound != 0)) {
-                l_resource = jm_getResource_0(l_sound);
+                jasg(l_resource, jm_getResource_0(l_sound));
                 if jexc != 0 { return 0; }
             }
             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PlayerQueue__uget_commonStrings(this))), l_resource)), this, jgetf_PROCESS(PlayerQueue__uget_commonStrings(this)));
@@ -107,11 +118,13 @@ recursive fn PlayerQueue__m_process_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn PlayerQueue__m_clear_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_clear_0(PlayerQueue__uget_list(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PlayerQueue__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), PlayerQueue__sget_TOTAL()), jm_size_0(PlayerQueue__uget_list(this))));
     return 0;
 }

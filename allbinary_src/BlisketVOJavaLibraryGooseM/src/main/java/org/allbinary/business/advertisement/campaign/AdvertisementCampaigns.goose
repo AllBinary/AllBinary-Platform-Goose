@@ -19,49 +19,58 @@
 // jfield AdvertisementCampaigns advertisementsVector
 var AdvertisementCampaigns__sinit: i64 = 0;
 recursive fn AdvertisementCampaigns__clinit() -> i64 {
-    if AdvertisementCampaigns__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementCampaigns__sinit != 0 { return 0; }
     AdvertisementCampaigns__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvertisementCampaigns__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AdvertisementCampaigns__init_1(this: i64, p_vector: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_vector: i64 = p_vector;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AdvertisementCampaigns__initFields(this);
+    if jexc != 0 { return 0; }
         AdvertisementCampaigns__uset_advertisementsVector(this, AdvertisementCampaigns__uget_advertisementsVector(this));
     return 0;
 }
 recursive fn AdvertisementCampaigns__new_1(p_vector: i64) -> i64 {
     AdvertisementCampaigns__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdvertisementCampaigns, jsize_AdvertisementCampaigns);
     AdvertisementCampaigns__init_1(this, p_vector);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdvertisementCampaigns__m_add_1__pO(this: i64, p_advertisementInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_advertisementInterface: i64 = p_advertisementInterface;
         jm_add_1__hO(AdvertisementCampaigns__uget_advertisementsVector(this), l_advertisementInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvertisementCampaigns__m_get_1__pI(this: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
         return jm_get_1__hI(AdvertisementCampaigns__uget_advertisementsVector(this), l_index);
     return 0;
 }
 recursive fn AdvertisementCampaigns__m_size_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_size_0(AdvertisementCampaigns__uget_advertisementsVector(this));
     return 0;
 }
 recursive fn AdvertisementCampaigns__m_isEnabled_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 1;
     return 0;
 }
 recursive fn AdvertisementCampaigns__m_search_1__pO(this: i64, p_advertisementSearchInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_advertisementSearchInterface: i64 = p_advertisementSearchInterface;
         return 0;
     return 0;

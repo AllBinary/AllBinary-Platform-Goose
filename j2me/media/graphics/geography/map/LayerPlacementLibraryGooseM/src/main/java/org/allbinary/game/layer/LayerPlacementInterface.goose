@@ -22,7 +22,7 @@
 // jabstract LayerPlacementInterface getInstance_0
 var LayerPlacementInterface__sinit: i64 = 0;
 recursive fn LayerPlacementInterface__clinit() -> i64 {
-    if LayerPlacementInterface__sinit != 0 { return 0; }
+    if jexc != 0 || LayerPlacementInterface__sinit != 0 { return 0; }
     LayerPlacementInterface__sinit = 1;
     return 0;
 }

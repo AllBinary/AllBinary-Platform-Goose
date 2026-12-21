@@ -32,7 +32,7 @@
 // jabstract CategoryInterface log_0
 var CategoryInterface__sinit: i64 = 0;
 recursive fn CategoryInterface__clinit() -> i64 {
-    if CategoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CategoryInterface__sinit != 0 { return 0; }
     CategoryInterface__sinit = 1;
     return 0;
 }

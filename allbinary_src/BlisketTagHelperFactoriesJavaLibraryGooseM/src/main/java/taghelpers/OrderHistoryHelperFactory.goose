@@ -19,9 +19,10 @@
 // jfield OrderHistoryHelperFactory logUtil
 var OrderHistoryHelperFactory__sinit: i64 = 0;
 recursive fn OrderHistoryHelperFactory__clinit() -> i64 {
-    if OrderHistoryHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 || OrderHistoryHelperFactory__sinit != 0 { return 0; }
     OrderHistoryHelperFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrderHistoryHelperFactory__initFields(this: i64) -> i64 {
@@ -30,32 +31,38 @@ recursive fn OrderHistoryHelperFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OrderHistoryHelperFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     OrderHistoryHelperFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrderHistoryHelperFactory__new_0() -> i64 {
     OrderHistoryHelperFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OrderHistoryHelperFactory, jsize_OrderHistoryHelperFactory);
     OrderHistoryHelperFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OrderHistoryHelperFactory__m_getInstance_2__pOO(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
         loop {
-            return OrderHistoryHelper__new_2(l_hashMap, l_pageContext);
+            if true { let jrv: i64 = OrderHistoryHelper__new_2(l_hashMap, l_pageContext); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N69606: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N69606) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
-                jm_put_4__hSOSU(OrderHistoryHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+                jm_put_4__hSOSO(OrderHistoryHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
                 if jexc != 0 { return 0; }
             }
             return 0;

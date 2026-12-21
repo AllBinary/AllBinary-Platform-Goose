@@ -19,41 +19,46 @@
 // jfield FedExShippingModule name description
 var FedExShippingModule__sinit: i64 = 0;
 recursive fn FedExShippingModule__clinit() -> i64 {
-    if FedExShippingModule__sinit != 0 { return 0; }
+    if jexc != 0 || FedExShippingModule__sinit != 0 { return 0; }
     FedExShippingModule__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FedExShippingModule__initFields(this: i64) -> i64 {
     FedExShippingModule__uset_name(this, jr_str("FedEx"));
-    if jexc != 0 { return 0; }
     FedExShippingModule__uset_description(this, jr_str("Fast Mail"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FedExShippingModule__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     FedExShippingModule__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FedExShippingModule__new_0() -> i64 {
     FedExShippingModule__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FedExShippingModule, jsize_FedExShippingModule);
     FedExShippingModule__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn FedExShippingModule__m_getCost_1__pO(this: i64, p_order: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_order: i64 = p_order;
         return Money__new_0();
     return 0;
 }
 recursive fn FedExShippingModule__m_getDescription_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return FedExShippingModule__uget_description(this);
     return 0;
 }
 recursive fn FedExShippingModule__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return FedExShippingModule__uget_name(this);
     return 0;
 }

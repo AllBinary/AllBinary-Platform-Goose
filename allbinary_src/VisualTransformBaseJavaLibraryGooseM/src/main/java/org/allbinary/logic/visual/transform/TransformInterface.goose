@@ -22,7 +22,7 @@
 // jabstract TransformInterface view_0
 var TransformInterface__sinit: i64 = 0;
 recursive fn TransformInterface__clinit() -> i64 {
-    if TransformInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInterface__sinit != 0 { return 0; }
     TransformInterface__sinit = 1;
     return 0;
 }

@@ -20,12 +20,13 @@
 var GraphicsFeatureFactory__sinit: i64 = 0;
 var GraphicsFeatureFactory__sv_instance: i64 = 0;
 recursive fn GraphicsFeatureFactory__sget_instance() -> i64 { GraphicsFeatureFactory__clinit(); return GraphicsFeatureFactory__sv_instance; }
-recursive fn GraphicsFeatureFactory__sset_instance(v: i64) -> i64 { GraphicsFeatureFactory__clinit(); GraphicsFeatureFactory__sv_instance = v; return v; }
+recursive fn GraphicsFeatureFactory__sset_instance(v: i64) -> i64 { GraphicsFeatureFactory__clinit(); if jexc != 0 { return 0; } GraphicsFeatureFactory__sv_instance = v; return v; }
 recursive fn GraphicsFeatureFactory__clinit() -> i64 {
-    if GraphicsFeatureFactory__sinit != 0 { return 0; }
+    if jexc != 0 || GraphicsFeatureFactory__sinit != 0 { return 0; }
     GraphicsFeatureFactory__sinit = 1;
     Object__clinit();
-    GraphicsFeatureFactory__sv_instance = GraphicsFeatureFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = GraphicsFeatureFactory__new_0(); if jexc != 0 { return 0; } GraphicsFeatureFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn GraphicsFeatureFactory__initFields(this: i64) -> i64 {
@@ -51,17 +52,21 @@ recursive fn GraphicsFeatureFactory__initFields(this: i64) -> i64 {
 }
 recursive fn GraphicsFeatureFactory__s_getInstance_0() -> i64 {
     GraphicsFeatureFactory__clinit();
+    if jexc != 0 { return 0; }
         return GraphicsFeatureFactory__sget_instance();
     return 0;
 }
 recursive fn GraphicsFeatureFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GraphicsFeatureFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GraphicsFeatureFactory__new_0() -> i64 {
     GraphicsFeatureFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GraphicsFeatureFactory, jsize_GraphicsFeatureFactory);
     GraphicsFeatureFactory__init_0(this);
     if jexc != 0 { return 0; }

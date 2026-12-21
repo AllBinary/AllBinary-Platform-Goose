@@ -20,38 +20,34 @@
 var StoreFrontsData__sinit: i64 = 0;
 var StoreFrontsData__sv_instance: i64 = 0;
 recursive fn StoreFrontsData__sget_instance() -> i64 { StoreFrontsData__clinit(); return StoreFrontsData__sv_instance; }
-recursive fn StoreFrontsData__sset_instance(v: i64) -> i64 { StoreFrontsData__clinit(); StoreFrontsData__sv_instance = v; return v; }
+recursive fn StoreFrontsData__sset_instance(v: i64) -> i64 { StoreFrontsData__clinit(); if jexc != 0 { return 0; } StoreFrontsData__sv_instance = v; return v; }
 recursive fn StoreFrontsData__clinit() -> i64 {
-    if StoreFrontsData__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontsData__sinit != 0 { return 0; }
     StoreFrontsData__sinit = 1;
     Object__clinit();
-    StoreFrontsData__sv_instance = StoreFrontsData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = StoreFrontsData__new_0(); if jexc != 0 { return 0; } StoreFrontsData__sv_instance = jv; }
     return 0;
 }
 recursive fn StoreFrontsData__initFields(this: i64) -> i64 {
     StoreFrontsData__uset_TYPE(this, jr_str("STOREFRONTS_TYPE"));
-    if jexc != 0 { return 0; }
     StoreFrontsData__uset_RETAIL(this, jr_str("STOREFRONTS_RETAIL"));
-    if jexc != 0 { return 0; }
     StoreFrontsData__uset_SUBSCRIPTION(this, jr_str("STOREFRONTS_SUBSCRIPTION"));
-    if jexc != 0 { return 0; }
     StoreFrontsData__uset_AUCTION(this, jr_str("STOREFRONTS_AUCTION"));
-    if jexc != 0 { return 0; }
     StoreFrontsData__uset_NEWS(this, jr_str("STOREFRONTS_NEWS"));
-    if jexc != 0 { return 0; }
     StoreFrontsData__uset_BLOG(this, jr_str("STOREFRONTS_BLOG"));
-    if jexc != 0 { return 0; }
     StoreFrontsData__uset_FORUM(this, jr_str("STOREFRONTS_FORUM"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreFrontsData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return StoreFrontsData__initFields(this);
 }
 recursive fn StoreFrontsData__new_0() -> i64 {
     StoreFrontsData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreFrontsData, jsize_StoreFrontsData);
     StoreFrontsData__init_0(this);
     if jexc != 0 { return 0; }
@@ -59,6 +55,7 @@ recursive fn StoreFrontsData__new_0() -> i64 {
 }
 recursive fn StoreFrontsData__s_getInstance_0() -> i64 {
     StoreFrontsData__clinit();
+    if jexc != 0 { return 0; }
         return StoreFrontsData__sget_instance();
     return 0;
 }

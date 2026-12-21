@@ -20,7 +20,7 @@
 // jabstract GameStateCompositeInterface getGameState_0
 var GameStateCompositeInterface__sinit: i64 = 0;
 recursive fn GameStateCompositeInterface__clinit() -> i64 {
-    if GameStateCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GameStateCompositeInterface__sinit != 0 { return 0; }
     GameStateCompositeInterface__sinit = 1;
     return 0;
 }

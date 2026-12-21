@@ -19,34 +19,40 @@
 // jfield OrderHistory userName shippingAddress billingAddress payment shipDate orderDate transDate cancelDate status subTotal shippingCost taxes total
 var OrderHistory__sinit: i64 = 0;
 recursive fn OrderHistory__clinit() -> i64 {
-    if OrderHistory__sinit != 0 { return 0; }
+    if jexc != 0 || OrderHistory__sinit != 0 { return 0; }
     OrderHistory__sinit = 1;
     Order__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrderHistory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OrderHistory__init_1(this: i64, p_basketInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basketInterface: i64 = p_basketInterface;
         Order__init_1(this, l_basketInterface);
         if jexc != 0 { return 0; }
         OrderHistory__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrderHistory__new_1(p_basketInterface: i64) -> i64 {
     OrderHistory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OrderHistory, jsize_OrderHistory);
     OrderHistory__init_1(this, p_basketInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OrderHistory__init_2(this: i64, p_basketInterface: i64, p_orderHistory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basketInterface: i64 = p_basketInterface;
     var l_orderHistory: i64 = p_orderHistory;
         Order__init_6(this, jm_getStoreName_0(l_orderHistory), l_basketInterface, jm_getId_0(l_orderHistory), jm_getShippingMethod_0(l_orderHistory), jm_getSpecial_0(l_orderHistory), jm_getPaymentMethod_0(l_orderHistory));
         if jexc != 0 { return 0; }
         OrderHistory__initFields(this);
+        if jexc != 0 { return 0; }
         OrderHistory__uset_userName(this, jm_getUserName_0(l_orderHistory));
         if jexc != 0 { return 0; }
         OrderHistory__uset_shippingAddress(this, jm_getShippingAddress_0(l_orderHistory));
@@ -73,29 +79,32 @@ recursive fn OrderHistory__init_2(this: i64, p_basketInterface: i64, p_orderHist
         if jexc != 0 { return 0; }
         OrderHistory__uset_total(this, jm_getTotal_0(l_orderHistory));
         if jexc != 0 { return 0; }
-        Order__m_setUserComments_1__hO(this, jm_getUserComments_0(l_orderHistory));
+        Order__m_setUserComments_1__hS(this, jm_getUserComments_0(l_orderHistory));
         if jexc != 0 { return 0; }
-        Order__m_setUserCancelComments_1__hO(this, jm_getUserCancelComments_0(l_orderHistory));
+        Order__m_setUserCancelComments_1__hS(this, jm_getUserCancelComments_0(l_orderHistory));
         if jexc != 0 { return 0; }
-        Order__m_setStoreComments_1__hO(this, jm_getStoreComments_0(l_orderHistory));
+        Order__m_setStoreComments_1__hS(this, jm_getStoreComments_0(l_orderHistory));
         if jexc != 0 { return 0; }
-        Order__m_setStoreCancelComments_1__hO(this, jm_getStoreCancelComments_0(l_orderHistory));
+        Order__m_setStoreCancelComments_1__hS(this, jm_getStoreCancelComments_0(l_orderHistory));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrderHistory__new_2(p_basketInterface: i64, p_orderHistory: i64) -> i64 {
     OrderHistory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OrderHistory, jsize_OrderHistory);
     OrderHistory__init_2(this, p_basketInterface, p_orderHistory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OrderHistory__init_b_2(this: i64, p_basketInterface: i64, p_orderHistoryHashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basketInterface: i64 = p_basketInterface;
     var l_orderHistoryHashMap: i64 = p_orderHistoryHashMap;
         Order__init_6(this, jm_get_1__hS(l_orderHistoryHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())), l_basketInterface, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_ID()), jm_get_1__hS(l_orderHistoryHashMap, ShippingMethodData__sget_NAME()), jm_get_1__hS(l_orderHistoryHashMap, jgetf_SPECIAL(EntryData__s_getInstance_0())), jm_get_1__hS(l_orderHistoryHashMap, PaymentData__sget_METHOD()));
         if jexc != 0 { return 0; }
         OrderHistory__initFields(this);
+        if jexc != 0 { return 0; }
         OrderHistory__uset_shippingAddress(this, StreetAddress__new_6(jm_get_1__hS(l_orderHistoryHashMap, ShippingAddressData__sget_NAME()), jm_get_1__hS(l_orderHistoryHashMap, ShippingAddressData__sget_STREET()), jm_get_1__hS(l_orderHistoryHashMap, ShippingAddressData__sget_CITY()), jm_get_1__hS(l_orderHistoryHashMap, ShippingAddressData__sget_STATE()), jm_get_1__hS(l_orderHistoryHashMap, ShippingAddressData__sget_CODE()), jm_get_1__hS(l_orderHistoryHashMap, ShippingAddressData__sget_COUNTRY())));
         if jexc != 0 { return 0; }
         OrderHistory__uset_billingAddress(this, StreetAddress__new_6(jm_get_1__hS(l_orderHistoryHashMap, BillingAddressData__sget_NAME()), jm_get_1__hS(l_orderHistoryHashMap, BillingAddressData__sget_STREET()), jm_get_1__hS(l_orderHistoryHashMap, BillingAddressData__sget_CITY()), jm_get_1__hS(l_orderHistoryHashMap, BillingAddressData__sget_STATE()), jm_get_1__hS(l_orderHistoryHashMap, BillingAddressData__sget_CODE()), jm_get_1__hS(l_orderHistoryHashMap, BillingAddressData__sget_COUNTRY())));
@@ -122,141 +131,169 @@ recursive fn OrderHistory__init_b_2(this: i64, p_basketInterface: i64, p_orderHi
         if jexc != 0 { return 0; }
         OrderHistory__uset_taxes(this, Money__new_b_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_TAX())));
         if jexc != 0 { return 0; }
-        Order__m_setUserComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCOMMENT()));
+        Order__m_setUserComments_1__hS(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCOMMENT()));
         if jexc != 0 { return 0; }
-        Order__m_setUserCancelComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCANCELCOMMENT()));
+        Order__m_setUserCancelComments_1__hS(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCANCELCOMMENT()));
         if jexc != 0 { return 0; }
-        Order__m_setStoreComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECOMMENT()));
+        Order__m_setStoreComments_1__hS(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECOMMENT()));
         if jexc != 0 { return 0; }
-        Order__m_setStoreCancelComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECANCELCOMMENT()));
+        Order__m_setStoreCancelComments_1__hS(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECANCELCOMMENT()));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OrderHistory__new_b_2(p_basketInterface: i64, p_orderHistoryHashMap: i64) -> i64 {
     OrderHistory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OrderHistory, jsize_OrderHistory);
     OrderHistory__init_b_2(this, p_basketInterface, p_orderHistoryHashMap);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OrderHistory__m_setUserName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         OrderHistory__uset_userName(this, l_value);
     return 0;
 }
 recursive fn OrderHistory__m_setDefaultShippingAddress_1__pO(this: i64, p_shippingAddress: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_shippingAddress: i64 = p_shippingAddress;
         OrderHistory__uset_shippingAddress(this, l_shippingAddress);
     return 0;
 }
 recursive fn OrderHistory__m_setBillingAddress_1__pO(this: i64, p_billingAddress: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_billingAddress: i64 = p_billingAddress;
         OrderHistory__uset_billingAddress(this, l_billingAddress);
     return 0;
 }
 recursive fn OrderHistory__m_setPaymentInfo_1__pO(this: i64, p_payment: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_payment: i64 = p_payment;
         OrderHistory__uset_payment(this, l_payment);
     return 0;
 }
 recursive fn OrderHistory__m_setShipDate_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         OrderHistory__uset_shipDate(this, l_value);
     return 0;
 }
 recursive fn OrderHistory__m_setOrderDate_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         OrderHistory__uset_orderDate(this, l_value);
     return 0;
 }
 recursive fn OrderHistory__m_setTransDate_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         OrderHistory__uset_transDate(this, l_value);
     return 0;
 }
 recursive fn OrderHistory__m_setCancelDate_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         OrderHistory__uset_cancelDate(this, l_value);
     return 0;
 }
 recursive fn OrderHistory__m_setStatus_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         OrderHistory__uset_status(this, l_value);
     return 0;
 }
 recursive fn OrderHistory__m_setSubTotal_1__pO(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         OrderHistory__uset_subTotal(this, l_value);
     return 0;
 }
 recursive fn OrderHistory__m_setShippingCost_1__pO(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         OrderHistory__uset_shippingCost(this, l_value);
     return 0;
 }
 recursive fn OrderHistory__m_setTaxes_1__pO(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         OrderHistory__uset_taxes(this, l_value);
     return 0;
 }
 recursive fn OrderHistory__m_setTotal_1__pO(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         OrderHistory__uset_total(this, l_value);
     return 0;
 }
 recursive fn OrderHistory__m_getUserName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OrderHistory__uget_userName(this);
     return 0;
 }
 recursive fn OrderHistory__m_getShippingAddress_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OrderHistory__uget_shippingAddress(this);
     return 0;
 }
 recursive fn OrderHistory__m_getBillingAddress_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OrderHistory__uget_billingAddress(this);
     return 0;
 }
 recursive fn OrderHistory__m_getPaymentInfo_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OrderHistory__uget_payment(this);
     return 0;
 }
 recursive fn OrderHistory__m_getShipDate_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OrderHistory__uget_shipDate(this);
     return 0;
 }
 recursive fn OrderHistory__m_getOrderDate_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OrderHistory__uget_orderDate(this);
     return 0;
 }
 recursive fn OrderHistory__m_getTransDate_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OrderHistory__uget_transDate(this);
     return 0;
 }
 recursive fn OrderHistory__m_getCancelDate_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OrderHistory__uget_cancelDate(this);
     return 0;
 }
 recursive fn OrderHistory__m_getStatus_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OrderHistory__uget_status(this);
     return 0;
 }
 recursive fn OrderHistory__m_getSubTotal_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OrderHistory__uget_subTotal(this);
     return 0;
 }
 recursive fn OrderHistory__m_getShippingCost_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OrderHistory__uget_shippingCost(this);
     return 0;
 }
 recursive fn OrderHistory__m_getTaxes_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OrderHistory__uget_taxes(this);
     return 0;
 }
 recursive fn OrderHistory__m_getTotal_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return OrderHistory__uget_total(this);
     return 0;
 }
 recursive fn OrderHistory__m_toHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, UserData__sget_USERNAME(), OrderHistory__uget_userName(this));
@@ -291,6 +328,7 @@ recursive fn OrderHistory__m_toHashMap_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn OrderHistory__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMap_0(this);
         if jexc != 0 { return 0; }
@@ -299,40 +337,41 @@ recursive fn OrderHistory__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 
         var l_keyArray: i64 = jm_toArray_0(l_keySet);
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_keyArray);
+        if jexc != 0 { return 0; }
         var l_node: i64 = jm_createElement_1__hS(l_document, OrderHistoryData__sget_ORDERHISTORY());
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hU(l_node, Order__m_toXmlNode_1__hO(this, l_document));
+        jm_appendChild_1__hO(l_node, Order__m_toXmlNode_1__hO(this, l_document));
         if jexc != 0 { return 0; }
         var l_billingAddressNode: i64 = jm_createElement_1__hS(l_document, BillingAddressData__sget_BILLINGADDRESS());
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hU(l_billingAddressNode, jm_toXmlNode_1__hO(OrderHistory__uget_billingAddress(this), l_document));
+        jm_appendChild_1__hO(l_billingAddressNode, jm_toXmlNode_1__hO(OrderHistory__uget_billingAddress(this), l_document));
         if jexc != 0 { return 0; }
         var l_shippingAddressNode: i64 = jm_createElement_1__hS(l_document, ShippingAddressData__sget_SHIPPINGADDRESS());
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO(OrderHistory__uget_shippingAddress(this), l_document));
+        jm_appendChild_1__hO(l_shippingAddressNode, jm_toXmlNode_1__hO(OrderHistory__uget_shippingAddress(this), l_document));
         if jexc != 0 { return 0; }
         jm_appendChild_1__hO(l_node, l_billingAddressNode);
         if jexc != 0 { return 0; }
         jm_appendChild_1__hO(l_node, l_shippingAddressNode);
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(OrderHistory__uget_payment(this), l_document));
+        jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(OrderHistory__uget_payment(this), l_document));
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N79057 = true;
+            var jfirst_N79807 = true;
             loop {
-                if !jfirst_N79057 {
+                if !jfirst_N79807 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N79057 = false;
+                jfirst_N79807 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_name: i64 = jr_aget(l_keyArray, l_i);
             if jexc != 0 { break; }
             var l_value: i64 = jm_get_1__hS(l_hashMap, l_name);
             if jexc != 0 { break; }
-            l_value = jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), l_value);
+            jasg(l_value, jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), l_value));
             if jexc != 0 { break; }
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
             if jexc != 0 { break; }
             }
         }
@@ -341,6 +380,7 @@ recursive fn OrderHistory__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 
     return 0;
 }
 recursive fn OrderHistory__m_getPaymentMethod_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Order__m_getPaymentMethod_0(this);
     return 0;
 }

@@ -19,7 +19,7 @@
 // jabstract BasicLayerProcessorInterface process_1
 var BasicLayerProcessorInterface__sinit: i64 = 0;
 recursive fn BasicLayerProcessorInterface__clinit() -> i64 {
-    if BasicLayerProcessorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BasicLayerProcessorInterface__sinit != 0 { return 0; }
     BasicLayerProcessorInterface__sinit = 1;
     return 0;
 }

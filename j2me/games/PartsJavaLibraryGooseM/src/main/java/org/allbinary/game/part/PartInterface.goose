@@ -18,7 +18,7 @@
 // jinterface PartInterface extends PaintableInterface AnimationInterfaceCompositeInterface
 var PartInterface__sinit: i64 = 0;
 recursive fn PartInterface__clinit() -> i64 {
-    if PartInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PartInterface__sinit != 0 { return 0; }
     PartInterface__sinit = 1;
     return 0;
 }

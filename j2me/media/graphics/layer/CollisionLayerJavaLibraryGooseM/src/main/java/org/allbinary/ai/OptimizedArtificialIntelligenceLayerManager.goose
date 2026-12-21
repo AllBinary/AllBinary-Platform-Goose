@@ -18,22 +18,26 @@
 // jclass OptimizedArtificialIntelligenceLayerManager extends LayerManager
 var OptimizedArtificialIntelligenceLayerManager__sinit: i64 = 0;
 recursive fn OptimizedArtificialIntelligenceLayerManager__clinit() -> i64 {
-    if OptimizedArtificialIntelligenceLayerManager__sinit != 0 { return 0; }
+    if jexc != 0 || OptimizedArtificialIntelligenceLayerManager__sinit != 0 { return 0; }
     OptimizedArtificialIntelligenceLayerManager__sinit = 1;
     LayerManager__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OptimizedArtificialIntelligenceLayerManager__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn OptimizedArtificialIntelligenceLayerManager__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0());
         if jexc != 0 { return 0; }
         OptimizedArtificialIntelligenceLayerManager__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OptimizedArtificialIntelligenceLayerManager__new_0() -> i64 {
     OptimizedArtificialIntelligenceLayerManager__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OptimizedArtificialIntelligenceLayerManager, jsize_OptimizedArtificialIntelligenceLayerManager);
     OptimizedArtificialIntelligenceLayerManager__init_0(this);
     if jexc != 0 { return 0; }

@@ -20,12 +20,13 @@
 var AnimationFactoryImageScaleUtil__sinit: i64 = 0;
 var AnimationFactoryImageScaleUtil__sv_instance: i64 = 0;
 recursive fn AnimationFactoryImageScaleUtil__sget_instance() -> i64 { AnimationFactoryImageScaleUtil__clinit(); return AnimationFactoryImageScaleUtil__sv_instance; }
-recursive fn AnimationFactoryImageScaleUtil__sset_instance(v: i64) -> i64 { AnimationFactoryImageScaleUtil__clinit(); AnimationFactoryImageScaleUtil__sv_instance = v; return v; }
+recursive fn AnimationFactoryImageScaleUtil__sset_instance(v: i64) -> i64 { AnimationFactoryImageScaleUtil__clinit(); if jexc != 0 { return 0; } AnimationFactoryImageScaleUtil__sv_instance = v; return v; }
 recursive fn AnimationFactoryImageScaleUtil__clinit() -> i64 {
-    if AnimationFactoryImageScaleUtil__sinit != 0 { return 0; }
+    if jexc != 0 || AnimationFactoryImageScaleUtil__sinit != 0 { return 0; }
     AnimationFactoryImageScaleUtil__sinit = 1;
     Object__clinit();
-    AnimationFactoryImageScaleUtil__sv_instance = AnimationFactoryImageScaleUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = AnimationFactoryImageScaleUtil__new_0(); if jexc != 0 { return 0; } AnimationFactoryImageScaleUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn AnimationFactoryImageScaleUtil__initFields(this: i64) -> i64 {
@@ -34,12 +35,14 @@ recursive fn AnimationFactoryImageScaleUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AnimationFactoryImageScaleUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return AnimationFactoryImageScaleUtil__initFields(this);
 }
 recursive fn AnimationFactoryImageScaleUtil__new_0() -> i64 {
     AnimationFactoryImageScaleUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AnimationFactoryImageScaleUtil, jsize_AnimationFactoryImageScaleUtil);
     AnimationFactoryImageScaleUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -47,10 +50,12 @@ recursive fn AnimationFactoryImageScaleUtil__new_0() -> i64 {
 }
 recursive fn AnimationFactoryImageScaleUtil__s_getInstance_0() -> i64 {
     AnimationFactoryImageScaleUtil__clinit();
+    if jexc != 0 { return 0; }
         return AnimationFactoryImageScaleUtil__sget_instance();
     return 0;
 }
 recursive fn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this: i64, p_image: i64, p_width: i64, p_height: i64, p_scaleWidth: i64, p_scaleHeight: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
@@ -65,7 +70,7 @@ recursive fn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this: i64, 
             } else {
                 var l_scaledWidth: i64 = jr_d2i((jd2f(jd(jf(l_scaleX) * jf(jd2f(jl2d(l_width)))))));
                 var l_scaledHeight: i64 = jr_d2i((jd2f(jd(jf(l_scaleY) * jf(jd2f(jl2d(l_height)))))));
-                l_scaledImage = jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight);
+                jasg(l_scaledImage, jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight));
                 if jexc != 0 { return 0; }
             }
         } else {
@@ -75,18 +80,25 @@ recursive fn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this: i64, 
     return 0;
 }
 recursive fn AnimationFactoryImageScaleUtil__m_processAdjust_1__pO(this: i64, p_baseImageAnimationFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_baseImageAnimationFactory: i64 = p_baseImageAnimationFactory;
         var l_scaleProperties: i64 = jm_getScalePropertiesP_0(l_baseImageAnimationFactory);
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(jgetf_scaleWidth(l_scaleProperties) != 0)) && jt(jb(jgetf_scaleHeight(l_scaleProperties) != 0)))) {
+        let jcond_N73194: i64 = jb(jt(jb(jgetf_scaleWidth(l_scaleProperties) != 0)) && jt(jb(jgetf_scaleHeight(l_scaleProperties) != 0)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N73194) {
             var l_animationFactoryInitializationVisitor: i64 = jm_getAnimationFactoryInitializationVisitorP_0(l_baseImageAnimationFactory);
             if jexc != 0 { return 0; }
             var l_scaleX: i64 = jd2f(jd(jf((jd2f(jl2d(jgetf_scaleWidth(l_scaleProperties))))) / jf((jd2f(jl2d(jgetf_width(l_animationFactoryInitializationVisitor)))))));
+            if jexc != 0 { return 0; }
             var l_scaleY: i64 = jd2f(jd(jf((jd2f(jl2d(jgetf_scaleHeight(l_scaleProperties))))) / jf((jd2f(jl2d(jgetf_height(l_animationFactoryInitializationVisitor)))))));
+            if jexc != 0 { return 0; }
             if jt(jb((jt(jb(jf(l_scaleX) == jf(jd(1.0)))) && jt(jb(jf(l_scaleY) == jf(jd(1.0))))) || (jt(jb(jf(l_scaleX) == jf(jd(0.0)))) || jt(jb(jf(l_scaleY) == jf(jd(0.0))))))) {
             } else {
                 jsetf_dx(l_animationFactoryInitializationVisitor, jr_d2i((jd2f(jd(jf(jd2f(jl2d(jgetf_originalDx(l_animationFactoryInitializationVisitor)))) * jf(l_scaleX))))));
+                if jexc != 0 { return 0; }
                 jsetf_dy(l_animationFactoryInitializationVisitor, jr_d2i((jd2f(jd(jf(jd2f(jl2d(jgetf_originalDy(l_animationFactoryInitializationVisitor)))) * jf(l_scaleY))))));
+                if jexc != 0 { return 0; }
             }
         } else {
         }

@@ -20,31 +20,33 @@
 var RegistrationConfiguration__sinit: i64 = 0;
 var RegistrationConfiguration__sv_SINGLETON: i64 = 0;
 recursive fn RegistrationConfiguration__sget_SINGLETON() -> i64 { RegistrationConfiguration__clinit(); return RegistrationConfiguration__sv_SINGLETON; }
-recursive fn RegistrationConfiguration__sset_SINGLETON(v: i64) -> i64 { RegistrationConfiguration__clinit(); RegistrationConfiguration__sv_SINGLETON = v; return v; }
+recursive fn RegistrationConfiguration__sset_SINGLETON(v: i64) -> i64 { RegistrationConfiguration__clinit(); if jexc != 0 { return 0; } RegistrationConfiguration__sv_SINGLETON = v; return v; }
 recursive fn RegistrationConfiguration__clinit() -> i64 {
-    if RegistrationConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 || RegistrationConfiguration__sinit != 0 { return 0; }
     RegistrationConfiguration__sinit = 1;
     Object__clinit();
-    RegistrationConfiguration__sv_SINGLETON = RegistrationConfiguration__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = RegistrationConfiguration__new_0(); if jexc != 0 { return 0; } RegistrationConfiguration__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn RegistrationConfiguration__initFields(this: i64) -> i64 {
     RegistrationConfiguration__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     RegistrationConfiguration__uset_registrationCode(this, jr_str("No Registration Code"));
-    if jexc != 0 { return 0; }
     RegistrationConfiguration__uset_NAME(this, jr_str("registrationid"));
-    if jexc != 0 { return 0; }
     RegistrationConfiguration__uset_FILE(this, jr_str("Registration.dat"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RegistrationConfiguration__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     RegistrationConfiguration__initFields(this);
+    if jexc != 0 { return 0; }
         loop {
-            if jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), RegistrationConfiguration__uget_FILE(this))) {
+            let jcond_N70930: i64 = jm_isFile_1__hS(FileFactory__s_getInstance_0(), RegistrationConfiguration__uget_FILE(this));
+            if jexc != 0 { break; }
+            if jt(jcond_N70930) {
                 jm_read_0(this);
                 if jexc != 0 { break; }
             } else {
@@ -58,7 +60,7 @@ recursive fn RegistrationConfiguration__init_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(RegistrationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+            jm_put_4__hSOSO(RegistrationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -66,6 +68,7 @@ recursive fn RegistrationConfiguration__init_0(this: i64) -> i64 {
 }
 recursive fn RegistrationConfiguration__new_0() -> i64 {
     RegistrationConfiguration__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RegistrationConfiguration, jsize_RegistrationConfiguration);
     RegistrationConfiguration__init_0(this);
     if jexc != 0 { return 0; }
@@ -73,10 +76,12 @@ recursive fn RegistrationConfiguration__new_0() -> i64 {
 }
 recursive fn RegistrationConfiguration__s_getInstance_0() -> i64 {
     RegistrationConfiguration__clinit();
+    if jexc != 0 { return 0; }
         return RegistrationConfiguration__sget_SINGLETON();
     return 0;
 }
 recursive fn RegistrationConfiguration__m_read_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_fileInputStreamFactory: i64 = FileStreamFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_fileInputStream: i64 = jm_getFileInputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RegistrationConfiguration__uget_FILE(this));
@@ -90,6 +95,7 @@ recursive fn RegistrationConfiguration__m_read_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn RegistrationConfiguration__m_write_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_dataOutputStream: i64 = 0;
         loop {
             jm_putF_3__hSOS(RegistrationConfiguration__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Write Configuration: ")), jm_toString_0(this))), this, jr_str("write"));
@@ -98,34 +104,37 @@ recursive fn RegistrationConfiguration__m_write_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_fileOutputStream: i64 = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RegistrationConfiguration__uget_FILE(this));
             if jexc != 0 { break; }
-            l_dataOutputStream = AbDataOutputStream__new_1(l_fileOutputStream);
+            jasg(l_dataOutputStream, AbDataOutputStream__new_1(l_fileOutputStream));
             if jexc != 0 { break; }
-            jm_writeUTF_1__hO(l_dataOutputStream, jm_getRegistrationCode_0(this));
+            jm_writeUTF_1__hS(l_dataOutputStream, jm_getRegistrationCode_0(this));
             if jexc != 0 { break; }
             jm_flush_0(l_dataOutputStream);
             if jexc != 0 { break; }
             break;
         }
         if true {
-            let jsave_N71595 = jexc;
+            let jsave_N71693 = jexc;
             jexc = 0;
             jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N71595; }
+            if jexc == 0 { jexc = jsave_N71693; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RegistrationConfiguration__m_toString_0(this: i64) -> i64 {
-        return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str("Registration Code: ")), jr_strOf(jm_getRegistrationCode_0(this))));
+    if jexc != 0 { return 0; }
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Registration Code: ")), jm_getRegistrationCode_0(this)));
     return 0;
 }
 recursive fn RegistrationConfiguration__m_setRegistrationCode_1__pS(this: i64, p_registrationCode: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_registrationCode: i64 = p_registrationCode;
         RegistrationConfiguration__uset_registrationCode(this, l_registrationCode);
     return 0;
 }
 recursive fn RegistrationConfiguration__m_getRegistrationCode_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return RegistrationConfiguration__uget_registrationCode(this);
     return 0;
 }

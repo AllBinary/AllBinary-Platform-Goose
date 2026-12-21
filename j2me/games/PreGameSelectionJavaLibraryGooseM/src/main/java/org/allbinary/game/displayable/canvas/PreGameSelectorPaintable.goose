@@ -19,20 +19,23 @@
 // jfield PreGameSelectorPaintable title canvasDrawLineString preGameScrollSelectionForm
 var PreGameSelectorPaintable__sinit: i64 = 0;
 recursive fn PreGameSelectorPaintable__clinit() -> i64 {
-    if PreGameSelectorPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || PreGameSelectorPaintable__sinit != 0 { return 0; }
     PreGameSelectorPaintable__sinit = 1;
     InitUpdatePaintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PreGameSelectorPaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PreGameSelectorPaintable__init_2(this: i64, p_title: i64, p_preGameScrollSelectionForm: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_title: i64 = p_title;
     var l_preGameScrollSelectionForm: i64 = p_preGameScrollSelectionForm;
     InitUpdatePaintable__init_0(this);
     if jexc != 0 { return 0; }
     PreGameSelectorPaintable__initFields(this);
+    if jexc != 0 { return 0; }
         PreGameSelectorPaintable__uset_title(this, l_title);
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -43,12 +46,14 @@ recursive fn PreGameSelectorPaintable__init_2(this: i64, p_title: i64, p_preGame
 }
 recursive fn PreGameSelectorPaintable__new_2(p_title: i64, p_preGameScrollSelectionForm: i64) -> i64 {
     PreGameSelectorPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PreGameSelectorPaintable, jsize_PreGameSelectorPaintable);
     PreGameSelectorPaintable__init_2(this, p_title, p_preGameScrollSelectionForm);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PreGameSelectorPaintable__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
         PreGameSelectorPaintable__uset_canvasDrawLineString(this, CanvasDrawLineString__new_2(jm_getLastHalfWidth_0(l_displayInfo), 0));
@@ -56,6 +61,7 @@ recursive fn PreGameSelectorPaintable__m_update_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn PreGameSelectorPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_setColor_1__hI(l_graphics, jm_intValue_0(jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
         if jexc != 0 { return 0; }
@@ -66,6 +72,7 @@ recursive fn PreGameSelectorPaintable__m_paint_1__pO(this: i64, p_graphics: i64)
     return 0;
 }
 recursive fn PreGameSelectorPaintable__m_getPreGameSelectionForm_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return PreGameSelectorPaintable__uget_preGameScrollSelectionForm(this);
     return 0;
 }

@@ -19,11 +19,12 @@
 var FrictionData__sinit: i64 = 0;
 var FrictionData__sv_FRICTION_DENOMINATOR: i64 = 0;
 recursive fn FrictionData__sget_FRICTION_DENOMINATOR() -> i64 { FrictionData__clinit(); return FrictionData__sv_FRICTION_DENOMINATOR; }
-recursive fn FrictionData__sset_FRICTION_DENOMINATOR(v: i64) -> i64 { FrictionData__clinit(); FrictionData__sv_FRICTION_DENOMINATOR = v; return v; }
+recursive fn FrictionData__sset_FRICTION_DENOMINATOR(v: i64) -> i64 { FrictionData__clinit(); if jexc != 0 { return 0; } FrictionData__sv_FRICTION_DENOMINATOR = v; return v; }
 recursive fn FrictionData__clinit() -> i64 {
-    if FrictionData__sinit != 0 { return 0; }
+    if jexc != 0 || FrictionData__sinit != 0 { return 0; }
     FrictionData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     FrictionData__sv_FRICTION_DENOMINATOR = 100;
     return 0;
 }
@@ -31,13 +32,16 @@ recursive fn FrictionData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FrictionData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     FrictionData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn FrictionData__new_0() -> i64 {
     FrictionData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FrictionData, jsize_FrictionData);
     FrictionData__init_0(this);
     if jexc != 0 { return 0; }
@@ -45,6 +49,7 @@ recursive fn FrictionData__new_0() -> i64 {
 }
 recursive fn FrictionData__s_getFrictionDenominator_0() -> i64 {
     FrictionData__clinit();
+    if jexc != 0 { return 0; }
         return FrictionData__sget_FRICTION_DENOMINATOR();
     return 0;
 }

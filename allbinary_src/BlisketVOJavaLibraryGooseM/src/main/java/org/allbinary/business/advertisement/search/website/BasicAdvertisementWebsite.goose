@@ -19,30 +19,35 @@
 // jfield BasicAdvertisementWebsite websiteId
 var BasicAdvertisementWebsite__sinit: i64 = 0;
 recursive fn BasicAdvertisementWebsite__clinit() -> i64 {
-    if BasicAdvertisementWebsite__sinit != 0 { return 0; }
+    if jexc != 0 || BasicAdvertisementWebsite__sinit != 0 { return 0; }
     BasicAdvertisementWebsite__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicAdvertisementWebsite__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicAdvertisementWebsite__init_1(this: i64, p_websiteId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_websiteId: i64 = p_websiteId;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicAdvertisementWebsite__initFields(this);
+    if jexc != 0 { return 0; }
         BasicAdvertisementWebsite__uset_websiteId(this, l_websiteId);
     return 0;
 }
 recursive fn BasicAdvertisementWebsite__new_1(p_websiteId: i64) -> i64 {
     BasicAdvertisementWebsite__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicAdvertisementWebsite, jsize_BasicAdvertisementWebsite);
     BasicAdvertisementWebsite__init_1(this, p_websiteId);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicAdvertisementWebsite__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicAdvertisementWebsite__uget_websiteId(this);
     return 0;
 }

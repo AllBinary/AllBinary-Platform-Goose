@@ -5,9 +5,10 @@
 // jfield MusicManager commonStrings commonSeps basicArrayListUtil gameTickTimeDelayHelper playerStateUtil timeDelayHelper playerListener PLAY SONG NEXT_SONG STOPPING ENDING WAITING_FOR_MEDIA_TO_END ALREADY_PLAYING ALREADY_ENDED songList currentSongSound nextSongSound reset noDuration stopped
 var MusicManager__sinit: i64 = 0;
 recursive fn MusicManager__clinit() -> i64 {
-    if MusicManager__sinit != 0 { return 0; }
+    if jexc != 0 || MusicManager__sinit != 0 { return 0; }
     MusicManager__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MusicManager__initFields(this: i64) -> i64 {
@@ -26,47 +27,45 @@ recursive fn MusicManager__initFields(this: i64) -> i64 {
     MusicManager__uset_playerListener(this, MusicManagerPlayerListener__new_2(this, this));
     if jexc != 0 { return 0; }
     MusicManager__uset_PLAY(this, jr_str("Play "));
-    if jexc != 0 { return 0; }
     MusicManager__uset_SONG(this, jr_str(" for: "));
-    if jexc != 0 { return 0; }
     MusicManager__uset_NEXT_SONG(this, jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_str(" Song: ")));
     if jexc != 0 { return 0; }
     MusicManager__uset_STOPPING(this, jr_str("Stopping Current Song: "));
-    if jexc != 0 { return 0; }
     MusicManager__uset_ENDING(this, jr_str("Ending Current Song: "));
-    if jexc != 0 { return 0; }
     MusicManager__uset_WAITING_FOR_MEDIA_TO_END(this, jr_str("Waiting for media to end"));
-    if jexc != 0 { return 0; }
     MusicManager__uset_ALREADY_PLAYING(this, jr_str("Already Playing: "));
-    if jexc != 0 { return 0; }
     MusicManager__uset_ALREADY_ENDED(this, jr_str("Last Song already ended: "));
-    if jexc != 0 { return 0; }
     MusicManager__uset_currentSongSound(this, NoSound__s_getInstance_0());
     if jexc != 0 { return 0; }
     MusicManager__uset_nextSongSound(this, NoSound__s_getInstance_0());
     if jexc != 0 { return 0; }
     MusicManager__uset_stopped(this, 1);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MusicManager__init_2(this: i64, p_musicServiceClass: i64, p_songList: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_musicServiceClass: i64 = p_musicServiceClass;
     var l_songList: i64 = p_songList;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MusicManager__initFields(this);
+    if jexc != 0 { return 0; }
         MusicManager__uset_songList(this, l_songList);
     return 0;
 }
 recursive fn MusicManager__new_2(p_musicServiceClass: i64, p_songList: i64) -> i64 {
     MusicManager__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MusicManager, jsize_MusicManager);
     MusicManager__init_2(this, p_musicServiceClass, p_songList);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MusicManager__m_startNewSong_0(this: i64) -> i64 {
-        if jt(jb(MusicManager__uget_nextSongSound(this) == NoSound__s_getInstance_0())) {
+    if jexc != 0 { return 0; }
+        let jcond_N75195: i64 = jb(MusicManager__uget_nextSongSound(this) == NoSound__s_getInstance_0());
+        if jexc != 0 { return 0; }
+        if jt(jcond_N75195) {
             var l_randomSongSound: i64 = jm_getRandom_1__hO(MusicManager__uget_basicArrayListUtil(this), MusicManager__uget_songList(this));
             if jexc != 0 { return 0; }
             jm_nextSong_3__hOII(this, l_randomSongSound, 0, 0);
@@ -77,6 +76,7 @@ recursive fn MusicManager__m_startNewSong_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn MusicManager__m_nextSong_3__pOII(this: i64, p_nextSongSound: i64, p_leftVolume: i64, p_rightVolume: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_nextSongSound: i64 = p_nextSongSound;
     var l_leftVolume: i64 = p_leftVolume;
     var l_rightVolume: i64 = p_rightVolume;
@@ -89,25 +89,33 @@ recursive fn MusicManager__m_nextSong_3__pOII(this: i64, p_nextSongSound: i64, p
     return 0;
 }
 recursive fn MusicManager__m_reset_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         MusicManager__uset_reset(this, 1);
     return 0;
 }
 recursive fn MusicManager__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             if jt(MusicManager__uget_stopped(this)) {
                 return 0;
             }
-            if jt(jb(jm_size_0(MusicManager__uget_songList(this)) == 0)) {
+            let jcond_N75812: i64 = jb(jm_size_0(MusicManager__uget_songList(this)) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N75812) {
                 return 0;
             }
-            if jt(jb((jt(jm_isTime_1__hL(MusicManager__uget_timeDelayHelper(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this)))) && jt(jnot(MusicManager__uget_noDuration(this)))) || jt(MusicManager__uget_reset(this)))) {
+            let jcond_N75861: i64 = jb((jt(jm_isTime_1__hL(MusicManager__uget_timeDelayHelper(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this)))) && jt(jnot(MusicManager__uget_noDuration(this)))) || jt(MusicManager__uget_reset(this)));
+            if jexc != 0 { break; }
+            if jt(jcond_N75861) {
                 MusicManager__uset_reset(this, 0);
                 MusicManager__uset_noDuration(this, 0);
                 var l_endingCurrentSongSound: i64 = MusicManager__uget_currentSongSound(this);
                 var l_nextSongSound: i64 = MusicManager__uget_nextSongSound(this);
                 MusicManager__uset_nextSongSound(this, NoSound__s_getInstance_0());
                 if jexc != 0 { break; }
-                if jt(jb(l_nextSongSound == NoSound__s_getInstance_0())) {
+                let jcond_N76165: i64 = jb(l_nextSongSound == NoSound__s_getInstance_0());
+                if jexc != 0 { break; }
+                if jt(jcond_N76165) {
                     MusicManager__uset_currentSongSound(this, jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), MusicManager__uget_songList(this)));
                     if jexc != 0 { break; }
                 } else {
@@ -117,6 +125,7 @@ recursive fn MusicManager__m_process_0(this: i64) -> i64 {
                 var l_duration: i64 = jm_getDuration_0(MusicManager__uget_currentSongSound(this));
                 if jexc != 0 { break; }
                 jsetf_delay(MusicManager__uget_timeDelayHelper(this), ji(l_duration));
+                if jexc != 0 { break; }
                 if jt(jb(l_duration <= 0)) {
                     var l_NO_DURATION_FOR: i64 = jr_str("No Duration for: ");
                     PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NO_DURATION_FOR), jm_getResource_0(MusicManager__uget_currentSongSound(this)))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
@@ -125,8 +134,12 @@ recursive fn MusicManager__m_process_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     MusicManager__uset_noDuration(this, 1);
                 }
-                if jt(jb(l_endingCurrentSongSound != NoSound__s_getInstance_0())) {
-                    if jt(jb(jt(jb(l_endingCurrentSongSound == l_startingCurrentSongSound)) && jt(jb(jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED())))) {
+                let jcond_N76794: i64 = jb(l_endingCurrentSongSound != NoSound__s_getInstance_0());
+                if jexc != 0 { break; }
+                if jt(jcond_N76794) {
+                    let jcond_N77072: i64 = jb(jt(jb(l_endingCurrentSongSound == l_startingCurrentSongSound)) && jt(jb(jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED())));
+                    if jexc != 0 { break; }
+                    if jt(jcond_N77072) {
                         PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_ALREADY_PLAYING(this)), jm_getResource_0(l_endingCurrentSongSound))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                         PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_STOPPING(this)), jm_getResource_0(l_endingCurrentSongSound)), MusicManager__uget_SONG(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
@@ -136,7 +149,9 @@ recursive fn MusicManager__m_process_0(this: i64) -> i64 {
                         jm_waitForStateChange_2__hOO(this, l_endingCurrentSongSound, l_startingCurrentSongSound);
                         if jexc != 0 { break; }
                     } else {
-                        if jt(jb(jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED())) {
+                        let jcond_N77164: i64 = jb(jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED());
+                        if jexc != 0 { break; }
+                        if jt(jcond_N77164) {
                             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_STOPPING(this)), jm_getResource_0(l_endingCurrentSongSound)), MusicManager__uget_SONG(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
                             if jexc != 0 { break; }
                             jm_stop_0(jm_getPlayerP_0(l_endingCurrentSongSound));
@@ -146,7 +161,9 @@ recursive fn MusicManager__m_process_0(this: i64) -> i64 {
                         } else {
                             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_ALREADY_ENDED(this)), MusicManager__uget_PLAY(this)), jm_getResource_0(l_startingCurrentSongSound))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
                             if jexc != 0 { break; }
-                            if jt(AvianUtil__s_isAvian_0()) {
+                            let jcond_N77387: i64 = AvianUtil__s_isAvian_0();
+                            if jexc != 0 { break; }
+                            if jt(jcond_N77387) {
                                 jm_stop_0(jm_getPlayerP_0(l_endingCurrentSongSound));
                                 if jexc != 0 { break; }
                                 jm_stop_0(jm_getPlayerP_0(l_startingCurrentSongSound));
@@ -170,20 +187,24 @@ recursive fn MusicManager__m_process_0(this: i64) -> i64 {
             jexc = 0;
             var l_resource: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
             if jexc != 0 { return 0; }
-            if jt(jb(MusicManager__uget_currentSongSound(this) != NoSound__s_getInstance_0())) {
-                l_resource = jm_getResource_0(MusicManager__uget_currentSongSound(this));
+            let jcond_N78276: i64 = jb(MusicManager__uget_currentSongSound(this) != NoSound__s_getInstance_0());
+            if jexc != 0 { return 0; }
+            if jt(jcond_N78276) {
+                jasg(l_resource, jm_getResource_0(MusicManager__uget_currentSongSound(this)));
                 if jexc != 0 { return 0; }
             }
-            PreLogUtil__s_putOE_4__hSOSU(jr_concat(jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this)), l_resource), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)), l_e);
+            PreLogUtil__s_putOE_4__hSOSO(jr_concat(jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this)), l_resource), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MusicManager__m_waitForStateChange_2__pOO(this: i64, p_endingCurrentSongSound: i64, p_startingCurrentSongSound: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_endingCurrentSongSound: i64 = p_endingCurrentSongSound;
     var l_startingCurrentSongSound: i64 = p_startingCurrentSongSound;
-        while jt(jb(jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED())) {
+        loop {
+            let jcond_N78622: i64 = jb(jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED()); if jexc != 0 || !jt(jcond_N78622) { break; }
             PreLogUtil__s_put_3__hSOS(MusicManager__uget_WAITING_FOR_MEDIA_TO_END(this), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
             if jexc != 0 { break; }
             Thread__s_sleep_1__hI(100);
@@ -197,9 +218,12 @@ recursive fn MusicManager__m_waitForStateChange_2__pOO(this: i64, p_endingCurren
     return 0;
 }
 recursive fn MusicManager__m_stop_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_currentSongSound: i64 = MusicManager__uget_currentSongSound(this);
-            if jt(jb(l_currentSongSound != NoSound__s_getInstance_0())) {
+            let jcond_N79099: i64 = jb(l_currentSongSound != NoSound__s_getInstance_0());
+            if jexc != 0 { break; }
+            if jt(jcond_N79099) {
                 MusicManager__uset_stopped(this, 1);
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_ENDING(this)), jm_getResource_0(l_currentSongSound))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
                 if jexc != 0 { break; }
@@ -217,11 +241,13 @@ recursive fn MusicManager__m_stop_0(this: i64) -> i64 {
             jexc = 0;
             var l_resource: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
             if jexc != 0 { return 0; }
-            if jt(jb(MusicManager__uget_currentSongSound(this) != NoSound__s_getInstance_0())) {
-                l_resource = jm_getResource_0(MusicManager__uget_currentSongSound(this));
+            let jcond_N79619: i64 = jb(MusicManager__uget_currentSongSound(this) != NoSound__s_getInstance_0());
+            if jexc != 0 { return 0; }
+            if jt(jcond_N79619) {
+                jasg(l_resource, jm_getResource_0(MusicManager__uget_currentSongSound(this)));
                 if jexc != 0 { return 0; }
             }
-            PreLogUtil__s_putOE_4__hSOSU(jr_concat(jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this)), l_resource), this, jgetf_END(MusicManager__uget_commonStrings(this)), l_e);
+            PreLogUtil__s_putOE_4__hSOSO(jr_concat(jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this)), l_resource), this, jgetf_END(MusicManager__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
@@ -233,31 +259,36 @@ recursive fn MusicManager__m_stop_0(this: i64) -> i64 {
 // jouter MusicManagerPlayerListener MusicManager
 var MusicManagerPlayerListener__sinit: i64 = 0;
 recursive fn MusicManagerPlayerListener__clinit() -> i64 {
-    if MusicManagerPlayerListener__sinit != 0 { return 0; }
+    if jexc != 0 || MusicManagerPlayerListener__sinit != 0 { return 0; }
     MusicManagerPlayerListener__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MusicManagerPlayerListener__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MusicManagerPlayerListener__init_2(this: i64, p_jouter: i64, p_musicManager: i64) -> i64 {
+    if jexc != 0 { return 0; }
     MusicManagerPlayerListener__uset_jouter(this, p_jouter);
     var l_musicManager: i64 = p_musicManager;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     MusicManagerPlayerListener__initFields(this);
+    if jexc != 0 { return 0; }
             MusicManagerPlayerListener__uset_musicManager(this, l_musicManager);
     return 0;
 }
 recursive fn MusicManagerPlayerListener__new_2(p_jouter: i64, p_musicManager: i64) -> i64 {
     MusicManagerPlayerListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MusicManagerPlayerListener, jsize_MusicManagerPlayerListener);
     MusicManagerPlayerListener__init_2(this, p_jouter, p_musicManager);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MusicManagerPlayerListener__m_playerUpdate_3__pOSO(this: i64, p_player: i64, p_event: i64, p_eventData: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_player: i64 = p_player;
     var l_event: i64 = p_event;
     var l_eventData: i64 = p_eventData;

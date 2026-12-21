@@ -19,9 +19,10 @@
 // jfield ImageUnifierJPanel logUtil commonStrings imageStrings imagesRatioUtil imageProcessorInput icon imageUnifierProperties result isImageFillIn avgRatioJTextField cellHeightJTextField cellRatioJTextField cellWidthJTextField columnsJTextField downJButton fudgeItJButton imageJList jButton1 jButton2 jButtonOrder jLabel1 jLabel2 jLabel3 jLabel4 jLabel5 jLabel6 jPanel1 jScrollPane1 jScrollPane2 rowsJTextField upJButton
 var ImageUnifierJPanel__sinit: i64 = 0;
 recursive fn ImageUnifierJPanel__clinit() -> i64 {
-    if ImageUnifierJPanel__sinit != 0 { return 0; }
+    if jexc != 0 || ImageUnifierJPanel__sinit != 0 { return 0; }
     ImageUnifierJPanel__sinit = 1;
     JPanel__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel__initFields(this: i64) -> i64 {
@@ -34,14 +35,15 @@ recursive fn ImageUnifierJPanel__initFields(this: i64) -> i64 {
     ImageUnifierJPanel__uset_imagesRatioUtil(this, ImagesRatioUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     ImageUnifierJPanel__uset_isImageFillIn(this, 1);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel__init_1(this: i64, p_imageProcessorInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageProcessorInput: i64 = p_imageProcessorInput;
     JPanel__init_0(this);
     if jexc != 0 { return 0; }
     ImageUnifierJPanel__initFields(this);
+    if jexc != 0 { return 0; }
         jm_initComponents_0(this);
         if jexc != 0 { return 0; }
         jm_setImageProcessorInput_1__hO(this, l_imageProcessorInput);
@@ -50,12 +52,14 @@ recursive fn ImageUnifierJPanel__init_1(this: i64, p_imageProcessorInput: i64) -
 }
 recursive fn ImageUnifierJPanel__new_1(p_imageProcessorInput: i64) -> i64 {
     ImageUnifierJPanel__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierJPanel, jsize_ImageUnifierJPanel);
     ImageUnifierJPanel__init_1(this, p_imageProcessorInput);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageUnifierJPanel__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_imageProcessorInput: i64 = jm_getImageProcessorInput_0(this);
             if jexc != 0 { break; }
@@ -67,16 +71,16 @@ recursive fn ImageUnifierJPanel__m_init_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N72706 = true;
+                var jfirst_N72766 = true;
                 loop {
-                    if !jfirst_N72706 {
+                    if !jfirst_N72766 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72706 = false;
-                    if !jt(jb(l_index < jr_alen(l_bufferedImageArray))) { break; }
-                var l_width: i64 = jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index));
+                    jfirst_N72766 = false;
+                    let jcond_N73326: i64 = jb(l_index < jr_alen(l_bufferedImageArray)); if jexc != 0 || !jt(jcond_N73326) { break; }
+                var l_width: i64 = jl2d(jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index)));
                 if jexc != 0 { break; }
-                var l_height: i64 = jm_getHeight_0(jr_aget(l_bufferedImageArray, l_index));
+                var l_height: i64 = jl2d(jm_getHeight_0(jr_aget(l_bufferedImageArray, l_index)));
                 if jexc != 0 { break; }
                 var l_newWidth: i64 = 52;
                 var l_oldRatio: i64 = jd(jf(l_width) / jf(l_height));
@@ -99,13 +103,14 @@ recursive fn ImageUnifierJPanel__m_init_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(ImageUnifierJPanel__uget_logUtil(this), jgetf_EXCEPTION(ImageUnifierJPanel__uget_commonStrings(this)), this, jgetf_INIT(ImageUnifierJPanel__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(ImageUnifierJPanel__uget_logUtil(this), jgetf_EXCEPTION(ImageUnifierJPanel__uget_commonStrings(this)), this, jgetf_INIT(ImageUnifierJPanel__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_updateImage_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_bufferedImageArray: i64 = jm_getBufferedImageArray_0(jm_getImageProcessorInput_0(this));
             if jexc != 0 { break; }
@@ -113,37 +118,41 @@ recursive fn ImageUnifierJPanel__m_updateImage_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N73585 = true;
+                var jfirst_N73778 = true;
                 loop {
-                    if !jfirst_N73585 {
+                    if !jfirst_N73778 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N73585 = false;
-                    if !jt(jb(l_index < jr_alen(l_bufferedImageArray))) { break; }
+                    jfirst_N73778 = false;
+                    let jcond_N74108: i64 = jb(l_index < jr_alen(l_bufferedImageArray)); if jexc != 0 || !jt(jcond_N74108) { break; }
                 var l_indexedImageIcon: i64 = jm_getElementAt_1__hI(jm_getModel_0(ImageUnifierJPanel__uget_imageJList(this)), l_index);
                 if jexc != 0 { break; }
-                var l_bufferedImage: i64 = jm_createBufferedImage_4__hOUUZ(ImageUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, jm_getId_0(l_indexedImageIcon)), jm_getWidth_0(jm_getImageUnifierCell_0(ImageUnifierJPanel__uget_imageUnifierProperties(this))), jm_getHeight_0(jm_getImageUnifierCell_0(ImageUnifierJPanel__uget_imageUnifierProperties(this))), 0);
+                var l_bufferedImage: i64 = jm_createBufferedImage_4__hOIIZ(ImageUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, jm_getId_0(l_indexedImageIcon)), jm_intValue_0(jm_getWidth_0(jm_getImageUnifierCell_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jm_intValue_0(jm_getHeight_0(jm_getImageUnifierCell_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), 0);
                 if jexc != 0 { break; }
                 jr_aset(l_tempBufferedImageArray, l_index, l_bufferedImage);
                 if jexc != 0 { break; }
                 }
             }
             if jexc != 0 { break; }
-            var l_totalImages: i64 = jlmul(jm_getRows_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)), jm_getColumns_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)));
+            var l_totalImages: i64 = ji(jm_intValue_0(jm_getRows_0(ImageUnifierJPanel__uget_imageUnifierProperties(this))) * jm_intValue_0(jm_getColumns_0(ImageUnifierJPanel__uget_imageUnifierProperties(this))));
             if jexc != 0 { break; }
             var l_averageRatio: i64 = jm_getAverage_2__hAI(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages);
             if jexc != 0 { break; }
             var l_averageRatioString: i64 = jm_toString_0(Double__new_1(l_averageRatio));
             if jexc != 0 { break; }
-            if jt(jb(jm_length_0(l_averageRatioString) > 4)) {
-                l_averageRatioString = jm_substring_2__hII(l_averageRatioString, 0, 4);
+            let jcond_N74412: i64 = jb(jm_length_0(l_averageRatioString) > 4);
+            if jexc != 0 { break; }
+            if jt(jcond_N74412) {
+                jasg(l_averageRatioString, jm_substring_2__hII(l_averageRatioString, 0, 4));
                 if jexc != 0 { break; }
             }
             jm_setText_1__hS(ImageUnifierJPanel__uget_avgRatioJTextField(this), l_averageRatioString);
             if jexc != 0 { break; }
             jm_setEnabled_1__hZ(ImageUnifierJPanel__uget_fudgeItJButton(this), 0);
             if jexc != 0 { break; }
-            if jt(jnot(jm_isEqual_2__hAI(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages))) {
+            let jcond_N74584: i64 = jnot(jm_isEqual_2__hAI(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages));
+            if jexc != 0 { break; }
+            if jt(jcond_N74584) {
                 if jt(ImageUnifierJPanel__uget_isImageFillIn(this)) {
                     jm_setEnabled_1__hZ(ImageUnifierJPanel__uget_fudgeItJButton(this), 1);
                     if jexc != 0 { break; }
@@ -156,13 +165,14 @@ recursive fn ImageUnifierJPanel__m_updateImage_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(ImageUnifierJPanel__uget_logUtil(this), jgetf_EXCEPTION(ImageUnifierJPanel__uget_commonStrings(this)), this, jr_str("updateImage"), l_e);
+            jm_put_4__hSOSO(ImageUnifierJPanel__uget_logUtil(this), jgetf_EXCEPTION(ImageUnifierJPanel__uget_commonStrings(this)), this, jr_str("updateImage"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_updateImageWithFudgedImages_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_bufferedImageArray: i64 = jm_getBufferedImageArray_0(jm_getImageProcessorInput_0(this));
             if jexc != 0 { break; }
@@ -170,23 +180,23 @@ recursive fn ImageUnifierJPanel__m_updateImageWithFudgedImages_0(this: i64) -> i
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N74663 = true;
+                var jfirst_N75035 = true;
                 loop {
-                    if !jfirst_N74663 {
+                    if !jfirst_N75035 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N74663 = false;
-                    if !jt(jb(l_index < jr_alen(l_bufferedImageArray))) { break; }
+                    jfirst_N75035 = false;
+                    let jcond_N75365: i64 = jb(l_index < jr_alen(l_bufferedImageArray)); if jexc != 0 || !jt(jcond_N75365) { break; }
                 var l_indexedImageIcon: i64 = jm_getElementAt_1__hI(jm_getModel_0(ImageUnifierJPanel__uget_imageJList(this)), l_index);
                 if jexc != 0 { break; }
-                var l_bufferedImage: i64 = jm_createBufferedImage_4__hOUUZ(ImageUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, jm_getId_0(l_indexedImageIcon)), jm_getWidth_0(jm_getImageUnifierCell_0(ImageUnifierJPanel__uget_imageUnifierProperties(this))), jm_getHeight_0(jm_getImageUnifierCell_0(ImageUnifierJPanel__uget_imageUnifierProperties(this))), 0);
+                var l_bufferedImage: i64 = jm_createBufferedImage_4__hOIIZ(ImageUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, jm_getId_0(l_indexedImageIcon)), jm_intValue_0(jm_getWidth_0(jm_getImageUnifierCell_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jm_intValue_0(jm_getHeight_0(jm_getImageUnifierCell_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), 0);
                 if jexc != 0 { break; }
                 jr_aset(l_tempBufferedImageArray, l_index, l_bufferedImage);
                 if jexc != 0 { break; }
                 }
             }
             if jexc != 0 { break; }
-            var l_totalImages: i64 = jlmul(jm_getRows_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)), jm_getColumns_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)));
+            var l_totalImages: i64 = ji(jm_intValue_0(jm_getRows_0(ImageUnifierJPanel__uget_imageUnifierProperties(this))) * jm_intValue_0(jm_getColumns_0(ImageUnifierJPanel__uget_imageUnifierProperties(this))));
             if jexc != 0 { break; }
             var l_averageRatio: i64 = jm_getAverage_2__hAI(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages);
             if jexc != 0 { break; }
@@ -199,13 +209,14 @@ recursive fn ImageUnifierJPanel__m_updateImageWithFudgedImages_0(this: i64) -> i
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(ImageUnifierJPanel__uget_logUtil(this), jgetf_EXCEPTION(ImageUnifierJPanel__uget_commonStrings(this)), this, jr_str("updateImageWithFudgedImages"), l_e);
+            jm_put_4__hSOSO(ImageUnifierJPanel__uget_logUtil(this), jgetf_EXCEPTION(ImageUnifierJPanel__uget_commonStrings(this)), this, jr_str("updateImageWithFudgedImages"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_updateImage_1__pA(this: i64, p_tempBufferedImageArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_tempBufferedImageArray: i64 = p_tempBufferedImageArray;
         ImageUnifierJPanel__uset_result(this, jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, ImageUnifierJPanel__uget_imageUnifierProperties(this)));
         if jexc != 0 { return 0; }
@@ -220,7 +231,10 @@ recursive fn ImageUnifierJPanel__m_updateImage_1__pA(this: i64, p_tempBufferedIm
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_updateOnPropertiesChange_0(this: i64) -> i64 {
-        if jt(jb(((jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_rowsJTextField(this))) > 0)) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_columnsJTextField(this))) > 0))) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellWidthJTextField(this))) > 0))) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellHeightJTextField(this))) > 0)))) {
+    if jexc != 0 { return 0; }
+        let jcond_N76206: i64 = jb(((jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_rowsJTextField(this))) > 0)) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_columnsJTextField(this))) > 0))) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellWidthJTextField(this))) > 0))) && jt(jb(jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellHeightJTextField(this))) > 0)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N76206) {
             ImageUnifierJPanel__uset_imageUnifierProperties(this, ImageUnifierProperties__new_0());
             if jexc != 0 { return 0; }
             jm_setRows_1__hO(ImageUnifierJPanel__uget_imageUnifierProperties(this), Integer__new_1(jm_getText_0(ImageUnifierJPanel__uget_rowsJTextField(this))));
@@ -231,12 +245,14 @@ recursive fn ImageUnifierJPanel__m_updateOnPropertiesChange_0(this: i64) -> i64 
             if jexc != 0 { return 0; }
             jm_setImageUnifierCell_1__hO(ImageUnifierJPanel__uget_imageUnifierProperties(this), l_imageUnifierCell);
             if jexc != 0 { return 0; }
-            var l_cellRatio: i64 = (jd(jf(jl2d(jm_getWidth_0(l_imageUnifierCell))) / jf(jm_getHeight_0(l_imageUnifierCell))));
+            var l_cellRatio: i64 = (jd(jf(jl2d(jm_intValue_0(jm_getWidth_0(l_imageUnifierCell)))) / jf(jl2d(jm_intValue_0(jm_getHeight_0(l_imageUnifierCell))))));
             if jexc != 0 { return 0; }
             var l_cellRatioString: i64 = jm_toString_0(Double__new_1(l_cellRatio));
             if jexc != 0 { return 0; }
-            if jt(jb(jm_length_0(l_cellRatioString) > 4)) {
-                l_cellRatioString = jm_substring_2__hII(l_cellRatioString, 0, 4);
+            let jcond_N76939: i64 = jb(jm_length_0(l_cellRatioString) > 4);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N76939) {
+                jasg(l_cellRatioString, jm_substring_2__hII(l_cellRatioString, 0, 4));
                 if jexc != 0 { return 0; }
             }
             jm_setText_1__hS(ImageUnifierJPanel__uget_cellRatioJTextField(this), l_cellRatioString);
@@ -247,6 +263,7 @@ recursive fn ImageUnifierJPanel__m_updateOnPropertiesChange_0(this: i64) -> i64 
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_initComponents_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_commonPhoneStrings: i64 = CommonPhoneStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
         ImageUnifierJPanel__uset_jScrollPane1(this, JScrollPane__new_0());
@@ -365,69 +382,79 @@ recursive fn ImageUnifierJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setLayout_1__hO(ImageUnifierJPanel__uget_jPanel1(this), l_jPanel1Layout);
         if jexc != 0 { return 0; }
-        jm_setHorizontalGroup_1__hU(l_jPanel1Layout, jm_addGroup_2__hUU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addContainerGap_0(jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_jPanel1Layout)), jm_addComponent_4__hOUII(jm_addGroup_2__hUU(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addGroup_2__hUU(jm_addGroup_2__hUU(jm_addComponent_5__hOUUII(jm_addGroup_1__hU(jm_addComponent_4__hOUII(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_TRAILING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jButton1(this), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), jm_addComponent_4__hOUIU(jm_addPreferredGap_3__hUII(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_upJButton(this), GroupLayout__sget_PREFERRED_SIZE(), 71, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 10, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_downJButton(this), GroupLayout__sget_PREFERRED_SIZE(), 70, GroupLayout__sget_PREFERRED_SIZE())), ImageUnifierJPanel__uget_fudgeItJButton(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addPreferredGap_3__hUIU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_jLabel3(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 99, GroupLayout__sget_PREFERRED_SIZE())), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addPreferredGap_3__hUIU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_jLabel4(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 96, GroupLayout__sget_PREFERRED_SIZE())), ImageUnifierJPanel__uget_avgRatioJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jLabel6(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellRatioJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jLabel5(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellHeightJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellWidthJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jButton2(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_jPanel1Layout), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jLabel2(this)), ImageUnifierJPanel__uget_jLabel1(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addGroup_1__hU(jm_addComponent_4__hOUII(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_rowsJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 103, Short__sget_MAX_VALUE()), jm_addGap_3__hIII(jm_addComponent_4__hOUII(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_columnsJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 102, Short__sget_MAX_VALUE()), 1, 1, 1)))), ImageUnifierJPanel__uget_jButtonOrder(this), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE())))));
+        jm_setHorizontalGroup_1__hO(l_jPanel1Layout, jm_addGroup_2__hOO(jm_createParallelGroup_1__hO(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addContainerGap_0(jm_addGroup_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_jPanel1Layout)), jm_addComponent_4__hOIII(jm_addGroup_2__hOO(jm_addComponent_5__hOOIII(jm_addComponent_5__hOOIII(jm_addComponent_5__hOOIII(jm_addComponent_5__hOOIII(jm_addComponent_5__hOOIII(jm_addComponent_5__hOOIII(jm_addComponent_5__hOOIII(jm_addGroup_2__hOO(jm_addGroup_2__hOO(jm_addComponent_5__hOOIII(jm_addGroup_1__hO(jm_addComponent_4__hOIII(jm_createParallelGroup_1__hO(l_jPanel1Layout, jgetf_TRAILING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jButton1(this), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), jm_addComponent_4__hOIII(jm_addPreferredGap_3__hOII(jm_addComponent_4__hOIII(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_upJButton(this), GroupLayout__sget_PREFERRED_SIZE(), 71, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 10, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_downJButton(this), GroupLayout__sget_PREFERRED_SIZE(), 70, GroupLayout__sget_PREFERRED_SIZE())), ImageUnifierJPanel__uget_fudgeItJButton(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addPreferredGap_3__hOII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_jLabel3(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 99, GroupLayout__sget_PREFERRED_SIZE())), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addPreferredGap_3__hOII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_jLabel4(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 96, GroupLayout__sget_PREFERRED_SIZE())), ImageUnifierJPanel__uget_avgRatioJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jLabel6(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellRatioJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jLabel5(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellHeightJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellWidthJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jButton2(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE()), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addGroup_1__hO(jm_addPreferredGap_1__hO(jm_addGroup_1__hO(jm_createSequentialGroup_0(l_jPanel1Layout), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hO(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jLabel2(this)), ImageUnifierJPanel__uget_jLabel1(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addGroup_1__hO(jm_addComponent_4__hOIII(jm_createParallelGroup_1__hO(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_rowsJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 103, Short__sget_MAX_VALUE()), jm_addGap_3__hIII(jm_addComponent_4__hOIII(jm_createSequentialGroup_0(l_jPanel1Layout), ImageUnifierJPanel__uget_columnsJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 102, Short__sget_MAX_VALUE()), 1, 1, 1)))), ImageUnifierJPanel__uget_jButtonOrder(this), GroupLayout__sget_DEFAULT_SIZE(), 151, Short__sget_MAX_VALUE())))));
         if jexc != 0 { return 0; }
-        jm_setVerticalGroup_1__hU(l_jPanel1Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_4__hOUUU(jm_addPreferredGap_3__hUUI(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_jPanel1Layout)), ImageUnifierJPanel__uget_jButton1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_upJButton(this)), ImageUnifierJPanel__uget_downJButton(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jButtonOrder(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_fudgeItJButton(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jLabel2(this)), ImageUnifierJPanel__uget_columnsJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jLabel1(this)), ImageUnifierJPanel__uget_rowsJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jLabel3(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_cellWidthJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jLabel4(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_cellHeightJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jButton2(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jLabel5(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellRatioJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), 7, 7, 7), ImageUnifierJPanel__uget_jLabel6(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_avgRatioJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), 66, 66, 66)));
+        jm_setVerticalGroup_1__hO(l_jPanel1Layout, jm_addGroup_1__hO(jm_createParallelGroup_1__hO(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_4__hOIII(jm_addPreferredGap_1__hO(jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_4__hOIII(jm_addPreferredGap_3__hOII(jm_addComponent_1__hO(jm_addPreferredGap_1__hO(jm_addComponent_1__hO(jm_addPreferredGap_1__hO(jm_addComponent_4__hOIII(jm_addPreferredGap_1__hO(jm_addComponent_1__hO(jm_addPreferredGap_1__hO(jm_addComponent_4__hOIII(jm_addPreferredGap_1__hO(jm_addComponent_1__hO(jm_addPreferredGap_1__hO(jm_addGroup_1__hO(jm_addPreferredGap_1__hO(jm_addGroup_1__hO(jm_addPreferredGap_1__hO(jm_addComponent_1__hO(jm_addPreferredGap_1__hO(jm_addComponent_1__hO(jm_addPreferredGap_1__hO(jm_addGroup_1__hO(jm_addPreferredGap_1__hO(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_jPanel1Layout)), ImageUnifierJPanel__uget_jButton1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hO(l_jPanel1Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_upJButton(this)), ImageUnifierJPanel__uget_downJButton(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jButtonOrder(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_fudgeItJButton(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOIII(jm_addComponent_1__hO(jm_createParallelGroup_1__hO(l_jPanel1Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jLabel2(this)), ImageUnifierJPanel__uget_columnsJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOIII(jm_addComponent_1__hO(jm_createParallelGroup_1__hO(l_jPanel1Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jLabel1(this)), ImageUnifierJPanel__uget_rowsJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jLabel3(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_cellWidthJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jLabel4(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_cellHeightJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jButton2(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jLabel5(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_cellRatioJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), 7, 7, 7), ImageUnifierJPanel__uget_jLabel6(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_avgRatioJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), 66, 66, 66)));
         if jexc != 0 { return 0; }
         var l_layout: i64 = GroupLayout__new_1(this);
         if jexc != 0 { return 0; }
         jm_setLayout_1__hO(this, l_layout);
         if jexc != 0 { return 0; }
-        jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUII(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_layout), ImageUnifierJPanel__uget_jScrollPane1(this), GroupLayout__sget_PREFERRED_SIZE(), 84, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jPanel1(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jScrollPane2(this), GroupLayout__sget_DEFAULT_SIZE(), 527, Short__sget_MAX_VALUE())));
+        jm_setHorizontalGroup_1__hO(l_layout, jm_addGroup_1__hO(jm_createParallelGroup_1__hO(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOIII(jm_addPreferredGap_1__hO(jm_addComponent_4__hOIII(jm_addPreferredGap_1__hO(jm_addComponent_4__hOIII(jm_createSequentialGroup_0(l_layout), ImageUnifierJPanel__uget_jScrollPane1(this), GroupLayout__sget_PREFERRED_SIZE(), 84, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jPanel1(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageUnifierJPanel__uget_jScrollPane2(this), GroupLayout__sget_DEFAULT_SIZE(), 527, Short__sget_MAX_VALUE())));
         if jexc != 0 { return 0; }
-        jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_2__hUU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addComponent_5__hOUUII(jm_addComponent_5__hOUUII(jm_addComponent_5__hOUIII(jm_createParallelGroup_1__hU(l_layout, jgetf_TRAILING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jPanel1(this), jgetf_LEADING(GroupLayout__sget_Alignment()), 0, 445, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jScrollPane2(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 445, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jScrollPane1(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 445, Short__sget_MAX_VALUE())))));
+        jm_setVerticalGroup_1__hO(l_layout, jm_addGroup_2__hOO(jm_createParallelGroup_1__hO(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addContainerGap_0(jm_addGroup_1__hO(jm_createSequentialGroup_0(l_layout), jm_addComponent_5__hOOIII(jm_addComponent_5__hOOIII(jm_addComponent_5__hOOIII(jm_createParallelGroup_1__hO(l_layout, jgetf_TRAILING(GroupLayout__sget_Alignment())), ImageUnifierJPanel__uget_jPanel1(this), jgetf_LEADING(GroupLayout__sget_Alignment()), 0, 445, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jScrollPane2(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 445, Short__sget_MAX_VALUE()), ImageUnifierJPanel__uget_jScrollPane1(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 445, Short__sget_MAX_VALUE())))));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_jButton2ActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         jm_updateOnPropertiesChange_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_columnsJTextFieldKeyPressed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_columnsJTextFieldKeyTyped_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_columnsJTextFieldPropertyChange_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_fudgeItJButtonActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         jm_updateImageWithFudgedImages_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_cellHeightJTextFieldActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         jm_updateOnPropertiesChange_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_cellWidthJTextFieldActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         jm_updateOnPropertiesChange_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_columnsJTextFieldActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         jm_updateOnPropertiesChange_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_rowsJTextFieldActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         jm_updateOnPropertiesChange_0(this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         loop {
             var l_fileArray: i64 = jm_getFiles_0(ImageUnifierJPanel__uget_imageProcessorInput(this));
@@ -438,32 +465,35 @@ recursive fn ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO(this: i64, p_ev
             if jexc != 0 { break; }
             var l_extensionIndex: i64 = jm_indexOf_1__hS(l_filePath, jgetf_PNG_EXTENSION(ImageUnifierJPanel__uget_imageStrings(this)));
             if jexc != 0 { break; }
-            l_filePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), ji(jm_getColumns_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jr_str("_By_")), ji(jm_getRows_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jr_str("_Unified")), jgetf_PNG_EXTENSION(ImageUnifierJPanel__uget_imageStrings(this))));
+            jasg(l_filePath, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_intValue_0(jm_getColumns_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jr_str("_By_")), jm_intValue_0(jm_getRows_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jr_str("_Unified")), jgetf_PNG_EXTENSION(ImageUnifierJPanel__uget_imageStrings(this)))));
             if jexc != 0 { break; }
             jm_putF_3__hSOS(ImageUnifierJPanel__uget_logUtil(this), jr_concat(jr_str("New File Path: "), l_filePath), this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
             if jexc != 0 { break; }
             var l_outputFile: i64 = File__new_1(l_filePath);
             if jexc != 0 { break; }
-            jm_saveWithBatik_2__hUO(ImagePersistanceUtil__s_getInstance_0(), FileWrapperUtil__s_wrapFile_1__hO(l_outputFile), ImageUnifierJPanel__uget_result(this));
+            jm_saveWithBatik_2__hOO(ImagePersistanceUtil__s_getInstance_0(), FileWrapperUtil__s_wrapFile_1__hO(l_outputFile), ImageUnifierJPanel__uget_result(this));
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(ImageUnifierJPanel__uget_logUtil(this), jgetf_EXCEPTION(ImageUnifierJPanel__uget_commonStrings(this)), this, jr_str("jButton1ActionPerformed"), l_e);
+            jm_put_4__hSOSO(ImageUnifierJPanel__uget_logUtil(this), jgetf_EXCEPTION(ImageUnifierJPanel__uget_commonStrings(this)), this, jr_str("jButton1ActionPerformed"), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         var l_index: i64 = jm_getSelectedIndex_0(ImageUnifierJPanel__uget_imageJList(this));
         if jexc != 0 { return 0; }
         var l_defaultListModel: i64 = jm_getModel_0(ImageUnifierJPanel__uget_imageJList(this));
         if jexc != 0 { return 0; }
-        if jt(jb(jt(jb(l_index >= 0)) && jt(jb(ji(l_index + 1) < jm_size_0(l_defaultListModel))))) {
+        let jcond_N86723: i64 = jb(jt(jb(l_index >= 0)) && jt(jb(ji(l_index + 1) < jm_size_0(l_defaultListModel))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N86723) {
             var l_indexedImageIcon: i64 = jm_removeAt_1(l_defaultListModel, l_index);
             if jexc != 0 { return 0; }
             jm_insertElementAt_2__hOI(l_defaultListModel, l_indexedImageIcon, ji(l_index + 1));
@@ -476,6 +506,7 @@ recursive fn ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO(this: i64, p
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         var l_index: i64 = jm_getSelectedIndex_0(ImageUnifierJPanel__uget_imageJList(this));
         if jexc != 0 { return 0; }
@@ -494,6 +525,7 @@ recursive fn ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO(this: i64, p_e
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         var l_defaultListModel: i64 = jm_getModel_0(ImageUnifierJPanel__uget_imageJList(this));
         if jexc != 0 { return 0; }
@@ -502,12 +534,12 @@ recursive fn ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO(this: i64, 
         var l_last: i64 = ji(l_size - 1);
         if true {
             var l_index: i64 = l_last;
-            var jfirst_N85838 = true;
+            var jfirst_N87646 = true;
             loop {
-                if !jfirst_N85838 {
+                if !jfirst_N87646 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N85838 = false;
+                jfirst_N87646 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_indexedImageIcon: i64 = jm_removeAt_1(l_defaultListModel, l_last);
             if jexc != 0 { break; }
@@ -525,10 +557,12 @@ recursive fn ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO(this: i64, 
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_getImageProcessorInput_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageUnifierJPanel__uget_imageProcessorInput(this);
     return 0;
 }
 recursive fn ImageUnifierJPanel__m_setImageProcessorInput_1__pO(this: i64, p_imageProcessorInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageProcessorInput: i64 = p_imageProcessorInput;
         ImageUnifierJPanel__uset_imageProcessorInput(this, l_imageProcessorInput);
         jm_init_0(this);
@@ -544,6 +578,7 @@ recursive fn ImageUnifierJPanel_1__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageUnifierJPanel_1__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierJPanel_1, jsize_ImageUnifierJPanel_1);
     ImageUnifierJPanel_1__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -553,8 +588,9 @@ recursive fn ImageUnifierJPanel_1__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn ImageUnifierJPanel_1__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                ImageUnifierJPanel_1__u_jButton1ActionPerformed_1__hU(this, l_evt);
+                ImageUnifierJPanel_1__u_jButton1ActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -567,6 +603,7 @@ recursive fn ImageUnifierJPanel_2__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageUnifierJPanel_2__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierJPanel_2, jsize_ImageUnifierJPanel_2);
     ImageUnifierJPanel_2__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -576,8 +613,9 @@ recursive fn ImageUnifierJPanel_2__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn ImageUnifierJPanel_2__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                ImageUnifierJPanel_2__u_upJButtonActionPerformed_1__hU(this, l_evt);
+                ImageUnifierJPanel_2__u_upJButtonActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -590,6 +628,7 @@ recursive fn ImageUnifierJPanel_3__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageUnifierJPanel_3__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierJPanel_3, jsize_ImageUnifierJPanel_3);
     ImageUnifierJPanel_3__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -599,8 +638,9 @@ recursive fn ImageUnifierJPanel_3__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn ImageUnifierJPanel_3__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                ImageUnifierJPanel_3__u_downJButtonActionPerformed_1__hU(this, l_evt);
+                ImageUnifierJPanel_3__u_downJButtonActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -613,6 +653,7 @@ recursive fn ImageUnifierJPanel_4__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageUnifierJPanel_4__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierJPanel_4, jsize_ImageUnifierJPanel_4);
     ImageUnifierJPanel_4__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -622,8 +663,9 @@ recursive fn ImageUnifierJPanel_4__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn ImageUnifierJPanel_4__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                ImageUnifierJPanel_4__u_fudgeItJButtonActionPerformed_1__hU(this, l_evt);
+                ImageUnifierJPanel_4__u_fudgeItJButtonActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -636,6 +678,7 @@ recursive fn ImageUnifierJPanel_5__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageUnifierJPanel_5__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierJPanel_5, jsize_ImageUnifierJPanel_5);
     ImageUnifierJPanel_5__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -645,8 +688,9 @@ recursive fn ImageUnifierJPanel_5__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn ImageUnifierJPanel_5__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                ImageUnifierJPanel_5__u_columnsJTextFieldActionPerformed_1__hU(this, l_evt);
+                ImageUnifierJPanel_5__u_columnsJTextFieldActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -659,6 +703,7 @@ recursive fn ImageUnifierJPanel_6__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageUnifierJPanel_6__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierJPanel_6, jsize_ImageUnifierJPanel_6);
     ImageUnifierJPanel_6__uset_jouter(this, p_jouter);
     PropertyChangeListener__init_0(this);
@@ -668,8 +713,9 @@ recursive fn ImageUnifierJPanel_6__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn ImageUnifierJPanel_6__m_propertyChange_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                ImageUnifierJPanel_6__u_columnsJTextFieldPropertyChange_1__hU(this, l_evt);
+                ImageUnifierJPanel_6__u_columnsJTextFieldPropertyChange_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -682,6 +728,7 @@ recursive fn ImageUnifierJPanel_7__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageUnifierJPanel_7__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierJPanel_7, jsize_ImageUnifierJPanel_7);
     ImageUnifierJPanel_7__uset_jouter(this, p_jouter);
     KeyAdapter__init_0(this);
@@ -691,14 +738,16 @@ recursive fn ImageUnifierJPanel_7__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn ImageUnifierJPanel_7__m_keyPressed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                ImageUnifierJPanel_7__u_columnsJTextFieldKeyPressed_1__hU(this, l_evt);
+                ImageUnifierJPanel_7__u_columnsJTextFieldKeyPressed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierJPanel_7__m_keyTyped_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                ImageUnifierJPanel_7__u_columnsJTextFieldKeyTyped_1__hU(this, l_evt);
+                ImageUnifierJPanel_7__u_columnsJTextFieldKeyTyped_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -711,6 +760,7 @@ recursive fn ImageUnifierJPanel_8__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageUnifierJPanel_8__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierJPanel_8, jsize_ImageUnifierJPanel_8);
     ImageUnifierJPanel_8__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -720,8 +770,9 @@ recursive fn ImageUnifierJPanel_8__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn ImageUnifierJPanel_8__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                ImageUnifierJPanel_8__u_rowsJTextFieldActionPerformed_1__hU(this, l_evt);
+                ImageUnifierJPanel_8__u_rowsJTextFieldActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -734,6 +785,7 @@ recursive fn ImageUnifierJPanel_9__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageUnifierJPanel_9__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierJPanel_9, jsize_ImageUnifierJPanel_9);
     ImageUnifierJPanel_9__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -743,8 +795,9 @@ recursive fn ImageUnifierJPanel_9__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn ImageUnifierJPanel_9__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                ImageUnifierJPanel_9__u_cellWidthJTextFieldActionPerformed_1__hU(this, l_evt);
+                ImageUnifierJPanel_9__u_cellWidthJTextFieldActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -757,6 +810,7 @@ recursive fn ImageUnifierJPanel_10__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageUnifierJPanel_10__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierJPanel_10, jsize_ImageUnifierJPanel_10);
     ImageUnifierJPanel_10__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -766,8 +820,9 @@ recursive fn ImageUnifierJPanel_10__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn ImageUnifierJPanel_10__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                ImageUnifierJPanel_10__u_cellHeightJTextFieldActionPerformed_1__hU(this, l_evt);
+                ImageUnifierJPanel_10__u_cellHeightJTextFieldActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -780,6 +835,7 @@ recursive fn ImageUnifierJPanel_11__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageUnifierJPanel_11__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierJPanel_11, jsize_ImageUnifierJPanel_11);
     ImageUnifierJPanel_11__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -789,8 +845,9 @@ recursive fn ImageUnifierJPanel_11__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn ImageUnifierJPanel_11__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                ImageUnifierJPanel_11__u_jButton2ActionPerformed_1__hU(this, l_evt);
+                ImageUnifierJPanel_11__u_jButton2ActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }
@@ -803,6 +860,7 @@ recursive fn ImageUnifierJPanel_12__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageUnifierJPanel_12__new_1(p_jouter: i64) -> i64 {
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierJPanel_12, jsize_ImageUnifierJPanel_12);
     ImageUnifierJPanel_12__uset_jouter(this, p_jouter);
     ActionListener__init_0(this);
@@ -812,8 +870,9 @@ recursive fn ImageUnifierJPanel_12__new_1(p_jouter: i64) -> i64 {
     return this;
 }
 recursive fn ImageUnifierJPanel_12__m_actionPerformed_1__pO(this: i64, p_evt: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
-                ImageUnifierJPanel_12__u_jButtonOrderActionPerformed_1__hU(this, l_evt);
+                ImageUnifierJPanel_12__u_jButtonOrderActionPerformed_1__hO(this, l_evt);
                 if jexc != 0 { return 0; }
     return 0;
 }

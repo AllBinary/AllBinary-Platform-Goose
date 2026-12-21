@@ -19,7 +19,7 @@
 // jabstract CustomTreeNodeInterface getJPopupMenu_0
 var CustomTreeNodeInterface__sinit: i64 = 0;
 recursive fn CustomTreeNodeInterface__clinit() -> i64 {
-    if CustomTreeNodeInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CustomTreeNodeInterface__sinit != 0 { return 0; }
     CustomTreeNodeInterface__sinit = 1;
     return 0;
 }

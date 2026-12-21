@@ -20,12 +20,13 @@
 var WaypointBase__sinit: i64 = 0;
 var WaypointBase__sv_NULL_WAYPOINT_BASE: i64 = 0;
 recursive fn WaypointBase__sget_NULL_WAYPOINT_BASE() -> i64 { WaypointBase__clinit(); return WaypointBase__sv_NULL_WAYPOINT_BASE; }
-recursive fn WaypointBase__sset_NULL_WAYPOINT_BASE(v: i64) -> i64 { WaypointBase__clinit(); WaypointBase__sv_NULL_WAYPOINT_BASE = v; return v; }
+recursive fn WaypointBase__sset_NULL_WAYPOINT_BASE(v: i64) -> i64 { WaypointBase__clinit(); if jexc != 0 { return 0; } WaypointBase__sv_NULL_WAYPOINT_BASE = v; return v; }
 recursive fn WaypointBase__clinit() -> i64 {
-    if WaypointBase__sinit != 0 { return 0; }
+    if jexc != 0 || WaypointBase__sinit != 0 { return 0; }
     WaypointBase__sinit = 1;
     Object__clinit();
-    WaypointBase__sv_NULL_WAYPOINT_BASE = WaypointBase__new_1(NoSound__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = WaypointBase__new_1(NoSound__s_getInstance_0()); if jexc != 0 { return 0; } WaypointBase__sv_NULL_WAYPOINT_BASE = jv; }
     return 0;
 }
 recursive fn WaypointBase__initFields(this: i64) -> i64 {
@@ -36,46 +37,55 @@ recursive fn WaypointBase__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn WaypointBase__init_1(this: i64, p_sound: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_sound: i64 = p_sound;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     WaypointBase__initFields(this);
+    if jexc != 0 { return 0; }
         WaypointBase__uset_sound(this, l_sound);
     return 0;
 }
 recursive fn WaypointBase__new_1(p_sound: i64) -> i64 {
     WaypointBase__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_WaypointBase, jsize_WaypointBase);
     WaypointBase__init_1(this, p_sound);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn WaypointBase__m_getSound_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return WaypointBase__uget_sound(this);
     return 0;
 }
 recursive fn WaypointBase__m_setAllBinaryGameLayerManager_1__pO(this: i64, p_allBinaryGameLayerManager: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
         WaypointBase__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager);
     return 0;
 }
 recursive fn WaypointBase__m_getConnectedWaypointList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return WaypointBase__uget_connectedWaypointList(this);
     return 0;
 }
 recursive fn WaypointBase__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBase__m_getPathFindingInfo_1__pO(this: i64, p_geographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBase__m_getPathsList_3__pOOO(this: i64, p_geographicMapCellPosition: i64, p_pathFindingInfo: i64, p_multipassState: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
     var l_pathFindingInfo: i64 = p_pathFindingInfo;
     var l_multipassState: i64 = p_multipassState;
@@ -84,25 +94,30 @@ recursive fn WaypointBase__m_getPathsList_3__pOOO(this: i64, p_geographicMapCell
     return 0;
 }
 recursive fn WaypointBase__m_getPathsListRunnable_1__pO(this: i64, p_geographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBase__m_getPathsListFromCacheOnly_1__pO(this: i64, p_geographicMapCellPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBase__m_visit_1__pO(this: i64, p_unitLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_unitLayer: i64 = p_unitLayer;
     return 0;
 }
 recursive fn WaypointBase__m_reset_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WaypointBase__m_getType_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }

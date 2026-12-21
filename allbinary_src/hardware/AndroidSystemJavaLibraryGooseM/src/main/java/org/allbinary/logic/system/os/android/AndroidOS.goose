@@ -19,28 +19,27 @@
 // jfield AndroidOS stringBuffer DEVICE_ID DEVICE_SOFTWARE_VERSION LINE_1_NUMBER OUYA
 var AndroidOS__sinit: i64 = 0;
 recursive fn AndroidOS__clinit() -> i64 {
-    if AndroidOS__sinit != 0 { return 0; }
+    if jexc != 0 || AndroidOS__sinit != 0 { return 0; }
     AndroidOS__sinit = 1;
     GenericOperatingSystem__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidOS__initFields(this: i64) -> i64 {
     AndroidOS__uset_stringBuffer(this, StringMaker__new_0());
     if jexc != 0 { return 0; }
     AndroidOS__uset_DEVICE_ID(this, jr_str("DeviceId"));
-    if jexc != 0 { return 0; }
     AndroidOS__uset_DEVICE_SOFTWARE_VERSION(this, jr_str("DeviceSoftwareVersion"));
-    if jexc != 0 { return 0; }
     AndroidOS__uset_LINE_1_NUMBER(this, jr_str("Line1Number"));
-    if jexc != 0 { return 0; }
     AndroidOS__uset_OUYA(this, jr_str("ouya"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidOS__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     GenericOperatingSystem__init_0(this);
     if jexc != 0 { return 0; }
     AndroidOS__initFields(this);
+    if jexc != 0 { return 0; }
         var l_SDK_VERSION: i64 = jm_getVersion_0(AndroidInfoFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
         if jt(jb(l_SDK_VERSION > 10)) {
@@ -174,29 +173,36 @@ recursive fn AndroidOS__init_0(this: i64) -> i64 {
 }
 recursive fn AndroidOS__new_0() -> i64 {
     AndroidOS__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AndroidOS, jsize_AndroidOS);
     AndroidOS__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AndroidOS__m_isOverScan_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_properties: i64 = AndroidSystemProperties__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(jb(jm_indexOf_1__hS(jm_toLowerCase_0(jm_getDevice_0(l_properties)), AndroidOS__uget_OUYA(this)) >= 0)) {
+        let jcond_N70374: i64 = jb(jm_indexOf_1__hS(jm_toLowerCase_0(jm_getDevice_0(l_properties)), AndroidOS__uget_OUYA(this)) >= 0);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70374) {
             return 1;
         }
         return 0;
     return 0;
 }
 recursive fn AndroidOS__m_getOverScanXPercent_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 90;
     return 0;
 }
 recursive fn AndroidOS__m_getOverScanYPercent_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 90;
     return 0;
 }
 recursive fn AndroidOS__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_osBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_osBuffer, GenericOperatingSystem__m_toString_0(this));

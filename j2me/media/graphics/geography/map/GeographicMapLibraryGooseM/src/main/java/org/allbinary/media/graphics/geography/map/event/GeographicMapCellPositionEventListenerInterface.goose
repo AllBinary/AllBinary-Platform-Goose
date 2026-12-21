@@ -20,7 +20,7 @@
 // jabstract GeographicMapCellPositionEventListenerInterface onRemoveGeographicMapCellPositionEvent_1
 var GeographicMapCellPositionEventListenerInterface__sinit: i64 = 0;
 recursive fn GeographicMapCellPositionEventListenerInterface__clinit() -> i64 {
-    if GeographicMapCellPositionEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || GeographicMapCellPositionEventListenerInterface__sinit != 0 { return 0; }
     GeographicMapCellPositionEventListenerInterface__sinit = 1;
     return 0;
 }

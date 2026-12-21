@@ -19,24 +19,27 @@
 var ImageCacheFactory__sinit: i64 = 0;
 var ImageCacheFactory__sv_IMAGE_CACHE: i64 = 0;
 recursive fn ImageCacheFactory__sget_IMAGE_CACHE() -> i64 { ImageCacheFactory__clinit(); return ImageCacheFactory__sv_IMAGE_CACHE; }
-recursive fn ImageCacheFactory__sset_IMAGE_CACHE(v: i64) -> i64 { ImageCacheFactory__clinit(); ImageCacheFactory__sv_IMAGE_CACHE = v; return v; }
+recursive fn ImageCacheFactory__sset_IMAGE_CACHE(v: i64) -> i64 { ImageCacheFactory__clinit(); if jexc != 0 { return 0; } ImageCacheFactory__sv_IMAGE_CACHE = v; return v; }
 recursive fn ImageCacheFactory__clinit() -> i64 {
-    if ImageCacheFactory__sinit != 0 { return 0; }
+    if jexc != 0 || ImageCacheFactory__sinit != 0 { return 0; }
     ImageCacheFactory__sinit = 1;
     Object__clinit();
-    ImageCacheFactory__sv_IMAGE_CACHE = ImageCache__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ImageCache__new_0(); if jexc != 0 { return 0; } ImageCacheFactory__sv_IMAGE_CACHE = jv; }
     return 0;
 }
 recursive fn ImageCacheFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageCacheFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ImageCacheFactory__initFields(this);
 }
 recursive fn ImageCacheFactory__new_0() -> i64 {
     ImageCacheFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageCacheFactory, jsize_ImageCacheFactory);
     ImageCacheFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,11 +47,13 @@ recursive fn ImageCacheFactory__new_0() -> i64 {
 }
 recursive fn ImageCacheFactory__s_getInstance_0() -> i64 {
     ImageCacheFactory__clinit();
+    if jexc != 0 { return 0; }
         return ImageCacheFactory__sget_IMAGE_CACHE();
     return 0;
 }
 recursive fn ImageCacheFactory__s_init_0() -> i64 {
     ImageCacheFactory__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 

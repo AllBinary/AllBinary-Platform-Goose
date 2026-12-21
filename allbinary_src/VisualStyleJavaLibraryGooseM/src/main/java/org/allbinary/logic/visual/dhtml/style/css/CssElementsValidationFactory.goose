@@ -18,22 +18,26 @@
 // jclass CssElementsValidationFactory extends Object
 var CssElementsValidationFactory__sinit: i64 = 0;
 recursive fn CssElementsValidationFactory__clinit() -> i64 {
-    if CssElementsValidationFactory__sinit != 0 { return 0; }
+    if jexc != 0 || CssElementsValidationFactory__sinit != 0 { return 0; }
     CssElementsValidationFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CssElementsValidationFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CssElementsValidationFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     CssElementsValidationFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CssElementsValidationFactory__new_0() -> i64 {
     CssElementsValidationFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CssElementsValidationFactory, jsize_CssElementsValidationFactory);
     CssElementsValidationFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn CssElementsValidationFactory__new_0() -> i64 {
 }
 recursive fn CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList(p_cssElementStyleNodeList: i64) -> i64 {
     CssElementsValidationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_cssElementStyleNodeList: i64 = p_cssElementStyleNodeList;
         var l_styles: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
@@ -50,16 +55,16 @@ recursive fn CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList(
         var l_cssValidationInterface: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69471 = true;
+            var jfirst_N69486 = true;
             loop {
-                if !jfirst_N69471 {
+                if !jfirst_N69486 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69471 = false;
+                jfirst_N69486 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_cssElementStyleNode = jm_get_1__hI(l_cssElementStyleNodeList, l_index);
+            jasg(l_cssElementStyleNode, jm_get_1__hI(l_cssElementStyleNodeList, l_index));
             if jexc != 0 { break; }
-            l_cssValidationInterface = CssElementValidationFactory__s_getInstance_1__hO(l_cssElementStyleNode);
+            jasg(l_cssValidationInterface, CssElementValidationFactory__s_getInstance_1__hO(l_cssElementStyleNode));
             if jexc != 0 { break; }
             jm_add_1__hO(l_styles, l_cssValidationInterface);
             if jexc != 0 { break; }
@@ -71,6 +76,7 @@ recursive fn CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList(
 }
 recursive fn CssElementsValidationFactory__s_getInstance_1__pO__xHashMap(p_hashMap: i64) -> i64 {
     CssElementsValidationFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
         var l_styles: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }

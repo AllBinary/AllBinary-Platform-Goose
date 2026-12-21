@@ -19,20 +19,23 @@
 // jfield LurchRotationAI rotationAnimationInterface
 var LurchRotationAI__sinit: i64 = 0;
 recursive fn LurchRotationAI__clinit() -> i64 {
-    if LurchRotationAI__sinit != 0 { return 0; }
+    if jexc != 0 || LurchRotationAI__sinit != 0 { return 0; }
     LurchRotationAI__sinit = 1;
     LurchAI__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LurchRotationAI__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LurchRotationAI__init_2(this: i64, p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     var l_gameInput: i64 = p_gameInput;
         LurchAI__init_2(this, l_ownerLayerInterface, l_gameInput);
         if jexc != 0 { return 0; }
         LurchRotationAI__initFields(this);
+        if jexc != 0 { return 0; }
         var l_rotationAnimationInterfaceCompositeInterface: i64 = jm_getOwnerLayerInterface_0(this);
         if jexc != 0 { return 0; }
         LurchRotationAI__uset_rotationAnimationInterface(this, jm_getRotationAnimationInterface_0(l_rotationAnimationInterfaceCompositeInterface));
@@ -43,12 +46,14 @@ recursive fn LurchRotationAI__init_2(this: i64, p_ownerLayerInterface: i64, p_ga
 }
 recursive fn LurchRotationAI__new_2(p_ownerLayerInterface: i64, p_gameInput: i64) -> i64 {
     LurchRotationAI__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LurchRotationAI, jsize_LurchRotationAI);
     LurchRotationAI__init_2(this, p_ownerLayerInterface, p_gameInput);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LurchRotationAI__m_reverse_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         LurchAI__m_reverse_0(this);
         if jexc != 0 { return 0; }
         jm_update_0(this);
@@ -56,6 +61,7 @@ recursive fn LurchRotationAI__m_reverse_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn LurchRotationAI__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if jt(jb(LurchRotationAI__uget_currentRelativeAngle(this) == 0)) {
             var l_rotationAnimationInterface: i64 = LurchRotationAI__uget_rotationAnimationInterface(this);
             var l_angleIncrementInfo: i64 = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface));

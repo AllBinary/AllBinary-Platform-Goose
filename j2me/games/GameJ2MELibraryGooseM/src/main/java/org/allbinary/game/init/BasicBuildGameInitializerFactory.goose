@@ -19,30 +19,34 @@
 var BasicBuildGameInitializerFactory__sinit: i64 = 0;
 var BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY: i64 = 0;
 recursive fn BasicBuildGameInitializerFactory__sget_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY() -> i64 { BasicBuildGameInitializerFactory__clinit(); return BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY; }
-recursive fn BasicBuildGameInitializerFactory__sset_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY(v: i64) -> i64 { BasicBuildGameInitializerFactory__clinit(); BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = v; return v; }
+recursive fn BasicBuildGameInitializerFactory__sset_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY(v: i64) -> i64 { BasicBuildGameInitializerFactory__clinit(); if jexc != 0 { return 0; } BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = v; return v; }
 recursive fn BasicBuildGameInitializerFactory__clinit() -> i64 {
-    if BasicBuildGameInitializerFactory__sinit != 0 { return 0; }
+    if jexc != 0 || BasicBuildGameInitializerFactory__sinit != 0 { return 0; }
     BasicBuildGameInitializerFactory__sinit = 1;
     Object__clinit();
-    BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = BasicBuildGameInitializerFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = BasicBuildGameInitializerFactory__new_0(); if jexc != 0 { return 0; } BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = jv; }
     return 0;
 }
 recursive fn BasicBuildGameInitializerFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicBuildGameInitializerFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return BasicBuildGameInitializerFactory__initFields(this);
 }
 recursive fn BasicBuildGameInitializerFactory__new_0() -> i64 {
     BasicBuildGameInitializerFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicBuildGameInitializerFactory, jsize_BasicBuildGameInitializerFactory);
     BasicBuildGameInitializerFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicBuildGameInitializerFactory__m_getInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BaseGameInitialization__sget_NULL_BASE_GAME_INITIALIZATION();
     return 0;
 }

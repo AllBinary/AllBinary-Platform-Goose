@@ -18,27 +18,31 @@
 // jclass StaticTileLayerViewPositionFactory extends Object implements ViewPositionFactoryInterface
 var StaticTileLayerViewPositionFactory__sinit: i64 = 0;
 recursive fn StaticTileLayerViewPositionFactory__clinit() -> i64 {
-    if StaticTileLayerViewPositionFactory__sinit != 0 { return 0; }
+    if jexc != 0 || StaticTileLayerViewPositionFactory__sinit != 0 { return 0; }
     StaticTileLayerViewPositionFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StaticTileLayerViewPositionFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StaticTileLayerViewPositionFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return StaticTileLayerViewPositionFactory__initFields(this);
 }
 recursive fn StaticTileLayerViewPositionFactory__new_0() -> i64 {
     StaticTileLayerViewPositionFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StaticTileLayerViewPositionFactory, jsize_StaticTileLayerViewPositionFactory);
     StaticTileLayerViewPositionFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StaticTileLayerViewPositionFactory__m_getInstance_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return StaticTileLayerIntoPositionViewPosition__new_0();
     return 0;
 }

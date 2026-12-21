@@ -19,9 +19,10 @@
 // jfield HighScoresBase commonStrings
 var HighScoresBase__sinit: i64 = 0;
 recursive fn HighScoresBase__clinit() -> i64 {
-    if HighScoresBase__sinit != 0 { return 0; }
+    if jexc != 0 || HighScoresBase__sinit != 0 { return 0; }
     HighScoresBase__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoresBase__initFields(this: i64) -> i64 {
@@ -30,19 +31,23 @@ recursive fn HighScoresBase__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HighScoresBase__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HighScoresBase__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoresBase__new_0() -> i64 {
     HighScoresBase__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HighScoresBase, jsize_HighScoresBase);
     HighScoresBase__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HighScoresBase__m_fetchHighScores_2__pOO(this: i64, p_gameInfo: i64, p_highScoresResultsListener: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameInfo: i64 = p_gameInfo;
     var l_highScoresResultsListener: i64 = p_highScoresResultsListener;
         jthrow(RuntimeException__new_0());
@@ -50,6 +55,7 @@ recursive fn HighScoresBase__m_fetchHighScores_2__pOO(this: i64, p_gameInfo: i64
     return 0;
 }
 recursive fn HighScoresBase__m_fetchHighScoresPreload_3__pOOZ(this: i64, p_gameInfo: i64, p_highScoresResultsListener: i64, p_preload: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameInfo: i64 = p_gameInfo;
     var l_highScoresResultsListener: i64 = p_highScoresResultsListener;
     var l_preload: i64 = p_preload;
@@ -58,6 +64,7 @@ recursive fn HighScoresBase__m_fetchHighScoresPreload_3__pOOZ(this: i64, p_gameI
     return 0;
 }
 recursive fn HighScoresBase__m_createHighScoresHelper_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jthrow(RuntimeException__new_0());
         if jexc != 0 { return 0; }
     return 0;

@@ -18,21 +18,24 @@
 // jclass RandomTranslation extends Object
 var RandomTranslation__sinit: i64 = 0;
 recursive fn RandomTranslation__clinit() -> i64 {
-    if RandomTranslation__sinit != 0 { return 0; }
+    if jexc != 0 || RandomTranslation__sinit != 0 { return 0; }
     RandomTranslation__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn RandomTranslation__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn RandomTranslation__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return RandomTranslation__initFields(this);
 }
 recursive fn RandomTranslation__new_0() -> i64 {
     RandomTranslation__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_RandomTranslation, jsize_RandomTranslation);
     RandomTranslation__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn RandomTranslation__new_0() -> i64 {
 }
 recursive fn RandomTranslation__s_getInstance_2__pOI(p_vector: i64, p_howMuch: i64) -> i64 {
     RandomTranslation__clinit();
+    if jexc != 0 { return 0; }
     var l_vector: i64 = p_vector;
     var l_howMuch: i64 = p_howMuch;
         var l_myRandomFactory: i64 = MyRandomFactory__s_getInstance_0();

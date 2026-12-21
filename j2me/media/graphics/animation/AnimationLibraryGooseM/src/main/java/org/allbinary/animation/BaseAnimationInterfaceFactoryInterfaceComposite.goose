@@ -19,44 +19,52 @@
 // jfield BaseAnimationInterfaceFactoryInterfaceComposite basicAnimationInterfaceFactoryInterfaceArray
 var BaseAnimationInterfaceFactoryInterfaceComposite__sinit: i64 = 0;
 recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__clinit() -> i64 {
-    if BaseAnimationInterfaceFactoryInterfaceComposite__sinit != 0 { return 0; }
+    if jexc != 0 || BaseAnimationInterfaceFactoryInterfaceComposite__sinit != 0 { return 0; }
     BaseAnimationInterfaceFactoryInterfaceComposite__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__init_1(this: i64, p_basicAnimationInterfaceFactoryInterfaceArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicAnimationInterfaceFactoryInterfaceArray: i64 = p_basicAnimationInterfaceFactoryInterfaceArray;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BaseAnimationInterfaceFactoryInterfaceComposite__initFields(this);
+    if jexc != 0 { return 0; }
         BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray);
     return 0;
 }
 recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__new_1(p_basicAnimationInterfaceFactoryInterfaceArray: i64) -> i64 {
     BaseAnimationInterfaceFactoryInterfaceComposite__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BaseAnimationInterfaceFactoryInterfaceComposite, jsize_BaseAnimationInterfaceFactoryInterfaceComposite);
     BaseAnimationInterfaceFactoryInterfaceComposite__init_1(this, p_basicAnimationInterfaceFactoryInterfaceArray);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI(this: i64, p_instanceId: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_instanceId: i64 = p_instanceId;
         return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
     return 0;
 }
 recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFactoryInterfaceArray_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray(this);
     return 0;
 }
 recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA(this: i64, p_basicAnimationInterfaceFactoryInterfaceArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicAnimationInterfaceFactoryInterfaceArray: i64 = p_basicAnimationInterfaceFactoryInterfaceArray;
         BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray);
     return 0;
 }
 recursive fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }

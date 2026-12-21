@@ -18,21 +18,24 @@
 // jclass ActivityFractureInputUtilFactory extends Object
 var ActivityFractureInputUtilFactory__sinit: i64 = 0;
 recursive fn ActivityFractureInputUtilFactory__clinit() -> i64 {
-    if ActivityFractureInputUtilFactory__sinit != 0 { return 0; }
+    if jexc != 0 || ActivityFractureInputUtilFactory__sinit != 0 { return 0; }
     ActivityFractureInputUtilFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ActivityFractureInputUtilFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ActivityFractureInputUtilFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ActivityFractureInputUtilFactory__initFields(this);
 }
 recursive fn ActivityFractureInputUtilFactory__new_0() -> i64 {
     ActivityFractureInputUtilFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ActivityFractureInputUtilFactory, jsize_ActivityFractureInputUtilFactory);
     ActivityFractureInputUtilFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn ActivityFractureInputUtilFactory__new_0() -> i64 {
 }
 recursive fn ActivityFractureInputUtilFactory__s_getInstance_0() -> i64 {
     ActivityFractureInputUtilFactory__clinit();
+    if jexc != 0 { return 0; }
         var l_SDK_VERSION: i64 = jm_getVersion_0(AndroidInfoFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
         if jt(jb(l_SDK_VERSION <= 4)) {

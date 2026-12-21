@@ -19,9 +19,10 @@
 // jfield AnimationDamageFloaters logUtil layerInterface animationInterfaceArray circularIndexUtil dx dy
 var AnimationDamageFloaters__sinit: i64 = 0;
 recursive fn AnimationDamageFloaters__clinit() -> i64 {
-    if AnimationDamageFloaters__sinit != 0 { return 0; }
+    if jexc != 0 || AnimationDamageFloaters__sinit != 0 { return 0; }
     AnimationDamageFloaters__sinit = 1;
     DamageFloaters__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AnimationDamageFloaters__initFields(this: i64) -> i64 {
@@ -30,6 +31,7 @@ recursive fn AnimationDamageFloaters__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AnimationDamageFloaters__init_4(this: i64, p_layerInterface: i64, p_animationInterfaceArray: i64, p_dx: i64, p_dy: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerInterface: i64 = p_layerInterface;
     var l_animationInterfaceArray: i64 = p_animationInterfaceArray;
     var l_dx: i64 = p_dx;
@@ -37,15 +39,17 @@ recursive fn AnimationDamageFloaters__init_4(this: i64, p_layerInterface: i64, p
     DamageFloaters__init_0(this);
     if jexc != 0 { return 0; }
     AnimationDamageFloaters__initFields(this);
+    if jexc != 0 { return 0; }
         AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray);
         if true {
             var l_index: i64 = ji(jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1);
-            var jfirst_N71441 = true;
+            if jexc != 0 { return 0; }
+            var jfirst_N71452 = true;
             loop {
-                if !jfirst_N71441 {
+                if !jfirst_N71452 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N71441 = false;
+                jfirst_N71452 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji(jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1));
             if jexc != 0 { break; }
@@ -61,12 +65,14 @@ recursive fn AnimationDamageFloaters__init_4(this: i64, p_layerInterface: i64, p
 }
 recursive fn AnimationDamageFloaters__new_4(p_layerInterface: i64, p_animationInterfaceArray: i64, p_dx: i64, p_dy: i64) -> i64 {
     AnimationDamageFloaters__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AnimationDamageFloaters, jsize_AnimationDamageFloaters);
     AnimationDamageFloaters__init_4(this, p_layerInterface, p_animationInterfaceArray, p_dx, p_dy);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AnimationDamageFloaters__m_add_1__pI(this: i64, p_damage: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_damage: i64 = p_damage;
         var l_i: i64 = jm_getIndex_0(AnimationDamageFloaters__uget_circularIndexUtil(this));
         if jexc != 0 { return 0; }
@@ -77,6 +83,7 @@ recursive fn AnimationDamageFloaters__m_add_1__pI(this: i64, p_damage: i64) -> i
     return 0;
 }
 recursive fn AnimationDamageFloaters__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         loop {
             var l_viewPosition: i64 = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this));
@@ -87,16 +94,18 @@ recursive fn AnimationDamageFloaters__m_paint_1__pO(this: i64, p_graphics: i64) 
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N72169 = true;
+                var jfirst_N72285 = true;
                 loop {
-                    if !jfirst_N72169 {
+                    if !jfirst_N72285 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72169 = false;
-                    if !jt(jb(l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))) { break; }
+                    jfirst_N72285 = false;
+                    let jcond_N72614: i64 = jb(l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this))); if jexc != 0 || !jt(jcond_N72614) { break; }
                 var l_animationInterface: i64 = jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index);
                 if jexc != 0 { break; }
-                if jt(jb(jm_getFrame_0(l_animationInterface) < ji(jm_getAnimationSize_0(l_animationInterface) - 1))) {
+                let jcond_N72353: i64 = jb(jm_getFrame_0(l_animationInterface) < ji(jm_getAnimationSize_0(l_animationInterface) - 1));
+                if jexc != 0 { break; }
+                if jt(jcond_N72353) {
                     var l_delta: i64 = ji(jm_getFrame_0(l_animationInterface) * 20);
                     if jexc != 0 { break; }
                     jm_paintXY_3__hOII(l_animationInterface, l_graphics, ji(l_x + AnimationDamageFloaters__uget_dx(this)), ji(ji(l_y - l_delta) + AnimationDamageFloaters__uget_dy(this)));
@@ -116,7 +125,7 @@ recursive fn AnimationDamageFloaters__m_paint_1__pO(this: i64, p_graphics: i64) 
             if jexc != 0 { return 0; }
             var l_canvasStrings: i64 = CanvasStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(AnimationDamageFloaters__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PAINT(l_canvasStrings), l_e);
+            jm_put_4__hSOSO(AnimationDamageFloaters__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PAINT(l_canvasStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

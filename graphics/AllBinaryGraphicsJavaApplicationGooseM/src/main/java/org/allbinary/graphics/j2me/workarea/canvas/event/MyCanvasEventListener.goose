@@ -25,7 +25,7 @@
 // jabstract MyCanvasEventListener center_1
 var MyCanvasEventListener__sinit: i64 = 0;
 recursive fn MyCanvasEventListener__clinit() -> i64 {
-    if MyCanvasEventListener__sinit != 0 { return 0; }
+    if jexc != 0 || MyCanvasEventListener__sinit != 0 { return 0; }
     MyCanvasEventListener__sinit = 1;
     return 0;
 }

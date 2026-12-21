@@ -4,31 +4,36 @@
 // jclass CompleteMotionGestureInputEventListener extends Object implements CompleteMotionGestureInputEventListenerInterface
 var CompleteMotionGestureInputEventListener__sinit: i64 = 0;
 recursive fn CompleteMotionGestureInputEventListener__clinit() -> i64 {
-    if CompleteMotionGestureInputEventListener__sinit != 0 { return 0; }
+    if jexc != 0 || CompleteMotionGestureInputEventListener__sinit != 0 { return 0; }
     CompleteMotionGestureInputEventListener__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn CompleteMotionGestureInputEventListener__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn CompleteMotionGestureInputEventListener__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return CompleteMotionGestureInputEventListener__initFields(this);
 }
 recursive fn CompleteMotionGestureInputEventListener__new_0() -> i64 {
     CompleteMotionGestureInputEventListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_CompleteMotionGestureInputEventListener, jsize_CompleteMotionGestureInputEventListener);
     CompleteMotionGestureInputEventListener__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn CompleteMotionGestureInputEventListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
     return 0;
 }
 recursive fn CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this: i64, p_completeMotionGestureInputEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_completeMotionGestureInputEvent: i64 = p_completeMotionGestureInputEvent;
     return 0;
 }

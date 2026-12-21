@@ -19,12 +19,13 @@
 var ByteUtil__sinit: i64 = 0;
 var ByteUtil__sv_instance: i64 = 0;
 recursive fn ByteUtil__sget_instance() -> i64 { ByteUtil__clinit(); return ByteUtil__sv_instance; }
-recursive fn ByteUtil__sset_instance(v: i64) -> i64 { ByteUtil__clinit(); ByteUtil__sv_instance = v; return v; }
+recursive fn ByteUtil__sset_instance(v: i64) -> i64 { ByteUtil__clinit(); if jexc != 0 { return 0; } ByteUtil__sv_instance = v; return v; }
 recursive fn ByteUtil__clinit() -> i64 {
-    if ByteUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ByteUtil__sinit != 0 { return 0; }
     ByteUtil__sinit = 1;
     Object__clinit();
-    ByteUtil__sv_instance = ByteUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ByteUtil__new_0(); if jexc != 0 { return 0; } ByteUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn ByteUtil__initFields(this: i64) -> i64 {
@@ -32,32 +33,38 @@ recursive fn ByteUtil__initFields(this: i64) -> i64 {
 }
 recursive fn ByteUtil__s_getInstance_0() -> i64 {
     ByteUtil__clinit();
+    if jexc != 0 { return 0; }
         return ByteUtil__sget_instance();
     return 0;
 }
 recursive fn ByteUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ByteUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ByteUtil__new_0() -> i64 {
     ByteUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ByteUtil, jsize_ByteUtil);
     ByteUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ByteUtil__m_xor_2__pAI(this: i64, p_array: i64, p_mask: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_array: i64 = p_array;
     var l_mask: i64 = p_mask;
         var l_bytes: i64 = jr_newArray(jr_alen(l_array));
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_array);
+        if jexc != 0 { return 0; }
         var l_index: i64 = 0;
         var l_currentByte: i64 = 0;
         while jt(jb(l_index < l_size)) {
-            l_currentByte = jr_aget(l_array, l_index);
+            jasg(l_currentByte, jr_aget(l_array, l_index));
             if jexc != 0 { break; }
             jr_aset(l_bytes, l_index, jr_i8(((l_currentByte ^ l_mask))));
             if jexc != 0 { break; }
@@ -68,10 +75,12 @@ recursive fn ByteUtil__m_xor_2__pAI(this: i64, p_array: i64, p_mask: i64) -> i64
     return 0;
 }
 recursive fn ByteUtil__m_not_1__pA(this: i64, p_array: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_array: i64 = p_array;
         var l_bytes: i64 = jr_newArray(jr_alen(l_array));
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_array);
+        if jexc != 0 { return 0; }
         var l_index: i64 = 0;
         while jt(jb(l_index < l_size)) {
             jr_aset(l_bytes, l_index, jr_i8((~jr_aget(l_array, l_index))));
@@ -83,6 +92,7 @@ recursive fn ByteUtil__m_not_1__pA(this: i64, p_array: i64) -> i64 {
     return 0;
 }
 recursive fn ByteUtil__m_xorByte_2__pAI(this: i64, p_array: i64, p_index: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_array: i64 = p_array;
     var l_index: i64 = p_index;
         var l_mask: i64 = 0;
@@ -114,23 +124,29 @@ recursive fn ByteUtil__m_xorByte_2__pAI(this: i64, p_array: i64, p_index: i64) -
     return 0;
 }
 recursive fn ByteUtil__m_compare_2__pAA(this: i64, p_newByteArray: i64, p_oldByteArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_newByteArray: i64 = p_newByteArray;
     var l_oldByteArray: i64 = p_oldByteArray;
-        if jt(jb(jr_alen(l_newByteArray) != jr_alen(l_oldByteArray))) {
+        let jcond_N67144: i64 = jb(jr_alen(l_newByteArray) != jr_alen(l_oldByteArray));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67144) {
             return 0;
         } else {
         }
         var l_size: i64 = jr_alen(l_newByteArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67088 = true;
+            var jfirst_N67268 = true;
             loop {
-                if !jfirst_N67088 {
+                if !jfirst_N67268 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67088 = false;
+                jfirst_N67268 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            if jt(jb(jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index))) {
+            let jcond_N67276: i64 = jb(jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index));
+            if jexc != 0 { break; }
+            if jt(jcond_N67276) {
                 return 0;
             }
             }
@@ -140,11 +156,14 @@ recursive fn ByteUtil__m_compare_2__pAA(this: i64, p_newByteArray: i64, p_oldByt
     return 0;
 }
 recursive fn ByteUtil__m_compareWithStats_4__pAIAA(this: i64, p_newByteArray: i64, p_newSize: i64, p_oldByteArray: i64, p_stats: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_newByteArray: i64 = p_newByteArray;
     var l_newSize: i64 = p_newSize;
     var l_oldByteArray: i64 = p_oldByteArray;
     var l_stats: i64 = p_stats;
-        if jt(jb(l_newSize != jr_alen(l_oldByteArray))) {
+        let jcond_N67514: i64 = jb(l_newSize != jr_alen(l_oldByteArray));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67514) {
             jr_aset(l_stats, 0, (-1));
             if jexc != 0 { return 0; }
             jr_aset(l_stats, 2, l_newSize);
@@ -161,14 +180,16 @@ recursive fn ByteUtil__m_compareWithStats_4__pAIAA(this: i64, p_newByteArray: i6
         var l_size: i64 = l_newSize;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67576 = true;
+            var jfirst_N67831 = true;
             loop {
-                if !jfirst_N67576 {
+                if !jfirst_N67831 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67576 = false;
+                jfirst_N67831 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            if jt(jb(jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index))) {
+            let jcond_N67839: i64 = jb(jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index));
+            if jexc != 0 { break; }
+            if jt(jcond_N67839) {
                 return 0;
             }
             jr_aset(l_stats, 1, ji(jr_aget(l_stats, 1) + 1));

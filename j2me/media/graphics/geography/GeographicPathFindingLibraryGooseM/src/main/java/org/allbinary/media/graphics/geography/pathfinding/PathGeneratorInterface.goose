@@ -19,7 +19,7 @@
 // jabstract PathGeneratorInterface createList_4
 var PathGeneratorInterface__sinit: i64 = 0;
 recursive fn PathGeneratorInterface__clinit() -> i64 {
-    if PathGeneratorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PathGeneratorInterface__sinit != 0 { return 0; }
     PathGeneratorInterface__sinit = 1;
     return 0;
 }

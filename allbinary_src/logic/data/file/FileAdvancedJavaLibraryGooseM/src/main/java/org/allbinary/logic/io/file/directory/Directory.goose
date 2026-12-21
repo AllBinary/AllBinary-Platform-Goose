@@ -19,12 +19,13 @@
 var Directory__sinit: i64 = 0;
 var Directory__sv_instance: i64 = 0;
 recursive fn Directory__sget_instance() -> i64 { Directory__clinit(); return Directory__sv_instance; }
-recursive fn Directory__sset_instance(v: i64) -> i64 { Directory__clinit(); Directory__sv_instance = v; return v; }
+recursive fn Directory__sset_instance(v: i64) -> i64 { Directory__clinit(); if jexc != 0 { return 0; } Directory__sv_instance = v; return v; }
 recursive fn Directory__clinit() -> i64 {
-    if Directory__sinit != 0 { return 0; }
+    if jexc != 0 || Directory__sinit != 0 { return 0; }
     Directory__sinit = 1;
     Object__clinit();
-    Directory__sv_instance = Directory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = Directory__new_0(); if jexc != 0 { return 0; } Directory__sv_instance = jv; }
     return 0;
 }
 recursive fn Directory__initFields(this: i64) -> i64 {
@@ -32,42 +33,53 @@ recursive fn Directory__initFields(this: i64) -> i64 {
 }
 recursive fn Directory__s_getInstance_0() -> i64 {
     Directory__clinit();
+    if jexc != 0 { return 0; }
         return Directory__sget_instance();
     return 0;
 }
 recursive fn Directory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     Directory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Directory__new_0() -> i64 {
     Directory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_Directory, jsize_Directory);
     Directory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn Directory__m_create_1__pO(this: i64, p_directoryAbPath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_directoryAbPath: i64 = p_directoryAbPath;
         return jm_create_1__hS(this, jm_toFileSystemString_0(l_directoryAbPath));
     return 0;
 }
 recursive fn Directory__m_remove_1__pO(this: i64, p_existingDirectoryAbPath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_existingDirectoryAbPath: i64 = p_existingDirectoryAbPath;
         jm_remove_1__hS(this, jm_toFileSystemString_0(l_existingDirectoryAbPath));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn Directory__m_create_1__pS(this: i64, p_directory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_directory: i64 = p_directory;
         loop {
             var l_directoryFile: i64 = jm_getInstance_1__hS(FileFactory__s_getInstance_0(), l_directory);
             if jexc != 0 { break; }
-            if jt(jnot(jm_isDirectory_0(l_directoryFile))) {
+            let jcond_N68874: i64 = jnot(jm_isDirectory_0(l_directoryFile));
+            if jexc != 0 { break; }
+            if jt(jcond_N68874) {
                 PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Creating Directories: "), l_directory), this, jr_str("create"));
                 if jexc != 0 { break; }
-                if jt(jnot(jm_mkdirs_0(l_directoryFile))) {
+                let jcond_N68966: i64 = jnot(jm_mkdirs_0(l_directoryFile));
+                if jexc != 0 { break; }
+                if jt(jcond_N68966) {
                     return 0;
                 }
             }
@@ -77,7 +89,7 @@ recursive fn Directory__m_create_1__pS(this: i64, p_directory: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            PreLogUtil__s_putOE_4__hSOSU(jr_concat(jr_str("Error Creating Directories: "), l_directory), this, jr_str("create"), l_e);
+            PreLogUtil__s_putOE_4__hSOSO(jr_concat(jr_str("Error Creating Directories: "), l_directory), this, jr_str("create"), l_e);
             if jexc != 0 { return 0; }
             return 0;
         }
@@ -85,16 +97,25 @@ recursive fn Directory__m_create_1__pS(this: i64, p_directory: i64) -> i64 {
     return 0;
 }
 recursive fn Directory__m_remove_1__pS(this: i64, p_existingDirectory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_existingDirectory: i64 = p_existingDirectory;
         var l_existingDirectoryFile: i64 = jm_getInstance_1__hS(FileFactory__s_getInstance_0(), l_existingDirectory);
         if jexc != 0 { return 0; }
-        if jt(jm_isDirectory_0(l_existingDirectoryFile)) {
-            if jt(jb(jr_alen(jm_list_0(l_existingDirectoryFile)) > 0)) {
+        let jcond_N69277: i64 = jm_isDirectory_0(l_existingDirectoryFile);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69277) {
+            let jcond_N69352: i64 = jb(jr_alen(jm_list_0(l_existingDirectoryFile)) > 0);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N69352) {
                 jthrow(Exception__new_1(jr_concat(jr_concat(jr_str("Did not remove category: "), l_existingDirectory), jr_str(" because files exist"))));
                 if jexc != 0 { return 0; }
-            } else if jt(jm_delete_0(l_existingDirectoryFile)) {
+            } else {
+            let jcond_N69397: i64 = jm_delete_0(l_existingDirectoryFile);
+            if jexc != 0 { return 0; }
+            if jt(jcond_N69397) {
                 PreLogUtil__s_put_3__hSSS(jr_concat(jr_str("Successfully Removed: "), l_existingDirectory), jr_str("Directory"), jr_str("remove"));
                 if jexc != 0 { return 0; }
+            }
             }
         } else {
             jthrow(Exception__new_1(jr_concat(jr_str("Category Directory Is Missing:"), l_existingDirectory)));
@@ -103,19 +124,23 @@ recursive fn Directory__m_remove_1__pS(this: i64, p_existingDirectory: i64) -> i
     return 0;
 }
 recursive fn Directory__m_search_2__pOO(this: i64, p_fileFilter: i64, p_file: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fileFilter: i64 = p_fileFilter;
     var l_file: i64 = p_file;
         return jm_search_3__hOOZ(this, l_fileFilter, l_file, 0);
     return 0;
 }
 recursive fn Directory__m_search_3__pOOZ(this: i64, p_fileFilter: i64, p_file: i64, p_isRecursiveSearch: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fileFilter: i64 = p_fileFilter;
     var l_file: i64 = p_file;
     var l_isRecursiveSearch: i64 = p_isRecursiveSearch;
         var l_fileList: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
         var l_recursiveFileList: i64 = 0;
-        if jt(jm_isDirectory_0(l_file)) {
+        let jcond_N69821: i64 = jm_isDirectory_0(l_file);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69821) {
             var l_fileArray: i64 = jm_listFilesFileFilter_1__hO(l_file, l_fileFilter);
             if jexc != 0 { return 0; }
             if jt(jb(l_fileArray == 0)) {
@@ -127,19 +152,20 @@ recursive fn Directory__m_search_3__pOOZ(this: i64, p_fileFilter: i64, p_file: i
                 return l_fileList;
             }
             var l_size: i64 = jr_alen(l_files);
+            if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N69992 = true;
+                var jfirst_N70144 = true;
                 loop {
-                    if !jfirst_N69992 {
+                    if !jfirst_N70144 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69992 = false;
+                    jfirst_N70144 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jm_add_1__hO(l_fileList, jr_aget(l_files, l_index));
                 if jexc != 0 { break; }
                 if jt(l_isRecursiveSearch) {
-                    l_recursiveFileList = jm_search_3__hOOZ(this, l_fileFilter, jr_aget(l_files, l_index), l_isRecursiveSearch);
+                    jasg(l_recursiveFileList, jm_search_3__hOOZ(this, l_fileFilter, jr_aget(l_files, l_index), l_isRecursiveSearch));
                     if jexc != 0 { break; }
                     jm_addAllList_1__hO(l_fileList, l_recursiveFileList);
                     if jexc != 0 { break; }
@@ -152,17 +178,21 @@ recursive fn Directory__m_search_3__pOOZ(this: i64, p_fileFilter: i64, p_file: i
     return 0;
 }
 recursive fn Directory__m_search_1__pO(this: i64, p_file: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_file: i64 = p_file;
         return jm_search_2__hOZ(this, l_file, 0);
     return 0;
 }
 recursive fn Directory__m_search_2__pOZ(this: i64, p_file: i64, p_isRecursiveSearch: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_file: i64 = p_file;
     var l_isRecursiveSearch: i64 = p_isRecursiveSearch;
         var l_fileList: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
         var l_recursiveFileList: i64 = 0;
-        if jt(jm_isDirectory_0(l_file)) {
+        let jcond_N70706: i64 = jm_isDirectory_0(l_file);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70706) {
             var l_fileArray: i64 = jm_listFiles_0(l_file);
             if jexc != 0 { return 0; }
             if jt(jb(l_fileArray == 0)) {
@@ -175,17 +205,17 @@ recursive fn Directory__m_search_2__pOZ(this: i64, p_file: i64, p_isRecursiveSea
             }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N70729 = true;
+                var jfirst_N70959 = true;
                 loop {
-                    if !jfirst_N70729 {
+                    if !jfirst_N70959 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70729 = false;
-                    if !jt(jb(l_index < jr_alen(l_files))) { break; }
+                    jfirst_N70959 = false;
+                    let jcond_N71148: i64 = jb(l_index < jr_alen(l_files)); if jexc != 0 || !jt(jcond_N71148) { break; }
                 jm_add_1__hO(l_fileList, jr_aget(l_files, l_index));
                 if jexc != 0 { break; }
                 if jt(l_isRecursiveSearch) {
-                    l_recursiveFileList = jm_search_2__hOZ(this, jr_aget(l_files, l_index), l_isRecursiveSearch);
+                    jasg(l_recursiveFileList, jm_search_2__hOZ(this, jr_aget(l_files, l_index), l_isRecursiveSearch));
                     if jexc != 0 { break; }
                     jm_addAllList_1__hO(l_fileList, l_recursiveFileList);
                     if jexc != 0 { break; }
@@ -198,19 +228,23 @@ recursive fn Directory__m_search_2__pOZ(this: i64, p_file: i64, p_isRecursiveSea
     return 0;
 }
 recursive fn Directory__m_search_2__pSO(this: i64, p_searchValue: i64, p_file: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_searchValue: i64 = p_searchValue;
     var l_file: i64 = p_file;
         return jm_search_3__hSOZ(this, l_searchValue, l_file, 0);
     return 0;
 }
 recursive fn Directory__m_search_3__pSOZ(this: i64, p_searchValue: i64, p_file: i64, p_isRecursiveSearch: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_searchValue: i64 = p_searchValue;
     var l_file: i64 = p_file;
     var l_isRecursiveSearch: i64 = p_isRecursiveSearch;
         var l_fileList: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
         var l_recursiveFileList: i64 = 0;
-        if jt(jm_isDirectory_0(l_file)) {
+        let jcond_N71533: i64 = jm_isDirectory_0(l_file);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71533) {
             var l_fileArray: i64 = jm_listFiles_0(l_file);
             if jexc != 0 { return 0; }
             if jt(jb(l_fileArray == 0)) {
@@ -223,19 +257,21 @@ recursive fn Directory__m_search_3__pSOZ(this: i64, p_searchValue: i64, p_file: 
             }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N71474 = true;
+                var jfirst_N71786 = true;
                 loop {
-                    if !jfirst_N71474 {
+                    if !jfirst_N71786 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71474 = false;
-                    if !jt(jb(l_index < jr_alen(l_files))) { break; }
-                if jt(jb(jm_indexOf_1__hS(jm_getPath_0(jr_aget(l_files, l_index)), l_searchValue) >= 0)) {
+                    jfirst_N71786 = false;
+                    let jcond_N72064: i64 = jb(l_index < jr_alen(l_files)); if jexc != 0 || !jt(jcond_N72064) { break; }
+                let jcond_N71794: i64 = jb(jm_indexOf_1__hS(jm_getPath_0(jr_aget(l_files, l_index)), l_searchValue) >= 0);
+                if jexc != 0 { break; }
+                if jt(jcond_N71794) {
                     jm_add_1__hO(l_fileList, jr_aget(l_files, l_index));
                     if jexc != 0 { break; }
                 }
                 if jt(l_isRecursiveSearch) {
-                    l_recursiveFileList = jm_search_3__hSOZ(this, l_searchValue, jr_aget(l_files, l_index), l_isRecursiveSearch);
+                    jasg(l_recursiveFileList, jm_search_3__hSOZ(this, l_searchValue, jr_aget(l_files, l_index), l_isRecursiveSearch));
                     if jexc != 0 { break; }
                     jm_addAllList_1__hO(l_fileList, l_recursiveFileList);
                     if jexc != 0 { break; }
@@ -248,19 +284,23 @@ recursive fn Directory__m_search_3__pSOZ(this: i64, p_searchValue: i64, p_file: 
     return 0;
 }
 recursive fn Directory__m_search_2__pIO(this: i64, p_level: i64, p_file: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_level: i64 = p_level;
     var l_file: i64 = p_file;
         return jm_search_3__hIOZ(this, l_level, l_file, 0);
     return 0;
 }
 recursive fn Directory__m_search_3__pIOZ(this: i64, p_level: i64, p_file: i64, p_isRecursiveSearch: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_level: i64 = p_level;
     var l_file: i64 = p_file;
     var l_isRecursiveSearch: i64 = p_isRecursiveSearch;
         var l_fileList: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
         var l_recursiveFileList: i64 = 0;
-        if jt(jm_isDirectory_0(l_file)) {
+        let jcond_N72469: i64 = jm_isDirectory_0(l_file);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72469) {
             var l_fileArray: i64 = jm_listFiles_0(l_file);
             if jexc != 0 { return 0; }
             if jt(jb(l_fileArray == 0)) {
@@ -273,19 +313,19 @@ recursive fn Directory__m_search_3__pIOZ(this: i64, p_level: i64, p_file: i64, p
             }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N72314 = true;
+                var jfirst_N72722 = true;
                 loop {
-                    if !jfirst_N72314 {
+                    if !jfirst_N72722 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72314 = false;
-                    if !jt(jb(l_index < jr_alen(l_files))) { break; }
+                    jfirst_N72722 = false;
+                    let jcond_N72955: i64 = jb(l_index < jr_alen(l_files)); if jexc != 0 || !jt(jcond_N72955) { break; }
                 jm_add_1__hO(l_fileList, jr_aget(l_files, l_index));
                 if jexc != 0 { break; }
                 if jt(jb(l_level <= 0)) {
                     return l_fileList;
                 }
-                l_recursiveFileList = jm_search_3__hIOZ(this, ji(l_level - 1), jr_aget(l_files, l_index), l_isRecursiveSearch);
+                jasg(l_recursiveFileList, jm_search_3__hIOZ(this, ji(l_level - 1), jr_aget(l_files, l_index), l_isRecursiveSearch));
                 if jexc != 0 { break; }
                 jm_addAllList_1__hO(l_fileList, l_recursiveFileList);
                 if jexc != 0 { break; }

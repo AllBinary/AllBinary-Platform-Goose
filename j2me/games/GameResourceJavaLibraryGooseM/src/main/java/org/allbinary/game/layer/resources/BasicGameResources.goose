@@ -20,12 +20,13 @@
 var BasicGameResources__sinit: i64 = 0;
 var BasicGameResources__sv_stringBuffer: i64 = 0;
 recursive fn BasicGameResources__sget_stringBuffer() -> i64 { BasicGameResources__clinit(); return BasicGameResources__sv_stringBuffer; }
-recursive fn BasicGameResources__sset_stringBuffer(v: i64) -> i64 { BasicGameResources__clinit(); BasicGameResources__sv_stringBuffer = v; return v; }
+recursive fn BasicGameResources__sset_stringBuffer(v: i64) -> i64 { BasicGameResources__clinit(); if jexc != 0 { return 0; } BasicGameResources__sv_stringBuffer = v; return v; }
 recursive fn BasicGameResources__clinit() -> i64 {
-    if BasicGameResources__sinit != 0 { return 0; }
+    if jexc != 0 || BasicGameResources__sinit != 0 { return 0; }
     BasicGameResources__sinit = 1;
     Object__clinit();
-    BasicGameResources__sv_stringBuffer = StringMaker__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = StringMaker__new_0(); if jexc != 0 { return 0; } BasicGameResources__sv_stringBuffer = jv; }
     return 0;
 }
 recursive fn BasicGameResources__initFields(this: i64) -> i64 {
@@ -38,25 +39,31 @@ recursive fn BasicGameResources__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicGameResources__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicGameResources__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicGameResources__new_0() -> i64 {
     BasicGameResources__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicGameResources, jsize_BasicGameResources);
     BasicGameResources__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicGameResources__m_init_2__pSA(this: i64, p_ROOT: i64, p_SIZE: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ROOT: i64 = p_ROOT;
     var l_SIZE: i64 = p_SIZE;
         loop {
             var l_scale: i64 = jm_intValue_0(jm_getValue_0(jgetf_SCALE(GameConfigurationCentral__s_getInstance_0())));
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(l_scale > 1)) && jt(jb(ji(l_scale - 1) < jr_alen(l_SIZE))))) {
+            let jcond_N68166: i64 = jb(jt(jb(l_scale > 1)) && jt(jb(ji(l_scale - 1) < jr_alen(l_SIZE))));
+            if jexc != 0 { break; }
+            if jt(jcond_N68166) {
                 jm_append_2__hSS(this, l_ROOT, jr_aget(l_SIZE, ji(l_scale - 1)));
                 if jexc != 0 { break; }
             } else {
@@ -70,13 +77,14 @@ recursive fn BasicGameResources__m_init_2__pSA(this: i64, p_ROOT: i64, p_SIZE: i
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(BasicGameResources__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
+            jm_put_4__hSOSO(BasicGameResources__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicGameResources__m_append_2__pSS(this: i64, p_ROOT: i64, p_sizeString: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_ROOT: i64 = p_ROOT;
     var l_sizeString: i64 = p_sizeString;
         var l_DESTROY: i64 = jr_str("_destroy");
@@ -107,6 +115,7 @@ recursive fn BasicGameResources__m_append_2__pSS(this: i64, p_ROOT: i64, p_sizeS
     return 0;
 }
 recursive fn BasicGameResources__m_getString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_getName_0(GameGraphicsResourceUtil__s_getInstance_0());
     return 0;
 }

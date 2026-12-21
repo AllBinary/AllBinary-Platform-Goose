@@ -19,25 +19,29 @@
 var ScrollMapEventHandler__sinit: i64 = 0;
 var ScrollMapEventHandler__sv_SINGLETON: i64 = 0;
 recursive fn ScrollMapEventHandler__sget_SINGLETON() -> i64 { ScrollMapEventHandler__clinit(); return ScrollMapEventHandler__sv_SINGLETON; }
-recursive fn ScrollMapEventHandler__sset_SINGLETON(v: i64) -> i64 { ScrollMapEventHandler__clinit(); ScrollMapEventHandler__sv_SINGLETON = v; return v; }
+recursive fn ScrollMapEventHandler__sset_SINGLETON(v: i64) -> i64 { ScrollMapEventHandler__clinit(); if jexc != 0 { return 0; } ScrollMapEventHandler__sv_SINGLETON = v; return v; }
 recursive fn ScrollMapEventHandler__clinit() -> i64 {
-    if ScrollMapEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 || ScrollMapEventHandler__sinit != 0 { return 0; }
     ScrollMapEventHandler__sinit = 1;
     BasicEventHandler__clinit();
-    ScrollMapEventHandler__sv_SINGLETON = ScrollMapEventHandler__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ScrollMapEventHandler__new_0(); if jexc != 0 { return 0; } ScrollMapEventHandler__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn ScrollMapEventHandler__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ScrollMapEventHandler__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BasicEventHandler__init_0(this);
     if jexc != 0 { return 0; }
     ScrollMapEventHandler__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ScrollMapEventHandler__new_0() -> i64 {
     ScrollMapEventHandler__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ScrollMapEventHandler, jsize_ScrollMapEventHandler);
     ScrollMapEventHandler__init_0(this);
     if jexc != 0 { return 0; }
@@ -45,10 +49,12 @@ recursive fn ScrollMapEventHandler__new_0() -> i64 {
 }
 recursive fn ScrollMapEventHandler__s_getInstance_0() -> i64 {
     ScrollMapEventHandler__clinit();
+    if jexc != 0 { return 0; }
         return ScrollMapEventHandler__sget_SINGLETON();
     return 0;
 }
 recursive fn ScrollMapEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
     var l_eventListenerInterface: i64 = p_eventListenerInterface;
         var l_scrollMapEventListenerInterface: i64 = (l_eventListenerInterface);

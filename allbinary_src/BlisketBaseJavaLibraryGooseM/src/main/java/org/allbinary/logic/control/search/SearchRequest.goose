@@ -19,15 +19,17 @@
 // jfield SearchRequest xslFile pageName contentType searchParams storeFront
 var SearchRequest__sinit: i64 = 0;
 recursive fn SearchRequest__clinit() -> i64 {
-    if SearchRequest__sinit != 0 { return 0; }
+    if jexc != 0 || SearchRequest__sinit != 0 { return 0; }
     SearchRequest__sinit = 1;
     AbContext__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SearchRequest__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SearchRequest__init_6(this: i64, p_storeFront: i64, p_searchParams: i64, p_xslFile: i64, p_contentType: i64, p_propertiesHashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeFront: i64 = p_storeFront;
     var l_searchParams: i64 = p_searchParams;
     var l_xslFile: i64 = p_xslFile;
@@ -37,6 +39,7 @@ recursive fn SearchRequest__init_6(this: i64, p_storeFront: i64, p_searchParams:
         AbContext__init_2(this, l_propertiesHashMap, l_pageContext);
         if jexc != 0 { return 0; }
         SearchRequest__initFields(this);
+        if jexc != 0 { return 0; }
         SearchRequest__uset_storeFront(this, l_storeFront);
         SearchRequest__uset_searchParams(this, l_searchParams);
         SearchRequest__uset_xslFile(this, l_xslFile);
@@ -46,59 +49,71 @@ recursive fn SearchRequest__init_6(this: i64, p_storeFront: i64, p_searchParams:
 }
 recursive fn SearchRequest__new_6(p_storeFront: i64, p_searchParams: i64, p_xslFile: i64, p_contentType: i64, p_propertiesHashMap: i64, p_pageContext: i64) -> i64 {
     SearchRequest__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SearchRequest, jsize_SearchRequest);
     SearchRequest__init_6(this, p_storeFront, p_searchParams, p_xslFile, p_contentType, p_propertiesHashMap, p_pageContext);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SearchRequest__m_setStoreFront_1__pO(this: i64, p_storeFront: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeFront: i64 = p_storeFront;
         SearchRequest__uset_storeFront(this, l_storeFront);
     return 0;
 }
 recursive fn SearchRequest__m_setParams_1__pO(this: i64, p_searchParams: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_searchParams: i64 = p_searchParams;
         SearchRequest__uset_searchParams(this, l_searchParams);
     return 0;
 }
 recursive fn SearchRequest__m_setXslFile_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         SearchRequest__uset_xslFile(this, l_value);
     return 0;
 }
 recursive fn SearchRequest__m_setFileBaseName_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         SearchRequest__uset_pageName(this, l_value);
     return 0;
 }
 recursive fn SearchRequest__m_setContentType_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         SearchRequest__uset_contentType(this, l_value);
     return 0;
 }
 recursive fn SearchRequest__m_getStoreFront_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SearchRequest__uget_storeFront(this);
     return 0;
 }
 recursive fn SearchRequest__m_getParams_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SearchRequest__uget_searchParams(this);
     return 0;
 }
 recursive fn SearchRequest__m_getXslFile_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SearchRequest__uget_xslFile(this);
     return 0;
 }
 recursive fn SearchRequest__m_getFileBaseName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SearchRequest__uget_pageName(this);
     return 0;
 }
 recursive fn SearchRequest__m_getContentType_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SearchRequest__uget_contentType(this);
     return 0;
 }
 recursive fn SearchRequest__m_getFileBaseNameNode_1__pO(this: i64, p_document: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this));
+        return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this));
     return 0;
 }
 

@@ -18,23 +18,27 @@
 // jclass ViewPositionEvent extends AllBinaryEventObject
 var ViewPositionEvent__sinit: i64 = 0;
 recursive fn ViewPositionEvent__clinit() -> i64 {
-    if ViewPositionEvent__sinit != 0 { return 0; }
+    if jexc != 0 || ViewPositionEvent__sinit != 0 { return 0; }
     ViewPositionEvent__sinit = 1;
     AllBinaryEventObject__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ViewPositionEvent__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ViewPositionEvent__init_1(this: i64, p_anyType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
         AllBinaryEventObject__init_1(this, l_anyType);
         if jexc != 0 { return 0; }
         ViewPositionEvent__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ViewPositionEvent__new_1(p_anyType: i64) -> i64 {
     ViewPositionEvent__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ViewPositionEvent, jsize_ViewPositionEvent);
     ViewPositionEvent__init_1(this, p_anyType);
     if jexc != 0 { return 0; }

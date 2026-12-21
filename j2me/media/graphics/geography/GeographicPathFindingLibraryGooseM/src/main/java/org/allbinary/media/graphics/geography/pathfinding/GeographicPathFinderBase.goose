@@ -20,12 +20,13 @@
 var GeographicPathFinderBase__sinit: i64 = 0;
 var GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE: i64 = 0;
 recursive fn GeographicPathFinderBase__sget_NULL_GEOGRAPHIC_PATH_FINDER_BASE() -> i64 { GeographicPathFinderBase__clinit(); return GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE; }
-recursive fn GeographicPathFinderBase__sset_NULL_GEOGRAPHIC_PATH_FINDER_BASE(v: i64) -> i64 { GeographicPathFinderBase__clinit(); GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = v; return v; }
+recursive fn GeographicPathFinderBase__sset_NULL_GEOGRAPHIC_PATH_FINDER_BASE(v: i64) -> i64 { GeographicPathFinderBase__clinit(); if jexc != 0 { return 0; } GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = v; return v; }
 recursive fn GeographicPathFinderBase__clinit() -> i64 {
-    if GeographicPathFinderBase__sinit != 0 { return 0; }
+    if jexc != 0 || GeographicPathFinderBase__sinit != 0 { return 0; }
     GeographicPathFinderBase__sinit = 1;
     Object__clinit();
-    GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = GeographicPathFinderBase__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = GeographicPathFinderBase__new_0(); if jexc != 0 { return 0; } GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = jv; }
     return 0;
 }
 recursive fn GeographicPathFinderBase__initFields(this: i64) -> i64 {
@@ -34,18 +35,21 @@ recursive fn GeographicPathFinderBase__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GeographicPathFinderBase__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return GeographicPathFinderBase__initFields(this);
 }
 recursive fn GeographicPathFinderBase__new_0() -> i64 {
     GeographicPathFinderBase__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GeographicPathFinderBase, jsize_GeographicPathFinderBase);
     GeographicPathFinderBase__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GeographicPathFinderBase__m_searchTotalPath_3__pOOI(this: i64, p_startPathFindingNodeList: i64, p_endPathFindingNodeList: i64, p_totalPaths: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_startPathFindingNodeList: i64 = p_startPathFindingNodeList;
     var l_endPathFindingNodeList: i64 = p_endPathFindingNodeList;
     var l_totalPaths: i64 = p_totalPaths;
@@ -54,6 +58,7 @@ recursive fn GeographicPathFinderBase__m_searchTotalPath_3__pOOI(this: i64, p_st
     return 0;
 }
 recursive fn GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO(this: i64, p_startPathFindingNodeList: i64, p_endPathFindingNodeList: i64, p_totalPaths: i64, p_multipassState: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_startPathFindingNodeList: i64 = p_startPathFindingNodeList;
     var l_endPathFindingNodeList: i64 = p_endPathFindingNodeList;
     var l_totalPaths: i64 = p_totalPaths;

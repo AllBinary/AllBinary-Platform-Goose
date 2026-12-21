@@ -19,25 +19,29 @@
 var DropLayerProcessor__sinit: i64 = 0;
 var DropLayerProcessor__sv_LAYER_PROCESSOR: i64 = 0;
 recursive fn DropLayerProcessor__sget_LAYER_PROCESSOR() -> i64 { DropLayerProcessor__clinit(); return DropLayerProcessor__sv_LAYER_PROCESSOR; }
-recursive fn DropLayerProcessor__sset_LAYER_PROCESSOR(v: i64) -> i64 { DropLayerProcessor__clinit(); DropLayerProcessor__sv_LAYER_PROCESSOR = v; return v; }
+recursive fn DropLayerProcessor__sset_LAYER_PROCESSOR(v: i64) -> i64 { DropLayerProcessor__clinit(); if jexc != 0 { return 0; } DropLayerProcessor__sv_LAYER_PROCESSOR = v; return v; }
 recursive fn DropLayerProcessor__clinit() -> i64 {
-    if DropLayerProcessor__sinit != 0 { return 0; }
+    if jexc != 0 || DropLayerProcessor__sinit != 0 { return 0; }
     DropLayerProcessor__sinit = 1;
     BasicLayerProcessor__clinit();
-    DropLayerProcessor__sv_LAYER_PROCESSOR = DropLayerProcessor__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = DropLayerProcessor__new_0(); if jexc != 0 { return 0; } DropLayerProcessor__sv_LAYER_PROCESSOR = jv; }
     return 0;
 }
 recursive fn DropLayerProcessor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DropLayerProcessor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     BasicLayerProcessor__init_0(this);
     if jexc != 0 { return 0; }
     DropLayerProcessor__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DropLayerProcessor__new_0() -> i64 {
     DropLayerProcessor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DropLayerProcessor, jsize_DropLayerProcessor);
     DropLayerProcessor__init_0(this);
     if jexc != 0 { return 0; }
@@ -45,10 +49,12 @@ recursive fn DropLayerProcessor__new_0() -> i64 {
 }
 recursive fn DropLayerProcessor__s_getInstance_0() -> i64 {
     DropLayerProcessor__clinit();
+    if jexc != 0 { return 0; }
         return DropLayerProcessor__sget_LAYER_PROCESSOR();
     return 0;
 }
 recursive fn DropLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         var l_list: i64 = jm_getList_0(this);
         if jexc != 0 { return 0; }
@@ -58,17 +64,17 @@ recursive fn DropLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerMana
         var l_dropLayerInterface: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70152 = true;
+            var jfirst_N70174 = true;
             loop {
-                if !jfirst_N70152 {
+                if !jfirst_N70174 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70152 = false;
+                jfirst_N70174 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_layerInterface = jr_aget(jgetf_objectArray(l_list), l_index);
+            jasg(l_layerInterface, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }
             l_dropLayerInterface = l_layerInterface;
-            l_layerInterface = jm_getDroppedLayer_0(l_dropLayerInterface);
+            jasg(l_layerInterface, jm_getDroppedLayer_0(l_dropLayerInterface));
             if jexc != 0 { break; }
             jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface));
             if jexc != 0 { break; }

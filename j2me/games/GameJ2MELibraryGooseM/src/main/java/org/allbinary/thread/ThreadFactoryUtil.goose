@@ -20,12 +20,13 @@
 var ThreadFactoryUtil__sinit: i64 = 0;
 var ThreadFactoryUtil__sv_instance: i64 = 0;
 recursive fn ThreadFactoryUtil__sget_instance() -> i64 { ThreadFactoryUtil__clinit(); return ThreadFactoryUtil__sv_instance; }
-recursive fn ThreadFactoryUtil__sset_instance(v: i64) -> i64 { ThreadFactoryUtil__clinit(); ThreadFactoryUtil__sv_instance = v; return v; }
+recursive fn ThreadFactoryUtil__sset_instance(v: i64) -> i64 { ThreadFactoryUtil__clinit(); if jexc != 0 { return 0; } ThreadFactoryUtil__sv_instance = v; return v; }
 recursive fn ThreadFactoryUtil__clinit() -> i64 {
-    if ThreadFactoryUtil__sinit != 0 { return 0; }
+    if jexc != 0 || ThreadFactoryUtil__sinit != 0 { return 0; }
     ThreadFactoryUtil__sinit = 1;
     Object__clinit();
-    ThreadFactoryUtil__sv_instance = ThreadFactoryUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = ThreadFactoryUtil__new_0(); if jexc != 0 { return 0; } ThreadFactoryUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn ThreadFactoryUtil__initFields(this: i64) -> i64 {
@@ -34,12 +35,14 @@ recursive fn ThreadFactoryUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ThreadFactoryUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return ThreadFactoryUtil__initFields(this);
 }
 recursive fn ThreadFactoryUtil__new_0() -> i64 {
     ThreadFactoryUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ThreadFactoryUtil, jsize_ThreadFactoryUtil);
     ThreadFactoryUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -47,25 +50,31 @@ recursive fn ThreadFactoryUtil__new_0() -> i64 {
 }
 recursive fn ThreadFactoryUtil__s_getInstance_0() -> i64 {
     ThreadFactoryUtil__clinit();
+    if jexc != 0 { return 0; }
         return ThreadFactoryUtil__sget_instance();
     return 0;
 }
 recursive fn ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(this: i64, p_runnable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_runnable: i64 = p_runnable;
         return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable));
     return 0;
 }
 recursive fn ThreadFactoryUtil__m_getInstanceForRunnable_1__pO(this: i64, p_runnable: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_runnable: i64 = p_runnable;
         return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable));
     return 0;
 }
 recursive fn ThreadFactoryUtil__m_getInstanceType_2__pOI(this: i64, p_runnable: i64, p_type: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_runnable: i64 = p_runnable;
     var l_type: i64 = p_type;
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
-        if jt(J2MEUtil__s_isHTML_0()) {
+        let jcond_N85510: i64 = J2MEUtil__s_isHTML_0();
+        if jexc != 0 { return 0; }
+        if jt(jcond_N85510) {
             if jt(jb(jt(jb(l_type == DemoCanvas__sget_TYPE())) || jt(jb(l_type == AllBinaryGameCanvas__sget_TYPE())))) {
                 var l_demoGameSingleThreadStartRunnable: i64 = RunnableCanvasSingleThreadStartRunnable__new_1(l_runnable);
                 if jexc != 0 { return 0; }
@@ -92,6 +101,7 @@ recursive fn ThreadFactoryUtil__m_getInstanceType_2__pOI(this: i64, p_runnable: 
     return 0;
 }
 recursive fn ThreadFactoryUtil__m_start_1__pO(this: i64, p_thread: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_thread: i64 = p_thread;
         jm_start_0(l_thread);
         if jexc != 0 { return 0; }

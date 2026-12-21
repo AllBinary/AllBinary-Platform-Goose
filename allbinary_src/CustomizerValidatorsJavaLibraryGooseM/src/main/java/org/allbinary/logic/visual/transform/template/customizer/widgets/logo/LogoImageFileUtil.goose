@@ -19,9 +19,10 @@
 // jfield LogoImageFileUtil directory fileName imageFileAbPath
 var LogoImageFileUtil__sinit: i64 = 0;
 recursive fn LogoImageFileUtil__clinit() -> i64 {
-    if LogoImageFileUtil__sinit != 0 { return 0; }
+    if jexc != 0 || LogoImageFileUtil__sinit != 0 { return 0; }
     LogoImageFileUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogoImageFileUtil__initFields(this: i64) -> i64 {
@@ -30,29 +31,35 @@ recursive fn LogoImageFileUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LogoImageFileUtil__init_2(this: i64, p_imageAbPath: i64, p_imageFile: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageAbPath: i64 = p_imageAbPath;
     var l_imageFile: i64 = p_imageFile;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LogoImageFileUtil__initFields(this);
+    if jexc != 0 { return 0; }
         LogoImageFileUtil__uset_fileName(this, l_imageFile);
         LogoImageFileUtil__uset_imageFileAbPath(this, l_imageAbPath);
     return 0;
 }
 recursive fn LogoImageFileUtil__new_2(p_imageAbPath: i64, p_imageFile: i64) -> i64 {
     LogoImageFileUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LogoImageFileUtil, jsize_LogoImageFileUtil);
     LogoImageFileUtil__init_2(this, p_imageAbPath, p_imageFile);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LogoImageFileUtil__m_saveFiles_1__pO(this: i64, p_fileItem: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_fileItem: i64 = p_fileItem;
         if jt(jb(LogoImageFileUtil__uget_fileName(this) == 0)) {
             jthrow(Exception__new_1(jr_str("Image File Name Was Null")));
             if jexc != 0 { return 0; }
         }
-        if jt(jnot(jm_create_1__hO(LogoImageFileUtil__uget_directory(this), LogoImageFileUtil__uget_imageFileAbPath(this)))) {
+        let jcond_N70713: i64 = jnot(jm_create_1__hO(LogoImageFileUtil__uget_directory(this), LogoImageFileUtil__uget_imageFileAbPath(this)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70713) {
             jthrow(Exception__new_1(jr_str("Unable to save file to non creatable directory")));
             if jexc != 0 { return 0; }
         }

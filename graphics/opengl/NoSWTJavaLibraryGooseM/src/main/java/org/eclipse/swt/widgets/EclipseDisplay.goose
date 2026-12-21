@@ -18,27 +18,31 @@
 // jclass EclipseDisplay extends Object
 var EclipseDisplay__sinit: i64 = 0;
 recursive fn EclipseDisplay__clinit() -> i64 {
-    if EclipseDisplay__sinit != 0 { return 0; }
+    if jexc != 0 || EclipseDisplay__sinit != 0 { return 0; }
     EclipseDisplay__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn EclipseDisplay__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn EclipseDisplay__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return EclipseDisplay__initFields(this);
 }
 recursive fn EclipseDisplay__new_0() -> i64 {
     EclipseDisplay__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_EclipseDisplay, jsize_EclipseDisplay);
     EclipseDisplay__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn EclipseDisplay__m_sleep_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

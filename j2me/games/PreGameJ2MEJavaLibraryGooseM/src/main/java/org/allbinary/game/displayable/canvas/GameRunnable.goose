@@ -19,39 +19,42 @@
 // jfield GameRunnable WAIT FAST waitInMillis
 var GameRunnable__sinit: i64 = 0;
 recursive fn GameRunnable__clinit() -> i64 {
-    if GameRunnable__sinit != 0 { return 0; }
+    if jexc != 0 || GameRunnable__sinit != 0 { return 0; }
     GameRunnable__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameRunnable__initFields(this: i64) -> i64 {
     GameRunnable__uset_WAIT(this, 240);
-    if jexc != 0 { return 0; }
     GameRunnable__uset_FAST(this, 60);
-    if jexc != 0 { return 0; }
     GameRunnable__uset_waitInMillis(this, GameRunnable__uget_WAIT(this));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameRunnable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     GameRunnable__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameRunnable__new_0() -> i64 {
     GameRunnable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameRunnable, jsize_GameRunnable);
     GameRunnable__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn GameRunnable__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_process_0(DisplayInfoSingleton__s_getInstance_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameRunnable__m_processLoopSleep_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         Thread__s_sleep_1__hL(GameRunnable__uget_waitInMillis(this));
         if jexc != 0 { return 0; }
     return 0;

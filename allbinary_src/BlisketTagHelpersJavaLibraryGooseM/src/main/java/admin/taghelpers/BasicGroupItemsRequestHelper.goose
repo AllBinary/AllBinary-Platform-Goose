@@ -19,9 +19,10 @@
 // jfield BasicGroupItemsRequestHelper logUtil basicItemData request id itemOne itemTwo itemThree itemFour itemFive itemSix itemSeven itemEight itemNine itemTen timeEntered lastModified
 var BasicGroupItemsRequestHelper__sinit: i64 = 0;
 recursive fn BasicGroupItemsRequestHelper__clinit() -> i64 {
-    if BasicGroupItemsRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 || BasicGroupItemsRequestHelper__sinit != 0 { return 0; }
     BasicGroupItemsRequestHelper__sinit = 1;
     ModifyTable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicGroupItemsRequestHelper__initFields(this: i64) -> i64 {
@@ -32,11 +33,13 @@ recursive fn BasicGroupItemsRequestHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicGroupItemsRequestHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
     ModifyTable__init_0(this);
     if jexc != 0 { return 0; }
     BasicGroupItemsRequestHelper__initFields(this);
+    if jexc != 0 { return 0; }
         BasicGroupItemsRequestHelper__uset_request(this, jm_getRequest_0(l_pageContext));
         if jexc != 0 { return 0; }
         jm_getFormData_0(this);
@@ -45,12 +48,14 @@ recursive fn BasicGroupItemsRequestHelper__init_2(this: i64, p_hashMap: i64, p_p
 }
 recursive fn BasicGroupItemsRequestHelper__new_2(p_hashMap: i64, p_pageContext: i64) -> i64 {
     BasicGroupItemsRequestHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicGroupItemsRequestHelper, jsize_BasicGroupItemsRequestHelper);
     BasicGroupItemsRequestHelper__init_2(this, p_hashMap, p_pageContext);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicGroupItemsRequestHelper__m_getFormData_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         BasicGroupItemsRequestHelper__uset_id(this, jm_getParameter_1__hS(BasicGroupItemsRequestHelper__uget_request(this), jgetf_ID(BasicGroupItemsRequestHelper__uget_basicItemData(this))));
         if jexc != 0 { return 0; }
         BasicGroupItemsRequestHelper__uset_itemOne(this, jm_getParameter_1__hS(BasicGroupItemsRequestHelper__uget_request(this), BasicGroupItemData__sget_ITEM_ONE()));
@@ -80,6 +85,7 @@ recursive fn BasicGroupItemsRequestHelper__m_getFormData_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicGroupItemsRequestHelper__m_getHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_values: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_values, jgetf_ID(BasicGroupItemsRequestHelper__uget_basicItemData(this)), BasicGroupItemsRequestHelper__uget_id(this));
@@ -114,6 +120,7 @@ recursive fn BasicGroupItemsRequestHelper__m_getHashMap_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicGroupItemsRequestHelper__m_insert_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_calendar: i64 = Calendar__s_getInstance_0();
             if jexc != 0 { break; }
@@ -150,7 +157,9 @@ recursive fn BasicGroupItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             jm_insert_1__hO(jm_getBasicGroupItemsEntityInstance_0(BasicGroupItemsEntityFactory__s_getInstance_0()), l_values);
             if jexc != 0 { break; }
             var l_success: i64 = jr_concat(jr_concat(jr_str("Successfully inserted "), BasicGroupItemsRequestHelper__uget_id(this)), jr_str(" into items table"));
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N74595: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N74595) {
                 jm_putF_3__hSOS(BasicGroupItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"));
                 if jexc != 0 { break; }
             }
@@ -161,8 +170,10 @@ recursive fn BasicGroupItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_concat(jr_concat(jr_str("Failed to insert "), BasicGroupItemsRequestHelper__uget_id(this)), jr_str(" into items table"));
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(BasicGroupItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicGroupItemsRequestHelper__uget_commonStrings(this)), this, jr_str("inserts()"), l_e);
+            let jcond_N74802: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N74802) {
+                jm_put_4__hSOSO(BasicGroupItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicGroupItemsRequestHelper__uget_commonStrings(this)), this, jr_str("inserts()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -171,11 +182,14 @@ recursive fn BasicGroupItemsRequestHelper__m_insert_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicGroupItemsRequestHelper__m_delete_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_delete_1__hS(jm_getBasicGroupItemsEntityInstance_0(BasicGroupItemsEntityFactory__s_getInstance_0()), BasicGroupItemsRequestHelper__uget_id(this));
             if jexc != 0 { break; }
             var l_success: i64 = jr_str("Successfully deleted");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N75109: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N75109) {
                 jm_putF_3__hSOS(BasicGroupItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"));
                 if jexc != 0 { break; }
             }
@@ -186,8 +200,10 @@ recursive fn BasicGroupItemsRequestHelper__m_delete_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to delete");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(BasicGroupItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicGroupItemsRequestHelper__uget_commonStrings(this)), this, jr_str("delete()"), l_e);
+            let jcond_N75286: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N75286) {
+                jm_put_4__hSOSO(BasicGroupItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicGroupItemsRequestHelper__uget_commonStrings(this)), this, jr_str("delete()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -196,13 +212,16 @@ recursive fn BasicGroupItemsRequestHelper__m_delete_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicGroupItemsRequestHelper__m_update_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_success: i64 = jr_str("Update Pricing Successful");
             var l_values: i64 = jm_getHashMap_0(this);
             if jexc != 0 { break; }
             jm_update_1__hO(jm_getBasicGroupItemsEntityInstance_0(BasicGroupItemsEntityFactory__s_getInstance_0()), l_values);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N75634: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N75634) {
                 jm_putF_3__hSOS(BasicGroupItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BasicGroupItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str("update()"));
                 if jexc != 0 { break; }
             }
@@ -213,8 +232,10 @@ recursive fn BasicGroupItemsRequestHelper__m_update_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_concat(jr_str("Failed to update: "), BasicGroupItemsRequestHelper__uget_id(this));
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(BasicGroupItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicGroupItemsRequestHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
+            let jcond_N75936: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N75936) {
+                jm_put_4__hSOSO(BasicGroupItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicGroupItemsRequestHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;

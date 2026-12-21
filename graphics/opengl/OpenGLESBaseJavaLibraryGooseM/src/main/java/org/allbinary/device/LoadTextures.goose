@@ -18,27 +18,31 @@
 // jclass LoadTextures extends Object
 var LoadTextures__sinit: i64 = 0;
 recursive fn LoadTextures__clinit() -> i64 {
-    if LoadTextures__sinit != 0 { return 0; }
+    if jexc != 0 || LoadTextures__sinit != 0 { return 0; }
     LoadTextures__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LoadTextures__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LoadTextures__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return LoadTextures__initFields(this);
 }
 recursive fn LoadTextures__new_0() -> i64 {
     LoadTextures__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LoadTextures, jsize_LoadTextures);
     LoadTextures__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LoadTextures__m_load_1__pO(this: i64, p_gl: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     return 0;
 }

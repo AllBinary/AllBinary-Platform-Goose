@@ -18,22 +18,26 @@
 // jclass TransformHttpRequestDocumentFactory extends Object
 var TransformHttpRequestDocumentFactory__sinit: i64 = 0;
 recursive fn TransformHttpRequestDocumentFactory__clinit() -> i64 {
-    if TransformHttpRequestDocumentFactory__sinit != 0 { return 0; }
+    if jexc != 0 || TransformHttpRequestDocumentFactory__sinit != 0 { return 0; }
     TransformHttpRequestDocumentFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformHttpRequestDocumentFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TransformHttpRequestDocumentFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TransformHttpRequestDocumentFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformHttpRequestDocumentFactory__new_0() -> i64 {
     TransformHttpRequestDocumentFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TransformHttpRequestDocumentFactory, jsize_TransformHttpRequestDocumentFactory);
     TransformHttpRequestDocumentFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn TransformHttpRequestDocumentFactory__new_0() -> i64 {
 }
 recursive fn TransformHttpRequestDocumentFactory__s_getInstance_2__pOO(p_pageContext: i64, p_weblisketSession: i64) -> i64 {
     TransformHttpRequestDocumentFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_pageContext: i64 = p_pageContext;
     var l_weblisketSession: i64 = p_weblisketSession;
         return TransformHttpRequestDocument__new_2(l_pageContext, l_weblisketSession);

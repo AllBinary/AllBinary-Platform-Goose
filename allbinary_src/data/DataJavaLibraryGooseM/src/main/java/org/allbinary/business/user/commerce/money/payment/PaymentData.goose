@@ -19,77 +19,78 @@
 var PaymentData__sinit: i64 = 0;
 var PaymentData__sv_MIN: i64 = 0;
 recursive fn PaymentData__sget_MIN() -> i64 { PaymentData__clinit(); return PaymentData__sv_MIN; }
-recursive fn PaymentData__sset_MIN(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_MIN = v; return v; }
+recursive fn PaymentData__sset_MIN(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_MIN = v; return v; }
 var PaymentData__sv_MAX: i64 = 0;
 recursive fn PaymentData__sget_MAX() -> i64 { PaymentData__clinit(); return PaymentData__sv_MAX; }
-recursive fn PaymentData__sset_MAX(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_MAX = v; return v; }
+recursive fn PaymentData__sset_MAX(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_MAX = v; return v; }
 var PaymentData__sv_ADDNEW: i64 = 0;
 recursive fn PaymentData__sget_ADDNEW() -> i64 { PaymentData__clinit(); return PaymentData__sv_ADDNEW; }
-recursive fn PaymentData__sset_ADDNEW(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_ADDNEW = v; return v; }
+recursive fn PaymentData__sset_ADDNEW(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_ADDNEW = v; return v; }
 var PaymentData__sv_VIEW: i64 = 0;
 recursive fn PaymentData__sget_VIEW() -> i64 { PaymentData__clinit(); return PaymentData__sv_VIEW; }
-recursive fn PaymentData__sset_VIEW(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_VIEW = v; return v; }
+recursive fn PaymentData__sset_VIEW(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_VIEW = v; return v; }
 var PaymentData__sv_SELECT: i64 = 0;
 recursive fn PaymentData__sget_SELECT() -> i64 { PaymentData__clinit(); return PaymentData__sv_SELECT; }
-recursive fn PaymentData__sset_SELECT(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_SELECT = v; return v; }
+recursive fn PaymentData__sset_SELECT(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_SELECT = v; return v; }
 var PaymentData__sv_CHANGE: i64 = 0;
 recursive fn PaymentData__sget_CHANGE() -> i64 { PaymentData__clinit(); return PaymentData__sv_CHANGE; }
-recursive fn PaymentData__sset_CHANGE(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_CHANGE = v; return v; }
+recursive fn PaymentData__sset_CHANGE(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_CHANGE = v; return v; }
 var PaymentData__sv_PAYMENT: i64 = 0;
 recursive fn PaymentData__sget_PAYMENT() -> i64 { PaymentData__clinit(); return PaymentData__sv_PAYMENT; }
-recursive fn PaymentData__sset_PAYMENT(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_PAYMENT = v; return v; }
+recursive fn PaymentData__sset_PAYMENT(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_PAYMENT = v; return v; }
 var PaymentData__sv_METHOD: i64 = 0;
 recursive fn PaymentData__sget_METHOD() -> i64 { PaymentData__clinit(); return PaymentData__sv_METHOD; }
-recursive fn PaymentData__sset_METHOD(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_METHOD = v; return v; }
+recursive fn PaymentData__sset_METHOD(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_METHOD = v; return v; }
 var PaymentData__sv_ID: i64 = 0;
 recursive fn PaymentData__sget_ID() -> i64 { PaymentData__clinit(); return PaymentData__sv_ID; }
-recursive fn PaymentData__sset_ID(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_ID = v; return v; }
+recursive fn PaymentData__sset_ID(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_ID = v; return v; }
 var PaymentData__sv_NUMBER: i64 = 0;
 recursive fn PaymentData__sget_NUMBER() -> i64 { PaymentData__clinit(); return PaymentData__sv_NUMBER; }
-recursive fn PaymentData__sset_NUMBER(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_NUMBER = v; return v; }
+recursive fn PaymentData__sset_NUMBER(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_NUMBER = v; return v; }
 var PaymentData__sv_NAME: i64 = 0;
 recursive fn PaymentData__sget_NAME() -> i64 { PaymentData__clinit(); return PaymentData__sv_NAME; }
-recursive fn PaymentData__sset_NAME(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_NAME = v; return v; }
+recursive fn PaymentData__sset_NAME(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_NAME = v; return v; }
 var PaymentData__sv_TYPE: i64 = 0;
 recursive fn PaymentData__sget_TYPE() -> i64 { PaymentData__clinit(); return PaymentData__sv_TYPE; }
-recursive fn PaymentData__sset_TYPE(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_TYPE = v; return v; }
+recursive fn PaymentData__sset_TYPE(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_TYPE = v; return v; }
 var PaymentData__sv_EXPIRATION: i64 = 0;
 recursive fn PaymentData__sget_EXPIRATION() -> i64 { PaymentData__clinit(); return PaymentData__sv_EXPIRATION; }
-recursive fn PaymentData__sset_EXPIRATION(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_EXPIRATION = v; return v; }
+recursive fn PaymentData__sset_EXPIRATION(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_EXPIRATION = v; return v; }
 var PaymentData__sv_TENDERTYPE: i64 = 0;
 recursive fn PaymentData__sget_TENDERTYPE() -> i64 { PaymentData__clinit(); return PaymentData__sv_TENDERTYPE; }
-recursive fn PaymentData__sset_TENDERTYPE(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_TENDERTYPE = v; return v; }
+recursive fn PaymentData__sset_TENDERTYPE(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_TENDERTYPE = v; return v; }
 var PaymentData__sv_TRANSACTIONTYPE: i64 = 0;
 recursive fn PaymentData__sget_TRANSACTIONTYPE() -> i64 { PaymentData__clinit(); return PaymentData__sv_TRANSACTIONTYPE; }
-recursive fn PaymentData__sset_TRANSACTIONTYPE(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_TRANSACTIONTYPE = v; return v; }
+recursive fn PaymentData__sset_TRANSACTIONTYPE(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_TRANSACTIONTYPE = v; return v; }
 var PaymentData__sv_ABA: i64 = 0;
 recursive fn PaymentData__sget_ABA() -> i64 { PaymentData__clinit(); return PaymentData__sv_ABA; }
-recursive fn PaymentData__sset_ABA(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_ABA = v; return v; }
+recursive fn PaymentData__sset_ABA(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_ABA = v; return v; }
 var PaymentData__sv_ACCOUNT: i64 = 0;
 recursive fn PaymentData__sget_ACCOUNT() -> i64 { PaymentData__clinit(); return PaymentData__sv_ACCOUNT; }
-recursive fn PaymentData__sset_ACCOUNT(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_ACCOUNT = v; return v; }
+recursive fn PaymentData__sset_ACCOUNT(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_ACCOUNT = v; return v; }
 var PaymentData__sv_ACCOUNTTYPE: i64 = 0;
 recursive fn PaymentData__sget_ACCOUNTTYPE() -> i64 { PaymentData__clinit(); return PaymentData__sv_ACCOUNTTYPE; }
-recursive fn PaymentData__sset_ACCOUNTTYPE(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_ACCOUNTTYPE = v; return v; }
+recursive fn PaymentData__sset_ACCOUNTTYPE(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_ACCOUNTTYPE = v; return v; }
 var PaymentData__sv_AUTHORIZATIONCODE: i64 = 0;
 recursive fn PaymentData__sget_AUTHORIZATIONCODE() -> i64 { PaymentData__clinit(); return PaymentData__sv_AUTHORIZATIONCODE; }
-recursive fn PaymentData__sset_AUTHORIZATIONCODE(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_AUTHORIZATIONCODE = v; return v; }
+recursive fn PaymentData__sset_AUTHORIZATIONCODE(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_AUTHORIZATIONCODE = v; return v; }
 var PaymentData__sv_CHECKNUMBER: i64 = 0;
 recursive fn PaymentData__sget_CHECKNUMBER() -> i64 { PaymentData__clinit(); return PaymentData__sv_CHECKNUMBER; }
-recursive fn PaymentData__sset_CHECKNUMBER(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_CHECKNUMBER = v; return v; }
+recursive fn PaymentData__sset_CHECKNUMBER(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_CHECKNUMBER = v; return v; }
 var PaymentData__sv_CHECKTYPE: i64 = 0;
 recursive fn PaymentData__sget_CHECKTYPE() -> i64 { PaymentData__clinit(); return PaymentData__sv_CHECKTYPE; }
-recursive fn PaymentData__sset_CHECKTYPE(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_CHECKTYPE = v; return v; }
+recursive fn PaymentData__sset_CHECKTYPE(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_CHECKTYPE = v; return v; }
 var PaymentData__sv_DRIVERSLICENSE: i64 = 0;
 recursive fn PaymentData__sget_DRIVERSLICENSE() -> i64 { PaymentData__clinit(); return PaymentData__sv_DRIVERSLICENSE; }
-recursive fn PaymentData__sset_DRIVERSLICENSE(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_DRIVERSLICENSE = v; return v; }
+recursive fn PaymentData__sset_DRIVERSLICENSE(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_DRIVERSLICENSE = v; return v; }
 var PaymentData__sv_MAGNETICINKCHECKREADER: i64 = 0;
 recursive fn PaymentData__sget_MAGNETICINKCHECKREADER() -> i64 { PaymentData__clinit(); return PaymentData__sv_MAGNETICINKCHECKREADER; }
-recursive fn PaymentData__sset_MAGNETICINKCHECKREADER(v: i64) -> i64 { PaymentData__clinit(); PaymentData__sv_MAGNETICINKCHECKREADER = v; return v; }
+recursive fn PaymentData__sset_MAGNETICINKCHECKREADER(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_MAGNETICINKCHECKREADER = v; return v; }
 recursive fn PaymentData__clinit() -> i64 {
-    if PaymentData__sinit != 0 { return 0; }
+    if jexc != 0 || PaymentData__sinit != 0 { return 0; }
     PaymentData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     PaymentData__sv_MIN = 4;
     PaymentData__sv_MAX = 19;
     PaymentData__sv_ADDNEW = jr_str("Add New Payment");
@@ -119,12 +120,14 @@ recursive fn PaymentData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PaymentData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return PaymentData__initFields(this);
 }
 recursive fn PaymentData__new_0() -> i64 {
     PaymentData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PaymentData, jsize_PaymentData);
     PaymentData__init_0(this);
     if jexc != 0 { return 0; }

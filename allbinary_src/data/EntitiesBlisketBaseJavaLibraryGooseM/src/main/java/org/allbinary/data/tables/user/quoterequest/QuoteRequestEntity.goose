@@ -19,40 +19,46 @@
 // jfield QuoteRequestEntity logUtil tableName
 var QuoteRequestEntity__sinit: i64 = 0;
 recursive fn QuoteRequestEntity__clinit() -> i64 {
-    if QuoteRequestEntity__sinit != 0 { return 0; }
+    if jexc != 0 || QuoteRequestEntity__sinit != 0 { return 0; }
     QuoteRequestEntity__sinit = 1;
     AbSqlBean__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn QuoteRequestEntity__initFields(this: i64) -> i64 {
     QuoteRequestEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     QuoteRequestEntity__uset_tableName(this, jr_str("quoterequest"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn QuoteRequestEntity__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         AbSqlBean__init_1(this, UserDbInitInfo__new_0());
         if jexc != 0 { return 0; }
         QuoteRequestEntity__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setTableName_1__hS(this, QuoteRequestEntity__uget_tableName(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn QuoteRequestEntity__new_0() -> i64 {
     QuoteRequestEntity__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_QuoteRequestEntity, jsize_QuoteRequestEntity);
     QuoteRequestEntity__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn QuoteRequestEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_values: i64 = p_values;
         loop {
             AbSqlBean__m_insert_1__hO(this, l_values);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_putF_3__hSOU(QuoteRequestEntity__uget_logUtil(this), jgetf_SUCCESS(QuoteRequestEntity__uget_commonStrings(this)), this, QuoteRequestEntity__uget_INSERT(this));
+            let jcond_N73404: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N73404) {
+                jm_putF_3__hSOS(QuoteRequestEntity__uget_logUtil(this), jgetf_SUCCESS(QuoteRequestEntity__uget_commonStrings(this)), this, QuoteRequestEntity__uget_INSERT(this));
                 if jexc != 0 { break; }
             }
             break;
@@ -60,8 +66,10 @@ recursive fn QuoteRequestEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOUU(QuoteRequestEntity__uget_logUtil(this), jgetf_FAILURE(QuoteRequestEntity__uget_commonStrings(this)), this, QuoteRequestEntity__uget_INSERT(this), l_e);
+            let jcond_N73554: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N73554) {
+                jm_put_4__hSOSO(QuoteRequestEntity__uget_logUtil(this), jgetf_FAILURE(QuoteRequestEntity__uget_commonStrings(this)), this, QuoteRequestEntity__uget_INSERT(this), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -69,6 +77,7 @@ recursive fn QuoteRequestEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64
     return 0;
 }
 recursive fn QuoteRequestEntity__m_get_2__pSI(this: i64, p_userName: i64, p_id: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userName: i64 = p_userName;
     var l_id: i64 = p_id;
         var l_row: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
@@ -87,17 +96,21 @@ recursive fn QuoteRequestEntity__m_get_2__pSI(this: i64, p_userName: i64, p_id: 
     return 0;
 }
 recursive fn QuoteRequestEntity__m_getIds_1__pS(this: i64, p_userName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userName: i64 = p_userName;
         return AbSqlBean__m_getColumnWhere_3__hSSS(this, jgetf_ID(QuoteRequestData__s_getInstance_0()), UserData__sget_USERNAME(), l_userName);
     return 0;
 }
 recursive fn QuoteRequestEntity__m_deleteWhere_2__pSS(this: i64, p_key: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
     var l_value: i64 = p_value;
         loop {
             AbSqlBean__m_deleteWhere_2__hSS(this, l_key, l_value);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N74343: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N74343) {
                 jm_putF_3__hSOS(QuoteRequestEntity__uget_logUtil(this), jgetf_SUCCESS(QuoteRequestEntity__uget_commonStrings(this)), this, jr_str("deleteWhere"));
                 if jexc != 0 { break; }
             }
@@ -106,8 +119,10 @@ recursive fn QuoteRequestEntity__m_deleteWhere_2__pSS(this: i64, p_key: i64, p_v
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(QuoteRequestEntity__uget_logUtil(this), jgetf_FAILURE(QuoteRequestEntity__uget_commonStrings(this)), this, jr_str("deleteWhere"), l_e);
+            let jcond_N74489: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N74489) {
+                jm_put_4__hSOSO(QuoteRequestEntity__uget_logUtil(this), jgetf_FAILURE(QuoteRequestEntity__uget_commonStrings(this)), this, jr_str("deleteWhere"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -115,6 +130,7 @@ recursive fn QuoteRequestEntity__m_deleteWhere_2__pSS(this: i64, p_key: i64, p_v
     return 0;
 }
 recursive fn QuoteRequestEntity__m_createTableStatement_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_quoteRequestData: i64 = QuoteRequestData__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -165,16 +181,19 @@ recursive fn QuoteRequestEntity__m_createTableStatement_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn QuoteRequestEntity__m_createTable_0(this: i64) -> i64 {
-        return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
+    if jexc != 0 { return 0; }
+        return AbSqlBean__m_createTable_1__hS(this, jm_createTableStatement_0(this));
     return 0;
 }
 recursive fn QuoteRequestEntity__m_dropTable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_result: i64 = jr_newString1(AbSqlBean__m_dropTable_0(this));
         if jexc != 0 { return 0; }
         return l_result;
     return 0;
 }
 recursive fn QuoteRequestEntity__m_update_2__pSO(this: i64, p_userName: i64, p_updatedValues: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userName: i64 = p_userName;
     var l_updatedValues: i64 = p_updatedValues;
         AbSqlBean__m_updateWhere_3__hSSO(this, UserData__sget_USERNAME(), l_userName, l_updatedValues);

@@ -19,30 +19,34 @@
 var NullHealthListener__sinit: i64 = 0;
 var NullHealthListener__sv_NULL_HEALTH_LISTENER: i64 = 0;
 recursive fn NullHealthListener__sget_NULL_HEALTH_LISTENER() -> i64 { NullHealthListener__clinit(); return NullHealthListener__sv_NULL_HEALTH_LISTENER; }
-recursive fn NullHealthListener__sset_NULL_HEALTH_LISTENER(v: i64) -> i64 { NullHealthListener__clinit(); NullHealthListener__sv_NULL_HEALTH_LISTENER = v; return v; }
+recursive fn NullHealthListener__sset_NULL_HEALTH_LISTENER(v: i64) -> i64 { NullHealthListener__clinit(); if jexc != 0 { return 0; } NullHealthListener__sv_NULL_HEALTH_LISTENER = v; return v; }
 recursive fn NullHealthListener__clinit() -> i64 {
-    if NullHealthListener__sinit != 0 { return 0; }
+    if jexc != 0 || NullHealthListener__sinit != 0 { return 0; }
     NullHealthListener__sinit = 1;
     Object__clinit();
-    NullHealthListener__sv_NULL_HEALTH_LISTENER = NullHealthListener__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = NullHealthListener__new_0(); if jexc != 0 { return 0; } NullHealthListener__sv_NULL_HEALTH_LISTENER = jv; }
     return 0;
 }
 recursive fn NullHealthListener__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NullHealthListener__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return NullHealthListener__initFields(this);
 }
 recursive fn NullHealthListener__new_0() -> i64 {
     NullHealthListener__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NullHealthListener, jsize_NullHealthListener);
     NullHealthListener__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NullHealthListener__m_onHealthChange_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

@@ -20,7 +20,7 @@
 // jabstract RectangleResourceFactoryInterface getRectangleArrayOfArrays_1
 var RectangleResourceFactoryInterface__sinit: i64 = 0;
 recursive fn RectangleResourceFactoryInterface__clinit() -> i64 {
-    if RectangleResourceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || RectangleResourceFactoryInterface__sinit != 0 { return 0; }
     RectangleResourceFactoryInterface__sinit = 1;
     return 0;
 }

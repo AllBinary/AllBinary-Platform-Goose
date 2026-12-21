@@ -20,7 +20,7 @@
 // jabstract PathFindingNodeCostInfoFactoryBaseInterface getTotalCost_3
 var PathFindingNodeCostInfoFactoryBaseInterface__sinit: i64 = 0;
 recursive fn PathFindingNodeCostInfoFactoryBaseInterface__clinit() -> i64 {
-    if PathFindingNodeCostInfoFactoryBaseInterface__sinit != 0 { return 0; }
+    if jexc != 0 || PathFindingNodeCostInfoFactoryBaseInterface__sinit != 0 { return 0; }
     PathFindingNodeCostInfoFactoryBaseInterface__sinit = 1;
     return 0;
 }

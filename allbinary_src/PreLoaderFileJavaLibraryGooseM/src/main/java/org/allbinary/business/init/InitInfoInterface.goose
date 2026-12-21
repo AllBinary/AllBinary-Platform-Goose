@@ -28,7 +28,7 @@
 // jabstract InitInfoInterface isMainPathValid_1
 var InitInfoInterface__sinit: i64 = 0;
 recursive fn InitInfoInterface__clinit() -> i64 {
-    if InitInfoInterface__sinit != 0 { return 0; }
+    if jexc != 0 || InitInfoInterface__sinit != 0 { return 0; }
     InitInfoInterface__sinit = 1;
     return 0;
 }

@@ -19,7 +19,7 @@
 // jabstract CollidableBaseBehaviorFactoryInterface createBehavior_0
 var CollidableBaseBehaviorFactoryInterface__sinit: i64 = 0;
 recursive fn CollidableBaseBehaviorFactoryInterface__clinit() -> i64 {
-    if CollidableBaseBehaviorFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || CollidableBaseBehaviorFactoryInterface__sinit != 0 { return 0; }
     CollidableBaseBehaviorFactoryInterface__sinit = 1;
     return 0;
 }

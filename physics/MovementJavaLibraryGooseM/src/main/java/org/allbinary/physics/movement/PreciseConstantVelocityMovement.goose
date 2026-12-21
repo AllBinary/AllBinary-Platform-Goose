@@ -5,9 +5,10 @@
 // jfield PreciseConstantVelocityMovement accumulatedX accumulatedY accumulatedZ factorValue
 var PreciseConstantVelocityMovement__sinit: i64 = 0;
 recursive fn PreciseConstantVelocityMovement__clinit() -> i64 {
-    if PreciseConstantVelocityMovement__sinit != 0 { return 0; }
+    if jexc != 0 || PreciseConstantVelocityMovement__sinit != 0 { return 0; }
     PreciseConstantVelocityMovement__sinit = 1;
     BasicConstantVelocityMovement__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PreciseConstantVelocityMovement__initFields(this: i64) -> i64 {
@@ -16,27 +17,32 @@ recursive fn PreciseConstantVelocityMovement__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PreciseConstantVelocityMovement__init_2(this: i64, p_basicDecimal: i64, p_velocityProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicDecimal: i64 = p_basicDecimal;
     var l_velocityProperties: i64 = p_velocityProperties;
         BasicConstantVelocityMovement__init_2(this, l_basicDecimal, l_velocityProperties);
         if jexc != 0 { return 0; }
         PreciseConstantVelocityMovement__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PreciseConstantVelocityMovement__new_2(p_basicDecimal: i64, p_velocityProperties: i64) -> i64 {
     PreciseConstantVelocityMovement__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PreciseConstantVelocityMovement, jsize_PreciseConstantVelocityMovement);
     PreciseConstantVelocityMovement__init_2(this, p_basicDecimal, p_velocityProperties);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PreciseConstantVelocityMovement__m_init_3__pOII(this: i64, p_speedBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_speedBasicDecimal: i64 = p_speedBasicDecimal;
     var l_angle: i64 = p_angle;
     var l_otherAngle: i64 = p_otherAngle;
     return 0;
 }
 recursive fn PreciseConstantVelocityMovement__m_process_1__pO(this: i64, p_layer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layer: i64 = p_layer;
         var l_mathUtil: i64 = MathUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -50,13 +56,19 @@ recursive fn PreciseConstantVelocityMovement__m_process_1__pO(this: i64, p_layer
         if jexc != 0 { return 0; }
         jm_moveDXYZ_3__hIII(l_layer, jidiv(PreciseConstantVelocityMovement__uget_accumulatedX(this), PreciseConstantVelocityMovement__uget_factorValue(this)), jidiv(PreciseConstantVelocityMovement__uget_accumulatedY(this), PreciseConstantVelocityMovement__uget_factorValue(this)), jidiv(PreciseConstantVelocityMovement__uget_accumulatedZ(this), PreciseConstantVelocityMovement__uget_factorValue(this)));
         if jexc != 0 { return 0; }
-        if jt(jb(jm_abs_1__hI(l_mathUtil, PreciseConstantVelocityMovement__uget_accumulatedX(this)) > PreciseConstantVelocityMovement__uget_factorValue(this))) {
+        let jcond_N70611: i64 = jb(jm_abs_1__hI(l_mathUtil, PreciseConstantVelocityMovement__uget_accumulatedX(this)) > PreciseConstantVelocityMovement__uget_factorValue(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70611) {
             PreciseConstantVelocityMovement__uset_accumulatedX(this, 0);
         }
-        if jt(jb(jm_abs_1__hI(l_mathUtil, PreciseConstantVelocityMovement__uget_accumulatedY(this)) > PreciseConstantVelocityMovement__uget_factorValue(this))) {
+        let jcond_N70705: i64 = jb(jm_abs_1__hI(l_mathUtil, PreciseConstantVelocityMovement__uget_accumulatedY(this)) > PreciseConstantVelocityMovement__uget_factorValue(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70705) {
             PreciseConstantVelocityMovement__uset_accumulatedY(this, 0);
         }
-        if jt(jb(jm_abs_1__hI(l_mathUtil, PreciseConstantVelocityMovement__uget_accumulatedZ(this)) > PreciseConstantVelocityMovement__uget_factorValue(this))) {
+        let jcond_N70799: i64 = jb(jm_abs_1__hI(l_mathUtil, PreciseConstantVelocityMovement__uget_accumulatedZ(this)) > PreciseConstantVelocityMovement__uget_factorValue(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70799) {
             PreciseConstantVelocityMovement__uset_accumulatedZ(this, 0);
         }
     return 0;

@@ -20,11 +20,12 @@
 var InventoryItemView__sinit: i64 = 0;
 var InventoryItemView__sv_TYPE_ID: i64 = 0;
 recursive fn InventoryItemView__sget_TYPE_ID() -> i64 { InventoryItemView__clinit(); return InventoryItemView__sv_TYPE_ID; }
-recursive fn InventoryItemView__sset_TYPE_ID(v: i64) -> i64 { InventoryItemView__clinit(); InventoryItemView__sv_TYPE_ID = v; return v; }
+recursive fn InventoryItemView__sset_TYPE_ID(v: i64) -> i64 { InventoryItemView__clinit(); if jexc != 0 { return 0; } InventoryItemView__sv_TYPE_ID = v; return v; }
 recursive fn InventoryItemView__clinit() -> i64 {
-    if InventoryItemView__sinit != 0 { return 0; }
+    if jexc != 0 || InventoryItemView__sinit != 0 { return 0; }
     InventoryItemView__sinit = 1;
     HttpStoreComponentView__clinit();
+    if jexc != 0 { return 0; }
     InventoryItemView__sv_TYPE_ID = 10;
     return 0;
 }
@@ -36,10 +37,12 @@ recursive fn InventoryItemView__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryItemView__init_1(this: i64, p_transformInfoInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
         HttpStoreComponentView__init_1(this, l_transformInfoInterface);
         if jexc != 0 { return 0; }
         InventoryItemView__initFields(this);
+        if jexc != 0 { return 0; }
         InventoryItemView__uset_request(this, jm_getRequest_0(jm_getPageContext_0(this)));
         if jexc != 0 { return 0; }
         jm_getFormData_0(this);
@@ -48,41 +51,51 @@ recursive fn InventoryItemView__init_1(this: i64, p_transformInfoInterface: i64)
 }
 recursive fn InventoryItemView__new_1(p_transformInfoInterface: i64) -> i64 {
     InventoryItemView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InventoryItemView, jsize_InventoryItemView);
     InventoryItemView__init_1(this, p_transformInfoInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InventoryItemView__init_2(this: i64, p_transformInfoInterface: i64, p_empty: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_transformInfoInterface: i64 = p_transformInfoInterface;
     var l_empty: i64 = p_empty;
         HttpStoreComponentView__init_1(this, l_transformInfoInterface);
         if jexc != 0 { return 0; }
         InventoryItemView__initFields(this);
+        if jexc != 0 { return 0; }
         InventoryItemView__uset_request(this, jm_getRequest_0(jm_getPageContext_0(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InventoryItemView__new_2(p_transformInfoInterface: i64, p_empty: i64) -> i64 {
     InventoryItemView__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InventoryItemView, jsize_InventoryItemView);
     InventoryItemView__init_2(this, p_transformInfoInterface, p_empty);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InventoryItemView__m_getTypeId_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return InventoryItemView__sget_TYPE_ID();
     return 0;
 }
 recursive fn InventoryItemView__m_getFormData_0(this: i64) -> i64 {
-        jm_setRequestHashMap_1__hU(this, jm_toHashMap_0(MultipartRequestParams__new_1(InventoryItemView__uget_request(this))));
+    if jexc != 0 { return 0; }
+        jm_setRequestHashMap_1__hO(this, jm_toHashMap_0(MultipartRequestParams__new_1(InventoryItemView__uget_request(this))));
         if jexc != 0 { return 0; }
         var l_imageFileItemObject: i64 = jm_get_1__hS(jm_getRequestHashMap_0(this), jgetf_IMAGE(InventoryItemView__uget_basicItemData(this)));
         if jexc != 0 { return 0; }
-        if jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject)) {
+        let jcond_N75759: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N75759) {
             var l_fileItem: i64 = l_imageFileItemObject;
-            if jt(jb(jt(jb(l_fileItem != 0)) && jt(jb(jm_getSize_0(l_fileItem) > 1)))) {
-                InventoryItemView__uset_imageFileName(this, jm_generateFileName_1__hS(HttpRequestUtil__s_getInstance_0(), jm_getName_0(l_fileItem)));
+            let jcond_N75857: i64 = jb(jt(jb(l_fileItem != 0)) && jt(/* junknown GREATER */ jb(jm_getSize_0(l_fileItem) > 1)));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N75857) {
+                InventoryItemView__uset_imageFileName(this, jm_generateFileName_1__hU(HttpRequestUtil__s_getInstance_0(), jm_getName_0(l_fileItem)));
                 if jexc != 0 { return 0; }
                 var l_pathData: i64 = AbPathData__s_getInstance_0();
                 if jexc != 0 { return 0; }
@@ -92,7 +105,9 @@ recursive fn InventoryItemView__m_getFormData_0(this: i64) -> i64 {
                 if jexc != 0 { return 0; }
                 InventoryItemView__uset_imageFileName(this, jm_getWithoutExtension_1__hS(l_pathUtil, InventoryItemView__uget_imageFileName(this)));
                 if jexc != 0 { return 0; }
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+                let jcond_N76250: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { return 0; }
+                if jt(jcond_N76250) {
                     var l_stringBuffer: i64 = StringMaker__new_0();
                     if jexc != 0 { return 0; }
                     jm_append_1__hS(l_stringBuffer, jr_str("Uploaded File Data: "));
@@ -113,6 +128,7 @@ recursive fn InventoryItemView__m_getFormData_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryItemView__m_addDomNodeInterfaces_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_vector: i64 = BasicArrayListD__new_0();
         if jexc != 0 { return 0; }
         var l_downloadableItem: i64 = 0;
@@ -120,14 +136,14 @@ recursive fn InventoryItemView__m_addDomNodeInterfaces_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N76619 = true;
+            var jfirst_N76818 = true;
             loop {
-                if !jfirst_N76619 {
+                if !jfirst_N76818 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N76619 = false;
+                jfirst_N76818 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_downloadableItem = jm_get_1__hI(InventoryItemView__uget_downloadableItemVector(this), l_index);
+            jasg(l_downloadableItem, jm_get_1__hI(InventoryItemView__uget_downloadableItemVector(this), l_index));
             if jexc != 0 { break; }
             jm_add_1__hO(l_vector, DownloadableItemView__new_1(l_downloadableItem));
             if jexc != 0 { break; }
@@ -139,21 +155,25 @@ recursive fn InventoryItemView__m_addDomNodeInterfaces_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryItemView__m_getItemInterface_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return InventoryItemView__uget_itemInterface(this);
     return 0;
 }
 recursive fn InventoryItemView__m_view_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_addDomNodeInterfaces_0(this);
             if jexc != 0 { break; }
-            return HttpStoreComponentView__m_view_0(this);
+            if true { let jrv: i64 = HttpStoreComponentView__m_view_0(this); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(InventoryItemView__uget_logUtil(this), jgetf_EXCEPTION(InventoryItemView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
+            let jcond_N77210: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N77210) {
+                jm_put_4__hSOSO(InventoryItemView__uget_logUtil(this), jgetf_EXCEPTION(InventoryItemView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);
@@ -163,23 +183,27 @@ recursive fn InventoryItemView__m_view_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryItemView__m_processImageFiles_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_set: i64 = jm_keySet_0(jm_getRequestHashMap_0(this));
         if jexc != 0 { return 0; }
         var l_fieldNameArray: i64 = jm_toArray_0(l_set);
         if jexc != 0 { return 0; }
         var l_size: i64 = jr_alen(l_fieldNameArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N77318 = true;
+            var jfirst_N77605 = true;
             loop {
-                if !jfirst_N77318 {
+                if !jfirst_N77605 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77318 = false;
+                jfirst_N77605 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_fieldName: i64 = jr_aget(l_fieldNameArray, l_index);
             if jexc != 0 { break; }
-            if jt(jb(jm_compareTo_1__hS(l_fieldName, jgetf_IMAGE(InventoryItemView__uget_basicItemData(this))) == 0)) {
+            let jcond_N77683: i64 = jb(jm_compareTo_1__hS(l_fieldName, jgetf_IMAGE(InventoryItemView__uget_basicItemData(this))) == 0);
+            if jexc != 0 { break; }
+            if jt(jcond_N77683) {
                 var l_storeFrontInterface: i64 = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)));
                 if jexc != 0 { break; }
                 var l_inventoryUploadMediaUtil: i64 = InventoryUploadMediaUtil__new_2(l_storeFrontInterface, InventoryItemView__uget_itemInterface(this));
@@ -195,11 +219,13 @@ recursive fn InventoryItemView__m_processImageFiles_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InventoryItemView__m_setRequestHashMap_1__pO(this: i64, p_requestHashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_requestHashMap: i64 = p_requestHashMap;
         InventoryItemView__uset_requestHashMap(this, l_requestHashMap);
     return 0;
 }
 recursive fn InventoryItemView__m_getRequestHashMap_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return InventoryItemView__uget_requestHashMap(this);
     return 0;
 }

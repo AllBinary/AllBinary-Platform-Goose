@@ -19,25 +19,22 @@
 // jfield HitPointGameObject damaged closeDeath HP_LABEL IS_DAMAGED_LABEL IS_CLOSE_DEATH_LABEL
 var HitPointGameObject__sinit: i64 = 0;
 recursive fn HitPointGameObject__clinit() -> i64 {
-    if HitPointGameObject__sinit != 0 { return 0; }
+    if jexc != 0 || HitPointGameObject__sinit != 0 { return 0; }
     HitPointGameObject__sinit = 1;
     MeteredGameObject__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HitPointGameObject__initFields(this: i64) -> i64 {
     HitPointGameObject__uset_damaged(this, 0);
-    if jexc != 0 { return 0; }
     HitPointGameObject__uset_closeDeath(this, 0);
-    if jexc != 0 { return 0; }
     HitPointGameObject__uset_HP_LABEL(this, jr_str("HP: "));
-    if jexc != 0 { return 0; }
     HitPointGameObject__uset_IS_DAMAGED_LABEL(this, jr_str("isDamaged: "));
-    if jexc != 0 { return 0; }
     HitPointGameObject__uset_IS_CLOSE_DEATH_LABEL(this, jr_str("isCloseDeath: "));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HitPointGameObject__init_4(this: i64, p_bufferedImage: i64, p_minX: i64, p_maxX: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_minX: i64 = p_minX;
     var l_maxX: i64 = p_maxX;
@@ -45,14 +42,19 @@ recursive fn HitPointGameObject__init_4(this: i64, p_bufferedImage: i64, p_minX:
         MeteredGameObject__init_4(this, l_bufferedImage, l_minX, l_maxX, l_y);
         if jexc != 0 { return 0; }
         HitPointGameObject__initFields(this);
-        if jt(jb(jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji(jr_alen(l_bufferedImage) - 1)))) < jf(jd(1.0)))) {
+        if jexc != 0 { return 0; }
+        let jcond_N67063: i64 = jb(jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji(jr_alen(l_bufferedImage) - 1)))) < jf(jd(1.0)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67063) {
             jm_setDamaged_1__hZ(this, 1);
             if jexc != 0 { return 0; }
         } else {
             jm_setDamaged_1__hZ(this, 0);
             if jexc != 0 { return 0; }
         }
-        if jt(jb(jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji(jr_alen(l_bufferedImage) - 1)))) > jf(jd(0.25)))) {
+        let jcond_N67209: i64 = jb(jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji(jr_alen(l_bufferedImage) - 1)))) > jf(jd(0.25)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67209) {
             HitPointGameObject__uset_closeDeath(this, 0);
         } else {
             HitPointGameObject__uset_closeDeath(this, 1);
@@ -61,14 +63,18 @@ recursive fn HitPointGameObject__init_4(this: i64, p_bufferedImage: i64, p_minX:
 }
 recursive fn HitPointGameObject__new_4(p_bufferedImage: i64, p_minX: i64, p_maxX: i64, p_y: i64) -> i64 {
     HitPointGameObject__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HitPointGameObject, jsize_HitPointGameObject);
     HitPointGameObject__init_4(this, p_bufferedImage, p_minX, p_maxX, p_y);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HitPointGameObject__m_isMoreThan_1__pD(this: i64, p_aFloat: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_aFloat: i64 = p_aFloat;
-        if jt(jb(jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji(jr_alen(jm_getRatios_0(this)) - 1)))) > jf(l_aFloat))) {
+        let jcond_N67468: i64 = jb(jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji(jr_alen(jm_getRatios_0(this)) - 1)))) > jf(l_aFloat));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67468) {
             return 1;
         } else {
             return 0;
@@ -76,24 +82,29 @@ recursive fn HitPointGameObject__m_isMoreThan_1__pD(this: i64, p_aFloat: i64) ->
     return 0;
 }
 recursive fn HitPointGameObject__m_isCloseDeath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HitPointGameObject__uget_closeDeath(this);
     return 0;
 }
 recursive fn HitPointGameObject__m_setCloseDeath_1__pZ(this: i64, p_closeDeath: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_closeDeath: i64 = p_closeDeath;
         HitPointGameObject__uset_closeDeath(this, l_closeDeath);
     return 0;
 }
 recursive fn HitPointGameObject__m_isDamaged_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HitPointGameObject__uget_damaged(this);
     return 0;
 }
 recursive fn HitPointGameObject__m_setDamaged_1__pZ(this: i64, p_damaged: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_damaged: i64 = p_damaged;
         HitPointGameObject__uset_damaged(this, l_damaged);
     return 0;
 }
 recursive fn HitPointGameObject__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();

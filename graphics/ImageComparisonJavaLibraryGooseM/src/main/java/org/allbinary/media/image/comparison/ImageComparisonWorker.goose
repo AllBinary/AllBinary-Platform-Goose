@@ -19,9 +19,10 @@
 // jfield ImageComparisonWorker logUtil commonStrings bufferedImageVector imageComparatorConstraintsInterface imageComparator running index2
 var ImageComparisonWorker__sinit: i64 = 0;
 recursive fn ImageComparisonWorker__clinit() -> i64 {
-    if ImageComparisonWorker__sinit != 0 { return 0; }
+    if jexc != 0 || ImageComparisonWorker__sinit != 0 { return 0; }
     ImageComparisonWorker__sinit = 1;
     BasicEventHandler__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageComparisonWorker__initFields(this: i64) -> i64 {
@@ -34,10 +35,12 @@ recursive fn ImageComparisonWorker__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageComparisonWorker__init_1(this: i64, p_imageComparatorConstraintsInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageComparatorConstraintsInterface: i64 = p_imageComparatorConstraintsInterface;
     BasicEventHandler__init_0(this);
     if jexc != 0 { return 0; }
     ImageComparisonWorker__initFields(this);
+    if jexc != 0 { return 0; }
         ImageComparisonWorker__uset_imageComparatorConstraintsInterface(this, l_imageComparatorConstraintsInterface);
         ImageComparisonWorker__uset_imageComparator(this, ImageComparator__new_1(l_imageComparatorConstraintsInterface));
         if jexc != 0 { return 0; }
@@ -45,37 +48,45 @@ recursive fn ImageComparisonWorker__init_1(this: i64, p_imageComparatorConstrain
 }
 recursive fn ImageComparisonWorker__new_1(p_imageComparatorConstraintsInterface: i64) -> i64 {
     ImageComparisonWorker__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageComparisonWorker, jsize_ImageComparisonWorker);
     ImageComparisonWorker__init_1(this, p_imageComparatorConstraintsInterface);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageComparisonWorker__m_isRunning_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageComparisonWorker__uget_running(this);
     return 0;
 }
 recursive fn ImageComparisonWorker__m_setRunning_1__pZ(this: i64, p_running: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_running: i64 = p_running;
         ImageComparisonWorker__uset_running(this, l_running);
     return 0;
 }
 recursive fn ImageComparisonWorker__m_onCaptureEvent_1__pO(this: i64, p_capturedImageWorkerResultsEvent: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_capturedImageWorkerResultsEvent: i64 = p_capturedImageWorkerResultsEvent;
         jm_add_1__hO(ImageComparisonWorker__uget_bufferedImageVector(this), l_capturedImageWorkerResultsEvent);
         if jexc != 0 { return 0; }
-        if jt(jb(jm_size_0(ImageComparisonWorker__uget_bufferedImageVector(this)) > 1)) {
+        let jcond_N70329: i64 = jb(jm_size_0(ImageComparisonWorker__uget_bufferedImageVector(this)) > 1);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70329) {
             jm_run_0(this);
             if jexc != 0 { return 0; }
         }
     return 0;
 }
 recursive fn ImageComparisonWorker__m_onEvent_1__pO(this: i64, p_allBinaryEventObject: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_allBinaryEventObject: i64 = p_allBinaryEventObject;
         jm_onCaptureEvent_1__hO(this, l_allBinaryEventObject);
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageComparisonWorker__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jgetf_START(ImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
             if jexc != 0 { break; }
@@ -85,15 +96,19 @@ recursive fn ImageComparisonWorker__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_setStartTimeTNT_0(l_timeHelper);
             if jexc != 0 { break; }
-            if jt(jm_isFrameAllowed_1__hI(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), ImageComparisonWorker__uget_index2(this))) {
+            let jcond_N70739: i64 = jm_isFrameAllowed_1__hI(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), ImageComparisonWorker__uget_index2(this));
+            if jexc != 0 { break; }
+            if jt(jcond_N70739) {
                 var l_capturedImageWorkerResultsEvent: i64 = jr_newArray(2);
                 if jexc != 0 { break; }
                 jr_aset(l_capturedImageWorkerResultsEvent, 0, jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 0));
                 if jexc != 0 { break; }
                 jr_aset(l_capturedImageWorkerResultsEvent, 1, jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 1));
                 if jexc != 0 { break; }
-                if jt(jb(jt(jm_isImageValid_1__hU(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)))) && jt(jm_isImageValid_1__hU(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)))))) {
-                    var l_imageComparisonResult: i64 = jm_compare_5__hUUUUI(ImageComparisonWorker__uget_imageComparator(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), 0);
+                let jcond_N71010: i64 = jb(jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)))) && jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)))));
+                if jexc != 0 { break; }
+                if jt(jcond_N71010) {
+                    var l_imageComparisonResult: i64 = jm_compare_5__hOOOOI(ImageComparisonWorker__uget_imageComparator(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), 0);
                     if jexc != 0 { break; }
                     var l_frame: i64 = jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1));
                     if jexc != 0 { break; }
@@ -103,14 +118,14 @@ recursive fn ImageComparisonWorker__m_run_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     jm_fireEvent_1__hO(this, ImageComparisonResultsEvent__new_2(this, l_imageComparisonResult));
                     if jexc != 0 { break; }
-                    jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hO(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Image Comparison Result: ")), jm_toString_0(l_imageComparisonResult)), jr_str(" for frame: ")), l_frame)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
+                    jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Image Comparison Result: ")), jm_toString_0(l_imageComparisonResult)), jr_str(" for frame: ")), jm_longValue_0(l_frame))), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 } else {
                     jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jr_str("An Image Was Not Valid: Image Worker Event Processing terminated"), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
             }
-            jm_removeAt_1(ImageComparisonWorker__uget_bufferedImageVector(this), 0);
+            jm_remove_1__hO(ImageComparisonWorker__uget_bufferedImageVector(this), Integer__s_valueOf_1(0));
             if jexc != 0 { break; }
             ImageComparisonWorker__uset_index2(this, ji(ImageComparisonWorker__uget_index2(this) + 1));
             var l_message: i64 = jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Frame: ")), ImageComparisonWorker__uget_index2(this)), jgetf_ELAPSED(CommonLabels__s_getInstance_0())), jm_getElapsedTNT_0(l_timeHelper)));
@@ -126,7 +141,7 @@ recursive fn ImageComparisonWorker__m_run_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(ImageComparisonWorker__uget_logUtil(this), jgetf_EXCEPTION(ImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(ImageComparisonWorker__uget_logUtil(this), jgetf_EXCEPTION(ImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

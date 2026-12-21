@@ -19,19 +19,22 @@
 // jfield ColorCacheable key color
 var ColorCacheable__sinit: i64 = 0;
 recursive fn ColorCacheable__clinit() -> i64 {
-    if ColorCacheable__sinit != 0 { return 0; }
+    if jexc != 0 || ColorCacheable__sinit != 0 { return 0; }
     ColorCacheable__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ColorCacheable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ColorCacheable__init_1(this: i64, p_key: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ColorCacheable__initFields(this);
+    if jexc != 0 { return 0; }
         ColorCacheable__uset_key(this, l_key);
         ColorCacheable__uset_color(this, Color__new_1(jm_intValue_0((l_key))));
         if jexc != 0 { return 0; }
@@ -39,20 +42,24 @@ recursive fn ColorCacheable__init_1(this: i64, p_key: i64) -> i64 {
 }
 recursive fn ColorCacheable__new_1(p_key: i64) -> i64 {
     ColorCacheable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ColorCacheable, jsize_ColorCacheable);
     ColorCacheable__init_1(this, p_key);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ColorCacheable__m_getKey_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ColorCacheable__uget_key(this);
     return 0;
 }
 recursive fn ColorCacheable__m_getColor_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ColorCacheable__uget_color(this);
     return 0;
 }
 recursive fn ColorCacheable__m_setColor_1__pO(this: i64, p_color: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_color: i64 = p_color;
         ColorCacheable__uset_color(this, l_color);
     return 0;

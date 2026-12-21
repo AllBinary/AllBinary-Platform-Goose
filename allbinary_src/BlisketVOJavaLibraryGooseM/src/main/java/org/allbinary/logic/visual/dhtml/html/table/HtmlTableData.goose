@@ -20,12 +20,13 @@
 var HtmlTableData__sinit: i64 = 0;
 var HtmlTableData__sv_instance: i64 = 0;
 recursive fn HtmlTableData__sget_instance() -> i64 { HtmlTableData__clinit(); return HtmlTableData__sv_instance; }
-recursive fn HtmlTableData__sset_instance(v: i64) -> i64 { HtmlTableData__clinit(); HtmlTableData__sv_instance = v; return v; }
+recursive fn HtmlTableData__sset_instance(v: i64) -> i64 { HtmlTableData__clinit(); if jexc != 0 { return 0; } HtmlTableData__sv_instance = v; return v; }
 recursive fn HtmlTableData__clinit() -> i64 {
-    if HtmlTableData__sinit != 0 { return 0; }
+    if jexc != 0 || HtmlTableData__sinit != 0 { return 0; }
     HtmlTableData__sinit = 1;
     Object__clinit();
-    HtmlTableData__sv_instance = HtmlTableData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = HtmlTableData__new_0(); if jexc != 0 { return 0; } HtmlTableData__sv_instance = jv; }
     return 0;
 }
 recursive fn HtmlTableData__initFields(this: i64) -> i64 {
@@ -34,34 +35,26 @@ recursive fn HtmlTableData__initFields(this: i64) -> i64 {
     HtmlTableData__uset_RIGHT(this, jgetf_RIGHT(CommonStrings__s_getInstance_0()));
     if jexc != 0 { return 0; }
     HtmlTableData__uset_NONE(this, jr_str("none"));
-    if jexc != 0 { return 0; }
     HtmlTableData__uset_TOP(this, jr_str("top"));
-    if jexc != 0 { return 0; }
     HtmlTableData__uset_BOTTOM(this, jr_str("bottom"));
-    if jexc != 0 { return 0; }
     HtmlTableData__uset_TOPBOT(this, jr_str("topbot"));
-    if jexc != 0 { return 0; }
     HtmlTableData__uset_SIDES(this, jr_str("sides"));
-    if jexc != 0 { return 0; }
     HtmlTableData__uset_ALL(this, jr_str("all"));
-    if jexc != 0 { return 0; }
     HtmlTableData__uset_BORDERED(this, jr_str("border"));
-    if jexc != 0 { return 0; }
     HtmlTableData__uset_BASIC(this, jr_str("basic"));
-    if jexc != 0 { return 0; }
     HtmlTableData__uset_ROWS(this, jr_str("rows"));
-    if jexc != 0 { return 0; }
     HtmlTableData__uset_FRAMES(this, jr_arrayOf([HtmlTableData__uget_NONE(this), HtmlTableData__uget_TOP(this), HtmlTableData__uget_BOTTOM(this), HtmlTableData__uget_TOPBOT(this), HtmlTableData__uget_SIDES(this), HtmlTableData__uget_ALL(this), HtmlTableData__uget_BORDERED(this)]));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlTableData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return HtmlTableData__initFields(this);
 }
 recursive fn HtmlTableData__new_0() -> i64 {
     HtmlTableData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HtmlTableData, jsize_HtmlTableData);
     HtmlTableData__init_0(this);
     if jexc != 0 { return 0; }
@@ -69,6 +62,7 @@ recursive fn HtmlTableData__new_0() -> i64 {
 }
 recursive fn HtmlTableData__s_getInstance_0() -> i64 {
     HtmlTableData__clinit();
+    if jexc != 0 { return 0; }
         return HtmlTableData__sget_instance();
     return 0;
 }

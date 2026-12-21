@@ -19,26 +19,27 @@
 var NameSpaceRequestParamData__sinit: i64 = 0;
 var NameSpaceRequestParamData__sv_NAME: i64 = 0;
 recursive fn NameSpaceRequestParamData__sget_NAME() -> i64 { NameSpaceRequestParamData__clinit(); return NameSpaceRequestParamData__sv_NAME; }
-recursive fn NameSpaceRequestParamData__sset_NAME(v: i64) -> i64 { NameSpaceRequestParamData__clinit(); NameSpaceRequestParamData__sv_NAME = v; return v; }
+recursive fn NameSpaceRequestParamData__sset_NAME(v: i64) -> i64 { NameSpaceRequestParamData__clinit(); if jexc != 0 { return 0; } NameSpaceRequestParamData__sv_NAME = v; return v; }
 var NameSpaceRequestParamData__sv_VALUE: i64 = 0;
 recursive fn NameSpaceRequestParamData__sget_VALUE() -> i64 { NameSpaceRequestParamData__clinit(); return NameSpaceRequestParamData__sv_VALUE; }
-recursive fn NameSpaceRequestParamData__sset_VALUE(v: i64) -> i64 { NameSpaceRequestParamData__clinit(); NameSpaceRequestParamData__sv_VALUE = v; return v; }
+recursive fn NameSpaceRequestParamData__sset_VALUE(v: i64) -> i64 { NameSpaceRequestParamData__clinit(); if jexc != 0 { return 0; } NameSpaceRequestParamData__sv_VALUE = v; return v; }
 var NameSpaceRequestParamData__sv_PROPERTIES: i64 = 0;
 recursive fn NameSpaceRequestParamData__sget_PROPERTIES() -> i64 { NameSpaceRequestParamData__clinit(); return NameSpaceRequestParamData__sv_PROPERTIES; }
-recursive fn NameSpaceRequestParamData__sset_PROPERTIES(v: i64) -> i64 { NameSpaceRequestParamData__clinit(); NameSpaceRequestParamData__sv_PROPERTIES = v; return v; }
+recursive fn NameSpaceRequestParamData__sset_PROPERTIES(v: i64) -> i64 { NameSpaceRequestParamData__clinit(); if jexc != 0 { return 0; } NameSpaceRequestParamData__sv_PROPERTIES = v; return v; }
 var NameSpaceRequestParamData__sv_SEP: i64 = 0;
 recursive fn NameSpaceRequestParamData__sget_SEP() -> i64 { NameSpaceRequestParamData__clinit(); return NameSpaceRequestParamData__sv_SEP; }
-recursive fn NameSpaceRequestParamData__sset_SEP(v: i64) -> i64 { NameSpaceRequestParamData__clinit(); NameSpaceRequestParamData__sv_SEP = v; return v; }
+recursive fn NameSpaceRequestParamData__sset_SEP(v: i64) -> i64 { NameSpaceRequestParamData__clinit(); if jexc != 0 { return 0; } NameSpaceRequestParamData__sv_SEP = v; return v; }
 var NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR: i64 = 0;
 recursive fn NameSpaceRequestParamData__sget_PROPERTIESSEPARATOR() -> i64 { NameSpaceRequestParamData__clinit(); return NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR; }
-recursive fn NameSpaceRequestParamData__sset_PROPERTIESSEPARATOR(v: i64) -> i64 { NameSpaceRequestParamData__clinit(); NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR = v; return v; }
+recursive fn NameSpaceRequestParamData__sset_PROPERTIESSEPARATOR(v: i64) -> i64 { NameSpaceRequestParamData__clinit(); if jexc != 0 { return 0; } NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR = v; return v; }
 var NameSpaceRequestParamData__sv_DOCUMENT: i64 = 0;
 recursive fn NameSpaceRequestParamData__sget_DOCUMENT() -> i64 { NameSpaceRequestParamData__clinit(); return NameSpaceRequestParamData__sv_DOCUMENT; }
-recursive fn NameSpaceRequestParamData__sset_DOCUMENT(v: i64) -> i64 { NameSpaceRequestParamData__clinit(); NameSpaceRequestParamData__sv_DOCUMENT = v; return v; }
+recursive fn NameSpaceRequestParamData__sset_DOCUMENT(v: i64) -> i64 { NameSpaceRequestParamData__clinit(); if jexc != 0 { return 0; } NameSpaceRequestParamData__sv_DOCUMENT = v; return v; }
 recursive fn NameSpaceRequestParamData__clinit() -> i64 {
-    if NameSpaceRequestParamData__sinit != 0 { return 0; }
+    if jexc != 0 || NameSpaceRequestParamData__sinit != 0 { return 0; }
     NameSpaceRequestParamData__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     NameSpaceRequestParamData__sv_NAME = jr_str("NAMESPACE_REQUESTDATA_NAME");
     NameSpaceRequestParamData__sv_VALUE = jr_str("INPUT_VALUE");
     NameSpaceRequestParamData__sv_PROPERTIES = jr_str("_PROPERTIES_");
@@ -51,13 +52,16 @@ recursive fn NameSpaceRequestParamData__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NameSpaceRequestParamData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     NameSpaceRequestParamData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NameSpaceRequestParamData__new_0() -> i64 {
     NameSpaceRequestParamData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NameSpaceRequestParamData, jsize_NameSpaceRequestParamData);
     NameSpaceRequestParamData__init_0(this);
     if jexc != 0 { return 0; }

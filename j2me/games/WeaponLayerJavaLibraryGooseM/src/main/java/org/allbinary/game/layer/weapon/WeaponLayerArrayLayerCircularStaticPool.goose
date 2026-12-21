@@ -20,17 +20,17 @@
 var WeaponLayerArrayLayerCircularStaticPool__sinit: i64 = 0;
 var WeaponLayerArrayLayerCircularStaticPool__sv_instance: i64 = 0;
 recursive fn WeaponLayerArrayLayerCircularStaticPool__sget_instance() -> i64 { WeaponLayerArrayLayerCircularStaticPool__clinit(); return WeaponLayerArrayLayerCircularStaticPool__sv_instance; }
-recursive fn WeaponLayerArrayLayerCircularStaticPool__sset_instance(v: i64) -> i64 { WeaponLayerArrayLayerCircularStaticPool__clinit(); WeaponLayerArrayLayerCircularStaticPool__sv_instance = v; return v; }
+recursive fn WeaponLayerArrayLayerCircularStaticPool__sset_instance(v: i64) -> i64 { WeaponLayerArrayLayerCircularStaticPool__clinit(); if jexc != 0 { return 0; } WeaponLayerArrayLayerCircularStaticPool__sv_instance = v; return v; }
 recursive fn WeaponLayerArrayLayerCircularStaticPool__clinit() -> i64 {
-    if WeaponLayerArrayLayerCircularStaticPool__sinit != 0 { return 0; }
+    if jexc != 0 || WeaponLayerArrayLayerCircularStaticPool__sinit != 0 { return 0; }
     WeaponLayerArrayLayerCircularStaticPool__sinit = 1;
     Object__clinit();
-    WeaponLayerArrayLayerCircularStaticPool__sv_instance = WeaponLayerArrayLayerCircularStaticPool__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = WeaponLayerArrayLayerCircularStaticPool__new_0(); if jexc != 0 { return 0; } WeaponLayerArrayLayerCircularStaticPool__sv_instance = jv; }
     return 0;
 }
 recursive fn WeaponLayerArrayLayerCircularStaticPool__initFields(this: i64) -> i64 {
     WeaponLayerArrayLayerCircularStaticPool__uset_MAX(this, 5);
-    if jexc != 0 { return 0; }
     WeaponLayerArrayLayerCircularStaticPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)));
     if jexc != 0 { return 0; }
     WeaponLayerArrayLayerCircularStaticPool__uset_WEAPONLAYER_ARRAY(this, jr_newArray(ji(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this) * 2)));
@@ -42,12 +42,14 @@ recursive fn WeaponLayerArrayLayerCircularStaticPool__initFields(this: i64) -> i
     return 0;
 }
 recursive fn WeaponLayerArrayLayerCircularStaticPool__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return WeaponLayerArrayLayerCircularStaticPool__initFields(this);
 }
 recursive fn WeaponLayerArrayLayerCircularStaticPool__new_0() -> i64 {
     WeaponLayerArrayLayerCircularStaticPool__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_WeaponLayerArrayLayerCircularStaticPool, jsize_WeaponLayerArrayLayerCircularStaticPool);
     WeaponLayerArrayLayerCircularStaticPool__init_0(this);
     if jexc != 0 { return 0; }
@@ -55,18 +57,20 @@ recursive fn WeaponLayerArrayLayerCircularStaticPool__new_0() -> i64 {
 }
 recursive fn WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0() -> i64 {
     WeaponLayerArrayLayerCircularStaticPool__clinit();
+    if jexc != 0 { return 0; }
         return WeaponLayerArrayLayerCircularStaticPool__sget_instance();
     return 0;
 }
 recursive fn WeaponLayerArrayLayerCircularStaticPool__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72138 = true;
+            var jfirst_N72174 = true;
             loop {
-                if !jfirst_N72138 {
+                if !jfirst_N72174 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72138 = false;
+                jfirst_N72174 = false;
                 if !jt(jb(l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))) { break; }
             jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(1));
             if jexc != 0 { break; }
@@ -83,6 +87,7 @@ recursive fn WeaponLayerArrayLayerCircularStaticPool__m_init_0(this: i64) -> i64
     return 0;
 }
 recursive fn WeaponLayerArrayLayerCircularStaticPool__m_getWeaponLayerArrays_1__pI(this: i64, p_size: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_size: i64 = p_size;
         if jt(jb(l_size == 1)) {
             return WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this);
@@ -96,6 +101,7 @@ recursive fn WeaponLayerArrayLayerCircularStaticPool__m_getWeaponLayerArrays_1__
     return 0;
 }
 recursive fn WeaponLayerArrayLayerCircularStaticPool__m_getInstanceArray_1__pI(this: i64, p_size: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_size: i64 = p_size;
         var l_weaponLayerArray: i64 = jr_aget(jm_getWeaponLayerArrays_1__hI(this, l_size), jm_getIndex_0(WeaponLayerArrayLayerCircularStaticPool__uget_circularIndexUtil(this)));
         if jexc != 0 { return 0; }

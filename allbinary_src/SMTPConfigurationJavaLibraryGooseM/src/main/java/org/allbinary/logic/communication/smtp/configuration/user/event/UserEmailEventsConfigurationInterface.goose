@@ -21,7 +21,7 @@
 // jabstract UserEmailEventsConfigurationInterface getEventListener_3
 var UserEmailEventsConfigurationInterface__sinit: i64 = 0;
 recursive fn UserEmailEventsConfigurationInterface__clinit() -> i64 {
-    if UserEmailEventsConfigurationInterface__sinit != 0 { return 0; }
+    if jexc != 0 || UserEmailEventsConfigurationInterface__sinit != 0 { return 0; }
     UserEmailEventsConfigurationInterface__sinit = 1;
     return 0;
 }

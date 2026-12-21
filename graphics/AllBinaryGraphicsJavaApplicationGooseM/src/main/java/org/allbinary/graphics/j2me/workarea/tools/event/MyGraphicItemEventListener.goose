@@ -23,7 +23,7 @@
 // jabstract MyGraphicItemEventListener deselect_1
 var MyGraphicItemEventListener__sinit: i64 = 0;
 recursive fn MyGraphicItemEventListener__clinit() -> i64 {
-    if MyGraphicItemEventListener__sinit != 0 { return 0; }
+    if jexc != 0 || MyGraphicItemEventListener__sinit != 0 { return 0; }
     MyGraphicItemEventListener__sinit = 1;
     return 0;
 }

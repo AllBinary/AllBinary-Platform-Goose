@@ -18,27 +18,31 @@
 // jclass TouchButtonAndroidResources extends Init
 var TouchButtonAndroidResources__sinit: i64 = 0;
 recursive fn TouchButtonAndroidResources__clinit() -> i64 {
-    if TouchButtonAndroidResources__sinit != 0 { return 0; }
+    if jexc != 0 || TouchButtonAndroidResources__sinit != 0 { return 0; }
     TouchButtonAndroidResources__sinit = 1;
     Init__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButtonAndroidResources__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TouchButtonAndroidResources__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Init__init_0(this);
     if jexc != 0 { return 0; }
     return TouchButtonAndroidResources__initFields(this);
 }
 recursive fn TouchButtonAndroidResources__new_0() -> i64 {
     TouchButtonAndroidResources__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TouchButtonAndroidResources, jsize_TouchButtonAndroidResources);
     TouchButtonAndroidResources__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TouchButtonAndroidResources__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_resourceUtil: i64 = ResourceUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_androidResources: i64 = AndroidResources__s_getInstance_0();
@@ -47,7 +51,9 @@ recursive fn TouchButtonAndroidResources__m_init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_RESOURCE_ARRAY: i64 = jr_newArray(jr_alen(l_RESOURCE_STRING_ARRAY));
         if jexc != 0 { return 0; }
-        if jt(jb(jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0()) == 128)) {
+        let jcond_N69426: i64 = jb(jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0()) == 128);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N69426) {
             jr_aset(l_RESOURCE_ARRAY, 0, jgetf_touch_button_128_by_128(jgetf_raw(l_androidResources)));
             if jexc != 0 { return 0; }
             jr_aset(l_RESOURCE_ARRAY, 1, jgetf_touch_button_generic_action_128_by_128(jgetf_raw(l_androidResources)));
@@ -66,8 +72,10 @@ recursive fn TouchButtonAndroidResources__m_init_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             jr_aset(l_RESOURCE_ARRAY, 8, jgetf_touch_button_strafe_right_arrow_128_by_128(jgetf_raw(l_androidResources)));
             if jexc != 0 { return 0; }
-            if jt(jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))) {
-                jm_addResource_2__hSU(l_resourceUtil, jgetf_HINT(jr_aget(l_RESOURCE_STRING_ARRAY, 2)), Integer__s_valueOf_1__hI(jgetf_ouya_o(jgetf_raw(l_androidResources))));
+            let jcond_N70583: i64 = jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70583) {
+                jm_addResource_2__hSO(l_resourceUtil, jgetf_HINT(jr_aget(l_RESOURCE_STRING_ARRAY, 2)), Integer__s_valueOf_1__hI(jgetf_ouya_o(jgetf_raw(l_androidResources))));
                 if jexc != 0 { return 0; }
             }
         } else {
@@ -92,14 +100,14 @@ recursive fn TouchButtonAndroidResources__m_init_0(this: i64) -> i64 {
         }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70449 = true;
+            var jfirst_N70748 = true;
             loop {
-                if !jfirst_N70449 {
+                if !jfirst_N70748 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70449 = false;
-                if !jt(jb(l_index < jr_alen(l_RESOURCE_ARRAY))) { break; }
-            jm_addResource_2__hSU(l_resourceUtil, jgetf_RESOURCE(jr_aget(l_RESOURCE_STRING_ARRAY, l_index)), Integer__s_valueOf_1__hI(jr_aget(l_RESOURCE_ARRAY, l_index)));
+                jfirst_N70748 = false;
+                let jcond_N70867: i64 = jb(l_index < jr_alen(l_RESOURCE_ARRAY)); if jexc != 0 || !jt(jcond_N70867) { break; }
+            jm_addResource_2__hSO(l_resourceUtil, jgetf_RESOURCE(jr_aget(l_RESOURCE_STRING_ARRAY, l_index)), Integer__s_valueOf_1__hI(jr_aget(l_RESOURCE_ARRAY, l_index)));
             if jexc != 0 { break; }
             }
         }

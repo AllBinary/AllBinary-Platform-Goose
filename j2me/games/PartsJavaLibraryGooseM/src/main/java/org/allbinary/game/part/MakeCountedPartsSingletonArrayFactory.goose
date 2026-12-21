@@ -20,12 +20,13 @@
 var MakeCountedPartsSingletonArrayFactory__sinit: i64 = 0;
 var MakeCountedPartsSingletonArrayFactory__sv_instance: i64 = 0;
 recursive fn MakeCountedPartsSingletonArrayFactory__sget_instance() -> i64 { MakeCountedPartsSingletonArrayFactory__clinit(); return MakeCountedPartsSingletonArrayFactory__sv_instance; }
-recursive fn MakeCountedPartsSingletonArrayFactory__sset_instance(v: i64) -> i64 { MakeCountedPartsSingletonArrayFactory__clinit(); MakeCountedPartsSingletonArrayFactory__sv_instance = v; return v; }
+recursive fn MakeCountedPartsSingletonArrayFactory__sset_instance(v: i64) -> i64 { MakeCountedPartsSingletonArrayFactory__clinit(); if jexc != 0 { return 0; } MakeCountedPartsSingletonArrayFactory__sv_instance = v; return v; }
 recursive fn MakeCountedPartsSingletonArrayFactory__clinit() -> i64 {
-    if MakeCountedPartsSingletonArrayFactory__sinit != 0 { return 0; }
+    if jexc != 0 || MakeCountedPartsSingletonArrayFactory__sinit != 0 { return 0; }
     MakeCountedPartsSingletonArrayFactory__sinit = 1;
     Object__clinit();
-    MakeCountedPartsSingletonArrayFactory__sv_instance = MakeCountedPartsSingletonArrayFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = MakeCountedPartsSingletonArrayFactory__new_0(); if jexc != 0 { return 0; } MakeCountedPartsSingletonArrayFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn MakeCountedPartsSingletonArrayFactory__initFields(this: i64) -> i64 {
@@ -36,12 +37,14 @@ recursive fn MakeCountedPartsSingletonArrayFactory__initFields(this: i64) -> i64
     return 0;
 }
 recursive fn MakeCountedPartsSingletonArrayFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return MakeCountedPartsSingletonArrayFactory__initFields(this);
 }
 recursive fn MakeCountedPartsSingletonArrayFactory__new_0() -> i64 {
     MakeCountedPartsSingletonArrayFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MakeCountedPartsSingletonArrayFactory, jsize_MakeCountedPartsSingletonArrayFactory);
     MakeCountedPartsSingletonArrayFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -49,22 +52,24 @@ recursive fn MakeCountedPartsSingletonArrayFactory__new_0() -> i64 {
 }
 recursive fn MakeCountedPartsSingletonArrayFactory__s_getInstance_0() -> i64 {
     MakeCountedPartsSingletonArrayFactory__clinit();
+    if jexc != 0 { return 0; }
         return MakeCountedPartsSingletonArrayFactory__sget_instance();
     return 0;
 }
 recursive fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this: i64, p_partInterfaceArray: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_partInterfaceArray: i64 = p_partInterfaceArray;
         MakeCountedPartsSingletonArrayFactory__uset_list(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69600 = true;
+            var jfirst_N69622 = true;
             loop {
-                if !jfirst_N69600 {
+                if !jfirst_N69622 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69600 = false;
-                if !jt(jb(l_index < jr_alen(l_partInterfaceArray))) { break; }
+                jfirst_N69622 = false;
+                let jcond_N69688: i64 = jb(l_index < jr_alen(l_partInterfaceArray)); if jexc != 0 || !jt(jcond_N69688) { break; }
             jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), jr_aget(l_partInterfaceArray, l_index));
             if jexc != 0 { break; }
             }
@@ -77,14 +82,14 @@ recursive fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this: i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69852 = true;
+            var jfirst_N69911 = true;
             loop {
-                if !jfirst_N69852 {
+                if !jfirst_N69911 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69852 = false;
+                jfirst_N69911 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index);
+            jasg(l_layerInterfaceFactoryInterface, jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index));
             if jexc != 0 { break; }
             jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface));
             if jexc != 0 { break; }
@@ -108,14 +113,15 @@ recursive fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this: i64
         var l_newPartInterfaceArray: i64 = jr_newArray(jm_size_0(MakeCountedPartsSingletonArrayFactory__uget_list(this)));
         if jexc != 0 { return 0; }
         var l_newSize: i64 = jr_alen(l_newPartInterfaceArray);
+        if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70455 = true;
+            var jfirst_N70610 = true;
             loop {
-                if !jfirst_N70455 {
+                if !jfirst_N70610 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70455 = false;
+                jfirst_N70610 = false;
                 if !jt(jb(l_index < l_newSize)) { break; }
             jr_aset(l_newPartInterfaceArray, l_index, jm_get_1__hI(MakeCountedPartsSingletonArrayFactory__uget_list(this), l_index));
             if jexc != 0 { break; }

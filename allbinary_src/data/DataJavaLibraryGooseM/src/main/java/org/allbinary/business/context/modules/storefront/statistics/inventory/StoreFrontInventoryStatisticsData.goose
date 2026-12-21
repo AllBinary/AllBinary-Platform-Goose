@@ -20,36 +20,38 @@
 var StoreFrontInventoryStatisticsData__sinit: i64 = 0;
 var StoreFrontInventoryStatisticsData__sv_instance: i64 = 0;
 recursive fn StoreFrontInventoryStatisticsData__sget_instance() -> i64 { StoreFrontInventoryStatisticsData__clinit(); return StoreFrontInventoryStatisticsData__sv_instance; }
-recursive fn StoreFrontInventoryStatisticsData__sset_instance(v: i64) -> i64 { StoreFrontInventoryStatisticsData__clinit(); StoreFrontInventoryStatisticsData__sv_instance = v; return v; }
+recursive fn StoreFrontInventoryStatisticsData__sset_instance(v: i64) -> i64 { StoreFrontInventoryStatisticsData__clinit(); if jexc != 0 { return 0; } StoreFrontInventoryStatisticsData__sv_instance = v; return v; }
 recursive fn StoreFrontInventoryStatisticsData__clinit() -> i64 {
-    if StoreFrontInventoryStatisticsData__sinit != 0 { return 0; }
+    if jexc != 0 || StoreFrontInventoryStatisticsData__sinit != 0 { return 0; }
     StoreFrontInventoryStatisticsData__sinit = 1;
     Object__clinit();
-    StoreFrontInventoryStatisticsData__sv_instance = StoreFrontInventoryStatisticsData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = StoreFrontInventoryStatisticsData__new_0(); if jexc != 0 { return 0; } StoreFrontInventoryStatisticsData__sv_instance = jv; }
     return 0;
 }
 recursive fn StoreFrontInventoryStatisticsData__initFields(this: i64) -> i64 {
     StoreFrontInventoryStatisticsData__uset_NAME(this, jr_str("STOREFRONT_INVENTORY_STATISTICS_NAME"));
-    if jexc != 0 { return 0; }
     StoreFrontInventoryStatisticsData__uset_NUMBEROFITEMS(this, jr_str("STOREFRONT_INVENTORY_STATISTICS_NUMBER_OF_ITEMS"));
-    if jexc != 0 { return 0; }
     StoreFrontInventoryStatisticsData__uset_TOTALVALUE(this, jr_str("STOREFRONT_INVENTORY_STATISTICS_TOTAL_VALUE"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreFrontInventoryStatisticsData__s_getInstance_0() -> i64 {
     StoreFrontInventoryStatisticsData__clinit();
+    if jexc != 0 { return 0; }
         return StoreFrontInventoryStatisticsData__sget_instance();
     return 0;
 }
 recursive fn StoreFrontInventoryStatisticsData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     StoreFrontInventoryStatisticsData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StoreFrontInventoryStatisticsData__new_0() -> i64 {
     StoreFrontInventoryStatisticsData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StoreFrontInventoryStatisticsData, jsize_StoreFrontInventoryStatisticsData);
     StoreFrontInventoryStatisticsData__init_0(this);
     if jexc != 0 { return 0; }

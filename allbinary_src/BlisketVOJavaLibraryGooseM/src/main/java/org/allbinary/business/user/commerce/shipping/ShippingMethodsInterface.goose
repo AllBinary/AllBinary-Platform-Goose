@@ -21,7 +21,7 @@
 // jabstract ShippingMethodsInterface getDefault_0
 var ShippingMethodsInterface__sinit: i64 = 0;
 recursive fn ShippingMethodsInterface__clinit() -> i64 {
-    if ShippingMethodsInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ShippingMethodsInterface__sinit != 0 { return 0; }
     ShippingMethodsInterface__sinit = 1;
     return 0;
 }

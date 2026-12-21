@@ -19,31 +19,36 @@
 // jfield ImmutableBasicArrayList name
 var ImmutableBasicArrayList__sinit: i64 = 0;
 recursive fn ImmutableBasicArrayList__clinit() -> i64 {
-    if ImmutableBasicArrayList__sinit != 0 { return 0; }
+    if jexc != 0 || ImmutableBasicArrayList__sinit != 0 { return 0; }
     ImmutableBasicArrayList__sinit = 1;
     BasicArrayListS__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImmutableBasicArrayList__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImmutableBasicArrayList__init_2(this: i64, p_name: i64, p_size: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
     var l_size: i64 = p_size;
         BasicArrayListS__init_1(this, l_size);
         if jexc != 0 { return 0; }
         ImmutableBasicArrayList__initFields(this);
+        if jexc != 0 { return 0; }
         ImmutableBasicArrayList__uset_name(this, l_name);
     return 0;
 }
 recursive fn ImmutableBasicArrayList__new_2(p_name: i64, p_size: i64) -> i64 {
     ImmutableBasicArrayList__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImmutableBasicArrayList, jsize_ImmutableBasicArrayList);
     ImmutableBasicArrayList__init_2(this, p_name, p_size);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImmutableBasicArrayList__m_add_1__pO(this: i64, p_e: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_e: i64 = p_e;
         ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this);
         if jexc != 0 { return 0; }
@@ -51,6 +56,7 @@ recursive fn ImmutableBasicArrayList__m_add_1__pO(this: i64, p_e: i64) -> i64 {
     return 0;
 }
 recursive fn ImmutableBasicArrayList__m_addAt_2__pIO(this: i64, p_index: i64, p_element: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
     var l_element: i64 = p_element;
         ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this);
@@ -58,6 +64,7 @@ recursive fn ImmutableBasicArrayList__m_addAt_2__pIO(this: i64, p_index: i64, p_
     return 0;
 }
 recursive fn ImmutableBasicArrayList__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImmutableBasicArrayList__uget_name(this);
     return 0;
 }

@@ -18,21 +18,24 @@
 // jclass BasicColorUtilFactory extends Object
 var BasicColorUtilFactory__sinit: i64 = 0;
 recursive fn BasicColorUtilFactory__clinit() -> i64 {
-    if BasicColorUtilFactory__sinit != 0 { return 0; }
+    if jexc != 0 || BasicColorUtilFactory__sinit != 0 { return 0; }
     BasicColorUtilFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicColorUtilFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicColorUtilFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return BasicColorUtilFactory__initFields(this);
 }
 recursive fn BasicColorUtilFactory__new_0() -> i64 {
     BasicColorUtilFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicColorUtilFactory, jsize_BasicColorUtilFactory);
     BasicColorUtilFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -40,6 +43,7 @@ recursive fn BasicColorUtilFactory__new_0() -> i64 {
 }
 recursive fn BasicColorUtilFactory__s_getInstance_0() -> i64 {
     BasicColorUtilFactory__clinit();
+    if jexc != 0 { return 0; }
         return BasicColorUtil__s_getInstance_0();
     return 0;
 }

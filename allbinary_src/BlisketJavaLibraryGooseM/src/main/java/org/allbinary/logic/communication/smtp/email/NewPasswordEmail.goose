@@ -19,9 +19,10 @@
 // jfield NewPasswordEmail logUtil commonStrings abeClientInformation userInterface newPassword
 var NewPasswordEmail__sinit: i64 = 0;
 recursive fn NewPasswordEmail__clinit() -> i64 {
-    if NewPasswordEmail__sinit != 0 { return 0; }
+    if jexc != 0 || NewPasswordEmail__sinit != 0 { return 0; }
     NewPasswordEmail__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NewPasswordEmail__initFields(this: i64) -> i64 {
@@ -32,12 +33,14 @@ recursive fn NewPasswordEmail__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NewPasswordEmail__init_3(this: i64, p_abeClientInformation: i64, p_userInterface: i64, p_newPassword: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_userInterface: i64 = p_userInterface;
     var l_newPassword: i64 = p_newPassword;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     NewPasswordEmail__initFields(this);
+    if jexc != 0 { return 0; }
         NewPasswordEmail__uset_abeClientInformation(this, l_abeClientInformation);
         NewPasswordEmail__uset_userInterface(this, l_userInterface);
         NewPasswordEmail__uset_newPassword(this, l_newPassword);
@@ -45,12 +48,14 @@ recursive fn NewPasswordEmail__init_3(this: i64, p_abeClientInformation: i64, p_
 }
 recursive fn NewPasswordEmail__new_3(p_abeClientInformation: i64, p_userInterface: i64, p_newPassword: i64) -> i64 {
     NewPasswordEmail__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NewPasswordEmail, jsize_NewPasswordEmail);
     NewPasswordEmail__init_3(this, p_abeClientInformation, p_userInterface, p_newPassword);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NewPasswordEmail__m_process_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_notifyStoreAdmin_0(this);
         if jexc != 0 { return 0; }
         jm_notifyUser_0(this);
@@ -58,8 +63,11 @@ recursive fn NewPasswordEmail__m_process_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn NewPasswordEmail__m_notifyStoreAdmin_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N70888: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N70888) {
                 jm_putF_3__hSOS(NewPasswordEmail__uget_logUtil(this), jr_str("notifyStoreAdmin"), this, jr_str("notifyStoreAdmin"));
                 if jexc != 0 { break; }
             }
@@ -70,17 +78,19 @@ recursive fn NewPasswordEmail__m_notifyStoreAdmin_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_emailInfo: i64 = EmailInfo__new_1(l_basicEmailInfo);
             if jexc != 0 { break; }
-            var l_adminUserEmailEventHandler: i64 = jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), NewPasswordEmail__uget_abeClientInformation(this), UserEmailEventNameData__sget_NEWPASSWORD());
+            var l_adminUserEmailEventHandler: i64 = jm_getInstance_2__hOO(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), NewPasswordEmail__uget_abeClientInformation(this), UserEmailEventNameData__sget_NEWPASSWORD());
             if jexc != 0 { break; }
-            jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_NEWPASSWORD(), l_emailInfo);
+            jm_receiveEmailInfo_2__hOO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_NEWPASSWORD(), l_emailInfo);
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hUOSU(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str("emailAdmin"), l_e);
+            let jcond_N71430: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71430) {
+                jm_put_4__hSOSO(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str("emailAdmin"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -88,8 +98,11 @@ recursive fn NewPasswordEmail__m_notifyStoreAdmin_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn NewPasswordEmail__m_notifyUser_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N71639: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N71639) {
                 jm_putF_3__hSOS(NewPasswordEmail__uget_logUtil(this), jr_str("Email User"), this, jr_str("notifyUser()"));
                 if jexc != 0 { break; }
             }
@@ -99,17 +112,19 @@ recursive fn NewPasswordEmail__m_notifyUser_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_emailInfo: i64 = EmailInfo__new_1(l_basicEmailInfo);
             if jexc != 0 { break; }
-            var l_userEmailEventHandler: i64 = jm_getInstance_3__hOUO(UserEmailEventHandlerSingletons__s_getInstance_0(), NewPasswordEmail__uget_abeClientInformation(this), UserEmailEventNameData__sget_NEWPASSWORD(), NewPasswordEmail__uget_userInterface(this));
+            var l_userEmailEventHandler: i64 = jm_getInstance_3__hOOO(UserEmailEventHandlerSingletons__s_getInstance_0(), NewPasswordEmail__uget_abeClientInformation(this), UserEmailEventNameData__sget_NEWPASSWORD(), NewPasswordEmail__uget_userInterface(this));
             if jexc != 0 { break; }
-            jm_receiveEmailInfo_2__hUO(l_userEmailEventHandler, UserEmailEventNameData__sget_NEWPASSWORD(), l_emailInfo);
+            jm_receiveEmailInfo_2__hOO(l_userEmailEventHandler, UserEmailEventNameData__sget_NEWPASSWORD(), l_emailInfo);
             if jexc != 0 { break; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hUOSU(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str("notifyUser"), l_e);
+            let jcond_N72153: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N72153) {
+                jm_put_4__hSOSO(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str("notifyUser"), l_e);
                 if jexc != 0 { return 0; }
             }
             jthrow(l_e);

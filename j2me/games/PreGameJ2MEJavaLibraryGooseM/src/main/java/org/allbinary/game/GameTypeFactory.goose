@@ -20,12 +20,13 @@
 var GameTypeFactory__sinit: i64 = 0;
 var GameTypeFactory__sv_instance: i64 = 0;
 recursive fn GameTypeFactory__sget_instance() -> i64 { GameTypeFactory__clinit(); return GameTypeFactory__sv_instance; }
-recursive fn GameTypeFactory__sset_instance(v: i64) -> i64 { GameTypeFactory__clinit(); GameTypeFactory__sv_instance = v; return v; }
+recursive fn GameTypeFactory__sset_instance(v: i64) -> i64 { GameTypeFactory__clinit(); if jexc != 0 { return 0; } GameTypeFactory__sv_instance = v; return v; }
 recursive fn GameTypeFactory__clinit() -> i64 {
-    if GameTypeFactory__sinit != 0 { return 0; }
+    if jexc != 0 || GameTypeFactory__sinit != 0 { return 0; }
     GameTypeFactory__sinit = 1;
     Object__clinit();
-    GameTypeFactory__sv_instance = GameTypeFactory__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = GameTypeFactory__new_0(); if jexc != 0 { return 0; } GameTypeFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn GameTypeFactory__initFields(this: i64) -> i64 {
@@ -42,12 +43,14 @@ recursive fn GameTypeFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameTypeFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return GameTypeFactory__initFields(this);
 }
 recursive fn GameTypeFactory__new_0() -> i64 {
     GameTypeFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameTypeFactory, jsize_GameTypeFactory);
     GameTypeFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -55,6 +58,7 @@ recursive fn GameTypeFactory__new_0() -> i64 {
 }
 recursive fn GameTypeFactory__s_getInstance_0() -> i64 {
     GameTypeFactory__clinit();
+    if jexc != 0 { return 0; }
         return GameTypeFactory__sget_instance();
     return 0;
 }

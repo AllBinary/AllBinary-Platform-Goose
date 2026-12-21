@@ -19,9 +19,10 @@
 // jfield HighScoresPaintable displayInfoSingleton myFontProcessor basicColor highScores anchor charHeight
 var HighScoresPaintable__sinit: i64 = 0;
 recursive fn HighScoresPaintable__clinit() -> i64 {
-    if HighScoresPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || HighScoresPaintable__sinit != 0 { return 0; }
     HighScoresPaintable__sinit = 1;
     Paintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoresPaintable__initFields(this: i64) -> i64 {
@@ -38,19 +39,23 @@ recursive fn HighScoresPaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn HighScoresPaintable__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Paintable__init_0(this);
     if jexc != 0 { return 0; }
     HighScoresPaintable__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HighScoresPaintable__new_0() -> i64 {
     HighScoresPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HighScoresPaintable, jsize_HighScoresPaintable);
     HighScoresPaintable__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HighScoresPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_font: i64 = jm_getFont_0(l_graphics);
         if jexc != 0 { return 0; }
@@ -61,6 +66,7 @@ recursive fn HighScoresPaintable__m_updateMeasurement_1__pO(this: i64, p_graphic
     return 0;
 }
 recursive fn HighScoresPaintable__m_onEvent_1__pO(this: i64, p_eventObject: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_eventObject: i64 = p_eventObject;
         var l_colorChangeEvent: i64 = l_eventObject;
         HighScoresPaintable__uset_basicColor(this, jm_getBasicColorP_0(l_colorChangeEvent));
@@ -68,6 +74,7 @@ recursive fn HighScoresPaintable__m_onEvent_1__pO(this: i64, p_eventObject: i64)
     return 0;
 }
 recursive fn HighScoresPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(this), l_graphics);
         if jexc != 0 { return 0; }
@@ -101,7 +108,7 @@ recursive fn HighScoresPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i
         var l_vectorIndex: i64 = 0;
         var l_highScore: i64 = 0;
         while jt(jb(jt(jb(l_vectorIndex < l_size)) && jt(jb(ji(l_charHeight * l_index) < ji(l_height - (ji(l_charHeight * 2))))))) {
-            l_highScore = jr_aget(jgetf_objectArray(l_list), l_vectorIndex);
+            jasg(l_highScore, jr_aget(jgetf_objectArray(l_list), l_vectorIndex));
             if jexc != 0 { break; }
             var l_nextScoreWidth: i64 = jm_stringWidth_1__hS(jm_getFont_0(l_graphics), jm_getScoreString_0(l_highScore));
             if jexc != 0 { break; }
@@ -113,7 +120,7 @@ recursive fn HighScoresPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i
         if jexc != 0 { return 0; }
         l_vectorIndex = 0;
         while jt(jb(jt(jb(l_vectorIndex < l_size)) && jt(jb(ji(l_charHeight * l_index) < ji(l_height - (ji(l_charHeight * 2))))))) {
-            l_highScore = jr_aget(jgetf_objectArray(l_list), l_vectorIndex);
+            jasg(l_highScore, jr_aget(jgetf_objectArray(l_list), l_vectorIndex));
             if jexc != 0 { break; }
             jm_drawString_4__hSIII(l_graphics, jm_getName_0(l_highScore), 10, ji(l_charHeight * l_index), HighScoresPaintable__uget_anchor(this));
             if jexc != 0 { break; }
@@ -126,15 +133,18 @@ recursive fn HighScoresPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i
     return 0;
 }
 recursive fn HighScoresPaintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         HighScoresPaintable__uset_basicColor(this, l_basicColor);
     return 0;
 }
 recursive fn HighScoresPaintable__m_getBasicColorP_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HighScoresPaintable__uget_basicColor(this);
     return 0;
 }
 recursive fn HighScoresPaintable__m_setHighScores_1__pO(this: i64, p_highScores: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_highScores: i64 = p_highScores;
         HighScoresPaintable__uset_highScores(this, l_highScores);
     return 0;

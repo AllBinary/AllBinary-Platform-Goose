@@ -19,9 +19,10 @@
 // jfield AdvancedPlayerOwnedRTSLayers unitsList waypointsList buildingList baseList garrisonList houseList labList factoryList
 var AdvancedPlayerOwnedRTSLayers__sinit: i64 = 0;
 recursive fn AdvancedPlayerOwnedRTSLayers__clinit() -> i64 {
-    if AdvancedPlayerOwnedRTSLayers__sinit != 0 { return 0; }
+    if jexc != 0 || AdvancedPlayerOwnedRTSLayers__sinit != 0 { return 0; }
     AdvancedPlayerOwnedRTSLayers__sinit = 1;
     PlayerOwnedRTSLayers__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__initFields(this: i64) -> i64 {
@@ -44,18 +45,21 @@ recursive fn AdvancedPlayerOwnedRTSLayers__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     PlayerOwnedRTSLayers__init_0(this);
     if jexc != 0 { return 0; }
     return AdvancedPlayerOwnedRTSLayers__initFields(this);
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__new_0() -> i64 {
     AdvancedPlayerOwnedRTSLayers__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdvancedPlayerOwnedRTSLayers, jsize_AdvancedPlayerOwnedRTSLayers);
     AdvancedPlayerOwnedRTSLayers__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsLayer: i64 = p_rtsLayer;
         jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this), l_rtsLayer);
         if jexc != 0 { return 0; }
@@ -64,6 +68,7 @@ recursive fn AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO(this: i64, p_rtsLayer
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsLayer: i64 = p_rtsLayer;
         jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this), l_rtsLayer);
         if jexc != 0 { return 0; }
@@ -72,6 +77,7 @@ recursive fn AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO(this: i64, p_rtsL
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsLayer: i64 = p_rtsLayer;
         jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_baseList(this), l_rtsLayer);
         if jexc != 0 { return 0; }
@@ -82,6 +88,7 @@ recursive fn AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO(this: i64, p_rtsLayer
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsLayer: i64 = p_rtsLayer;
         jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this), l_rtsLayer);
         if jexc != 0 { return 0; }
@@ -92,6 +99,7 @@ recursive fn AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO(this: i64, p_rtsL
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsLayer: i64 = p_rtsLayer;
         jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_houseList(this), l_rtsLayer);
         if jexc != 0 { return 0; }
@@ -102,6 +110,7 @@ recursive fn AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO(this: i64, p_rtsLaye
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsLayer: i64 = p_rtsLayer;
         jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_labList(this), l_rtsLayer);
         if jexc != 0 { return 0; }
@@ -112,6 +121,7 @@ recursive fn AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO(this: i64, p_rtsLayer:
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rtsLayer: i64 = p_rtsLayer;
         jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_factoryList(this), l_rtsLayer);
         if jexc != 0 { return 0; }
@@ -122,6 +132,7 @@ recursive fn AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO(this: i64, p_rtsLa
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO(this: i64, p_gameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameLayer: i64 = p_gameLayer;
         jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this), l_gameLayer);
         if jexc != 0 { return 0; }
@@ -130,6 +141,7 @@ recursive fn AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO(this: i64, p_gameL
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO(this: i64, p_gameLayer: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gameLayer: i64 = p_gameLayer;
         jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this), l_gameLayer);
         if jexc != 0 { return 0; }
@@ -138,60 +150,88 @@ recursive fn AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO(this: i64, p_g
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_getUnitsList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdvancedPlayerOwnedRTSLayers__uget_unitsList(this);
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_getWaypointsList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this);
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_getBaseList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdvancedPlayerOwnedRTSLayers__uget_baseList(this);
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_getGarrisonList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this);
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_getHouseList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdvancedPlayerOwnedRTSLayers__uget_houseList(this);
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_getLabList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdvancedPlayerOwnedRTSLayers__uget_labList(this);
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_getFactoryList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdvancedPlayerOwnedRTSLayers__uget_factoryList(this);
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_getTotalBuildings_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ji(ji(ji(ji(jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_baseList(this)) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_houseList(this))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_labList(this))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_factoryList(this)));
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO(this: i64, p_layerInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_layerInterface: i64 = p_layerInterface;
         jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_layerInterface);
         if jexc != 0 { return 0; }
-        if jt(jm_remove_1__hO(jm_getBaseList_0(this), l_layerInterface)) {
+        let jcond_N77452: i64 = jm_remove_1__hO(jm_getBaseList_0(this), l_layerInterface);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N77452) {
             jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface);
             if jexc != 0 { return 0; }
-        } else if jt(jm_remove_1__hO(jm_getFactoryList_0(this), l_layerInterface)) {
+        } else {
+        let jcond_N77491: i64 = jm_remove_1__hO(jm_getFactoryList_0(this), l_layerInterface);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N77491) {
             jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface);
             if jexc != 0 { return 0; }
-        } else if jt(jm_remove_1__hO(jm_getGarrisonList_0(this), l_layerInterface)) {
+        } else {
+        let jcond_N77530: i64 = jm_remove_1__hO(jm_getGarrisonList_0(this), l_layerInterface);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N77530) {
             jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface);
             if jexc != 0 { return 0; }
-        } else if jt(jm_remove_1__hO(jm_getLabList_0(this), l_layerInterface)) {
+        } else {
+        let jcond_N77569: i64 = jm_remove_1__hO(jm_getLabList_0(this), l_layerInterface);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N77569) {
             jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface);
             if jexc != 0 { return 0; }
-        } else if jt(jm_remove_1__hO(jm_getHouseList_0(this), l_layerInterface)) {
+        } else {
+        let jcond_N77608: i64 = jm_remove_1__hO(jm_getHouseList_0(this), l_layerInterface);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N77608) {
             jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface);
             if jexc != 0 { return 0; }
+        }
+        }
+        }
+        }
         }
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, PlayerOwnedRTSLayers__m_toString_0(this));
@@ -228,6 +268,7 @@ recursive fn AdvancedPlayerOwnedRTSLayers__m_toString_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn AdvancedPlayerOwnedRTSLayers__m_getBuildingList_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AdvancedPlayerOwnedRTSLayers__uget_buildingList(this);
     return 0;
 }

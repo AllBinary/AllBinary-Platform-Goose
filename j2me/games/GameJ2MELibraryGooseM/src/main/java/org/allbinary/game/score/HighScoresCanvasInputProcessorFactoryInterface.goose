@@ -19,7 +19,7 @@
 // jabstract HighScoresCanvasInputProcessorFactoryInterface getInstance_1
 var HighScoresCanvasInputProcessorFactoryInterface__sinit: i64 = 0;
 recursive fn HighScoresCanvasInputProcessorFactoryInterface__clinit() -> i64 {
-    if HighScoresCanvasInputProcessorFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 || HighScoresCanvasInputProcessorFactoryInterface__sinit != 0 { return 0; }
     HighScoresCanvasInputProcessorFactoryInterface__sinit = 1;
     return 0;
 }

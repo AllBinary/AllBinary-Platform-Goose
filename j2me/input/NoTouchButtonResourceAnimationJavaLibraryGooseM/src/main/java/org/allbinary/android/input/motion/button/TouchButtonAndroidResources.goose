@@ -18,27 +18,31 @@
 // jclass TouchButtonAndroidResources extends Init
 var TouchButtonAndroidResources__sinit: i64 = 0;
 recursive fn TouchButtonAndroidResources__clinit() -> i64 {
-    if TouchButtonAndroidResources__sinit != 0 { return 0; }
+    if jexc != 0 || TouchButtonAndroidResources__sinit != 0 { return 0; }
     TouchButtonAndroidResources__sinit = 1;
     Init__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TouchButtonAndroidResources__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TouchButtonAndroidResources__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Init__init_0(this);
     if jexc != 0 { return 0; }
     return TouchButtonAndroidResources__initFields(this);
 }
 recursive fn TouchButtonAndroidResources__new_0() -> i64 {
     TouchButtonAndroidResources__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TouchButtonAndroidResources, jsize_TouchButtonAndroidResources);
     TouchButtonAndroidResources__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TouchButtonAndroidResources__m_init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

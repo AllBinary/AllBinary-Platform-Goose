@@ -20,27 +20,30 @@
 var HealthResources__sinit: i64 = 0;
 var HealthResources__sv_SINGLETON: i64 = 0;
 recursive fn HealthResources__sget_SINGLETON() -> i64 { HealthResources__clinit(); return HealthResources__sv_SINGLETON; }
-recursive fn HealthResources__sset_SINGLETON(v: i64) -> i64 { HealthResources__clinit(); HealthResources__sv_SINGLETON = v; return v; }
+recursive fn HealthResources__sset_SINGLETON(v: i64) -> i64 { HealthResources__clinit(); if jexc != 0 { return 0; } HealthResources__sv_SINGLETON = v; return v; }
 recursive fn HealthResources__clinit() -> i64 {
-    if HealthResources__sinit != 0 { return 0; }
+    if jexc != 0 || HealthResources__sinit != 0 { return 0; }
     HealthResources__sinit = 1;
     Object__clinit();
-    HealthResources__sv_SINGLETON = HealthResources__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = HealthResources__new_0(); if jexc != 0 { return 0; } HealthResources__sv_SINGLETON = jv; }
     return 0;
 }
 recursive fn HealthResources__initFields(this: i64) -> i64 {
     HealthResources__uset_RESOURCE(this, jr_str("health_drop_20_by_20.png"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HealthResources__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     HealthResources__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HealthResources__new_0() -> i64 {
     HealthResources__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HealthResources, jsize_HealthResources);
     HealthResources__init_0(this);
     if jexc != 0 { return 0; }
@@ -48,6 +51,7 @@ recursive fn HealthResources__new_0() -> i64 {
 }
 recursive fn HealthResources__s_getInstance_0() -> i64 {
     HealthResources__clinit();
+    if jexc != 0 { return 0; }
         return HealthResources__sget_SINGLETON();
     return 0;
 }

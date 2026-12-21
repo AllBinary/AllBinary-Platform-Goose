@@ -19,24 +19,27 @@
 var FormUtil__sinit: i64 = 0;
 var FormUtil__sv_instance: i64 = 0;
 recursive fn FormUtil__sget_instance() -> i64 { FormUtil__clinit(); return FormUtil__sv_instance; }
-recursive fn FormUtil__sset_instance(v: i64) -> i64 { FormUtil__clinit(); FormUtil__sv_instance = v; return v; }
+recursive fn FormUtil__sset_instance(v: i64) -> i64 { FormUtil__clinit(); if jexc != 0 { return 0; } FormUtil__sv_instance = v; return v; }
 recursive fn FormUtil__clinit() -> i64 {
-    if FormUtil__sinit != 0 { return 0; }
+    if jexc != 0 || FormUtil__sinit != 0 { return 0; }
     FormUtil__sinit = 1;
     Object__clinit();
-    FormUtil__sv_instance = FormUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = FormUtil__new_0(); if jexc != 0 { return 0; } FormUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn FormUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn FormUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return FormUtil__initFields(this);
 }
 recursive fn FormUtil__new_0() -> i64 {
     FormUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_FormUtil, jsize_FormUtil);
     FormUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,10 +47,12 @@ recursive fn FormUtil__new_0() -> i64 {
 }
 recursive fn FormUtil__s_getInstance_0() -> i64 {
     FormUtil__clinit();
+    if jexc != 0 { return 0; }
         return FormUtil__sget_instance();
     return 0;
 }
 recursive fn FormUtil__m_createFormRectangle_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_pointFactory: i64 = PointFactory__s_getInstance_0();

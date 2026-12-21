@@ -19,21 +19,24 @@
 // jfield BufferedImageInfo width height type
 var BufferedImageInfo__sinit: i64 = 0;
 recursive fn BufferedImageInfo__clinit() -> i64 {
-    if BufferedImageInfo__sinit != 0 { return 0; }
+    if jexc != 0 || BufferedImageInfo__sinit != 0 { return 0; }
     BufferedImageInfo__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BufferedImageInfo__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BufferedImageInfo__init_3(this: i64, p_width: i64, p_height: i64, p_type: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     var l_type: i64 = p_type;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BufferedImageInfo__initFields(this);
+    if jexc != 0 { return 0; }
         BufferedImageInfo__uset_width(this, l_width);
         BufferedImageInfo__uset_height(this, l_height);
         BufferedImageInfo__uset_type(this, l_type);
@@ -41,39 +44,47 @@ recursive fn BufferedImageInfo__init_3(this: i64, p_width: i64, p_height: i64, p
 }
 recursive fn BufferedImageInfo__new_3(p_width: i64, p_height: i64, p_type: i64) -> i64 {
     BufferedImageInfo__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BufferedImageInfo, jsize_BufferedImageInfo);
     BufferedImageInfo__init_3(this, p_width, p_height, p_type);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BufferedImageInfo__m_getWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BufferedImageInfo__uget_width(this);
     return 0;
 }
 recursive fn BufferedImageInfo__m_setWidth_1__pI(this: i64, p_width: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
         BufferedImageInfo__uset_width(this, l_width);
     return 0;
 }
 recursive fn BufferedImageInfo__m_getHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BufferedImageInfo__uget_height(this);
     return 0;
 }
 recursive fn BufferedImageInfo__m_setHeight_1__pI(this: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_height: i64 = p_height;
         BufferedImageInfo__uset_height(this, l_height);
     return 0;
 }
 recursive fn BufferedImageInfo__m_getType_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BufferedImageInfo__uget_type(this);
     return 0;
 }
 recursive fn BufferedImageInfo__m_setType_1__pI(this: i64, p_type: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_type: i64 = p_type;
         BufferedImageInfo__uset_type(this, l_type);
     return 0;
 }
 recursive fn BufferedImageInfo__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_commonLabels: i64 = CommonLabels__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();

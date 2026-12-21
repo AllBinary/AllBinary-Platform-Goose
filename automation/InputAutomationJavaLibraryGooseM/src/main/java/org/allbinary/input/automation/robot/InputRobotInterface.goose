@@ -39,7 +39,7 @@
 // jabstract InputRobotInterface mouseMoveToTarget_3
 var InputRobotInterface__sinit: i64 = 0;
 recursive fn InputRobotInterface__clinit() -> i64 {
-    if InputRobotInterface__sinit != 0 { return 0; }
+    if jexc != 0 || InputRobotInterface__sinit != 0 { return 0; }
     InputRobotInterface__sinit = 1;
     return 0;
 }

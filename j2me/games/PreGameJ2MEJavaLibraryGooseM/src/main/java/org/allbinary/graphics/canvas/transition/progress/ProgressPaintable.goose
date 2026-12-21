@@ -19,30 +19,35 @@
 // jfield ProgressPaintable progressCanvas
 var ProgressPaintable__sinit: i64 = 0;
 recursive fn ProgressPaintable__clinit() -> i64 {
-    if ProgressPaintable__sinit != 0 { return 0; }
+    if jexc != 0 || ProgressPaintable__sinit != 0 { return 0; }
     ProgressPaintable__sinit = 1;
     Paintable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ProgressPaintable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ProgressPaintable__init_1(this: i64, p_progressCanvas: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_progressCanvas: i64 = p_progressCanvas;
     Paintable__init_0(this);
     if jexc != 0 { return 0; }
     ProgressPaintable__initFields(this);
+    if jexc != 0 { return 0; }
         ProgressPaintable__uset_progressCanvas(this, l_progressCanvas);
     return 0;
 }
 recursive fn ProgressPaintable__new_1(p_progressCanvas: i64) -> i64 {
     ProgressPaintable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ProgressPaintable, jsize_ProgressPaintable);
     ProgressPaintable__init_1(this, p_progressCanvas);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ProgressPaintable__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         jm_paint2_1__hO(ProgressPaintable__uget_progressCanvas(this), l_graphics);
         if jexc != 0 { return 0; }

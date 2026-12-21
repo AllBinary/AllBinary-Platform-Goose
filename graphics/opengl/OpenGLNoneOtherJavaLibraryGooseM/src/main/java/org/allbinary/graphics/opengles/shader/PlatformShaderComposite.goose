@@ -18,15 +18,17 @@
 // jclass PlatformShaderComposite extends ShaderComposite
 var PlatformShaderComposite__sinit: i64 = 0;
 recursive fn PlatformShaderComposite__clinit() -> i64 {
-    if PlatformShaderComposite__sinit != 0 { return 0; }
+    if jexc != 0 || PlatformShaderComposite__sinit != 0 { return 0; }
     PlatformShaderComposite__sinit = 1;
     ShaderComposite__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PlatformShaderComposite__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PlatformShaderComposite__init_7(this: i64, p_requiresOpenGLVersion: i64, p_shaderArray: i64, p_compositeShaderUpdater: i64, p_shaderInitializer: i64, p_modelViewProjection: i64, p_colorOpenGLProcessor: i64, p_vertexOpenGLProcessor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_requiresOpenGLVersion: i64 = p_requiresOpenGLVersion;
     var l_shaderArray: i64 = p_shaderArray;
     var l_compositeShaderUpdater: i64 = p_compositeShaderUpdater;
@@ -37,10 +39,12 @@ recursive fn PlatformShaderComposite__init_7(this: i64, p_requiresOpenGLVersion:
         ShaderComposite__init_8(this, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, NullOpenGLProcessorFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
         PlatformShaderComposite__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PlatformShaderComposite__new_7(p_requiresOpenGLVersion: i64, p_shaderArray: i64, p_compositeShaderUpdater: i64, p_shaderInitializer: i64, p_modelViewProjection: i64, p_colorOpenGLProcessor: i64, p_vertexOpenGLProcessor: i64) -> i64 {
     PlatformShaderComposite__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PlatformShaderComposite, jsize_PlatformShaderComposite);
     PlatformShaderComposite__init_7(this, p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor);
     if jexc != 0 { return 0; }

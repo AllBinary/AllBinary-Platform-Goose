@@ -18,28 +18,33 @@
 // jclass NoCacheableFactory extends Object implements CacheableInterfaceFactoryInterface
 var NoCacheableFactory__sinit: i64 = 0;
 recursive fn NoCacheableFactory__clinit() -> i64 {
-    if NoCacheableFactory__sinit != 0 { return 0; }
+    if jexc != 0 || NoCacheableFactory__sinit != 0 { return 0; }
     NoCacheableFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoCacheableFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NoCacheableFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     NoCacheableFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoCacheableFactory__new_0() -> i64 {
     NoCacheableFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoCacheableFactory, jsize_NoCacheableFactory);
     NoCacheableFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoCacheableFactory__m_getInstance_1__pO(this: i64, p_key: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
         jthrow(Exception__new_1(jr_str("This Factory Does Not")));
         if jexc != 0 { return 0; }

@@ -20,7 +20,7 @@
 // jabstract ProductListingInterface generateAll_1
 var ProductListingInterface__sinit: i64 = 0;
 recursive fn ProductListingInterface__clinit() -> i64 {
-    if ProductListingInterface__sinit != 0 { return 0; }
+    if jexc != 0 || ProductListingInterface__sinit != 0 { return 0; }
     ProductListingInterface__sinit = 1;
     return 0;
 }

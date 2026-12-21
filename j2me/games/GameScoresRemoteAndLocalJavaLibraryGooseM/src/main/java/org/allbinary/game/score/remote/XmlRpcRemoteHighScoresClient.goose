@@ -19,9 +19,10 @@
 // jfield XmlRpcRemoteHighScoresClient logUtil page
 var XmlRpcRemoteHighScoresClient__sinit: i64 = 0;
 recursive fn XmlRpcRemoteHighScoresClient__clinit() -> i64 {
-    if XmlRpcRemoteHighScoresClient__sinit != 0 { return 0; }
+    if jexc != 0 || XmlRpcRemoteHighScoresClient__sinit != 0 { return 0; }
     XmlRpcRemoteHighScoresClient__sinit = 1;
     XmlRpcAbeClient__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn XmlRpcRemoteHighScoresClient__initFields(this: i64) -> i64 {
@@ -30,12 +31,14 @@ recursive fn XmlRpcRemoteHighScoresClient__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn XmlRpcRemoteHighScoresClient__init_3(this: i64, p_clientInfo: i64, p_page: i64, p_remoteMethod: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_clientInfo: i64 = p_clientInfo;
     var l_page: i64 = p_page;
     var l_remoteMethod: i64 = p_remoteMethod;
         XmlRpcAbeClient__init_2(this, l_clientInfo, l_remoteMethod);
         if jexc != 0 { return 0; }
         XmlRpcRemoteHighScoresClient__initFields(this);
+        if jexc != 0 { return 0; }
         XmlRpcRemoteHighScoresClient__uset_page(this, l_page);
         jm_setServer_1__hI(this, 0);
         if jexc != 0 { return 0; }
@@ -43,12 +46,14 @@ recursive fn XmlRpcRemoteHighScoresClient__init_3(this: i64, p_clientInfo: i64, 
 }
 recursive fn XmlRpcRemoteHighScoresClient__new_3(p_clientInfo: i64, p_page: i64, p_remoteMethod: i64) -> i64 {
     XmlRpcRemoteHighScoresClient__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_XmlRpcRemoteHighScoresClient, jsize_XmlRpcRemoteHighScoresClient);
     XmlRpcRemoteHighScoresClient__init_3(this, p_clientInfo, p_page, p_remoteMethod);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn XmlRpcRemoteHighScoresClient__m_get_2__pOO(this: i64, p_anyType: i64, p_cryptInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
     var l_cryptInterface: i64 = p_cryptInterface;
         loop {
@@ -58,15 +63,15 @@ recursive fn XmlRpcRemoteHighScoresClient__m_get_2__pOO(this: i64, p_anyType: i6
             if jexc != 0 { break; }
             var l_index: i64 = String__m_lastIndexOfChar_1(l_serverUrl, 47);
             if jexc != 0 { break; }
-            l_serverUrl = jr_concat(jm_substring_2__hII(l_serverUrl, 0, ji(l_index + 1)), XmlRpcRemoteHighScoresClient__uget_page(this));
+            jasg(l_serverUrl, jr_concat(jm_substring_2__hII(l_serverUrl, 0, ji(l_index + 1)), XmlRpcRemoteHighScoresClient__uget_page(this)));
             if jexc != 0 { break; }
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
-            jm_append_1__hU(l_stringBuffer, XmlRpcRemoteHighScoresClient__uget_TRYING(this));
+            jm_append_1__hS(l_stringBuffer, XmlRpcRemoteHighScoresClient__uget_TRYING(this));
             if jexc != 0 { break; }
             jm_appendint_1__hI(l_stringBuffer, jm_getServer_0(this));
             if jexc != 0 { break; }
-            jm_append_1__hU(l_stringBuffer, XmlRpcRemoteHighScoresClient__uget_SEP(this));
+            jm_append_1__hS(l_stringBuffer, XmlRpcRemoteHighScoresClient__uget_SEP(this));
             if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuffer, l_serverUrl);
             if jexc != 0 { break; }
@@ -79,24 +84,27 @@ recursive fn XmlRpcRemoteHighScoresClient__m_get_2__pOO(this: i64, p_anyType: i6
             jm_setBasicAuthentication_2__hSS(l_xmlRpcClient, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
             if jexc != 0 { break; }
             var l_hashtable: i64 = l_anyType;
-            jm_putF_3__hSOS(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteHighScoresClient__uget_CLIENT_INFO(this)), jm_toString_0(l_hashtable)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)));
+            jm_putF_3__hSOS(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(XmlRpcRemoteHighScoresClient__uget_CLIENT_INFO(this), jm_toString_0(l_hashtable)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)));
             if jexc != 0 { break; }
             jm_add_1__hO(l_param, l_hashtable);
             if jexc != 0 { break; }
-            var l_result: i64 = jm_executeWithCrypt_3__hUOO(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, l_cryptInterface);
+            var l_result: i64 = jm_executeWithCrypt_3__hSOO(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, l_cryptInterface);
             if jexc != 0 { break; }
-            jm_putF_3__hSOS(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteHighScoresClient__uget_RESULT(this)), jm_toString_0(l_result)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)));
+            jm_putF_3__hSOS(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(XmlRpcRemoteHighScoresClient__uget_RESULT(this), jm_toString_0(l_result)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)));
             if jexc != 0 { break; }
             XmlRpcRemoteHighScoresClient__uset_isOnline(this, 1);
+            if jexc != 0 { break; }
             return l_result;
             break;
         }
         if jexc != 0 && (jr_catch(jcid_IOException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteHighScoresClient__uget_TRYING_OTHER_SERVERS(this)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(XmlRpcRemoteHighScoresClient__uget_TRYING_OTHER_SERVERS(this), jm_getStackTrace_1__hO(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
-            if jt(jnot(jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED(this)))) {
+            let jcond_N71919: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED(this)));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71919) {
                 return jm_tryAnother_1__hO(this, l_anyType);
             } else {
                 jthrow(Exception__new_1(XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED_MSG(this)));
@@ -106,14 +114,14 @@ recursive fn XmlRpcRemoteHighScoresClient__m_get_2__pOO(this: i64, p_anyType: i6
         else if jexc != 0 && (jr_catch(jcid_XmlRpcException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hUOSU(XmlRpcRemoteHighScoresClient__uget_logUtil(this), XmlRpcRemoteHighScoresClient__uget_SERVER_REPORTED_ERROR(this), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(XmlRpcRemoteHighScoresClient__uget_logUtil(this), XmlRpcRemoteHighScoresClient__uget_SERVER_REPORTED_ERROR(this), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
             return jm_tryAnother_1__hO(this, l_anyType);
         }
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hUOSU(XmlRpcRemoteHighScoresClient__uget_logUtil(this), XmlRpcRemoteHighScoresClient__uget_UNKNOWN_ERROR(this), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSO(XmlRpcRemoteHighScoresClient__uget_logUtil(this), XmlRpcRemoteHighScoresClient__uget_UNKNOWN_ERROR(this), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
             return jm_tryAnother_1__hO(this, l_anyType);
         }

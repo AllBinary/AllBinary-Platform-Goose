@@ -19,32 +19,38 @@
 // jfield BasicStoreFront name userName basketName homeHostName homeHostNamePath hostName hostNamePath testHomeHostName testHomeHostNamePath testHostName testHostNamePath imagePath staticPath categoryPath inventoryControl subStores tagLocation packageLocation ftp ftpPath ftpUserName ftpPassword testFtp testFtpPath testFtpUserName testFtpPassword timeCreated lastModified
 var BasicStoreFront__sinit: i64 = 0;
 recursive fn BasicStoreFront__clinit() -> i64 {
-    if BasicStoreFront__sinit != 0 { return 0; }
+    if jexc != 0 || BasicStoreFront__sinit != 0 { return 0; }
     BasicStoreFront__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicStoreFront__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicStoreFront__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicStoreFront__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicStoreFront__new_0() -> i64 {
     BasicStoreFront__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicStoreFront, jsize_BasicStoreFront);
     BasicStoreFront__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicStoreFront__init_1(this: i64, p_storeHashMap: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeHashMap: i64 = p_storeHashMap;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicStoreFront__initFields(this);
+    if jexc != 0 { return 0; }
         var l_storeFrontData: i64 = StoreFrontData__s_getInstance_0();
         if jexc != 0 { return 0; }
         BasicStoreFront__uset_name(this, jm_get_1__hS(l_storeHashMap, jgetf_NAME(l_storeFrontData)));
@@ -107,120 +113,149 @@ recursive fn BasicStoreFront__init_1(this: i64, p_storeHashMap: i64) -> i64 {
 }
 recursive fn BasicStoreFront__new_1(p_storeHashMap: i64) -> i64 {
     BasicStoreFront__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicStoreFront, jsize_BasicStoreFront);
     BasicStoreFront__init_1(this, p_storeHashMap);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicStoreFront__m_getTestHtmlPath_0(this: i64) -> i64 {
-        return jladd(URLGLOBALS__s_getTestHtmlPath_0(), jm_getCurrentHostNamePath_0(this));
+    if jexc != 0 { return 0; }
+        return jr_concat(URLGLOBALS__s_getTestHtmlPath_0(), jm_getCurrentHostNamePath_0(this));
     return 0;
 }
 recursive fn BasicStoreFront__m_getCurrentHostName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_location: i64 = 0;
-        if jt(URLGLOBALS__s_isTestingMode_0()) {
-            l_location = jm_getTestHostName_0(this);
+        let jcond_N72608: i64 = URLGLOBALS__s_isTestingMode_0();
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72608) {
+            jasg(l_location, jm_getTestHostName_0(this));
             if jexc != 0 { return 0; }
         } else {
-            l_location = jm_getHostName_0(this);
+            jasg(l_location, jm_getHostName_0(this));
             if jexc != 0 { return 0; }
         }
         return l_location;
     return 0;
 }
 recursive fn BasicStoreFront__m_getCurrentHostNamePath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_location: i64 = 0;
-        if jt(URLGLOBALS__s_isTestingMode_0()) {
-            l_location = jm_getTestHostNamePath_0(this);
+        let jcond_N72791: i64 = URLGLOBALS__s_isTestingMode_0();
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72791) {
+            jasg(l_location, jm_getTestHostNamePath_0(this));
             if jexc != 0 { return 0; }
         } else {
-            l_location = jm_getHostNamePath_0(this);
+            jasg(l_location, jm_getHostNamePath_0(this));
             if jexc != 0 { return 0; }
         }
         return l_location;
     return 0;
 }
 recursive fn BasicStoreFront__m_getCurrentHomeHostName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_location: i64 = 0;
-        if jt(URLGLOBALS__s_isTestingMode_0()) {
-            l_location = jm_getTestHomeHostName_0(this);
+        let jcond_N72974: i64 = URLGLOBALS__s_isTestingMode_0();
+        if jexc != 0 { return 0; }
+        if jt(jcond_N72974) {
+            jasg(l_location, jm_getTestHomeHostName_0(this));
             if jexc != 0 { return 0; }
         } else {
-            l_location = jm_getHomeHostName_0(this);
+            jasg(l_location, jm_getHomeHostName_0(this));
             if jexc != 0 { return 0; }
         }
         return l_location;
     return 0;
 }
 recursive fn BasicStoreFront__m_getCurrentHomeHostNamePath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_location: i64 = 0;
-        if jt(URLGLOBALS__s_isTestingMode_0()) {
-            l_location = jm_getTestHomeHostNamePath_0(this);
+        let jcond_N73157: i64 = URLGLOBALS__s_isTestingMode_0();
+        if jexc != 0 { return 0; }
+        if jt(jcond_N73157) {
+            jasg(l_location, jm_getTestHomeHostNamePath_0(this));
             if jexc != 0 { return 0; }
         } else {
-            l_location = jm_getHomeHostNamePath_0(this);
+            jasg(l_location, jm_getHomeHostNamePath_0(this));
             if jexc != 0 { return 0; }
         }
         return l_location;
     return 0;
 }
 recursive fn BasicStoreFront__m_getName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_name(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getUserName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_userName(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getBasketName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_basketName(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getHomeHostName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_homeHostName(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getHomeHostNamePath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_homeHostNamePath(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getHostName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_hostName(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getHostNamePath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_hostNamePath(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getTestHomeHostName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_testHomeHostName(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getTestHomeHostNamePath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_testHomeHostNamePath(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getTestHostName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_testHostName(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getTestHostNamePath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_testHostNamePath(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getStaticPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_staticPath(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getCategoryPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_categoryPath(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getInventoryControl_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_inventoryControl(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getSubStores_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             var l_tokenizer: i64 = Tokenizer__new_1(jgetf_SEMICOLON(CommonSeps__s_getInstance_0()));
             if jexc != 0 { break; }
@@ -239,50 +274,62 @@ recursive fn BasicStoreFront__m_getSubStores_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicStoreFront__m_getTagLocation_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_tagLocation(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getPackageLocation_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_packageLocation(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getFtp_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_ftp(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getFtpUserName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_ftpUserName(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getFtpPassword_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_ftpPassword(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getTestFtp_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_testFtp(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getTestFtpUserName_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_testFtpUserName(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getTestFtpPassword_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_testFtpPassword(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getFtpPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_ftpPath(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getTestFtpPath_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_testFtpPath(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getTimeCreated_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_timeCreated(this);
     return 0;
 }
 recursive fn BasicStoreFront__m_getLastModified_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return BasicStoreFront__uget_lastModified(this);
     return 0;
 }

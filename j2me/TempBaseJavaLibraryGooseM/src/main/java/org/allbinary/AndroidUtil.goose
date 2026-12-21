@@ -18,22 +18,26 @@
 // jclass AndroidUtil extends Object
 var AndroidUtil__sinit: i64 = 0;
 recursive fn AndroidUtil__clinit() -> i64 {
-    if AndroidUtil__sinit != 0 { return 0; }
+    if jexc != 0 || AndroidUtil__sinit != 0 { return 0; }
     AndroidUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn AndroidUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AndroidUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AndroidUtil__new_0() -> i64 {
     AndroidUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AndroidUtil, jsize_AndroidUtil);
     AndroidUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,11 +45,13 @@ recursive fn AndroidUtil__new_0() -> i64 {
 }
 recursive fn AndroidUtil__s_isMemoryRestrictive_0() -> i64 {
     AndroidUtil__clinit();
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn AndroidUtil__s_isAndroid_0() -> i64 {
     AndroidUtil__clinit();
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }

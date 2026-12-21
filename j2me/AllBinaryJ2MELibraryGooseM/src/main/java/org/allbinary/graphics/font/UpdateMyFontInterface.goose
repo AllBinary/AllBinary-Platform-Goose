@@ -19,7 +19,7 @@
 // jabstract UpdateMyFontInterface updateMeasurement_1
 var UpdateMyFontInterface__sinit: i64 = 0;
 recursive fn UpdateMyFontInterface__clinit() -> i64 {
-    if UpdateMyFontInterface__sinit != 0 { return 0; }
+    if jexc != 0 || UpdateMyFontInterface__sinit != 0 { return 0; }
     UpdateMyFontInterface__sinit = 1;
     return 0;
 }

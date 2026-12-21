@@ -19,7 +19,7 @@
 // jabstract IdGeneratorInterface getNext_0
 var IdGeneratorInterface__sinit: i64 = 0;
 recursive fn IdGeneratorInterface__clinit() -> i64 {
-    if IdGeneratorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || IdGeneratorInterface__sinit != 0 { return 0; }
     IdGeneratorInterface__sinit = 1;
     return 0;
 }

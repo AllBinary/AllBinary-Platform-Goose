@@ -19,20 +19,23 @@
 // jfield ImageUnifierCell width height
 var ImageUnifierCell__sinit: i64 = 0;
 recursive fn ImageUnifierCell__clinit() -> i64 {
-    if ImageUnifierCell__sinit != 0 { return 0; }
+    if jexc != 0 || ImageUnifierCell__sinit != 0 { return 0; }
     ImageUnifierCell__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageUnifierCell__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageUnifierCell__init_2(this: i64, p_width: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageUnifierCell__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setWidth_1__hO(this, l_width);
         if jexc != 0 { return 0; }
         jm_setHeight_1__hO(this, l_height);
@@ -41,25 +44,30 @@ recursive fn ImageUnifierCell__init_2(this: i64, p_width: i64, p_height: i64) ->
 }
 recursive fn ImageUnifierCell__new_2(p_width: i64, p_height: i64) -> i64 {
     ImageUnifierCell__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageUnifierCell, jsize_ImageUnifierCell);
     ImageUnifierCell__init_2(this, p_width, p_height);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageUnifierCell__m_getWidth_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageUnifierCell__uget_width(this);
     return 0;
 }
 recursive fn ImageUnifierCell__m_setWidth_1__pO(this: i64, p_width: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_width: i64 = p_width;
         ImageUnifierCell__uset_width(this, l_width);
     return 0;
 }
 recursive fn ImageUnifierCell__m_getHeight_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageUnifierCell__uget_height(this);
     return 0;
 }
 recursive fn ImageUnifierCell__m_setHeight_1__pO(this: i64, p_height: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_height: i64 = p_height;
         ImageUnifierCell__uset_height(this, l_height);
     return 0;

@@ -18,23 +18,27 @@
 // jclass GameFeature extends Feature
 var GameFeature__sinit: i64 = 0;
 recursive fn GameFeature__clinit() -> i64 {
-    if GameFeature__sinit != 0 { return 0; }
+    if jexc != 0 || GameFeature__sinit != 0 { return 0; }
     GameFeature__sinit = 1;
     Feature__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameFeature__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn GameFeature__init_1(this: i64, p_name: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_name: i64 = p_name;
         Feature__init_1(this, l_name);
         if jexc != 0 { return 0; }
         GameFeature__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn GameFeature__new_1(p_name: i64) -> i64 {
     GameFeature__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_GameFeature, jsize_GameFeature);
     GameFeature__init_1(this, p_name);
     if jexc != 0 { return 0; }

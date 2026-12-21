@@ -20,11 +20,12 @@
 var MineLayer__sinit: i64 = 0;
 var MineLayer__sv_NAME: i64 = 0;
 recursive fn MineLayer__sget_NAME() -> i64 { MineLayer__clinit(); return MineLayer__sv_NAME; }
-recursive fn MineLayer__sset_NAME(v: i64) -> i64 { MineLayer__clinit(); MineLayer__sv_NAME = v; return v; }
+recursive fn MineLayer__sset_NAME(v: i64) -> i64 { MineLayer__clinit(); if jexc != 0 { return 0; } MineLayer__sv_NAME = v; return v; }
 recursive fn MineLayer__clinit() -> i64 {
-    if MineLayer__sinit != 0 { return 0; }
+    if jexc != 0 || MineLayer__sinit != 0 { return 0; }
     MineLayer__sinit = 1;
     SimpleWeaponLayer__clinit();
+    if jexc != 0 { return 0; }
     MineLayer__sv_NAME = jr_str("MineLayer");
     return 0;
 }
@@ -34,20 +35,24 @@ recursive fn MineLayer__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn MineLayer__init_1(this: i64, p_viewPosition: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_viewPosition: i64 = p_viewPosition;
         SimpleWeaponLayer__init_8(this, MineLayer__sget_NAME(), RemoteInfo__sget_REMOTE_INFO(), (-1), jm_getMovmentInstance_0(NoMovementFactory__s_getInstance_0()), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(MineWeaponResources__s_getInstance_0())), 0), SimpleWeaponLayer__s_createDestroyed_0(), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 10, 10), l_viewPosition);
         if jexc != 0 { return 0; }
         MineLayer__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MineLayer__new_1(p_viewPosition: i64) -> i64 {
     MineLayer__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MineLayer, jsize_MineLayer);
     MineLayer__init_1(this, p_viewPosition);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MineLayer__m_initXYZ_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;
     var l_z: i64 = p_z;
@@ -55,11 +60,12 @@ recursive fn MineLayer__m_initXYZ_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i6
         if jexc != 0 { return 0; }
         jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(this), this);
         if jexc != 0 { return 0; }
-        jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0());
+        jm_add_1__hO(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0());
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MineLayer__m_damage_2__pII(this: i64, p_damage: i64, p_damageType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_damage: i64 = p_damage;
     var l_damageType: i64 = p_damageType;
         MineLayer__uset_totalDamage(this, ji(jm_getInitDamage_0(this) + 1));
@@ -67,6 +73,7 @@ recursive fn MineLayer__m_damage_2__pII(this: i64, p_damage: i64, p_damageType: 
     return 0;
 }
 recursive fn MineLayer__m_getDamage_1__pI(this: i64, p_damageType: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_damageType: i64 = p_damageType;
         SimpleWeaponLayer__m_getDamage_1__hI(this, l_damageType);
         if jexc != 0 { return 0; }
@@ -74,10 +81,13 @@ recursive fn MineLayer__m_getDamage_1__pI(this: i64, p_damageType: i64) -> i64 {
     return 0;
 }
 recursive fn MineLayer__m_setDestroyed_1__pZ(this: i64, p_destroyed: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_destroyed: i64 = p_destroyed;
         SimpleWeaponLayer__m_setDestroyed_1__hZ(this, l_destroyed);
         if jexc != 0 { return 0; }
-        if jt(jm_isDestroyed_0(this)) {
+        let jcond_N74238: i64 = jm_isDestroyed_0(this);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N74238) {
             jm_removeListener_1__hO(MineLayer__uget_viewPositionEventHandler(this), this);
             if jexc != 0 { return 0; }
         }

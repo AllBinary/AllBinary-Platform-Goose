@@ -19,14 +19,15 @@
 var WorkFlowHelperFactory__sinit: i64 = 0;
 var WorkFlowHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn WorkFlowHelperFactory__sget_CLASSNAME() -> i64 { WorkFlowHelperFactory__clinit(); return WorkFlowHelperFactory__sv_CLASSNAME; }
-recursive fn WorkFlowHelperFactory__sset_CLASSNAME(v: i64) -> i64 { WorkFlowHelperFactory__clinit(); WorkFlowHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn WorkFlowHelperFactory__sset_CLASSNAME(v: i64) -> i64 { WorkFlowHelperFactory__clinit(); if jexc != 0 { return 0; } WorkFlowHelperFactory__sv_CLASSNAME = v; return v; }
 var WorkFlowHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn WorkFlowHelperFactory__sget_FACTORYNAME() -> i64 { WorkFlowHelperFactory__clinit(); return WorkFlowHelperFactory__sv_FACTORYNAME; }
-recursive fn WorkFlowHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { WorkFlowHelperFactory__clinit(); WorkFlowHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn WorkFlowHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { WorkFlowHelperFactory__clinit(); if jexc != 0 { return 0; } WorkFlowHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn WorkFlowHelperFactory__clinit() -> i64 {
-    if WorkFlowHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 || WorkFlowHelperFactory__sinit != 0 { return 0; }
     WorkFlowHelperFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     WorkFlowHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.WorkFlowHelper");
     WorkFlowHelperFactory__sv_FACTORYNAME = jr_str("WorkFlowHelperFactory");
     return 0;
@@ -35,19 +36,23 @@ recursive fn WorkFlowHelperFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn WorkFlowHelperFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     WorkFlowHelperFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn WorkFlowHelperFactory__new_0() -> i64 {
     WorkFlowHelperFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_WorkFlowHelperFactory, jsize_WorkFlowHelperFactory);
     WorkFlowHelperFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn WorkFlowHelperFactory__m_getInstance_2__pOO(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
         return HelperFactory__s_getInstance_4__hSSOO(WorkFlowHelperFactory__uget_FACTORYNAME(this), WorkFlowHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);

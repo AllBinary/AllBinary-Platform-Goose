@@ -18,22 +18,26 @@
 // jclass PrimitiveIntUtil extends Object
 var PrimitiveIntUtil__sinit: i64 = 0;
 recursive fn PrimitiveIntUtil__clinit() -> i64 {
-    if PrimitiveIntUtil__sinit != 0 { return 0; }
+    if jexc != 0 || PrimitiveIntUtil__sinit != 0 { return 0; }
     PrimitiveIntUtil__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PrimitiveIntUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PrimitiveIntUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     PrimitiveIntUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PrimitiveIntUtil__new_0() -> i64 {
     PrimitiveIntUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PrimitiveIntUtil, jsize_PrimitiveIntUtil);
     PrimitiveIntUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,11 +45,13 @@ recursive fn PrimitiveIntUtil__new_0() -> i64 {
 }
 recursive fn PrimitiveIntUtil__s_getArrayInstance_0() -> i64 {
     PrimitiveIntUtil__clinit();
+    if jexc != 0 { return 0; }
         return jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0());
     return 0;
 }
 recursive fn PrimitiveIntUtil__s_getTwoDimensionalArrayInstance_0() -> i64 {
     PrimitiveIntUtil__clinit();
+    if jexc != 0 { return 0; }
         return jgetf_NULL_INT_ARRAY_ARRAY(NullUtil__s_getInstance_0());
     return 0;
 }

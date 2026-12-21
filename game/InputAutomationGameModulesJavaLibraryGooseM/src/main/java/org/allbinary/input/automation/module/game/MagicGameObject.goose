@@ -19,17 +19,18 @@
 // jfield MagicGameObject MP_LABEL
 var MagicGameObject__sinit: i64 = 0;
 recursive fn MagicGameObject__clinit() -> i64 {
-    if MagicGameObject__sinit != 0 { return 0; }
+    if jexc != 0 || MagicGameObject__sinit != 0 { return 0; }
     MagicGameObject__sinit = 1;
     MeteredGameObject__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MagicGameObject__initFields(this: i64) -> i64 {
     MagicGameObject__uset_MP_LABEL(this, jr_str("MP:"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MagicGameObject__init_4(this: i64, p_bufferedImage: i64, p_minX: i64, p_maxX: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_bufferedImage: i64 = p_bufferedImage;
     var l_minX: i64 = p_minX;
     var l_maxX: i64 = p_maxX;
@@ -37,16 +38,19 @@ recursive fn MagicGameObject__init_4(this: i64, p_bufferedImage: i64, p_minX: i6
         MeteredGameObject__init_4(this, l_bufferedImage, l_minX, l_maxX, l_y);
         if jexc != 0 { return 0; }
         MagicGameObject__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn MagicGameObject__new_4(p_bufferedImage: i64, p_minX: i64, p_maxX: i64, p_y: i64) -> i64 {
     MagicGameObject__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_MagicGameObject, jsize_MagicGameObject);
     MagicGameObject__init_4(this, p_bufferedImage, p_minX, p_maxX, p_y);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn MagicGameObject__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));

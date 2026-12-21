@@ -19,9 +19,10 @@
 // jfield BasicTextEmailHelper abeClientInformation hashMap pageContext
 var BasicTextEmailHelper__sinit: i64 = 0;
 recursive fn BasicTextEmailHelper__clinit() -> i64 {
-    if BasicTextEmailHelper__sinit != 0 { return 0; }
+    if jexc != 0 || BasicTextEmailHelper__sinit != 0 { return 0; }
     BasicTextEmailHelper__sinit = 1;
     TagHelper__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicTextEmailHelper__initFields(this: i64) -> i64 {
@@ -30,23 +31,27 @@ recursive fn BasicTextEmailHelper__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicTextEmailHelper__init_2(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
     TagHelper__init_0(this);
     if jexc != 0 { return 0; }
     BasicTextEmailHelper__initFields(this);
+    if jexc != 0 { return 0; }
         BasicTextEmailHelper__uset_pageContext(this, l_pageContext);
         BasicTextEmailHelper__uset_hashMap(this, l_hashMap);
     return 0;
 }
 recursive fn BasicTextEmailHelper__new_2(p_hashMap: i64, p_pageContext: i64) -> i64 {
     BasicTextEmailHelper__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicTextEmailHelper, jsize_BasicTextEmailHelper);
     BasicTextEmailHelper__init_2(this, p_hashMap, p_pageContext);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicTextEmailHelper__m_send_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_adminEmailSubject: i64 = jm_get_1__hS(BasicTextEmailHelper__uget_hashMap(this), jr_str("Subject"));
         if jexc != 0 { return 0; }
         var l_adminEmailTextBody: i64 = jm_get_1__hS(BasicTextEmailHelper__uget_hashMap(this), jr_str("Body"));
@@ -55,9 +60,9 @@ recursive fn BasicTextEmailHelper__m_send_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_adminEmailInfo: i64 = EmailInfo__new_1(l_adminBasicEmailInfo);
         if jexc != 0 { return 0; }
-        var l_adminUserEmailEventHandler: i64 = jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), BasicTextEmailHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_INSTALLER());
+        var l_adminUserEmailEventHandler: i64 = jm_getInstance_2__hOO(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), BasicTextEmailHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_INSTALLER());
         if jexc != 0 { return 0; }
-        jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_INSTALLER(), l_adminEmailInfo);
+        jm_receiveEmailInfo_2__hOO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_INSTALLER(), l_adminEmailInfo);
         if jexc != 0 { return 0; }
     return 0;
 }

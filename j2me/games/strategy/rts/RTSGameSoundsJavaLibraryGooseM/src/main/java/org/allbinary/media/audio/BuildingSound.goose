@@ -18,25 +18,29 @@
 var BuildingSound__sinit: i64 = 0;
 var BuildingSound__sv_soundInterface: i64 = 0;
 recursive fn BuildingSound__sget_soundInterface() -> i64 { BuildingSound__clinit(); return BuildingSound__sv_soundInterface; }
-recursive fn BuildingSound__sset_soundInterface(v: i64) -> i64 { BuildingSound__clinit(); BuildingSound__sv_soundInterface = v; return v; }
+recursive fn BuildingSound__sset_soundInterface(v: i64) -> i64 { BuildingSound__clinit(); if jexc != 0 { return 0; } BuildingSound__sv_soundInterface = v; return v; }
 recursive fn BuildingSound__clinit() -> i64 {
-    if BuildingSound__sinit != 0 { return 0; }
+    if jexc != 0 || BuildingSound__sinit != 0 { return 0; }
     BuildingSound__sinit = 1;
     CompositeSound__clinit();
-    BuildingSound__sv_soundInterface = BuildingSound__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = BuildingSound__new_0(); if jexc != 0 { return 0; } BuildingSound__sv_soundInterface = jv; }
     return 0;
 }
 recursive fn BuildingSound__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BuildingSound__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         CompositeSound__init_1(this, jr_str("resource:/wav/building.wav"));
         if jexc != 0 { return 0; }
         BuildingSound__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BuildingSound__new_0() -> i64 {
     BuildingSound__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BuildingSound, jsize_BuildingSound);
     BuildingSound__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,6 +48,7 @@ recursive fn BuildingSound__new_0() -> i64 {
 }
 recursive fn BuildingSound__s_getInstance_0() -> i64 {
     BuildingSound__clinit();
+    if jexc != 0 { return 0; }
         return BuildingSound__sget_soundInterface();
     return 0;
 }

@@ -50,7 +50,7 @@
 // jabstract BasicStoreFrontInterface getLastModified_0
 var BasicStoreFrontInterface__sinit: i64 = 0;
 recursive fn BasicStoreFrontInterface__clinit() -> i64 {
-    if BasicStoreFrontInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BasicStoreFrontInterface__sinit != 0 { return 0; }
     BasicStoreFrontInterface__sinit = 1;
     return 0;
 }

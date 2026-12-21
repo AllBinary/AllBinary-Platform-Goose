@@ -20,34 +20,37 @@
 var TransformInfoTemplateData__sinit: i64 = 0;
 var TransformInfoTemplateData__sv_instance: i64 = 0;
 recursive fn TransformInfoTemplateData__sget_instance() -> i64 { TransformInfoTemplateData__clinit(); return TransformInfoTemplateData__sv_instance; }
-recursive fn TransformInfoTemplateData__sset_instance(v: i64) -> i64 { TransformInfoTemplateData__clinit(); TransformInfoTemplateData__sv_instance = v; return v; }
+recursive fn TransformInfoTemplateData__sset_instance(v: i64) -> i64 { TransformInfoTemplateData__clinit(); if jexc != 0 { return 0; } TransformInfoTemplateData__sv_instance = v; return v; }
 recursive fn TransformInfoTemplateData__clinit() -> i64 {
-    if TransformInfoTemplateData__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInfoTemplateData__sinit != 0 { return 0; }
     TransformInfoTemplateData__sinit = 1;
     Object__clinit();
-    TransformInfoTemplateData__sv_instance = TransformInfoTemplateData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = TransformInfoTemplateData__new_0(); if jexc != 0 { return 0; } TransformInfoTemplateData__sv_instance = jv; }
     return 0;
 }
 recursive fn TransformInfoTemplateData__initFields(this: i64) -> i64 {
     TransformInfoTemplateData__uset_UNCRYPTED_EXTENSION(this, jr_str("xsl"));
-    if jexc != 0 { return 0; }
     TransformInfoTemplateData__uset_ENCRYPTED_EXTENSION(this, jr_str("abv"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformInfoTemplateData__s_getInstance_0() -> i64 {
     TransformInfoTemplateData__clinit();
+    if jexc != 0 { return 0; }
         return TransformInfoTemplateData__sget_instance();
     return 0;
 }
 recursive fn TransformInfoTemplateData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     TransformInfoTemplateData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformInfoTemplateData__new_0() -> i64 {
     TransformInfoTemplateData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TransformInfoTemplateData, jsize_TransformInfoTemplateData);
     TransformInfoTemplateData__init_0(this);
     if jexc != 0 { return 0; }

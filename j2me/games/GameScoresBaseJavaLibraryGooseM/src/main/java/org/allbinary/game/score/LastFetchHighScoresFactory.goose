@@ -20,12 +20,13 @@
 var LastFetchHighScoresFactory__sinit: i64 = 0;
 var LastFetchHighScoresFactory__sv_instance: i64 = 0;
 recursive fn LastFetchHighScoresFactory__sget_instance() -> i64 { LastFetchHighScoresFactory__clinit(); return LastFetchHighScoresFactory__sv_instance; }
-recursive fn LastFetchHighScoresFactory__sset_instance(v: i64) -> i64 { LastFetchHighScoresFactory__clinit(); LastFetchHighScoresFactory__sv_instance = v; return v; }
+recursive fn LastFetchHighScoresFactory__sset_instance(v: i64) -> i64 { LastFetchHighScoresFactory__clinit(); if jexc != 0 { return 0; } LastFetchHighScoresFactory__sv_instance = v; return v; }
 recursive fn LastFetchHighScoresFactory__clinit() -> i64 {
-    if LastFetchHighScoresFactory__sinit != 0 { return 0; }
+    if jexc != 0 || LastFetchHighScoresFactory__sinit != 0 { return 0; }
     LastFetchHighScoresFactory__sinit = 1;
     Object__clinit();
-    LastFetchHighScoresFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } LastFetchHighScoresFactory__sv_instance = jv; }
     return 0;
 }
 recursive fn LastFetchHighScoresFactory__initFields(this: i64) -> i64 {
@@ -34,12 +35,14 @@ recursive fn LastFetchHighScoresFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn LastFetchHighScoresFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return LastFetchHighScoresFactory__initFields(this);
 }
 recursive fn LastFetchHighScoresFactory__new_0() -> i64 {
     LastFetchHighScoresFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LastFetchHighScoresFactory, jsize_LastFetchHighScoresFactory);
     LastFetchHighScoresFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -47,7 +50,10 @@ recursive fn LastFetchHighScoresFactory__new_0() -> i64 {
 }
 recursive fn LastFetchHighScoresFactory__s_getInstance_0() -> i64 {
     LastFetchHighScoresFactory__clinit();
-        if jt(jb(LastFetchHighScoresFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+    if jexc != 0 { return 0; }
+        let jcond_N67014: i64 = jb(LastFetchHighScoresFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67014) {
             LastFetchHighScoresFactory__sset_instance(LastFetchHighScoresFactory__new_0());
             if jexc != 0 { return 0; }
         }

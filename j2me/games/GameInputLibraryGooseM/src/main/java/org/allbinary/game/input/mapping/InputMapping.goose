@@ -19,9 +19,10 @@
 // jfield InputMapping logUtil commonStrings hashtable mappedList
 var InputMapping__sinit: i64 = 0;
 recursive fn InputMapping__clinit() -> i64 {
-    if InputMapping__sinit != 0 { return 0; }
+    if jexc != 0 || InputMapping__sinit != 0 { return 0; }
     InputMapping__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputMapping__initFields(this: i64) -> i64 {
@@ -36,31 +37,38 @@ recursive fn InputMapping__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn InputMapping__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     InputMapping__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputMapping__new_0() -> i64 {
     InputMapping__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_InputMapping, jsize_InputMapping);
     InputMapping__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn InputMapping__m_getTotalMapped_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return jm_size_0(InputMapping__uget_hashtable(this));
     return 0;
 }
 recursive fn InputMapping__m_isDefaultNew_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn InputMapping__m_getDefault_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return InputToGameKeyMapping__s_getNullInstance_0();
     return 0;
 }
 recursive fn InputMapping__m_removeAll_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_clear_0(InputMapping__uget_hashtable(this));
         if jexc != 0 { return 0; }
         jm_clear_0(InputMapping__uget_mappedList(this));
@@ -68,6 +76,7 @@ recursive fn InputMapping__m_removeAll_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn InputMapping__m_remove_2__pOO(this: i64, p_input: i64, p_mappedToInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
     var l_mappedToInput: i64 = p_mappedToInput;
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -86,7 +95,9 @@ recursive fn InputMapping__m_remove_2__pOO(this: i64, p_input: i64, p_mappedToIn
         if jexc != 0 { return 0; }
         var l_list: i64 = jm_getMappedInput_1__hO(this, l_input);
         if jexc != 0 { return 0; }
-        if jt(jm_contains_1__hO(l_list, l_mappedToInput)) {
+        let jcond_N70690: i64 = jm_contains_1__hO(l_list, l_mappedToInput);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N70690) {
             jm_remove_1__hO(l_list, l_mappedToInput);
             if jexc != 0 { return 0; }
             jm_remove_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);
@@ -120,17 +131,21 @@ recursive fn InputMapping__m_remove_2__pOO(this: i64, p_input: i64, p_mappedToIn
     return 0;
 }
 recursive fn InputMapping__m_addMapping_1__pO(this: i64, p_inputToGameKeyMapping: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(InputMapping__uget_commonStrings(this))));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn InputMapping__m_add_2__pOO(this: i64, p_input: i64, p_mappedToInput: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
     var l_mappedToInput: i64 = p_mappedToInput;
         var l_list: i64 = jm_getMappedInput_1__hO(this, l_input);
         if jexc != 0 { return 0; }
-        if jt(jnot(jm_contains_1__hO(l_list, l_mappedToInput))) {
+        let jcond_N71634: i64 = jnot(jm_contains_1__hO(l_list, l_mappedToInput));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N71634) {
             jm_add_1__hO(l_list, l_mappedToInput);
             if jexc != 0 { return 0; }
             jm_add_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);
@@ -139,11 +154,13 @@ recursive fn InputMapping__m_add_2__pOO(this: i64, p_input: i64, p_mappedToInput
     return 0;
 }
 recursive fn InputMapping__m_isMapped_1__pO(this: i64, p_input: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
         return jm_contains_1__hO(InputMapping__uget_mappedList(this), l_input);
     return 0;
 }
 recursive fn InputMapping__m_getMappedInput_1__pO(this: i64, p_id: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_id: i64 = p_id;
         var l_mappingInputCanBeNullList: i64 = jm_get_1__hO(InputMapping__uget_hashtable(this), l_id);
         if jexc != 0 { return 0; }
@@ -158,6 +175,7 @@ recursive fn InputMapping__m_getMappedInput_1__pO(this: i64, p_id: i64) -> i64 {
     return 0;
 }
 recursive fn InputMapping__m_getHashtable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return InputMapping__uget_hashtable(this);
     return 0;
 }

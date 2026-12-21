@@ -21,7 +21,7 @@
 // jabstract HighScoresHelperBaseInterface getSelectedHighScores_0
 var HighScoresHelperBaseInterface__sinit: i64 = 0;
 recursive fn HighScoresHelperBaseInterface__clinit() -> i64 {
-    if HighScoresHelperBaseInterface__sinit != 0 { return 0; }
+    if jexc != 0 || HighScoresHelperBaseInterface__sinit != 0 { return 0; }
     HighScoresHelperBaseInterface__sinit = 1;
     return 0;
 }

@@ -20,34 +20,37 @@
 var AdvertisementData__sinit: i64 = 0;
 var AdvertisementData__sv_instance: i64 = 0;
 recursive fn AdvertisementData__sget_instance() -> i64 { AdvertisementData__clinit(); return AdvertisementData__sv_instance; }
-recursive fn AdvertisementData__sset_instance(v: i64) -> i64 { AdvertisementData__clinit(); AdvertisementData__sv_instance = v; return v; }
+recursive fn AdvertisementData__sset_instance(v: i64) -> i64 { AdvertisementData__clinit(); if jexc != 0 { return 0; } AdvertisementData__sv_instance = v; return v; }
 recursive fn AdvertisementData__clinit() -> i64 {
-    if AdvertisementData__sinit != 0 { return 0; }
+    if jexc != 0 || AdvertisementData__sinit != 0 { return 0; }
     AdvertisementData__sinit = 1;
     Object__clinit();
-    AdvertisementData__sv_instance = AdvertisementData__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = AdvertisementData__new_0(); if jexc != 0 { return 0; } AdvertisementData__sv_instance = jv; }
     return 0;
 }
 recursive fn AdvertisementData__initFields(this: i64) -> i64 {
     AdvertisementData__uset_NAME(this, jr_str("ADVERTISEMENT_NAME"));
-    if jexc != 0 { return 0; }
     AdvertisementData__uset_DESCRIPTION(this, jr_str("ADVERTISEMENT_DESCRIPTION"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvertisementData__s_getInstance_0() -> i64 {
     AdvertisementData__clinit();
+    if jexc != 0 { return 0; }
         return AdvertisementData__sget_instance();
     return 0;
 }
 recursive fn AdvertisementData__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     AdvertisementData__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn AdvertisementData__new_0() -> i64 {
     AdvertisementData__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_AdvertisementData, jsize_AdvertisementData);
     AdvertisementData__init_0(this);
     if jexc != 0 { return 0; }

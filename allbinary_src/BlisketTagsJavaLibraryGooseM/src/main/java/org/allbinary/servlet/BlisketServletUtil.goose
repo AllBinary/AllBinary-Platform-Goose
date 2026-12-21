@@ -19,24 +19,27 @@
 var BlisketServletUtil__sinit: i64 = 0;
 var BlisketServletUtil__sv_instance: i64 = 0;
 recursive fn BlisketServletUtil__sget_instance() -> i64 { BlisketServletUtil__clinit(); return BlisketServletUtil__sv_instance; }
-recursive fn BlisketServletUtil__sset_instance(v: i64) -> i64 { BlisketServletUtil__clinit(); BlisketServletUtil__sv_instance = v; return v; }
+recursive fn BlisketServletUtil__sset_instance(v: i64) -> i64 { BlisketServletUtil__clinit(); if jexc != 0 { return 0; } BlisketServletUtil__sv_instance = v; return v; }
 recursive fn BlisketServletUtil__clinit() -> i64 {
-    if BlisketServletUtil__sinit != 0 { return 0; }
+    if jexc != 0 || BlisketServletUtil__sinit != 0 { return 0; }
     BlisketServletUtil__sinit = 1;
     Object__clinit();
-    BlisketServletUtil__sv_instance = BlisketServletUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = BlisketServletUtil__new_0(); if jexc != 0 { return 0; } BlisketServletUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn BlisketServletUtil__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BlisketServletUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     return BlisketServletUtil__initFields(this);
 }
 recursive fn BlisketServletUtil__new_0() -> i64 {
     BlisketServletUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BlisketServletUtil, jsize_BlisketServletUtil);
     BlisketServletUtil__init_0(this);
     if jexc != 0 { return 0; }
@@ -44,10 +47,12 @@ recursive fn BlisketServletUtil__new_0() -> i64 {
 }
 recursive fn BlisketServletUtil__s_getInstance_0() -> i64 {
     BlisketServletUtil__clinit();
+    if jexc != 0 { return 0; }
         return BlisketServletUtil__sget_instance();
     return 0;
 }
 recursive fn BlisketServletUtil__m_init_1__pO(this: i64, p_request: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_request: i64 = p_request;
         var l_urlGlobals: i64 = AppUrlGlobals__new_0();
         if jexc != 0 { return 0; }
@@ -55,7 +60,7 @@ recursive fn BlisketServletUtil__m_init_1__pO(this: i64, p_request: i64) -> i64 
         if jexc != 0 { return 0; }
         URLGLOBALS__s_init_1__hO(l_urlGlobals);
         if jexc != 0 { return 0; }
-        WebappClassLoaderInfo__s_setLoader_1__hU(jm_getClassLoader_0(BlisketServletUtil__u_getClass_0(this)));
+        WebappClassLoaderInfo__s_setLoader_1__hO(jm_getClassLoader_0(BlisketServletUtil__u_getClass_0(this)));
         if jexc != 0 { return 0; }
     return 0;
 }

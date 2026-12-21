@@ -19,54 +19,54 @@
 // jfield UserEntity logUtil tableName COMMAND_SUCCESS_FOR_USER PASSWORD_LABEL EQUALS COMMAND_SUCCESS_BUT_LOGIN_FAILED INVALID_PASSWORD_LABEL NOT_EQUAL END_QUOTES
 var UserEntity__sinit: i64 = 0;
 recursive fn UserEntity__clinit() -> i64 {
-    if UserEntity__sinit != 0 { return 0; }
+    if jexc != 0 || UserEntity__sinit != 0 { return 0; }
     UserEntity__sinit = 1;
     AbSqlBean__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserEntity__initFields(this: i64) -> i64 {
     UserEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     UserEntity__uset_tableName(this, jr_str("user"));
-    if jexc != 0 { return 0; }
     UserEntity__uset_COMMAND_SUCCESS_FOR_USER(this, jr_str("Command Success for user: "));
-    if jexc != 0 { return 0; }
     UserEntity__uset_PASSWORD_LABEL(this, jr_str(" Password: "));
-    if jexc != 0 { return 0; }
     UserEntity__uset_EQUALS(this, jr_str("=="));
-    if jexc != 0 { return 0; }
     UserEntity__uset_COMMAND_SUCCESS_BUT_LOGIN_FAILED(this, jr_str("Command Success but login failed for user: "));
-    if jexc != 0 { return 0; }
     UserEntity__uset_INVALID_PASSWORD_LABEL(this, jr_str(" Password: \n\""));
-    if jexc != 0 { return 0; }
     UserEntity__uset_NOT_EQUAL(this, jr_str("\"!=\""));
-    if jexc != 0 { return 0; }
     UserEntity__uset_END_QUOTES(this, jgetf_QUOTE(CommonSeps__s_getInstance_0()));
     if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserEntity__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         AbSqlBean__init_1(this, UserDbInitInfo__new_0());
         if jexc != 0 { return 0; }
         UserEntity__initFields(this);
+        if jexc != 0 { return 0; }
         jm_setTableName_1__hS(this, UserEntity__uget_tableName(this));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserEntity__new_0() -> i64 {
     UserEntity__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UserEntity, jsize_UserEntity);
     UserEntity__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn UserEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_values: i64 = p_values;
         loop {
             AbSqlBean__m_insert_1__hO(this, l_values);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_putF_3__hSOU(UserEntity__uget_logUtil(this), jgetf_SUCCESS(UserEntity__uget_commonStrings(this)), this, UserEntity__uget_INSERT(this));
+            let jcond_N78595: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N78595) {
+                jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jgetf_SUCCESS(UserEntity__uget_commonStrings(this)), this, UserEntity__uget_INSERT(this));
                 if jexc != 0 { break; }
             }
             break;
@@ -74,8 +74,10 @@ recursive fn UserEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOUU(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, UserEntity__uget_INSERT(this), l_e);
+            let jcond_N78745: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N78745) {
+                jm_put_4__hSOSO(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, UserEntity__uget_INSERT(this), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -83,10 +85,12 @@ recursive fn UserEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 {
     return 0;
 }
 recursive fn UserEntity__m_getAdministrators_0(this: i64) -> i64 {
-        return jm_getUsersWithRole_1__hU(this, jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0()));
+    if jexc != 0 { return 0; }
+        return jm_getUsersWithRole_1__hO(this, jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0()));
     return 0;
 }
 recursive fn UserEntity__m_getStoreManagers_1__pO(this: i64, p_storeFrontInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeFrontInterface: i64 = p_storeFrontInterface;
         var l_keysAndValues: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -102,12 +106,12 @@ recursive fn UserEntity__m_getStoreManagers_1__pO(this: i64, p_storeFrontInterfa
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N79284 = true;
+            var jfirst_N79412 = true;
             loop {
-                if !jfirst_N79284 {
+                if !jfirst_N79412 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N79284 = false;
+                jfirst_N79412 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_userHashMap: i64 = jm_get_1__hI(l_usersHashMapVector, l_i);
             if jexc != 0 { break; }
@@ -122,10 +126,12 @@ recursive fn UserEntity__m_getStoreManagers_1__pO(this: i64, p_storeFrontInterfa
     return 0;
 }
 recursive fn UserEntity__m_getCustomers_0(this: i64) -> i64 {
-        return jm_getUsersWithRole_1__hU(this, jgetf_CUSTOMER(UserRoleFactory__s_getInstance_0()));
+    if jexc != 0 { return 0; }
+        return jm_getUsersWithRole_1__hO(this, jgetf_CUSTOMER(UserRoleFactory__s_getInstance_0()));
     return 0;
 }
 recursive fn UserEntity__m_getUsersWithRole_1__pO(this: i64, p_userRole: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userRole: i64 = p_userRole;
         var l_keysAndValues: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -139,12 +145,12 @@ recursive fn UserEntity__m_getUsersWithRole_1__pO(this: i64, p_userRole: i64) ->
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N79894 = true;
+            var jfirst_N80097 = true;
             loop {
-                if !jfirst_N79894 {
+                if !jfirst_N80097 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79894 = false;
+                jfirst_N80097 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_userHashMap: i64 = jm_get_1__hI(l_usersHashMapVector, l_index);
             if jexc != 0 { break; }
@@ -159,6 +165,7 @@ recursive fn UserEntity__m_getUsersWithRole_1__pO(this: i64, p_userRole: i64) ->
     return 0;
 }
 recursive fn UserEntity__m_getUsers_1__pO(this: i64, p_storeFrontInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_storeFrontInterface: i64 = p_storeFrontInterface;
         var l_keysAndValues: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -172,12 +179,12 @@ recursive fn UserEntity__m_getUsers_1__pO(this: i64, p_storeFrontInterface: i64)
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N80421 = true;
+            var jfirst_N80692 = true;
             loop {
-                if !jfirst_N80421 {
+                if !jfirst_N80692 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N80421 = false;
+                jfirst_N80692 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_userHashMap: i64 = jm_get_1__hI(l_usersHashMapVector, l_index);
             if jexc != 0 { break; }
@@ -192,6 +199,7 @@ recursive fn UserEntity__m_getUsers_1__pO(this: i64, p_storeFrontInterface: i64)
     return 0;
 }
 recursive fn UserEntity__m_getUser_1__pS(this: i64, p_userName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userName: i64 = p_userName;
         var l_row: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
@@ -207,12 +215,15 @@ recursive fn UserEntity__m_getUser_1__pS(this: i64, p_userName: i64) -> i64 {
     return 0;
 }
 recursive fn UserEntity__m_deleteWhere_2__pSS(this: i64, p_key: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
     var l_value: i64 = p_value;
         loop {
             AbSqlBean__m_deleteWhere_2__hSS(this, l_key, l_value);
             if jexc != 0 { break; }
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            let jcond_N81354: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { break; }
+            if jt(jcond_N81354) {
                 jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jgetf_SUCCESS(UserEntity__uget_commonStrings(this)), this, jr_str("deleteWhere"));
                 if jexc != 0 { break; }
             }
@@ -221,8 +232,10 @@ recursive fn UserEntity__m_deleteWhere_2__pSS(this: i64, p_key: i64, p_value: i6
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, jr_str("deleteWhere"), l_e);
+            let jcond_N81500: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N81500) {
+                jm_put_4__hSOSO(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, jr_str("deleteWhere"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -230,6 +243,7 @@ recursive fn UserEntity__m_deleteWhere_2__pSS(this: i64, p_key: i64, p_value: i6
     return 0;
 }
 recursive fn UserEntity__m_login_2__pSS(this: i64, p_userName: i64, p_password: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userName: i64 = p_userName;
     var l_password: i64 = p_password;
         loop {
@@ -238,18 +252,24 @@ recursive fn UserEntity__m_login_2__pSS(this: i64, p_userName: i64, p_password: 
             if jexc != 0 { break; }
             var l_encryption: i64 = AbSqlBean__m_getField_3__hSSS(this, UserData__sget_USERNAME(), l_userName, jgetf_ENCRYPTION(EntryData__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(l_encryption != 0)) && jt(jb(jm_compareTo_1__hS(l_encryption, jgetf_EMPTY_STRING(UserEntity__uget_stringUtil(this))) != 0)))) {
-                l_isUserNameAndPasswordCorrect = jm_compareTo_1__hU(l_result, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password));
+            let jcond_N81958: i64 = jb(jt(jb(l_encryption != 0)) && jt(jb(jm_compareTo_1__hS(l_encryption, jgetf_EMPTY_STRING(UserEntity__uget_stringUtil(this))) != 0)));
+            if jexc != 0 { break; }
+            if jt(jcond_N81958) {
+                jasg(l_isUserNameAndPasswordCorrect, jm_compareTo_1__hS(l_result, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password)));
             if jexc != 0 { break; }
             } else {
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+                let jcond_N82050: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { break; }
+                if jt(jcond_N82050) {
                     jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jr_concat(jr_concat(jr_str("Command Success but login failed for user: "), l_userName), jr_str(" because user did not exist")), this, jr_str("login"));
                     if jexc != 0 { break; }
                 }
                 return GLOBALS2__sget_LOGINFAILED();
             }
             if jt(jb(l_isUserNameAndPasswordCorrect == 0)) {
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+                let jcond_N82894: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { break; }
+                if jt(jcond_N82894) {
                     var l_stringBuffer: i64 = StringMaker__new_0();
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, UserEntity__uget_COMMAND_SUCCESS_FOR_USER(this));
@@ -269,7 +289,9 @@ recursive fn UserEntity__m_login_2__pSS(this: i64, p_userName: i64, p_password: 
                 }
                 return GLOBALS2__sget_LOGINSUCCESS();
             } else {
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+                let jcond_N82362: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                if jexc != 0 { break; }
+                if jt(jcond_N82362) {
                     var l_stringBuffer: i64 = StringMaker__new_0();
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, UserEntity__uget_COMMAND_SUCCESS_BUT_LOGIN_FAILED(this));
@@ -278,7 +300,7 @@ recursive fn UserEntity__m_login_2__pSS(this: i64, p_userName: i64, p_password: 
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, UserEntity__uget_INVALID_PASSWORD_LABEL(this));
                     if jexc != 0 { break; }
-                    jm_append_1__hU(l_stringBuffer, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password));
+                    jm_append_1__hS(l_stringBuffer, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password));
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, UserEntity__uget_NOT_EQUAL(this));
                     if jexc != 0 { break; }
@@ -296,8 +318,10 @@ recursive fn UserEntity__m_login_2__pSS(this: i64, p_userName: i64, p_password: 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, jr_str("login"), l_e);
+            let jcond_N83327: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N83327) {
+                jm_put_4__hSOSO(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, jr_str("login"), l_e);
                 if jexc != 0 { return 0; }
             }
             return jr_str("Error");
@@ -306,6 +330,7 @@ recursive fn UserEntity__m_login_2__pSS(this: i64, p_userName: i64, p_password: 
     return 0;
 }
 recursive fn UserEntity__m_update_2__pSO(this: i64, p_userName: i64, p_updatedValues: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_userName: i64 = p_userName;
     var l_updatedValues: i64 = p_updatedValues;
         AbSqlBean__m_updateWhere_3__hSSO(this, UserData__sget_USERNAME(), l_userName, l_updatedValues);
@@ -313,10 +338,12 @@ recursive fn UserEntity__m_update_2__pSO(this: i64, p_userName: i64, p_updatedVa
     return 0;
 }
 recursive fn UserEntity__m_dropTables_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AbSqlBean__m_dropTable_0(this);
     return 0;
 }
 recursive fn UserEntity__m_createTableStatement_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_entryData: i64 = EntryData__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -327,10 +354,12 @@ recursive fn UserEntity__m_createTableStatement_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn UserEntity__m_createTable_0(this: i64) -> i64 {
-        return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
+    if jexc != 0 { return 0; }
+        return AbSqlBean__m_createTable_1__hS(this, jm_createTableStatement_0(this));
     return 0;
 }
 recursive fn UserEntity__m_dropTable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return AbSqlBean__m_dropTable_0(this);
     return 0;
 }

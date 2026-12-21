@@ -19,49 +19,53 @@
 // jfield OpenGLESGL11VBOImage glUtil textureVertexFloatBuffer regionRectangleFloatArray regionRectangleVertexFloatBuffer regionTextureRectangleFloatArray regionTextureVertexFloatBuffer
 var OpenGLESGL11VBOImage__sinit: i64 = 0;
 recursive fn OpenGLESGL11VBOImage__clinit() -> i64 {
-    if OpenGLESGL11VBOImage__sinit != 0 { return 0; }
+    if jexc != 0 || OpenGLESGL11VBOImage__sinit != 0 { return 0; }
     OpenGLESGL11VBOImage__sinit = 1;
     OpenGLESImage__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESGL11VBOImage__initFields(this: i64) -> i64 {
     OpenGLESGL11VBOImage__uset_glUtil(this, GLUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
-    OpenGLESGL11VBOImage__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji(ji(4 * 4) * 2)), ByteOrder__s_nativeOrder_0())));
+    OpenGLESGL11VBOImage__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hO(ByteBuffer__s_allocateDirect_1__hI(ji(ji(4 * 4) * 2)), ByteOrder__s_nativeOrder_0())));
     if jexc != 0 { return 0; }
     OpenGLESGL11VBOImage__uset_regionRectangleFloatArray(this, jr_arrayOf([jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0), jd(0.0)]));
-    if jexc != 0 { return 0; }
-    OpenGLESGL11VBOImage__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji(ji(4 * 4) * 3)), ByteOrder__s_nativeOrder_0())));
+    OpenGLESGL11VBOImage__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hO(ByteBuffer__s_allocateDirect_1__hI(ji(ji(4 * 4) * 3)), ByteOrder__s_nativeOrder_0())));
     if jexc != 0 { return 0; }
     OpenGLESGL11VBOImage__uset_regionTextureRectangleFloatArray(this, jr_newArray(8));
     if jexc != 0 { return 0; }
-    OpenGLESGL11VBOImage__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji(ji(4 * 4) * 2)), ByteOrder__s_nativeOrder_0())));
+    OpenGLESGL11VBOImage__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hO(ByteBuffer__s_allocateDirect_1__hI(ji(ji(4 * 4) * 2)), ByteOrder__s_nativeOrder_0())));
     if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESGL11VBOImage__init_3(this: i64, p_image: i64, p_bitmapFactory: i64, p_textureFactory: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_image: i64 = p_image;
     var l_bitmapFactory: i64 = p_bitmapFactory;
     var l_textureFactory: i64 = p_textureFactory;
         OpenGLESImage__init_3(this, l_image, l_bitmapFactory, l_textureFactory);
         if jexc != 0 { return 0; }
         OpenGLESGL11VBOImage__initFields(this);
+        if jexc != 0 { return 0; }
         jm_initVertices_0(this);
         if jexc != 0 { return 0; }
-        jm_put_1__hU(OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionRectangleFloatArray(this)));
+        jm_put_1__hO(OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionRectangleFloatArray(this)));
         if jexc != 0 { return 0; }
-        jm_put_1__hU(OpenGLESGL11VBOImage__uget_regionTextureVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionTextureRectangleFloatArray(this)));
+        jm_put_1__hO(OpenGLESGL11VBOImage__uget_regionTextureVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionTextureRectangleFloatArray(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn OpenGLESGL11VBOImage__new_3(p_image: i64, p_bitmapFactory: i64, p_textureFactory: i64) -> i64 {
     OpenGLESGL11VBOImage__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_OpenGLESGL11VBOImage, jsize_OpenGLESGL11VBOImage);
     OpenGLESGL11VBOImage__init_3(this, p_image, p_bitmapFactory, p_textureFactory);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn OpenGLESGL11VBOImage__m_initVertices_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd(0.0));
         if jexc != 0 { return 0; }
         jm_put_1__hD(OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), jd(1.0));
@@ -83,9 +87,12 @@ recursive fn OpenGLESGL11VBOImage__m_initVertices_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn OpenGLESGL11VBOImage__m_set_1__pO(this: i64, p_gl: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
         var l_gl10: i64 = l_gl;
-        if jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl10)) {
+        let jcond_N74797: i64 = OpenGLESImage__m_initTexture_1__hO(this, l_gl10);
+        if jexc != 0 { return 0; }
+        if jt(jcond_N74797) {
             jm_load_6__hOIIOIZ(OpenGLESGL11VBOImage__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1);
             if jexc != 0 { return 0; }
             jm_glDisable_1__hI(l_gl10, GL10__sget_GL_TEXTURE_2D());
@@ -96,6 +103,7 @@ recursive fn OpenGLESGL11VBOImage__m_set_1__pO(this: i64, p_gl: i64) -> i64 {
     return 0;
 }
 recursive fn OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII(this: i64, p_gl: i64, p_viewHeight: i64, p_x_src: i64, p_y_src: i64, p_width: i64, p_height: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_viewHeight: i64 = p_viewHeight;
     var l_x_src: i64 = p_x_src;
@@ -164,6 +172,7 @@ recursive fn OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII(this: i64, p_gl: i
     return 0;
 }
 recursive fn OpenGLESGL11VBOImage__m_draw_4__pOIII(this: i64, p_gl: i64, p_x: i64, p_y: i64, p_z: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_gl: i64 = p_gl;
     var l_x: i64 = p_x;
     var l_y: i64 = p_y;

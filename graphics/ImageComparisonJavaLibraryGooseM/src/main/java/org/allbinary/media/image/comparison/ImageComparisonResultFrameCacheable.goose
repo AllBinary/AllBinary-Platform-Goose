@@ -19,20 +19,23 @@
 // jfield ImageComparisonResultFrameCacheable frame imageComparisonResult
 var ImageComparisonResultFrameCacheable__sinit: i64 = 0;
 recursive fn ImageComparisonResultFrameCacheable__clinit() -> i64 {
-    if ImageComparisonResultFrameCacheable__sinit != 0 { return 0; }
+    if jexc != 0 || ImageComparisonResultFrameCacheable__sinit != 0 { return 0; }
     ImageComparisonResultFrameCacheable__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn ImageComparisonResultFrameCacheable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn ImageComparisonResultFrameCacheable__init_2(this: i64, p_imageComparisonResult: i64, p_frame: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageComparisonResult: i64 = p_imageComparisonResult;
     var l_frame: i64 = p_frame;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     ImageComparisonResultFrameCacheable__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setImageComparisonResult_1__hO(this, l_imageComparisonResult);
         if jexc != 0 { return 0; }
         ImageComparisonResultFrameCacheable__uset_frame(this, l_frame);
@@ -40,41 +43,48 @@ recursive fn ImageComparisonResultFrameCacheable__init_2(this: i64, p_imageCompa
 }
 recursive fn ImageComparisonResultFrameCacheable__new_2(p_imageComparisonResult: i64, p_frame: i64) -> i64 {
     ImageComparisonResultFrameCacheable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_ImageComparisonResultFrameCacheable, jsize_ImageComparisonResultFrameCacheable);
     ImageComparisonResultFrameCacheable__init_2(this, p_imageComparisonResult, p_frame);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn ImageComparisonResultFrameCacheable__m_getKey_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageComparisonResultFrameCacheable__uget_frame(this);
     return 0;
 }
 recursive fn ImageComparisonResultFrameCacheable__m_getFrame_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageComparisonResultFrameCacheable__uget_frame(this);
     return 0;
 }
 recursive fn ImageComparisonResultFrameCacheable__m_setFrame_1__pO(this: i64, p_frame: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_frame: i64 = p_frame;
         ImageComparisonResultFrameCacheable__uset_frame(this, l_frame);
     return 0;
 }
 recursive fn ImageComparisonResultFrameCacheable__m_getImageComparisonResult_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ImageComparisonResultFrameCacheable__uget_imageComparisonResult(this);
     return 0;
 }
 recursive fn ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO(this: i64, p_imageComparisonResult: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_imageComparisonResult: i64 = p_imageComparisonResult;
         ImageComparisonResultFrameCacheable__uset_imageComparisonResult(this, l_imageComparisonResult);
     return 0;
 }
 recursive fn ImageComparisonResultFrameCacheable__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_classNameOf(this));
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str(" Frame: "));
         if jexc != 0 { return 0; }
-        jm_appendlong_1__hO(l_stringBuffer, jm_getFrame_0(this));
+        jm_appendlong_1__hL(l_stringBuffer, jm_longValue_0(jm_getFrame_0(this)));
         if jexc != 0 { return 0; }
         return jm_toString_0(l_stringBuffer);
     return 0;

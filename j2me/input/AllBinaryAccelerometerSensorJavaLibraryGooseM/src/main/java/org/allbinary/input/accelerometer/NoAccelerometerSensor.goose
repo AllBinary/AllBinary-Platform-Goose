@@ -18,32 +18,38 @@
 // jclass NoAccelerometerSensor extends AllBinaryOrientationSensor
 var NoAccelerometerSensor__sinit: i64 = 0;
 recursive fn NoAccelerometerSensor__clinit() -> i64 {
-    if NoAccelerometerSensor__sinit != 0 { return 0; }
+    if jexc != 0 || NoAccelerometerSensor__sinit != 0 { return 0; }
     NoAccelerometerSensor__sinit = 1;
     AllBinaryOrientationSensor__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoAccelerometerSensor__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn NoAccelerometerSensor__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     AllBinaryOrientationSensor__init_0(this);
     if jexc != 0 { return 0; }
     NoAccelerometerSensor__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn NoAccelerometerSensor__new_0() -> i64 {
     NoAccelerometerSensor__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_NoAccelerometerSensor, jsize_NoAccelerometerSensor);
     NoAccelerometerSensor__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn NoAccelerometerSensor__m_getOrientation_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return Orientation__sget_NONE();
     return 0;
 }
 recursive fn NoAccelerometerSensor__m_onSensorChange_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 

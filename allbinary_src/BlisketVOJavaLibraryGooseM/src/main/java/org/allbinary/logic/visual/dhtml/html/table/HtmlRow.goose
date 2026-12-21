@@ -19,28 +19,27 @@
 // jfield HtmlRow END START ENDTAG numberOfColumns before after htmlCellsVector
 var HtmlRow__sinit: i64 = 0;
 recursive fn HtmlRow__clinit() -> i64 {
-    if HtmlRow__sinit != 0 { return 0; }
+    if jexc != 0 || HtmlRow__sinit != 0 { return 0; }
     HtmlRow__sinit = 1;
     HtmlTag__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlRow__initFields(this: i64) -> i64 {
     HtmlRow__uset_END(this, jr_str(">"));
-    if jexc != 0 { return 0; }
     HtmlRow__uset_START(this, jr_str("<tr "));
-    if jexc != 0 { return 0; }
     HtmlRow__uset_ENDTAG(this, jr_str("</tr>"));
-    if jexc != 0 { return 0; }
     HtmlRow__uset_numberOfColumns(this, 0);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn HtmlRow__init_2(this: i64, p_before: i64, p_after: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_before: i64 = p_before;
     var l_after: i64 = p_after;
     HtmlTag__init_0(this);
     if jexc != 0 { return 0; }
     HtmlRow__initFields(this);
+    if jexc != 0 { return 0; }
         HtmlRow__uset_before(this, jr_newString1(l_before));
         if jexc != 0 { return 0; }
         HtmlRow__uset_after(this, jr_newString1(l_after));
@@ -51,12 +50,14 @@ recursive fn HtmlRow__init_2(this: i64, p_before: i64, p_after: i64) -> i64 {
 }
 recursive fn HtmlRow__new_2(p_before: i64, p_after: i64) -> i64 {
     HtmlRow__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_HtmlRow, jsize_HtmlRow);
     HtmlRow__init_2(this, p_before, p_after);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn HtmlRow__m_addCell_1__pO(this: i64, p_htmlCell: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_htmlCell: i64 = p_htmlCell;
         jm_add_1__hO(HtmlRow__uget_htmlCellsVector(this), l_htmlCell);
         if jexc != 0 { return 0; }
@@ -64,16 +65,20 @@ recursive fn HtmlRow__m_addCell_1__pO(this: i64, p_htmlCell: i64) -> i64 {
     return 0;
 }
 recursive fn HtmlRow__m_getNumberOfColumns_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return HtmlRow__uget_numberOfColumns(this);
     return 0;
 }
 recursive fn HtmlRow__m_toString_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_result: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+        if jexc != 0 { return 0; }
         var l_attributeKeys: i64 = jm_toArray_0(jm_keySet_0(HtmlRow__uget_otherAttributes(this)));
         if jexc != 0 { return 0; }
         var l_attributeSize: i64 = jr_alen(l_attributeKeys);
+        if jexc != 0 { return 0; }
         var l_cellSize: i64 = jm_size_0(HtmlRow__uget_htmlCellsVector(this));
         if jexc != 0 { return 0; }
         l_result = HtmlRow__uget_before(this);
@@ -81,18 +86,20 @@ recursive fn HtmlRow__m_toString_0(this: i64) -> i64 {
         l_result = jr_concat(l_result, jr_str(" "));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N68501 = true;
+            var jfirst_N68586 = true;
             loop {
-                if !jfirst_N68501 {
+                if !jfirst_N68586 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N68501 = false;
+                jfirst_N68586 = false;
                 if !jt(jb(l_i < l_attributeSize)) { break; }
             var l_key: i64 = jr_aget(l_attributeKeys, l_i);
             if jexc != 0 { break; }
             var l_value: i64 = jm_get_1__hS(HtmlRow__uget_otherAttributes(this), l_key);
             if jexc != 0 { break; }
-            if jt(jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))) {
+            let jcond_N68740: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            if jexc != 0 { break; }
+            if jt(jcond_N68740) {
                 l_result = jr_concat(l_result, l_key);
                 l_result = jr_concat(l_result, jr_str("=\""));
                 l_result = jr_concat(l_result, l_value);
@@ -104,14 +111,14 @@ recursive fn HtmlRow__m_toString_0(this: i64) -> i64 {
         l_result = jr_concat(l_result, HtmlRow__uget_END(this));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N68896 = true;
+            var jfirst_N69040 = true;
             loop {
-                if !jfirst_N68896 {
+                if !jfirst_N69040 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N68896 = false;
+                jfirst_N69040 = false;
                 if !jt(jb(l_i < l_cellSize)) { break; }
-            l_result = jr_concat(l_result, jm_toString_0(jm_get_1__hI(HtmlRow__uget_htmlCellsVector(this), l_i)));
+            jasg(l_result, jr_concat(l_result, jm_toString_0(jm_get_1__hI(HtmlRow__uget_htmlCellsVector(this), l_i))));
             if jexc != 0 { break; }
             l_result = jr_concat(l_result, jr_str(" "));
             }

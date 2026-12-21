@@ -18,22 +18,26 @@
 // jclass UserEmailEventListenerFactory extends Object
 var UserEmailEventListenerFactory__sinit: i64 = 0;
 recursive fn UserEmailEventListenerFactory__clinit() -> i64 {
-    if UserEmailEventListenerFactory__sinit != 0 { return 0; }
+    if jexc != 0 || UserEmailEventListenerFactory__sinit != 0 { return 0; }
     UserEmailEventListenerFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserEmailEventListenerFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn UserEmailEventListenerFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     UserEmailEventListenerFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn UserEmailEventListenerFactory__new_0() -> i64 {
     UserEmailEventListenerFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_UserEmailEventListenerFactory, jsize_UserEmailEventListenerFactory);
     UserEmailEventListenerFactory__init_0(this);
     if jexc != 0 { return 0; }
@@ -41,6 +45,7 @@ recursive fn UserEmailEventListenerFactory__new_0() -> i64 {
 }
 recursive fn UserEmailEventListenerFactory__s_getInstance_3__pOOO(p_abeClientInformation: i64, p_userEmailEventConfigurationInterface: i64, p_userInterface: i64) -> i64 {
     UserEmailEventListenerFactory__clinit();
+    if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_userEmailEventConfigurationInterface: i64 = p_userEmailEventConfigurationInterface;
     var l_userInterface: i64 = p_userInterface;

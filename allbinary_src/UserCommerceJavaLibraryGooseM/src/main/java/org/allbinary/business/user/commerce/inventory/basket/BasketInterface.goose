@@ -27,7 +27,7 @@
 // jabstract BasketInterface getSubTotal_0
 var BasketInterface__sinit: i64 = 0;
 recursive fn BasketInterface__clinit() -> i64 {
-    if BasketInterface__sinit != 0 { return 0; }
+    if jexc != 0 || BasketInterface__sinit != 0 { return 0; }
     BasketInterface__sinit = 1;
     return 0;
 }

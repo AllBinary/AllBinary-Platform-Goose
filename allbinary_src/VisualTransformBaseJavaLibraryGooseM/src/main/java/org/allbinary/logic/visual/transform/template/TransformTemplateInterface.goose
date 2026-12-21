@@ -19,7 +19,7 @@
 // jabstract TransformTemplateInterface getName_0
 var TransformTemplateInterface__sinit: i64 = 0;
 recursive fn TransformTemplateInterface__clinit() -> i64 {
-    if TransformTemplateInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TransformTemplateInterface__sinit != 0 { return 0; }
     TransformTemplateInterface__sinit = 1;
     return 0;
 }

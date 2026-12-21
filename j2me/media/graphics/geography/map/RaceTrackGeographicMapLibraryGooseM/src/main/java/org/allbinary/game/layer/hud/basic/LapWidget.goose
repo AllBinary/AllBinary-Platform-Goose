@@ -19,39 +19,42 @@
 // jfield LapWidget LAP_STR OF_STR string
 var LapWidget__sinit: i64 = 0;
 recursive fn LapWidget__clinit() -> i64 {
-    if LapWidget__sinit != 0 { return 0; }
+    if jexc != 0 || LapWidget__sinit != 0 { return 0; }
     LapWidget__sinit = 1;
     BasicHud__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LapWidget__initFields(this: i64) -> i64 {
     LapWidget__uset_LAP_STR(this, jr_str("Lap "));
-    if jexc != 0 { return 0; }
     LapWidget__uset_OF_STR(this, jr_str(" of "));
-    if jexc != 0 { return 0; }
     LapWidget__uset_string(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
     if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LapWidget__init_3(this: i64, p_location: i64, p_direction: i64, p_basicColor: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_location: i64 = p_location;
     var l_direction: i64 = p_direction;
     var l_basicColor: i64 = p_basicColor;
         BasicHud__init_4(this, l_location, l_direction, 2, l_basicColor);
         if jexc != 0 { return 0; }
         LapWidget__initFields(this);
+        if jexc != 0 { return 0; }
         LapWidget__uset_updateMaxHeight(this, 15);
         LapWidget__uset_updateMaxWidth(this, 40);
     return 0;
 }
 recursive fn LapWidget__new_3(p_location: i64, p_direction: i64, p_basicColor: i64) -> i64 {
     LapWidget__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LapWidget, jsize_LapWidget);
     LapWidget__init_3(this, p_location, p_direction, p_basicColor);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LapWidget__m_update_1__pO(this: i64, p_lapInfo: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_lapInfo: i64 = p_lapInfo;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
@@ -70,6 +73,7 @@ recursive fn LapWidget__m_update_1__pO(this: i64, p_lapInfo: i64) -> i64 {
     return 0;
 }
 recursive fn LapWidget__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this));
         if jexc != 0 { return 0; }

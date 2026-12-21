@@ -19,7 +19,7 @@
 // jabstract HealthVisitorInterface visit_1
 var HealthVisitorInterface__sinit: i64 = 0;
 recursive fn HealthVisitorInterface__clinit() -> i64 {
-    if HealthVisitorInterface__sinit != 0 { return 0; }
+    if jexc != 0 || HealthVisitorInterface__sinit != 0 { return 0; }
     HealthVisitorInterface__sinit = 1;
     return 0;
 }

@@ -19,7 +19,7 @@
 // jabstract TerrainEventListenerInterface onTerrainEvent_1
 var TerrainEventListenerInterface__sinit: i64 = 0;
 recursive fn TerrainEventListenerInterface__clinit() -> i64 {
-    if TerrainEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TerrainEventListenerInterface__sinit != 0 { return 0; }
     TerrainEventListenerInterface__sinit = 1;
     return 0;
 }

@@ -18,39 +18,50 @@
 // jclass TopULayerBounds extends LayerBounds
 var TopULayerBounds__sinit: i64 = 0;
 recursive fn TopULayerBounds__clinit() -> i64 {
-    if TopULayerBounds__sinit != 0 { return 0; }
+    if jexc != 0 || TopULayerBounds__sinit != 0 { return 0; }
     TopULayerBounds__sinit = 1;
     LayerBounds__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TopULayerBounds__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn TopULayerBounds__init_1(this: i64, p_rectangle: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_rectangle: i64 = p_rectangle;
         LayerBounds__init_1(this, l_rectangle);
         if jexc != 0 { return 0; }
         TopULayerBounds__initFields(this);
+        if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TopULayerBounds__new_1(p_rectangle: i64) -> i64 {
     TopULayerBounds__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TopULayerBounds, jsize_TopULayerBounds);
     TopULayerBounds__init_1(this, p_rectangle);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TopULayerBounds__m_visit_1__pO(this: i64, p_boundsVisitorInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_boundsVisitorInterface: i64 = p_boundsVisitorInterface;
-        if jt(jb(jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(TopULayerBounds__uget_rectangle(this)))) {
+        let jcond_N66474: i64 = jb(jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(TopULayerBounds__uget_rectangle(this)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66474) {
             jm_maxX_0(l_boundsVisitorInterface);
             if jexc != 0 { return 0; }
         }
-        if jt(jb(jm_getX_0(l_boundsVisitorInterface) < jm_getX_0(jm_getPoint_0(TopULayerBounds__uget_rectangle(this))))) {
+        let jcond_N66557: i64 = jb(jm_getX_0(l_boundsVisitorInterface) < jm_getX_0(jm_getPoint_0(TopULayerBounds__uget_rectangle(this))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66557) {
             jm_minX_0(l_boundsVisitorInterface);
             if jexc != 0 { return 0; }
         }
-        if jt(jb(jm_getY_0(l_boundsVisitorInterface) < jm_getY_0(jm_getPoint_0(TopULayerBounds__uget_rectangle(this))))) {
+        let jcond_N66650: i64 = jb(jm_getY_0(l_boundsVisitorInterface) < jm_getY_0(jm_getPoint_0(TopULayerBounds__uget_rectangle(this))));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66650) {
             jm_minY_0(l_boundsVisitorInterface);
             if jexc != 0 { return 0; }
         }

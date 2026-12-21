@@ -19,66 +19,82 @@
 // jfield SpeedTechnology level maxLevel
 var SpeedTechnology__sinit: i64 = 0;
 recursive fn SpeedTechnology__clinit() -> i64 {
-    if SpeedTechnology__sinit != 0 { return 0; }
+    if jexc != 0 || SpeedTechnology__sinit != 0 { return 0; }
     SpeedTechnology__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SpeedTechnology__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn SpeedTechnology__init_1(this: i64, p_maxLevel: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_maxLevel: i64 = p_maxLevel;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     SpeedTechnology__initFields(this);
+    if jexc != 0 { return 0; }
         SpeedTechnology__uset_maxLevel(this, l_maxLevel);
     return 0;
 }
 recursive fn SpeedTechnology__new_1(p_maxLevel: i64) -> i64 {
     SpeedTechnology__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_SpeedTechnology, jsize_SpeedTechnology);
     SpeedTechnology__init_1(this, p_maxLevel);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn SpeedTechnology__m_isCompleted_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn SpeedTechnology__m_getPercentComplete_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn SpeedTechnology__m_getLevel_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SpeedTechnology__uget_level(this);
     return 0;
 }
 recursive fn SpeedTechnology__m_getMaxLevel_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return SpeedTechnology__uget_maxLevel(this);
     return 0;
 }
 recursive fn SpeedTechnology__m_getCost_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn SpeedTechnology__m_downgrade_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn SpeedTechnology__m_getDowngradeCost_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn SpeedTechnology__m_isDowngradeable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }
 recursive fn SpeedTechnology__m_getUpgradeCost_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return ji((ji(jm_getLevel_0(this) * jm_getLevel_0(this))) * 1000);
     return 0;
 }
 recursive fn SpeedTechnology__m_isUpgradeable_0(this: i64) -> i64 {
-        if jt(jb(jm_getLevel_0(this) < jm_getMaxLevel_0(this))) {
+    if jexc != 0 { return 0; }
+        let jcond_N66514: i64 = jb(jm_getLevel_0(this) < jm_getMaxLevel_0(this));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N66514) {
             return 1;
         } else {
             return 0;
@@ -86,6 +102,7 @@ recursive fn SpeedTechnology__m_isUpgradeable_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn SpeedTechnology__m_upgrade_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         SpeedTechnology__uset_level(this, ji(SpeedTechnology__uget_level(this) + 1));
         var l_unitTechnologySingletonFactory: i64 = UnitTechnologySingletonFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
@@ -94,6 +111,7 @@ recursive fn SpeedTechnology__m_upgrade_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn SpeedTechnology__m_isSelfUpgradeable_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         return 0;
     return 0;
 }

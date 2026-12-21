@@ -19,14 +19,15 @@
 var BasicGroupItemsHelperFactory__sinit: i64 = 0;
 var BasicGroupItemsHelperFactory__sv_CLASSNAME: i64 = 0;
 recursive fn BasicGroupItemsHelperFactory__sget_CLASSNAME() -> i64 { BasicGroupItemsHelperFactory__clinit(); return BasicGroupItemsHelperFactory__sv_CLASSNAME; }
-recursive fn BasicGroupItemsHelperFactory__sset_CLASSNAME(v: i64) -> i64 { BasicGroupItemsHelperFactory__clinit(); BasicGroupItemsHelperFactory__sv_CLASSNAME = v; return v; }
+recursive fn BasicGroupItemsHelperFactory__sset_CLASSNAME(v: i64) -> i64 { BasicGroupItemsHelperFactory__clinit(); if jexc != 0 { return 0; } BasicGroupItemsHelperFactory__sv_CLASSNAME = v; return v; }
 var BasicGroupItemsHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn BasicGroupItemsHelperFactory__sget_FACTORYNAME() -> i64 { BasicGroupItemsHelperFactory__clinit(); return BasicGroupItemsHelperFactory__sv_FACTORYNAME; }
-recursive fn BasicGroupItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BasicGroupItemsHelperFactory__clinit(); BasicGroupItemsHelperFactory__sv_FACTORYNAME = v; return v; }
+recursive fn BasicGroupItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BasicGroupItemsHelperFactory__clinit(); if jexc != 0 { return 0; } BasicGroupItemsHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn BasicGroupItemsHelperFactory__clinit() -> i64 {
-    if BasicGroupItemsHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 || BasicGroupItemsHelperFactory__sinit != 0 { return 0; }
     BasicGroupItemsHelperFactory__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     BasicGroupItemsHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.BasicGroupItemsHelper");
     BasicGroupItemsHelperFactory__sv_FACTORYNAME = jr_str("BasicGroupItemsHelperFactory");
     return 0;
@@ -35,19 +36,23 @@ recursive fn BasicGroupItemsHelperFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn BasicGroupItemsHelperFactory__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     BasicGroupItemsHelperFactory__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn BasicGroupItemsHelperFactory__new_0() -> i64 {
     BasicGroupItemsHelperFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_BasicGroupItemsHelperFactory, jsize_BasicGroupItemsHelperFactory);
     BasicGroupItemsHelperFactory__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn BasicGroupItemsHelperFactory__m_getInstance_2__pOO(this: i64, p_hashMap: i64, p_pageContext: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
     var l_pageContext: i64 = p_pageContext;
         return HelperFactory__s_getInstance_4__hSSOO(BasicGroupItemsHelperFactory__uget_FACTORYNAME(this), BasicGroupItemsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);

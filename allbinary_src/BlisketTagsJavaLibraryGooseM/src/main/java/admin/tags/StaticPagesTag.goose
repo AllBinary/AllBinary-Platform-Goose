@@ -19,9 +19,10 @@
 // jfield StaticPagesTag logUtil xslFile
 var StaticPagesTag__sinit: i64 = 0;
 recursive fn StaticPagesTag__clinit() -> i64 {
-    if StaticPagesTag__sinit != 0 { return 0; }
+    if jexc != 0 || StaticPagesTag__sinit != 0 { return 0; }
     StaticPagesTag__sinit = 1;
     TableTag__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn StaticPagesTag__initFields(this: i64) -> i64 {
@@ -30,9 +31,11 @@ recursive fn StaticPagesTag__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn StaticPagesTag__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     TableTag__init_0(this);
     if jexc != 0 { return 0; }
     StaticPagesTag__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setTagHelperFactory_1__hO(this, StaticPagesHelperFactory__new_0());
         if jexc != 0 { return 0; }
         jm_setTagRequestHelperFactory_1__hO(this, StaticPagesRequestHelperFactory__new_0());
@@ -41,19 +44,22 @@ recursive fn StaticPagesTag__init_0(this: i64) -> i64 {
 }
 recursive fn StaticPagesTag__new_0() -> i64 {
     StaticPagesTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_StaticPagesTag, jsize_StaticPagesTag);
     StaticPagesTag__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn StaticPagesTag__m_setXsl_1__pS(this: i64, p_value: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         StaticPagesTag__uset_xslFile(this, l_value);
     return 0;
 }
 recursive fn StaticPagesTag__m_generateStaticPages_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            var l_anyType: i64 = jm_getInstance_2__hUU(StaticPagesRequestHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), StaticPagesTag__uget_pageContext(this));
+            var l_anyType: i64 = jm_getInstance_2__hOU(StaticPagesRequestHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), StaticPagesTag__uget_pageContext(this));
             if jexc != 0 { break; }
             var l_helperClass: i64 = jr_classNameOf(l_anyType);
             if jexc != 0 { break; }
@@ -74,8 +80,10 @@ recursive fn StaticPagesTag__m_generateStaticPages_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to generate staticpages table");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(StaticPagesTag__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesTag__uget_commonStrings(this)), this, jr_str("generateStaticPages()"), l_e);
+            let jcond_N70680: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N70680) {
+                jm_put_4__hSOSO(StaticPagesTag__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesTag__uget_commonStrings(this)), this, jr_str("generateStaticPages()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -84,8 +92,9 @@ recursive fn StaticPagesTag__m_generateStaticPages_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn StaticPagesTag__m_makePublic_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            var l_anyType: i64 = jm_getInstance_2__hUU(StaticPagesRequestHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), StaticPagesTag__uget_pageContext(this));
+            var l_anyType: i64 = jm_getInstance_2__hOU(StaticPagesRequestHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), StaticPagesTag__uget_pageContext(this));
             if jexc != 0 { break; }
             var l_helperClass: i64 = jr_classNameOf(l_anyType);
             if jexc != 0 { break; }
@@ -106,8 +115,10 @@ recursive fn StaticPagesTag__m_makePublic_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to makePublic");
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
-                jm_put_4__hSOSU(StaticPagesTag__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesTag__uget_commonStrings(this)), this, jr_str("makePublic()"), l_e);
+            let jcond_N71284: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jexc != 0 { return 0; }
+            if jt(jcond_N71284) {
+                jm_put_4__hSOSO(StaticPagesTag__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesTag__uget_commonStrings(this)), this, jr_str("makePublic()"), l_e);
                 if jexc != 0 { return 0; }
             }
             return l_error;
@@ -116,46 +127,61 @@ recursive fn StaticPagesTag__m_makePublic_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn StaticPagesTag__m_doStartTag_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            if jt(jm_isEnabled_0(this)) {
-                if jt(jb(jm_getCommand_0(this) != 0)) {
-                    if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), SearchData__sget_GENERATESTATICPAGES()) == 0)) {
+            let jcond_N71511: i64 = jm_isEnabled_0(this);
+            if jexc != 0 { break; }
+            if jt(jcond_N71511) {
+                let jcond_N71533: i64 = jb(jm_getCommand_0(this) != 0);
+                if jexc != 0 { break; }
+                if jt(jcond_N71533) {
+                    let jcond_N71566: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), SearchData__sget_GENERATESTATICPAGES()) == 0);
+                    if jexc != 0 { break; }
+                    if jt(jcond_N71566) {
                         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_TEMPLATEFILENAME(TransformInfoData__s_getInstance_0()), StaticPagesTag__uget_xslFile(this));
                         if jexc != 0 { break; }
                         var l_output: i64 = jm_generateStaticPages_0(this);
                         if jexc != 0 { break; }
-                        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) {
-                            jm_print_1__hS(jm_getOut_0(StaticPagesTag__uget_pageContext(this)), l_output);
-                            if jexc != 0 { break; }
-                        }
-                    } else if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), SearchData__sget_MAKEPUBLIC()) == 0)) {
-                        var l_output: i64 = jm_makePublic_0(this);
+                        let jcond_N72019: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) {
+                        if jt(jcond_N72019) {
                             jm_print_1__hS(jm_getOut_0(StaticPagesTag__uget_pageContext(this)), l_output);
                             if jexc != 0 { break; }
                         }
                     } else {
-                        return TableTag__m_doStartTag_0(this);
+                    let jcond_N71625: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), SearchData__sget_MAKEPUBLIC()) == 0);
+                    if jexc != 0 { break; }
+                    if jt(jcond_N71625) {
+                        var l_output: i64 = jm_makePublic_0(this);
+                        if jexc != 0 { break; }
+                        let jcond_N71766: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                        if jexc != 0 { break; }
+                        if jt(jcond_N71766) {
+                            jm_print_1__hS(jm_getOut_0(StaticPagesTag__uget_pageContext(this)), l_output);
+                            if jexc != 0 { break; }
+                        }
+                    } else {
+                        if true { let jrv: i64 = TableTag__m_doStartTag_0(this); if jexc != 0 { break; } return jrv; }
+                    }
                     }
                 }
             }
-            return StaticPagesTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ StaticPagesTag__uget_SKIP_BODY(this);
             break;
         }
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(StaticPagesTag__uget_pageContext(this), l_e);
+            AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUO(StaticPagesTag__uget_pageContext(this), l_e);
             if jexc != 0 { return 0; }
-            return StaticPagesTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ StaticPagesTag__uget_SKIP_BODY(this);
         }
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            AbResponseHandler__s_sendJspTagRedirect_2__hUU(StaticPagesTag__uget_pageContext(this), l_e);
+            AbResponseHandler__s_sendJspTagRedirect_2__hUO(StaticPagesTag__uget_pageContext(this), l_e);
             if jexc != 0 { return 0; }
-            return StaticPagesTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ StaticPagesTag__uget_SKIP_BODY(this);
         }
         if jexc != 0 { return 0; }
     return 0;

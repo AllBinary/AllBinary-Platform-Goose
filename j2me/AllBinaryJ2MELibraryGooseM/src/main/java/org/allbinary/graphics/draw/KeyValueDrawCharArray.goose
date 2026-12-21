@@ -19,9 +19,10 @@
 // jfield KeyValueDrawCharArray myFontProcessor LABEL labelX valueX value len
 var KeyValueDrawCharArray__sinit: i64 = 0;
 recursive fn KeyValueDrawCharArray__clinit() -> i64 {
-    if KeyValueDrawCharArray__sinit != 0 { return 0; }
+    if jexc != 0 || KeyValueDrawCharArray__sinit != 0 { return 0; }
     KeyValueDrawCharArray__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn KeyValueDrawCharArray__initFields(this: i64) -> i64 {
@@ -32,23 +33,27 @@ recursive fn KeyValueDrawCharArray__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn KeyValueDrawCharArray__init_2(this: i64, p_label: i64, p_x: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_label: i64 = p_label;
     var l_x: i64 = p_x;
     Object__init_0(this);
     if jexc != 0 { return 0; }
     KeyValueDrawCharArray__initFields(this);
+    if jexc != 0 { return 0; }
         KeyValueDrawCharArray__uset_LABEL(this, l_label);
         KeyValueDrawCharArray__uset_labelX(this, l_x);
     return 0;
 }
 recursive fn KeyValueDrawCharArray__new_2(p_label: i64, p_x: i64) -> i64 {
     KeyValueDrawCharArray__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_KeyValueDrawCharArray, jsize_KeyValueDrawCharArray);
     KeyValueDrawCharArray__init_2(this, p_label, p_x);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn KeyValueDrawCharArray__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         var l_labelWidth: i64 = ji(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawCharArray__uget_LABEL(this)) - jm_length_0(KeyValueDrawCharArray__uget_LABEL(this)));
         if jexc != 0 { return 0; }
@@ -58,6 +63,7 @@ recursive fn KeyValueDrawCharArray__m_updateMeasurement_1__pO(this: i64, p_graph
     return 0;
 }
 recursive fn KeyValueDrawCharArray__m_paint_2__pOI(this: i64, p_graphics: i64, p_y: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
     var l_y: i64 = p_y;
         jm_process_1__hO(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics);
@@ -69,6 +75,7 @@ recursive fn KeyValueDrawCharArray__m_paint_2__pOI(this: i64, p_graphics: i64, p
     return 0;
 }
 recursive fn KeyValueDrawCharArray__m_update_2__pAI(this: i64, p_value: i64, p_len: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
     var l_len: i64 = p_len;
         KeyValueDrawCharArray__uset_value(this, l_value);

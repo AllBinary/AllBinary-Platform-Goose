@@ -19,21 +19,24 @@
 // jfield PathFinderGraphHackVisitorFactory edgeMinimum minPathWeight maxPathWeight
 var PathFinderGraphHackVisitorFactory__sinit: i64 = 0;
 recursive fn PathFinderGraphHackVisitorFactory__clinit() -> i64 {
-    if PathFinderGraphHackVisitorFactory__sinit != 0 { return 0; }
+    if jexc != 0 || PathFinderGraphHackVisitorFactory__sinit != 0 { return 0; }
     PathFinderGraphHackVisitorFactory__sinit = 1;
     PathFinderGraphVisitorFactoryBase__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn PathFinderGraphHackVisitorFactory__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn PathFinderGraphHackVisitorFactory__init_3(this: i64, p_edgeMinimum: i64, p_minPathWeight: i64, p_maxPathWeight: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_edgeMinimum: i64 = p_edgeMinimum;
     var l_minPathWeight: i64 = p_minPathWeight;
     var l_maxPathWeight: i64 = p_maxPathWeight;
     PathFinderGraphVisitorFactoryBase__init_0(this);
     if jexc != 0 { return 0; }
     PathFinderGraphHackVisitorFactory__initFields(this);
+    if jexc != 0 { return 0; }
         PathFinderGraphHackVisitorFactory__uset_edgeMinimum(this, l_edgeMinimum);
         PathFinderGraphHackVisitorFactory__uset_minPathWeight(this, l_minPathWeight);
         PathFinderGraphHackVisitorFactory__uset_maxPathWeight(this, l_maxPathWeight);
@@ -41,12 +44,14 @@ recursive fn PathFinderGraphHackVisitorFactory__init_3(this: i64, p_edgeMinimum:
 }
 recursive fn PathFinderGraphHackVisitorFactory__new_3(p_edgeMinimum: i64, p_minPathWeight: i64, p_maxPathWeight: i64) -> i64 {
     PathFinderGraphHackVisitorFactory__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_PathFinderGraphHackVisitorFactory, jsize_PathFinderGraphHackVisitorFactory);
     PathFinderGraphHackVisitorFactory__init_3(this, p_edgeMinimum, p_minPathWeight, p_maxPathWeight);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn PathFinderGraphHackVisitorFactory__m_getInstance_1__pO(this: i64, p_geographicMapInterface: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_geographicMapInterface: i64 = p_geographicMapInterface;
         return PathFinderGraphHackVisitor__new_4(l_geographicMapInterface, PathFinderGraphHackVisitorFactory__uget_edgeMinimum(this), PathFinderGraphHackVisitorFactory__uget_minPathWeight(this), PathFinderGraphHackVisitorFactory__uget_maxPathWeight(this));
     return 0;

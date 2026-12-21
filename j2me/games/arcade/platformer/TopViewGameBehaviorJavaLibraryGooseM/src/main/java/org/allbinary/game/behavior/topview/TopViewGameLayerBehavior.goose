@@ -19,38 +19,39 @@
 // jfield TopViewGameLayerBehavior maxGravityActionIndex isJumpAction isJumpOver isFallingWithoutJumpAttempt gravityActionIndex
 var TopViewGameLayerBehavior__sinit: i64 = 0;
 recursive fn TopViewGameLayerBehavior__clinit() -> i64 {
-    if TopViewGameLayerBehavior__sinit != 0 { return 0; }
+    if jexc != 0 || TopViewGameLayerBehavior__sinit != 0 { return 0; }
     TopViewGameLayerBehavior__sinit = 1;
     GameLayerBehavior__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TopViewGameLayerBehavior__initFields(this: i64) -> i64 {
     TopViewGameLayerBehavior__uset_isJumpAction(this, 1);
-    if jexc != 0 { return 0; }
     TopViewGameLayerBehavior__uset_isJumpOver(this, 0);
-    if jexc != 0 { return 0; }
     TopViewGameLayerBehavior__uset_isFallingWithoutJumpAttempt(this, 0);
-    if jexc != 0 { return 0; }
     TopViewGameLayerBehavior__uset_gravityActionIndex(this, 0);
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TopViewGameLayerBehavior__init_1(this: i64, p_maxGravityActionIndex: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_maxGravityActionIndex: i64 = p_maxGravityActionIndex;
     GameLayerBehavior__init_0(this);
     if jexc != 0 { return 0; }
     TopViewGameLayerBehavior__initFields(this);
+    if jexc != 0 { return 0; }
         TopViewGameLayerBehavior__uset_maxGravityActionIndex(this, l_maxGravityActionIndex);
     return 0;
 }
 recursive fn TopViewGameLayerBehavior__new_1(p_maxGravityActionIndex: i64) -> i64 {
     TopViewGameLayerBehavior__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_TopViewGameLayerBehavior, jsize_TopViewGameLayerBehavior);
     TopViewGameLayerBehavior__init_1(this, p_maxGravityActionIndex);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn TopViewGameLayerBehavior__m_gravity_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         if jt(jb(TopViewGameLayerBehavior__uget_gravityActionIndex(this) == 0)) {
             TopViewGameLayerBehavior__uset_gravityActionIndex(this, ji(TopViewGameLayerBehavior__uget_gravityActionIndex(this) + 1));
             TopViewGameLayerBehavior__uset_isFallingWithoutJumpAttempt(this, 1);
@@ -58,6 +59,7 @@ recursive fn TopViewGameLayerBehavior__m_gravity_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn TopViewGameLayerBehavior__m_land_1__pO(this: i64, p_velocityProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_velocityProperties: i64 = p_velocityProperties;
         jm_setint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0);
         if jexc != 0 { return 0; }
@@ -66,6 +68,7 @@ recursive fn TopViewGameLayerBehavior__m_land_1__pO(this: i64, p_velocityPropert
     return 0;
 }
 recursive fn TopViewGameLayerBehavior__m_landReset_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         TopViewGameLayerBehavior__uset_gravityActionIndex(this, 0);
         TopViewGameLayerBehavior__uset_isFallingWithoutJumpAttempt(this, 0);
         TopViewGameLayerBehavior__uset_isJumpAction(this, 1);
@@ -73,6 +76,7 @@ recursive fn TopViewGameLayerBehavior__m_landReset_0(this: i64) -> i64 {
     return 0;
 }
 recursive fn TopViewGameLayerBehavior__m_up_4__pOOOI(this: i64, p_velocityProperties: i64, p_acceleration: i64, p_jumpBehavior: i64, p_accelerationMultiplier: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_velocityProperties: i64 = p_velocityProperties;
     var l_acceleration: i64 = p_acceleration;
     var l_jumpBehavior: i64 = p_jumpBehavior;
@@ -98,8 +102,11 @@ recursive fn TopViewGameLayerBehavior__m_up_4__pOOOI(this: i64, p_velocityProper
     return 0;
 }
 recursive fn TopViewGameLayerBehavior__m_inputFrames_1__pO(this: i64, p_velocityProperties: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_velocityProperties: i64 = p_velocityProperties;
-        if jt(jb(jt(jb(TopViewGameLayerBehavior__uget_gravityActionIndex(this) > 0)) && jt(jb(jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) > 0)))) {
+        let jcond_N67959: i64 = jb(jt(jb(TopViewGameLayerBehavior__uget_gravityActionIndex(this) > 0)) && jt(jb(jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) > 0)));
+        if jexc != 0 { return 0; }
+        if jt(jcond_N67959) {
             TopViewGameLayerBehavior__uset_isJumpOver(this, 1);
         }
     return 0;

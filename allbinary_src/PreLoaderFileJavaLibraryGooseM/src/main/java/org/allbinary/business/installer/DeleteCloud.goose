@@ -19,9 +19,10 @@
 // jfield DeleteCloud logUtil
 var DeleteCloud__sinit: i64 = 0;
 recursive fn DeleteCloud__clinit() -> i64 {
-    if DeleteCloud__sinit != 0 { return 0; }
+    if jexc != 0 || DeleteCloud__sinit != 0 { return 0; }
     DeleteCloud__sinit = 1;
     Object__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DeleteCloud__initFields(this: i64) -> i64 {
@@ -30,24 +31,30 @@ recursive fn DeleteCloud__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DeleteCloud__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     DeleteCloud__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DeleteCloud__new_0() -> i64 {
     DeleteCloud__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DeleteCloud, jsize_DeleteCloud);
     DeleteCloud__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn DeleteCloud__m_delete_3__pSII(this: i64, p_prePath: i64, p_current: i64, p_total: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_prePath: i64 = p_prePath;
     var l_current: i64 = p_current;
     var l_total: i64 = p_total;
         loop {
-            if jt(jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str("com.vobject.appengine.java.io"))) {
+            let jcond_N69311: i64 = jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str("com.vobject.appengine.java.io"));
+            if jexc != 0 { break; }
+            if jt(jcond_N69311) {
                 var l_stringBuffer: i64 = StringMaker__new_0();
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
@@ -73,6 +80,7 @@ recursive fn DeleteCloud__m_delete_3__pSII(this: i64, p_prePath: i64, p_current:
                 jm_appendint_1__hI(l_stringBuffer, l_size);
                 if jexc != 0 { break; }
                 var l_portion: i64 = ji(jidiv(l_size, l_total) + 1);
+                if jexc != 0 { break; }
                 var l_start: i64 = ji(l_portion * l_current);
                 var l_end: i64 = ji(l_start + l_portion);
                 if jt(jb(l_end > l_size)) {
@@ -91,17 +99,19 @@ recursive fn DeleteCloud__m_delete_3__pSII(this: i64, p_prePath: i64, p_current:
                 var l_nextFile: i64 = 0;
                 if true {
                     var l_index: i64 = l_start;
-                    var jfirst_N70285 = true;
+                    var jfirst_N70427 = true;
                     loop {
-                        if !jfirst_N70285 {
+                        if !jfirst_N70427 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N70285 = false;
+                        jfirst_N70427 = false;
                         if !jt(jb(l_index < l_end)) { break; }
-                    l_nextFile = jm_get_1__hI(l_fileBasicArrayList, l_index);
+                    jasg(l_nextFile, jm_get_1__hI(l_fileBasicArrayList, l_index));
                     if jexc != 0 { break; }
                     loop {
-                        if jt(jb(jm_indexOf_1__hS(jm_getPath_0(l_nextFile), jgetf_FILE(FileUploadData__s_getInstance_0())) < 0)) {
+                        let jcond_N70508: i64 = jb(jm_indexOf_1__hS(jm_getPath_0(l_nextFile), jgetf_FILE(FileUploadData__s_getInstance_0())) < 0);
+                        if jexc != 0 { break; }
+                        if jt(jcond_N70508) {
                             jm_delete_0(l_nextFile);
                             if jexc != 0 { break; }
                         }
@@ -124,7 +134,7 @@ recursive fn DeleteCloud__m_delete_3__pSII(this: i64, p_prePath: i64, p_current:
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            jm_put_4__hSOSU(DeleteCloud__uget_logUtil(this), jr_str("Unable to copy installer files into cloud"), this, jr_str("initialize()"), l_e);
+            jm_put_4__hSOSO(DeleteCloud__uget_logUtil(this), jr_str("Unable to copy installer files into cloud"), this, jr_str("initialize()"), l_e);
             if jexc != 0 { return 0; }
             return 0;
         }

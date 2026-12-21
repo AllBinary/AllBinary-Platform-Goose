@@ -20,12 +20,13 @@
 var LogUtil__sinit: i64 = 0;
 var LogUtil__sv_instance: i64 = 0;
 recursive fn LogUtil__sget_instance() -> i64 { LogUtil__clinit(); return LogUtil__sv_instance; }
-recursive fn LogUtil__sset_instance(v: i64) -> i64 { LogUtil__clinit(); LogUtil__sv_instance = v; return v; }
+recursive fn LogUtil__sset_instance(v: i64) -> i64 { LogUtil__clinit(); if jexc != 0 { return 0; } LogUtil__sv_instance = v; return v; }
 recursive fn LogUtil__clinit() -> i64 {
-    if LogUtil__sinit != 0 { return 0; }
+    if jexc != 0 || LogUtil__sinit != 0 { return 0; }
     LogUtil__sinit = 1;
     Object__clinit();
-    LogUtil__sv_instance = LogUtil__new_0();
+    if jexc != 0 { return 0; }
+    if true { let jv: i64 = LogUtil__new_0(); if jexc != 0 { return 0; } LogUtil__sv_instance = jv; }
     return 0;
 }
 recursive fn LogUtil__initFields(this: i64) -> i64 {
@@ -34,28 +35,32 @@ recursive fn LogUtil__initFields(this: i64) -> i64 {
     LogUtil__uset_logFormatUtil(this, LogFormatUtil__s_getInstance_0());
     if jexc != 0 { return 0; }
     LogUtil__uset_LABEL(this, jr_str("org.allbinary"));
-    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogUtil__s_getInstance_0() -> i64 {
     LogUtil__clinit();
+    if jexc != 0 { return 0; }
         return LogUtil__sget_instance();
     return 0;
 }
 recursive fn LogUtil__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     Object__init_0(this);
     if jexc != 0 { return 0; }
     LogUtil__initFields(this);
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogUtil__new_0() -> i64 {
     LogUtil__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_LogUtil, jsize_LogUtil);
     LogUtil__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn LogUtil__m_putL_1__pO(this: i64, p_log: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_log: i64 = p_log;
         var l_specialMessage: i64 = jm_getSpecialMessage_0(l_log);
         if jexc != 0 { return 0; }
@@ -70,28 +75,31 @@ recursive fn LogUtil__m_putL_1__pO(this: i64, p_log: i64) -> i64 {
     return 0;
 }
 recursive fn LogUtil__m_putF_3__pSOS(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
-        jm_put_4__hSOSU(this, l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogUtil__m_putFS_3__pSSS(this: i64, p_specialMessage: i64, p_string: i64, p_functionName: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_string: i64 = p_string;
     var l_functionName: i64 = p_functionName;
-        jm_putS_4__hSSSU(this, l_specialMessage, l_string, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        jm_putS_4__hSSSO(this, l_specialMessage, l_string, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn LogUtil__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
     var l_exception: i64 = p_exception;
         var l_className: i64 = LogUtil__uget_LABEL(this);
-        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(LogUtil__uget_commonSeps(this))), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))));
+        jasg(l_className, jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(LogUtil__uget_commonSeps(this))), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType))))));
         if jexc != 0 { return 0; }
         var l_message: i64 = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
         if jexc != 0 { return 0; }
@@ -100,12 +108,13 @@ recursive fn LogUtil__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType
     return 0;
 }
 recursive fn LogUtil__m_putS_4__pSSSO(this: i64, p_specialMessage: i64, p_string: i64, p_functionName: i64, p_exception: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_specialMessage: i64 = p_specialMessage;
     var l_string: i64 = p_string;
     var l_functionName: i64 = p_functionName;
     var l_exception: i64 = p_exception;
         var l_className: i64 = LogUtil__uget_LABEL(this);
-        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_string), jgetf_COLON(LogUtil__uget_commonSeps(this))), Integer__s_toHexString_1__hI(jm_hashCode_1__hS(TsUtil__s_getInstance_0(), l_string)))));
+        jasg(l_className, jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_string), jgetf_COLON(LogUtil__uget_commonSeps(this))), Integer__s_toHexString_1__hI(jm_hashCode_1__hS(TsUtil__s_getInstance_0(), l_string))))));
         if jexc != 0 { return 0; }
         var l_message: i64 = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
         if jexc != 0 { return 0; }

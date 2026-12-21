@@ -19,9 +19,10 @@
 // jfield DemoGameRunnable logUtil demoCanvas gameTickTimeDelayHelper
 var DemoGameRunnable__sinit: i64 = 0;
 recursive fn DemoGameRunnable__clinit() -> i64 {
-    if DemoGameRunnable__sinit != 0 { return 0; }
+    if jexc != 0 || DemoGameRunnable__sinit != 0 { return 0; }
     DemoGameRunnable__sinit = 1;
     GameRunnable__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DemoGameRunnable__initFields(this: i64) -> i64 {
@@ -32,21 +33,25 @@ recursive fn DemoGameRunnable__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DemoGameRunnable__init_1(this: i64, p_demoCanvas: i64) -> i64 {
+    if jexc != 0 { return 0; }
     var l_demoCanvas: i64 = p_demoCanvas;
     GameRunnable__init_0(this);
     if jexc != 0 { return 0; }
     DemoGameRunnable__initFields(this);
+    if jexc != 0 { return 0; }
         DemoGameRunnable__uset_demoCanvas(this, l_demoCanvas);
     return 0;
 }
 recursive fn DemoGameRunnable__new_1(p_demoCanvas: i64) -> i64 {
     DemoGameRunnable__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DemoGameRunnable, jsize_DemoGameRunnable);
     DemoGameRunnable__init_1(this, p_demoCanvas);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn DemoGameRunnable__m_run_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
             jm_setStartTime_1__hL(jm_getLoopTimeHelperP_0(DemoGameRunnable__uget_demoCanvas(this)), jm_setStartTime_0(DemoGameRunnable__uget_gameTickTimeDelayHelper(this)));
             if jexc != 0 { break; }
@@ -59,13 +64,14 @@ recursive fn DemoGameRunnable__m_run_0(this: i64) -> i64 {
             jexc = 0;
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
-            jm_put_4__hSOSU(DemoGameRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+            jm_put_4__hSOSO(DemoGameRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DemoGameRunnable__m_processLoopSleep_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         jm_processLoopSleep_0(DemoGameRunnable__uget_demoCanvas(this));
         if jexc != 0 { return 0; }
     return 0;

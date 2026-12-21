@@ -19,7 +19,7 @@
 // jabstract UpKeyEventListenerInterface onUpKeyEvent_1
 var UpKeyEventListenerInterface__sinit: i64 = 0;
 recursive fn UpKeyEventListenerInterface__clinit() -> i64 {
-    if UpKeyEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 || UpKeyEventListenerInterface__sinit != 0 { return 0; }
     UpKeyEventListenerInterface__sinit = 1;
     return 0;
 }

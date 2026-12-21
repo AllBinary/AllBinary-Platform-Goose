@@ -18,18 +18,21 @@
 // jclass DownloadItemsTag extends TableTag
 var DownloadItemsTag__sinit: i64 = 0;
 recursive fn DownloadItemsTag__clinit() -> i64 {
-    if DownloadItemsTag__sinit != 0 { return 0; }
+    if jexc != 0 || DownloadItemsTag__sinit != 0 { return 0; }
     DownloadItemsTag__sinit = 1;
     TableTag__clinit();
+    if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn DownloadItemsTag__initFields(this: i64) -> i64 {
     return 0;
 }
 recursive fn DownloadItemsTag__init_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
     TableTag__init_0(this);
     if jexc != 0 { return 0; }
     DownloadItemsTag__initFields(this);
+    if jexc != 0 { return 0; }
         jm_setTagHelperFactory_1__hO(this, DownloadItemsHelperFactory__new_0());
         if jexc != 0 { return 0; }
         jm_setTagRequestHelperFactory_1__hO(this, DownloadItemsRequestHelperFactory__new_0());
@@ -38,16 +41,24 @@ recursive fn DownloadItemsTag__init_0(this: i64) -> i64 {
 }
 recursive fn DownloadItemsTag__new_0() -> i64 {
     DownloadItemsTag__clinit();
+    if jexc != 0 { return 0; }
     let this = jnew(jcid_DownloadItemsTag, jsize_DownloadItemsTag);
     DownloadItemsTag__init_0(this);
     if jexc != 0 { return 0; }
     return this;
 }
 recursive fn DownloadItemsTag__m_doStartTag_0(this: i64) -> i64 {
+    if jexc != 0 { return 0; }
         loop {
-            if jt(jm_isEnabled_0(this)) {
-                if jt(jb(jm_getCommand_0(this) != 0)) {
-                    if jt(jb(((jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0)) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0))) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(DownloadItemsTag__uget_commonStrings(this))) != 0))) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(DownloadItemsTag__uget_commonStrings(this))) != 0)))) {
+            let jcond_N68353: i64 = jm_isEnabled_0(this);
+            if jexc != 0 { break; }
+            if jt(jcond_N68353) {
+                let jcond_N68375: i64 = jb(jm_getCommand_0(this) != 0);
+                if jexc != 0 { break; }
+                if jt(jcond_N68375) {
+                    let jcond_N68408: i64 = jb(((jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0)) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0))) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(DownloadItemsTag__uget_commonStrings(this))) != 0))) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(DownloadItemsTag__uget_commonStrings(this))) != 0)));
+                    if jexc != 0 { break; }
+                    if jt(jcond_N68408) {
                         var l_parentTag: i64 = jm_getParent_0(this);
                         if jexc != 0 { break; }
                         jm_isValid_2__hOO(ParentInventoryTagHelper__s_getInstance_0(), this, l_parentTag);
@@ -55,18 +66,18 @@ recursive fn DownloadItemsTag__m_doStartTag_0(this: i64) -> i64 {
                         jm_put_2__hSO(jm_getPropertiesHashMap_0(this), AbTagData__sget_PARENT(), l_parentTag);
                         if jexc != 0 { break; }
                     }
-                    return TableTag__m_doStartTag_0(this);
+                    if true { let jrv: i64 = TableTag__m_doStartTag_0(this); if jexc != 0 { break; } return jrv; }
                 }
             }
-            return DownloadItemsTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ DownloadItemsTag__uget_SKIP_BODY(this);
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            AbResponseHandler__s_sendJspTagRedirect_2__hUU(DownloadItemsTag__uget_pageContext(this), l_e);
+            AbResponseHandler__s_sendJspTagRedirect_2__hUO(DownloadItemsTag__uget_pageContext(this), l_e);
             if jexc != 0 { return 0; }
-            return DownloadItemsTag__uget_SKIP_BODY(this);
+            return /* junknown CONVERT */ DownloadItemsTag__uget_SKIP_BODY(this);
         }
         if jexc != 0 { return 0; }
     return 0;

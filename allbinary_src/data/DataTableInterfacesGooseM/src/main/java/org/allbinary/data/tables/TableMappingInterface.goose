@@ -21,7 +21,7 @@
 // jabstract TableMappingInterface toHashMap_0
 var TableMappingInterface__sinit: i64 = 0;
 recursive fn TableMappingInterface__clinit() -> i64 {
-    if TableMappingInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TableMappingInterface__sinit != 0 { return 0; }
     TableMappingInterface__sinit = 1;
     return 0;
 }

@@ -30,7 +30,7 @@
 // jabstract TransformInfoObjectConfigInterface toString_0
 var TransformInfoObjectConfigInterface__sinit: i64 = 0;
 recursive fn TransformInfoObjectConfigInterface__clinit() -> i64 {
-    if TransformInfoObjectConfigInterface__sinit != 0 { return 0; }
+    if jexc != 0 || TransformInfoObjectConfigInterface__sinit != 0 { return 0; }
     TransformInfoObjectConfigInterface__sinit = 1;
     return 0;
 }

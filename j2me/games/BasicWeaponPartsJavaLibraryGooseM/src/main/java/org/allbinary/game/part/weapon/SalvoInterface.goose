@@ -20,7 +20,7 @@
 // jabstract SalvoInterface processScore_5
 var SalvoInterface__sinit: i64 = 0;
 recursive fn SalvoInterface__clinit() -> i64 {
-    if SalvoInterface__sinit != 0 { return 0; }
+    if jexc != 0 || SalvoInterface__sinit != 0 { return 0; }
     SalvoInterface__sinit = 1;
     return 0;
 }
