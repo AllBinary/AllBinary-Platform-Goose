@@ -19,8 +19,15 @@
 // jfield TitleBodyValidation logUtil body titleValidation
 var TitleBodyValidation__sinit: i64 = 0;
 recursive fn TitleBodyValidation__clinit() -> i64 {
-    if jexc != 0 || TitleBodyValidation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TitleBodyValidation__sinit == 2 { return jr_noClassDef("TitleBodyValidation"); }
+    if TitleBodyValidation__sinit != 0 { return 0; }
     TitleBodyValidation__sinit = 1;
+    TitleBodyValidation__clinitBody();
+    if jexc != 0 { TitleBodyValidation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TitleBodyValidation__clinitBody() -> i64 {
     Validation__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -242,7 +249,7 @@ recursive fn TitleBodyValidation__m_toXmlNode_1__pO(this: i64, p_document: i64) 
             jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jr_concat(jr_str("Title Body: "), TitleBodyValidation__uget_body(this)), this, jr_str("toXmlNode(document)"));
             if jexc != 0 { return 0; }
         }
-        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(BodyData__s_getInstance_0()), TitleBodyValidation__uget_body(this));
+        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(BodyData__s_getInstance_0()), TitleBodyValidation__uget_body(this));
         if jexc != 0 { return 0; }
         jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(TitleBodyValidation__uget_titleValidation(this), l_document));
         if jexc != 0 { return 0; }

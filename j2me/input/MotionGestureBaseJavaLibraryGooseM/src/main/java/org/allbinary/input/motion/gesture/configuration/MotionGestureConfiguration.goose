@@ -19,8 +19,15 @@
 // jfield MotionGestureConfiguration diagonalMotionGestureAllowed diagonalTolerance minimumMotionGesture button color executingActions mouseButtonMask activeCommands
 var MotionGestureConfiguration__sinit: i64 = 0;
 recursive fn MotionGestureConfiguration__clinit() -> i64 {
-    if jexc != 0 || MotionGestureConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionGestureConfiguration__sinit == 2 { return jr_noClassDef("MotionGestureConfiguration"); }
+    if MotionGestureConfiguration__sinit != 0 { return 0; }
     MotionGestureConfiguration__sinit = 1;
+    MotionGestureConfiguration__clinitBody();
+    if jexc != 0 { MotionGestureConfiguration__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionGestureConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

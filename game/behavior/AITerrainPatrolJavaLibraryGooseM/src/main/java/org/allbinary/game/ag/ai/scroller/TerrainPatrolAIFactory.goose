@@ -18,8 +18,15 @@
 // jclass TerrainPatrolAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var TerrainPatrolAIFactory__sinit: i64 = 0;
 recursive fn TerrainPatrolAIFactory__clinit() -> i64 {
-    if jexc != 0 || TerrainPatrolAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TerrainPatrolAIFactory__sinit == 2 { return jr_noClassDef("TerrainPatrolAIFactory"); }
+    if TerrainPatrolAIFactory__sinit != 0 { return 0; }
     TerrainPatrolAIFactory__sinit = 1;
+    TerrainPatrolAIFactory__clinitBody();
+    if jexc != 0 { TerrainPatrolAIFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TerrainPatrolAIFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

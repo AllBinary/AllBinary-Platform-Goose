@@ -35,8 +35,15 @@
 // jabstract AdvertisementsInterface toString_0
 var AdvertisementsInterface__sinit: i64 = 0;
 recursive fn AdvertisementsInterface__clinit() -> i64 {
-    if jexc != 0 || AdvertisementsInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementsInterface__sinit == 2 { return jr_noClassDef("AdvertisementsInterface"); }
+    if AdvertisementsInterface__sinit != 0 { return 0; }
     AdvertisementsInterface__sinit = 1;
+    AdvertisementsInterface__clinitBody();
+    if jexc != 0 { AdvertisementsInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementsInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jfield StoreFrontUsersStatistics totalNumberOfUsers totalUsersByRoleHashMap
 var StoreFrontUsersStatistics__sinit: i64 = 0;
 recursive fn StoreFrontUsersStatistics__clinit() -> i64 {
-    if jexc != 0 || StoreFrontUsersStatistics__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontUsersStatistics__sinit == 2 { return jr_noClassDef("StoreFrontUsersStatistics"); }
+    if StoreFrontUsersStatistics__sinit != 0 { return 0; }
     StoreFrontUsersStatistics__sinit = 1;
+    StoreFrontUsersStatistics__clinitBody();
+    if jexc != 0 { StoreFrontUsersStatistics__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontUsersStatistics__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -47,12 +54,12 @@ recursive fn StoreFrontUsersStatistics__init_1(this: i64, p_storeFrontInterface:
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70169 = true;
+            var jfirst_N70191 = true;
             loop {
-                if !jfirst_N70169 {
+                if !jfirst_N70191 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70169 = false;
+                jfirst_N70191 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_userInterface: i64 = jm_get_1__hI(l_userVector, l_index);
             if jexc != 0 { break; }
@@ -115,12 +122,12 @@ recursive fn StoreFrontUsersStatistics__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71316 = true;
+            var jfirst_N71338 = true;
             loop {
-                if !jfirst_N71316 {
+                if !jfirst_N71338 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71316 = false;
+                jfirst_N71338 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_nextUserRole, jr_aget(l_userRoleArray, l_index));
             if jexc != 0 { break; }

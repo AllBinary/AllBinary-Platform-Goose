@@ -34,8 +34,15 @@ var WeaponProperties__sv_RELOAD: i64 = 0;
 recursive fn WeaponProperties__sget_RELOAD() -> i64 { WeaponProperties__clinit(); return WeaponProperties__sv_RELOAD; }
 recursive fn WeaponProperties__sset_RELOAD(v: i64) -> i64 { WeaponProperties__clinit(); if jexc != 0 { return 0; } WeaponProperties__sv_RELOAD = v; return v; }
 recursive fn WeaponProperties__clinit() -> i64 {
-    if jexc != 0 || WeaponProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WeaponProperties__sinit == 2 { return jr_noClassDef("WeaponProperties"); }
+    if WeaponProperties__sinit != 0 { return 0; }
     WeaponProperties__sinit = 1;
+    WeaponProperties__clinitBody();
+    if jexc != 0 { WeaponProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WeaponProperties__clinitBody() -> i64 {
     SimpleWeaponProperties__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = WeaponProperties__new_5(0, 0, 0, 0, jr_i16(0)); if jexc != 0 { return 0; } WeaponProperties__sv_NULL_WEAPON_PROPERTIES = jv; }

@@ -19,8 +19,15 @@
 // jfield ModifyTag logUtil
 var ModifyTag__sinit: i64 = 0;
 recursive fn ModifyTag__clinit() -> i64 {
-    if jexc != 0 || ModifyTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ModifyTag__sinit == 2 { return jr_noClassDef("ModifyTag"); }
+    if ModifyTag__sinit != 0 { return 0; }
     ModifyTag__sinit = 1;
+    ModifyTag__clinitBody();
+    if jexc != 0 { ModifyTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ModifyTag__clinitBody() -> i64 {
     HelperTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -166,38 +173,38 @@ recursive fn ModifyTag__m_doStartTag_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { break; }
-                let jcond_N71811: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(l_commonStrings)) == 0);
+                let jcond_N71811: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT(l_commonStrings)) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N71811) {
                     var l_output: i64 = jm_insert_0(this);
                     if jexc != 0 { break; }
-                    let jcond_N72415: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N72418: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N72415) {
+                    if jt(jcond_N72418) {
                         jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")));
                         if jexc != 0 { break; }
                     }
                 } else {
-                let jcond_N71873: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(l_commonStrings)) == 0);
+                let jcond_N71874: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DELETE(l_commonStrings)) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N71873) {
+                if jt(jcond_N71874) {
                     var l_output: i64 = jm_delete_0(this);
                     if jexc != 0 { break; }
-                    let jcond_N72231: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N72234: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N72231) {
+                    if jt(jcond_N72234) {
                         jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")));
                         if jexc != 0 { break; }
                     }
                 } else {
-                let jcond_N71935: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(l_commonStrings)) == 0);
+                let jcond_N71937: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(l_commonStrings)) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N71935) {
+                if jt(jcond_N71937) {
                     var l_output: i64 = jm_update_0(this);
                     if jexc != 0 { break; }
-                    let jcond_N72047: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N72050: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N72047) {
+                    if jt(jcond_N72050) {
                         jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")));
                         if jexc != 0 { break; }
                     }

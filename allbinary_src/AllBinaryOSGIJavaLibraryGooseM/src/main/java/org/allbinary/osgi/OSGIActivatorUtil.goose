@@ -18,8 +18,15 @@
 // jclass OSGIActivatorUtil extends Object
 var OSGIActivatorUtil__sinit: i64 = 0;
 recursive fn OSGIActivatorUtil__clinit() -> i64 {
-    if jexc != 0 || OSGIActivatorUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OSGIActivatorUtil__sinit == 2 { return jr_noClassDef("OSGIActivatorUtil"); }
+    if OSGIActivatorUtil__sinit != 0 { return 0; }
     OSGIActivatorUtil__sinit = 1;
+    OSGIActivatorUtil__clinitBody();
+    if jexc != 0 { OSGIActivatorUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OSGIActivatorUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -66,9 +73,9 @@ recursive fn OSGIActivatorUtil__s_registerAsService_4__pOOSO(p_bundleContext: i6
         if jexc != 0 { return 0; }
         jasg(l_serviceReference, jm_getServiceReference_1__hS(l_bundleContext, l_serviceName));
         if jexc != 0 { return 0; }
-        let jcond_N68034: i64 = jb(l_serviceReference == jgetf_NULL_SERVICE_REFERENCE(NullServiceReferenceFactory__s_getInstance_0()));
+        let jcond_N68056: i64 = jb(l_serviceReference == jgetf_NULL_SERVICE_REFERENCE(NullServiceReferenceFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N68034) {
+        if jt(jcond_N68056) {
             jthrow(Exception__new_1(jr_str("No Such Service Reference")));
             if jexc != 0 { return 0; }
         }

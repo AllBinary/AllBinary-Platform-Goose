@@ -19,8 +19,15 @@
 // jfield Angle value
 var Angle__sinit: i64 = 0;
 recursive fn Angle__clinit() -> i64 {
-    if jexc != 0 || Angle__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Angle__sinit == 2 { return jr_noClassDef("Angle"); }
+    if Angle__sinit != 0 { return 0; }
     Angle__sinit = 1;
+    Angle__clinitBody();
+    if jexc != 0 { Angle__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Angle__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

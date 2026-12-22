@@ -19,8 +19,15 @@
 // jfield HtmlForm FORMBEGIN END FORMEND ACTION GET POST METHODS METHOD method action inputs
 var HtmlForm__sinit: i64 = 0;
 recursive fn HtmlForm__clinit() -> i64 {
-    if jexc != 0 || HtmlForm__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlForm__sinit == 2 { return jr_noClassDef("HtmlForm"); }
+    if HtmlForm__sinit != 0 { return 0; }
     HtmlForm__sinit = 1;
+    HtmlForm__clinitBody();
+    if jexc != 0 { HtmlForm__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlForm__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -100,12 +107,12 @@ recursive fn HtmlForm__m_toString_0(this: i64) -> i64 {
         l_result = jr_concat(l_result, HtmlForm__uget_END(this));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N69137 = true;
+            var jfirst_N69159 = true;
             loop {
-                if !jfirst_N69137 {
+                if !jfirst_N69159 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N69137 = false;
+                jfirst_N69159 = false;
                 if !jt(jb(l_i < l_inputSize)) { break; }
             jasg(l_result, jr_concat(l_result, jm_toString_0(jr_aget(l_inputArray, l_i))));
             if jexc != 0 { break; }

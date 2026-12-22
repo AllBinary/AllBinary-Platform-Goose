@@ -19,8 +19,15 @@
 // jfield VehicleProperties velocityProperties vehicleFrictionProperties
 var VehicleProperties__sinit: i64 = 0;
 recursive fn VehicleProperties__clinit() -> i64 {
-    if jexc != 0 || VehicleProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VehicleProperties__sinit == 2 { return jr_noClassDef("VehicleProperties"); }
+    if VehicleProperties__sinit != 0 { return 0; }
     VehicleProperties__sinit = 1;
+    VehicleProperties__clinitBody();
+    if jexc != 0 { VehicleProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VehicleProperties__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

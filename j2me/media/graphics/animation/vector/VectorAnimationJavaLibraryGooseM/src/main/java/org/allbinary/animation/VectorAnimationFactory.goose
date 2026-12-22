@@ -18,8 +18,15 @@
 // jclass VectorAnimationFactory extends Object implements VectorAnimationFactoryInterface
 var VectorAnimationFactory__sinit: i64 = 0;
 recursive fn VectorAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || VectorAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VectorAnimationFactory__sinit == 2 { return jr_noClassDef("VectorAnimationFactory"); }
+    if VectorAnimationFactory__sinit != 0 { return 0; }
     VectorAnimationFactory__sinit = 1;
+    VectorAnimationFactory__clinitBody();
+    if jexc != 0 { VectorAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VectorAnimationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

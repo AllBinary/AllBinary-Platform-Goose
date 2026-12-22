@@ -19,8 +19,15 @@
 // jfield ArcedMultiBeamWeaponPart weaponLayerCircularStaticPool total TOTAL_ANGLE
 var ArcedMultiBeamWeaponPart__sinit: i64 = 0;
 recursive fn ArcedMultiBeamWeaponPart__clinit() -> i64 {
-    if jexc != 0 || ArcedMultiBeamWeaponPart__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ArcedMultiBeamWeaponPart__sinit == 2 { return jr_noClassDef("ArcedMultiBeamWeaponPart"); }
+    if ArcedMultiBeamWeaponPart__sinit != 0 { return 0; }
     ArcedMultiBeamWeaponPart__sinit = 1;
+    ArcedMultiBeamWeaponPart__clinitBody();
+    if jexc != 0 { ArcedMultiBeamWeaponPart__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ArcedMultiBeamWeaponPart__clinitBody() -> i64 {
     BasicWeaponPart__clinit();
     if jexc != 0 { return 0; }
     return 0;

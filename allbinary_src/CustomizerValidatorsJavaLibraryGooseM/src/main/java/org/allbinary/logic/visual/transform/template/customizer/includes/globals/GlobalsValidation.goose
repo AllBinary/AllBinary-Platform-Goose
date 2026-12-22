@@ -19,8 +19,15 @@
 // jfield GlobalsValidation logUtil storeFrontInterface
 var GlobalsValidation__sinit: i64 = 0;
 recursive fn GlobalsValidation__clinit() -> i64 {
-    if jexc != 0 || GlobalsValidation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GlobalsValidation__sinit == 2 { return jr_noClassDef("GlobalsValidation"); }
+    if GlobalsValidation__sinit != 0 { return 0; }
     GlobalsValidation__sinit = 1;
+    GlobalsValidation__clinitBody();
+    if jexc != 0 { GlobalsValidation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GlobalsValidation__clinitBody() -> i64 {
     Validation__clinit();
     if jexc != 0 { return 0; }
     return 0;

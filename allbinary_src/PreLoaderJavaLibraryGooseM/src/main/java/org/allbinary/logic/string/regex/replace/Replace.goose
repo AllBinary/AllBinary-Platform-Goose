@@ -19,8 +19,15 @@
 // jfield Replace logUtil j2seUtil REPLACERS_ ALL FOUND_KEY hashMap
 var Replace__sinit: i64 = 0;
 recursive fn Replace__clinit() -> i64 {
-    if jexc != 0 || Replace__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Replace__sinit == 2 { return jr_noClassDef("Replace"); }
+    if Replace__sinit != 0 { return 0; }
     Replace__sinit = 1;
+    Replace__clinitBody();
+    if jexc != 0 { Replace__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Replace__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -118,12 +125,12 @@ recursive fn Replace__m_upTo_2__pSI(this: i64, p_replace: i64, p_total: i64) -> 
         if jexc != 0 { return 0; }
         if true {
             var l_index2: i64 = 0;
-            var jfirst_N70909 = true;
+            var jfirst_N70931 = true;
             loop {
-                if !jfirst_N70909 {
+                if !jfirst_N70931 {
                     l_index2 = ji(l_index2 + 1);
                 }
-                jfirst_N70909 = false;
+                jfirst_N70931 = false;
                 if !jt(jb(l_index2 < l_size)) { break; }
             jasg(l_keys, jr_aget(l_keyArray, l_index2));
             if jexc != 0 { break; }
@@ -136,14 +143,14 @@ recursive fn Replace__m_upTo_2__pSI(this: i64, p_replace: i64, p_total: i64) -> 
             var l_nextSecondKey: i64 = 0;
             var l_begin2: i64 = 0;
             loop {
-                let jcond_N72578: i64 = jb(l_index < jm_length_0(l_replace)); if jexc != 0 || !jt(jcond_N72578) { break; }
-                var l_begin: i64 = jm_indexOf_2__hSI(l_replace, jr_aget(l_keys, 0), l_index);
+                let jcond_N72603: i64 = jb(l_index < jm_length_0(l_replace)); if jexc != 0 || !jt(jcond_N72603) { break; }
+                var l_begin: i64 = jm_indexOf_2__hSI__xString_int(l_replace, jr_aget(l_keys, 0), l_index);
                 if jexc != 0 { break; }
                 if jt(jb(l_begin != (-1))) {
                     l_foundTotal = jladd(l_foundTotal, 1);
-                    let jcond_N71386: i64 = jb(jlrem(l_foundTotal, 100) == 0);
+                    let jcond_N71409: i64 = jb(jlrem(l_foundTotal, 100) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71386) {
+                    if jt(jcond_N71409) {
                         jr_println(jr_concat(Replace__uget_FOUND_KEY(this), jr_strOfLong(l_foundTotal)));
                         if jexc != 0 { break; }
                     }
@@ -163,12 +170,12 @@ recursive fn Replace__m_upTo_2__pSI(this: i64, p_replace: i64, p_total: i64) -> 
                     if jexc != 0 { break; }
                     jasg(l_replace, jm_toString_0(l_newStringBuffer));
                     if jexc != 0 { break; }
-                    let jcond_N71910: i64 = jb(jr_alen(l_keys) > 1);
+                    let jcond_N71934: i64 = jb(jr_alen(l_keys) > 1);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71910) {
+                    if jt(jcond_N71934) {
                         jasg(l_nextSecondKey, jr_aget(l_keys, 1));
                         if jexc != 0 { break; }
-                        jasg(l_begin2, jm_indexOf_2__hSI(l_replace, l_nextSecondKey, l_index));
+                        jasg(l_begin2, jm_indexOf_2__hSI__xString_int(l_replace, l_nextSecondKey, l_index));
                         if jexc != 0 { break; }
                         if jt(jb(l_begin2 != (-1))) {
                             var l_end2: i64 = ji(l_begin2 + jm_length_0(l_nextSecondKey));
@@ -200,9 +207,9 @@ recursive fn Replace__m_upTo_2__pSI(this: i64, p_replace: i64, p_total: i64) -> 
         }
         if jexc != 0 { return 0; }
         if jt(jb(l_totalNumberOfReplaces > 0)) {
-            let jcond_N72715: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72740: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72715) {
+            if jt(jcond_N72740) {
                 jm_putF_3__hSOS(Replace__uget_logUtil(this), jr_concat(jr_str("Total Number Of Replaces: "), jr_strOfLong(l_totalNumberOfReplaces)), this, Replace__uget_ALL(this));
                 if jexc != 0 { return 0; }
             }
@@ -224,12 +231,12 @@ recursive fn Replace__m_line_1__pS(this: i64, p_replace: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index2: i64 = 0;
-            var jfirst_N73214 = true;
+            var jfirst_N73239 = true;
             loop {
-                if !jfirst_N73214 {
+                if !jfirst_N73239 {
                     l_index2 = ji(l_index2 + 1);
                 }
-                jfirst_N73214 = false;
+                jfirst_N73239 = false;
                 if !jt(jb(l_index2 < l_size)) { break; }
             jasg(l_key, jr_aget(l_keyArray, l_index2));
             if jexc != 0 { break; }
@@ -237,10 +244,10 @@ recursive fn Replace__m_line_1__pS(this: i64, p_replace: i64) -> i64 {
             if jexc != 0 { break; }
             var l_index: i64 = 0;
             loop {
-                let jcond_N73994: i64 = jb(l_index < jm_length_0(l_replace)); if jexc != 0 || !jt(jcond_N73994) { break; }
+                let jcond_N74022: i64 = jb(l_index < jm_length_0(l_replace)); if jexc != 0 || !jt(jcond_N74022) { break; }
                 jm_delete_2__hII(l_newStringBuffer, 0, jm_length_0(l_newStringBuffer));
                 if jexc != 0 { break; }
-                var l_begin: i64 = jm_indexOf_2__hSI(l_replace, l_key, l_index);
+                var l_begin: i64 = jm_indexOf_2__hSI__xString_int(l_replace, l_key, l_index);
                 if jexc != 0 { break; }
                 if jt(jb(l_begin != (-1))) {
                     jr_println(Replace__uget_FOUND_KEY(this));
@@ -266,9 +273,9 @@ recursive fn Replace__m_line_1__pS(this: i64, p_replace: i64) -> i64 {
             }
         }
         if jexc != 0 { return 0; }
-        let jcond_N74103: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N74131: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74103) {
+        if jt(jcond_N74131) {
             jm_putF_3__hSOS(Replace__uget_logUtil(this), jr_concat(jr_str("Total Number Of Replaces: "), jr_strOfLong(l_totalNumberOfReplaces)), this, Replace__uget_ALL(this));
             if jexc != 0 { return 0; }
         }

@@ -19,8 +19,15 @@
 // jfield MiniBasketView logUtil
 var MiniBasketView__sinit: i64 = 0;
 recursive fn MiniBasketView__clinit() -> i64 {
-    if jexc != 0 || MiniBasketView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MiniBasketView__sinit == 2 { return jr_noClassDef("MiniBasketView"); }
+    if MiniBasketView__sinit != 0 { return 0; }
     MiniBasketView__sinit = 1;
+    MiniBasketView__clinitBody();
+    if jexc != 0 { MiniBasketView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MiniBasketView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

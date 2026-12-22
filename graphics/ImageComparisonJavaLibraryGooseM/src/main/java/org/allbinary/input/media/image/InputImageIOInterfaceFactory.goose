@@ -18,8 +18,15 @@
 // jclass InputImageIOInterfaceFactory extends Object
 var InputImageIOInterfaceFactory__sinit: i64 = 0;
 recursive fn InputImageIOInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || InputImageIOInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputImageIOInterfaceFactory__sinit == 2 { return jr_noClassDef("InputImageIOInterfaceFactory"); }
+    if InputImageIOInterfaceFactory__sinit != 0 { return 0; }
     InputImageIOInterfaceFactory__sinit = 1;
+    InputImageIOInterfaceFactory__clinitBody();
+    if jexc != 0 { InputImageIOInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputImageIOInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

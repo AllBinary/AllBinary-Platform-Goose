@@ -22,8 +22,15 @@ var AllMotionRecognizer__sv_index: i64 = 0;
 recursive fn AllMotionRecognizer__sget_index() -> i64 { AllMotionRecognizer__clinit(); return AllMotionRecognizer__sv_index; }
 recursive fn AllMotionRecognizer__sset_index(v: i64) -> i64 { AllMotionRecognizer__clinit(); if jexc != 0 { return 0; } AllMotionRecognizer__sv_index = v; return v; }
 recursive fn AllMotionRecognizer__clinit() -> i64 {
-    if jexc != 0 || AllMotionRecognizer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllMotionRecognizer__sinit == 2 { return jr_noClassDef("AllMotionRecognizer"); }
+    if AllMotionRecognizer__sinit != 0 { return 0; }
     AllMotionRecognizer__sinit = 1;
+    AllMotionRecognizer__clinitBody();
+    if jexc != 0 { AllMotionRecognizer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllMotionRecognizer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AllMotionRecognizer__sv_index = 0;

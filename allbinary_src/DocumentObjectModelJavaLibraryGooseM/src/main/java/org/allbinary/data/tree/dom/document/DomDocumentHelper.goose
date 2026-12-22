@@ -18,8 +18,15 @@
 // jclass DomDocumentHelper extends Object
 var DomDocumentHelper__sinit: i64 = 0;
 recursive fn DomDocumentHelper__clinit() -> i64 {
-    if jexc != 0 || DomDocumentHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DomDocumentHelper__sinit == 2 { return jr_noClassDef("DomDocumentHelper"); }
+    if DomDocumentHelper__sinit != 0 { return 0; }
     DomDocumentHelper__sinit = 1;
+    DomDocumentHelper__clinitBody();
+    if jexc != 0 { DomDocumentHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DomDocumentHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -91,7 +98,7 @@ recursive fn DomDocumentHelper__s_create_1__pO(p_inputStream: i64) -> i64 {
             if jexc != 0 { break; }
             var l_builder: i64 = jm_newDocumentBuilder_0(l_factory);
             if jexc != 0 { break; }
-            var l_document: i64 = jm_parse_1__hO(l_builder, l_inputStream);
+            var l_document: i64 = jm_parse_1__hO__xInputStream(l_builder, l_inputStream);
             if jexc != 0 { break; }
             return l_document;
             break;
@@ -114,7 +121,7 @@ recursive fn DomDocumentHelper__s_create_1__pS(p_xmlString: i64) -> i64 {
             if jexc != 0 { break; }
             var l_builder: i64 = jm_newDocumentBuilder_0(l_factory);
             if jexc != 0 { break; }
-            var l_document: i64 = jm_parse_1__hO(l_builder, StringBufferInputStream__new_1(l_xmlString));
+            var l_document: i64 = jm_parse_1__hO__xInputStream(l_builder, StringBufferInputStream__new_1(l_xmlString));
             if jexc != 0 { break; }
             return l_document;
             break;

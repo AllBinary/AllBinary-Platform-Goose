@@ -19,8 +19,15 @@
 // jfield ShowVirtualKeyboardRunnable logUtil activity
 var ShowVirtualKeyboardRunnable__sinit: i64 = 0;
 recursive fn ShowVirtualKeyboardRunnable__clinit() -> i64 {
-    if jexc != 0 || ShowVirtualKeyboardRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShowVirtualKeyboardRunnable__sinit == 2 { return jr_noClassDef("ShowVirtualKeyboardRunnable"); }
+    if ShowVirtualKeyboardRunnable__sinit != 0 { return 0; }
     ShowVirtualKeyboardRunnable__sinit = 1;
+    ShowVirtualKeyboardRunnable__clinitBody();
+    if jexc != 0 { ShowVirtualKeyboardRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShowVirtualKeyboardRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

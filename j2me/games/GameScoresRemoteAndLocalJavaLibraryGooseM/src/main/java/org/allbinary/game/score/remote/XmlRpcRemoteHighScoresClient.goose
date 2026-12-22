@@ -19,8 +19,15 @@
 // jfield XmlRpcRemoteHighScoresClient logUtil page
 var XmlRpcRemoteHighScoresClient__sinit: i64 = 0;
 recursive fn XmlRpcRemoteHighScoresClient__clinit() -> i64 {
-    if jexc != 0 || XmlRpcRemoteHighScoresClient__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if XmlRpcRemoteHighScoresClient__sinit == 2 { return jr_noClassDef("XmlRpcRemoteHighScoresClient"); }
+    if XmlRpcRemoteHighScoresClient__sinit != 0 { return 0; }
     XmlRpcRemoteHighScoresClient__sinit = 1;
+    XmlRpcRemoteHighScoresClient__clinitBody();
+    if jexc != 0 { XmlRpcRemoteHighScoresClient__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn XmlRpcRemoteHighScoresClient__clinitBody() -> i64 {
     XmlRpcAbeClient__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -102,9 +109,9 @@ recursive fn XmlRpcRemoteHighScoresClient__m_get_2__pOO(this: i64, p_anyType: i6
             jexc = 0;
             jm_put_4__hSOSO(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(XmlRpcRemoteHighScoresClient__uget_TRYING_OTHER_SERVERS(this), jm_getStackTrace_1__hO(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e);
             if jexc != 0 { return 0; }
-            let jcond_N71919: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED(this)));
+            let jcond_N71942: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED(this)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71919) {
+            if jt(jcond_N71942) {
                 return jm_tryAnother_1__hO(this, l_anyType);
             } else {
                 jthrow(Exception__new_1(XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED_MSG(this)));

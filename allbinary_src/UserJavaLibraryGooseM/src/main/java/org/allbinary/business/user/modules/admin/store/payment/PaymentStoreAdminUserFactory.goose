@@ -18,8 +18,15 @@
 // jclass PaymentStoreAdminUserFactory extends Object implements UserFactoryInterface
 var PaymentStoreAdminUserFactory__sinit: i64 = 0;
 recursive fn PaymentStoreAdminUserFactory__clinit() -> i64 {
-    if jexc != 0 || PaymentStoreAdminUserFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentStoreAdminUserFactory__sinit == 2 { return jr_noClassDef("PaymentStoreAdminUserFactory"); }
+    if PaymentStoreAdminUserFactory__sinit != 0 { return 0; }
     PaymentStoreAdminUserFactory__sinit = 1;
+    PaymentStoreAdminUserFactory__clinitBody();
+    if jexc != 0 { PaymentStoreAdminUserFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentStoreAdminUserFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

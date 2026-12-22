@@ -18,8 +18,15 @@
 // jinterface BridgeInterface
 var BridgeInterface__sinit: i64 = 0;
 recursive fn BridgeInterface__clinit() -> i64 {
-    if jexc != 0 || BridgeInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BridgeInterface__sinit == 2 { return jr_noClassDef("BridgeInterface"); }
+    if BridgeInterface__sinit != 0 { return 0; }
     BridgeInterface__sinit = 1;
+    BridgeInterface__clinitBody();
+    if jexc != 0 { BridgeInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BridgeInterface__clinitBody() -> i64 {
     return 0;
 }
 

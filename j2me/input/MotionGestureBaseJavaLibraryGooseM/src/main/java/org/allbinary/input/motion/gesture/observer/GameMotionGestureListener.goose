@@ -19,8 +19,15 @@
 // jfield GameMotionGestureListener logUtil commonStrings motionGestureCollection touchGestureCollection signed
 var GameMotionGestureListener__sinit: i64 = 0;
 recursive fn GameMotionGestureListener__clinit() -> i64 {
-    if jexc != 0 || GameMotionGestureListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameMotionGestureListener__sinit == 2 { return jr_noClassDef("GameMotionGestureListener"); }
+    if GameMotionGestureListener__sinit != 0 { return 0; }
     GameMotionGestureListener__sinit = 1;
+    GameMotionGestureListener__clinitBody();
+    if jexc != 0 { GameMotionGestureListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameMotionGestureListener__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield CircleFilledAnimation width height
 var CircleFilledAnimation__sinit: i64 = 0;
 recursive fn CircleFilledAnimation__clinit() -> i64 {
-    if jexc != 0 || CircleFilledAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CircleFilledAnimation__sinit == 2 { return jr_noClassDef("CircleFilledAnimation"); }
+    if CircleFilledAnimation__sinit != 0 { return 0; }
     CircleFilledAnimation__sinit = 1;
+    CircleFilledAnimation__clinitBody();
+    if jexc != 0 { CircleFilledAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CircleFilledAnimation__clinitBody() -> i64 {
     Animation__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield ShippingAddressHelper logUtil stringUtil weblisketSession request userName streetAddress portion
 var ShippingAddressHelper__sinit: i64 = 0;
 recursive fn ShippingAddressHelper__clinit() -> i64 {
-    if jexc != 0 || ShippingAddressHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingAddressHelper__sinit == 2 { return jr_noClassDef("ShippingAddressHelper"); }
+    if ShippingAddressHelper__sinit != 0 { return 0; }
     ShippingAddressHelper__sinit = 1;
+    ShippingAddressHelper__clinitBody();
+    if jexc != 0 { ShippingAddressHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingAddressHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

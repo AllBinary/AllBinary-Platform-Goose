@@ -19,8 +19,15 @@
 // jabstract VectorAnimationFactoryInterface getInstance_2
 var VectorAnimationFactoryInterface__sinit: i64 = 0;
 recursive fn VectorAnimationFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || VectorAnimationFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VectorAnimationFactoryInterface__sinit == 2 { return jr_noClassDef("VectorAnimationFactoryInterface"); }
+    if VectorAnimationFactoryInterface__sinit != 0 { return 0; }
     VectorAnimationFactoryInterface__sinit = 1;
+    VectorAnimationFactoryInterface__clinitBody();
+    if jexc != 0 { VectorAnimationFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VectorAnimationFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

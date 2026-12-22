@@ -21,8 +21,15 @@ var BoundsChangeEventHandler__sv_SINGLETON: i64 = 0;
 recursive fn BoundsChangeEventHandler__sget_SINGLETON() -> i64 { BoundsChangeEventHandler__clinit(); return BoundsChangeEventHandler__sv_SINGLETON; }
 recursive fn BoundsChangeEventHandler__sset_SINGLETON(v: i64) -> i64 { BoundsChangeEventHandler__clinit(); if jexc != 0 { return 0; } BoundsChangeEventHandler__sv_SINGLETON = v; return v; }
 recursive fn BoundsChangeEventHandler__clinit() -> i64 {
-    if jexc != 0 || BoundsChangeEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BoundsChangeEventHandler__sinit == 2 { return jr_noClassDef("BoundsChangeEventHandler"); }
+    if BoundsChangeEventHandler__sinit != 0 { return 0; }
     BoundsChangeEventHandler__sinit = 1;
+    BoundsChangeEventHandler__clinitBody();
+    if jexc != 0 { BoundsChangeEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BoundsChangeEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BoundsChangeEventHandler__new_0(); if jexc != 0 { return 0; } BoundsChangeEventHandler__sv_SINGLETON = jv; }

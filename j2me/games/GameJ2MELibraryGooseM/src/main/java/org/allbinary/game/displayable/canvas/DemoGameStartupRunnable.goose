@@ -22,8 +22,15 @@ var DemoGameStartupRunnable__sv_TYPE: i64 = 0;
 recursive fn DemoGameStartupRunnable__sget_TYPE() -> i64 { DemoGameStartupRunnable__clinit(); return DemoGameStartupRunnable__sv_TYPE; }
 recursive fn DemoGameStartupRunnable__sset_TYPE(v: i64) -> i64 { DemoGameStartupRunnable__clinit(); if jexc != 0 { return 0; } DemoGameStartupRunnable__sv_TYPE = v; return v; }
 recursive fn DemoGameStartupRunnable__clinit() -> i64 {
-    if jexc != 0 || DemoGameStartupRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DemoGameStartupRunnable__sinit == 2 { return jr_noClassDef("DemoGameStartupRunnable"); }
+    if DemoGameStartupRunnable__sinit != 0 { return 0; }
     DemoGameStartupRunnable__sinit = 1;
+    DemoGameStartupRunnable__clinitBody();
+    if jexc != 0 { DemoGameStartupRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DemoGameStartupRunnable__clinitBody() -> i64 {
     ABRunnable__clinit();
     if jexc != 0 { return 0; }
     DemoGameStartupRunnable__sv_TYPE = 4;

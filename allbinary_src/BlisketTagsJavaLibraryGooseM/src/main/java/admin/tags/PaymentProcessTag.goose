@@ -19,8 +19,15 @@
 // jfield PaymentProcessTag logUtil
 var PaymentProcessTag__sinit: i64 = 0;
 recursive fn PaymentProcessTag__clinit() -> i64 {
-    if jexc != 0 || PaymentProcessTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentProcessTag__sinit == 2 { return jr_noClassDef("PaymentProcessTag"); }
+    if PaymentProcessTag__sinit != 0 { return 0; }
     PaymentProcessTag__sinit = 1;
+    PaymentProcessTag__clinitBody();
+    if jexc != 0 { PaymentProcessTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentProcessTag__clinitBody() -> i64 {
     StoreValidationTransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -90,14 +97,14 @@ recursive fn PaymentProcessTag__m_process_0(this: i64) -> i64 {
 recursive fn PaymentProcessTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N70957: i64 = jb((jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDERANDEVALBODY()) == 0))) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0)));
+            let jcond_N70957: i64 = jb((jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDERANDEVALBODY()) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0)));
             if jexc != 0 { break; }
             if jt(jcond_N70957) {
                 jm_print_1__hS(jm_getOut_0(PaymentProcessTag__uget_pageContext(this)), jr_concat(jm_process_0(this), jr_str("<br />")));
                 if jexc != 0 { break; }
-                let jcond_N71251: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0);
+                let jcond_N71254: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N71251) {
+                if jt(jcond_N71254) {
                     return /* junknown CONVERT */ PaymentProcessTag__uget_SKIP_BODY(this);
                 } else {
                     return /* junknown CONVERT */ PaymentProcessTag__uget_EVAL_BODY_INCLUDE(this);

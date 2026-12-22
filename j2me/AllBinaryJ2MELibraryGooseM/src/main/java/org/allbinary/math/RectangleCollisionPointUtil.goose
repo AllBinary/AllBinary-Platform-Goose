@@ -18,8 +18,15 @@
 // jclass RectangleCollisionPointUtil extends Object
 var RectangleCollisionPointUtil__sinit: i64 = 0;
 recursive fn RectangleCollisionPointUtil__clinit() -> i64 {
-    if jexc != 0 || RectangleCollisionPointUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RectangleCollisionPointUtil__sinit == 2 { return jr_noClassDef("RectangleCollisionPointUtil"); }
+    if RectangleCollisionPointUtil__sinit != 0 { return 0; }
     RectangleCollisionPointUtil__sinit = 1;
+    RectangleCollisionPointUtil__clinitBody();
+    if jexc != 0 { RectangleCollisionPointUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RectangleCollisionPointUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

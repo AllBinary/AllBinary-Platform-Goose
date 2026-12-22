@@ -19,8 +19,15 @@
 // jfield CategoriesView categoryInterface
 var CategoriesView__sinit: i64 = 0;
 recursive fn CategoriesView__clinit() -> i64 {
-    if jexc != 0 || CategoriesView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoriesView__sinit == 2 { return jr_noClassDef("CategoriesView"); }
+    if CategoriesView__sinit != 0 { return 0; }
     CategoriesView__sinit = 1;
+    CategoriesView__clinitBody();
+    if jexc != 0 { CategoriesView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoriesView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield BasicMenuInputProcessor motionGestureEventList canvas
 var BasicMenuInputProcessor__sinit: i64 = 0;
 recursive fn BasicMenuInputProcessor__clinit() -> i64 {
-    if jexc != 0 || BasicMenuInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicMenuInputProcessor__sinit == 2 { return jr_noClassDef("BasicMenuInputProcessor"); }
+    if BasicMenuInputProcessor__sinit != 0 { return 0; }
     BasicMenuInputProcessor__sinit = 1;
+    BasicMenuInputProcessor__clinitBody();
+    if jexc != 0 { BasicMenuInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicMenuInputProcessor__clinitBody() -> i64 {
     PlayerGameInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

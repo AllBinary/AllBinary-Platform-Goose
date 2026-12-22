@@ -22,8 +22,15 @@ var Visitor__sv_instance: i64 = 0;
 recursive fn Visitor__sget_instance() -> i64 { Visitor__clinit(); return Visitor__sv_instance; }
 recursive fn Visitor__sset_instance(v: i64) -> i64 { Visitor__clinit(); if jexc != 0 { return 0; } Visitor__sv_instance = v; return v; }
 recursive fn Visitor__clinit() -> i64 {
-    if jexc != 0 || Visitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Visitor__sinit == 2 { return jr_noClassDef("Visitor"); }
+    if Visitor__sinit != 0 { return 0; }
     Visitor__sinit = 1;
+    Visitor__clinitBody();
+    if jexc != 0 { Visitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Visitor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = Visitor__new_0(); if jexc != 0 { return 0; } Visitor__sv_instance = jv; }

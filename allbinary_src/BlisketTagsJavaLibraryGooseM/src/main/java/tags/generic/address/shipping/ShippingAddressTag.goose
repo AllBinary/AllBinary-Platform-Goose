@@ -19,8 +19,15 @@
 // jfield ShippingAddressTag value
 var ShippingAddressTag__sinit: i64 = 0;
 recursive fn ShippingAddressTag__clinit() -> i64 {
-    if jexc != 0 || ShippingAddressTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingAddressTag__sinit == 2 { return jr_noClassDef("ShippingAddressTag"); }
+    if ShippingAddressTag__sinit != 0 { return 0; }
     ShippingAddressTag__sinit = 1;
+    ShippingAddressTag__clinitBody();
+    if jexc != 0 { ShippingAddressTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingAddressTag__clinitBody() -> i64 {
     StoreValidationTransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -50,7 +57,7 @@ recursive fn ShippingAddressTag__m_doStartTag_0(this: i64) -> i64 {
             let jcond_N67888: i64 = jb(jm_getCommand_0(this) != 0);
             if jexc != 0 { break; }
             if jt(jcond_N67888) {
-                let jcond_N67921: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
+                let jcond_N67921: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N67921) {
                     jm_setName_1__hS(this, jr_str("Basic Shipping Address View"));
@@ -58,49 +65,49 @@ recursive fn ShippingAddressTag__m_doStartTag_0(this: i64) -> i64 {
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.address.shipping.ViewShippingAddressesView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67980: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0);
+                let jcond_N67981: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67980) {
+                if jt(jcond_N67981) {
                     jm_setName_1__hS(this, jr_str("Basic Shipping Address View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.address.shipping.EditShippingAddressesView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N68039: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0);
+                let jcond_N68041: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N68039) {
+                if jt(jcond_N68041) {
                     jm_setName_1__hS(this, jr_str("Basic Shipping Address View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.address.shipping.NewShippingAddressesView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N68098: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(ShippingAddressTag__uget_commonStrings(this))) == 0);
+                let jcond_N68101: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT(ShippingAddressTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N68098) {
+                if jt(jcond_N68101) {
                     jm_setName_1__hS(this, jr_str("Basic Shipping Address View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.address.shipping.AddShippingAddressesView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N68164: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(ShippingAddressTag__uget_commonStrings(this))) == 0);
+                let jcond_N68168: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DELETE(ShippingAddressTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N68164) {
+                if jt(jcond_N68168) {
                     jm_setName_1__hS(this, jr_str("Basic Shipping Address View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.address.shipping.DeleteShippingAddressesView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N68230: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), ShippingAddressData__sget_SELECT()) == 0);
+                let jcond_N68235: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), ShippingAddressData__sget_SELECT()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N68230) {
+                if jt(jcond_N68235) {
                     jm_setName_1__hS(this, jr_str("Basic Shipping Address View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.address.shipping.SelectShippingAddressesView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N68289: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), ShippingAddressData__sget_SETTOBILLINGADDRESS()) == 0);
+                let jcond_N68295: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), ShippingAddressData__sget_SETTOBILLINGADDRESS()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N68289) {
+                if jt(jcond_N68295) {
                     jm_setName_1__hS(this, jr_str("Basic Shipping Address View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.address.shipping.SetShippingAddressesView"));

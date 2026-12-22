@@ -19,8 +19,15 @@
 // jfield StoreTagWorkFlowHelper logUtil abeClientInformation storeWorkFlowInterface
 var StoreTagWorkFlowHelper__sinit: i64 = 0;
 recursive fn StoreTagWorkFlowHelper__clinit() -> i64 {
-    if jexc != 0 || StoreTagWorkFlowHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreTagWorkFlowHelper__sinit == 2 { return jr_noClassDef("StoreTagWorkFlowHelper"); }
+    if StoreTagWorkFlowHelper__sinit != 0 { return 0; }
     StoreTagWorkFlowHelper__sinit = 1;
+    StoreTagWorkFlowHelper__clinitBody();
+    if jexc != 0 { StoreTagWorkFlowHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreTagWorkFlowHelper__clinitBody() -> i64 {
     TagHelper__clinit();
     if jexc != 0 { return 0; }
     return 0;

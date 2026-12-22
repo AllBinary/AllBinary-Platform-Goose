@@ -22,8 +22,15 @@ var StoreFrontData__sv_instance: i64 = 0;
 recursive fn StoreFrontData__sget_instance() -> i64 { StoreFrontData__clinit(); return StoreFrontData__sv_instance; }
 recursive fn StoreFrontData__sset_instance(v: i64) -> i64 { StoreFrontData__clinit(); if jexc != 0 { return 0; } StoreFrontData__sv_instance = v; return v; }
 recursive fn StoreFrontData__clinit() -> i64 {
-    if jexc != 0 || StoreFrontData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontData__sinit == 2 { return jr_noClassDef("StoreFrontData"); }
+    if StoreFrontData__sinit != 0 { return 0; }
     StoreFrontData__sinit = 1;
+    StoreFrontData__clinitBody();
+    if jexc != 0 { StoreFrontData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = StoreFrontData__new_0(); if jexc != 0 { return 0; } StoreFrontData__sv_instance = jv; }

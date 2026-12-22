@@ -79,8 +79,15 @@ var LOGGING__sv_WINDOWEVENT: i64 = 0;
 recursive fn LOGGING__sget_WINDOWEVENT() -> i64 { LOGGING__clinit(); return LOGGING__sv_WINDOWEVENT; }
 recursive fn LOGGING__sset_WINDOWEVENT(v: i64) -> i64 { LOGGING__clinit(); if jexc != 0 { return 0; } LOGGING__sv_WINDOWEVENT = v; return v; }
 recursive fn LOGGING__clinit() -> i64 {
-    if jexc != 0 || LOGGING__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LOGGING__sinit == 2 { return jr_noClassDef("LOGGING"); }
+    if LOGGING__sinit != 0 { return 0; }
     LOGGING__sinit = 1;
+    LOGGING__clinitBody();
+    if jexc != 0 { LOGGING__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LOGGING__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } LOGGING__sv_logging = jv; }

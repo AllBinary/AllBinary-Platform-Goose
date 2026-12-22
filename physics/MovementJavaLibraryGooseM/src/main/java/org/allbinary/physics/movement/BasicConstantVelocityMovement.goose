@@ -19,8 +19,15 @@
 // jfield BasicConstantVelocityMovement velocityProperties speedBasicDecimal axisMathVectorUtil
 var BasicConstantVelocityMovement__sinit: i64 = 0;
 recursive fn BasicConstantVelocityMovement__clinit() -> i64 {
-    if jexc != 0 || BasicConstantVelocityMovement__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicConstantVelocityMovement__sinit == 2 { return jr_noClassDef("BasicConstantVelocityMovement"); }
+    if BasicConstantVelocityMovement__sinit != 0 { return 0; }
     BasicConstantVelocityMovement__sinit = 1;
+    BasicConstantVelocityMovement__clinitBody();
+    if jexc != 0 { BasicConstantVelocityMovement__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicConstantVelocityMovement__clinitBody() -> i64 {
     Movement__clinit();
     if jexc != 0 { return 0; }
     return 0;

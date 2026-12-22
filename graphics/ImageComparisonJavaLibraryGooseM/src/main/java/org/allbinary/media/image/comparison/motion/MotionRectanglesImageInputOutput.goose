@@ -19,8 +19,15 @@
 // jfield MotionRectanglesImageInputOutput logUtil NUMBER_OF_IMAGES
 var MotionRectanglesImageInputOutput__sinit: i64 = 0;
 recursive fn MotionRectanglesImageInputOutput__clinit() -> i64 {
-    if jexc != 0 || MotionRectanglesImageInputOutput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionRectanglesImageInputOutput__sinit == 2 { return jr_noClassDef("MotionRectanglesImageInputOutput"); }
+    if MotionRectanglesImageInputOutput__sinit != 0 { return 0; }
     MotionRectanglesImageInputOutput__sinit = 1;
+    MotionRectanglesImageInputOutput__clinitBody();
+    if jexc != 0 { MotionRectanglesImageInputOutput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionRectanglesImageInputOutput__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -207,13 +214,13 @@ recursive fn MotionRectanglesImageInputOutput__m_save_2__pOO(this: i64, p_motion
         var l_imagePersistanceUtil: i64 = ImagePersistanceUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         if jt(jb(MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this) > 1)) {
-            jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer1), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1)));
+            jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer1), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1)));
             if jexc != 0 { return 0; }
         }
-        jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer2), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0)));
+        jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer2), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0)));
         if jexc != 0 { return 0; }
         if jt(jb(MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this) > 2)) {
-            jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer3), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 2)));
+            jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer3), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 2)));
             if jexc != 0 { return 0; }
         }
     return 0;

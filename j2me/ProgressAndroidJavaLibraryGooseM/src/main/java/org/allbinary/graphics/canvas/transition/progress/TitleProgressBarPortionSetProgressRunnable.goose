@@ -19,8 +19,15 @@
 // jfield TitleProgressBarPortionSetProgressRunnable logUtil
 var TitleProgressBarPortionSetProgressRunnable__sinit: i64 = 0;
 recursive fn TitleProgressBarPortionSetProgressRunnable__clinit() -> i64 {
-    if jexc != 0 || TitleProgressBarPortionSetProgressRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TitleProgressBarPortionSetProgressRunnable__sinit == 2 { return jr_noClassDef("TitleProgressBarPortionSetProgressRunnable"); }
+    if TitleProgressBarPortionSetProgressRunnable__sinit != 0 { return 0; }
     TitleProgressBarPortionSetProgressRunnable__sinit = 1;
+    TitleProgressBarPortionSetProgressRunnable__clinitBody();
+    if jexc != 0 { TitleProgressBarPortionSetProgressRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TitleProgressBarPortionSetProgressRunnable__clinitBody() -> i64 {
     ProgressRunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;

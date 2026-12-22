@@ -21,8 +21,15 @@ var UserConfigurationInterfaceFactory__sv_configurationName: i64 = 0;
 recursive fn UserConfigurationInterfaceFactory__sget_configurationName() -> i64 { UserConfigurationInterfaceFactory__clinit(); return UserConfigurationInterfaceFactory__sv_configurationName; }
 recursive fn UserConfigurationInterfaceFactory__sset_configurationName(v: i64) -> i64 { UserConfigurationInterfaceFactory__clinit(); if jexc != 0 { return 0; } UserConfigurationInterfaceFactory__sv_configurationName = v; return v; }
 recursive fn UserConfigurationInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || UserConfigurationInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserConfigurationInterfaceFactory__sinit == 2 { return jr_noClassDef("UserConfigurationInterfaceFactory"); }
+    if UserConfigurationInterfaceFactory__sinit != 0 { return 0; }
     UserConfigurationInterfaceFactory__sinit = 1;
+    UserConfigurationInterfaceFactory__clinitBody();
+    if jexc != 0 { UserConfigurationInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserConfigurationInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     UserConfigurationInterfaceFactory__sv_configurationName = jr_str("DefaultUserConfiguration");
@@ -64,9 +71,9 @@ recursive fn UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole(p
         if jexc != 0 { return 0; }
         var l_documentString: i64 = jm_get_1__hO(CryptFileReader__new_2(UserConfigurationData__sget_UNCRYPTED_EXTENSION(), UserConfigurationData__sget_ENCRYPTED_EXTENSION()), l_abPath);
         if jexc != 0 { return 0; }
-        var l_document: i64 = DomDocumentHelper__s_create_1__hS(l_documentString);
+        var l_document: i64 = DomDocumentHelper__s_create_1__hS__xString(l_documentString);
         if jexc != 0 { return 0; }
-        return UserConfigurationInterfaceFactory__s_getInstance_1__hO(l_document);
+        return UserConfigurationInterfaceFactory__s_getInstance_1__hO__xDocument(l_document);
     return 0;
 }
 recursive fn UserConfigurationInterfaceFactory__s_getInstance_0() -> i64 {

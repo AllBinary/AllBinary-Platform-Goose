@@ -45,8 +45,15 @@ var ShippingMethodsData__sv_TOTAL: i64 = 0;
 recursive fn ShippingMethodsData__sget_TOTAL() -> i64 { ShippingMethodsData__clinit(); return ShippingMethodsData__sv_TOTAL; }
 recursive fn ShippingMethodsData__sset_TOTAL(v: i64) -> i64 { ShippingMethodsData__clinit(); if jexc != 0 { return 0; } ShippingMethodsData__sv_TOTAL = v; return v; }
 recursive fn ShippingMethodsData__clinit() -> i64 {
-    if jexc != 0 || ShippingMethodsData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingMethodsData__sinit == 2 { return jr_noClassDef("ShippingMethodsData"); }
+    if ShippingMethodsData__sinit != 0 { return 0; }
     ShippingMethodsData__sinit = 1;
+    ShippingMethodsData__clinitBody();
+    if jexc != 0 { ShippingMethodsData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingMethodsData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES = jr_str("SHIPPINGMETHODS_ORDERSUMMARIES");

@@ -20,8 +20,15 @@
 // jabstract BaseMotionGestureEventListener onScrolledMotionGestureEvent_1
 var BaseMotionGestureEventListener__sinit: i64 = 0;
 recursive fn BaseMotionGestureEventListener__clinit() -> i64 {
-    if jexc != 0 || BaseMotionGestureEventListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseMotionGestureEventListener__sinit == 2 { return jr_noClassDef("BaseMotionGestureEventListener"); }
+    if BaseMotionGestureEventListener__sinit != 0 { return 0; }
     BaseMotionGestureEventListener__sinit = 1;
+    BaseMotionGestureEventListener__clinitBody();
+    if jexc != 0 { BaseMotionGestureEventListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseMotionGestureEventListener__clinitBody() -> i64 {
     return 0;
 }
 

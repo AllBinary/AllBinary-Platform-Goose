@@ -19,8 +19,15 @@
 // jabstract GameInitializedListenerInterface onGameInitialized_1
 var GameInitializedListenerInterface__sinit: i64 = 0;
 recursive fn GameInitializedListenerInterface__clinit() -> i64 {
-    if jexc != 0 || GameInitializedListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInitializedListenerInterface__sinit == 2 { return jr_noClassDef("GameInitializedListenerInterface"); }
+    if GameInitializedListenerInterface__sinit != 0 { return 0; }
     GameInitializedListenerInterface__sinit = 1;
+    GameInitializedListenerInterface__clinitBody();
+    if jexc != 0 { GameInitializedListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInitializedListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

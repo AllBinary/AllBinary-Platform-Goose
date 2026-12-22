@@ -19,8 +19,15 @@
 // jfield PreGameLockablePaintable halfWidth paintableForm
 var PreGameLockablePaintable__sinit: i64 = 0;
 recursive fn PreGameLockablePaintable__clinit() -> i64 {
-    if jexc != 0 || PreGameLockablePaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PreGameLockablePaintable__sinit == 2 { return jr_noClassDef("PreGameLockablePaintable"); }
+    if PreGameLockablePaintable__sinit != 0 { return 0; }
     PreGameLockablePaintable__sinit = 1;
+    PreGameLockablePaintable__clinitBody();
+    if jexc != 0 { PreGameLockablePaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PreGameLockablePaintable__clinitBody() -> i64 {
     LockablePaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

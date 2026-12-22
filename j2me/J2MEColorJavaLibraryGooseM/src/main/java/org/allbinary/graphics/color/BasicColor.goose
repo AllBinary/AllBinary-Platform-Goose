@@ -19,8 +19,15 @@
 // jfield BasicColor name value redComponent greenComponent blueComponent alphaComponent red green blue alpha
 var BasicColor__sinit: i64 = 0;
 recursive fn BasicColor__clinit() -> i64 {
-    if jexc != 0 || BasicColor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicColor__sinit == 2 { return jr_noClassDef("BasicColor"); }
+    if BasicColor__sinit != 0 { return 0; }
     BasicColor__sinit = 1;
+    BasicColor__clinitBody();
+    if jexc != 0 { BasicColor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicColor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

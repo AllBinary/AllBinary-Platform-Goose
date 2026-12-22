@@ -19,8 +19,15 @@
 // jabstract AdvertisementCategoryInterface toString_0
 var AdvertisementCategoryInterface__sinit: i64 = 0;
 recursive fn AdvertisementCategoryInterface__clinit() -> i64 {
-    if jexc != 0 || AdvertisementCategoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementCategoryInterface__sinit == 2 { return jr_noClassDef("AdvertisementCategoryInterface"); }
+    if AdvertisementCategoryInterface__sinit != 0 { return 0; }
     AdvertisementCategoryInterface__sinit = 1;
+    AdvertisementCategoryInterface__clinitBody();
+    if jexc != 0 { AdvertisementCategoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementCategoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

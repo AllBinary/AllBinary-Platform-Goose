@@ -19,8 +19,15 @@
 // jfield DirectionalAnalogLocationInputProcessor logUtil inputProcessorArray gameKeyFactory leftGameKeyEvent rightGameKeyEvent upGameKeyEvent downGameKeyEvent leftTriggerGameKeyEvent rightTriggerGameKeyEvent
 var DirectionalAnalogLocationInputProcessor__sinit: i64 = 0;
 recursive fn DirectionalAnalogLocationInputProcessor__clinit() -> i64 {
-    if jexc != 0 || DirectionalAnalogLocationInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DirectionalAnalogLocationInputProcessor__sinit == 2 { return jr_noClassDef("DirectionalAnalogLocationInputProcessor"); }
+    if DirectionalAnalogLocationInputProcessor__sinit != 0 { return 0; }
     DirectionalAnalogLocationInputProcessor__sinit = 1;
+    DirectionalAnalogLocationInputProcessor__clinitBody();
+    if jexc != 0 { DirectionalAnalogLocationInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DirectionalAnalogLocationInputProcessor__clinitBody() -> i64 {
     AnalogLocationInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

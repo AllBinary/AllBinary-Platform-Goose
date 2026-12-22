@@ -22,8 +22,15 @@ var TimedFireAI__sv_TIME: i64 = 0;
 recursive fn TimedFireAI__sget_TIME() -> i64 { TimedFireAI__clinit(); return TimedFireAI__sv_TIME; }
 recursive fn TimedFireAI__sset_TIME(v: i64) -> i64 { TimedFireAI__clinit(); if jexc != 0 { return 0; } TimedFireAI__sv_TIME = v; return v; }
 recursive fn TimedFireAI__clinit() -> i64 {
-    if jexc != 0 || TimedFireAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimedFireAI__sinit == 2 { return jr_noClassDef("TimedFireAI"); }
+    if TimedFireAI__sinit != 0 { return 0; }
     TimedFireAI__sinit = 1;
+    TimedFireAI__clinitBody();
+    if jexc != 0 { TimedFireAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimedFireAI__clinitBody() -> i64 {
     BasicAI__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 1); if jexc != 0 { return 0; } TimedFireAI__sv_TIME = jv; }

@@ -18,8 +18,15 @@
 // jclass PCGameKey extends Input
 var PCGameKey__sinit: i64 = 0;
 recursive fn PCGameKey__clinit() -> i64 {
-    if jexc != 0 || PCGameKey__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PCGameKey__sinit == 2 { return jr_noClassDef("PCGameKey"); }
+    if PCGameKey__sinit != 0 { return 0; }
     PCGameKey__sinit = 1;
+    PCGameKey__clinitBody();
+    if jexc != 0 { PCGameKey__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PCGameKey__clinitBody() -> i64 {
     Input__clinit();
     if jexc != 0 { return 0; }
     return 0;

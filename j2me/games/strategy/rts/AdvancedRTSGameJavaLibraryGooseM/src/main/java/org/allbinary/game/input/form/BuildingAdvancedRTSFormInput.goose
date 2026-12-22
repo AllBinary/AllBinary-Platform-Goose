@@ -18,8 +18,15 @@
 // jfield BuildingAdvancedRTSFormInput atLeastOneHouseGameNotificationEvent BUILD_BUILDING_RTS_LAYER_EVENT
 var BuildingAdvancedRTSFormInput__sinit: i64 = 0;
 recursive fn BuildingAdvancedRTSFormInput__clinit() -> i64 {
-    if jexc != 0 || BuildingAdvancedRTSFormInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BuildingAdvancedRTSFormInput__sinit == 2 { return jr_noClassDef("BuildingAdvancedRTSFormInput"); }
+    if BuildingAdvancedRTSFormInput__sinit != 0 { return 0; }
     BuildingAdvancedRTSFormInput__sinit = 1;
+    BuildingAdvancedRTSFormInput__clinitBody();
+    if jexc != 0 { BuildingAdvancedRTSFormInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BuildingAdvancedRTSFormInput__clinitBody() -> i64 {
     BuildingRTSFormInput__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -83,14 +90,14 @@ recursive fn BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(this: i6
         if jexc != 0 { return 0; }
         var l_totalHouses: i64 = jm_size_0(jm_getHouseList_0(l_advancedPlayerOwnedRTSLayers));
         if jexc != 0 { return 0; }
-        let jcond_N84611: i64 = jb(jt(jb(l_totalHouses < 1)) && jt(jb(jm_indexOf_1__hS(jm_getName_0(l_layerInterface), jr_str(" House")) < 0)));
+        let jcond_N84611: i64 = jb(jt(jb(l_totalHouses < 1)) && jt(jb(jm_indexOf_1__hS__xString(jm_getName_0(l_layerInterface), jr_str(" House")) < 0)));
         if jexc != 0 { return 0; }
         if jt(jcond_N84611) {
             jm_add_1__hO(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
             if jexc != 0 { return 0; }
-            let jcond_N84740: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
+            let jcond_N84741: i64 = jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface));
             if jexc != 0 { return 0; }
-            if jt(jcond_N84740) {
+            if jt(jcond_N84741) {
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingAdvancedRTSFormInput__uget_atLeastOneHouseGameNotificationEvent(this));
                 if jexc != 0 { return 0; }
             }
@@ -108,9 +115,9 @@ recursive fn BuildingAdvancedRTSFormInput__m_add_3__pOOO(this: i64, p_rtsPlayerL
         if jexc != 0 { return 0; }
         jm_fireEvent_1__hO(BuildingEventHandler__s_getInstance_0(), BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this));
         if jexc != 0 { return 0; }
-        let jcond_N85128: i64 = jm_isLocalPlayer_0((l_rtsPlayerLayerInterface));
+        let jcond_N85129: i64 = jm_isLocalPlayer_0((l_rtsPlayerLayerInterface));
         if jexc != 0 { return 0; }
-        if jt(jcond_N85128) {
+        if jt(jcond_N85129) {
             jm_fireEvent_1__hO(LocalPlayerBuildingEventHandler__s_getInstance_0(), BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this));
             if jexc != 0 { return 0; }
         }

@@ -24,8 +24,15 @@ var TransformInfoRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn TransformInfoRequestHelperFactory__sget_FACTORYNAME() -> i64 { TransformInfoRequestHelperFactory__clinit(); return TransformInfoRequestHelperFactory__sv_FACTORYNAME; }
 recursive fn TransformInfoRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { TransformInfoRequestHelperFactory__clinit(); if jexc != 0 { return 0; } TransformInfoRequestHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn TransformInfoRequestHelperFactory__clinit() -> i64 {
-    if jexc != 0 || TransformInfoRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoRequestHelperFactory__sinit == 2 { return jr_noClassDef("TransformInfoRequestHelperFactory"); }
+    if TransformInfoRequestHelperFactory__sinit != 0 { return 0; }
     TransformInfoRequestHelperFactory__sinit = 1;
+    TransformInfoRequestHelperFactory__clinitBody();
+    if jexc != 0 { TransformInfoRequestHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     TransformInfoRequestHelperFactory__sv_CLASSNAME = jr_str("taghelpers.transform.info.TransformInfoRequestHelper");

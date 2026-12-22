@@ -24,8 +24,15 @@ var QuoteRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn QuoteRequestHelperFactory__sget_FACTORYNAME() -> i64 { QuoteRequestHelperFactory__clinit(); return QuoteRequestHelperFactory__sv_FACTORYNAME; }
 recursive fn QuoteRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { QuoteRequestHelperFactory__clinit(); if jexc != 0 { return 0; } QuoteRequestHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn QuoteRequestHelperFactory__clinit() -> i64 {
-    if jexc != 0 || QuoteRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if QuoteRequestHelperFactory__sinit == 2 { return jr_noClassDef("QuoteRequestHelperFactory"); }
+    if QuoteRequestHelperFactory__sinit != 0 { return 0; }
     QuoteRequestHelperFactory__sinit = 1;
+    QuoteRequestHelperFactory__clinitBody();
+    if jexc != 0 { QuoteRequestHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn QuoteRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     QuoteRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.QuoteRequestHelper");

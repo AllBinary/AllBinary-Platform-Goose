@@ -19,8 +19,15 @@
 // jfield TransformDocument logUtil commonStrings baseNode document
 var TransformDocument__sinit: i64 = 0;
 recursive fn TransformDocument__clinit() -> i64 {
-    if jexc != 0 || TransformDocument__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformDocument__sinit == 2 { return jr_noClassDef("TransformDocument"); }
+    if TransformDocument__sinit != 0 { return 0; }
     TransformDocument__sinit = 1;
+    TransformDocument__clinitBody();
+    if jexc != 0 { TransformDocument__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformDocument__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

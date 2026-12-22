@@ -19,8 +19,15 @@
 // jfield DynamicRaceTracksPathPrinter logUtil
 var DynamicRaceTracksPathPrinter__sinit: i64 = 0;
 recursive fn DynamicRaceTracksPathPrinter__clinit() -> i64 {
-    if jexc != 0 || DynamicRaceTracksPathPrinter__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DynamicRaceTracksPathPrinter__sinit == 2 { return jr_noClassDef("DynamicRaceTracksPathPrinter"); }
+    if DynamicRaceTracksPathPrinter__sinit != 0 { return 0; }
     DynamicRaceTracksPathPrinter__sinit = 1;
+    DynamicRaceTracksPathPrinter__clinitBody();
+    if jexc != 0 { DynamicRaceTracksPathPrinter__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DynamicRaceTracksPathPrinter__clinitBody() -> i64 {
     RaceTracksPathPrinter__clinit();
     if jexc != 0 { return 0; }
     return 0;

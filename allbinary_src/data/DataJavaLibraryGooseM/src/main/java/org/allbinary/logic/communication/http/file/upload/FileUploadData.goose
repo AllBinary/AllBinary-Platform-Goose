@@ -22,8 +22,15 @@ var FileUploadData__sv_instance: i64 = 0;
 recursive fn FileUploadData__sget_instance() -> i64 { FileUploadData__clinit(); return FileUploadData__sv_instance; }
 recursive fn FileUploadData__sset_instance(v: i64) -> i64 { FileUploadData__clinit(); if jexc != 0 { return 0; } FileUploadData__sv_instance = v; return v; }
 recursive fn FileUploadData__clinit() -> i64 {
-    if jexc != 0 || FileUploadData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FileUploadData__sinit == 2 { return jr_noClassDef("FileUploadData"); }
+    if FileUploadData__sinit != 0 { return 0; }
     FileUploadData__sinit = 1;
+    FileUploadData__clinitBody();
+    if jexc != 0 { FileUploadData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FileUploadData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = FileUploadData__new_0(); if jexc != 0 { return 0; } FileUploadData__sv_instance = jv; }

@@ -19,8 +19,15 @@
 // jfield AdvertisementAreaConstraints displayInBrowserContraintsInterface twoDimensionConstraintsInterface
 var AdvertisementAreaConstraints__sinit: i64 = 0;
 recursive fn AdvertisementAreaConstraints__clinit() -> i64 {
-    if jexc != 0 || AdvertisementAreaConstraints__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementAreaConstraints__sinit == 2 { return jr_noClassDef("AdvertisementAreaConstraints"); }
+    if AdvertisementAreaConstraints__sinit != 0 { return 0; }
     AdvertisementAreaConstraints__sinit = 1;
+    AdvertisementAreaConstraints__clinitBody();
+    if jexc != 0 { AdvertisementAreaConstraints__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementAreaConstraints__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

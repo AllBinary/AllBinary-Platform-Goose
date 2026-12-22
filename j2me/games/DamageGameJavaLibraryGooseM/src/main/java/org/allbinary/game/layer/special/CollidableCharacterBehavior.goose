@@ -18,8 +18,15 @@
 // jclass CollidableCharacterBehavior extends CollidableDestroyableDamageableBehavior
 var CollidableCharacterBehavior__sinit: i64 = 0;
 recursive fn CollidableCharacterBehavior__clinit() -> i64 {
-    if jexc != 0 || CollidableCharacterBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableCharacterBehavior__sinit == 2 { return jr_noClassDef("CollidableCharacterBehavior"); }
+    if CollidableCharacterBehavior__sinit != 0 { return 0; }
     CollidableCharacterBehavior__sinit = 1;
+    CollidableCharacterBehavior__clinitBody();
+    if jexc != 0 { CollidableCharacterBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableCharacterBehavior__clinitBody() -> i64 {
     CollidableDestroyableDamageableBehavior__clinit();
     if jexc != 0 { return 0; }
     return 0;

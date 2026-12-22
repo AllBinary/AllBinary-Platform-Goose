@@ -19,8 +19,15 @@
 // jfield ImageJPanel logUtil commonStrings canvasStrings isDrawn bufferedImage
 var ImageJPanel__sinit: i64 = 0;
 recursive fn ImageJPanel__clinit() -> i64 {
-    if jexc != 0 || ImageJPanel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageJPanel__sinit == 2 { return jr_noClassDef("ImageJPanel"); }
+    if ImageJPanel__sinit != 0 { return 0; }
     ImageJPanel__sinit = 1;
+    ImageJPanel__clinitBody();
+    if jexc != 0 { ImageJPanel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageJPanel__clinitBody() -> i64 {
     JPanel__clinit();
     if jexc != 0 { return 0; }
     return 0;

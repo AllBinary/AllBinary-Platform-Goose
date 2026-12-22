@@ -18,8 +18,15 @@
 // jclass DesktopDefaultGameInputMapping extends PersistentInputMapping
 var DesktopDefaultGameInputMapping__sinit: i64 = 0;
 recursive fn DesktopDefaultGameInputMapping__clinit() -> i64 {
-    if jexc != 0 || DesktopDefaultGameInputMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DesktopDefaultGameInputMapping__sinit == 2 { return jr_noClassDef("DesktopDefaultGameInputMapping"); }
+    if DesktopDefaultGameInputMapping__sinit != 0 { return 0; }
     DesktopDefaultGameInputMapping__sinit = 1;
+    DesktopDefaultGameInputMapping__clinitBody();
+    if jexc != 0 { DesktopDefaultGameInputMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DesktopDefaultGameInputMapping__clinitBody() -> i64 {
     PersistentInputMapping__clinit();
     if jexc != 0 { return 0; }
     return 0;

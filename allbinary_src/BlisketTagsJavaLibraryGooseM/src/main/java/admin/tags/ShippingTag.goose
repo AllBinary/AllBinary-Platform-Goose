@@ -19,8 +19,15 @@
 // jfield ShippingTag logUtil command storeName propertiesHashMap
 var ShippingTag__sinit: i64 = 0;
 recursive fn ShippingTag__clinit() -> i64 {
-    if jexc != 0 || ShippingTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingTag__sinit == 2 { return jr_noClassDef("ShippingTag"); }
+    if ShippingTag__sinit != 0 { return 0; }
     ShippingTag__sinit = 1;
+    ShippingTag__clinitBody();
+    if jexc != 0 { ShippingTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingTag__clinitBody() -> i64 {
     CustomTagSupport__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -82,9 +89,9 @@ recursive fn ShippingTag__m_setShippingType_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to view Shipping Type");
-            let jcond_N71617: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71639: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71617) {
+            if jt(jcond_N71639) {
                 jm_put_4__hSOSO(ShippingTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingTag__uget_commonStrings(this)), this, jr_str("setShippingType()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -101,9 +108,9 @@ recursive fn ShippingTag__m_doStartTag_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 jm_put_2__hSS(ShippingTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), ShippingTag__uget_storeName(this));
                 if jexc != 0 { break; }
-                let jcond_N71999: i64 = jb(jm_compareTo_1__hS(ShippingTag__uget_command(this), GLOBALS2__sget_SETSHIPPINGTYPE()) == 0);
+                let jcond_N72021: i64 = jb(jm_compareTo_1__hS__xString(ShippingTag__uget_command(this), GLOBALS2__sget_SETSHIPPINGTYPE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N71999) {
+                if jt(jcond_N72021) {
                     jm_setShippingType_0(this);
                     if jexc != 0 { break; }
                 }

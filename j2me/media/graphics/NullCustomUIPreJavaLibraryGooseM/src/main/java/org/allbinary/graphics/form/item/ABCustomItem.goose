@@ -7,8 +7,15 @@ var ABCustomItem__sv_NULL_CUSTOM_ITEM: i64 = 0;
 recursive fn ABCustomItem__sget_NULL_CUSTOM_ITEM() -> i64 { ABCustomItem__clinit(); return ABCustomItem__sv_NULL_CUSTOM_ITEM; }
 recursive fn ABCustomItem__sset_NULL_CUSTOM_ITEM(v: i64) -> i64 { ABCustomItem__clinit(); if jexc != 0 { return 0; } ABCustomItem__sv_NULL_CUSTOM_ITEM = v; return v; }
 recursive fn ABCustomItem__clinit() -> i64 {
-    if jexc != 0 || ABCustomItem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ABCustomItem__sinit == 2 { return jr_noClassDef("ABCustomItem"); }
+    if ABCustomItem__sinit != 0 { return 0; }
     ABCustomItem__sinit = 1;
+    ABCustomItem__clinitBody();
+    if jexc != 0 { ABCustomItem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ABCustomItem__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } ABCustomItem__sv_NULL_CUSTOM_ITEM = jv; }

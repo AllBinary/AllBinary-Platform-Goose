@@ -19,8 +19,15 @@
 // jfield UpdateView logUtil
 var UpdateView__sinit: i64 = 0;
 recursive fn UpdateView__clinit() -> i64 {
-    if jexc != 0 || UpdateView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UpdateView__sinit == 2 { return jr_noClassDef("UpdateView"); }
+    if UpdateView__sinit != 0 { return 0; }
     UpdateView__sinit = 1;
+    UpdateView__clinitBody();
+    if jexc != 0 { UpdateView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UpdateView__clinitBody() -> i64 {
     WorkFlowView__clinit();
     if jexc != 0 { return 0; }
     return 0;

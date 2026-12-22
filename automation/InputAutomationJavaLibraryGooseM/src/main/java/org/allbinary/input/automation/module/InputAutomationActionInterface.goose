@@ -18,8 +18,15 @@
 // jinterface InputAutomationActionInterface
 var InputAutomationActionInterface__sinit: i64 = 0;
 recursive fn InputAutomationActionInterface__clinit() -> i64 {
-    if jexc != 0 || InputAutomationActionInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationActionInterface__sinit == 2 { return jr_noClassDef("InputAutomationActionInterface"); }
+    if InputAutomationActionInterface__sinit != 0 { return 0; }
     InputAutomationActionInterface__sinit = 1;
+    InputAutomationActionInterface__clinitBody();
+    if jexc != 0 { InputAutomationActionInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationActionInterface__clinitBody() -> i64 {
     return 0;
 }
 

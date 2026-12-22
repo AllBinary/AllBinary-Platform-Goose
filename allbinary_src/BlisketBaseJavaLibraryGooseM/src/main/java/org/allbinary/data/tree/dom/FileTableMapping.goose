@@ -19,8 +19,15 @@
 // jfield FileTableMapping file
 var FileTableMapping__sinit: i64 = 0;
 recursive fn FileTableMapping__clinit() -> i64 {
-    if jexc != 0 || FileTableMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FileTableMapping__sinit == 2 { return jr_noClassDef("FileTableMapping"); }
+    if FileTableMapping__sinit != 0 { return 0; }
     FileTableMapping__sinit = 1;
+    FileTableMapping__clinitBody();
+    if jexc != 0 { FileTableMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FileTableMapping__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -82,13 +89,13 @@ recursive fn FileTableMapping__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_filePropertyHashMap, jgetf_ROOT_NAME(l_fileData), l_rootFileName);
         if jexc != 0 { return 0; }
-        jm_put_2__hSS(l_filePropertyHashMap, jgetf_ISFILE(l_fileData), jm_toString_0(Boolean__s_valueOf_1__hZ(jm_isFile_0(FileTableMapping__uget_file(this)))));
+        jm_put_2__hSS(l_filePropertyHashMap, jgetf_ISFILE(l_fileData), jm_toString_0(Boolean__s_valueOf_1__hZ__xboolean(jm_isFile_0(FileTableMapping__uget_file(this)))));
         if jexc != 0 { return 0; }
-        jm_put_2__hSS(l_filePropertyHashMap, jgetf_ISDIRECTORY(l_fileData), jm_toString_0(Boolean__s_valueOf_1__hZ(jm_isDirectory_0(FileTableMapping__uget_file(this)))));
+        jm_put_2__hSS(l_filePropertyHashMap, jgetf_ISDIRECTORY(l_fileData), jm_toString_0(Boolean__s_valueOf_1__hZ__xboolean(jm_isDirectory_0(FileTableMapping__uget_file(this)))));
         if jexc != 0 { return 0; }
-        jm_put_2__hSS(l_filePropertyHashMap, jgetf_ISHIDDEN(l_fileData), jm_toString_0(Boolean__s_valueOf_1__hZ(jm_isHidden_0(FileTableMapping__uget_file(this)))));
+        jm_put_2__hSS(l_filePropertyHashMap, jgetf_ISHIDDEN(l_fileData), jm_toString_0(Boolean__s_valueOf_1__hZ__xboolean(jm_isHidden_0(FileTableMapping__uget_file(this)))));
         if jexc != 0 { return 0; }
-        jm_put_2__hSS(l_filePropertyHashMap, jgetf_ISABSOLUTE(l_fileData), jm_toString_0(Boolean__s_valueOf_1__hZ(jm_isAbsolute_0(FileTableMapping__uget_file(this)))));
+        jm_put_2__hSS(l_filePropertyHashMap, jgetf_ISABSOLUTE(l_fileData), jm_toString_0(Boolean__s_valueOf_1__hZ__xboolean(jm_isAbsolute_0(FileTableMapping__uget_file(this)))));
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_filePropertyHashMap, jgetf_ABSOLUTE_PATH(l_fileData), jm_getAbsolutePath_0(FileTableMapping__uget_file(this)));
         if jexc != 0 { return 0; }

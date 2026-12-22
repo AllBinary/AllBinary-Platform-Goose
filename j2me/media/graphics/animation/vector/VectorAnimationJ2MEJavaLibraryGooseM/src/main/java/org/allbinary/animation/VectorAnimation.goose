@@ -19,8 +19,15 @@
 // jfield VectorAnimation currentPoints circularIndexUtil
 var VectorAnimation__sinit: i64 = 0;
 recursive fn VectorAnimation__clinit() -> i64 {
-    if jexc != 0 || VectorAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VectorAnimation__sinit == 2 { return jr_noClassDef("VectorAnimation"); }
+    if VectorAnimation__sinit != 0 { return 0; }
     VectorAnimation__sinit = 1;
+    VectorAnimation__clinitBody();
+    if jexc != 0 { VectorAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VectorAnimation__clinitBody() -> i64 {
     IndexedAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

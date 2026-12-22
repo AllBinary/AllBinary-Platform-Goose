@@ -22,8 +22,15 @@ var CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY: i
 recursive fn CountedLayerInterfaceFactoryPart__sget_NULL_COUNTED_LAYER_INTERFACE_FACTORY() -> i64 { CountedLayerInterfaceFactoryPart__clinit(); return CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY; }
 recursive fn CountedLayerInterfaceFactoryPart__sset_NULL_COUNTED_LAYER_INTERFACE_FACTORY(v: i64) -> i64 { CountedLayerInterfaceFactoryPart__clinit(); if jexc != 0 { return 0; } CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = v; return v; }
 recursive fn CountedLayerInterfaceFactoryPart__clinit() -> i64 {
-    if jexc != 0 || CountedLayerInterfaceFactoryPart__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CountedLayerInterfaceFactoryPart__sinit == 2 { return jr_noClassDef("CountedLayerInterfaceFactoryPart"); }
+    if CountedLayerInterfaceFactoryPart__sinit != 0 { return 0; }
     CountedLayerInterfaceFactoryPart__sinit = 1;
+    CountedLayerInterfaceFactoryPart__clinitBody();
+    if jexc != 0 { CountedLayerInterfaceFactoryPart__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CountedLayerInterfaceFactoryPart__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CountedLayerInterfaceFactoryPart__new_2(0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY()); if jexc != 0 { return 0; } CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = jv; }

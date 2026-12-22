@@ -22,8 +22,15 @@ var StatusFactory__sv_instance: i64 = 0;
 recursive fn StatusFactory__sget_instance() -> i64 { StatusFactory__clinit(); return StatusFactory__sv_instance; }
 recursive fn StatusFactory__sset_instance(v: i64) -> i64 { StatusFactory__clinit(); if jexc != 0 { return 0; } StatusFactory__sv_instance = v; return v; }
 recursive fn StatusFactory__clinit() -> i64 {
-    if jexc != 0 || StatusFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StatusFactory__sinit == 2 { return jr_noClassDef("StatusFactory"); }
+    if StatusFactory__sinit != 0 { return 0; }
     StatusFactory__sinit = 1;
+    StatusFactory__clinitBody();
+    if jexc != 0 { StatusFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StatusFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = StatusFactory__new_0(); if jexc != 0 { return 0; } StatusFactory__sv_instance = jv; }

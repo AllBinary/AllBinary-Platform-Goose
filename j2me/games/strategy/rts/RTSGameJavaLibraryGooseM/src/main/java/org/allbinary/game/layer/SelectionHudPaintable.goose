@@ -19,8 +19,15 @@
 // jfield SelectionHudPaintable y primitiveLongUtil updateMyFontProcessor myFontProcessor x textX imageX basicColor color width height name animationInterface backgroundColor
 var SelectionHudPaintable__sinit: i64 = 0;
 recursive fn SelectionHudPaintable__clinit() -> i64 {
-    if jexc != 0 || SelectionHudPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SelectionHudPaintable__sinit == 2 { return jr_noClassDef("SelectionHudPaintable"); }
+    if SelectionHudPaintable__sinit != 0 { return 0; }
     SelectionHudPaintable__sinit = 1;
+    SelectionHudPaintable__clinitBody();
+    if jexc != 0 { SelectionHudPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SelectionHudPaintable__clinitBody() -> i64 {
     InitUpdatePaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@
 // jabstract MidletCompositeInterface getDisplayable_0
 var MidletCompositeInterface__sinit: i64 = 0;
 recursive fn MidletCompositeInterface__clinit() -> i64 {
-    if jexc != 0 || MidletCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MidletCompositeInterface__sinit == 2 { return jr_noClassDef("MidletCompositeInterface"); }
+    if MidletCompositeInterface__sinit != 0 { return 0; }
     MidletCompositeInterface__sinit = 1;
+    MidletCompositeInterface__clinitBody();
+    if jexc != 0 { MidletCompositeInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MidletCompositeInterface__clinitBody() -> i64 {
     return 0;
 }
 

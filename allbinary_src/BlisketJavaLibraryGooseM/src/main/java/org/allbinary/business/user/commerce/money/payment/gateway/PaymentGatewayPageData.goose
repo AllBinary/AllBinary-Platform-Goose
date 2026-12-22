@@ -34,8 +34,15 @@ var PaymentGatewayPageData__sv_STARTCHECKOUT: i64 = 0;
 recursive fn PaymentGatewayPageData__sget_STARTCHECKOUT() -> i64 { PaymentGatewayPageData__clinit(); return PaymentGatewayPageData__sv_STARTCHECKOUT; }
 recursive fn PaymentGatewayPageData__sset_STARTCHECKOUT(v: i64) -> i64 { PaymentGatewayPageData__clinit(); if jexc != 0 { return 0; } PaymentGatewayPageData__sv_STARTCHECKOUT = v; return v; }
 recursive fn PaymentGatewayPageData__clinit() -> i64 {
-    if jexc != 0 || PaymentGatewayPageData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGatewayPageData__sinit == 2 { return jr_noClassDef("PaymentGatewayPageData"); }
+    if PaymentGatewayPageData__sinit != 0 { return 0; }
     PaymentGatewayPageData__sinit = 1;
+    PaymentGatewayPageData__clinitBody();
+    if jexc != 0 { PaymentGatewayPageData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGatewayPageData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     PaymentGatewayPageData__sv_EXTENSION = jr_str(".jsp");

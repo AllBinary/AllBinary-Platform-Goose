@@ -25,8 +25,15 @@
 // jabstract PaymentTransactionInterfaceFactoryInterface getInquiryTransaction_1
 var PaymentTransactionInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn PaymentTransactionInterfaceFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || PaymentTransactionInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentTransactionInterfaceFactoryInterface__sinit == 2 { return jr_noClassDef("PaymentTransactionInterfaceFactoryInterface"); }
+    if PaymentTransactionInterfaceFactoryInterface__sinit != 0 { return 0; }
     PaymentTransactionInterfaceFactoryInterface__sinit = 1;
+    PaymentTransactionInterfaceFactoryInterface__clinitBody();
+    if jexc != 0 { PaymentTransactionInterfaceFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentTransactionInterfaceFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

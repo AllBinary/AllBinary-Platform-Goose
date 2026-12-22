@@ -11,8 +11,15 @@
 // jfield TouchButtonResource RESOURCE HINT
 var TouchButtonResource__sinit: i64 = 0;
 recursive fn TouchButtonResource__clinit() -> i64 {
-    if jexc != 0 || TouchButtonResource__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButtonResource__sinit == 2 { return jr_noClassDef("TouchButtonResource"); }
+    if TouchButtonResource__sinit != 0 { return 0; }
     TouchButtonResource__sinit = 1;
+    TouchButtonResource__clinitBody();
+    if jexc != 0 { TouchButtonResource__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButtonResource__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

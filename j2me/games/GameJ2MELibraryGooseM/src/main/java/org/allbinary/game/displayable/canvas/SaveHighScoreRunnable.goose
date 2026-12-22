@@ -19,8 +19,15 @@
 // jfield SaveHighScoreRunnable progressCanvas isLast textBox
 var SaveHighScoreRunnable__sinit: i64 = 0;
 recursive fn SaveHighScoreRunnable__clinit() -> i64 {
-    if jexc != 0 || SaveHighScoreRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SaveHighScoreRunnable__sinit == 2 { return jr_noClassDef("SaveHighScoreRunnable"); }
+    if SaveHighScoreRunnable__sinit != 0 { return 0; }
     SaveHighScoreRunnable__sinit = 1;
+    SaveHighScoreRunnable__clinitBody();
+    if jexc != 0 { SaveHighScoreRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SaveHighScoreRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

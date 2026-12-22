@@ -23,8 +23,15 @@
 // jabstract MyGraphicItemEventListener deselect_1
 var MyGraphicItemEventListener__sinit: i64 = 0;
 recursive fn MyGraphicItemEventListener__clinit() -> i64 {
-    if jexc != 0 || MyGraphicItemEventListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MyGraphicItemEventListener__sinit == 2 { return jr_noClassDef("MyGraphicItemEventListener"); }
+    if MyGraphicItemEventListener__sinit != 0 { return 0; }
     MyGraphicItemEventListener__sinit = 1;
+    MyGraphicItemEventListener__clinitBody();
+    if jexc != 0 { MyGraphicItemEventListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MyGraphicItemEventListener__clinitBody() -> i64 {
     return 0;
 }
 

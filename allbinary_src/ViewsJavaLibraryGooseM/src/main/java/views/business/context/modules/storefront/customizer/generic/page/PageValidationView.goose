@@ -19,8 +19,15 @@
 // jfield PageValidationView logUtil
 var PageValidationView__sinit: i64 = 0;
 recursive fn PageValidationView__clinit() -> i64 {
-    if jexc != 0 || PageValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PageValidationView__sinit == 2 { return jr_noClassDef("PageValidationView"); }
+    if PageValidationView__sinit != 0 { return 0; }
     PageValidationView__sinit = 1;
+    PageValidationView__clinitBody();
+    if jexc != 0 { PageValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PageValidationView__clinitBody() -> i64 {
     PageView__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -37,9 +44,9 @@ recursive fn PageValidationView__init_1(this: i64, p_transformInfoInterface: i64
         if jexc != 0 { return 0; }
         PageValidationView__initFields(this);
         if jexc != 0 { return 0; }
-        let jcond_N76404: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N76426: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76404) {
+        if jt(jcond_N76426) {
             jm_putF_3__hSOS(PageValidationView__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jr_str("PageViewValidation()"));
             if jexc != 0 { return 0; }
         }
@@ -57,9 +64,9 @@ recursive fn PageValidationView__m_isValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
             var l_isValid: i64 = Boolean__s_valueOf_1(1);
-            let jcond_N76654: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76676: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N76654) {
+            if jt(jcond_N76676) {
                 jm_putF_3__hSOS(PageValidationView__uget_logUtil(this), jgetf_START(PageValidationView__uget_commonStrings(this)), this, jgetf_IS_VALID(PageValidationView__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
@@ -69,9 +76,9 @@ recursive fn PageValidationView__m_isValid_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_allViewsToBeModifiedVector: i64 = jm_getGroupTransforms_0(l_pageObjectConfigInterface);
             if jexc != 0 { break; }
-            let jcond_N76972: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76994: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N76972) {
+            if jt(jcond_N76994) {
                 jm_putF_3__hSOS(PageValidationView__uget_logUtil(this), jr_concat(jr_str("Views To Be Modified: "), jr_strOfLong(jm_size_0(l_allViewsToBeModifiedVector))), this, jr_str("get(transformInfoInterface)"));
                 if jexc != 0 { break; }
             }
@@ -79,20 +86,20 @@ recursive fn PageValidationView__m_isValid_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N77167 = true;
+                var jfirst_N77189 = true;
                 loop {
-                    if !jfirst_N77167 {
+                    if !jfirst_N77189 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N77167 = false;
+                    jfirst_N77189 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_transformInfoInterface: i64 = jm_get_1__hI(l_allViewsToBeModifiedVector, l_index);
                 if jexc != 0 { break; }
                 var l_viewNameOfViewToBeModified: i64 = jm_getName_0(l_transformInfoInterface);
                 if jexc != 0 { break; }
-                let jcond_N77301: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N77323: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N77301) {
+                if jt(jcond_N77323) {
                     var l_stringBuffer: i64 = StringMaker__new_0();
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getTransformInfoInterface_0(this)));
@@ -108,9 +115,9 @@ recursive fn PageValidationView__m_isValid_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 var l_specifiedTransformInfoInterface: i64 = jm_get_3__hSOO(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
                 if jexc != 0 { break; }
-                let jcond_N77753: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N77775: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N77753) {
+                if jt(jcond_N77775) {
                     var l_stringBuffer: i64 = StringMaker__new_0();
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getTransformInfoInterface_0(this)));
@@ -126,9 +133,9 @@ recursive fn PageValidationView__m_isValid_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 var l_title: i64 = jm_substring_1__hI(jm_getName_0(l_specifiedTransformInfoInterface), jm_length_0(jm_getStoreName_0(jm_getTransformInfoInterface_0(this))));
                 if jexc != 0 { break; }
-                let jcond_N78202: i64 = jb(jm_compareTo_1__hS(l_title, jr_str("index")) == 0);
+                let jcond_N78224: i64 = jb(jm_compareTo_1__hS__xString(l_title, jr_str("index")) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N78202) {
+                if jt(jcond_N78224) {
                     jm_put_2__hSS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jr_concat(jm_getStoreName_0(jm_getTransformInfoInterface_0(this)), jr_str(" - Home Page")));
                     if jexc != 0 { break; }
                 } else {
@@ -137,23 +144,23 @@ recursive fn PageValidationView__m_isValid_0(this: i64) -> i64 {
                 }
                 var l_pageValidation: i64 = PageValidation__new_b_1(l_hashMap);
                 if jexc != 0 { break; }
-                let jcond_N78514: i64 = jb(jm_booleanValue_0(jm_isValid_0(l_pageValidation)) == 0);
+                let jcond_N78537: i64 = jb(jm_booleanValue_0(jm_isValid_0(l_pageValidation)) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N78514) {
+                if jt(jcond_N78537) {
                     l_isValid = Boolean__s_valueOf_1(0);
                 }
-                let jcond_N78607: i64 = jb(jm_booleanValue_0(l_isValid) == 1);
+                let jcond_N78630: i64 = jb(jm_booleanValue_0(l_isValid) == 1);
                 if jexc != 0 { break; }
-                if jt(jcond_N78607) {
+                if jt(jcond_N78630) {
                     var l_document: i64 = DomDocumentHelper__s_create_0();
                     if jexc != 0 { break; }
                     jm_appendChild_1__hO(l_document, jm_toXmlNode_1__hO(l_pageValidation, l_document));
                     if jexc != 0 { break; }
                     var l_documentString: i64 = XmlDocumentHelper__s_toString_1__hO(l_document);
                     if jexc != 0 { break; }
-                    let jcond_N78822: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N78845: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N78822) {
+                    if jt(jcond_N78845) {
                         var l_stringBuffer: i64 = StringMaker__new_0();
                         if jexc != 0 { break; }
                         jm_append_1__hS(l_stringBuffer, l_viewNameOfViewToBeModified);
@@ -181,9 +188,9 @@ recursive fn PageValidationView__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N79361: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N79384: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N79361) {
+            if jt(jcond_N79384) {
                 jm_put_4__hSOSO(PageValidationView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(PageValidationView__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -209,12 +216,12 @@ recursive fn PageValidationView__m_validationInfo_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N79898 = true;
+                var jfirst_N79921 = true;
                 loop {
-                    if !jfirst_N79898 {
+                    if !jfirst_N79921 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N79898 = false;
+                    jfirst_N79921 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_transformInfoInterface: i64 = jm_get_1__hI(l_allViewsToBeModifiedVector, l_index);
                 if jexc != 0 { break; }
@@ -226,9 +233,9 @@ recursive fn PageValidationView__m_validationInfo_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 var l_title: i64 = jm_substring_1__hI(jm_getName_0(l_specifiedTransformInfoInterface), jm_length_0(jm_getStoreName_0(jm_getTransformInfoInterface_0(this))));
                 if jexc != 0 { break; }
-                let jcond_N80290: i64 = jb(jm_compareTo_1__hS(l_title, jr_str("index")) == 0);
+                let jcond_N80313: i64 = jb(jm_compareTo_1__hS__xString(l_title, jr_str("index")) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N80290) {
+                if jt(jcond_N80313) {
                     jm_put_2__hSS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jr_concat(jm_getStoreName_0(jm_getTransformInfoInterface_0(this)), jr_str(" - Home Page")));
                     if jexc != 0 { break; }
                 } else {
@@ -237,9 +244,9 @@ recursive fn PageValidationView__m_validationInfo_0(this: i64) -> i64 {
                 }
                 var l_pageValidation: i64 = PageValidation__new_b_1(l_hashMap);
                 if jexc != 0 { break; }
-                let jcond_N80602: i64 = jb(jm_booleanValue_0(jm_isValid_0(l_pageValidation)) == 0);
+                let jcond_N80626: i64 = jb(jm_booleanValue_0(jm_isValid_0(l_pageValidation)) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N80602) {
+                if jt(jcond_N80626) {
                     jm_append_1__hS(l_stringBuffer, jr_concat(jr_str("TransformInfo Name for PageValidation:"), jm_getName_0(l_specifiedTransformInfoInterface)));
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, jr_concat(jr_str("PageValidation:"), jr_strOf(l_hashMap)));
@@ -256,9 +263,9 @@ recursive fn PageValidationView__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N80930: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N80954: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N80930) {
+            if jt(jcond_N80954) {
                 jm_put_4__hSOSO(PageValidationView__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }

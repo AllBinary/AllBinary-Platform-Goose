@@ -18,8 +18,15 @@
 // jclass CollidableNeverCollideBehavior extends CollidableBaseBehavior
 var CollidableNeverCollideBehavior__sinit: i64 = 0;
 recursive fn CollidableNeverCollideBehavior__clinit() -> i64 {
-    if jexc != 0 || CollidableNeverCollideBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableNeverCollideBehavior__sinit == 2 { return jr_noClassDef("CollidableNeverCollideBehavior"); }
+    if CollidableNeverCollideBehavior__sinit != 0 { return 0; }
     CollidableNeverCollideBehavior__sinit = 1;
+    CollidableNeverCollideBehavior__clinitBody();
+    if jexc != 0 { CollidableNeverCollideBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableNeverCollideBehavior__clinitBody() -> i64 {
     CollidableBaseBehavior__clinit();
     if jexc != 0 { return 0; }
     return 0;

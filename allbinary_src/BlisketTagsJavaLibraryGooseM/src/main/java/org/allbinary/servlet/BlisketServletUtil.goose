@@ -21,8 +21,15 @@ var BlisketServletUtil__sv_instance: i64 = 0;
 recursive fn BlisketServletUtil__sget_instance() -> i64 { BlisketServletUtil__clinit(); return BlisketServletUtil__sv_instance; }
 recursive fn BlisketServletUtil__sset_instance(v: i64) -> i64 { BlisketServletUtil__clinit(); if jexc != 0 { return 0; } BlisketServletUtil__sv_instance = v; return v; }
 recursive fn BlisketServletUtil__clinit() -> i64 {
-    if jexc != 0 || BlisketServletUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BlisketServletUtil__sinit == 2 { return jr_noClassDef("BlisketServletUtil"); }
+    if BlisketServletUtil__sinit != 0 { return 0; }
     BlisketServletUtil__sinit = 1;
+    BlisketServletUtil__clinitBody();
+    if jexc != 0 { BlisketServletUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BlisketServletUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BlisketServletUtil__new_0(); if jexc != 0 { return 0; } BlisketServletUtil__sv_instance = jv; }

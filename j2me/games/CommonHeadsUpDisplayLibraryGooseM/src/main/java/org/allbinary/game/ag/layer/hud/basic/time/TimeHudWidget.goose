@@ -19,8 +19,15 @@
 // jfield TimeHudWidget TIME_STRING TIME_CHAR_ARRAY offset string totalDigits timer
 var TimeHudWidget__sinit: i64 = 0;
 recursive fn TimeHudWidget__clinit() -> i64 {
-    if jexc != 0 || TimeHudWidget__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimeHudWidget__sinit == 2 { return jr_noClassDef("TimeHudWidget"); }
+    if TimeHudWidget__sinit != 0 { return 0; }
     TimeHudWidget__sinit = 1;
+    TimeHudWidget__clinitBody();
+    if jexc != 0 { TimeHudWidget__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimeHudWidget__clinitBody() -> i64 {
     BasicHud__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield MotionRectanglesWorker logUtil commonStrings imageComparisonInfoVector motionRectangleConstraintsInterface index running
 var MotionRectanglesWorker__sinit: i64 = 0;
 recursive fn MotionRectanglesWorker__clinit() -> i64 {
-    if jexc != 0 || MotionRectanglesWorker__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionRectanglesWorker__sinit == 2 { return jr_noClassDef("MotionRectanglesWorker"); }
+    if MotionRectanglesWorker__sinit != 0 { return 0; }
     MotionRectanglesWorker__sinit = 1;
+    MotionRectanglesWorker__clinitBody();
+    if jexc != 0 { MotionRectanglesWorker__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionRectanglesWorker__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     return 0;

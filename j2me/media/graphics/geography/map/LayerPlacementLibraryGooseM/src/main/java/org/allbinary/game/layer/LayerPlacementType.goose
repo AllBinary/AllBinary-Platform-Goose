@@ -19,8 +19,15 @@
 // jfield LayerPlacementType type
 var LayerPlacementType__sinit: i64 = 0;
 recursive fn LayerPlacementType__clinit() -> i64 {
-    if jexc != 0 || LayerPlacementType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerPlacementType__sinit == 2 { return jr_noClassDef("LayerPlacementType"); }
+    if LayerPlacementType__sinit != 0 { return 0; }
     LayerPlacementType__sinit = 1;
+    LayerPlacementType__clinitBody();
+    if jexc != 0 { LayerPlacementType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerPlacementType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

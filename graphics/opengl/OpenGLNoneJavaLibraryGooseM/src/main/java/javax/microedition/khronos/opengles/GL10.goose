@@ -809,8 +809,15 @@ var GL10__sv_GL_ZERO: i64 = 0;
 recursive fn GL10__sget_GL_ZERO() -> i64 { GL10__clinit(); return GL10__sv_GL_ZERO; }
 recursive fn GL10__sset_GL_ZERO(v: i64) -> i64 { GL10__clinit(); if jexc != 0 { return 0; } GL10__sv_GL_ZERO = v; return v; }
 recursive fn GL10__clinit() -> i64 {
-    if jexc != 0 || GL10__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GL10__sinit == 2 { return jr_noClassDef("GL10"); }
+    if GL10__sinit != 0 { return 0; }
     GL10__sinit = 1;
+    GL10__clinitBody();
+    if jexc != 0 { GL10__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GL10__clinitBody() -> i64 {
     GL10__sv_GL_ADD = 260;
     GL10__sv_GL_ALIASED_LINE_WIDTH_RANGE = 33902;
     GL10__sv_GL_ALIASED_POINT_SIZE_RANGE = 33901;

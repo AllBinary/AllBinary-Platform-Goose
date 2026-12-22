@@ -19,8 +19,15 @@
 // jfield Component name
 var Component__sinit: i64 = 0;
 recursive fn Component__clinit() -> i64 {
-    if jexc != 0 || Component__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Component__sinit == 2 { return jr_noClassDef("Component"); }
+    if Component__sinit != 0 { return 0; }
     Component__sinit = 1;
+    Component__clinitBody();
+    if jexc != 0 { Component__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Component__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

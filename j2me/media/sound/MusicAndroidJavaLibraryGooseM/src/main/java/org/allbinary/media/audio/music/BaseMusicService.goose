@@ -5,8 +5,15 @@
 // jfield BaseMusicService logUtil commonStrings commonStateStrings ALREADY_PLAYING WAITING_FOR_MUSIC_TO_END player songId leftVolume rightVolume
 var BaseMusicService__sinit: i64 = 0;
 recursive fn BaseMusicService__clinit() -> i64 {
-    if jexc != 0 || BaseMusicService__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseMusicService__sinit == 2 { return jr_noClassDef("BaseMusicService"); }
+    if BaseMusicService__sinit != 0 { return 0; }
     BaseMusicService__sinit = 1;
+    BaseMusicService__clinitBody();
+    if jexc != 0 { BaseMusicService__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseMusicService__clinitBody() -> i64 {
     Service__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -189,8 +196,15 @@ recursive fn BaseMusicService__m_onStartCommandIntent_1__pO(this: i64, p_intent:
 // jouter MusicRunnable BaseMusicService
 var MusicRunnable__sinit: i64 = 0;
 recursive fn MusicRunnable__clinit() -> i64 {
-    if jexc != 0 || MusicRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MusicRunnable__sinit == 2 { return jr_noClassDef("MusicRunnable"); }
+    if MusicRunnable__sinit != 0 { return 0; }
     MusicRunnable__sinit = 1;
+    MusicRunnable__clinitBody();
+    if jexc != 0 { MusicRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MusicRunnable__clinitBody() -> i64 {
     ARunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -230,10 +244,10 @@ recursive fn MusicRunnable__m_run_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             loop {
                 loop {
-                    let jcond_N74089: i64 = jm_isPlaying_0(MusicRunnable__uget_player(this)); if jexc != 0 || !jt(jcond_N74089) { break; }
+                    let jcond_N74090: i64 = jm_isPlaying_0(MusicRunnable__uget_player(this)); if jexc != 0 || !jt(jcond_N74090) { break; }
                     jm_putF_3__hSOS(l_logUtil, jgetf_WAITING_FOR_MUSIC_TO_END(MusicRunnable__uget_baseMusicService(this)), this, jgetf_ON_START_COMMAND(l_commonStateStrings));
                     if jexc != 0 { break; }
-                    Thread__s_sleep_1__hI(1200);
+                    Thread__s_sleep_1__hI__xlong(1200);
                     if jexc != 0 { break; }
                 }
                 if jexc != 0 { break; }

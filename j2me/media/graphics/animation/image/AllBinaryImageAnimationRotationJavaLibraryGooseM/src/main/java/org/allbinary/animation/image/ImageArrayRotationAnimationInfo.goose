@@ -19,8 +19,15 @@
 // jfield ImageArrayRotationAnimationInfo imageArray angleIncrement totalAngle dx dy
 var ImageArrayRotationAnimationInfo__sinit: i64 = 0;
 recursive fn ImageArrayRotationAnimationInfo__clinit() -> i64 {
-    if jexc != 0 || ImageArrayRotationAnimationInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageArrayRotationAnimationInfo__sinit == 2 { return jr_noClassDef("ImageArrayRotationAnimationInfo"); }
+    if ImageArrayRotationAnimationInfo__sinit != 0 { return 0; }
     ImageArrayRotationAnimationInfo__sinit = 1;
+    ImageArrayRotationAnimationInfo__clinitBody();
+    if jexc != 0 { ImageArrayRotationAnimationInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageArrayRotationAnimationInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

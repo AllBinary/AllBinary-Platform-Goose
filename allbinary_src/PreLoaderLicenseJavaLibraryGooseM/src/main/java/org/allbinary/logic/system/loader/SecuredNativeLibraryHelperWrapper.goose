@@ -19,8 +19,15 @@
 // jfield SecuredNativeLibraryHelperWrapper securedNativeLibraryInterface
 var SecuredNativeLibraryHelperWrapper__sinit: i64 = 0;
 recursive fn SecuredNativeLibraryHelperWrapper__clinit() -> i64 {
-    if jexc != 0 || SecuredNativeLibraryHelperWrapper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SecuredNativeLibraryHelperWrapper__sinit == 2 { return jr_noClassDef("SecuredNativeLibraryHelperWrapper"); }
+    if SecuredNativeLibraryHelperWrapper__sinit != 0 { return 0; }
     SecuredNativeLibraryHelperWrapper__sinit = 1;
+    SecuredNativeLibraryHelperWrapper__clinitBody();
+    if jexc != 0 { SecuredNativeLibraryHelperWrapper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SecuredNativeLibraryHelperWrapper__clinitBody() -> i64 {
     NativeLibraryHelperWrapper__clinit();
     if jexc != 0 { return 0; }
     return 0;

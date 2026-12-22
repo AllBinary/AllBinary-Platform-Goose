@@ -19,8 +19,15 @@
 // jfield DeleteValidationUserView logUtil userName
 var DeleteValidationUserView__sinit: i64 = 0;
 recursive fn DeleteValidationUserView__clinit() -> i64 {
-    if jexc != 0 || DeleteValidationUserView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DeleteValidationUserView__sinit == 2 { return jr_noClassDef("DeleteValidationUserView"); }
+    if DeleteValidationUserView__sinit != 0 { return 0; }
     DeleteValidationUserView__sinit = 1;
+    DeleteValidationUserView__clinitBody();
+    if jexc != 0 { DeleteValidationUserView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DeleteValidationUserView__clinitBody() -> i64 {
     UserView__clinit();
     if jexc != 0 { return 0; }
     return 0;

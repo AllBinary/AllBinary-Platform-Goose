@@ -19,8 +19,15 @@
 // jfield NullCompleteMotionGestureReceiver logUtil
 var NullCompleteMotionGestureReceiver__sinit: i64 = 0;
 recursive fn NullCompleteMotionGestureReceiver__clinit() -> i64 {
-    if jexc != 0 || NullCompleteMotionGestureReceiver__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullCompleteMotionGestureReceiver__sinit == 2 { return jr_noClassDef("NullCompleteMotionGestureReceiver"); }
+    if NullCompleteMotionGestureReceiver__sinit != 0 { return 0; }
     NullCompleteMotionGestureReceiver__sinit = 1;
+    NullCompleteMotionGestureReceiver__clinitBody();
+    if jexc != 0 { NullCompleteMotionGestureReceiver__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullCompleteMotionGestureReceiver__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

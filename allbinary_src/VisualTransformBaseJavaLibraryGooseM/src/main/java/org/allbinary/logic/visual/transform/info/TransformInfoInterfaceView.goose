@@ -19,8 +19,15 @@
 // jfield TransformInfoInterfaceView transformInfoInterface
 var TransformInfoInterfaceView__sinit: i64 = 0;
 recursive fn TransformInfoInterfaceView__clinit() -> i64 {
-    if jexc != 0 || TransformInfoInterfaceView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoInterfaceView__sinit == 2 { return jr_noClassDef("TransformInfoInterfaceView"); }
+    if TransformInfoInterfaceView__sinit != 0 { return 0; }
     TransformInfoInterfaceView__sinit = 1;
+    TransformInfoInterfaceView__clinitBody();
+    if jexc != 0 { TransformInfoInterfaceView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoInterfaceView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -49,7 +56,7 @@ recursive fn TransformInfoInterfaceView__new_1(p_transformInfoInterface: i64) ->
 recursive fn TransformInfoInterfaceView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_toHashMap_0(TransformInfoInterfaceView__uget_transformInfoInterface(this)));
+        return ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_toHashMap_0(TransformInfoInterfaceView__uget_transformInfoInterface(this)));
     return 0;
 }
 

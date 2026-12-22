@@ -19,8 +19,15 @@
 // jfield AddValidationUserView logUtil user
 var AddValidationUserView__sinit: i64 = 0;
 recursive fn AddValidationUserView__clinit() -> i64 {
-    if jexc != 0 || AddValidationUserView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AddValidationUserView__sinit == 2 { return jr_noClassDef("AddValidationUserView"); }
+    if AddValidationUserView__sinit != 0 { return 0; }
     AddValidationUserView__sinit = 1;
+    AddValidationUserView__clinitBody();
+    if jexc != 0 { AddValidationUserView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AddValidationUserView__clinitBody() -> i64 {
     HttpContextView__clinit();
     if jexc != 0 { return 0; }
     return 0;

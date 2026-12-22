@@ -18,8 +18,15 @@
 // jclass HealthBarAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface ProceduralAnimationInterfaceFactoryInterface
 var HealthBarAnimationInterfaceFactory__sinit: i64 = 0;
 recursive fn HealthBarAnimationInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || HealthBarAnimationInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HealthBarAnimationInterfaceFactory__sinit == 2 { return jr_noClassDef("HealthBarAnimationInterfaceFactory"); }
+    if HealthBarAnimationInterfaceFactory__sinit != 0 { return 0; }
     HealthBarAnimationInterfaceFactory__sinit = 1;
+    HealthBarAnimationInterfaceFactory__clinitBody();
+    if jexc != 0 { HealthBarAnimationInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HealthBarAnimationInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

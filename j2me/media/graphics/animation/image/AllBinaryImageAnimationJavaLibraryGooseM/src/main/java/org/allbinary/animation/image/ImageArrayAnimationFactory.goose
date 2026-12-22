@@ -19,8 +19,15 @@
 // jfield ImageArrayAnimationFactory dx dy imageArray animationBehaviorFactory
 var ImageArrayAnimationFactory__sinit: i64 = 0;
 recursive fn ImageArrayAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || ImageArrayAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageArrayAnimationFactory__sinit == 2 { return jr_noClassDef("ImageArrayAnimationFactory"); }
+    if ImageArrayAnimationFactory__sinit != 0 { return 0; }
     ImageArrayAnimationFactory__sinit = 1;
+    ImageArrayAnimationFactory__clinitBody();
+    if jexc != 0 { ImageArrayAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageArrayAnimationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

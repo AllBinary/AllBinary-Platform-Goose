@@ -19,8 +19,15 @@
 // jfield UserView logUtil user
 var UserView__sinit: i64 = 0;
 recursive fn UserView__clinit() -> i64 {
-    if jexc != 0 || UserView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserView__sinit == 2 { return jr_noClassDef("UserView"); }
+    if UserView__sinit != 0 { return 0; }
     UserView__sinit = 1;
+    UserView__clinitBody();
+    if jexc != 0 { UserView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

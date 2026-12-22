@@ -22,8 +22,15 @@ var GraphicsFeatureFactory__sv_instance: i64 = 0;
 recursive fn GraphicsFeatureFactory__sget_instance() -> i64 { GraphicsFeatureFactory__clinit(); return GraphicsFeatureFactory__sv_instance; }
 recursive fn GraphicsFeatureFactory__sset_instance(v: i64) -> i64 { GraphicsFeatureFactory__clinit(); if jexc != 0 { return 0; } GraphicsFeatureFactory__sv_instance = v; return v; }
 recursive fn GraphicsFeatureFactory__clinit() -> i64 {
-    if jexc != 0 || GraphicsFeatureFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GraphicsFeatureFactory__sinit == 2 { return jr_noClassDef("GraphicsFeatureFactory"); }
+    if GraphicsFeatureFactory__sinit != 0 { return 0; }
     GraphicsFeatureFactory__sinit = 1;
+    GraphicsFeatureFactory__clinitBody();
+    if jexc != 0 { GraphicsFeatureFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GraphicsFeatureFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GraphicsFeatureFactory__new_0(); if jexc != 0 { return 0; } GraphicsFeatureFactory__sv_instance = jv; }

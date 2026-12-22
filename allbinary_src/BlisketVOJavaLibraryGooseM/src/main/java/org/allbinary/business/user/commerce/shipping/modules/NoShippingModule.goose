@@ -19,8 +19,15 @@
 // jfield NoShippingModule commonStrings name description
 var NoShippingModule__sinit: i64 = 0;
 recursive fn NoShippingModule__clinit() -> i64 {
-    if jexc != 0 || NoShippingModule__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoShippingModule__sinit == 2 { return jr_noClassDef("NoShippingModule"); }
+    if NoShippingModule__sinit != 0 { return 0; }
     NoShippingModule__sinit = 1;
+    NoShippingModule__clinitBody();
+    if jexc != 0 { NoShippingModule__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoShippingModule__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

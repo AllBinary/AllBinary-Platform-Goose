@@ -19,8 +19,15 @@
 // jfield Animation basicSetColorUtil basicColor colorP changeBasicColorP changeColorP alphaP
 var Animation__sinit: i64 = 0;
 recursive fn Animation__clinit() -> i64 {
-    if jexc != 0 || Animation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Animation__sinit == 2 { return jr_noClassDef("Animation"); }
+    if Animation__sinit != 0 { return 0; }
     Animation__sinit = 1;
+    Animation__clinitBody();
+    if jexc != 0 { Animation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Animation__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

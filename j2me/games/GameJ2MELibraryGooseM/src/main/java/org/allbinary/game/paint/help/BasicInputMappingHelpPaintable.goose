@@ -19,8 +19,15 @@
 // jfield BasicInputMappingHelpPaintable gameInputMappingArray NONE
 var BasicInputMappingHelpPaintable__sinit: i64 = 0;
 recursive fn BasicInputMappingHelpPaintable__clinit() -> i64 {
-    if jexc != 0 || BasicInputMappingHelpPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicInputMappingHelpPaintable__sinit == 2 { return jr_noClassDef("BasicInputMappingHelpPaintable"); }
+    if BasicInputMappingHelpPaintable__sinit != 0 { return 0; }
     BasicInputMappingHelpPaintable__sinit = 1;
+    BasicInputMappingHelpPaintable__clinitBody();
+    if jexc != 0 { BasicInputMappingHelpPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicInputMappingHelpPaintable__clinitBody() -> i64 {
     HelpPaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield BasicGroupItemsHelper logUtil portion
 var BasicGroupItemsHelper__sinit: i64 = 0;
 recursive fn BasicGroupItemsHelper__clinit() -> i64 {
-    if jexc != 0 || BasicGroupItemsHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicGroupItemsHelper__sinit == 2 { return jr_noClassDef("BasicGroupItemsHelper"); }
+    if BasicGroupItemsHelper__sinit != 0 { return 0; }
     BasicGroupItemsHelper__sinit = 1;
+    BasicGroupItemsHelper__clinitBody();
+    if jexc != 0 { BasicGroupItemsHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicGroupItemsHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

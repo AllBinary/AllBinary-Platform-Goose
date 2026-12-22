@@ -19,8 +19,15 @@
 // jfield ImageActionScriptOutputJPanel logUtil commonStrings capturedImageActionScriptOutputInterface capturedImageActionJButton capturedImageActionJDialog displayJCheckBox itemTypesJList jLabel1 jScrollPane1 okJButton saveJCheckBox titleJLabel
 var ImageActionScriptOutputJPanel__sinit: i64 = 0;
 recursive fn ImageActionScriptOutputJPanel__clinit() -> i64 {
-    if jexc != 0 || ImageActionScriptOutputJPanel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageActionScriptOutputJPanel__sinit == 2 { return jr_noClassDef("ImageActionScriptOutputJPanel"); }
+    if ImageActionScriptOutputJPanel__sinit != 0 { return 0; }
     ImageActionScriptOutputJPanel__sinit = 1;
+    ImageActionScriptOutputJPanel__clinitBody();
+    if jexc != 0 { ImageActionScriptOutputJPanel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageActionScriptOutputJPanel__clinitBody() -> i64 {
     JPanel__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -237,7 +244,7 @@ recursive fn ImageActionScriptOutputJPanel__m_initComponents_0(this: i64) -> i64
         if jexc != 0 { return 0; }
         jm_setLayout_1__hO(this, l_layout);
         if jexc != 0 { return 0; }
-        jm_setHorizontalGroup_1__hO(l_layout, jm_addGroup_1__hO(jm_createParallelGroup_1__hO(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addPreferredGap_3__hOII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), ImageActionScriptOutputJPanel__uget_jLabel1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this))));
+        jm_setHorizontalGroup_1__hO(l_layout, jm_addGroup_1__hO(jm_createParallelGroup_1__hO(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addPreferredGap_3__hOII__xComponentPlacement_int_int(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), ImageActionScriptOutputJPanel__uget_jLabel1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this))));
         if jexc != 0 { return 0; }
         jm_setVerticalGroup_1__hO(l_layout, jm_addGroup_1__hO(jm_createParallelGroup_1__hO(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hO(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageActionScriptOutputJPanel__uget_jLabel1(this)), ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this))));
         if jexc != 0 { return 0; }

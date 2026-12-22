@@ -11,8 +11,15 @@
 // jfield AbDatabaseManagement logUtil commonStrings sqlCommandLog GRANT_ALL DOT_STAR TO AT_LOCALHOST IDENTIFIED_BY WITH_GRANT_OPTION FAILED GET_HOST_NAME METHOD_ADD_USER METHOD_ADD_USERS METHOD_ADD_DB METHOD_ADD_DATABASES METHOD_ADD_TABLES UNABLE_TO_CREATE_USER UNABLE_TO_CREATE_DATABASE UNABLE_TO_CREATE_TABLES ADD_TABLES_RESULTS_LABEL
 var AbDatabaseManagement__sinit: i64 = 0;
 recursive fn AbDatabaseManagement__clinit() -> i64 {
-    if jexc != 0 || AbDatabaseManagement__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbDatabaseManagement__sinit == 2 { return jr_noClassDef("AbDatabaseManagement"); }
+    if AbDatabaseManagement__sinit != 0 { return 0; }
     AbDatabaseManagement__sinit = 1;
+    AbDatabaseManagement__clinitBody();
+    if jexc != 0 { AbDatabaseManagement__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbDatabaseManagement__clinitBody() -> i64 {
     AbSqlBean__clinit();
     if jexc != 0 { return 0; }
     return 0;

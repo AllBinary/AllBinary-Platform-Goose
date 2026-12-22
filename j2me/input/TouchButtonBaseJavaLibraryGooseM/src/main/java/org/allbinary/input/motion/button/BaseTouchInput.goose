@@ -19,8 +19,15 @@
 // jfield BaseTouchInput commonStrings basicArrayListUtil
 var BaseTouchInput__sinit: i64 = 0;
 recursive fn BaseTouchInput__clinit() -> i64 {
-    if jexc != 0 || BaseTouchInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseTouchInput__sinit == 2 { return jr_noClassDef("BaseTouchInput"); }
+    if BaseTouchInput__sinit != 0 { return 0; }
     BaseTouchInput__sinit = 1;
+    BaseTouchInput__clinitBody();
+    if jexc != 0 { BaseTouchInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseTouchInput__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

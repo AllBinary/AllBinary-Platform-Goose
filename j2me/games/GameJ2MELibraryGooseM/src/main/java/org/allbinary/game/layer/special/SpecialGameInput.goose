@@ -18,8 +18,15 @@
 // jclass SpecialGameInput extends Object implements SpecialGameInputInterface
 var SpecialGameInput__sinit: i64 = 0;
 recursive fn SpecialGameInput__clinit() -> i64 {
-    if jexc != 0 || SpecialGameInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialGameInput__sinit == 2 { return jr_noClassDef("SpecialGameInput"); }
+    if SpecialGameInput__sinit != 0 { return 0; }
     SpecialGameInput__sinit = 1;
+    SpecialGameInput__clinitBody();
+    if jexc != 0 { SpecialGameInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialGameInput__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

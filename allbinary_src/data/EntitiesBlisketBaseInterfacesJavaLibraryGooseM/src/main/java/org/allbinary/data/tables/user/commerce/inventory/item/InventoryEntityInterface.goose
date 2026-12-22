@@ -24,8 +24,15 @@
 // jabstract InventoryEntityInterface update_1
 var InventoryEntityInterface__sinit: i64 = 0;
 recursive fn InventoryEntityInterface__clinit() -> i64 {
-    if jexc != 0 || InventoryEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InventoryEntityInterface__sinit == 2 { return jr_noClassDef("InventoryEntityInterface"); }
+    if InventoryEntityInterface__sinit != 0 { return 0; }
     InventoryEntityInterface__sinit = 1;
+    InventoryEntityInterface__clinitBody();
+    if jexc != 0 { InventoryEntityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InventoryEntityInterface__clinitBody() -> i64 {
     return 0;
 }
 

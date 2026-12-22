@@ -22,8 +22,15 @@ var JavaHelpUtil__sv_instance: i64 = 0;
 recursive fn JavaHelpUtil__sget_instance() -> i64 { JavaHelpUtil__clinit(); return JavaHelpUtil__sv_instance; }
 recursive fn JavaHelpUtil__sset_instance(v: i64) -> i64 { JavaHelpUtil__clinit(); if jexc != 0 { return 0; } JavaHelpUtil__sv_instance = v; return v; }
 recursive fn JavaHelpUtil__clinit() -> i64 {
-    if jexc != 0 || JavaHelpUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if JavaHelpUtil__sinit == 2 { return jr_noClassDef("JavaHelpUtil"); }
+    if JavaHelpUtil__sinit != 0 { return 0; }
     JavaHelpUtil__sinit = 1;
+    JavaHelpUtil__clinitBody();
+    if jexc != 0 { JavaHelpUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn JavaHelpUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = JavaHelpUtil__new_0(); if jexc != 0 { return 0; } JavaHelpUtil__sv_instance = jv; }
@@ -72,7 +79,7 @@ recursive fn JavaHelpUtil__m_getHelpSet_1__pS(this: i64, p_filePath: i64) -> i64
             if jexc != 0 { break; }
             var l_helpSetURL: i64 = jm_toURL_0(l_helpSetURI);
             if jexc != 0 { break; }
-            if true { let jrv: i64 = jm_getHelpSet_1__hO(this, l_helpSetURL); if jexc != 0 { break; } return jrv; }
+            if true { let jrv: i64 = jm_getHelpSet_1__hO__xURL(this, l_helpSetURL); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
@@ -134,7 +141,7 @@ recursive fn JavaHelpUtil__s_main_1__pA(p_args: i64) -> i64 {
         loop {
             var l_javaHelpUtil: i64 = JavaHelpUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            jm_show_1__hO(l_javaHelpUtil, jm_getHelpSet_1__hS(l_javaHelpUtil, jr_str("G:/mnt/bc/mydev/working/automation/InputAutomationJavaApplication/AllBinaryInputAutomationHelp/AllBinaryInputAutomation.hs")));
+            jm_show_1__hO(l_javaHelpUtil, jm_getHelpSet_1__hS__xString(l_javaHelpUtil, jr_str("G:/mnt/bc/mydev/working/automation/InputAutomationJavaApplication/AllBinaryInputAutomationHelp/AllBinaryInputAutomation.hs")));
             if jexc != 0 { break; }
             break;
         }

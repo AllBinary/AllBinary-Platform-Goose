@@ -18,8 +18,15 @@
 // jclass GameInfoCopyFactory extends Object
 var GameInfoCopyFactory__sinit: i64 = 0;
 recursive fn GameInfoCopyFactory__clinit() -> i64 {
-    if jexc != 0 || GameInfoCopyFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInfoCopyFactory__sinit == 2 { return jr_noClassDef("GameInfoCopyFactory"); }
+    if GameInfoCopyFactory__sinit != 0 { return 0; }
     GameInfoCopyFactory__sinit = 1;
+    GameInfoCopyFactory__clinitBody();
+    if jexc != 0 { GameInfoCopyFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInfoCopyFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

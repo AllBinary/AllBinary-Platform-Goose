@@ -19,8 +19,15 @@
 // jfield TransformInfo logUtil commonStrings abeClientInformation isChild name storeName objectFileName anyType objectConfigFileName objectConfigInterface template templateFileName dataFileName data
 var TransformInfo__sinit: i64 = 0;
 recursive fn TransformInfo__clinit() -> i64 {
-    if jexc != 0 || TransformInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfo__sinit == 2 { return jr_noClassDef("TransformInfo"); }
+    if TransformInfo__sinit != 0 { return 0; }
     TransformInfo__sinit = 1;
+    TransformInfo__clinitBody();
+    if jexc != 0 { TransformInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -112,14 +119,14 @@ recursive fn TransformInfo__m_override_1__pO(this: i64, p_hashMap: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_aName: i64 = jm_get_1__hS(l_hashMap, jgetf_NAME(l_transformInfoData));
         if jexc != 0 { return 0; }
-        let jcond_N76649: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aName));
+        let jcond_N76671: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aName));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76649) {
+        if jt(jcond_N76671) {
             TransformInfo__uset_name(this, l_aName);
         }
-        let jcond_N76730: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N76752: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76730) {
+        if jt(jcond_N76752) {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("TransformInfo properties overridden for: "));
@@ -135,16 +142,16 @@ recursive fn TransformInfo__m_override_1__pO(this: i64, p_hashMap: i64) -> i64 {
         }
         var l_aStoreName: i64 = jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        let jcond_N77150: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aStoreName));
+        let jcond_N77172: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aStoreName));
         if jexc != 0 { return 0; }
-        if jt(jcond_N77150) {
+        if jt(jcond_N77172) {
             TransformInfo__uset_storeName(this, l_aStoreName);
         }
         var l_aObjectFileName: i64 = jm_get_1__hS(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData));
         if jexc != 0 { return 0; }
-        let jcond_N77318: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aObjectFileName));
+        let jcond_N77340: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aObjectFileName));
         if jexc != 0 { return 0; }
-        if jt(jcond_N77318) {
+        if jt(jcond_N77340) {
             TransformInfo__uset_objectFileName(this, l_aObjectFileName);
         }
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -161,12 +168,12 @@ recursive fn TransformInfo__m_override_1__pO(this: i64, p_hashMap: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_aObject: i64 = jm_get_1__hS(l_hashMap, jgetf_OBJECT(l_transformInfoData));
         if jexc != 0 { return 0; }
-        let jcond_N77821: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aObject));
+        let jcond_N77843: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aObject));
         if jexc != 0 { return 0; }
-        if jt(jcond_N77821) {
-            let jcond_N77867: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jt(jcond_N77843) {
+            let jcond_N77889: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77867) {
+            if jt(jcond_N77889) {
                 jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("TransformInfo override view Object for: "), jm_getName_0(this)), this, jr_str("override(HashMap hashMap)"));
                 if jexc != 0 { return 0; }
             }
@@ -176,12 +183,12 @@ recursive fn TransformInfo__m_override_1__pO(this: i64, p_hashMap: i64) -> i64 {
                 TransformInfo__uset_anyType(this, l_fileDataString);
             }
         }
-        let jcond_N78234: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData))));
+        let jcond_N78256: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N78234) {
-            let jcond_N78328: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jt(jcond_N78256) {
+            let jcond_N78350: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78328) {
+            if jt(jcond_N78350) {
                 jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("TransformInfo override ObjectConfig for: "), jm_getName_0(this)), this, jr_str("override(HashMap hashMap)"));
                 if jexc != 0 { return 0; }
             }
@@ -190,12 +197,12 @@ recursive fn TransformInfo__m_override_1__pO(this: i64, p_hashMap: i64) -> i64 {
         }
         var l_objectConfigFileName: i64 = jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData));
         if jexc != 0 { return 0; }
-        let jcond_N78633: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_objectConfigFileName));
+        let jcond_N78655: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_objectConfigFileName));
         if jexc != 0 { return 0; }
-        if jt(jcond_N78633) {
-            let jcond_N78679: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jt(jcond_N78655) {
+            let jcond_N78701: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78679) {
+            if jt(jcond_N78701) {
                 jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("TransformInfo override ObjectConfig File for: "), jm_getName_0(this)), this, jr_str("override(HashMap hashMap)"));
                 if jexc != 0 { return 0; }
             }
@@ -204,12 +211,12 @@ recursive fn TransformInfo__m_override_1__pO(this: i64, p_hashMap: i64) -> i64 {
         }
         var l_type: i64 = jm_get_1__hS(l_hashMap, jgetf_NAME(OutputTypeData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        let jcond_N78945: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_type));
+        let jcond_N78967: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_type));
         if jexc != 0 { return 0; }
-        if jt(jcond_N78945) {
-            let jcond_N78991: i64 = jb(jm_getObjectConfigInterface_0(this) == 0);
+        if jt(jcond_N78967) {
+            let jcond_N79013: i64 = jb(jm_getObjectConfigInterface_0(this) == 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N78991) {
+            if jt(jcond_N79013) {
                 jm_setObjectConfigInterface_1__hO(this, TransformInfoObjectConfig__new_1(this));
                 if jexc != 0 { return 0; }
             }
@@ -218,59 +225,59 @@ recursive fn TransformInfo__m_override_1__pO(this: i64, p_hashMap: i64) -> i64 {
         }
         var l_aTemplateFileName: i64 = jm_get_1__hS(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData));
         if jexc != 0 { return 0; }
-        let jcond_N79204: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aTemplateFileName));
+        let jcond_N79226: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aTemplateFileName));
         if jexc != 0 { return 0; }
-        if jt(jcond_N79204) {
+        if jt(jcond_N79226) {
             TransformInfo__uset_templateFileName(this, l_aTemplateFileName);
         }
         var l_aTemplate: i64 = jm_get_1__hS(l_hashMap, jgetf_TEMPLATE(l_transformInfoData));
         if jexc != 0 { return 0; }
-        let jcond_N79372: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aTemplate));
+        let jcond_N79394: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aTemplate));
         if jexc != 0 { return 0; }
-        if jt(jcond_N79372) {
-            let jcond_N79418: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jt(jcond_N79394) {
+            let jcond_N79440: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N79418) {
+            if jt(jcond_N79440) {
                 jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("TransformInfo override Template for: "), jm_getName_0(this)), this, jr_str("override(HashMap hashMap)"));
                 if jexc != 0 { return 0; }
             }
             var l_fileDataString: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aTemplate));
             if jexc != 0 { return 0; }
-            let jcond_N79720: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_fileDataString));
+            let jcond_N79742: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_fileDataString));
             if jexc != 0 { return 0; }
-            if jt(jcond_N79720) {
+            if jt(jcond_N79742) {
                 TransformInfo__uset_template(this, l_fileDataString);
             }
         }
         var l_aDataFileName: i64 = jm_get_1__hS(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData));
         if jexc != 0 { return 0; }
-        let jcond_N79891: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aDataFileName));
+        let jcond_N79913: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aDataFileName));
         if jexc != 0 { return 0; }
-        if jt(jcond_N79891) {
+        if jt(jcond_N79913) {
             TransformInfo__uset_dataFileName(this, l_aDataFileName);
         }
         var l_aData: i64 = jm_get_1__hS(l_hashMap, jgetf_DATA(l_transformInfoData));
         if jexc != 0 { return 0; }
-        let jcond_N80059: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aData));
+        let jcond_N80081: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aData));
         if jexc != 0 { return 0; }
-        if jt(jcond_N80059) {
-            let jcond_N80105: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        if jt(jcond_N80081) {
+            let jcond_N80127: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N80105) {
+            if jt(jcond_N80127) {
                 jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("TransformInfo override Data for: "), jm_getName_0(this)), this, jr_str("override(HashMap hashMap)"));
                 if jexc != 0 { return 0; }
             }
             var l_fileDataString: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aData));
             if jexc != 0 { return 0; }
-            let jcond_N80407: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_fileDataString));
+            let jcond_N80429: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_fileDataString));
             if jexc != 0 { return 0; }
-            if jt(jcond_N80407) {
+            if jt(jcond_N80429) {
                 TransformInfo__uset_data(this, l_fileDataString);
             }
         }
-        let jcond_N80491: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N80513: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N80491) {
+        if jt(jcond_N80513) {
             jasg(l_stringBuffer, StringMaker__new_0());
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("Name: "));
@@ -306,9 +313,9 @@ recursive fn TransformInfo__m_override_1__pO(this: i64, p_hashMap: i64) -> i64 {
             jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("TransformInfoInterface(HashMap)"));
             if jexc != 0 { return 0; }
         }
-        let jcond_N81170: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N81192: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N81170) {
+        if jt(jcond_N81192) {
             jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jm_log_0(this), this, jr_str("override"));
             if jexc != 0 { return 0; }
         }
@@ -404,16 +411,16 @@ recursive fn TransformInfo__m_setObjectConfigFile_1__pS(this: i64, p_value: i64)
     if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
         TransformInfo__uset_objectConfigFileName(this, l_value);
-        jm_setObjectConfigInterface_1__hO(this, jm_getInstance_3__hOOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, jm_getObjectConfigFilePath_0(this)));
+        jm_setObjectConfigInterface_1__hO(this, jm_getInstance_3__hOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, jm_getObjectConfigFilePath_0(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
 recursive fn TransformInfo__m_setObjectConfig_1__pS(this: i64, p_value: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_value: i64 = p_value;
-        var l_document: i64 = DomDocumentHelper__s_create_1__hS(l_value);
+        var l_document: i64 = DomDocumentHelper__s_create_1__hS__xString(l_value);
         if jexc != 0 { return 0; }
-        jm_setObjectConfigInterface_1__hO(this, jm_getInstance_3__hOOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, l_document));
+        jm_setObjectConfigInterface_1__hO(this, jm_getInstance_3__hOOO__xAbeClientInformationInterface_TransformInfoInterface_Document(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, l_document));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -480,18 +487,18 @@ recursive fn TransformInfo__m_getData_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_dataFileString: i64 = jm_getDataFile_0(this);
         if jexc != 0 { return 0; }
-        let jcond_N83768: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_dataFileString));
+        let jcond_N83793: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_dataFileString));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83768) {
+        if jt(jcond_N83793) {
             loop {
                 var l_fileData: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0())), jm_getDataFilePath_0(this));
                 if jexc != 0 { break; }
-                let jcond_N83955: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, TransformInfo__uget_data(this)));
+                let jcond_N83980: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, TransformInfo__uget_data(this)));
                 if jexc != 0 { break; }
-                if jt(jcond_N83955) {
-                    let jcond_N84005: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                if jt(jcond_N83980) {
+                    let jcond_N84030: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N84005) {
+                    if jt(jcond_N84030) {
                         jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("Data File overriding existing data: "), jr_strOf(jm_getDataFilePath_0(this))), this, jr_str("getData()"));
                         if jexc != 0 { break; }
                     }
@@ -502,9 +509,9 @@ recursive fn TransformInfo__m_getData_0(this: i64) -> i64 {
             if jexc != 0 && (jr_catch(jcid_Exception)) {
                 var l_e: i64 = jexc;
                 jexc = 0;
-                let jcond_N84189: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N84214: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N84189) {
+                if jt(jcond_N84214) {
                     jm_put_4__hSOSO(TransformInfo__uget_logUtil(this), jr_concat(jr_str("Could Not Load Data from: "), jm_getDataFile_0(this)), this, jr_str("getData()"), l_e);
                     if jexc != 0 { return 0; }
                 }
@@ -512,19 +519,19 @@ recursive fn TransformInfo__m_getData_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
         }
         loop {
-            let jcond_N84368: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, TransformInfo__uget_data(this)));
+            let jcond_N84393: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, TransformInfo__uget_data(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N84368) {
-                let jcond_N84889: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N84393) {
+                let jcond_N84914: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N84889) {
-                    jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("Data: "), XmlDocumentHelper__s_toString_1__hO(DomDocumentHelper__s_create_1__hS(TransformInfo__uget_data(this)))), this, jr_str("getData()"));
+                if jt(jcond_N84914) {
+                    jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("Data: "), XmlDocumentHelper__s_toString_1__hO(DomDocumentHelper__s_create_1__hS__xString(TransformInfo__uget_data(this)))), this, jr_str("getData()"));
                     if jexc != 0 { break; }
                 }
             } else {
-                let jcond_N84418: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N84443: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N84418) {
+                if jt(jcond_N84443) {
                     var l_stringBuffer: i64 = StringMaker__new_0();
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, jr_str("Name: "));
@@ -539,9 +546,9 @@ recursive fn TransformInfo__m_getData_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, jm_toFileSystemString_0(jm_getDataFilePath_0(this)));
                     if jexc != 0 { break; }
-                    let jcond_N84749: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N84774: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N84749) {
+                    if jt(jcond_N84774) {
                         jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("getData()"));
                         if jexc != 0 { break; }
                     }
@@ -552,9 +559,9 @@ recursive fn TransformInfo__m_getData_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N85079: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N85105: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N85079) {
+            if jt(jcond_N85105) {
                 jm_put_4__hSOSO(TransformInfo__uget_logUtil(this), jr_concat(jr_str("Could Not Preview Data: "), TransformInfo__uget_data(this)), this, jr_str("getData()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -569,18 +576,18 @@ recursive fn TransformInfo__m_getDataDocument_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N85385: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, l_localData);
+        let jcond_N85411: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, l_localData);
         if jexc != 0 { return 0; }
-        if jt(jcond_N85385) {
-            let jcond_N85505: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+        if jt(jcond_N85411) {
+            let jcond_N85532: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N85505) {
+            if jt(jcond_N85532) {
                 jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_str("No Data So Creating New Document"), this, jr_str("getDataDocument()"));
                 if jexc != 0 { return 0; }
             }
             return DomDocumentHelper__s_create_0();
         } else {
-            var l_document: i64 = DomDocumentHelper__s_create_1__hS(l_localData);
+            var l_document: i64 = DomDocumentHelper__s_create_1__hS__xString(l_localData);
             if jexc != 0 { return 0; }
             return l_document;
         }

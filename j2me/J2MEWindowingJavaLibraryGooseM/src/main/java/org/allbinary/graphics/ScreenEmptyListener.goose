@@ -18,8 +18,15 @@
 // jclass ScreenEmptyListener extends Object implements ScreenListenerInterface
 var ScreenEmptyListener__sinit: i64 = 0;
 recursive fn ScreenEmptyListener__clinit() -> i64 {
-    if jexc != 0 || ScreenEmptyListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScreenEmptyListener__sinit == 2 { return jr_noClassDef("ScreenEmptyListener"); }
+    if ScreenEmptyListener__sinit != 0 { return 0; }
     ScreenEmptyListener__sinit = 1;
+    ScreenEmptyListener__clinitBody();
+    if jexc != 0 { ScreenEmptyListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScreenEmptyListener__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -5,8 +5,15 @@
 // jfield XmlRpcClient url
 var XmlRpcClient__sinit: i64 = 0;
 recursive fn XmlRpcClient__clinit() -> i64 {
-    if jexc != 0 || XmlRpcClient__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if XmlRpcClient__sinit == 2 { return jr_noClassDef("XmlRpcClient"); }
+    if XmlRpcClient__sinit != 0 { return 0; }
     XmlRpcClient__sinit = 1;
+    XmlRpcClient__clinitBody();
+    if jexc != 0 { XmlRpcClient__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn XmlRpcClient__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

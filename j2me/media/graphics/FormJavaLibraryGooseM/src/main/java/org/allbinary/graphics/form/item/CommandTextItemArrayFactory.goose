@@ -19,8 +19,15 @@
 // jfield CommandTextItemArrayFactory list visitorInterface
 var CommandTextItemArrayFactory__sinit: i64 = 0;
 recursive fn CommandTextItemArrayFactory__clinit() -> i64 {
-    if jexc != 0 || CommandTextItemArrayFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CommandTextItemArrayFactory__sinit == 2 { return jr_noClassDef("CommandTextItemArrayFactory"); }
+    if CommandTextItemArrayFactory__sinit != 0 { return 0; }
     CommandTextItemArrayFactory__sinit = 1;
+    CommandTextItemArrayFactory__clinitBody();
+    if jexc != 0 { CommandTextItemArrayFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CommandTextItemArrayFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -25,8 +25,15 @@ var ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME: i64 = 0;
 recursive fn ShippingMethodsFactory__sget_SHIPPINGMETHODSFILENAME() -> i64 { ShippingMethodsFactory__clinit(); return ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME; }
 recursive fn ShippingMethodsFactory__sset_SHIPPINGMETHODSFILENAME(v: i64) -> i64 { ShippingMethodsFactory__clinit(); if jexc != 0 { return 0; } ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME = v; return v; }
 recursive fn ShippingMethodsFactory__clinit() -> i64 {
-    if jexc != 0 || ShippingMethodsFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingMethodsFactory__sinit == 2 { return jr_noClassDef("ShippingMethodsFactory"); }
+    if ShippingMethodsFactory__sinit != 0 { return 0; }
     ShippingMethodsFactory__sinit = 1;
+    ShippingMethodsFactory__clinitBody();
+    if jexc != 0 { ShippingMethodsFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingMethodsFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
         var l_stringBuffer: i64 = StringMaker__new_0();
@@ -77,7 +84,7 @@ recursive fn ShippingMethodsFactory__init_2(this: i64, p_abeClientInformation: i
         if jexc != 0 { return 0; }
         var l_data: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath);
         if jexc != 0 { return 0; }
-        ShippingMethodsFactory__uset_document(this, DomDocumentHelper__s_create_1__hS(l_data));
+        ShippingMethodsFactory__uset_document(this, DomDocumentHelper__s_create_1__hS__xString(l_data));
         if jexc != 0 { return 0; }
         ShippingMethodsFactory__uset_shippingVector(this, BasicArrayListD__new_0());
         if jexc != 0 { return 0; }
@@ -85,13 +92,13 @@ recursive fn ShippingMethodsFactory__init_2(this: i64, p_abeClientInformation: i
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73992 = true;
+            var jfirst_N74015 = true;
             loop {
-                if !jfirst_N73992 {
+                if !jfirst_N74015 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73992 = false;
-                let jcond_N74794: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N74794) { break; }
+                jfirst_N74015 = false;
+                let jcond_N74818: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N74818) { break; }
             var l_node: i64 = jm_item_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
             var l_shippingMethodNodeChildren: i64 = jm_getChildNodes_0(l_node);
@@ -110,17 +117,17 @@ recursive fn ShippingMethodsFactory__init_2(this: i64, p_abeClientInformation: i
             if jexc != 0 { break; }
             var l_defaultShippingMethodNameNodeValue: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_defaultShippingMethodNameNode);
             if jexc != 0 { break; }
-            let jcond_N74679: i64 = jb(jt(jb(l_defaultShippingMethodNameNodeValue != 0)) && jt(jb(jm_compareTo_1__hS(l_defaultShippingMethodNameNodeValue, ShippingMethodData__sget_DEFAULT()) == 0)));
+            let jcond_N74702: i64 = jb(jt(jb(l_defaultShippingMethodNameNodeValue != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_defaultShippingMethodNameNodeValue, ShippingMethodData__sget_DEFAULT()) == 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N74679) {
+            if jt(jcond_N74702) {
                 ShippingMethodsFactory__uset_defaultShippingMethodInterface(this, l_shippingMethodInterface);
             }
             }
         }
         if jexc != 0 { return 0; }
-        let jcond_N74876: i64 = jb(jm_size_0(ShippingMethodsFactory__uget_shippingVector(this)) < 1);
+        let jcond_N74900: i64 = jb(jm_size_0(ShippingMethodsFactory__uget_shippingVector(this)) < 1);
         if jexc != 0 { return 0; }
-        if jt(jcond_N74876) {
+        if jt(jcond_N74900) {
             ShippingMethodsFactory__uset_defaultShippingMethodInterface(this, BasicWeightShippingModuleView__new_0());
             if jexc != 0 { return 0; }
             jm_add_1__hO(ShippingMethodsFactory__uget_shippingVector(this), ShippingMethodsFactory__uget_defaultShippingMethodInterface(this));

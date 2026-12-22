@@ -19,8 +19,15 @@
 // jfield BasicGroupItemsRequestHelperFactory logUtil
 var BasicGroupItemsRequestHelperFactory__sinit: i64 = 0;
 recursive fn BasicGroupItemsRequestHelperFactory__clinit() -> i64 {
-    if jexc != 0 || BasicGroupItemsRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicGroupItemsRequestHelperFactory__sinit == 2 { return jr_noClassDef("BasicGroupItemsRequestHelperFactory"); }
+    if BasicGroupItemsRequestHelperFactory__sinit != 0 { return 0; }
     BasicGroupItemsRequestHelperFactory__sinit = 1;
+    BasicGroupItemsRequestHelperFactory__clinitBody();
+    if jexc != 0 { BasicGroupItemsRequestHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicGroupItemsRequestHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

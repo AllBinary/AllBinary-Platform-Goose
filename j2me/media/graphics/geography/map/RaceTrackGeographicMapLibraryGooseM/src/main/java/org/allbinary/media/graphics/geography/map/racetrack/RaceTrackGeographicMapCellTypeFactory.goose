@@ -22,8 +22,15 @@ var RaceTrackGeographicMapCellTypeFactory__sv_instanceC: i64 = 0;
 recursive fn RaceTrackGeographicMapCellTypeFactory__sget_instanceC() -> i64 { RaceTrackGeographicMapCellTypeFactory__clinit(); return RaceTrackGeographicMapCellTypeFactory__sv_instanceC; }
 recursive fn RaceTrackGeographicMapCellTypeFactory__sset_instanceC(v: i64) -> i64 { RaceTrackGeographicMapCellTypeFactory__clinit(); if jexc != 0 { return 0; } RaceTrackGeographicMapCellTypeFactory__sv_instanceC = v; return v; }
 recursive fn RaceTrackGeographicMapCellTypeFactory__clinit() -> i64 {
-    if jexc != 0 || RaceTrackGeographicMapCellTypeFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RaceTrackGeographicMapCellTypeFactory__sinit == 2 { return jr_noClassDef("RaceTrackGeographicMapCellTypeFactory"); }
+    if RaceTrackGeographicMapCellTypeFactory__sinit != 0 { return 0; }
     RaceTrackGeographicMapCellTypeFactory__sinit = 1;
+    RaceTrackGeographicMapCellTypeFactory__clinitBody();
+    if jexc != 0 { RaceTrackGeographicMapCellTypeFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RaceTrackGeographicMapCellTypeFactory__clinitBody() -> i64 {
     GeographicMapCellTypeFactory__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = RaceTrackGeographicMapCellTypeFactory__new_0(); if jexc != 0 { return 0; } RaceTrackGeographicMapCellTypeFactory__sv_instanceC = jv; }

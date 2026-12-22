@@ -19,8 +19,15 @@
 // jfield SimplePathFinderGraphVisitorFactory edgeMinimum minPathWeight maxPathWeight
 var SimplePathFinderGraphVisitorFactory__sinit: i64 = 0;
 recursive fn SimplePathFinderGraphVisitorFactory__clinit() -> i64 {
-    if jexc != 0 || SimplePathFinderGraphVisitorFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SimplePathFinderGraphVisitorFactory__sinit == 2 { return jr_noClassDef("SimplePathFinderGraphVisitorFactory"); }
+    if SimplePathFinderGraphVisitorFactory__sinit != 0 { return 0; }
     SimplePathFinderGraphVisitorFactory__sinit = 1;
+    SimplePathFinderGraphVisitorFactory__clinitBody();
+    if jexc != 0 { SimplePathFinderGraphVisitorFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SimplePathFinderGraphVisitorFactory__clinitBody() -> i64 {
     PathFinderGraphVisitorFactoryBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

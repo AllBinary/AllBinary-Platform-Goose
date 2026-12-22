@@ -19,8 +19,15 @@
 // jfield UserEmailConfigurationMapping userEmailConfigurationInterface
 var UserEmailConfigurationMapping__sinit: i64 = 0;
 recursive fn UserEmailConfigurationMapping__clinit() -> i64 {
-    if jexc != 0 || UserEmailConfigurationMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserEmailConfigurationMapping__sinit == 2 { return jr_noClassDef("UserEmailConfigurationMapping"); }
+    if UserEmailConfigurationMapping__sinit != 0 { return 0; }
     UserEmailConfigurationMapping__sinit = 1;
+    UserEmailConfigurationMapping__clinitBody();
+    if jexc != 0 { UserEmailConfigurationMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserEmailConfigurationMapping__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

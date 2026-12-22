@@ -19,8 +19,15 @@
 // jfield CustomItemsRequestHelper logUtil basicItemData request id className packageName timeEntered lastModified
 var CustomItemsRequestHelper__sinit: i64 = 0;
 recursive fn CustomItemsRequestHelper__clinit() -> i64 {
-    if jexc != 0 || CustomItemsRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomItemsRequestHelper__sinit == 2 { return jr_noClassDef("CustomItemsRequestHelper"); }
+    if CustomItemsRequestHelper__sinit != 0 { return 0; }
     CustomItemsRequestHelper__sinit = 1;
+    CustomItemsRequestHelper__clinitBody();
+    if jexc != 0 { CustomItemsRequestHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomItemsRequestHelper__clinitBody() -> i64 {
     ModifyTable__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -109,9 +116,9 @@ recursive fn CustomItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             jm_insert_1__hO(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), l_values);
             if jexc != 0 { break; }
             var l_success: i64 = jr_concat(jr_concat(jr_str("Successfully inserted "), CustomItemsRequestHelper__uget_id(this)), jr_str(" into items table"));
-            let jcond_N73019: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73041: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N73019) {
+            if jt(jcond_N73041) {
                 jm_putF_3__hSOS(CustomItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"));
                 if jexc != 0 { break; }
             }
@@ -122,9 +129,9 @@ recursive fn CustomItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_concat(jr_concat(jr_str("Failed to insert "), CustomItemsRequestHelper__uget_id(this)), jr_str(" into items table"));
-            let jcond_N73226: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73248: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73226) {
+            if jt(jcond_N73248) {
                 jm_put_4__hSOSO(CustomItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomItemsRequestHelper__uget_commonStrings(this)), this, jr_str("inserts()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -139,9 +146,9 @@ recursive fn CustomItemsRequestHelper__m_delete_0(this: i64) -> i64 {
             jm_delete_1__hS(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), CustomItemsRequestHelper__uget_id(this));
             if jexc != 0 { break; }
             var l_success: i64 = jr_str("Successfully deleted");
-            let jcond_N73533: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73555: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N73533) {
+            if jt(jcond_N73555) {
                 jm_putF_3__hSOS(CustomItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"));
                 if jexc != 0 { break; }
             }
@@ -152,9 +159,9 @@ recursive fn CustomItemsRequestHelper__m_delete_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to delete");
-            let jcond_N73710: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73732: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73710) {
+            if jt(jcond_N73732) {
                 jm_put_4__hSOSO(CustomItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomItemsRequestHelper__uget_commonStrings(this)), this, jr_str("delete()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -171,9 +178,9 @@ recursive fn CustomItemsRequestHelper__m_update_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_update_1__hO(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), l_values);
             if jexc != 0 { break; }
-            let jcond_N74058: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74080: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74058) {
+            if jt(jcond_N74080) {
                 jm_putF_3__hSOS(CustomItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CustomItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str("update()"));
                 if jexc != 0 { break; }
             }
@@ -184,9 +191,9 @@ recursive fn CustomItemsRequestHelper__m_update_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_concat(jr_str("Failed to update: "), CustomItemsRequestHelper__uget_id(this));
-            let jcond_N74360: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74382: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74360) {
+            if jt(jcond_N74382) {
                 jm_put_4__hSOSO(CustomItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomItemsRequestHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
                 if jexc != 0 { return 0; }
             }

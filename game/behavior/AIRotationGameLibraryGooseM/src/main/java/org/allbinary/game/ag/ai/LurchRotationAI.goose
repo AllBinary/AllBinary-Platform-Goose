@@ -19,8 +19,15 @@
 // jfield LurchRotationAI rotationAnimationInterface
 var LurchRotationAI__sinit: i64 = 0;
 recursive fn LurchRotationAI__clinit() -> i64 {
-    if jexc != 0 || LurchRotationAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LurchRotationAI__sinit == 2 { return jr_noClassDef("LurchRotationAI"); }
+    if LurchRotationAI__sinit != 0 { return 0; }
     LurchRotationAI__sinit = 1;
+    LurchRotationAI__clinitBody();
+    if jexc != 0 { LurchRotationAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LurchRotationAI__clinitBody() -> i64 {
     LurchAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

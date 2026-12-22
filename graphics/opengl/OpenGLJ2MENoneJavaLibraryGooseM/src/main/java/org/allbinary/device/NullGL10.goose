@@ -21,8 +21,15 @@ var NullGL10__sv_NULL_GL10: i64 = 0;
 recursive fn NullGL10__sget_NULL_GL10() -> i64 { NullGL10__clinit(); return NullGL10__sv_NULL_GL10; }
 recursive fn NullGL10__sset_NULL_GL10(v: i64) -> i64 { NullGL10__clinit(); if jexc != 0 { return 0; } NullGL10__sv_NULL_GL10 = v; return v; }
 recursive fn NullGL10__clinit() -> i64 {
-    if jexc != 0 || NullGL10__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullGL10__sinit == 2 { return jr_noClassDef("NullGL10"); }
+    if NullGL10__sinit != 0 { return 0; }
     NullGL10__sinit = 1;
+    NullGL10__clinitBody();
+    if jexc != 0 { NullGL10__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullGL10__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullGL10__new_0(); if jexc != 0 { return 0; } NullGL10__sv_NULL_GL10 = jv; }

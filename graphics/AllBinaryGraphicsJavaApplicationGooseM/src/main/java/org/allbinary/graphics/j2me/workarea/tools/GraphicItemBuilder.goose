@@ -18,8 +18,15 @@
 // jclass GraphicItemBuilder extends Object
 var GraphicItemBuilder__sinit: i64 = 0;
 recursive fn GraphicItemBuilder__clinit() -> i64 {
-    if jexc != 0 || GraphicItemBuilder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GraphicItemBuilder__sinit == 2 { return jr_noClassDef("GraphicItemBuilder"); }
+    if GraphicItemBuilder__sinit != 0 { return 0; }
     GraphicItemBuilder__sinit = 1;
+    GraphicItemBuilder__clinitBody();
+    if jexc != 0 { GraphicItemBuilder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GraphicItemBuilder__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -49,7 +56,7 @@ recursive fn GraphicItemBuilder__s_getInstance_1__pO(p_node: i64) -> i64 {
     var l_node: i64 = p_node;
         var l_graphicItemName: i64 = jm_getNodeName_0(l_node);
         if jexc != 0 { return 0; }
-        let jcond_N69423: i64 = jb(jm_compareTo_1__hS(l_graphicItemName, jgetf_LINES(PointsDomUtil__s_getInstance_0())) == 0);
+        let jcond_N69423: i64 = jb(jm_compareTo_1__hS__xString(l_graphicItemName, jgetf_LINES(PointsDomUtil__s_getInstance_0())) == 0);
         if jexc != 0 { return 0; }
         if jt(jcond_N69423) {
             return LinesGraphicItem__new_1(l_node);

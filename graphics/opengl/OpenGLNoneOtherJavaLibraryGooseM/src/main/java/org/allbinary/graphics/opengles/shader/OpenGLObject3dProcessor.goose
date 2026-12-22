@@ -5,8 +5,15 @@
 // jfield OpenGLObject3dProcessor commonStrings
 var OpenGLObject3dProcessor__sinit: i64 = 0;
 recursive fn OpenGLObject3dProcessor__clinit() -> i64 {
-    if jexc != 0 || OpenGLObject3dProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLObject3dProcessor__sinit == 2 { return jr_noClassDef("OpenGLObject3dProcessor"); }
+    if OpenGLObject3dProcessor__sinit != 0 { return 0; }
     OpenGLObject3dProcessor__sinit = 1;
+    OpenGLObject3dProcessor__clinitBody();
+    if jexc != 0 { OpenGLObject3dProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLObject3dProcessor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

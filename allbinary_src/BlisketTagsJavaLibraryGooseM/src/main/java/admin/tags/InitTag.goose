@@ -18,8 +18,15 @@
 // jclass InitTag extends TableTag
 var InitTag__sinit: i64 = 0;
 recursive fn InitTag__clinit() -> i64 {
-    if jexc != 0 || InitTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InitTag__sinit == 2 { return jr_noClassDef("InitTag"); }
+    if InitTag__sinit != 0 { return 0; }
     InitTag__sinit = 1;
+    InitTag__clinitBody();
+    if jexc != 0 { InitTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InitTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

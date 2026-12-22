@@ -18,8 +18,15 @@
 // jclass CharacterSet extends Object
 var CharacterSet__sinit: i64 = 0;
 recursive fn CharacterSet__clinit() -> i64 {
-    if jexc != 0 || CharacterSet__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CharacterSet__sinit == 2 { return jr_noClassDef("CharacterSet"); }
+    if CharacterSet__sinit != 0 { return 0; }
     CharacterSet__sinit = 1;
+    CharacterSet__clinitBody();
+    if jexc != 0 { CharacterSet__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CharacterSet__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

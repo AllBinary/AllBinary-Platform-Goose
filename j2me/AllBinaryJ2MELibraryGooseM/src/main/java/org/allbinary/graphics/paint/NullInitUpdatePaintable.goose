@@ -21,8 +21,15 @@ var NullInitUpdatePaintable__sv_SINGLETON: i64 = 0;
 recursive fn NullInitUpdatePaintable__sget_SINGLETON() -> i64 { NullInitUpdatePaintable__clinit(); return NullInitUpdatePaintable__sv_SINGLETON; }
 recursive fn NullInitUpdatePaintable__sset_SINGLETON(v: i64) -> i64 { NullInitUpdatePaintable__clinit(); if jexc != 0 { return 0; } NullInitUpdatePaintable__sv_SINGLETON = v; return v; }
 recursive fn NullInitUpdatePaintable__clinit() -> i64 {
-    if jexc != 0 || NullInitUpdatePaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullInitUpdatePaintable__sinit == 2 { return jr_noClassDef("NullInitUpdatePaintable"); }
+    if NullInitUpdatePaintable__sinit != 0 { return 0; }
     NullInitUpdatePaintable__sinit = 1;
+    NullInitUpdatePaintable__clinitBody();
+    if jexc != 0 { NullInitUpdatePaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullInitUpdatePaintable__clinitBody() -> i64 {
     InitUpdatePaintable__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullInitUpdatePaintable__new_0(); if jexc != 0 { return 0; } NullInitUpdatePaintable__sv_SINGLETON = jv; }

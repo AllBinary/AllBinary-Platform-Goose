@@ -19,8 +19,15 @@
 // jfield WaypointRTSFormInput WAYPOINT_EVENT dragToSpotGameNotificationEvent spotTakenGameNotificationEvent buildingCollisionGameNotificationEvent roadCollisionGameNotificationEvent newWaypointGameNotificationEvent noMoneyGameNotificationEvent isPrimaryWaypointCreator stickyAssociatedRtsLayer
 var WaypointRTSFormInput__sinit: i64 = 0;
 recursive fn WaypointRTSFormInput__clinit() -> i64 {
-    if jexc != 0 || WaypointRTSFormInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WaypointRTSFormInput__sinit == 2 { return jr_noClassDef("WaypointRTSFormInput"); }
+    if WaypointRTSFormInput__sinit != 0 { return 0; }
     WaypointRTSFormInput__sinit = 1;
+    WaypointRTSFormInput__clinitBody();
+    if jexc != 0 { WaypointRTSFormInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WaypointRTSFormInput__clinitBody() -> i64 {
     RTSFormInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

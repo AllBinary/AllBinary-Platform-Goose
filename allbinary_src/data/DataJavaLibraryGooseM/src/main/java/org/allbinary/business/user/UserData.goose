@@ -84,8 +84,15 @@ var UserData__sv_CONFIGURATION: i64 = 0;
 recursive fn UserData__sget_CONFIGURATION() -> i64 { UserData__clinit(); return UserData__sv_CONFIGURATION; }
 recursive fn UserData__sset_CONFIGURATION(v: i64) -> i64 { UserData__clinit(); if jexc != 0 { return 0; } UserData__sv_CONFIGURATION = v; return v; }
 recursive fn UserData__clinit() -> i64 {
-    if jexc != 0 || UserData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserData__sinit == 2 { return jr_noClassDef("UserData"); }
+    if UserData__sinit != 0 { return 0; }
     UserData__sinit = 1;
+    UserData__clinitBody();
+    if jexc != 0 { UserData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     UserData__sv_MAXLEN = 250;

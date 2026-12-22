@@ -19,8 +19,15 @@
 // jfield LogTableEntity tableName
 var LogTableEntity__sinit: i64 = 0;
 recursive fn LogTableEntity__clinit() -> i64 {
-    if jexc != 0 || LogTableEntity__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogTableEntity__sinit == 2 { return jr_noClassDef("LogTableEntity"); }
+    if LogTableEntity__sinit != 0 { return 0; }
     LogTableEntity__sinit = 1;
+    LogTableEntity__clinitBody();
+    if jexc != 0 { LogTableEntity__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogTableEntity__clinitBody() -> i64 {
     AbSqlBean__clinit();
     if jexc != 0 { return 0; }
     return 0;

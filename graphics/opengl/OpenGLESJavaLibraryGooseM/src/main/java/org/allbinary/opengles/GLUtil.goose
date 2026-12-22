@@ -22,8 +22,15 @@ var GLUtil__sv_instance: i64 = 0;
 recursive fn GLUtil__sget_instance() -> i64 { GLUtil__clinit(); return GLUtil__sv_instance; }
 recursive fn GLUtil__sset_instance(v: i64) -> i64 { GLUtil__clinit(); if jexc != 0 { return 0; } GLUtil__sv_instance = v; return v; }
 recursive fn GLUtil__clinit() -> i64 {
-    if jexc != 0 || GLUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GLUtil__sinit == 2 { return jr_noClassDef("GLUtil"); }
+    if GLUtil__sinit != 0 { return 0; }
     GLUtil__sinit = 1;
+    GLUtil__clinitBody();
+    if jexc != 0 { GLUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GLUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GLUtil__new_0(); if jexc != 0 { return 0; } GLUtil__sv_instance = jv; }
@@ -66,11 +73,11 @@ recursive fn GLUtil__m_makeFloatBuffer3_3__pDDD(this: i64, p_p_a: i64, p_p_b: i6
         if jexc != 0 { return 0; }
         var l_buffer: i64 = jm_asFloatBuffer_0(l_b);
         if jexc != 0 { return 0; }
-        jm_put_1__hD(l_buffer, l_p_a);
+        jm_put_1__hD__xfloat(l_buffer, l_p_a);
         if jexc != 0 { return 0; }
-        jm_put_1__hD(l_buffer, l_p_b);
+        jm_put_1__hD__xfloat(l_buffer, l_p_b);
         if jexc != 0 { return 0; }
-        jm_put_1__hD(l_buffer, l_p_c);
+        jm_put_1__hD__xfloat(l_buffer, l_p_c);
         if jexc != 0 { return 0; }
         jm_position_2__hOI(this, l_buffer, 0);
         if jexc != 0 { return 0; }
@@ -89,13 +96,13 @@ recursive fn GLUtil__m_makeFloatBuffer4_4__pDDDD(this: i64, p_p_a: i64, p_p_b: i
         if jexc != 0 { return 0; }
         var l_buffer: i64 = jm_asFloatBuffer_0(l_b);
         if jexc != 0 { return 0; }
-        jm_put_1__hD(l_buffer, l_p_a);
+        jm_put_1__hD__xfloat(l_buffer, l_p_a);
         if jexc != 0 { return 0; }
-        jm_put_1__hD(l_buffer, l_p_b);
+        jm_put_1__hD__xfloat(l_buffer, l_p_b);
         if jexc != 0 { return 0; }
-        jm_put_1__hD(l_buffer, l_p_c);
+        jm_put_1__hD__xfloat(l_buffer, l_p_c);
         if jexc != 0 { return 0; }
-        jm_put_1__hD(l_buffer, l_p_d);
+        jm_put_1__hD__xfloat(l_buffer, l_p_d);
         if jexc != 0 { return 0; }
         jm_position_2__hOI(this, l_buffer, 0);
         if jexc != 0 { return 0; }
@@ -114,11 +121,11 @@ recursive fn GLUtil__m_makeFloatBuffer_1__pO(this: i64, p_byteBuffer: i64) -> i6
         var l_unsigned: i64 = 0;
         var l_v: i64 = 0;
         loop {
-            let jcond_N67392: i64 = jm_hasRemaining_0(l_byteBuffer); if jexc != 0 || !jt(jcond_N67392) { break; }
+            let jcond_N67400: i64 = jm_hasRemaining_0(l_byteBuffer); if jexc != 0 || !jt(jcond_N67400) { break; }
             jasg(l_unsigned, ((jm_get_0(l_byteBuffer)) & 0xFF));
             if jexc != 0 { break; }
             l_v = jd2f(jd(jf((jd2f(jl2d(l_unsigned)))) / jf(jd(255.0))));
-            jm_put_1__hD(l_buffer, l_v);
+            jm_put_1__hD__xfloat(l_buffer, l_v);
             if jexc != 0 { break; }
         }
         if jexc != 0 { return 0; }
@@ -148,13 +155,13 @@ recursive fn GLUtil__m_rotateUVs_4__pADDD(this: i64, p_uvs: i64, p_angleDegrees:
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N67834 = true;
+            var jfirst_N67842 = true;
             loop {
-                if !jfirst_N67834 {
+                if !jfirst_N67842 {
                     l_i = ji(l_i + 2);
                 }
-                jfirst_N67834 = false;
-                let jcond_N68374: i64 = jb(l_i < jr_alen(l_uvs)); if jexc != 0 || !jt(jcond_N68374) { break; }
+                jfirst_N67842 = false;
+                let jcond_N68382: i64 = jb(l_i < jr_alen(l_uvs)); if jexc != 0 || !jt(jcond_N68382) { break; }
             var l_u: i64 = jr_aget(l_uvs, l_i);
             if jexc != 0 { break; }
             var l_v: i64 = jr_aget(l_uvs, ji(l_i + 1));

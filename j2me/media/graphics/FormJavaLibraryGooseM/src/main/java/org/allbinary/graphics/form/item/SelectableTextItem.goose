@@ -18,8 +18,15 @@
 // jclass SelectableTextItem extends ABTextItem
 var SelectableTextItem__sinit: i64 = 0;
 recursive fn SelectableTextItem__clinit() -> i64 {
-    if jexc != 0 || SelectableTextItem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SelectableTextItem__sinit == 2 { return jr_noClassDef("SelectableTextItem"); }
+    if SelectableTextItem__sinit != 0 { return 0; }
     SelectableTextItem__sinit = 1;
+    SelectableTextItem__clinitBody();
+    if jexc != 0 { SelectableTextItem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SelectableTextItem__clinitBody() -> i64 {
     ABTextItem__clinit();
     if jexc != 0 { return 0; }
     return 0;

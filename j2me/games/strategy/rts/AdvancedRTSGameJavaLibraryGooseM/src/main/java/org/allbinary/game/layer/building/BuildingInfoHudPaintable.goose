@@ -22,8 +22,15 @@ var BuildingInfoHudPaintable__sv_instance: i64 = 0;
 recursive fn BuildingInfoHudPaintable__sget_instance() -> i64 { BuildingInfoHudPaintable__clinit(); return BuildingInfoHudPaintable__sv_instance; }
 recursive fn BuildingInfoHudPaintable__sset_instance(v: i64) -> i64 { BuildingInfoHudPaintable__clinit(); if jexc != 0 { return 0; } BuildingInfoHudPaintable__sv_instance = v; return v; }
 recursive fn BuildingInfoHudPaintable__clinit() -> i64 {
-    if jexc != 0 || BuildingInfoHudPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BuildingInfoHudPaintable__sinit == 2 { return jr_noClassDef("BuildingInfoHudPaintable"); }
+    if BuildingInfoHudPaintable__sinit != 0 { return 0; }
     BuildingInfoHudPaintable__sinit = 1;
+    BuildingInfoHudPaintable__clinitBody();
+    if jexc != 0 { BuildingInfoHudPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BuildingInfoHudPaintable__clinitBody() -> i64 {
     SelectionHudPaintable__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BuildingInfoHudPaintable__new_0(); if jexc != 0 { return 0; } BuildingInfoHudPaintable__sv_instance = jv; }
@@ -179,8 +186,15 @@ recursive fn BuildingInfoHudPaintable__m_setRtsLayer_1__pO(this: i64, p_rtsLayer
 // jouter BuildingNumberHud BuildingInfoHudPaintable
 var BuildingNumberHud__sinit: i64 = 0;
 recursive fn BuildingNumberHud__clinit() -> i64 {
-    if jexc != 0 || BuildingNumberHud__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BuildingNumberHud__sinit == 2 { return jr_noClassDef("BuildingNumberHud"); }
+    if BuildingNumberHud__sinit != 0 { return 0; }
     BuildingNumberHud__sinit = 1;
+    BuildingNumberHud__clinitBody();
+    if jexc != 0 { BuildingNumberHud__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BuildingNumberHud__clinitBody() -> i64 {
     NumberStringHud__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -25,8 +25,15 @@ var AndroidBasicTitleProgressBar__sv_background: i64 = 0;
 recursive fn AndroidBasicTitleProgressBar__sget_background() -> i64 { AndroidBasicTitleProgressBar__clinit(); return AndroidBasicTitleProgressBar__sv_background; }
 recursive fn AndroidBasicTitleProgressBar__sset_background(v: i64) -> i64 { AndroidBasicTitleProgressBar__clinit(); if jexc != 0 { return 0; } AndroidBasicTitleProgressBar__sv_background = v; return v; }
 recursive fn AndroidBasicTitleProgressBar__clinit() -> i64 {
-    if jexc != 0 || AndroidBasicTitleProgressBar__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidBasicTitleProgressBar__sinit == 2 { return jr_noClassDef("AndroidBasicTitleProgressBar"); }
+    if AndroidBasicTitleProgressBar__sinit != 0 { return 0; }
     AndroidBasicTitleProgressBar__sinit = 1;
+    AndroidBasicTitleProgressBar__clinitBody();
+    if jexc != 0 { AndroidBasicTitleProgressBar__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidBasicTitleProgressBar__clinitBody() -> i64 {
     ProgressCanvas__clinit();
     if jexc != 0 { return 0; }
     AndroidBasicTitleProgressBar__sv_RESOURCE = jr_str("ProgressImage");
@@ -69,12 +76,12 @@ recursive fn AndroidBasicTitleProgressBar__init_3(this: i64, p_title: i64, p_bac
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N86768 = true;
+            var jfirst_N86790 = true;
             loop {
-                if !jfirst_N86768 {
+                if !jfirst_N86790 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N86768 = false;
+                jfirst_N86790 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, NullImage__sget_NULL_IMAGE());
             if jexc != 0 { break; }
@@ -94,9 +101,9 @@ recursive fn AndroidBasicTitleProgressBar__new_3(p_title: i64, p_backgroundBasic
 recursive fn AndroidBasicTitleProgressBar__m_init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N86988: i64 = jb(AndroidBasicTitleProgressBar__sget_background() != 0);
+            let jcond_N87010: i64 = jb(AndroidBasicTitleProgressBar__sget_background() != 0);
             if jexc != 0 { break; }
-            if jt(jcond_N86988) {
+            if jt(jcond_N87010) {
                 jm_addResource_2__hSO(ResourceUtil__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE(), Integer__new_1(AndroidBasicTitleProgressBar__sget_background()));
                 if jexc != 0 { break; }
                 GameFeatureImageCacheFactory__s_init_0();
@@ -148,21 +155,21 @@ recursive fn AndroidBasicTitleProgressBar__m_initActivity_1__pO(this: i64, p_act
 recursive fn AndroidBasicTitleProgressBar__m_updateCurrent_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N87885: i64 = jnot(jm_isBackground_0(this));
+            let jcond_N87907: i64 = jnot(jm_isBackground_0(this));
             if jexc != 0 { break; }
-            if jt(jcond_N87885) {
+            if jt(jcond_N87907) {
                 AndroidBasicTitleProgressBar__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
                 if jexc != 0 { break; }
             } else {
-            let jcond_N87909: i64 = jb(AndroidBasicTitleProgressBar__sget_background() != 0);
+            let jcond_N87931: i64 = jb(AndroidBasicTitleProgressBar__sget_background() != 0);
             if jexc != 0 { break; }
-            if jt(jcond_N87909) {
+            if jt(jcond_N87931) {
                 var l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
                 if jexc != 0 { break; }
                 var l_currentImage: i64 = 0;
-                let jcond_N88024: i64 = jm_isPortrait_0(l_displayInfo);
+                let jcond_N88046: i64 = jm_isPortrait_0(l_displayInfo);
                 if jexc != 0 { break; }
-                if jt(jcond_N88024) {
+                if jt(jcond_N88046) {
                     jasg(l_currentImage, jm_getImage_1__hI(this, 0));
                     if jexc != 0 { break; }
                 } else {
@@ -226,9 +233,9 @@ recursive fn AndroidBasicTitleProgressBar__m_loadProgressImages_0(this: i64) -> 
             if jexc != 0 { break; }
             var l_lastHeight: i64 = jm_getLastHeight_0(l_displayInfo);
             if jexc != 0 { break; }
-            let jcond_N89116: i64 = jm_isPortraitWH_2__hII(l_displayInfo, l_lastWidth, l_lastHeight);
+            let jcond_N89138: i64 = jm_isPortraitWH_2__hII(l_displayInfo, l_lastWidth, l_lastHeight);
             if jexc != 0 { break; }
-            if jt(jcond_N89116) {
+            if jt(jcond_N89138) {
                 jm_setImages_3__hIII(this, 0, l_lastWidth, l_lastHeight);
                 if jexc != 0 { break; }
             } else {
@@ -258,9 +265,9 @@ recursive fn AndroidBasicTitleProgressBar__m_loadProgressImages_0(this: i64) -> 
 }
 recursive fn AndroidBasicTitleProgressBar__m_isInitialized_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N89671: i64 = jb(AndroidBasicTitleProgressBar__uget_midletActivity(this) != AndroidUtil__sget_NULL_ACTIVITY());
+        let jcond_N89693: i64 = jb(AndroidBasicTitleProgressBar__uget_midletActivity(this) != AndroidUtil__sget_NULL_ACTIVITY());
         if jexc != 0 { return 0; }
-        if jt(jcond_N89671) {
+        if jt(jcond_N89693) {
             return 1;
         } else {
             return 0;
@@ -316,9 +323,9 @@ recursive fn AndroidBasicTitleProgressBar__m_addEarlyPortion_3__pISI(this: i64, 
             AndroidBasicTitleProgressBar__uset_portion(this, l_value);
             ProgressCanvas__m_addEarlyPortion_3__hISI(this, l_value, l_text, l_index);
             if jexc != 0 { break; }
-            let jcond_N90487: i64 = jb(AndroidBasicTitleProgressBar__uget_midletActivity(this) != AndroidUtil__sget_NULL_ACTIVITY());
+            let jcond_N90509: i64 = jb(AndroidBasicTitleProgressBar__uget_midletActivity(this) != AndroidUtil__sget_NULL_ACTIVITY());
             if jexc != 0 { break; }
-            if jt(jcond_N90487) {
+            if jt(jcond_N90509) {
                 jm_runOnUiThread_1__hO(AndroidBasicTitleProgressBar__uget_midletActivity(this), AndroidBasicTitleProgressBar__uget_titleProgressDialogPortionSetProgressRunnable(this));
                 if jexc != 0 { break; }
             }
@@ -405,23 +412,23 @@ recursive fn AndroidBasicTitleProgressBar__m_setImages_3__pIII(this: i64, p_inde
     var l_lastWidth: i64 = p_lastWidth;
     var l_lastHeight: i64 = p_lastHeight;
         var l_image: i64 = AndroidBasicTitleProgressBar__uget_image(this);
-        let jcond_N91723: i64 = jb(l_image != NullImage__sget_NULL_IMAGE());
+        let jcond_N91745: i64 = jb(l_image != NullImage__sget_NULL_IMAGE());
         if jexc != 0 { return 0; }
-        if jt(jcond_N91723) {
-            let jcond_N91765: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()));
+        if jt(jcond_N91745) {
+            let jcond_N91787: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N91765) {
-                let jcond_N92159: i64 = jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) == NullImage__sget_NULL_IMAGE());
+            if jt(jcond_N91787) {
+                let jcond_N92181: i64 = jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) == NullImage__sget_NULL_IMAGE());
                 if jexc != 0 { return 0; }
-                if jt(jcond_N92159) {
+                if jt(jcond_N92181) {
                     jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, jm_createImage2_7__hOODDDDZ(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jd2f(jl2d(l_lastWidth)), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jd(jf(jd2f(jl2d(l_lastHeight))) - jf(jd(20.0)))), jd2f(jl2d(jm_getHeight_0(l_image))), 0));
                     if jexc != 0 { return 0; }
                 }
             } else {
                 var l_nextIndex: i64 = ji(l_index + 1);
-                let jcond_N91877: i64 = jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex) == NullImage__sget_NULL_IMAGE());
+                let jcond_N91899: i64 = jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex) == NullImage__sget_NULL_IMAGE());
                 if jexc != 0 { return 0; }
-                if jt(jcond_N91877) {
+                if jt(jcond_N91899) {
                     jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex, jm_createImage2_7__hOODDDDZ(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jd2f(jl2d(l_lastWidth)), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jd(jf(jd2f(jl2d(l_lastHeight))) - jf(jd(28.0)))), jd2f(jl2d(jm_getHeight_0(l_image))), 0));
                     if jexc != 0 { return 0; }
                 }
@@ -442,16 +449,16 @@ recursive fn AndroidBasicTitleProgressBar__m_initOpenGL_1__pO(this: i64, p_graph
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N92775 = true;
+            var jfirst_N92797 = true;
             loop {
-                if !jfirst_N92775 {
+                if !jfirst_N92797 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N92775 = false;
+                jfirst_N92797 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            let jcond_N92783: i64 = jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) != NullImage__sget_NULL_IMAGE());
+            let jcond_N92805: i64 = jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) != NullImage__sget_NULL_IMAGE());
             if jexc != 0 { break; }
-            if jt(jcond_N92783) {
+            if jt(jcond_N92805) {
                 jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, jm_encapsulate_1__hO(l_preResourceImageUtil, jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index)));
                 if jexc != 0 { break; }
             }
@@ -477,16 +484,16 @@ recursive fn AndroidBasicTitleProgressBar__m_update_1__pO(this: i64, p_graphics:
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N93370 = true;
+            var jfirst_N93392 = true;
             loop {
-                if !jfirst_N93370 {
+                if !jfirst_N93392 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N93370 = false;
+                jfirst_N93392 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            let jcond_N93378: i64 = jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) != NullImage__sget_NULL_IMAGE());
+            let jcond_N93400: i64 = jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) != NullImage__sget_NULL_IMAGE());
             if jexc != 0 { break; }
-            if jt(jcond_N93378) {
+            if jt(jcond_N93400) {
                 jm_update_2__hOO(l_preResourceImageUtil, l_graphics, jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index));
                 if jexc != 0 { break; }
             }
@@ -500,9 +507,9 @@ recursive fn AndroidBasicTitleProgressBar__m_getImage_1__pI(this: i64, p_index: 
     var l_index: i64 = p_index;
         var l_image: i64 = NullImage__sget_NULL_IMAGE();
         if jexc != 0 { return 0; }
-        let jcond_N93697: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()));
+        let jcond_N93719: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N93697) {
+        if jt(jcond_N93719) {
             jasg(l_image, jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index));
             if jexc != 0 { return 0; }
         } else {

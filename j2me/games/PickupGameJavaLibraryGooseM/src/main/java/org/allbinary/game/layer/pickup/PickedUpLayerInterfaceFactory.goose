@@ -19,8 +19,15 @@
 // jfield PickedUpLayerInterfaceFactory pickedUpLayerType iconLayer animationInterface
 var PickedUpLayerInterfaceFactory__sinit: i64 = 0;
 recursive fn PickedUpLayerInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || PickedUpLayerInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PickedUpLayerInterfaceFactory__sinit == 2 { return jr_noClassDef("PickedUpLayerInterfaceFactory"); }
+    if PickedUpLayerInterfaceFactory__sinit != 0 { return 0; }
     PickedUpLayerInterfaceFactory__sinit = 1;
+    PickedUpLayerInterfaceFactory__clinitBody();
+    if jexc != 0 { PickedUpLayerInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PickedUpLayerInterfaceFactory__clinitBody() -> i64 {
     PickedUpLayerInterfaceFactoryBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

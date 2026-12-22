@@ -19,8 +19,15 @@
 // jfield Rectangle point width height
 var Rectangle__sinit: i64 = 0;
 recursive fn Rectangle__clinit() -> i64 {
-    if jexc != 0 || Rectangle__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Rectangle__sinit == 2 { return jr_noClassDef("Rectangle"); }
+    if Rectangle__sinit != 0 { return 0; }
     Rectangle__sinit = 1;
+    Rectangle__clinitBody();
+    if jexc != 0 { Rectangle__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Rectangle__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

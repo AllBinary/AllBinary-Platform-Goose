@@ -18,8 +18,15 @@
 // jclass NormalJ2MEDefaultGameInputMapping extends PersistentInputMapping
 var NormalJ2MEDefaultGameInputMapping__sinit: i64 = 0;
 recursive fn NormalJ2MEDefaultGameInputMapping__clinit() -> i64 {
-    if jexc != 0 || NormalJ2MEDefaultGameInputMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NormalJ2MEDefaultGameInputMapping__sinit == 2 { return jr_noClassDef("NormalJ2MEDefaultGameInputMapping"); }
+    if NormalJ2MEDefaultGameInputMapping__sinit != 0 { return 0; }
     NormalJ2MEDefaultGameInputMapping__sinit = 1;
+    NormalJ2MEDefaultGameInputMapping__clinitBody();
+    if jexc != 0 { NormalJ2MEDefaultGameInputMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NormalJ2MEDefaultGameInputMapping__clinitBody() -> i64 {
     PersistentInputMapping__clinit();
     if jexc != 0 { return 0; }
     return 0;

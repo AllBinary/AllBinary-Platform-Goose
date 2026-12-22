@@ -19,8 +19,15 @@
 // jfield MiniMapLayer allBinaryTiledLayer geographicMapCellPositionFactory list basicColorList positionList animationInterface
 var MiniMapLayer__sinit: i64 = 0;
 recursive fn MiniMapLayer__clinit() -> i64 {
-    if jexc != 0 || MiniMapLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MiniMapLayer__sinit == 2 { return jr_noClassDef("MiniMapLayer"); }
+    if MiniMapLayer__sinit != 0 { return 0; }
     MiniMapLayer__sinit = 1;
+    MiniMapLayer__clinitBody();
+    if jexc != 0 { MiniMapLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MiniMapLayer__clinitBody() -> i64 {
     AllBinaryLayer__clinit();
     if jexc != 0 { return 0; }
     return 0;

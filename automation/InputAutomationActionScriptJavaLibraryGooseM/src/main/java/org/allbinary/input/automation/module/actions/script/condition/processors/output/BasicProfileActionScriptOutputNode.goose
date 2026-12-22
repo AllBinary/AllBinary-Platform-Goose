@@ -18,8 +18,15 @@
 // jclass BasicProfileActionScriptOutputNode extends Object
 var BasicProfileActionScriptOutputNode__sinit: i64 = 0;
 recursive fn BasicProfileActionScriptOutputNode__clinit() -> i64 {
-    if jexc != 0 || BasicProfileActionScriptOutputNode__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicProfileActionScriptOutputNode__sinit == 2 { return jr_noClassDef("BasicProfileActionScriptOutputNode"); }
+    if BasicProfileActionScriptOutputNode__sinit != 0 { return 0; }
     BasicProfileActionScriptOutputNode__sinit = 1;
+    BasicProfileActionScriptOutputNode__clinitBody();
+    if jexc != 0 { BasicProfileActionScriptOutputNode__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicProfileActionScriptOutputNode__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

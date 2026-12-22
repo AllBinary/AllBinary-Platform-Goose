@@ -19,8 +19,15 @@
 // jfield TimeCreatedView timeCreated
 var TimeCreatedView__sinit: i64 = 0;
 recursive fn TimeCreatedView__clinit() -> i64 {
-    if jexc != 0 || TimeCreatedView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimeCreatedView__sinit == 2 { return jr_noClassDef("TimeCreatedView"); }
+    if TimeCreatedView__sinit != 0 { return 0; }
     TimeCreatedView__sinit = 1;
+    TimeCreatedView__clinitBody();
+    if jexc != 0 { TimeCreatedView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimeCreatedView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

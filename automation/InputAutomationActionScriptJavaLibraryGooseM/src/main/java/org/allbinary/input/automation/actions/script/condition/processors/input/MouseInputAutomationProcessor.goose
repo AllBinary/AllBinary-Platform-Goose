@@ -18,8 +18,15 @@
 // jclass MouseInputAutomationProcessor extends Object
 var MouseInputAutomationProcessor__sinit: i64 = 0;
 recursive fn MouseInputAutomationProcessor__clinit() -> i64 {
-    if jexc != 0 || MouseInputAutomationProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MouseInputAutomationProcessor__sinit == 2 { return jr_noClassDef("MouseInputAutomationProcessor"); }
+    if MouseInputAutomationProcessor__sinit != 0 { return 0; }
     MouseInputAutomationProcessor__sinit = 1;
+    MouseInputAutomationProcessor__clinitBody();
+    if jexc != 0 { MouseInputAutomationProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MouseInputAutomationProcessor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -61,19 +68,19 @@ recursive fn MouseInputAutomationProcessor__s_process_1__pO(p_mouseActionScriptI
             jm_mouseMove_1__hO(l_inputRobotInterface, jm_getPoint_0(l_mouseActionScriptInputInterface));
             if jexc != 0 { return 0; }
         }
-        Thread__s_sleep_1__hI(jm_getTime_0(l_mouseActionScriptInputInterface));
+        Thread__s_sleep_1__hI__xlong(jm_getTime_0(l_mouseActionScriptInputInterface));
         if jexc != 0 { return 0; }
-        let jcond_N70282: i64 = jb(jm_getButtonClicks_0(l_mouseActionScriptInputInterface) != 0);
+        let jcond_N70283: i64 = jb(jm_getButtonClicks_0(l_mouseActionScriptInputInterface) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N70282) {
+        if jt(jcond_N70283) {
             jm_mousePress_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(jm_getButtonClicks_0(l_mouseActionScriptInputInterface)));
             if jexc != 0 { return 0; }
-            Thread__s_sleep_1__hI(jm_getTime_0(l_mouseActionScriptInputInterface));
+            Thread__s_sleep_1__hI__xlong(jm_getTime_0(l_mouseActionScriptInputInterface));
             if jexc != 0 { return 0; }
             jm_mouseRelease_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(jm_getButtonClicks_0(l_mouseActionScriptInputInterface)));
             if jexc != 0 { return 0; }
         }
-        Thread__s_sleep_1__hI(jm_getTime_0(l_mouseActionScriptInputInterface));
+        Thread__s_sleep_1__hI__xlong(jm_getTime_0(l_mouseActionScriptInputInterface));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -21,8 +21,15 @@ var CapitalEventHandlerFactory__sv_capitalEventHandlerArray: i64 = 0;
 recursive fn CapitalEventHandlerFactory__sget_capitalEventHandlerArray() -> i64 { CapitalEventHandlerFactory__clinit(); return CapitalEventHandlerFactory__sv_capitalEventHandlerArray; }
 recursive fn CapitalEventHandlerFactory__sset_capitalEventHandlerArray(v: i64) -> i64 { CapitalEventHandlerFactory__clinit(); if jexc != 0 { return 0; } CapitalEventHandlerFactory__sv_capitalEventHandlerArray = v; return v; }
 recursive fn CapitalEventHandlerFactory__clinit() -> i64 {
-    if jexc != 0 || CapitalEventHandlerFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CapitalEventHandlerFactory__sinit == 2 { return jr_noClassDef("CapitalEventHandlerFactory"); }
+    if CapitalEventHandlerFactory__sinit != 0 { return 0; }
     CapitalEventHandlerFactory__sinit = 1;
+    CapitalEventHandlerFactory__clinitBody();
+    if jexc != 0 { CapitalEventHandlerFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CapitalEventHandlerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jr_newArray(10); if jexc != 0 { return 0; } CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jv; }

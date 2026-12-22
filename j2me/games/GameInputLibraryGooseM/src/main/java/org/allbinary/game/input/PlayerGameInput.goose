@@ -19,8 +19,15 @@
 // jfield PlayerGameInput gameInputStrings playerInputId
 var PlayerGameInput__sinit: i64 = 0;
 recursive fn PlayerGameInput__clinit() -> i64 {
-    if jexc != 0 || PlayerGameInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PlayerGameInput__sinit == 2 { return jr_noClassDef("PlayerGameInput"); }
+    if PlayerGameInput__sinit != 0 { return 0; }
     PlayerGameInput__sinit = 1;
+    PlayerGameInput__clinitBody();
+    if jexc != 0 { PlayerGameInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PlayerGameInput__clinitBody() -> i64 {
     GameInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

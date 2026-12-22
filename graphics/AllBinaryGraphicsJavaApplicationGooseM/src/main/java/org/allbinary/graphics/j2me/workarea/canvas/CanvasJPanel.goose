@@ -28,8 +28,15 @@ var CanvasJPanel__sv_backgroundColor: i64 = 0;
 recursive fn CanvasJPanel__sget_backgroundColor() -> i64 { CanvasJPanel__clinit(); return CanvasJPanel__sv_backgroundColor; }
 recursive fn CanvasJPanel__sset_backgroundColor(v: i64) -> i64 { CanvasJPanel__clinit(); if jexc != 0 { return 0; } CanvasJPanel__sv_backgroundColor = v; return v; }
 recursive fn CanvasJPanel__clinit() -> i64 {
-    if jexc != 0 || CanvasJPanel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CanvasJPanel__sinit == 2 { return jr_noClassDef("CanvasJPanel"); }
+    if CanvasJPanel__sinit != 0 { return 0; }
     CanvasJPanel__sinit = 1;
+    CanvasJPanel__clinitBody();
+    if jexc != 0 { CanvasJPanel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CanvasJPanel__clinitBody() -> i64 {
     JPanel__clinit();
     if jexc != 0 { return 0; }
     CanvasJPanel__sv_frame = 0;
@@ -75,10 +82,10 @@ recursive fn CanvasJPanel__init_4(this: i64, p_workAreaJTreeJPanel: i64, p_dimen
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N80883: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_GRAPHICSCREATION());
+            let jcond_N80905: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_GRAPHICSCREATION());
             if jexc != 0 { return 0; }
-            if jt(jcond_N80883) {
-                jm_put_4__hSOSO(CanvasJPanel__uget_guiLog(this), jr_str("Constructor Error"), this, jr_str("contructor"), l_e);
+            if jt(jcond_N80905) {
+                jm_put_4__hSOSO__xString_Any_String_Exception(CanvasJPanel__uget_guiLog(this), jr_str("Constructor Error"), this, jr_str("contructor"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -122,12 +129,12 @@ recursive fn CanvasJPanel__init_3(this: i64, p_workAreaJTreeJPanel: i64, p_dimen
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N81515 = true;
+                var jfirst_N81538 = true;
                 loop {
-                    if !jfirst_N81515 {
+                    if !jfirst_N81538 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N81515 = false;
+                    jfirst_N81538 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_graphicItemTreeNode: i64 = jr_aget(l_graphicItemArray, l_index);
                 if jexc != 0 { break; }
@@ -151,10 +158,10 @@ recursive fn CanvasJPanel__init_3(this: i64, p_workAreaJTreeJPanel: i64, p_dimen
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N81857: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_GRAPHICSCREATION());
+            let jcond_N81880: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_GRAPHICSCREATION());
             if jexc != 0 { return 0; }
-            if jt(jcond_N81857) {
-                jm_put_4__hSOSO(CanvasJPanel__uget_guiLog(this), jr_str("Constructor Error"), this, jr_str("contructor"), l_e);
+            if jt(jcond_N81880) {
+                jm_put_4__hSOSO__xString_Any_String_Exception(CanvasJPanel__uget_guiLog(this), jr_str("Constructor Error"), this, jr_str("contructor"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -177,7 +184,7 @@ recursive fn CanvasJPanel__m_initMyComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         CanvasJPanel__sset_frame(ji(CanvasJPanel__sget_frame() + 1));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(CanvasJPanel__uget_workAreaJTreeJPanel(this), jm_getTreeNode_0(this));
+        jm_add_1__hO__xMutableTreeNode(CanvasJPanel__uget_workAreaJTreeJPanel(this), jm_getTreeNode_0(this));
         if jexc != 0 { return 0; }
         CanvasJPanel__uset_graphicItemHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
@@ -225,15 +232,15 @@ recursive fn CanvasJPanel__m_setCanvasSize_2__pII(this: i64, p_x: i64, p_y: i64)
             jthrow(GraphicsException__new_3(jr_concat(jr_str("Y Size Error: "), jr_strOfLong(l_y)), this, jr_str("setWorkAreaSize")));
             if jexc != 0 { return 0; }
         }
-        let jcond_N83036: i64 = jb(l_x > jm_getWidth_0(this));
+        let jcond_N83061: i64 = jb(l_x > jm_getWidth_0(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83036) {
+        if jt(jcond_N83061) {
             jsetf_isGridPossible(CanvasJPanel__uget_grid(this), 0);
             if jexc != 0 { return 0; }
         }
-        let jcond_N83116: i64 = jb(l_y > jm_getHeight_0(this));
+        let jcond_N83141: i64 = jb(l_y > jm_getHeight_0(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83116) {
+        if jt(jcond_N83141) {
             jsetf_isGridPossible(CanvasJPanel__uget_grid(this), 0);
             if jexc != 0 { return 0; }
         }
@@ -255,15 +262,15 @@ recursive fn CanvasJPanel__m_setGrid_2__pII(this: i64, p_xSize: i64, p_ySize: i6
     var l_xSize: i64 = p_xSize;
     var l_ySize: i64 = p_ySize;
         loop {
-            let jcond_N83474: i64 = jb(jt(jb(l_xSize >= jidiv(jm_getWidth_0(CanvasJPanel__u_getCanvasDimension_0(this)), 2))) || jt(jb(l_xSize < 1)));
+            let jcond_N83499: i64 = jb(jt(jb(l_xSize >= jidiv(jm_getWidth_0(CanvasJPanel__u_getCanvasDimension_0(this)), 2))) || jt(jb(l_xSize < 1)));
             if jexc != 0 { break; }
-            if jt(jcond_N83474) {
+            if jt(jcond_N83499) {
                 jthrow(GraphicsException__new_3(jr_concat(jr_concat(jr_concat(jr_str("X Size Error: "), jr_strOfLong(l_xSize)), jr_str(" WorkArea X: ")), jr_strOfLong(jm_getWidth_0(CanvasJPanel__u_getCanvasDimension_0(this)))), this, jr_str("setGrid")));
                 if jexc != 0 { break; }
             }
-            let jcond_N83649: i64 = jb(jt(jb(l_ySize >= jidiv(jm_getHeight_0(CanvasJPanel__u_getCanvasDimension_0(this)), 2))) || jt(jb(l_ySize < 1)));
+            let jcond_N83674: i64 = jb(jt(jb(l_ySize >= jidiv(jm_getHeight_0(CanvasJPanel__u_getCanvasDimension_0(this)), 2))) || jt(jb(l_ySize < 1)));
             if jexc != 0 { break; }
-            if jt(jcond_N83649) {
+            if jt(jcond_N83674) {
                 jthrow(GraphicsException__new_3(jr_concat(jr_concat(jr_concat(jr_str("Y Size Error"), jr_strOfLong(l_ySize)), jr_str(" WorkArea Y: ")), jr_strOfLong(jm_getHeight_0(CanvasJPanel__u_getCanvasDimension_0(this)))), this, jr_str("setGrid")));
                 if jexc != 0 { break; }
             }
@@ -320,23 +327,23 @@ recursive fn CanvasJPanel__m_explodeAll_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N84675 = true;
+            var jfirst_N84700 = true;
             loop {
-                if !jfirst_N84675 {
+                if !jfirst_N84700 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N84675 = false;
+                jfirst_N84700 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_graphicItemNode: i64 = jr_aget(l_graphicItemArray, l_index);
             if jexc != 0 { break; }
             var l_graphicItem: i64 = jm_get_1__hO(jm_getGraphicItemHashMap_0(this), l_graphicItemNode);
             if jexc != 0 { break; }
-            let jcond_N84834: i64 = jb(jm_getName_0(l_graphicItem) == LinesGraphicItem__s_getStaticName_0());
+            let jcond_N84859: i64 = jb(jm_getName_0(l_graphicItem) == LinesGraphicItem__s_getStaticName_0());
             if jexc != 0 { break; }
-            if jt(jcond_N84834) {
+            if jt(jcond_N84859) {
                 loop {
-                    let jcond_N85303: i64 = jb(jm_getSize_0(jm_getPointsInterface_0(l_graphicItem)) > 2); if jexc != 0 || !jt(jcond_N85303) { break; }
-                    var l_newGraphicItem: i64 = jm_getInstance_1__hO(jm_getInstance_1__hS(GraphicItemFactory__s_getInstance_0(), jm_getName_0(l_graphicItem)), this);
+                    let jcond_N85329: i64 = jb(jm_getSize_0(jm_getPointsInterface_0(l_graphicItem)) > 2); if jexc != 0 || !jt(jcond_N85329) { break; }
+                    var l_newGraphicItem: i64 = jm_getInstance_1__hO(jm_getInstance_1__hS__xString(GraphicItemFactory__s_getInstance_0(), jm_getName_0(l_graphicItem)), this);
                     if jexc != 0 { break; }
                     var l_pointOne: i64 = GPoint__s_getInstance_1__hO(jm_removePoint_0(l_graphicItem));
                     if jexc != 0 { break; }
@@ -360,12 +367,12 @@ recursive fn CanvasJPanel__m_explodeAll_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N85474 = true;
+            var jfirst_N85500 = true;
             loop {
-                if !jfirst_N85474 {
+                if !jfirst_N85500 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N85474 = false;
+                jfirst_N85500 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             var l_newGraphicItem: i64 = jm_get_1__hI(l_newPoints, l_index);
             if jexc != 0 { break; }
@@ -394,12 +401,12 @@ recursive fn CanvasJPanel__m_explode_2__pII(this: i64, p_howMuch: i64, p_explosi
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N85987 = true;
+            var jfirst_N86013 = true;
             loop {
-                if !jfirst_N85987 {
+                if !jfirst_N86013 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N85987 = false;
+                jfirst_N86013 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_item: i64 = jm_get_1__hO(jm_getGraphicItemHashMap_0(this), jr_aget(l_graphicItemArray, l_index));
             if jexc != 0 { break; }
@@ -432,16 +439,16 @@ recursive fn CanvasJPanel__m_mirror_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N86787 = true;
+            var jfirst_N86813 = true;
             loop {
-                if !jfirst_N86787 {
+                if !jfirst_N86813 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N86787 = false;
+                jfirst_N86813 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_item: i64 = jm_get_1__hO(jm_getGraphicItemHashMap_0(this), jr_aget(l_graphicItemArray, l_index));
             if jexc != 0 { break; }
-            var l_basicArrayList: i64 = jm_getInstance_2__hOI(VectorMirrorGenerator__s_getInstance_0(), jm_getPoints_0(jm_getPointsInterface_0(l_item)), l_width);
+            var l_basicArrayList: i64 = jm_getInstance_2__hOI__xBasicArrayList_int(VectorMirrorGenerator__s_getInstance_0(), jm_getPoints_0(jm_getPointsInterface_0(l_item)), l_width);
             if jexc != 0 { break; }
             var l_newPoints: i64 = Points__new_0();
             if jexc != 0 { break; }
@@ -477,9 +484,9 @@ recursive fn CanvasJPanel__m_setNewTool_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_add_1__hO(CanvasJPanel__uget_canvasTreeNode(this), l_newNode);
             if jexc != 0 { break; }
-            let jcond_N87607: i64 = jb(jm_getSelectedTool_0(this) == 0);
+            let jcond_N87634: i64 = jb(jm_getSelectedTool_0(this) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N87607) {
+            if jt(jcond_N87634) {
                 jthrow(GraphicsException__new_3(jr_str("No Tool Selected"), this, jr_str("setSelectedTool")));
                 if jexc != 0 { break; }
             }
@@ -512,12 +519,12 @@ recursive fn CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO(this: i64, p_hash
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N88084 = true;
+            var jfirst_N88111 = true;
             loop {
-                if !jfirst_N88084 {
+                if !jfirst_N88111 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N88084 = false;
+                jfirst_N88111 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_treeNode: i64 = jr_aget(l_mutableTreeNodeArray, l_index);
             if jexc != 0 { break; }
@@ -539,9 +546,9 @@ recursive fn CanvasJPanel__m_getXPixelsPerWorkAreaPixel_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_x: i64 = jidiv(ji(jm_getX_0(jgetf_grid(jm_getGrid_0(this))) * (ji(jm_getWidth_0(this) - 10))), jm_getWidth_0(jm_getCanvasDimension_0(this)));
         if jexc != 0 { return 0; }
-        let jcond_N88579: i64 = jb(jm_getZoom_0(jm_getGrid_0(this)) == 1);
+        let jcond_N88606: i64 = jb(jm_getZoom_0(jm_getGrid_0(this)) == 1);
         if jexc != 0 { return 0; }
-        if jt(jcond_N88579) {
+        if jt(jcond_N88606) {
             return 1;
         } else {
             return l_x;
@@ -552,9 +559,9 @@ recursive fn CanvasJPanel__m_getYPixelsPerWorkAreaPixel_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_y: i64 = jidiv(ji(jm_getY_0(jgetf_grid(jm_getGrid_0(this))) * (ji(jm_getHeight_0(this) - 10))), jm_getHeight_0(jm_getCanvasDimension_0(this)));
         if jexc != 0 { return 0; }
-        let jcond_N88812: i64 = jb(jm_getZoom_0(jm_getGrid_0(this)) == 1);
+        let jcond_N88839: i64 = jb(jm_getZoom_0(jm_getGrid_0(this)) == 1);
         if jexc != 0 { return 0; }
-        if jt(jcond_N88812) {
+        if jt(jcond_N88839) {
             return 1;
         } else {
             return l_y;
@@ -577,12 +584,12 @@ recursive fn CanvasJPanel__m_drawItems_1__pO(this: i64, p_graphics: i64) -> i64 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N89158 = true;
+            var jfirst_N89185 = true;
             loop {
-                if !jfirst_N89158 {
+                if !jfirst_N89185 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N89158 = false;
+                jfirst_N89185 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_item: i64 = jm_get_1__hO(jm_getGraphicItemHashMap_0(this), jr_aget(l_graphicItemArray, l_index));
             if jexc != 0 { break; }
@@ -610,13 +617,13 @@ recursive fn CanvasJPanel__m_drawGrid_1__pO(this: i64, p_graphics: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_value: i64 = l_yAdjust;
-            var jfirst_N89854 = true;
+            var jfirst_N89881 = true;
             loop {
-                if !jfirst_N89854 {
+                if !jfirst_N89881 {
                     jasg(l_value, ji(l_value + jm_getYPixelsPerWorkAreaPixel_0(this))); if jexc != 0 { break; }
                 }
-                jfirst_N89854 = false;
-                let jcond_N89926: i64 = jb(l_value <= ji(jm_getHeight_0(this) - l_yAdjust)); if jexc != 0 || !jt(jcond_N89926) { break; }
+                jfirst_N89881 = false;
+                let jcond_N89953: i64 = jb(l_value <= ji(jm_getHeight_0(this) - l_yAdjust)); if jexc != 0 || !jt(jcond_N89953) { break; }
             jm_drawLine_4__hIIII(l_graphics, l_xLeft, l_value, l_xRight, l_value);
             if jexc != 0 { break; }
             }
@@ -624,13 +631,13 @@ recursive fn CanvasJPanel__m_drawGrid_1__pO(this: i64, p_graphics: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_value: i64 = l_xAdjust;
-            var jfirst_N90039 = true;
+            var jfirst_N90066 = true;
             loop {
-                if !jfirst_N90039 {
+                if !jfirst_N90066 {
                     jasg(l_value, ji(l_value + jm_getYPixelsPerWorkAreaPixel_0(this))); if jexc != 0 { break; }
                 }
-                jfirst_N90039 = false;
-                let jcond_N90111: i64 = jb(l_value <= ji(jm_getWidth_0(this) - l_xAdjust)); if jexc != 0 || !jt(jcond_N90111) { break; }
+                jfirst_N90066 = false;
+                let jcond_N90138: i64 = jb(l_value <= ji(jm_getWidth_0(this) - l_xAdjust)); if jexc != 0 || !jt(jcond_N90138) { break; }
             jm_drawLine_4__hIIII(l_graphics, l_value, l_yUpper, l_value, l_yLower);
             if jexc != 0 { break; }
             }
@@ -642,16 +649,16 @@ recursive fn CanvasJPanel__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
         loop {
-            let jcond_N90277: i64 = jgetf_isChanged(jm_getGrid_0(this));
+            let jcond_N90304: i64 = jgetf_isChanged(jm_getGrid_0(this));
             if jexc != 0 { break; }
-            if jt(jcond_N90277) {
+            if jt(jcond_N90304) {
                 jm_setColor_1__hO(l_graphics, CanvasJPanel__sget_backgroundColor());
                 if jexc != 0 { break; }
                 jm_fillRect_4__hIIII(l_graphics, 0, 0, CanvasJPanel__u_getWidth_0(this), CanvasJPanel__u_getHeight_0(this));
                 if jexc != 0 { break; }
-                let jcond_N90411: i64 = jb((jt(jb(jm_getZoom_0(jm_getGrid_0(this)) > 2)) && jt(jgetf_isGridOn(jm_getGrid_0(this)))) && jt(jgetf_isGridPossible(jm_getGrid_0(this))));
+                let jcond_N90438: i64 = jb((jt(jb(jm_getZoom_0(jm_getGrid_0(this)) > 2)) && jt(jgetf_isGridOn(jm_getGrid_0(this)))) && jt(jgetf_isGridPossible(jm_getGrid_0(this))));
                 if jexc != 0 { break; }
-                if jt(jcond_N90411) {
+                if jt(jcond_N90438) {
                     jm_setDefaultGrid_0(this);
                     if jexc != 0 { break; }
                     jm_drawGrid_1__hO(this, l_graphics);
@@ -659,7 +666,7 @@ recursive fn CanvasJPanel__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
                 }
                 jm_drawItems_1__hO(this, l_graphics);
                 if jexc != 0 { break; }
-                jm_drawString_3__hSII(l_graphics, jm_toString_0(Double__new_1(jm_getAngle_0(this))), ji(jm_getWidth_0(this) - 75), ji(jm_getHeight_0(this) - 15));
+                jm_drawString_3__hSII__xString_int_int(l_graphics, jm_toString_0(Double__new_1(jm_getAngle_0(this))), ji(jm_getWidth_0(this) - 75), ji(jm_getHeight_0(this) - 15));
                 if jexc != 0 { break; }
                 jsetf_isChanged(CanvasJPanel__uget_grid(this), 0);
                 if jexc != 0 { break; }
@@ -699,9 +706,9 @@ recursive fn CanvasJPanel__m_mouseClicked_1__pO(this: i64, p_mouseEvent: i64) ->
     var l_mouseEvent: i64 = p_mouseEvent;
         jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_CLICKED_LABEL(MouseStrings__s_getInstance_0()), jm_logMouseEvent_1__hO(this, l_mouseEvent)));
         if jexc != 0 { return 0; }
-        let jcond_N91193: i64 = jb(jt(jb(jm_getSelectedTool_0(this) != 0)) && jt(jm_isActive_0(jm_getSelectedTool_0(this))));
+        let jcond_N91221: i64 = jb(jt(jb(jm_getSelectedTool_0(this) != 0)) && jt(jm_isActive_0(jm_getSelectedTool_0(this))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N91193) {
+        if jt(jcond_N91221) {
             var l_graphicItem: i64 = jm_getSelectedTool_0(this);
             if jexc != 0 { return 0; }
             jm_mouseClicked_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
@@ -747,9 +754,9 @@ recursive fn CanvasJPanel__m_mousePressed_1__pO(this: i64, p_mouseEvent: i64) ->
     var l_mouseEvent: i64 = p_mouseEvent;
         jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_PRESSED_LABEL(MouseStrings__s_getInstance_0()), jm_logMouseEvent_1__hO(this, l_mouseEvent)));
         if jexc != 0 { return 0; }
-        let jcond_N92039: i64 = jb(jm_getSelectedTool_0(this) != 0);
+        let jcond_N92067: i64 = jb(jm_getSelectedTool_0(this) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N92039) {
+        if jt(jcond_N92067) {
             var l_graphicItem: i64 = jm_getSelectedTool_0(this);
             if jexc != 0 { return 0; }
             jm_mousePressed_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
@@ -806,9 +813,9 @@ recursive fn CanvasJPanel__m_mouseMoved_1__pO(this: i64, p_mouseEvent: i64) -> i
     var l_mouseEvent: i64 = p_mouseEvent;
         jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_MOVED_LABEL(MouseStrings__s_getInstance_0()), jm_logMouseEvent_1__hO(this, l_mouseEvent)));
         if jexc != 0 { return 0; }
-        let jcond_N93125: i64 = jb(jt(jb(jm_getSelectedTool_0(this) != 0)) && jt(jm_isActive_0(jm_getSelectedTool_0(this))));
+        let jcond_N93153: i64 = jb(jt(jb(jm_getSelectedTool_0(this) != 0)) && jt(jm_isActive_0(jm_getSelectedTool_0(this))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N93125) {
+        if jt(jcond_N93153) {
             var l_graphicItem: i64 = jm_getSelectedTool_0(this);
             if jexc != 0 { return 0; }
             jm_mouseMoved_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this), jm_getYPixelsPerWorkAreaPixel_0(this));
@@ -852,41 +859,41 @@ recursive fn CanvasJPanel__m_keyPressed_1__pO(this: i64, p_keyEvent: i64) -> i64
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N94031 = true;
+                var jfirst_N94059 = true;
                 loop {
-                    if !jfirst_N94031 {
+                    if !jfirst_N94059 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N94031 = false;
+                    jfirst_N94059 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_graphicItemInterface: i64 = jm_get_1__hO(CanvasJPanel__uget_graphicItemHashMap(this), jr_aget(l_graphicItemArray, l_index));
                 if jexc != 0 { break; }
                 var l_keyCode: i64 = jm_getKeyCode_0(l_keyEvent);
                 if jexc != 0 { break; }
-                let jcond_N94182: i64 = jm_isActive_0(l_graphicItemInterface);
+                let jcond_N94210: i64 = jm_isActive_0(l_graphicItemInterface);
                 if jexc != 0 { break; }
-                if jt(jcond_N94182) {
-                    let jcond_N94209: i64 = jb(l_keyCode == jgetf_VK_UP(l_keyEvent));
+                if jt(jcond_N94210) {
+                    let jcond_N94237: i64 = jb(l_keyCode == jgetf_VK_UP(l_keyEvent));
                     if jexc != 0 { break; }
-                    if jt(jcond_N94209) {
+                    if jt(jcond_N94237) {
                         jm_translate_2__hII(l_graphicItemInterface, 0, (-1));
                         if jexc != 0 { break; }
                     } else {
-                    let jcond_N94247: i64 = jb(l_keyCode == jgetf_VK_DOWN(l_keyEvent));
+                    let jcond_N94275: i64 = jb(l_keyCode == jgetf_VK_DOWN(l_keyEvent));
                     if jexc != 0 { break; }
-                    if jt(jcond_N94247) {
+                    if jt(jcond_N94275) {
                         jm_translate_2__hII(l_graphicItemInterface, 0, 1);
                         if jexc != 0 { break; }
                     } else {
-                    let jcond_N94285: i64 = jb(l_keyCode == jgetf_VK_LEFT(l_keyEvent));
+                    let jcond_N94313: i64 = jb(l_keyCode == jgetf_VK_LEFT(l_keyEvent));
                     if jexc != 0 { break; }
-                    if jt(jcond_N94285) {
+                    if jt(jcond_N94313) {
                         jm_translate_2__hII(l_graphicItemInterface, (-1), 0);
                         if jexc != 0 { break; }
                     } else {
-                    let jcond_N94323: i64 = jb(l_keyCode == jgetf_VK_RIGHT(l_keyEvent));
+                    let jcond_N94351: i64 = jb(l_keyCode == jgetf_VK_RIGHT(l_keyEvent));
                     if jexc != 0 { break; }
-                    if jt(jcond_N94323) {
+                    if jt(jcond_N94351) {
                         jm_translate_2__hII(l_graphicItemInterface, 1, 0);
                         if jexc != 0 { break; }
                     }
@@ -908,9 +915,9 @@ recursive fn CanvasJPanel__m_keyPressed_1__pO(this: i64, p_keyEvent: i64) -> i64
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }
-        let jcond_N94801: i64 = jb(jt(jb(jm_getSelectedTool_0(this) != 0)) && jt(jm_isActive_0(jm_getSelectedTool_0(this))));
+        let jcond_N94829: i64 = jb(jt(jb(jm_getSelectedTool_0(this) != 0)) && jt(jm_isActive_0(jm_getSelectedTool_0(this))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N94801) {
+        if jt(jcond_N94829) {
             jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str("Key Pressed for Tool"));
             if jexc != 0 { return 0; }
             var l_graphicItem: i64 = jm_getSelectedTool_0(this);

@@ -18,8 +18,15 @@
 // jclass CompositeSound extends Sound
 var CompositeSound__sinit: i64 = 0;
 recursive fn CompositeSound__clinit() -> i64 {
-    if jexc != 0 || CompositeSound__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CompositeSound__sinit == 2 { return jr_noClassDef("CompositeSound"); }
+    if CompositeSound__sinit != 0 { return 0; }
     CompositeSound__sinit = 1;
+    CompositeSound__clinitBody();
+    if jexc != 0 { CompositeSound__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CompositeSound__clinitBody() -> i64 {
     Sound__clinit();
     if jexc != 0 { return 0; }
     return 0;

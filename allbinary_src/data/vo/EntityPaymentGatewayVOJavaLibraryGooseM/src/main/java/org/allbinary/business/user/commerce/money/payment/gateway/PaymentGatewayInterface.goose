@@ -88,8 +88,15 @@
 // jabstract PaymentGatewayInterface toVector_1
 var PaymentGatewayInterface__sinit: i64 = 0;
 recursive fn PaymentGatewayInterface__clinit() -> i64 {
-    if jexc != 0 || PaymentGatewayInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGatewayInterface__sinit == 2 { return jr_noClassDef("PaymentGatewayInterface"); }
+    if PaymentGatewayInterface__sinit != 0 { return 0; }
     PaymentGatewayInterface__sinit = 1;
+    PaymentGatewayInterface__clinitBody();
+    if jexc != 0 { PaymentGatewayInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGatewayInterface__clinitBody() -> i64 {
     return 0;
 }
 

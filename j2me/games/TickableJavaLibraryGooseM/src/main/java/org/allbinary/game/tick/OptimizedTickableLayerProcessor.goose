@@ -18,8 +18,15 @@
 // jclass OptimizedTickableLayerProcessor extends LayerProcessor
 var OptimizedTickableLayerProcessor__sinit: i64 = 0;
 recursive fn OptimizedTickableLayerProcessor__clinit() -> i64 {
-    if jexc != 0 || OptimizedTickableLayerProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OptimizedTickableLayerProcessor__sinit == 2 { return jr_noClassDef("OptimizedTickableLayerProcessor"); }
+    if OptimizedTickableLayerProcessor__sinit != 0 { return 0; }
     OptimizedTickableLayerProcessor__sinit = 1;
+    OptimizedTickableLayerProcessor__clinitBody();
+    if jexc != 0 { OptimizedTickableLayerProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OptimizedTickableLayerProcessor__clinitBody() -> i64 {
     LayerProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

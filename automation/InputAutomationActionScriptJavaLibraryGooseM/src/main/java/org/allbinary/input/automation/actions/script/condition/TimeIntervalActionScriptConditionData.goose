@@ -24,8 +24,15 @@ var TimeIntervalActionScriptConditionData__sv_TIME: i64 = 0;
 recursive fn TimeIntervalActionScriptConditionData__sget_TIME() -> i64 { TimeIntervalActionScriptConditionData__clinit(); return TimeIntervalActionScriptConditionData__sv_TIME; }
 recursive fn TimeIntervalActionScriptConditionData__sset_TIME(v: i64) -> i64 { TimeIntervalActionScriptConditionData__clinit(); if jexc != 0 { return 0; } TimeIntervalActionScriptConditionData__sv_TIME = v; return v; }
 recursive fn TimeIntervalActionScriptConditionData__clinit() -> i64 {
-    if jexc != 0 || TimeIntervalActionScriptConditionData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimeIntervalActionScriptConditionData__sinit == 2 { return jr_noClassDef("TimeIntervalActionScriptConditionData"); }
+    if TimeIntervalActionScriptConditionData__sinit != 0 { return 0; }
     TimeIntervalActionScriptConditionData__sinit = 1;
+    TimeIntervalActionScriptConditionData__clinitBody();
+    if jexc != 0 { TimeIntervalActionScriptConditionData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimeIntervalActionScriptConditionData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     TimeIntervalActionScriptConditionData__sv_NAME = jr_str("TIME_INTERVAL_ACTION_CONDITION_NAME");

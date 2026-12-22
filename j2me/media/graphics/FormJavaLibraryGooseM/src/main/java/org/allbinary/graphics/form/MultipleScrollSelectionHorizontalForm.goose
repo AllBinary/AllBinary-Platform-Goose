@@ -5,8 +5,15 @@
 // jfield MultipleScrollSelectionHorizontalForm rectPaintable multipleScrollSelectionHorizontalFormTypeItemIndexPaintable backgroundColor myFontProcessor logged fontHeight
 var MultipleScrollSelectionHorizontalForm__sinit: i64 = 0;
 recursive fn MultipleScrollSelectionHorizontalForm__clinit() -> i64 {
-    if jexc != 0 || MultipleScrollSelectionHorizontalForm__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MultipleScrollSelectionHorizontalForm__sinit == 2 { return jr_noClassDef("MultipleScrollSelectionHorizontalForm"); }
+    if MultipleScrollSelectionHorizontalForm__sinit != 0 { return 0; }
     MultipleScrollSelectionHorizontalForm__sinit = 1;
+    MultipleScrollSelectionHorizontalForm__clinitBody();
+    if jexc != 0 { MultipleScrollSelectionHorizontalForm__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MultipleScrollSelectionHorizontalForm__clinitBody() -> i64 {
     ScrollSelectionForm__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -42,8 +42,15 @@ var EmailData__sv_CONTENT: i64 = 0;
 recursive fn EmailData__sget_CONTENT() -> i64 { EmailData__clinit(); return EmailData__sv_CONTENT; }
 recursive fn EmailData__sset_CONTENT(v: i64) -> i64 { EmailData__clinit(); if jexc != 0 { return 0; } EmailData__sv_CONTENT = v; return v; }
 recursive fn EmailData__clinit() -> i64 {
-    if jexc != 0 || EmailData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EmailData__sinit == 2 { return jr_noClassDef("EmailData"); }
+    if EmailData__sinit != 0 { return 0; }
     EmailData__sinit = 1;
+    EmailData__clinitBody();
+    if jexc != 0 { EmailData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EmailData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     EmailData__sv_SERVER = jr_str("EMAIL_SERVER");

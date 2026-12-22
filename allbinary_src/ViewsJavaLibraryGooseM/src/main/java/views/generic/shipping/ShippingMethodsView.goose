@@ -19,8 +19,15 @@
 // jfield ShippingMethodsView logUtil shippingMethods storeFrontInterface
 var ShippingMethodsView__sinit: i64 = 0;
 recursive fn ShippingMethodsView__clinit() -> i64 {
-    if jexc != 0 || ShippingMethodsView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingMethodsView__sinit == 2 { return jr_noClassDef("ShippingMethodsView"); }
+    if ShippingMethodsView__sinit != 0 { return 0; }
     ShippingMethodsView__sinit = 1;
+    ShippingMethodsView__clinitBody();
+    if jexc != 0 { ShippingMethodsView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingMethodsView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -95,27 +102,27 @@ recursive fn ShippingMethodsView__m_toXmlNode_1__pO(this: i64, p_document: i64) 
                 if jexc != 0 { break; }
                 var l_total: i64 = Money__new_0();
                 if jexc != 0 { break; }
-                jm_add_1__hS(l_total, jm_toString_0(l_shippingCost));
+                jm_add_1__hS__xString(l_total, jm_toString_0(l_shippingCost));
                 if jexc != 0 { break; }
-                jm_add_1__hS(l_total, jm_toString_0(l_subTotal));
+                jm_add_1__hS__xString(l_total, jm_toString_0(l_subTotal));
                 if jexc != 0 { break; }
-                jm_add_1__hS(l_tax, jm_toString_0(l_total));
+                jm_add_1__hS__xString(l_tax, jm_toString_0(l_total));
                 if jexc != 0 { break; }
-                jm_multiply_1__hO(l_tax, l_taxRate);
+                jm_multiply_1__hO__xFloat(l_tax, l_taxRate);
                 if jexc != 0 { break; }
-                jm_add_1__hS(l_total, jm_toString_0(l_tax));
+                jm_add_1__hS__xString(l_total, jm_toString_0(l_tax));
                 if jexc != 0 { break; }
-                jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_SHIPPINGCOST(), jm_toString_0(l_shippingCost)));
+                jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_SHIPPINGCOST(), jm_toString_0(l_shippingCost)));
                 if jexc != 0 { break; }
-                jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_TAXRATE(), jm_toString_0(l_taxRate)));
+                jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_TAXRATE(), jm_toString_0(l_taxRate)));
                 if jexc != 0 { break; }
-                jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_SUBTOTAL(), jm_toString_0(l_subTotal)));
+                jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_SUBTOTAL(), jm_toString_0(l_subTotal)));
                 if jexc != 0 { break; }
-                jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_TAX(), jm_toString_0(l_tax)));
+                jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_TAX(), jm_toString_0(l_tax)));
                 if jexc != 0 { break; }
-                jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_TOTAL(), jm_toString_0(l_total)));
+                jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_TOTAL(), jm_toString_0(l_total)));
                 if jexc != 0 { break; }
-                jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getName_0(jm_getDefault_0(ShippingMethodsView__uget_shippingMethods(this)))));
+                jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getName_0(jm_getDefault_0(ShippingMethodsView__uget_shippingMethods(this)))));
                 if jexc != 0 { break; }
                 jm_appendChild_1__hO(l_shippingMethodsNode, l_shippingMethodNode);
                 if jexc != 0 { break; }
@@ -128,9 +135,9 @@ recursive fn ShippingMethodsView__m_toXmlNode_1__pO(this: i64, p_document: i64) 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N76489: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76500: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76489) {
+            if jt(jcond_N76500) {
                 jm_put_4__hSOSO(ShippingMethodsView__uget_logUtil(this), jgetf_FAILURE(ShippingMethodsView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -158,9 +165,9 @@ recursive fn ShippingMethodsView__m_view_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to view ShippingMethods");
-            let jcond_N76880: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76891: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76880) {
+            if jt(jcond_N76891) {
                 jm_put_4__hSOSO(ShippingMethodsView__uget_logUtil(this), jgetf_EXCEPTION(ShippingMethodsView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

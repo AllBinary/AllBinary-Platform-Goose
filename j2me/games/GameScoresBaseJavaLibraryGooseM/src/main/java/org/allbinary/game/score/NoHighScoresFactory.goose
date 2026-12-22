@@ -22,8 +22,15 @@ var NoHighScoresFactory__sv_instance: i64 = 0;
 recursive fn NoHighScoresFactory__sget_instance() -> i64 { NoHighScoresFactory__clinit(); return NoHighScoresFactory__sv_instance; }
 recursive fn NoHighScoresFactory__sset_instance(v: i64) -> i64 { NoHighScoresFactory__clinit(); if jexc != 0 { return 0; } NoHighScoresFactory__sv_instance = v; return v; }
 recursive fn NoHighScoresFactory__clinit() -> i64 {
-    if jexc != 0 || NoHighScoresFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoHighScoresFactory__sinit == 2 { return jr_noClassDef("NoHighScoresFactory"); }
+    if NoHighScoresFactory__sinit != 0 { return 0; }
     NoHighScoresFactory__sinit = 1;
+    NoHighScoresFactory__clinitBody();
+    if jexc != 0 { NoHighScoresFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoHighScoresFactory__clinitBody() -> i64 {
     HighScoresBase__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NoHighScoresFactory__new_0(); if jexc != 0 { return 0; } NoHighScoresFactory__sv_instance = jv; }

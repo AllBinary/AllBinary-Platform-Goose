@@ -19,8 +19,15 @@
 // jfield ImageModifierUtil paint
 var ImageModifierUtil__sinit: i64 = 0;
 recursive fn ImageModifierUtil__clinit() -> i64 {
-    if jexc != 0 || ImageModifierUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageModifierUtil__sinit == 2 { return jr_noClassDef("ImageModifierUtil"); }
+    if ImageModifierUtil__sinit != 0 { return 0; }
     ImageModifierUtil__sinit = 1;
+    ImageModifierUtil__clinitBody();
+    if jexc != 0 { ImageModifierUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageModifierUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -76,9 +83,9 @@ recursive fn ImageModifierUtil__m_setAlpha_4__pOOII(this: i64, p_originalImage: 
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
     var l_alphaInt: i64 = p_alphaInt;
-        let jcond_N71714: i64 = /* junknown NOT_EQUALS */ jb(l_alphaInt != jm_getAlpha_0(ImageModifierUtil__uget_paint(this)));
+        let jcond_N71708: i64 = /* junknown NOT_EQUALS */ jb(l_alphaInt != jm_getAlpha_0(ImageModifierUtil__uget_paint(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71714) {
+        if jt(jcond_N71708) {
             jm_setAlpha_1__hI(ImageModifierUtil__uget_paint(this), l_alphaInt);
             if jexc != 0 { return 0; }
         }

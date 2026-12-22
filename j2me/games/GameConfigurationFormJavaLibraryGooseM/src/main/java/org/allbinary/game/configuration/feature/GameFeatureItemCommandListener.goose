@@ -19,8 +19,15 @@
 // jfield GameFeatureItemCommandListener logUtil gameOptionsForm
 var GameFeatureItemCommandListener__sinit: i64 = 0;
 recursive fn GameFeatureItemCommandListener__clinit() -> i64 {
-    if jexc != 0 || GameFeatureItemCommandListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameFeatureItemCommandListener__sinit == 2 { return jr_noClassDef("GameFeatureItemCommandListener"); }
+    if GameFeatureItemCommandListener__sinit != 0 { return 0; }
     GameFeatureItemCommandListener__sinit = 1;
+    GameFeatureItemCommandListener__clinitBody();
+    if jexc != 0 { GameFeatureItemCommandListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameFeatureItemCommandListener__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

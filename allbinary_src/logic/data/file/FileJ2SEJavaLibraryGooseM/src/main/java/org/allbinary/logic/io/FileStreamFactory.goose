@@ -21,8 +21,15 @@ var FileStreamFactory__sv_SINGLETON: i64 = 0;
 recursive fn FileStreamFactory__sget_SINGLETON() -> i64 { FileStreamFactory__clinit(); return FileStreamFactory__sv_SINGLETON; }
 recursive fn FileStreamFactory__sset_SINGLETON(v: i64) -> i64 { FileStreamFactory__clinit(); if jexc != 0 { return 0; } FileStreamFactory__sv_SINGLETON = v; return v; }
 recursive fn FileStreamFactory__clinit() -> i64 {
-    if jexc != 0 || FileStreamFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FileStreamFactory__sinit == 2 { return jr_noClassDef("FileStreamFactory"); }
+    if FileStreamFactory__sinit != 0 { return 0; }
     FileStreamFactory__sinit = 1;
+    FileStreamFactory__clinitBody();
+    if jexc != 0 { FileStreamFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FileStreamFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } FileStreamFactory__sv_SINGLETON = jv; }

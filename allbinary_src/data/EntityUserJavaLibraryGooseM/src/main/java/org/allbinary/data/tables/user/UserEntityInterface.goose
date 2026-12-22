@@ -28,8 +28,15 @@
 // jabstract UserEntityInterface update_2
 var UserEntityInterface__sinit: i64 = 0;
 recursive fn UserEntityInterface__clinit() -> i64 {
-    if jexc != 0 || UserEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserEntityInterface__sinit == 2 { return jr_noClassDef("UserEntityInterface"); }
+    if UserEntityInterface__sinit != 0 { return 0; }
     UserEntityInterface__sinit = 1;
+    UserEntityInterface__clinitBody();
+    if jexc != 0 { UserEntityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserEntityInterface__clinitBody() -> i64 {
     return 0;
 }
 

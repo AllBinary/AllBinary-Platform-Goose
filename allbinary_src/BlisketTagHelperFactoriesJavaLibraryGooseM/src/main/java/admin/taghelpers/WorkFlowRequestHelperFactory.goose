@@ -19,8 +19,15 @@
 // jfield WorkFlowRequestHelperFactory logUtil
 var WorkFlowRequestHelperFactory__sinit: i64 = 0;
 recursive fn WorkFlowRequestHelperFactory__clinit() -> i64 {
-    if jexc != 0 || WorkFlowRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkFlowRequestHelperFactory__sinit == 2 { return jr_noClassDef("WorkFlowRequestHelperFactory"); }
+    if WorkFlowRequestHelperFactory__sinit != 0 { return 0; }
     WorkFlowRequestHelperFactory__sinit = 1;
+    WorkFlowRequestHelperFactory__clinitBody();
+    if jexc != 0 { WorkFlowRequestHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkFlowRequestHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

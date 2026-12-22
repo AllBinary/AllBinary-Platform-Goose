@@ -18,8 +18,15 @@
 // jclass NoGeographicMapCellPositionFactoryInitVisitor extends Object implements GeographicMapCellPositionFactoryInitVisitorInterface
 var NoGeographicMapCellPositionFactoryInitVisitor__sinit: i64 = 0;
 recursive fn NoGeographicMapCellPositionFactoryInitVisitor__clinit() -> i64 {
-    if jexc != 0 || NoGeographicMapCellPositionFactoryInitVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoGeographicMapCellPositionFactoryInitVisitor__sinit == 2 { return jr_noClassDef("NoGeographicMapCellPositionFactoryInitVisitor"); }
+    if NoGeographicMapCellPositionFactoryInitVisitor__sinit != 0 { return 0; }
     NoGeographicMapCellPositionFactoryInitVisitor__sinit = 1;
+    NoGeographicMapCellPositionFactoryInitVisitor__clinitBody();
+    if jexc != 0 { NoGeographicMapCellPositionFactoryInitVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoGeographicMapCellPositionFactoryInitVisitor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

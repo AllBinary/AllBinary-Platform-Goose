@@ -19,8 +19,15 @@
 // jfield PaymentGatewaysView logUtil paymentGatewayVector
 var PaymentGatewaysView__sinit: i64 = 0;
 recursive fn PaymentGatewaysView__clinit() -> i64 {
-    if jexc != 0 || PaymentGatewaysView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGatewaysView__sinit == 2 { return jr_noClassDef("PaymentGatewaysView"); }
+    if PaymentGatewaysView__sinit != 0 { return 0; }
     PaymentGatewaysView__sinit = 1;
+    PaymentGatewaysView__clinitBody();
+    if jexc != 0 { PaymentGatewaysView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGatewaysView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -74,7 +81,7 @@ recursive fn PaymentGatewaysView__m_toXmlNode_1__pO(this: i64, p_document: i64) 
                 if jexc != 0 { break; }
                 jm_put_2__hSS(l_hashMap, jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getName_0(jm_getBasicPaymentType_0(jm_getDefault_1__hS(PaymentTypeUtil__s_getInstance_0(), l_storeName))));
                 if jexc != 0 { break; }
-                var l_paymentGatewayNode: i64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap);
+                var l_paymentGatewayNode: i64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap);
                 if jexc != 0 { break; }
                 jm_appendChild_1__hO(l_paymentGatewaysNode, l_paymentGatewayNode);
                 if jexc != 0 { break; }
@@ -87,9 +94,9 @@ recursive fn PaymentGatewaysView__m_toXmlNode_1__pO(this: i64, p_document: i64) 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72972: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72973: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72972) {
+            if jt(jcond_N72973) {
                 jm_put_4__hSOSO(PaymentGatewaysView__uget_logUtil(this), jgetf_FAILURE(PaymentGatewaysView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -117,9 +124,9 @@ recursive fn PaymentGatewaysView__m_view_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to view payment gateways");
-            let jcond_N73363: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73364: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73363) {
+            if jt(jcond_N73364) {
                 jm_put_4__hSOSO(PaymentGatewaysView__uget_logUtil(this), jgetf_EXCEPTION(PaymentGatewaysView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

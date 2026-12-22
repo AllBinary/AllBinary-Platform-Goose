@@ -23,8 +23,15 @@
 // jabstract SecuredNativeLibraryInterface getName_0
 var SecuredNativeLibraryInterface__sinit: i64 = 0;
 recursive fn SecuredNativeLibraryInterface__clinit() -> i64 {
-    if jexc != 0 || SecuredNativeLibraryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SecuredNativeLibraryInterface__sinit == 2 { return jr_noClassDef("SecuredNativeLibraryInterface"); }
+    if SecuredNativeLibraryInterface__sinit != 0 { return 0; }
     SecuredNativeLibraryInterface__sinit = 1;
+    SecuredNativeLibraryInterface__clinitBody();
+    if jexc != 0 { SecuredNativeLibraryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SecuredNativeLibraryInterface__clinitBody() -> i64 {
     return 0;
 }
 

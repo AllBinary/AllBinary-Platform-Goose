@@ -19,8 +19,15 @@
 // jfield LogUserEmailEventListenerModule logUtil
 var LogUserEmailEventListenerModule__sinit: i64 = 0;
 recursive fn LogUserEmailEventListenerModule__clinit() -> i64 {
-    if jexc != 0 || LogUserEmailEventListenerModule__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogUserEmailEventListenerModule__sinit == 2 { return jr_noClassDef("LogUserEmailEventListenerModule"); }
+    if LogUserEmailEventListenerModule__sinit != 0 { return 0; }
     LogUserEmailEventListenerModule__sinit = 1;
+    LogUserEmailEventListenerModule__clinitBody();
+    if jexc != 0 { LogUserEmailEventListenerModule__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogUserEmailEventListenerModule__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

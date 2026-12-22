@@ -18,8 +18,15 @@
 // jclass CommandCurrentSelectionFormFactory extends Object
 var CommandCurrentSelectionFormFactory__sinit: i64 = 0;
 recursive fn CommandCurrentSelectionFormFactory__clinit() -> i64 {
-    if jexc != 0 || CommandCurrentSelectionFormFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CommandCurrentSelectionFormFactory__sinit == 2 { return jr_noClassDef("CommandCurrentSelectionFormFactory"); }
+    if CommandCurrentSelectionFormFactory__sinit != 0 { return 0; }
     CommandCurrentSelectionFormFactory__sinit = 1;
+    CommandCurrentSelectionFormFactory__clinitBody();
+    if jexc != 0 { CommandCurrentSelectionFormFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CommandCurrentSelectionFormFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -52,9 +59,9 @@ recursive fn CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO(p_ti
     var l_moveForSmallScreen: i64 = p_moveForSmallScreen;
     var l_backgroundBasicColor: i64 = p_backgroundBasicColor;
     var l_foregroundBasicColor: i64 = p_foregroundBasicColor;
-        let jcond_N73165: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_TOUCH_ENABLED(TouchFeatureFactory__s_getInstance_0()));
+        let jcond_N73188: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_TOUCH_ENABLED(TouchFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73165) {
+        if jt(jcond_N73188) {
             var l_scrollSelectionForm: i64 = CommandCurrentSelectionForm__new_6(l_title, l_items, l_border, l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor);
             if jexc != 0 { return 0; }
             jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType);

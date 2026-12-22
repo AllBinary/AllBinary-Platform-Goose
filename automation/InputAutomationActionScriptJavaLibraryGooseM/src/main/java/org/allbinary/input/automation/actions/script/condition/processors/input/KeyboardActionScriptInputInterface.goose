@@ -29,8 +29,15 @@
 // jabstract KeyboardActionScriptInputInterface log_0
 var KeyboardActionScriptInputInterface__sinit: i64 = 0;
 recursive fn KeyboardActionScriptInputInterface__clinit() -> i64 {
-    if jexc != 0 || KeyboardActionScriptInputInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeyboardActionScriptInputInterface__sinit == 2 { return jr_noClassDef("KeyboardActionScriptInputInterface"); }
+    if KeyboardActionScriptInputInterface__sinit != 0 { return 0; }
     KeyboardActionScriptInputInterface__sinit = 1;
+    KeyboardActionScriptInputInterface__clinitBody();
+    if jexc != 0 { KeyboardActionScriptInputInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeyboardActionScriptInputInterface__clinitBody() -> i64 {
     return 0;
 }
 

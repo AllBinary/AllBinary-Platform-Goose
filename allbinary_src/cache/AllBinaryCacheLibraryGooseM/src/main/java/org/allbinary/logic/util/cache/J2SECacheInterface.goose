@@ -19,8 +19,15 @@
 // jabstract J2SECacheInterface keySet_0
 var J2SECacheInterface__sinit: i64 = 0;
 recursive fn J2SECacheInterface__clinit() -> i64 {
-    if jexc != 0 || J2SECacheInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if J2SECacheInterface__sinit == 2 { return jr_noClassDef("J2SECacheInterface"); }
+    if J2SECacheInterface__sinit != 0 { return 0; }
     J2SECacheInterface__sinit = 1;
+    J2SECacheInterface__clinitBody();
+    if jexc != 0 { J2SECacheInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn J2SECacheInterface__clinitBody() -> i64 {
     return 0;
 }
 

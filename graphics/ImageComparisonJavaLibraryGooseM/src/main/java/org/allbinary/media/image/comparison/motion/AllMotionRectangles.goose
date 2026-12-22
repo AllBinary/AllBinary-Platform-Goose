@@ -21,8 +21,15 @@ var AllMotionRectangles__sv_NAME: i64 = 0;
 recursive fn AllMotionRectangles__sget_NAME() -> i64 { AllMotionRectangles__clinit(); return AllMotionRectangles__sv_NAME; }
 recursive fn AllMotionRectangles__sset_NAME(v: i64) -> i64 { AllMotionRectangles__clinit(); if jexc != 0 { return 0; } AllMotionRectangles__sv_NAME = v; return v; }
 recursive fn AllMotionRectangles__clinit() -> i64 {
-    if jexc != 0 || AllMotionRectangles__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllMotionRectangles__sinit == 2 { return jr_noClassDef("AllMotionRectangles"); }
+    if AllMotionRectangles__sinit != 0 { return 0; }
     AllMotionRectangles__sinit = 1;
+    AllMotionRectangles__clinitBody();
+    if jexc != 0 { AllMotionRectangles__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllMotionRectangles__clinitBody() -> i64 {
     MotionRectangles__clinit();
     if jexc != 0 { return 0; }
     AllMotionRectangles__sv_NAME = jr_str("allMotionRectangles_");

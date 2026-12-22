@@ -23,8 +23,15 @@
 // jabstract StoreFrontOrdersHistoryStatisticsInterface getTotal_0
 var StoreFrontOrdersHistoryStatisticsInterface__sinit: i64 = 0;
 recursive fn StoreFrontOrdersHistoryStatisticsInterface__clinit() -> i64 {
-    if jexc != 0 || StoreFrontOrdersHistoryStatisticsInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontOrdersHistoryStatisticsInterface__sinit == 2 { return jr_noClassDef("StoreFrontOrdersHistoryStatisticsInterface"); }
+    if StoreFrontOrdersHistoryStatisticsInterface__sinit != 0 { return 0; }
     StoreFrontOrdersHistoryStatisticsInterface__sinit = 1;
+    StoreFrontOrdersHistoryStatisticsInterface__clinitBody();
+    if jexc != 0 { StoreFrontOrdersHistoryStatisticsInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontOrdersHistoryStatisticsInterface__clinitBody() -> i64 {
     return 0;
 }
 

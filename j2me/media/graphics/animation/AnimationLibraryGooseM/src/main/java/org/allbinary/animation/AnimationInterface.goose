@@ -20,8 +20,15 @@
 // jabstract AnimationInterface paintThreedXYZ_4
 var AnimationInterface__sinit: i64 = 0;
 recursive fn AnimationInterface__clinit() -> i64 {
-    if jexc != 0 || AnimationInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AnimationInterface__sinit == 2 { return jr_noClassDef("AnimationInterface"); }
+    if AnimationInterface__sinit != 0 { return 0; }
     AnimationInterface__sinit = 1;
+    AnimationInterface__clinitBody();
+    if jexc != 0 { AnimationInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AnimationInterface__clinitBody() -> i64 {
     return 0;
 }
 

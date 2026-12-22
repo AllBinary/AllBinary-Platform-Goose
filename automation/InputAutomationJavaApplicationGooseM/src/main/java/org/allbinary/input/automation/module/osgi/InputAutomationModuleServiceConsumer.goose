@@ -18,8 +18,15 @@
 // jclass InputAutomationModuleServiceConsumer extends InputAutomationServiceConsumer
 var InputAutomationModuleServiceConsumer__sinit: i64 = 0;
 recursive fn InputAutomationModuleServiceConsumer__clinit() -> i64 {
-    if jexc != 0 || InputAutomationModuleServiceConsumer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationModuleServiceConsumer__sinit == 2 { return jr_noClassDef("InputAutomationModuleServiceConsumer"); }
+    if InputAutomationModuleServiceConsumer__sinit != 0 { return 0; }
     InputAutomationModuleServiceConsumer__sinit = 1;
+    InputAutomationModuleServiceConsumer__clinitBody();
+    if jexc != 0 { InputAutomationModuleServiceConsumer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationModuleServiceConsumer__clinitBody() -> i64 {
     InputAutomationServiceConsumer__clinit();
     if jexc != 0 { return 0; }
     return 0;

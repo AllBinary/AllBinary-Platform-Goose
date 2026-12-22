@@ -20,8 +20,15 @@
 // jabstract InputAutomationBundleActivatorListenerInterface useServices_0
 var InputAutomationBundleActivatorListenerInterface__sinit: i64 = 0;
 recursive fn InputAutomationBundleActivatorListenerInterface__clinit() -> i64 {
-    if jexc != 0 || InputAutomationBundleActivatorListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationBundleActivatorListenerInterface__sinit == 2 { return jr_noClassDef("InputAutomationBundleActivatorListenerInterface"); }
+    if InputAutomationBundleActivatorListenerInterface__sinit != 0 { return 0; }
     InputAutomationBundleActivatorListenerInterface__sinit = 1;
+    InputAutomationBundleActivatorListenerInterface__clinitBody();
+    if jexc != 0 { InputAutomationBundleActivatorListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationBundleActivatorListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

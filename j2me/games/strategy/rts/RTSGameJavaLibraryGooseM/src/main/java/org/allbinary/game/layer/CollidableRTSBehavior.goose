@@ -18,8 +18,15 @@
 // jclass CollidableRTSBehavior extends CollidableDestroyableDamageableBehavior
 var CollidableRTSBehavior__sinit: i64 = 0;
 recursive fn CollidableRTSBehavior__clinit() -> i64 {
-    if jexc != 0 || CollidableRTSBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableRTSBehavior__sinit == 2 { return jr_noClassDef("CollidableRTSBehavior"); }
+    if CollidableRTSBehavior__sinit != 0 { return 0; }
     CollidableRTSBehavior__sinit = 1;
+    CollidableRTSBehavior__clinitBody();
+    if jexc != 0 { CollidableRTSBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableRTSBehavior__clinitBody() -> i64 {
     CollidableDestroyableDamageableBehavior__clinit();
     if jexc != 0 { return 0; }
     return 0;

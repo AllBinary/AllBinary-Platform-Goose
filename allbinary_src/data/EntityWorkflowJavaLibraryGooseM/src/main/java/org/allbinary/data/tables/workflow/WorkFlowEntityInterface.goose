@@ -23,8 +23,15 @@
 // jabstract WorkFlowEntityInterface update_1
 var WorkFlowEntityInterface__sinit: i64 = 0;
 recursive fn WorkFlowEntityInterface__clinit() -> i64 {
-    if jexc != 0 || WorkFlowEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkFlowEntityInterface__sinit == 2 { return jr_noClassDef("WorkFlowEntityInterface"); }
+    if WorkFlowEntityInterface__sinit != 0 { return 0; }
     WorkFlowEntityInterface__sinit = 1;
+    WorkFlowEntityInterface__clinitBody();
+    if jexc != 0 { WorkFlowEntityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkFlowEntityInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jfield OnlyTouchButtonRecognizer touchButtonRecognizer touchButtonProcessing
 var OnlyTouchButtonRecognizer__sinit: i64 = 0;
 recursive fn OnlyTouchButtonRecognizer__clinit() -> i64 {
-    if jexc != 0 || OnlyTouchButtonRecognizer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OnlyTouchButtonRecognizer__sinit == 2 { return jr_noClassDef("OnlyTouchButtonRecognizer"); }
+    if OnlyTouchButtonRecognizer__sinit != 0 { return 0; }
     OnlyTouchButtonRecognizer__sinit = 1;
+    OnlyTouchButtonRecognizer__clinitBody();
+    if jexc != 0 { OnlyTouchButtonRecognizer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OnlyTouchButtonRecognizer__clinitBody() -> i64 {
     MotionRecognizer__clinit();
     if jexc != 0 { return 0; }
     return 0;

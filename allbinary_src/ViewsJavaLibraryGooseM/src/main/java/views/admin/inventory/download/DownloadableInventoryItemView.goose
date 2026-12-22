@@ -22,8 +22,15 @@ var DownloadableInventoryItemView__sv_TYPE_ID: i64 = 0;
 recursive fn DownloadableInventoryItemView__sget_TYPE_ID() -> i64 { DownloadableInventoryItemView__clinit(); return DownloadableInventoryItemView__sv_TYPE_ID; }
 recursive fn DownloadableInventoryItemView__sset_TYPE_ID(v: i64) -> i64 { DownloadableInventoryItemView__clinit(); if jexc != 0 { return 0; } DownloadableInventoryItemView__sv_TYPE_ID = v; return v; }
 recursive fn DownloadableInventoryItemView__clinit() -> i64 {
-    if jexc != 0 || DownloadableInventoryItemView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DownloadableInventoryItemView__sinit == 2 { return jr_noClassDef("DownloadableInventoryItemView"); }
+    if DownloadableInventoryItemView__sinit != 0 { return 0; }
     DownloadableInventoryItemView__sinit = 1;
+    DownloadableInventoryItemView__clinitBody();
+    if jexc != 0 { DownloadableInventoryItemView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DownloadableInventoryItemView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     DownloadableInventoryItemView__sv_TYPE_ID = 11;
@@ -113,9 +120,9 @@ recursive fn DownloadableInventoryItemView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77402: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77424: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77402) {
+            if jt(jcond_N77424) {
                 jm_put_4__hSOSO(DownloadableInventoryItemView__uget_logUtil(this), jgetf_EXCEPTION(DownloadableInventoryItemView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -152,7 +159,7 @@ recursive fn DownloadableInventoryItemView__m_processFile_1__pO(this: i64, p_fil
         if jexc != 0 { return 0; }
         var l_byteArray: i64 = jm_get_0(l_fileItem);
         if jexc != 0 { return 0; }
-        jm_write_2__hOO(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(l_byteArray), l_file);
+        jm_write_2__hOO__xInputStream_AbFile(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(l_byteArray), l_file);
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -22,8 +22,15 @@ var InputAutomationConfiguration__sv_FILENAME: i64 = 0;
 recursive fn InputAutomationConfiguration__sget_FILENAME() -> i64 { InputAutomationConfiguration__clinit(); return InputAutomationConfiguration__sv_FILENAME; }
 recursive fn InputAutomationConfiguration__sset_FILENAME(v: i64) -> i64 { InputAutomationConfiguration__clinit(); if jexc != 0 { return 0; } InputAutomationConfiguration__sv_FILENAME = v; return v; }
 recursive fn InputAutomationConfiguration__clinit() -> i64 {
-    if jexc != 0 || InputAutomationConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationConfiguration__sinit == 2 { return jr_noClassDef("InputAutomationConfiguration"); }
+    if InputAutomationConfiguration__sinit != 0 { return 0; }
     InputAutomationConfiguration__sinit = 1;
+    InputAutomationConfiguration__clinitBody();
+    if jexc != 0 { InputAutomationConfiguration__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     InputAutomationConfiguration__sv_FILENAME = jr_str("InputAutomationConfig.xml");
@@ -80,7 +87,7 @@ recursive fn InputAutomationConfiguration__m_save_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_file: i64 = File__new_1(InputAutomationConfiguration__uget_FILENAME(this));
         if jexc != 0 { return 0; }
-        jm_copy_2__hOO(FileUtil__s_getInstance_0(), AbPath__new_2(jm_getAbsolutePath_0(l_file), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), AbPath__new_2(jr_concat(jm_getAbsolutePath_0(l_file), jr_str(".bak.xml")), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+        jm_copy_2__hOO__xAbPath_AbPath(FileUtil__s_getInstance_0(), AbPath__new_2(jm_getAbsolutePath_0(l_file), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), AbPath__new_2(jr_concat(jm_getAbsolutePath_0(l_file), jr_str(".bak.xml")), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
         if jexc != 0 { return 0; }
         var l_jaxbContext: i64 = JAXBContext__s_newInstance_1__hO(jr_str("InputAutomationConfiguration"));
         if jexc != 0 { return 0; }
@@ -90,7 +97,7 @@ recursive fn InputAutomationConfiguration__m_save_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_marshal_2__hOO(l_marshaller, this, l_document);
         if jexc != 0 { return 0; }
-        DomDocumentFileHelper__s_save_2__hOO(FileWrapperUtil__s_wrapFile_1__hO(l_file), l_document);
+        DomDocumentFileHelper__s_save_2__hOO(FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file), l_document);
         if jexc != 0 { return 0; }
     return 0;
 }

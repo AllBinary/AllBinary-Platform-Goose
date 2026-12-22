@@ -37,8 +37,15 @@ var MyFrame__sv_statusJLabel: i64 = 0;
 recursive fn MyFrame__sget_statusJLabel() -> i64 { MyFrame__clinit(); return MyFrame__sv_statusJLabel; }
 recursive fn MyFrame__sset_statusJLabel(v: i64) -> i64 { MyFrame__clinit(); if jexc != 0 { return 0; } MyFrame__sv_statusJLabel = v; return v; }
 recursive fn MyFrame__clinit() -> i64 {
-    if jexc != 0 || MyFrame__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MyFrame__sinit == 2 { return jr_noClassDef("MyFrame"); }
+    if MyFrame__sinit != 0 { return 0; }
     MyFrame__sinit = 1;
+    MyFrame__clinitBody();
+    if jexc != 0 { MyFrame__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MyFrame__clinitBody() -> i64 {
     JFrame__clinit();
     if jexc != 0 { return 0; }
     MyFrame__sv_MAXWORKAREAS = 10;
@@ -194,59 +201,59 @@ recursive fn MyFrame__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(MyFrame__uget_jButton2(this), MyFrame_2__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton2(this));
+        jm_add_1__hO__xComponent(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton2(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_saveJButton(this), jr_str("Save"));
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(MyFrame__uget_saveJButton(this), MyFrame_3__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_saveJButton(this));
+        jm_add_1__hO__xComponent(MyFrame__uget_jToolBar1(this), MyFrame__uget_saveJButton(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_jButton1(this), jr_str("Export"));
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(MyFrame__uget_jButton1(this), MyFrame_4__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton1(this));
+        jm_add_1__hO__xComponent(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton1(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_openJButton(this), jr_str("Open"));
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(MyFrame__uget_openJButton(this), MyFrame_5__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_openJButton(this));
+        jm_add_1__hO__xComponent(MyFrame__uget_jToolBar1(this), MyFrame__uget_openJButton(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_jButton3(this), jr_str("Copy"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton3(this));
+        jm_add_1__hO__xComponent(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton3(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_jButton4(this), jr_str("Insert Before"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton4(this));
+        jm_add_1__hO__xComponent(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton4(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_jButton41(this), jr_str("Insert After"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton41(this));
+        jm_add_1__hO__xComponent(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton41(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_jButton5(this), jr_str("Delete"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton5(this));
+        jm_add_1__hO__xComponent(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton5(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_animateJButton(this), jr_str("AnimateEdit"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_animateJButton(this));
+        jm_add_1__hO__xComponent(MyFrame__uget_jToolBar1(this), MyFrame__uget_animateJButton(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_playJButton(this), jr_str("Play"));
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(MyFrame__uget_playJButton(this), MyFrame_6__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_playJButton(this));
+        jm_add_1__hO__xComponent(MyFrame__uget_jToolBar1(this), MyFrame__uget_playJButton(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_stopJjButton(this), jr_str("Stop"));
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(MyFrame__uget_stopJjButton(this), MyFrame_7__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_stopJjButton(this));
+        jm_add_1__hO__xComponent(MyFrame__uget_jToolBar1(this), MyFrame__uget_stopJjButton(this));
         if jexc != 0 { return 0; }
-        jm_add_2__hOS(MyFrame__u_getContentPane_0(this), MyFrame__uget_jToolBar1(this), BorderLayout__sget_NORTH());
+        jm_add_2__hOS__xComponent_Any(MyFrame__u_getContentPane_0(this), MyFrame__uget_jToolBar1(this), BorderLayout__sget_NORTH());
         if jexc != 0 { return 0; }
         jm_setLayout_1__hO(MyFrame__uget_jPanel1(this), GridLayout__new_2(1, 0));
         if jexc != 0 { return 0; }
@@ -256,19 +263,19 @@ recursive fn MyFrame__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addChangeListener_1__hO(MyFrame__uget_jTabbedPane(this), MyFrame_8__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_mainJPanel(this), MyFrame__uget_jTabbedPane(this));
+        jm_add_1__hO__xComponent(MyFrame__uget_mainJPanel(this), MyFrame__uget_jTabbedPane(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_jPanel1(this), MyFrame__uget_mainJPanel(this));
+        jm_add_1__hO__xComponent(MyFrame__uget_jPanel1(this), MyFrame__uget_mainJPanel(this));
         if jexc != 0 { return 0; }
-        jm_add_2__hOS(MyFrame__u_getContentPane_0(this), MyFrame__uget_jPanel1(this), BorderLayout__sget_CENTER());
+        jm_add_2__hOS__xComponent_Any(MyFrame__u_getContentPane_0(this), MyFrame__uget_jPanel1(this), BorderLayout__sget_CENTER());
         if jexc != 0 { return 0; }
         jm_setLayout_1__hO(MyFrame__uget_statusJPanel(this), GridLayout__new_2(1, 0));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__sget_statusJLabel(), jr_str("Status Bar"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_statusJPanel(this), MyFrame__sget_statusJLabel());
+        jm_add_1__hO__xComponent(MyFrame__uget_statusJPanel(this), MyFrame__sget_statusJLabel());
         if jexc != 0 { return 0; }
-        jm_add_2__hOS(MyFrame__u_getContentPane_0(this), MyFrame__uget_statusJPanel(this), BorderLayout__sget_SOUTH());
+        jm_add_2__hOS__xComponent_Any(MyFrame__u_getContentPane_0(this), MyFrame__uget_statusJPanel(this), BorderLayout__sget_SOUTH());
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_fileJMenu(this), jr_str("File"));
         if jexc != 0 { return 0; }
@@ -278,37 +285,37 @@ recursive fn MyFrame__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(MyFrame__uget_newJMenuItem(this), MyFrame_10__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_newJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_fileJMenu(this), MyFrame__uget_newJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_openJMenuItem(this), jr_str("Open"));
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(MyFrame__uget_openJMenuItem(this), MyFrame_11__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_openJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_fileJMenu(this), MyFrame__uget_openJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_saveJMenuItem(this), jr_str("Save"));
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(MyFrame__uget_saveJMenuItem(this), MyFrame_12__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_saveJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_fileJMenu(this), MyFrame__uget_saveJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_saveAsJMenuItem(this), jr_str("SaveAs"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_saveAsJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_fileJMenu(this), MyFrame__uget_saveAsJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_exportJMenuItem1(this), jr_str("Export"));
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(MyFrame__uget_exportJMenuItem1(this), MyFrame_13__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_exportJMenuItem1(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_fileJMenu(this), MyFrame__uget_exportJMenuItem1(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_exitJMenuItem(this), jr_str("Exit"));
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(MyFrame__uget_exitJMenuItem(this), MyFrame_14__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_exitJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_fileJMenu(this), MyFrame__uget_exitJMenuItem(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_fileJMenu(this));
+        jm_add_1__hO__xJMenu(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_fileJMenu(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_viewJMenu(this), jr_str("View"));
         if jexc != 0 { return 0; }
@@ -316,15 +323,15 @@ recursive fn MyFrame__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(MyFrame__uget_zoomInJMenuItem(this), MyFrame_15__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_viewJMenu(this), MyFrame__uget_zoomInJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_viewJMenu(this), MyFrame__uget_zoomInJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_zoomOutJMenuItem(this), jr_str("Zoom Out"));
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(MyFrame__uget_zoomOutJMenuItem(this), MyFrame_16__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_viewJMenu(this), MyFrame__uget_zoomOutJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_viewJMenu(this), MyFrame__uget_zoomOutJMenuItem(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_viewJMenu(this));
+        jm_add_1__hO__xJMenu(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_viewJMenu(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_objectJMenu(this), jr_str("Objects"));
         if jexc != 0 { return 0; }
@@ -332,9 +339,9 @@ recursive fn MyFrame__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(MyFrame__uget_explodeAllJMenuItem(this), MyFrame_17__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_objectJMenu(this), MyFrame__uget_explodeAllJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_objectJMenu(this), MyFrame__uget_explodeAllJMenuItem(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_objectJMenu(this));
+        jm_add_1__hO__xJMenu(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_objectJMenu(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_frameJMenu(this), jr_str("Frame"));
         if jexc != 0 { return 0; }
@@ -342,29 +349,29 @@ recursive fn MyFrame__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_previousFrameJMenuItem(this), jr_str("Previous"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_previousFrameJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_frameJMenu(this), MyFrame__uget_previousFrameJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_nextFrameJMenuItem(this), jgetf_NEXT(CommonLabels__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_nextFrameJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_frameJMenu(this), MyFrame__uget_nextFrameJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_removeJMenuItem(this), jr_str("Remove"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_removeJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_frameJMenu(this), MyFrame__uget_removeJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_copyJMenuItem1(this), jr_str("Copy"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_copyJMenuItem1(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_frameJMenu(this), MyFrame__uget_copyJMenuItem1(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_insertAfterJMenuItem(this), jr_str("Ins After"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_insertAfterJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_frameJMenu(this), MyFrame__uget_insertAfterJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_insertBeforeJMenuItem(this), jr_str("Ins Before"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_insertBeforeJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_frameJMenu(this), MyFrame__uget_insertBeforeJMenuItem(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_frameJMenu(this));
+        jm_add_1__hO__xJMenu(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_frameJMenu(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_generateJMenu(this), jr_str("Generate"));
         if jexc != 0 { return 0; }
@@ -372,47 +379,47 @@ recursive fn MyFrame__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(MyFrame__uget_centerJMenuItem(this), MyFrame_19__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_centerJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_centerJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_autoDamageJMenuItem(this), jr_str("Damage"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoDamageJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoDamageJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_autoExplodeJMenuItem(this), jr_str("Explode"));
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(MyFrame__uget_autoExplodeJMenuItem(this), MyFrame_20__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoExplodeJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoExplodeJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_autoGrowJMenuItem(this), jr_str("Grow"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoGrowJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoGrowJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_jMenuItem1(this), jr_str("Mirror"));
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(MyFrame__uget_jMenuItem1(this), MyFrame_21__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_jMenuItem1(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_jMenuItem1(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_autoRotateGenerationJMenuItem(this), jr_str("Rotate"));
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(MyFrame__uget_autoRotateGenerationJMenuItem(this), MyFrame_22__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoRotateGenerationJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoRotateGenerationJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_autoSheildMenuItem(this), jr_str("Shield"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoSheildMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoSheildMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_autoShrinkJMenuItem(this), jr_str("Shrink"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoShrinkJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoShrinkJMenuItem(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_generateJMenu(this));
+        jm_add_1__hO__xJMenu(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_generateJMenu(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(MyFrame__uget_jMenu1(this), jr_str("Help"));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_jMenu1(this));
+        jm_add_1__hO__xJMenu(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_jMenu1(this));
         if jexc != 0 { return 0; }
         MyFrame__u_setJMenuBar_1__hO(this, MyFrame__uget_menuJMenuBar(this));
         if jexc != 0 { return 0; }
@@ -618,20 +625,20 @@ recursive fn MyFrame__m_onFiles_1__pA(this: i64, p_files: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N90646 = true;
+                var jfirst_N90692 = true;
                 loop {
-                    if !jfirst_N90646 {
+                    if !jfirst_N90692 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N90646 = false;
-                    let jcond_N90930: i64 = jb(l_index < jr_alen(l_files)); if jexc != 0 || !jt(jcond_N90930) { break; }
+                    jfirst_N90692 = false;
+                    let jcond_N90977: i64 = jb(l_index < jr_alen(l_files)); if jexc != 0 || !jt(jcond_N90977) { break; }
                 var l_document: i64 = jm_createDocument_1__hO(DomHelper__s_getInstance_0(), jr_aget(l_files, l_index));
                 if jexc != 0 { break; }
                 var l_workAreaJPanel: i64 = WorkAreaJPanel__new_2(WorkAreaDom__new_1(l_document), jm_getSize_0(this));
                 if jexc != 0 { break; }
                 jm_setLayout_1__hO(l_workAreaJPanel, GridLayout__new_2(1, 1));
                 if jexc != 0 { break; }
-                jm_add_1__hO(this, l_workAreaJPanel);
+                jm_add_1__hO__xWorkAreaJPanelInterface(this, l_workAreaJPanel);
                 if jexc != 0 { break; }
                 }
             }
@@ -663,10 +670,10 @@ recursive fn MyFrame__m_newGraphics_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N91409: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
+            let jcond_N91456: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
             if jexc != 0 { return 0; }
-            if jt(jcond_N91409) {
-                jm_put_4__hSOSO(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("newJMenuItemActionPerformed"), l_e);
+            if jt(jcond_N91456) {
+                jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("newJMenuItemActionPerformed"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -685,10 +692,10 @@ recursive fn MyFrame__m_openGraphics_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N91678: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
+            let jcond_N91726: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
             if jexc != 0 { return 0; }
-            if jt(jcond_N91678) {
-                jm_put_4__hSOSO(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("open"), l_e);
+            if jt(jcond_N91726) {
+                jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("open"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -713,10 +720,10 @@ recursive fn MyFrame__m_export_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N92292: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
+            let jcond_N92341: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
             if jexc != 0 { return 0; }
-            if jt(jcond_N92292) {
-                jm_put_4__hSOSO(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("export"), l_e);
+            if jt(jcond_N92341) {
+                jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("export"), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -735,10 +742,10 @@ recursive fn MyFrame__m_save_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N92693: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
+            let jcond_N92743: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_MENUEVENT());
             if jexc != 0 { return 0; }
-            if jt(jcond_N92693) {
-                jm_put_4__hSOSO(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jgetf_SAVE(MyFrame__uget_commonStrings(this)), l_e);
+            if jt(jcond_N92743) {
+                jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jgetf_SAVE(MyFrame__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
         }
@@ -748,9 +755,9 @@ recursive fn MyFrame__m_save_0(this: i64) -> i64 {
 recursive fn MyFrame__m_onHashMap_1__pO(this: i64, p_hashMap: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_hashMap: i64 = p_hashMap;
-        var l_angleIncrementInteger: i64 = jm_get_1__hO(l_hashMap, Integer__s_valueOf_1__hI(0));
+        var l_angleIncrementInteger: i64 = jm_get_1__hO(l_hashMap, Integer__s_valueOf_1__hI__xint(0));
         if jexc != 0 { return 0; }
-        var l_totalRotationInteger: i64 = jm_get_1__hO(l_hashMap, Integer__s_valueOf_1__hI(1));
+        var l_totalRotationInteger: i64 = jm_get_1__hO(l_hashMap, Integer__s_valueOf_1__hI__xint(1));
         if jexc != 0 { return 0; }
         jm_autoRotate_2__hII(jm_getSelectedWorkArea_0(this), jm_intValue_0(l_angleIncrementInteger), jm_intValue_0(l_totalRotationInteger));
         if jexc != 0 { return 0; }
@@ -767,14 +774,14 @@ recursive fn MyFrame__m_updateSelectedWorkArea_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N93316 = true;
+            var jfirst_N93369 = true;
             loop {
-                if !jfirst_N93316 {
+                if !jfirst_N93369 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N93316 = false;
+                jfirst_N93369 = false;
                 if !jt(jb(l_index < l_numberOfTabs)) { break; }
-            var l_workAreaJPanel: i64 = jm_getComponentAt_1__hI(MyFrame__uget_jTabbedPane(this), l_index);
+            var l_workAreaJPanel: i64 = jm_getComponentAt_1__hI__xint(MyFrame__uget_jTabbedPane(this), l_index);
             if jexc != 0 { break; }
             jm_deselect_0(l_workAreaJPanel);
             if jexc != 0 { break; }
@@ -795,9 +802,9 @@ recursive fn MyFrame__m_add_1__pO(this: i64, p_newCanvasInterface: i64) -> i64 {
         loop {
             MyFrame__uset_numberOfWorkAreas(this, ji(MyFrame__uget_numberOfWorkAreas(this) + 1));
             if jexc != 0 { break; }
-            let jcond_N93679: i64 = jb(MyFrame__uget_numberOfWorkAreas(this) == MyFrame__sget_MAXWORKAREAS());
+            let jcond_N93733: i64 = jb(MyFrame__uget_numberOfWorkAreas(this) == MyFrame__sget_MAXWORKAREAS());
             if jexc != 0 { break; }
-            if jt(jcond_N93679) {
+            if jt(jcond_N93733) {
                 jthrow(Exception__new_0());
                 if jexc != 0 { break; }
             }
@@ -816,10 +823,10 @@ recursive fn MyFrame__m_add_1__pO(this: i64, p_newCanvasInterface: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N93997: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_GRAPHICSCREATION());
+            let jcond_N94051: i64 = LOGGING__s_contains_1__hO(LOGGING__sget_GRAPHICSCREATION());
             if jexc != 0 { return 0; }
-            if jt(jcond_N93997) {
-                jm_put_4__hSOSO(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("addNewCanvas"), l_e);
+            if jt(jcond_N94051) {
+                jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str("addNewCanvas"), l_e);
                 if jexc != 0 { return 0; }
             }
         }

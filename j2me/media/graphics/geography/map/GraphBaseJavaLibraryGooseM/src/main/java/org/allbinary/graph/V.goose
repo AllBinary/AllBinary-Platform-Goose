@@ -4,8 +4,15 @@
 // jclass V extends Object
 var V__sinit: i64 = 0;
 recursive fn V__clinit() -> i64 {
-    if jexc != 0 || V__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if V__sinit == 2 { return jr_noClassDef("V"); }
+    if V__sinit != 0 { return 0; }
     V__sinit = 1;
+    V__clinitBody();
+    if jexc != 0 { V__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn V__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

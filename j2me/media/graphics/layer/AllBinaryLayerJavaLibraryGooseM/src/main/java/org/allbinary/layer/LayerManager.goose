@@ -5,8 +5,15 @@
 // jfield LayerManager logUtil commonStrings systemWrapper tsUtil layerManagerLogging list anyType
 var LayerManager__sinit: i64 = 0;
 recursive fn LayerManager__clinit() -> i64 {
-    if jexc != 0 || LayerManager__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerManager__sinit == 2 { return jr_noClassDef("LayerManager"); }
+    if LayerManager__sinit != 0 { return 0; }
     LayerManager__sinit = 1;
+    LayerManager__clinitBody();
+    if jexc != 0 { LayerManager__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerManager__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

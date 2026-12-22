@@ -21,8 +21,15 @@ var PlayersSingletonFactory__sv_total: i64 = 0;
 recursive fn PlayersSingletonFactory__sget_total() -> i64 { PlayersSingletonFactory__clinit(); return PlayersSingletonFactory__sv_total; }
 recursive fn PlayersSingletonFactory__sset_total(v: i64) -> i64 { PlayersSingletonFactory__clinit(); if jexc != 0 { return 0; } PlayersSingletonFactory__sv_total = v; return v; }
 recursive fn PlayersSingletonFactory__clinit() -> i64 {
-    if jexc != 0 || PlayersSingletonFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PlayersSingletonFactory__sinit == 2 { return jr_noClassDef("PlayersSingletonFactory"); }
+    if PlayersSingletonFactory__sinit != 0 { return 0; }
     PlayersSingletonFactory__sinit = 1;
+    PlayersSingletonFactory__clinitBody();
+    if jexc != 0 { PlayersSingletonFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PlayersSingletonFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

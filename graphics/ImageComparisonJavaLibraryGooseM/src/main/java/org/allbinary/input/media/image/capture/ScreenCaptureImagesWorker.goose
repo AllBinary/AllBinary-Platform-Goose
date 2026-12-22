@@ -22,8 +22,15 @@ var ScreenCaptureImagesWorker__sv_index: i64 = 0;
 recursive fn ScreenCaptureImagesWorker__sget_index() -> i64 { ScreenCaptureImagesWorker__clinit(); return ScreenCaptureImagesWorker__sv_index; }
 recursive fn ScreenCaptureImagesWorker__sset_index(v: i64) -> i64 { ScreenCaptureImagesWorker__clinit(); if jexc != 0 { return 0; } ScreenCaptureImagesWorker__sv_index = v; return v; }
 recursive fn ScreenCaptureImagesWorker__clinit() -> i64 {
-    if jexc != 0 || ScreenCaptureImagesWorker__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScreenCaptureImagesWorker__sinit == 2 { return jr_noClassDef("ScreenCaptureImagesWorker"); }
+    if ScreenCaptureImagesWorker__sinit != 0 { return 0; }
     ScreenCaptureImagesWorker__sinit = 1;
+    ScreenCaptureImagesWorker__clinitBody();
+    if jexc != 0 { ScreenCaptureImagesWorker__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScreenCaptureImagesWorker__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     return 0;

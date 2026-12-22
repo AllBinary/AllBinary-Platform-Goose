@@ -21,8 +21,15 @@ var UserEmailEventsConfigurationData__sv_NAME: i64 = 0;
 recursive fn UserEmailEventsConfigurationData__sget_NAME() -> i64 { UserEmailEventsConfigurationData__clinit(); return UserEmailEventsConfigurationData__sv_NAME; }
 recursive fn UserEmailEventsConfigurationData__sset_NAME(v: i64) -> i64 { UserEmailEventsConfigurationData__clinit(); if jexc != 0 { return 0; } UserEmailEventsConfigurationData__sv_NAME = v; return v; }
 recursive fn UserEmailEventsConfigurationData__clinit() -> i64 {
-    if jexc != 0 || UserEmailEventsConfigurationData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserEmailEventsConfigurationData__sinit == 2 { return jr_noClassDef("UserEmailEventsConfigurationData"); }
+    if UserEmailEventsConfigurationData__sinit != 0 { return 0; }
     UserEmailEventsConfigurationData__sinit = 1;
+    UserEmailEventsConfigurationData__clinitBody();
+    if jexc != 0 { UserEmailEventsConfigurationData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserEmailEventsConfigurationData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     UserEmailEventsConfigurationData__sv_NAME = jr_str("EMAIL_EVENTS_CONFIGURATION_NAME");

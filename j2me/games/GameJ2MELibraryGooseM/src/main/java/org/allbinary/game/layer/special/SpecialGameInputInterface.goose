@@ -30,8 +30,15 @@
 // jabstract SpecialGameInputInterface special5_2
 var SpecialGameInputInterface__sinit: i64 = 0;
 recursive fn SpecialGameInputInterface__clinit() -> i64 {
-    if jexc != 0 || SpecialGameInputInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialGameInputInterface__sinit == 2 { return jr_noClassDef("SpecialGameInputInterface"); }
+    if SpecialGameInputInterface__sinit != 0 { return 0; }
     SpecialGameInputInterface__sinit = 1;
+    SpecialGameInputInterface__clinitBody();
+    if jexc != 0 { SpecialGameInputInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialGameInputInterface__clinitBody() -> i64 {
     return 0;
 }
 

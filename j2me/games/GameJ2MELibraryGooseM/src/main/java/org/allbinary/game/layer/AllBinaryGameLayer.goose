@@ -19,8 +19,15 @@
 // jfield AllBinaryGameLayer commonStrings basicSetColorUtil RED paintable gameKeyEventList
 var AllBinaryGameLayer__sinit: i64 = 0;
 recursive fn AllBinaryGameLayer__clinit() -> i64 {
-    if jexc != 0 || AllBinaryGameLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryGameLayer__sinit == 2 { return jr_noClassDef("AllBinaryGameLayer"); }
+    if AllBinaryGameLayer__sinit != 0 { return 0; }
     AllBinaryGameLayer__sinit = 1;
+    AllBinaryGameLayer__clinitBody();
+    if jexc != 0 { AllBinaryGameLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryGameLayer__clinitBody() -> i64 {
     AllBinaryLayer__clinit();
     if jexc != 0 { return 0; }
     return 0;

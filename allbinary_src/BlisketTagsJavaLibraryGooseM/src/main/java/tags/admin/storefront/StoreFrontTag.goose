@@ -18,8 +18,15 @@
 // jclass StoreFrontTag extends StoreValidationTransformTag
 var StoreFrontTag__sinit: i64 = 0;
 recursive fn StoreFrontTag__clinit() -> i64 {
-    if jexc != 0 || StoreFrontTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontTag__sinit == 2 { return jr_noClassDef("StoreFrontTag"); }
+    if StoreFrontTag__sinit != 0 { return 0; }
     StoreFrontTag__sinit = 1;
+    StoreFrontTag__clinitBody();
+    if jexc != 0 { StoreFrontTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontTag__clinitBody() -> i64 {
     StoreValidationTransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -49,7 +56,7 @@ recursive fn StoreFrontTag__m_doStartTag_0(this: i64) -> i64 {
             let jcond_N67444: i64 = jb(jm_getCommand_0(this) != 0);
             if jexc != 0 { break; }
             if jt(jcond_N67444) {
-                let jcond_N67477: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(StoreFrontTag__uget_commonStrings(this))) == 0);
+                let jcond_N67477: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT(StoreFrontTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N67477) {
                     jm_setName_1__hS(this, jr_str("Add Validation StoreFront View"));
@@ -57,57 +64,57 @@ recursive fn StoreFrontTag__m_doStartTag_0(this: i64) -> i64 {
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.storefront.AddValidationStoreFrontView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67543: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
+                let jcond_N67544: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67543) {
+                if jt(jcond_N67544) {
                     jthrow(Exception__new_1(jr_str("View not implemented")));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67602: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0);
+                let jcond_N67604: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67602) {
+                if jt(jcond_N67604) {
                     jm_setName_1__hS(this, jr_str("Edit Validation StoreFront View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.storefront.EditValidationStoreFrontView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67661: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(StoreFrontTag__uget_commonStrings(this))) == 0);
+                let jcond_N67664: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(StoreFrontTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67661) {
+                if jt(jcond_N67664) {
                     jm_setName_1__hS(this, jr_str("Update Validation StoreFront View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.storefront.UpdateValidationStoreFrontView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67727: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(StoreFrontTag__uget_commonStrings(this))) == 0);
+                let jcond_N67731: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DELETE(StoreFrontTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67727) {
+                if jt(jcond_N67731) {
                     jm_setName_1__hS(this, jr_str("Delete Validation StoreFront View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.storefront.DeleteValidationStoreFrontView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67793: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) == 0);
+                let jcond_N67798: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67793) {
+                if jt(jcond_N67798) {
                     jthrow(Exception__new_1(jr_str("View not implemented")));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67852: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) == 0);
+                let jcond_N67858: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67852) {
+                if jt(jcond_N67858) {
                     jthrow(Exception__new_1(jr_str("View not implemented")));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67911: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(StoreFrontTag__uget_commonStrings(this))) == 0);
+                let jcond_N67918: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DROP(StoreFrontTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67911) {
+                if jt(jcond_N67918) {
                     jthrow(Exception__new_1(jr_str("View not implemented")));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67977: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(StoreFrontTag__uget_commonStrings(this))) == 0);
+                let jcond_N67985: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_CREATE(StoreFrontTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67977) {
+                if jt(jcond_N67985) {
                     jthrow(Exception__new_1(jr_str("View not implemented")));
                     if jexc != 0 { break; }
                 } else {

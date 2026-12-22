@@ -19,8 +19,15 @@
 // jfield PlayerGameNotificationHud gameTickTimeDelayHelper EMPTY_STRING displayInfo timeDelayHelper circularIndexUtil gameNotification permanentGameNotification setAndRemoveProcessor nextUnremoveableProcessor processor PERMANENT_GAME_NOTIFICATION lastString string point width
 var PlayerGameNotificationHud__sinit: i64 = 0;
 recursive fn PlayerGameNotificationHud__clinit() -> i64 {
-    if jexc != 0 || PlayerGameNotificationHud__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PlayerGameNotificationHud__sinit == 2 { return jr_noClassDef("PlayerGameNotificationHud"); }
+    if PlayerGameNotificationHud__sinit != 0 { return 0; }
     PlayerGameNotificationHud__sinit = 1;
+    PlayerGameNotificationHud__clinitBody();
+    if jexc != 0 { PlayerGameNotificationHud__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PlayerGameNotificationHud__clinitBody() -> i64 {
     GameNotificationHud__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -183,6 +190,7 @@ recursive fn PlayerGameNotificationHud__m_setAndRemove_0(this: i64) -> i64 {
         PlayerGameNotificationHud__uset_string(this, jm_removeAt_1__hI(jgetf_stringList(PlayerGameNotificationHud__uget_gameNotification(this)), 0));
         if jexc != 0 { return 0; }
         PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_setAndRemoveProcessor(this));
+        PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this));
     return 0;
 }
 recursive fn PlayerGameNotificationHud__m_setAndRemoveProcess_0(this: i64) -> i64 {
@@ -213,6 +221,7 @@ recursive fn PlayerGameNotificationHud__m_setNextUnremoveable_0(this: i64) -> i6
         PlayerGameNotificationHud__uset_string(this, jr_aget(jgetf_objectArray(jgetf_stringList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index));
         if jexc != 0 { return 0; }
         PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_nextUnremoveableProcessor(this));
+        PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this));
     return 0;
 }
 recursive fn PlayerGameNotificationHud__m_setNextUnremoveableProcess_0(this: i64) -> i64 {

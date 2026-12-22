@@ -22,8 +22,15 @@
 // jabstract StaticPagesEntityInterface update_1
 var StaticPagesEntityInterface__sinit: i64 = 0;
 recursive fn StaticPagesEntityInterface__clinit() -> i64 {
-    if jexc != 0 || StaticPagesEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StaticPagesEntityInterface__sinit == 2 { return jr_noClassDef("StaticPagesEntityInterface"); }
+    if StaticPagesEntityInterface__sinit != 0 { return 0; }
     StaticPagesEntityInterface__sinit = 1;
+    StaticPagesEntityInterface__clinitBody();
+    if jexc != 0 { StaticPagesEntityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StaticPagesEntityInterface__clinitBody() -> i64 {
     return 0;
 }
 

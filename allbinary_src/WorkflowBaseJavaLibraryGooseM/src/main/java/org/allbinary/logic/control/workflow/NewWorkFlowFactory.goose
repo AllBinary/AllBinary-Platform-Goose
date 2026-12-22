@@ -22,8 +22,15 @@ var NewWorkFlowFactory__sv_instance: i64 = 0;
 recursive fn NewWorkFlowFactory__sget_instance() -> i64 { NewWorkFlowFactory__clinit(); return NewWorkFlowFactory__sv_instance; }
 recursive fn NewWorkFlowFactory__sset_instance(v: i64) -> i64 { NewWorkFlowFactory__clinit(); if jexc != 0 { return 0; } NewWorkFlowFactory__sv_instance = v; return v; }
 recursive fn NewWorkFlowFactory__clinit() -> i64 {
-    if jexc != 0 || NewWorkFlowFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NewWorkFlowFactory__sinit == 2 { return jr_noClassDef("NewWorkFlowFactory"); }
+    if NewWorkFlowFactory__sinit != 0 { return 0; }
     NewWorkFlowFactory__sinit = 1;
+    NewWorkFlowFactory__clinitBody();
+    if jexc != 0 { NewWorkFlowFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NewWorkFlowFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NewWorkFlowFactory__new_0(); if jexc != 0 { return 0; } NewWorkFlowFactory__sv_instance = jv; }
@@ -119,7 +126,7 @@ recursive fn NewWorkFlowFactory__m_getInstance_2__pOS(this: i64, p_abeClientInfo
         loop {
             var l_stringUtil: i64 = StringUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            let jcond_N71128: i64 = jb(jt(jb(l_className != 0)) && jt(jb(jm_compareTo_1__hS(l_className, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            let jcond_N71128: i64 = jb(jt(jb(l_className != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_className, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
             if jexc != 0 { break; }
             if jt(jcond_N71128) {
                 var l_anyType: i64 = jm_getInstance_4__hOSNN(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, 0, 0);
@@ -134,9 +141,9 @@ recursive fn NewWorkFlowFactory__m_getInstance_2__pOS(this: i64, p_abeClientInfo
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71396: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71397: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71396) {
+            if jt(jcond_N71397) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_put_4__hSOSO(NewWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
@@ -148,9 +155,9 @@ recursive fn NewWorkFlowFactory__m_getInstance_2__pOS(this: i64, p_abeClientInfo
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71646: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71647: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71646) {
+            if jt(jcond_N71647) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_put_4__hSOSO(NewWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);

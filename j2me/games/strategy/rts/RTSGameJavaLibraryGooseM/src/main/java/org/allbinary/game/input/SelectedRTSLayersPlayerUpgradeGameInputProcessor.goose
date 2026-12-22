@@ -18,8 +18,15 @@
 // jclass SelectedRTSLayersPlayerUpgradeGameInputProcessor extends SelectedRTSLayersPlayerGameInputProcessor
 var SelectedRTSLayersPlayerUpgradeGameInputProcessor__sinit: i64 = 0;
 recursive fn SelectedRTSLayersPlayerUpgradeGameInputProcessor__clinit() -> i64 {
-    if jexc != 0 || SelectedRTSLayersPlayerUpgradeGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SelectedRTSLayersPlayerUpgradeGameInputProcessor__sinit == 2 { return jr_noClassDef("SelectedRTSLayersPlayerUpgradeGameInputProcessor"); }
+    if SelectedRTSLayersPlayerUpgradeGameInputProcessor__sinit != 0 { return 0; }
     SelectedRTSLayersPlayerUpgradeGameInputProcessor__sinit = 1;
+    SelectedRTSLayersPlayerUpgradeGameInputProcessor__clinitBody();
+    if jexc != 0 { SelectedRTSLayersPlayerUpgradeGameInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SelectedRTSLayersPlayerUpgradeGameInputProcessor__clinitBody() -> i64 {
     SelectedRTSLayersPlayerGameInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield UserConfigurationDomDocumentMapping userConfigurationInterface
 var UserConfigurationDomDocumentMapping__sinit: i64 = 0;
 recursive fn UserConfigurationDomDocumentMapping__clinit() -> i64 {
-    if jexc != 0 || UserConfigurationDomDocumentMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserConfigurationDomDocumentMapping__sinit == 2 { return jr_noClassDef("UserConfigurationDomDocumentMapping"); }
+    if UserConfigurationDomDocumentMapping__sinit != 0 { return 0; }
     UserConfigurationDomDocumentMapping__sinit = 1;
+    UserConfigurationDomDocumentMapping__clinitBody();
+    if jexc != 0 { UserConfigurationDomDocumentMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserConfigurationDomDocumentMapping__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

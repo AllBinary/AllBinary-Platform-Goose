@@ -22,8 +22,15 @@ var BasicTouchButtonsBuilder__sv_SINGLETON: i64 = 0;
 recursive fn BasicTouchButtonsBuilder__sget_SINGLETON() -> i64 { BasicTouchButtonsBuilder__clinit(); return BasicTouchButtonsBuilder__sv_SINGLETON; }
 recursive fn BasicTouchButtonsBuilder__sset_SINGLETON(v: i64) -> i64 { BasicTouchButtonsBuilder__clinit(); if jexc != 0 { return 0; } BasicTouchButtonsBuilder__sv_SINGLETON = v; return v; }
 recursive fn BasicTouchButtonsBuilder__clinit() -> i64 {
-    if jexc != 0 || BasicTouchButtonsBuilder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicTouchButtonsBuilder__sinit == 2 { return jr_noClassDef("BasicTouchButtonsBuilder"); }
+    if BasicTouchButtonsBuilder__sinit != 0 { return 0; }
     BasicTouchButtonsBuilder__sinit = 1;
+    BasicTouchButtonsBuilder__clinitBody();
+    if jexc != 0 { BasicTouchButtonsBuilder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicTouchButtonsBuilder__clinitBody() -> i64 {
     BaseTouchInput__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicTouchButtonsBuilder__new_0(); if jexc != 0 { return 0; } BasicTouchButtonsBuilder__sv_SINGLETON = jv; }

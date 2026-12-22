@@ -18,8 +18,15 @@
 // jclass SpecialItemsTag extends TableTag
 var SpecialItemsTag__sinit: i64 = 0;
 recursive fn SpecialItemsTag__clinit() -> i64 {
-    if jexc != 0 || SpecialItemsTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialItemsTag__sinit == 2 { return jr_noClassDef("SpecialItemsTag"); }
+    if SpecialItemsTag__sinit != 0 { return 0; }
     SpecialItemsTag__sinit = 1;
+    SpecialItemsTag__clinitBody();
+    if jexc != 0 { SpecialItemsTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialItemsTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -22,8 +22,15 @@ var SaveGameForm__sv_FORM: i64 = 0;
 recursive fn SaveGameForm__sget_FORM() -> i64 { SaveGameForm__clinit(); return SaveGameForm__sv_FORM; }
 recursive fn SaveGameForm__sset_FORM(v: i64) -> i64 { SaveGameForm__clinit(); if jexc != 0 { return 0; } SaveGameForm__sv_FORM = v; return v; }
 recursive fn SaveGameForm__clinit() -> i64 {
-    if jexc != 0 || SaveGameForm__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SaveGameForm__sinit == 2 { return jr_noClassDef("SaveGameForm"); }
+    if SaveGameForm__sinit != 0 { return 0; }
     SaveGameForm__sinit = 1;
+    SaveGameForm__clinitBody();
+    if jexc != 0 { SaveGameForm__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SaveGameForm__clinitBody() -> i64 {
     CommandForm__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CommandForm__s_getNullCommandForm_0(); if jexc != 0 { return 0; } SaveGameForm__sv_FORM = jv; }
@@ -66,7 +73,7 @@ recursive fn SaveGameForm__init_4(this: i64, p_commandListener: i64, p_title: i6
         if jexc != 0 { return 0; }
         var l_timeString: i64 = jr_strOfLong(jm_currentTimeMillis_0(ABSystemWrapper__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        jm_appendItem_2__hOO(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str("Name: "), l_timeString, 30, TextField__sget_ANY()));
+        jm_appendItem_2__hOO__xCommandForm_Item(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str("Name: "), l_timeString, 30, TextField__sget_ANY()));
         if jexc != 0 { return 0; }
         jm_initCommands_1__hO(this, l_commandListener);
         if jexc != 0 { return 0; }

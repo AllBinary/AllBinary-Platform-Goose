@@ -20,8 +20,15 @@
 // jabstract CategoryModifierTreeInterface delete_2
 var CategoryModifierTreeInterface__sinit: i64 = 0;
 recursive fn CategoryModifierTreeInterface__clinit() -> i64 {
-    if jexc != 0 || CategoryModifierTreeInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoryModifierTreeInterface__sinit == 2 { return jr_noClassDef("CategoryModifierTreeInterface"); }
+    if CategoryModifierTreeInterface__sinit != 0 { return 0; }
     CategoryModifierTreeInterface__sinit = 1;
+    CategoryModifierTreeInterface__clinitBody();
+    if jexc != 0 { CategoryModifierTreeInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoryModifierTreeInterface__clinitBody() -> i64 {
     return 0;
 }
 

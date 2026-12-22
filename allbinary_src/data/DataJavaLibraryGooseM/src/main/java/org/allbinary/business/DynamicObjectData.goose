@@ -21,8 +21,15 @@ var DynamicObjectData__sv_NAME: i64 = 0;
 recursive fn DynamicObjectData__sget_NAME() -> i64 { DynamicObjectData__clinit(); return DynamicObjectData__sv_NAME; }
 recursive fn DynamicObjectData__sset_NAME(v: i64) -> i64 { DynamicObjectData__clinit(); if jexc != 0 { return 0; } DynamicObjectData__sv_NAME = v; return v; }
 recursive fn DynamicObjectData__clinit() -> i64 {
-    if jexc != 0 || DynamicObjectData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DynamicObjectData__sinit == 2 { return jr_noClassDef("DynamicObjectData"); }
+    if DynamicObjectData__sinit != 0 { return 0; }
     DynamicObjectData__sinit = 1;
+    DynamicObjectData__clinitBody();
+    if jexc != 0 { DynamicObjectData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DynamicObjectData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     DynamicObjectData__sv_NAME = jr_str("DYNAMICCOMPONENT_NAME");

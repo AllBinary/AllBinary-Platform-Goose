@@ -19,8 +19,15 @@
 // jfield AllBinaryVisualDebugVibration displayInfoSingleton timeDelayHelper VIBRATING myFontProcessor anchor width
 var AllBinaryVisualDebugVibration__sinit: i64 = 0;
 recursive fn AllBinaryVisualDebugVibration__clinit() -> i64 {
-    if jexc != 0 || AllBinaryVisualDebugVibration__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryVisualDebugVibration__sinit == 2 { return jr_noClassDef("AllBinaryVisualDebugVibration"); }
+    if AllBinaryVisualDebugVibration__sinit != 0 { return 0; }
     AllBinaryVisualDebugVibration__sinit = 1;
+    AllBinaryVisualDebugVibration__clinitBody();
+    if jexc != 0 { AllBinaryVisualDebugVibration__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryVisualDebugVibration__clinitBody() -> i64 {
     AllBinaryVibrationME__clinit();
     if jexc != 0 { return 0; }
     return 0;

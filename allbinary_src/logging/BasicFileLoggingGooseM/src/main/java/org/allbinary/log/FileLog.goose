@@ -54,8 +54,15 @@ var FileLog__sv_backupIndex: i64 = 0;
 recursive fn FileLog__sget_backupIndex() -> i64 { FileLog__clinit(); return FileLog__sv_backupIndex; }
 recursive fn FileLog__sset_backupIndex(v: i64) -> i64 { FileLog__clinit(); if jexc != 0 { return 0; } FileLog__sv_backupIndex = v; return v; }
 recursive fn FileLog__clinit() -> i64 {
-    if jexc != 0 || FileLog__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FileLog__sinit == 2 { return jr_noClassDef("FileLog"); }
+    if FileLog__sinit != 0 { return 0; }
     FileLog__sinit = 1;
+    FileLog__clinitBody();
+    if jexc != 0 { FileLog__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FileLog__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = StringUtil__s_getInstance_0(); if jexc != 0 { return 0; } FileLog__sv_stringUtil = jv; }
@@ -133,7 +140,7 @@ recursive fn FileLog__s_createLogFileBackup_0() -> i64 {
             FileLog__sset_logFileBak(File__new_2(FileLog__uget_logPath(0), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(l_stringMaker, FileLog__uget_backupFileName(0)), jgetf_PERIOD(CommonSeps__s_getInstance_0())), FileLog__uget_backupIndex(0)))));
             if jexc != 0 { break; }
             loop {
-                let jcond_N69592: i64 = jm_isFile_0(FileLog__sget_logFileBak()); if jexc != 0 || !jt(jcond_N69592) { break; }
+                let jcond_N69593: i64 = jm_isFile_0(FileLog__sget_logFileBak()); if jexc != 0 || !jt(jcond_N69593) { break; }
                 FileLog__sset_backupIndex(ji(FileLog__sget_backupIndex() + 1));
                 if jexc != 0 { break; }
                 jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
@@ -149,10 +156,10 @@ recursive fn FileLog__s_createLogFileBackup_0() -> i64 {
             var l_tmpIn: i64 = BufferedReader__new_1(FileReader__new_1(FileLog__uget_logFile(0)));
             if jexc != 0 { break; }
             loop {
-                let jcond_N69956: i64 = jm_ready_0(l_tmpIn); if jexc != 0 || !jt(jcond_N69956) { break; }
+                let jcond_N69958: i64 = jm_ready_0(l_tmpIn); if jexc != 0 || !jt(jcond_N69958) { break; }
                 jasg(l_line, jm_readLine_0(l_tmpIn));
                 if jexc != 0 { break; }
-                jm_write_3__hSII(l_tmpOut, l_line, 0, jm_length_0(l_line));
+                jm_write_3__hSII__xString_int_int(l_tmpOut, l_line, 0, jm_length_0(l_line));
                 if jexc != 0 { break; }
                 jm_newLine_0(l_tmpOut);
                 if jexc != 0 { break; }
@@ -185,7 +192,7 @@ recursive fn FileLog__s_put_3__pSOS(p_specialMessage: i64, p_anyType: i64, p_fun
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
-        return FileLog__s_put_4__hSOSN(l_specialMessage, l_anyType, l_functionName, 0);
+        return FileLog__s_put_4__hSOSN__xString_Any_String_Throwable(l_specialMessage, l_anyType, l_functionName, 0);
     return 0;
 }
 recursive fn FileLog__s_put_4__pSOSO(p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
@@ -196,23 +203,23 @@ recursive fn FileLog__s_put_4__pSOSO(p_specialMessage: i64, p_anyType: i64, p_fu
     var l_functionName: i64 = p_functionName;
     var l_exception: i64 = p_exception;
         loop {
-            let jcond_N70380: i64 = jb(FileLog__sget_firstTime() == 1);
+            let jcond_N70384: i64 = jb(FileLog__sget_firstTime() == 1);
             if jexc != 0 { break; }
-            if jt(jcond_N70380) {
+            if jt(jcond_N70384) {
                 FileLog__s_createLogFileBackup_0();
                 if jexc != 0 { break; }
-                let jcond_N70440: i64 = jb(FileLog__s_createLogFile_0() == 0);
+                let jcond_N70444: i64 = jb(FileLog__s_createLogFile_0() == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N70440) {
+                if jt(jcond_N70444) {
                     if true { let jrv: i64 = jr_newString1(jr_str("Log File Creation Error")); if jexc != 0 { break; } return jrv; }
                 }
             }
             var l_length: i64 = jm_length_0(FileLog__sget_logFile());
             if jexc != 0 { break; }
             if jt(jb(l_length > FileLog__sget_logLength())) {
-                let jcond_N70597: i64 = jb(jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb(FileLog__s_createLogFile_0() == 0)));
+                let jcond_N70601: i64 = jb(jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb(FileLog__s_createLogFile_0() == 0)));
                 if jexc != 0 { break; }
-                if jt(jcond_N70597) {
+                if jt(jcond_N70601) {
                     if true { let jrv: i64 = jr_newString1(jr_str("Couldn't Create a Backup file")); if jexc != 0 { break; } return jrv; }
                 }
             }
@@ -226,15 +233,15 @@ recursive fn FileLog__s_put_4__pSOSO(p_specialMessage: i64, p_anyType: i64, p_fu
                 jasg(l_specialMessage, jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil())));
             if jexc != 0 { break; }
             }
-            let jcond_N70935: i64 = jb(jr_classNameOf(l_anyType) != 0);
+            let jcond_N70939: i64 = jb(jr_classNameOf(l_anyType) != 0);
             if jexc != 0 { break; }
-            if jt(jcond_N70935) {
+            if jt(jcond_N70939) {
                 jasg(l_className, jr_newString1(jr_classNameOf(l_anyType)));
             if jexc != 0 { break; }
             }
             var l_message: i64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
             if jexc != 0 { break; }
-            jm_write_3__hSII(FileLog__sget_fileOut(), l_message, 0, jm_length_0(l_message));
+            jm_write_3__hSII__xString_int_int(FileLog__sget_fileOut(), l_message, 0, jm_length_0(l_message));
             if jexc != 0 { break; }
             jm_newLine_0(FileLog__sget_fileOut());
             if jexc != 0 { break; }
@@ -257,7 +264,7 @@ recursive fn FileLog__s_put_3__pSSS(p_specialMessage: i64, p_className: i64, p_f
     var l_specialMessage: i64 = p_specialMessage;
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
-        return FileLog__s_put_4__hSSSN(l_specialMessage, l_className, l_functionName, 0);
+        return FileLog__s_put_4__hSSSN__xString_String_String_Exception(l_specialMessage, l_className, l_functionName, 0);
     return 0;
 }
 recursive fn FileLog__s_put_4__pSSSO(p_specialMessage: i64, p_className: i64, p_functionName: i64, p_exception: i64) -> i64 {
@@ -268,23 +275,23 @@ recursive fn FileLog__s_put_4__pSSSO(p_specialMessage: i64, p_className: i64, p_
     var l_functionName: i64 = p_functionName;
     var l_exception: i64 = p_exception;
         loop {
-            let jcond_N71701: i64 = jb(FileLog__sget_firstTime() == 1);
+            let jcond_N71707: i64 = jb(FileLog__sget_firstTime() == 1);
             if jexc != 0 { break; }
-            if jt(jcond_N71701) {
+            if jt(jcond_N71707) {
                 FileLog__s_createLogFileBackup_0();
                 if jexc != 0 { break; }
-                let jcond_N71761: i64 = jb(FileLog__s_createLogFile_0() == 0);
+                let jcond_N71767: i64 = jb(FileLog__s_createLogFile_0() == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N71761) {
+                if jt(jcond_N71767) {
                     if true { let jrv: i64 = jr_newString1(jr_str("Log File Creation Error")); if jexc != 0 { break; } return jrv; }
                 }
             }
             var l_length: i64 = jm_length_0(FileLog__sget_logFile());
             if jexc != 0 { break; }
             if jt(jb(l_length > FileLog__sget_logLength())) {
-                let jcond_N71918: i64 = jb(jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb(FileLog__s_createLogFile_0() == 0)));
+                let jcond_N71924: i64 = jb(jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb(FileLog__s_createLogFile_0() == 0)));
                 if jexc != 0 { break; }
-                if jt(jcond_N71918) {
+                if jt(jcond_N71924) {
                     if true { let jrv: i64 = jr_newString1(jr_str("Couldn't Create a Backup file")); if jexc != 0 { break; } return jrv; }
                 }
             }
@@ -298,7 +305,7 @@ recursive fn FileLog__s_put_4__pSSSO(p_specialMessage: i64, p_className: i64, p_
             }
             var l_message: i64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
             if jexc != 0 { break; }
-            jm_write_3__hSII(FileLog__sget_fileOut(), l_message, 0, jm_length_0(l_message));
+            jm_write_3__hSII__xString_int_int(FileLog__sget_fileOut(), l_message, 0, jm_length_0(l_message));
             if jexc != 0 { break; }
             jm_newLine_0(FileLog__sget_fileOut());
             if jexc != 0 { break; }

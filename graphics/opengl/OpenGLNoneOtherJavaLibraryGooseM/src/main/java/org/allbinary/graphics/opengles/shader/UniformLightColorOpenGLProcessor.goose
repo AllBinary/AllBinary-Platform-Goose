@@ -18,8 +18,15 @@
 // jclass UniformLightColorOpenGLProcessor extends OpenGLObject3dProcessor
 var UniformLightColorOpenGLProcessor__sinit: i64 = 0;
 recursive fn UniformLightColorOpenGLProcessor__clinit() -> i64 {
-    if jexc != 0 || UniformLightColorOpenGLProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UniformLightColorOpenGLProcessor__sinit == 2 { return jr_noClassDef("UniformLightColorOpenGLProcessor"); }
+    if UniformLightColorOpenGLProcessor__sinit != 0 { return 0; }
     UniformLightColorOpenGLProcessor__sinit = 1;
+    UniformLightColorOpenGLProcessor__clinitBody();
+    if jexc != 0 { UniformLightColorOpenGLProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UniformLightColorOpenGLProcessor__clinitBody() -> i64 {
     OpenGLObject3dProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

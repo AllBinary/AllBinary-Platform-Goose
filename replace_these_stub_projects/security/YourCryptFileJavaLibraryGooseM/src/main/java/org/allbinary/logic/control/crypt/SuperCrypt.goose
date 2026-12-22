@@ -7,8 +7,15 @@ var SuperCrypt__sv_KEYMAX: i64 = 0;
 recursive fn SuperCrypt__sget_KEYMAX() -> i64 { SuperCrypt__clinit(); return SuperCrypt__sv_KEYMAX; }
 recursive fn SuperCrypt__sset_KEYMAX(v: i64) -> i64 { SuperCrypt__clinit(); if jexc != 0 { return 0; } SuperCrypt__sv_KEYMAX = v; return v; }
 recursive fn SuperCrypt__clinit() -> i64 {
-    if jexc != 0 || SuperCrypt__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SuperCrypt__sinit == 2 { return jr_noClassDef("SuperCrypt"); }
+    if SuperCrypt__sinit != 0 { return 0; }
     SuperCrypt__sinit = 1;
+    SuperCrypt__clinitBody();
+    if jexc != 0 { SuperCrypt__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SuperCrypt__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     SuperCrypt__sv_KEYMAX = 0;

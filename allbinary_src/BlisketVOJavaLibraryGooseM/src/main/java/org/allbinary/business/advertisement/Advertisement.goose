@@ -19,8 +19,15 @@
 // jfield Advertisement artist artistLink title dateAdded directory framedLink rank listPrice ourPrice image product thumbnail displayInBrowserContraintsInterface
 var Advertisement__sinit: i64 = 0;
 recursive fn Advertisement__clinit() -> i64 {
-    if jexc != 0 || Advertisement__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Advertisement__sinit == 2 { return jr_noClassDef("Advertisement"); }
+    if Advertisement__sinit != 0 { return 0; }
     Advertisement__sinit = 1;
+    Advertisement__clinitBody();
+    if jexc != 0 { Advertisement__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Advertisement__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

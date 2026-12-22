@@ -19,8 +19,15 @@
 // jfield ImageServlet logUtil commonStrings
 var ImageServlet__sinit: i64 = 0;
 recursive fn ImageServlet__clinit() -> i64 {
-    if jexc != 0 || ImageServlet__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageServlet__sinit == 2 { return jr_noClassDef("ImageServlet"); }
+    if ImageServlet__sinit != 0 { return 0; }
     ImageServlet__sinit = 1;
+    ImageServlet__clinitBody();
+    if jexc != 0 { ImageServlet__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageServlet__clinitBody() -> i64 {
     HttpServlet__clinit();
     if jexc != 0 { return 0; }
     return 0;

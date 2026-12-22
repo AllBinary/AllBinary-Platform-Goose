@@ -21,8 +21,15 @@ var AbXslHelper__sv_instance: i64 = 0;
 recursive fn AbXslHelper__sget_instance() -> i64 { AbXslHelper__clinit(); return AbXslHelper__sv_instance; }
 recursive fn AbXslHelper__sset_instance(v: i64) -> i64 { AbXslHelper__clinit(); if jexc != 0 { return 0; } AbXslHelper__sv_instance = v; return v; }
 recursive fn AbXslHelper__clinit() -> i64 {
-    if jexc != 0 || AbXslHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbXslHelper__sinit == 2 { return jr_noClassDef("AbXslHelper"); }
+    if AbXslHelper__sinit != 0 { return 0; }
     AbXslHelper__sinit = 1;
+    AbXslHelper__clinitBody();
+    if jexc != 0 { AbXslHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbXslHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AbXslHelper__new_0(); if jexc != 0 { return 0; } AbXslHelper__sv_instance = jv; }
@@ -55,14 +62,14 @@ recursive fn AbXslHelper__m_translate_2__pOO__xAbFile_AbFile(this: i64, p_xslFil
     if jexc != 0 { return 0; }
     var l_xslFile: i64 = p_xslFile;
     var l_xmlFile: i64 = p_xmlFile;
-        return jm_translate_2__hSS(this, jm_getAbsolutePath_0(l_xslFile), jm_getAbsolutePath_0(l_xmlFile));
+        return jm_translate_2__hSS__xString_String(this, jm_getAbsolutePath_0(l_xslFile), jm_getAbsolutePath_0(l_xmlFile));
     return 0;
 }
 recursive fn AbXslHelper__m_translate_2__pOO__xAbPath_AbPath(this: i64, p_xslPath: i64, p_xmlPath: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_xslPath: i64 = p_xslPath;
     var l_xmlPath: i64 = p_xmlPath;
-        return jm_translate_2__hSS(this, jm_getPath_0(l_xslPath), jm_getPath_0(l_xmlPath));
+        return jm_translate_2__hSS__xString_String(this, jm_getPath_0(l_xslPath), jm_getPath_0(l_xmlPath));
     return 0;
 }
 recursive fn AbXslHelper__m_translate_2__pSS(this: i64, p_xsltFilePath: i64, p_xmlFilePath: i64) -> i64 {
@@ -72,7 +79,7 @@ recursive fn AbXslHelper__m_translate_2__pSS(this: i64, p_xsltFilePath: i64, p_x
         loop {
             var l_outputStream: i64 = ByteArrayOutputStream__new_0();
             if jexc != 0 { break; }
-            if true { let jrv: i64 = jm_toString_0(jm_translate_3__hOOO(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream))); if jexc != 0 { break; } return jrv; }
+            if true { let jrv: i64 = jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream))); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {

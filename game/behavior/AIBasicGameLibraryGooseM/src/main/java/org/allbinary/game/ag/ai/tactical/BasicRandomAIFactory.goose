@@ -18,8 +18,15 @@
 // jclass BasicRandomAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var BasicRandomAIFactory__sinit: i64 = 0;
 recursive fn BasicRandomAIFactory__clinit() -> i64 {
-    if jexc != 0 || BasicRandomAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicRandomAIFactory__sinit == 2 { return jr_noClassDef("BasicRandomAIFactory"); }
+    if BasicRandomAIFactory__sinit != 0 { return 0; }
     BasicRandomAIFactory__sinit = 1;
+    BasicRandomAIFactory__clinitBody();
+    if jexc != 0 { BasicRandomAIFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicRandomAIFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

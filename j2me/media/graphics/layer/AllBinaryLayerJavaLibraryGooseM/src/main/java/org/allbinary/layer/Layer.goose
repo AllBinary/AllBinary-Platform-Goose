@@ -22,8 +22,15 @@ var Layer__sv_ID: i64 = 0;
 recursive fn Layer__sget_ID() -> i64 { Layer__clinit(); return Layer__sv_ID; }
 recursive fn Layer__sset_ID(v: i64) -> i64 { Layer__clinit(); if jexc != 0 { return 0; } Layer__sv_ID = v; return v; }
 recursive fn Layer__clinit() -> i64 {
-    if jexc != 0 || Layer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Layer__sinit == 2 { return jr_noClassDef("Layer"); }
+    if Layer__sinit != 0 { return 0; }
     Layer__sinit = 1;
+    Layer__clinitBody();
+    if jexc != 0 { Layer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Layer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0); if jexc != 0 { return 0; } Layer__sv_ID = jv; }

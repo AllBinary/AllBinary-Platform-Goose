@@ -25,8 +25,15 @@ var UpKeyEventHandler__sv_instanceArray: i64 = 0;
 recursive fn UpKeyEventHandler__sget_instanceArray() -> i64 { UpKeyEventHandler__clinit(); return UpKeyEventHandler__sv_instanceArray; }
 recursive fn UpKeyEventHandler__sset_instanceArray(v: i64) -> i64 { UpKeyEventHandler__clinit(); if jexc != 0 { return 0; } UpKeyEventHandler__sv_instanceArray = v; return v; }
 recursive fn UpKeyEventHandler__clinit() -> i64 {
-    if jexc != 0 || UpKeyEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UpKeyEventHandler__sinit == 2 { return jr_noClassDef("UpKeyEventHandler"); }
+    if UpKeyEventHandler__sinit != 0 { return 0; }
     UpKeyEventHandler__sinit = 1;
+    UpKeyEventHandler__clinitBody();
+    if jexc != 0 { UpKeyEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UpKeyEventHandler__clinitBody() -> i64 {
     UpKeyEventHandlerBase__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = UpKeyEventHandler__new_0(); if jexc != 0 { return 0; } UpKeyEventHandler__sv_instance = jv; }

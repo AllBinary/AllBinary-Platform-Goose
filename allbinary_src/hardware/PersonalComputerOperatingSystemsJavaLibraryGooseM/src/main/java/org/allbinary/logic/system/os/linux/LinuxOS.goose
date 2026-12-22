@@ -18,8 +18,15 @@
 // jclass LinuxOS extends GenericOperatingSystem
 var LinuxOS__sinit: i64 = 0;
 recursive fn LinuxOS__clinit() -> i64 {
-    if jexc != 0 || LinuxOS__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LinuxOS__sinit == 2 { return jr_noClassDef("LinuxOS"); }
+    if LinuxOS__sinit != 0 { return 0; }
     LinuxOS__sinit = 1;
+    LinuxOS__clinitBody();
+    if jexc != 0 { LinuxOS__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LinuxOS__clinitBody() -> i64 {
     GenericOperatingSystem__clinit();
     if jexc != 0 { return 0; }
     return 0;

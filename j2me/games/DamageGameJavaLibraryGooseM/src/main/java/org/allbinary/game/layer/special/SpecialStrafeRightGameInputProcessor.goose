@@ -18,8 +18,15 @@
 // jclass SpecialStrafeRightGameInputProcessor extends SpecialGameInputProcessor
 var SpecialStrafeRightGameInputProcessor__sinit: i64 = 0;
 recursive fn SpecialStrafeRightGameInputProcessor__clinit() -> i64 {
-    if jexc != 0 || SpecialStrafeRightGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialStrafeRightGameInputProcessor__sinit == 2 { return jr_noClassDef("SpecialStrafeRightGameInputProcessor"); }
+    if SpecialStrafeRightGameInputProcessor__sinit != 0 { return 0; }
     SpecialStrafeRightGameInputProcessor__sinit = 1;
+    SpecialStrafeRightGameInputProcessor__clinitBody();
+    if jexc != 0 { SpecialStrafeRightGameInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialStrafeRightGameInputProcessor__clinitBody() -> i64 {
     SpecialGameInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -25,8 +25,15 @@ var StoreFrontsHelper__sv_TEXT: i64 = 0;
 recursive fn StoreFrontsHelper__sget_TEXT() -> i64 { StoreFrontsHelper__clinit(); return StoreFrontsHelper__sv_TEXT; }
 recursive fn StoreFrontsHelper__sset_TEXT(v: i64) -> i64 { StoreFrontsHelper__clinit(); if jexc != 0 { return 0; } StoreFrontsHelper__sv_TEXT = v; return v; }
 recursive fn StoreFrontsHelper__clinit() -> i64 {
-    if jexc != 0 || StoreFrontsHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontsHelper__sinit == 2 { return jr_noClassDef("StoreFrontsHelper"); }
+    if StoreFrontsHelper__sinit != 0 { return 0; }
     StoreFrontsHelper__sinit = 1;
+    StoreFrontsHelper__clinitBody();
+    if jexc != 0 { StoreFrontsHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontsHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     StoreFrontsHelper__sv_CLASS = jr_str("class");

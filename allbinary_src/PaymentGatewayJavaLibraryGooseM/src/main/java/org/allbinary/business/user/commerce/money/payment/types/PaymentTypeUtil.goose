@@ -22,8 +22,15 @@ var PaymentTypeUtil__sv_instance: i64 = 0;
 recursive fn PaymentTypeUtil__sget_instance() -> i64 { PaymentTypeUtil__clinit(); return PaymentTypeUtil__sv_instance; }
 recursive fn PaymentTypeUtil__sset_instance(v: i64) -> i64 { PaymentTypeUtil__clinit(); if jexc != 0 { return 0; } PaymentTypeUtil__sv_instance = v; return v; }
 recursive fn PaymentTypeUtil__clinit() -> i64 {
-    if jexc != 0 || PaymentTypeUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentTypeUtil__sinit == 2 { return jr_noClassDef("PaymentTypeUtil"); }
+    if PaymentTypeUtil__sinit != 0 { return 0; }
     PaymentTypeUtil__sinit = 1;
+    PaymentTypeUtil__clinitBody();
+    if jexc != 0 { PaymentTypeUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentTypeUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PaymentTypeUtil__new_0(); if jexc != 0 { return 0; } PaymentTypeUtil__sv_instance = jv; }
@@ -108,18 +115,18 @@ recursive fn PaymentTypeUtil__m_get_1__pS(this: i64, p_paymentTypeString: i64) -
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N74351 = true;
+            var jfirst_N74373 = true;
             loop {
-                if !jfirst_N74351 {
+                if !jfirst_N74373 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N74351 = false;
+                jfirst_N74373 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_paymentType: i64 = jm_get_1__hI(PaymentTypeUtil__uget_paymentTypeVector(this), l_i);
             if jexc != 0 { break; }
-            let jcond_N74439: i64 = jb(jm_compareTo_1__hS(jm_getName_0(jm_getBasicPaymentType_0(l_paymentType)), l_paymentTypeString) == 0);
+            let jcond_N74461: i64 = jb(jm_compareTo_1__hS__xString(jm_getName_0(jm_getBasicPaymentType_0(l_paymentType)), l_paymentTypeString) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N74439) {
+            if jt(jcond_N74461) {
                 return l_paymentType;
             }
             }
@@ -132,15 +139,15 @@ recursive fn PaymentTypeUtil__m_get_1__pS(this: i64, p_paymentTypeString: i64) -
 recursive fn PaymentTypeUtil__m_initDefault_1__pS(this: i64, p_storeName: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_storeName: i64 = p_storeName;
-        let jcond_N74701: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N74724: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74701) {
+        if jt(jcond_N74724) {
             jm_putF_3__hSOS(PaymentTypeUtil__uget_logUtil(this), jr_concat(jr_str("initDefault Payment: "), PaymentTypeUtil__uget_defaultName(this)), this, jr_str("initDefault"));
             if jexc != 0 { return 0; }
         }
-        let jcond_N74835: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), PaymentTypeUtil__uget_defaultName(this));
+        let jcond_N74858: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), PaymentTypeUtil__uget_defaultName(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74835) {
+        if jt(jcond_N74858) {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0());
@@ -157,34 +164,34 @@ recursive fn PaymentTypeUtil__m_initDefault_1__pS(this: i64, p_storeName: i64) -
             if jexc != 0 { return 0; }
             var l_data: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath);
             if jexc != 0 { return 0; }
-            var l_document: i64 = DomDocumentHelper__s_create_1__hS(l_data);
+            var l_document: i64 = DomDocumentHelper__s_create_1__hS__xString(l_data);
             if jexc != 0 { return 0; }
             var l_nodeList: i64 = jm_getElementsByTagName_1__hS(l_document, PaymentGatewaysData__sget_NAME());
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N75516 = true;
+                var jfirst_N75540 = true;
                 loop {
-                    if !jfirst_N75516 {
+                    if !jfirst_N75540 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N75516 = false;
-                    let jcond_N75977: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N75977) { break; }
+                    jfirst_N75540 = false;
+                    let jcond_N76001: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N76001) { break; }
                 var l_node: i64 = jm_item_1__hI(l_nodeList, l_index);
                 if jexc != 0 { break; }
                 var l_defaultPaymentGatewayNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getChildNodes_0(l_node));
                 if jexc != 0 { break; }
                 var l_defaultPaymentGatewayNodeValue: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_defaultPaymentGatewayNode);
                 if jexc != 0 { break; }
-                let jcond_N75755: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N75779: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N75755) {
+                if jt(jcond_N75779) {
                     jm_putF_3__hSOS(PaymentTypeUtil__uget_logUtil(this), jr_concat(jr_str("DefaultPaymentGatewayNodeValue: "), l_defaultPaymentGatewayNodeValue), this, jr_str("initDefault"));
                     if jexc != 0 { break; }
                 }
-                let jcond_N75885: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_defaultPaymentGatewayNodeValue));
+                let jcond_N75909: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_defaultPaymentGatewayNodeValue));
                 if jexc != 0 { break; }
-                if jt(jcond_N75885) {
+                if jt(jcond_N75909) {
                     PaymentTypeUtil__uset_defaultName(this, l_defaultPaymentGatewayNodeValue);
                 }
                 }
@@ -196,17 +203,17 @@ recursive fn PaymentTypeUtil__m_initDefault_1__pS(this: i64, p_storeName: i64) -
 recursive fn PaymentTypeUtil__m_getDefault_1__pS(this: i64, p_storeName: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_storeName: i64 = p_storeName;
-        let jcond_N76118: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N76142: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76118) {
+        if jt(jcond_N76142) {
             jm_putF_3__hSOS(PaymentTypeUtil__uget_logUtil(this), jgetf_START(PaymentTypeUtil__uget_commonStrings(this)), this, jr_str("getDefault"));
             if jexc != 0 { return 0; }
         }
         jm_initDefault_1__hS(this, l_storeName);
         if jexc != 0 { return 0; }
-        let jcond_N76282: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), PaymentTypeUtil__uget_defaultName(this)));
+        let jcond_N76306: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), PaymentTypeUtil__uget_defaultName(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76282) {
+        if jt(jcond_N76306) {
             return jm_get_1__hS(this, PaymentTypeUtil__uget_defaultName(this));
         }
         jthrow(Exception__new_1(jr_concat(jr_str("No Default: "), PaymentTypeUtil__uget_defaultName(this))));
@@ -228,18 +235,18 @@ recursive fn PaymentTypeUtil__m_difference_1__pO(this: i64, p_a_PaymentTypeVecto
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N76664 = true;
+            var jfirst_N76688 = true;
             loop {
-                if !jfirst_N76664 {
+                if !jfirst_N76688 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N76664 = false;
+                jfirst_N76688 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_paymentType: i64 = jm_get_1__hI(PaymentTypeUtil__uget_paymentTypeVector(this), l_i);
             if jexc != 0 { break; }
-            let jcond_N76752: i64 = jnot(jm_contains_1__hO(l_a_PaymentTypeVector, l_paymentType));
+            let jcond_N76776: i64 = jnot(jm_contains_1__hO(l_a_PaymentTypeVector, l_paymentType));
             if jexc != 0 { break; }
-            if jt(jcond_N76752) {
+            if jt(jcond_N76776) {
                 jm_add_1__hO(l_diff, l_paymentType);
             if jexc != 0 { break; }
             }

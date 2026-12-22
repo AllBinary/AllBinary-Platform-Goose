@@ -36,8 +36,15 @@ var PermissionItemData__sv_REMOTE_ADDR: i64 = 0;
 recursive fn PermissionItemData__sget_REMOTE_ADDR() -> i64 { PermissionItemData__clinit(); return PermissionItemData__sv_REMOTE_ADDR; }
 recursive fn PermissionItemData__sset_REMOTE_ADDR(v: i64) -> i64 { PermissionItemData__clinit(); if jexc != 0 { return 0; } PermissionItemData__sv_REMOTE_ADDR = v; return v; }
 recursive fn PermissionItemData__clinit() -> i64 {
-    if jexc != 0 || PermissionItemData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PermissionItemData__sinit == 2 { return jr_noClassDef("PermissionItemData"); }
+    if PermissionItemData__sinit != 0 { return 0; }
     PermissionItemData__sinit = 1;
+    PermissionItemData__clinitBody();
+    if jexc != 0 { PermissionItemData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PermissionItemData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     PermissionItemData__sv_WHO = jr_str("PERMISSIONSITEM_WHO");

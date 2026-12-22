@@ -21,8 +21,15 @@ var WithNormalAttributePointerOpenGLProcessor__sv_instance: i64 = 0;
 recursive fn WithNormalAttributePointerOpenGLProcessor__sget_instance() -> i64 { WithNormalAttributePointerOpenGLProcessor__clinit(); return WithNormalAttributePointerOpenGLProcessor__sv_instance; }
 recursive fn WithNormalAttributePointerOpenGLProcessor__sset_instance(v: i64) -> i64 { WithNormalAttributePointerOpenGLProcessor__clinit(); if jexc != 0 { return 0; } WithNormalAttributePointerOpenGLProcessor__sv_instance = v; return v; }
 recursive fn WithNormalAttributePointerOpenGLProcessor__clinit() -> i64 {
-    if jexc != 0 || WithNormalAttributePointerOpenGLProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WithNormalAttributePointerOpenGLProcessor__sinit == 2 { return jr_noClassDef("WithNormalAttributePointerOpenGLProcessor"); }
+    if WithNormalAttributePointerOpenGLProcessor__sinit != 0 { return 0; }
     WithNormalAttributePointerOpenGLProcessor__sinit = 1;
+    WithNormalAttributePointerOpenGLProcessor__clinitBody();
+    if jexc != 0 { WithNormalAttributePointerOpenGLProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WithNormalAttributePointerOpenGLProcessor__clinitBody() -> i64 {
     ObjectThreedOpenGLProcessor__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = WithNormalAttributePointerOpenGLProcessor__new_0(); if jexc != 0 { return 0; } WithNormalAttributePointerOpenGLProcessor__sv_instance = jv; }

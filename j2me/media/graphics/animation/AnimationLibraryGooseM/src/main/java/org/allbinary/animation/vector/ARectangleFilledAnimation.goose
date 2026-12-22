@@ -5,8 +5,15 @@
 // jfield ARectangleFilledAnimation x y
 var ARectangleFilledAnimation__sinit: i64 = 0;
 recursive fn ARectangleFilledAnimation__clinit() -> i64 {
-    if jexc != 0 || ARectangleFilledAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ARectangleFilledAnimation__sinit == 2 { return jr_noClassDef("ARectangleFilledAnimation"); }
+    if ARectangleFilledAnimation__sinit != 0 { return 0; }
     ARectangleFilledAnimation__sinit = 1;
+    ARectangleFilledAnimation__clinitBody();
+    if jexc != 0 { ARectangleFilledAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ARectangleFilledAnimation__clinitBody() -> i64 {
     RectangleFilledAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

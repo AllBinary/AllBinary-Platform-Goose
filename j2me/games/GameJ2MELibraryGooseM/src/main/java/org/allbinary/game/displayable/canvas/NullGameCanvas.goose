@@ -28,8 +28,15 @@ var NullGameCanvas__sv_TYPE: i64 = 0;
 recursive fn NullGameCanvas__sget_TYPE() -> i64 { NullGameCanvas__clinit(); return NullGameCanvas__sv_TYPE; }
 recursive fn NullGameCanvas__sset_TYPE(v: i64) -> i64 { NullGameCanvas__clinit(); if jexc != 0 { return 0; } NullGameCanvas__sv_TYPE = v; return v; }
 recursive fn NullGameCanvas__clinit() -> i64 {
-    if jexc != 0 || NullGameCanvas__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullGameCanvas__sinit == 2 { return jr_noClassDef("NullGameCanvas"); }
+    if NullGameCanvas__sinit != 0 { return 0; }
     NullGameCanvas__sinit = 1;
+    NullGameCanvas__clinitBody();
+    if jexc != 0 { NullGameCanvas__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullGameCanvas__clinitBody() -> i64 {
     AllBinaryGameCanvas__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } NullGameCanvas__sv_instance = jv; }
@@ -62,9 +69,9 @@ recursive fn NullGameCanvas__s_createNull_0() -> i64 {
 recursive fn NullGameCanvas__s_getInstance_0() -> i64 {
     NullGameCanvas__clinit();
     if jexc != 0 { return 0; }
-        let jcond_N83687: i64 = jb(NullGameCanvas__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        let jcond_N83709: i64 = jb(NullGameCanvas__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83687) {
+        if jt(jcond_N83709) {
             NullGameCanvas__sset_instance(NullGameCanvas__s_createNull_0());
             if jexc != 0 { return 0; }
         }

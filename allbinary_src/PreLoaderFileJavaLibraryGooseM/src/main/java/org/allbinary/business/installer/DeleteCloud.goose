@@ -19,8 +19,15 @@
 // jfield DeleteCloud logUtil
 var DeleteCloud__sinit: i64 = 0;
 recursive fn DeleteCloud__clinit() -> i64 {
-    if jexc != 0 || DeleteCloud__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DeleteCloud__sinit == 2 { return jr_noClassDef("DeleteCloud"); }
+    if DeleteCloud__sinit != 0 { return 0; }
     DeleteCloud__sinit = 1;
+    DeleteCloud__clinitBody();
+    if jexc != 0 { DeleteCloud__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DeleteCloud__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -65,7 +72,7 @@ recursive fn DeleteCloud__m_delete_3__pSII(this: i64, p_prePath: i64, p_current:
                 if jexc != 0 { break; }
                 var l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_path);
                 if jexc != 0 { break; }
-                var l_fileBasicArrayList: i64 = jm_search_2__hOZ(Directory__s_getInstance_0(), l_file, 1);
+                var l_fileBasicArrayList: i64 = jm_search_2__hOZ__xAbFile_boolean(Directory__s_getInstance_0(), l_file, 1);
                 if jexc != 0 { break; }
                 var l_size: i64 = jm_size_0(l_fileBasicArrayList);
                 if jexc != 0 { break; }
@@ -99,19 +106,19 @@ recursive fn DeleteCloud__m_delete_3__pSII(this: i64, p_prePath: i64, p_current:
                 var l_nextFile: i64 = 0;
                 if true {
                     var l_index: i64 = l_start;
-                    var jfirst_N70427 = true;
+                    var jfirst_N70428 = true;
                     loop {
-                        if !jfirst_N70427 {
+                        if !jfirst_N70428 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N70427 = false;
+                        jfirst_N70428 = false;
                         if !jt(jb(l_index < l_end)) { break; }
                     jasg(l_nextFile, jm_get_1__hI(l_fileBasicArrayList, l_index));
                     if jexc != 0 { break; }
                     loop {
-                        let jcond_N70508: i64 = jb(jm_indexOf_1__hS(jm_getPath_0(l_nextFile), jgetf_FILE(FileUploadData__s_getInstance_0())) < 0);
+                        let jcond_N70509: i64 = jb(jm_indexOf_1__hS__xString(jm_getPath_0(l_nextFile), jgetf_FILE(FileUploadData__s_getInstance_0())) < 0);
                         if jexc != 0 { break; }
-                        if jt(jcond_N70508) {
+                        if jt(jcond_N70509) {
                             jm_delete_0(l_nextFile);
                             if jexc != 0 { break; }
                         }

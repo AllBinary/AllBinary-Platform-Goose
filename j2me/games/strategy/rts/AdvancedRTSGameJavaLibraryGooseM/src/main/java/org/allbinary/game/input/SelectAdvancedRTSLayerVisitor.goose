@@ -19,8 +19,15 @@
 // jfield SelectAdvancedRTSLayerVisitor selectedRTSLayersPlayerGameInput
 var SelectAdvancedRTSLayerVisitor__sinit: i64 = 0;
 recursive fn SelectAdvancedRTSLayerVisitor__clinit() -> i64 {
-    if jexc != 0 || SelectAdvancedRTSLayerVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SelectAdvancedRTSLayerVisitor__sinit == 2 { return jr_noClassDef("SelectAdvancedRTSLayerVisitor"); }
+    if SelectAdvancedRTSLayerVisitor__sinit != 0 { return 0; }
     SelectAdvancedRTSLayerVisitor__sinit = 1;
+    SelectAdvancedRTSLayerVisitor__clinitBody();
+    if jexc != 0 { SelectAdvancedRTSLayerVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SelectAdvancedRTSLayerVisitor__clinitBody() -> i64 {
     Visitor__clinit();
     if jexc != 0 { return 0; }
     return 0;

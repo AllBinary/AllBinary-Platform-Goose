@@ -19,8 +19,15 @@
 // jfield AffiliateUser affiliateSales
 var AffiliateUser__sinit: i64 = 0;
 recursive fn AffiliateUser__clinit() -> i64 {
-    if jexc != 0 || AffiliateUser__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AffiliateUser__sinit == 2 { return jr_noClassDef("AffiliateUser"); }
+    if AffiliateUser__sinit != 0 { return 0; }
     AffiliateUser__sinit = 1;
+    AffiliateUser__clinitBody();
+    if jexc != 0 { AffiliateUser__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AffiliateUser__clinitBody() -> i64 {
     User__clinit();
     if jexc != 0 { return 0; }
     return 0;

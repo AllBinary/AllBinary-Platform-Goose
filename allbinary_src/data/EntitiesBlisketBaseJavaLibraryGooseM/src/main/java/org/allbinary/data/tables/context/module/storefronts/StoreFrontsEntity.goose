@@ -19,8 +19,15 @@
 // jfield StoreFrontsEntity logUtil tableName
 var StoreFrontsEntity__sinit: i64 = 0;
 recursive fn StoreFrontsEntity__clinit() -> i64 {
-    if jexc != 0 || StoreFrontsEntity__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontsEntity__sinit == 2 { return jr_noClassDef("StoreFrontsEntity"); }
+    if StoreFrontsEntity__sinit != 0 { return 0; }
     StoreFrontsEntity__sinit = 1;
+    StoreFrontsEntity__clinitBody();
+    if jexc != 0 { StoreFrontsEntity__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontsEntity__clinitBody() -> i64 {
     AbSqlBean__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -55,9 +62,9 @@ recursive fn StoreFrontsEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 
         loop {
             AbSqlBean__m_insert_1__hO(this, l_values);
             if jexc != 0 { break; }
-            let jcond_N74352: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74374: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74352) {
+            if jt(jcond_N74374) {
                 jm_putF_3__hSOS(StoreFrontsEntity__uget_logUtil(this), jgetf_SUCCESS(StoreFrontsEntity__uget_commonStrings(this)), this, StoreFrontsEntity__uget_INSERT(this));
                 if jexc != 0 { break; }
             }
@@ -66,9 +73,9 @@ recursive fn StoreFrontsEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74502: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74524: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74502) {
+            if jt(jcond_N74524) {
                 jm_put_4__hSOSO(StoreFrontsEntity__uget_logUtil(this), jgetf_FAILURE(StoreFrontsEntity__uget_commonStrings(this)), this, StoreFrontsEntity__uget_INSERT(this), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -82,9 +89,9 @@ recursive fn StoreFrontsEntity__m_delete_1__pS(this: i64, p_value: i64) -> i64 {
         loop {
             AbSqlBean__m_deleteWhere_2__hSS(this, jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value);
             if jexc != 0 { break; }
-            let jcond_N74783: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74805: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74783) {
+            if jt(jcond_N74805) {
                 jm_putF_3__hSOS(StoreFrontsEntity__uget_logUtil(this), jgetf_SUCCESS(StoreFrontsEntity__uget_commonStrings(this)), this, jgetf_delete(StoreFrontsEntity__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
@@ -93,9 +100,9 @@ recursive fn StoreFrontsEntity__m_delete_1__pS(this: i64, p_value: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74947: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74969: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74947) {
+            if jt(jcond_N74969) {
                 jm_put_4__hSOSO(StoreFrontsEntity__uget_logUtil(this), jgetf_FAILURE(StoreFrontsEntity__uget_commonStrings(this)), this, jgetf_delete(StoreFrontsEntity__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }

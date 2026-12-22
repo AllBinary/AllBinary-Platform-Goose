@@ -19,8 +19,15 @@
 // jfield GamePerformanceInitUpdatePaintable halfHeight yArray myFontProcessor baseRefreshHelperCharArray defaultStringWidth RED
 var GamePerformanceInitUpdatePaintable__sinit: i64 = 0;
 recursive fn GamePerformanceInitUpdatePaintable__clinit() -> i64 {
-    if jexc != 0 || GamePerformanceInitUpdatePaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GamePerformanceInitUpdatePaintable__sinit == 2 { return jr_noClassDef("GamePerformanceInitUpdatePaintable"); }
+    if GamePerformanceInitUpdatePaintable__sinit != 0 { return 0; }
     GamePerformanceInitUpdatePaintable__sinit = 1;
+    GamePerformanceInitUpdatePaintable__clinitBody();
+    if jexc != 0 { GamePerformanceInitUpdatePaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GamePerformanceInitUpdatePaintable__clinitBody() -> i64 {
     InitUpdatePaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

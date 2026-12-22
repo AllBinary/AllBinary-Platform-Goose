@@ -25,8 +25,15 @@ var InitializeCloud__sv_CLOUD_UPDATE: i64 = 0;
 recursive fn InitializeCloud__sget_CLOUD_UPDATE() -> i64 { InitializeCloud__clinit(); return InitializeCloud__sv_CLOUD_UPDATE; }
 recursive fn InitializeCloud__sset_CLOUD_UPDATE(v: i64) -> i64 { InitializeCloud__clinit(); if jexc != 0 { return 0; } InitializeCloud__sv_CLOUD_UPDATE = v; return v; }
 recursive fn InitializeCloud__clinit() -> i64 {
-    if jexc != 0 || InitializeCloud__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InitializeCloud__sinit == 2 { return jr_noClassDef("InitializeCloud"); }
+    if InitializeCloud__sinit != 0 { return 0; }
     InitializeCloud__sinit = 1;
+    InitializeCloud__clinitBody();
+    if jexc != 0 { InitializeCloud__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InitializeCloud__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     InitializeCloud__sv_CLOUD = jr_str("cloud/");
@@ -83,7 +90,7 @@ recursive fn InitializeCloud__m_initialize_5__pSZZII(this: i64, p_cloud: i64, p_
                 if jexc != 0 { break; }
                 var l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_path);
                 if jexc != 0 { break; }
-                var l_fileBasicArrayList: i64 = jm_search_2__hOZ(Directory__s_getInstance_0(), l_file, 1);
+                var l_fileBasicArrayList: i64 = jm_search_2__hOZ__xAbFile_boolean(Directory__s_getInstance_0(), l_file, 1);
                 if jexc != 0 { break; }
                 var l_size: i64 = jm_size_0(l_fileBasicArrayList);
                 if jexc != 0 { break; }
@@ -117,18 +124,18 @@ recursive fn InitializeCloud__m_initialize_5__pSZZII(this: i64, p_cloud: i64, p_
                 var l_nextFile: i64 = 0;
                 if true {
                     var l_index: i64 = l_start;
-                    var jfirst_N71730 = true;
+                    var jfirst_N71731 = true;
                     loop {
-                        if !jfirst_N71730 {
+                        if !jfirst_N71731 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N71730 = false;
+                        jfirst_N71731 = false;
                         if !jt(jb(l_index < l_end)) { break; }
                     jasg(l_nextFile, jm_get_1__hI(l_fileBasicArrayList, l_index));
                     if jexc != 0 { break; }
-                    let jcond_N71803: i64 = jm_isDirectory_0(l_nextFile);
+                    let jcond_N71804: i64 = jm_isDirectory_0(l_nextFile);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71803) {
+                    if jt(jcond_N71804) {
                     } else {
                         jm_copyToCloud_6__hOOOSZZ(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll);
                         if jexc != 0 { break; }

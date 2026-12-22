@@ -19,8 +19,15 @@
 // jabstract DemoLockedWithCostLayerInterfaceFactoryInterface isDemoLocked_0
 var DemoLockedWithCostLayerInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn DemoLockedWithCostLayerInterfaceFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || DemoLockedWithCostLayerInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DemoLockedWithCostLayerInterfaceFactoryInterface__sinit == 2 { return jr_noClassDef("DemoLockedWithCostLayerInterfaceFactoryInterface"); }
+    if DemoLockedWithCostLayerInterfaceFactoryInterface__sinit != 0 { return 0; }
     DemoLockedWithCostLayerInterfaceFactoryInterface__sinit = 1;
+    DemoLockedWithCostLayerInterfaceFactoryInterface__clinitBody();
+    if jexc != 0 { DemoLockedWithCostLayerInterfaceFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DemoLockedWithCostLayerInterfaceFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jfield NativeLibraryClassLoader message
 var NativeLibraryClassLoader__sinit: i64 = 0;
 recursive fn NativeLibraryClassLoader__clinit() -> i64 {
-    if jexc != 0 || NativeLibraryClassLoader__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NativeLibraryClassLoader__sinit == 2 { return jr_noClassDef("NativeLibraryClassLoader"); }
+    if NativeLibraryClassLoader__sinit != 0 { return 0; }
     NativeLibraryClassLoader__sinit = 1;
+    NativeLibraryClassLoader__clinitBody();
+    if jexc != 0 { NativeLibraryClassLoader__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NativeLibraryClassLoader__clinitBody() -> i64 {
     ClassLoader__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield RaceTrackData tileSetImage miniTileSetImage cellWidth cellHeight miniCellWidth miniCellHeight mapArray cellTypeIdToGeographicMapCellTypeArray NO_OVER_PASSES_ARRAY overPassGeographicMapCellPositionArray id
 var RaceTrackData__sinit: i64 = 0;
 recursive fn RaceTrackData__clinit() -> i64 {
-    if jexc != 0 || RaceTrackData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RaceTrackData__sinit == 2 { return jr_noClassDef("RaceTrackData"); }
+    if RaceTrackData__sinit != 0 { return 0; }
     RaceTrackData__sinit = 1;
+    RaceTrackData__clinitBody();
+    if jexc != 0 { RaceTrackData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RaceTrackData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

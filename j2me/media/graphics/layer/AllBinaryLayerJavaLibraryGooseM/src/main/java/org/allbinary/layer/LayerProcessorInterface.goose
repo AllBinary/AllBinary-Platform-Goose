@@ -21,8 +21,15 @@
 // jabstract LayerProcessorInterface isProcessorLayer_1
 var LayerProcessorInterface__sinit: i64 = 0;
 recursive fn LayerProcessorInterface__clinit() -> i64 {
-    if jexc != 0 || LayerProcessorInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerProcessorInterface__sinit == 2 { return jr_noClassDef("LayerProcessorInterface"); }
+    if LayerProcessorInterface__sinit != 0 { return 0; }
     LayerProcessorInterface__sinit = 1;
+    LayerProcessorInterface__clinitBody();
+    if jexc != 0 { LayerProcessorInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerProcessorInterface__clinitBody() -> i64 {
     return 0;
 }
 

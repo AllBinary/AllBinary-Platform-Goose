@@ -19,8 +19,15 @@
 // jfield EditThemeValidationView logUtil
 var EditThemeValidationView__sinit: i64 = 0;
 recursive fn EditThemeValidationView__clinit() -> i64 {
-    if jexc != 0 || EditThemeValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EditThemeValidationView__sinit == 2 { return jr_noClassDef("EditThemeValidationView"); }
+    if EditThemeValidationView__sinit != 0 { return 0; }
     EditThemeValidationView__sinit = 1;
+    EditThemeValidationView__clinitBody();
+    if jexc != 0 { EditThemeValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EditThemeValidationView__clinitBody() -> i64 {
     ThemeCustomizerView__clinit();
     if jexc != 0 { return 0; }
     return 0;

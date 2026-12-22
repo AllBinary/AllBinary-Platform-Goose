@@ -36,8 +36,15 @@ var DocumentToNode__sv_XMLJSPROOTENDSTART: i64 = 0;
 recursive fn DocumentToNode__sget_XMLJSPROOTENDSTART() -> i64 { DocumentToNode__clinit(); return DocumentToNode__sv_XMLJSPROOTENDSTART; }
 recursive fn DocumentToNode__sset_XMLJSPROOTENDSTART(v: i64) -> i64 { DocumentToNode__clinit(); if jexc != 0 { return 0; } DocumentToNode__sv_XMLJSPROOTENDSTART = v; return v; }
 recursive fn DocumentToNode__clinit() -> i64 {
-    if jexc != 0 || DocumentToNode__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DocumentToNode__sinit == 2 { return jr_noClassDef("DocumentToNode"); }
+    if DocumentToNode__sinit != 0 { return 0; }
     DocumentToNode__sinit = 1;
+    DocumentToNode__clinitBody();
+    if jexc != 0 { DocumentToNode__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DocumentToNode__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     DocumentToNode__sv_XMLROOT = jr_str("<?xml version=\"1.0\" encoding=\"UTF-8\"?>");
@@ -95,9 +102,9 @@ recursive fn DocumentToNode__s_remove_3__pSSS(p_documentString: i64, p_start: i6
     var l_end: i64 = p_end;
         var l_startIndex: i64 = 0;
         loop {
-            let jcond_N67453: i64 = jb((jasg(l_startIndex, jm_indexOf_1__hS(l_documentString, l_start))) != (-1)); if jexc != 0 || !jt(jcond_N67453) { break; }
+            let jcond_N67454: i64 = jb((jasg(l_startIndex, jm_indexOf_1__hS__xString(l_documentString, l_start))) != (-1)); if jexc != 0 || !jt(jcond_N67454) { break; }
             if jt(jb(l_startIndex >= 0)) {
-                var l_endIndex: i64 = jm_indexOf_2__hSI(l_documentString, l_end, l_startIndex);
+                var l_endIndex: i64 = jm_indexOf_2__hSI__xString_int(l_documentString, l_end, l_startIndex);
                 if jexc != 0 { break; }
                 if jt(jb(l_endIndex >= 0)) {
                     var l_startString: i64 = jm_substring_2__hII(l_documentString, 0, l_startIndex);

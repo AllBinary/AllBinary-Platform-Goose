@@ -19,8 +19,15 @@
 // jfield InputAutomationRobotInterfaceWrapper inputRobotInterface
 var InputAutomationRobotInterfaceWrapper__sinit: i64 = 0;
 recursive fn InputAutomationRobotInterfaceWrapper__clinit() -> i64 {
-    if jexc != 0 || InputAutomationRobotInterfaceWrapper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationRobotInterfaceWrapper__sinit == 2 { return jr_noClassDef("InputAutomationRobotInterfaceWrapper"); }
+    if InputAutomationRobotInterfaceWrapper__sinit != 0 { return 0; }
     InputAutomationRobotInterfaceWrapper__sinit = 1;
+    InputAutomationRobotInterfaceWrapper__clinitBody();
+    if jexc != 0 { InputAutomationRobotInterfaceWrapper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationRobotInterfaceWrapper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

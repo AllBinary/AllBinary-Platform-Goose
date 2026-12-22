@@ -19,8 +19,15 @@
 // jabstract VelocityInterfaceCompositeInterface getVelocityProperties_0
 var VelocityInterfaceCompositeInterface__sinit: i64 = 0;
 recursive fn VelocityInterfaceCompositeInterface__clinit() -> i64 {
-    if jexc != 0 || VelocityInterfaceCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VelocityInterfaceCompositeInterface__sinit == 2 { return jr_noClassDef("VelocityInterfaceCompositeInterface"); }
+    if VelocityInterfaceCompositeInterface__sinit != 0 { return 0; }
     VelocityInterfaceCompositeInterface__sinit = 1;
+    VelocityInterfaceCompositeInterface__clinitBody();
+    if jexc != 0 { VelocityInterfaceCompositeInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VelocityInterfaceCompositeInterface__clinitBody() -> i64 {
     return 0;
 }
 

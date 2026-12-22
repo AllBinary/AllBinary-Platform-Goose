@@ -18,8 +18,15 @@
 // jclass ImageArrayRotationAnimationCacheable extends AdjustedImageArrayRotationAnimation implements CacheableInterface
 var ImageArrayRotationAnimationCacheable__sinit: i64 = 0;
 recursive fn ImageArrayRotationAnimationCacheable__clinit() -> i64 {
-    if jexc != 0 || ImageArrayRotationAnimationCacheable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageArrayRotationAnimationCacheable__sinit == 2 { return jr_noClassDef("ImageArrayRotationAnimationCacheable"); }
+    if ImageArrayRotationAnimationCacheable__sinit != 0 { return 0; }
     ImageArrayRotationAnimationCacheable__sinit = 1;
+    ImageArrayRotationAnimationCacheable__clinitBody();
+    if jexc != 0 { ImageArrayRotationAnimationCacheable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageArrayRotationAnimationCacheable__clinitBody() -> i64 {
     AdjustedImageArrayRotationAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

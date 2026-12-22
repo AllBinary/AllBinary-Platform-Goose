@@ -18,8 +18,15 @@
 // jclass PrimitiveIntUtil extends Object
 var PrimitiveIntUtil__sinit: i64 = 0;
 recursive fn PrimitiveIntUtil__clinit() -> i64 {
-    if jexc != 0 || PrimitiveIntUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PrimitiveIntUtil__sinit == 2 { return jr_noClassDef("PrimitiveIntUtil"); }
+    if PrimitiveIntUtil__sinit != 0 { return 0; }
     PrimitiveIntUtil__sinit = 1;
+    PrimitiveIntUtil__clinitBody();
+    if jexc != 0 { PrimitiveIntUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PrimitiveIntUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

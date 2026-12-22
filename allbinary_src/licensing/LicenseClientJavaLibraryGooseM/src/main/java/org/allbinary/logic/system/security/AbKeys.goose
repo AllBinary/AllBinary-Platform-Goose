@@ -22,8 +22,15 @@ var AbKeys__sv_instance: i64 = 0;
 recursive fn AbKeys__sget_instance() -> i64 { AbKeys__clinit(); return AbKeys__sv_instance; }
 recursive fn AbKeys__sset_instance(v: i64) -> i64 { AbKeys__clinit(); if jexc != 0 { return 0; } AbKeys__sv_instance = v; return v; }
 recursive fn AbKeys__clinit() -> i64 {
-    if jexc != 0 || AbKeys__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbKeys__sinit == 2 { return jr_noClassDef("AbKeys"); }
+    if AbKeys__sinit != 0 { return 0; }
     AbKeys__sinit = 1;
+    AbKeys__clinitBody();
+    if jexc != 0 { AbKeys__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbKeys__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AbKeys__new_0(); if jexc != 0 { return 0; } AbKeys__sv_instance = jv; }
@@ -63,7 +70,7 @@ recursive fn AbKeys__m_getKey_2__pOS(this: i64, p_abeClientInformation: i64, p_k
         loop {
             jm_putF_3__hSOS(AbKeys__uget_logUtil(this), jr_concat(jr_str("Getting Key: "), l_keyName), this, jr_str("getKey"));
             if jexc != 0 { break; }
-            let jcond_N68411: i64 = jb(((jt(jb(jm_compareTo_1__hS(l_keyName, jr_str("DirectX 8")) == 0)) || jt(jb(jm_compareTo_1__hS(l_keyName, jr_str("DirectX")) == 0))) || jt(jb(jm_compareTo_1__hS(l_keyName, jr_str("Low Level")) == 0))) || jt(jb(jm_compareTo_1__hS(l_keyName, jr_str("System Drivers")) == 0)));
+            let jcond_N68411: i64 = jb(((jt(jb(jm_compareTo_1__hS__xString(l_keyName, jr_str("DirectX 8")) == 0)) || jt(jb(jm_compareTo_1__hS__xString(l_keyName, jr_str("DirectX")) == 0))) || jt(jb(jm_compareTo_1__hS__xString(l_keyName, jr_str("Low Level")) == 0))) || jt(jb(jm_compareTo_1__hS__xString(l_keyName, jr_str("System Drivers")) == 0)));
             if jexc != 0 { break; }
             if jt(jcond_N68411) {
                 return jr_str("Temp For Input Library");

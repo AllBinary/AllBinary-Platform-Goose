@@ -22,8 +22,15 @@ var MirrorMotionGestureEventUtil__sv_instance: i64 = 0;
 recursive fn MirrorMotionGestureEventUtil__sget_instance() -> i64 { MirrorMotionGestureEventUtil__clinit(); return MirrorMotionGestureEventUtil__sv_instance; }
 recursive fn MirrorMotionGestureEventUtil__sset_instance(v: i64) -> i64 { MirrorMotionGestureEventUtil__clinit(); if jexc != 0 { return 0; } MirrorMotionGestureEventUtil__sv_instance = v; return v; }
 recursive fn MirrorMotionGestureEventUtil__clinit() -> i64 {
-    if jexc != 0 || MirrorMotionGestureEventUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MirrorMotionGestureEventUtil__sinit == 2 { return jr_noClassDef("MirrorMotionGestureEventUtil"); }
+    if MirrorMotionGestureEventUtil__sinit != 0 { return 0; }
     MirrorMotionGestureEventUtil__sinit = 1;
+    MirrorMotionGestureEventUtil__clinitBody();
+    if jexc != 0 { MirrorMotionGestureEventUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MirrorMotionGestureEventUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = MirrorMotionGestureEventUtil__new_0(); if jexc != 0 { return 0; } MirrorMotionGestureEventUtil__sv_instance = jv; }

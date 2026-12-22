@@ -19,8 +19,15 @@
 // jfield Order basket paymentMethod shippingType storeName special id userComment userCancelComment storeComment storeCancelComment
 var Order__sinit: i64 = 0;
 recursive fn Order__clinit() -> i64 {
-    if jexc != 0 || Order__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Order__sinit == 2 { return jr_noClassDef("Order"); }
+    if Order__sinit != 0 { return 0; }
     Order__sinit = 1;
+    Order__clinitBody();
+    if jexc != 0 { Order__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Order__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -79,9 +86,9 @@ recursive fn Order__new_6(p_storeName: i64, p_basket: i64, p_id: i64, p_shipping
 }
 recursive fn Order__m_isIdValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N72429: i64 = jb(((jt(jb(jm_getId_0(this) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getId_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0))) || jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN()))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))));
+        let jcond_N72451: i64 = jb(((jt(jb(jm_getId_0(this) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getId_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0))) || jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN()))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72429) {
+        if jt(jcond_N72451) {
             return Boolean__s_valueOf_1(0);
         }
         return Boolean__s_valueOf_1(1);
@@ -96,9 +103,9 @@ recursive fn Order__m_getIdValidationInfo_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_EMPTY_STRING: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        let jcond_N72855: i64 = jb(((jt(jb(jm_getId_0(this) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getId_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN()))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))));
+        let jcond_N72878: i64 = jb(((jt(jb(jm_getId_0(this) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getId_0(this), l_EMPTY_STRING) == 0))) || jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN()))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72855) {
+        if jt(jcond_N72878) {
             return jr_concat(jr_concat(jr_str("Please enter a valid order Id < "), jr_strOfLong(OrderHistoryData__sget_MAXIDLEN())), jr_str(" digits in length.<br>"));
         }
         return l_EMPTY_STRING;
@@ -268,12 +275,12 @@ recursive fn Order__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N75427 = true;
+            var jfirst_N75451 = true;
             loop {
-                if !jfirst_N75427 {
+                if !jfirst_N75451 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N75427 = false;
+                jfirst_N75451 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_name: i64 = jr_aget(l_keyArray, l_i);
             if jexc != 0 { break; }
@@ -281,7 +288,7 @@ recursive fn Order__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
             if jexc != 0 { break; }
             jasg(l_value, jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), l_value));
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
             if jexc != 0 { break; }
             }
         }

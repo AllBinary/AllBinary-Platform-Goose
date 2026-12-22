@@ -22,8 +22,15 @@ var InputOutputTypeData__sv_instance: i64 = 0;
 recursive fn InputOutputTypeData__sget_instance() -> i64 { InputOutputTypeData__clinit(); return InputOutputTypeData__sv_instance; }
 recursive fn InputOutputTypeData__sset_instance(v: i64) -> i64 { InputOutputTypeData__clinit(); if jexc != 0 { return 0; } InputOutputTypeData__sv_instance = v; return v; }
 recursive fn InputOutputTypeData__clinit() -> i64 {
-    if jexc != 0 || InputOutputTypeData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputOutputTypeData__sinit == 2 { return jr_noClassDef("InputOutputTypeData"); }
+    if InputOutputTypeData__sinit != 0 { return 0; }
     InputOutputTypeData__sinit = 1;
+    InputOutputTypeData__clinitBody();
+    if jexc != 0 { InputOutputTypeData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputOutputTypeData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = InputOutputTypeData__new_0(); if jexc != 0 { return 0; } InputOutputTypeData__sv_instance = jv; }

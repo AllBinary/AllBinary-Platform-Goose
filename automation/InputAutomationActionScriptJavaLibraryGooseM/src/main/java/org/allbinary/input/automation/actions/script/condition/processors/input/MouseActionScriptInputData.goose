@@ -33,8 +33,15 @@ var MouseActionScriptInputData__sv_MOVE_Y: i64 = 0;
 recursive fn MouseActionScriptInputData__sget_MOVE_Y() -> i64 { MouseActionScriptInputData__clinit(); return MouseActionScriptInputData__sv_MOVE_Y; }
 recursive fn MouseActionScriptInputData__sset_MOVE_Y(v: i64) -> i64 { MouseActionScriptInputData__clinit(); if jexc != 0 { return 0; } MouseActionScriptInputData__sv_MOVE_Y = v; return v; }
 recursive fn MouseActionScriptInputData__clinit() -> i64 {
-    if jexc != 0 || MouseActionScriptInputData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MouseActionScriptInputData__sinit == 2 { return jr_noClassDef("MouseActionScriptInputData"); }
+    if MouseActionScriptInputData__sinit != 0 { return 0; }
     MouseActionScriptInputData__sinit = 1;
+    MouseActionScriptInputData__clinitBody();
+    if jexc != 0 { MouseActionScriptInputData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MouseActionScriptInputData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     MouseActionScriptInputData__sv_NAME = jr_str("MOUSE_ACTION_INPUT_NAME");

@@ -22,8 +22,15 @@ var TrackballGameInputMotionEventProcessor__sv_PROCESSOR: i64 = 0;
 recursive fn TrackballGameInputMotionEventProcessor__sget_PROCESSOR() -> i64 { TrackballGameInputMotionEventProcessor__clinit(); return TrackballGameInputMotionEventProcessor__sv_PROCESSOR; }
 recursive fn TrackballGameInputMotionEventProcessor__sset_PROCESSOR(v: i64) -> i64 { TrackballGameInputMotionEventProcessor__clinit(); if jexc != 0 { return 0; } TrackballGameInputMotionEventProcessor__sv_PROCESSOR = v; return v; }
 recursive fn TrackballGameInputMotionEventProcessor__clinit() -> i64 {
-    if jexc != 0 || TrackballGameInputMotionEventProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TrackballGameInputMotionEventProcessor__sinit == 2 { return jr_noClassDef("TrackballGameInputMotionEventProcessor"); }
+    if TrackballGameInputMotionEventProcessor__sinit != 0 { return 0; }
     TrackballGameInputMotionEventProcessor__sinit = 1;
+    TrackballGameInputMotionEventProcessor__clinitBody();
+    if jexc != 0 { TrackballGameInputMotionEventProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TrackballGameInputMotionEventProcessor__clinitBody() -> i64 {
     MotionEventProcessor__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TrackballGameInputMotionEventProcessor__new_0(); if jexc != 0 { return 0; } TrackballGameInputMotionEventProcessor__sv_PROCESSOR = jv; }

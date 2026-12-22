@@ -19,8 +19,15 @@
 // jabstract CloseJDialogListenerInterface onClose_0
 var CloseJDialogListenerInterface__sinit: i64 = 0;
 recursive fn CloseJDialogListenerInterface__clinit() -> i64 {
-    if jexc != 0 || CloseJDialogListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CloseJDialogListenerInterface__sinit == 2 { return jr_noClassDef("CloseJDialogListenerInterface"); }
+    if CloseJDialogListenerInterface__sinit != 0 { return 0; }
     CloseJDialogListenerInterface__sinit = 1;
+    CloseJDialogListenerInterface__clinitBody();
+    if jexc != 0 { CloseJDialogListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CloseJDialogListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

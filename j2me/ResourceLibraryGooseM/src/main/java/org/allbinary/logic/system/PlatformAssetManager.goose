@@ -21,8 +21,15 @@ var PlatformAssetManager__sv_instance: i64 = 0;
 recursive fn PlatformAssetManager__sget_instance() -> i64 { PlatformAssetManager__clinit(); return PlatformAssetManager__sv_instance; }
 recursive fn PlatformAssetManager__sset_instance(v: i64) -> i64 { PlatformAssetManager__clinit(); if jexc != 0 { return 0; } PlatformAssetManager__sv_instance = v; return v; }
 recursive fn PlatformAssetManager__clinit() -> i64 {
-    if jexc != 0 || PlatformAssetManager__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PlatformAssetManager__sinit == 2 { return jr_noClassDef("PlatformAssetManager"); }
+    if PlatformAssetManager__sinit != 0 { return 0; }
     PlatformAssetManager__sinit = 1;
+    PlatformAssetManager__clinitBody();
+    if jexc != 0 { PlatformAssetManager__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PlatformAssetManager__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PlatformAssetManager__new_0(); if jexc != 0 { return 0; } PlatformAssetManager__sv_instance = jv; }

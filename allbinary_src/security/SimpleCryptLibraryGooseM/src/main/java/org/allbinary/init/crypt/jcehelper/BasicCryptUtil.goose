@@ -22,8 +22,15 @@ var BasicCryptUtil__sv_instance: i64 = 0;
 recursive fn BasicCryptUtil__sget_instance() -> i64 { BasicCryptUtil__clinit(); return BasicCryptUtil__sv_instance; }
 recursive fn BasicCryptUtil__sset_instance(v: i64) -> i64 { BasicCryptUtil__clinit(); if jexc != 0 { return 0; } BasicCryptUtil__sv_instance = v; return v; }
 recursive fn BasicCryptUtil__clinit() -> i64 {
-    if jexc != 0 || BasicCryptUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicCryptUtil__sinit == 2 { return jr_noClassDef("BasicCryptUtil"); }
+    if BasicCryptUtil__sinit != 0 { return 0; }
     BasicCryptUtil__sinit = 1;
+    BasicCryptUtil__clinitBody();
+    if jexc != 0 { BasicCryptUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicCryptUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicCryptUtil__new_0(); if jexc != 0 { return 0; } BasicCryptUtil__sv_instance = jv; }
@@ -70,7 +77,7 @@ recursive fn BasicCryptUtil__m_getDecryptedInputStream_2__pOO(this: i64, p_input
             if jt(jb(l_ch == (-1))) {
                 break;
             }
-            jm_write_1__hI(l_buffer, l_ch);
+            jm_write_1__hI__xint(l_buffer, l_ch);
             if jexc != 0 { break; }
         }
         if jexc != 0 { return 0; }
@@ -78,7 +85,7 @@ recursive fn BasicCryptUtil__m_getDecryptedInputStream_2__pOO(this: i64, p_input
         if jexc != 0 { return 0; }
         var l_decryptedString: i64 = jr_newString1(l_decrypted);
         if jexc != 0 { return 0; }
-        var l_index: i64 = jm_indexOf_1__hS(l_decryptedString, BasicCryptUtil__uget_XML_START(this));
+        var l_index: i64 = jm_indexOf_1__hS__xString(l_decryptedString, BasicCryptUtil__uget_XML_START(this));
         if jexc != 0 { return 0; }
         if jt(jb(l_index > 0)) {
             jasg(l_decryptedString, jm_substring_1__hI(l_decryptedString, l_index));

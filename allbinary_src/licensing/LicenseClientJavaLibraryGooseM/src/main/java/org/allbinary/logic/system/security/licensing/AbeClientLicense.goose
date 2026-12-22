@@ -19,8 +19,15 @@
 // jfield AbeClientLicense hashtable id servers special licenseType
 var AbeClientLicense__sinit: i64 = 0;
 recursive fn AbeClientLicense__clinit() -> i64 {
-    if jexc != 0 || AbeClientLicense__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbeClientLicense__sinit == 2 { return jr_noClassDef("AbeClientLicense"); }
+    if AbeClientLicense__sinit != 0 { return 0; }
     AbeClientLicense__sinit = 1;
+    AbeClientLicense__clinitBody();
+    if jexc != 0 { AbeClientLicense__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbeClientLicense__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -57,12 +64,12 @@ recursive fn AbeClientLicense__init_1(this: i64, p_hashtable: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69247 = true;
+            var jfirst_N69269 = true;
             loop {
-                if !jfirst_N69247 {
+                if !jfirst_N69269 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69247 = false;
+                jfirst_N69269 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_add_1__hO(AbeClientLicense__uget_servers(this), jm_get_1__hI(l_vector, l_index));
             if jexc != 0 { break; }
@@ -93,9 +100,9 @@ recursive fn AbeClientLicense__s_hasRequiredKeys_1__pO(p_resultHashtable: i64) -
     var l_resultHashtable: i64 = p_resultHashtable;
         var l_abeClientInformationData: i64 = AbeClientInformationData__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N69838: i64 = jb(((jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSEID(l_abeClientInformationData))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSESERVERS(l_abeClientInformationData)))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_KEY(l_abeClientInformationData)))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData))));
+        let jcond_N69860: i64 = jb(((jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSEID(l_abeClientInformationData))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSESERVERS(l_abeClientInformationData)))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_KEY(l_abeClientInformationData)))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N69838) {
+        if jt(jcond_N69860) {
             return 1;
         } else {
             return 0;
@@ -127,9 +134,9 @@ recursive fn AbeClientLicense__m_isValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N70433: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getKey_1__hS(this, jgetf_KEY(AbeClientInformationData__s_getInstance_0()))));
+        let jcond_N70455: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getKey_1__hS(this, jgetf_KEY(AbeClientInformationData__s_getInstance_0()))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70433) {
+        if jt(jcond_N70455) {
             return 1;
         }
         return 0;
@@ -164,12 +171,12 @@ recursive fn AbeClientLicense__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71074 = true;
+            var jfirst_N71096 = true;
             loop {
-                if !jfirst_N71074 {
+                if !jfirst_N71096 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71074 = false;
+                jfirst_N71096 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_nextServerString: i64 = jm_get_1__hI(l_serverVector, l_index);
             if jexc != 0 { break; }

@@ -19,8 +19,15 @@
 // jfield DestroyedEvent allBinaryGameCanvas allBinaryLayerInterface
 var DestroyedEvent__sinit: i64 = 0;
 recursive fn DestroyedEvent__clinit() -> i64 {
-    if jexc != 0 || DestroyedEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DestroyedEvent__sinit == 2 { return jr_noClassDef("DestroyedEvent"); }
+    if DestroyedEvent__sinit != 0 { return 0; }
     DestroyedEvent__sinit = 1;
+    DestroyedEvent__clinitBody();
+    if jexc != 0 { DestroyedEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DestroyedEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

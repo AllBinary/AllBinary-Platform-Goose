@@ -22,8 +22,15 @@ var NullRotationAnimationFactory__sv_NULL_ROTATION_ANIMATION_FACTORY: i64 = 0;
 recursive fn NullRotationAnimationFactory__sget_NULL_ROTATION_ANIMATION_FACTORY() -> i64 { NullRotationAnimationFactory__clinit(); return NullRotationAnimationFactory__sv_NULL_ROTATION_ANIMATION_FACTORY; }
 recursive fn NullRotationAnimationFactory__sset_NULL_ROTATION_ANIMATION_FACTORY(v: i64) -> i64 { NullRotationAnimationFactory__clinit(); if jexc != 0 { return 0; } NullRotationAnimationFactory__sv_NULL_ROTATION_ANIMATION_FACTORY = v; return v; }
 recursive fn NullRotationAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || NullRotationAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullRotationAnimationFactory__sinit == 2 { return jr_noClassDef("NullRotationAnimationFactory"); }
+    if NullRotationAnimationFactory__sinit != 0 { return 0; }
     NullRotationAnimationFactory__sinit = 1;
+    NullRotationAnimationFactory__clinitBody();
+    if jexc != 0 { NullRotationAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullRotationAnimationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullRotationAnimationFactory__new_0(); if jexc != 0 { return 0; } NullRotationAnimationFactory__sv_NULL_ROTATION_ANIMATION_FACTORY = jv; }

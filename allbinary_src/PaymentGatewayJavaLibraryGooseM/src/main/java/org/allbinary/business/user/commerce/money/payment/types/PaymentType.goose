@@ -19,8 +19,15 @@
 // jfield PaymentType basicPaymentType paymentTransactionInterfaceFactoryInterface paymentProcessorInterfaceFactoryInterface
 var PaymentType__sinit: i64 = 0;
 recursive fn PaymentType__clinit() -> i64 {
-    if jexc != 0 || PaymentType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentType__sinit == 2 { return jr_noClassDef("PaymentType"); }
+    if PaymentType__sinit != 0 { return 0; }
     PaymentType__sinit = 1;
+    PaymentType__clinitBody();
+    if jexc != 0 { PaymentType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@ var ImageRotationUtil__sv_instance: i64 = 0;
 recursive fn ImageRotationUtil__sget_instance() -> i64 { ImageRotationUtil__clinit(); return ImageRotationUtil__sv_instance; }
 recursive fn ImageRotationUtil__sset_instance(v: i64) -> i64 { ImageRotationUtil__clinit(); if jexc != 0 { return 0; } ImageRotationUtil__sv_instance = v; return v; }
 recursive fn ImageRotationUtil__clinit() -> i64 {
-    if jexc != 0 || ImageRotationUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageRotationUtil__sinit == 2 { return jr_noClassDef("ImageRotationUtil"); }
+    if ImageRotationUtil__sinit != 0 { return 0; }
     ImageRotationUtil__sinit = 1;
+    ImageRotationUtil__clinitBody();
+    if jexc != 0 { ImageRotationUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageRotationUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ImageRotationUtil__new_0(); if jexc != 0 { return 0; } ImageRotationUtil__sv_instance = jv; }
@@ -59,13 +66,13 @@ recursive fn ImageRotationUtil__m_createRotatedImage_2__pOI(this: i64, p_origina
     var l_rotationInDegrees: i64 = p_rotationInDegrees;
         var l_image: i64 = jm_getInstance_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage));
         if jexc != 0 { return 0; }
-        let jcond_N71835: i64 = jm_isMutable_0(l_image);
+        let jcond_N71849: i64 = jm_isMutable_0(l_image);
         if jexc != 0 { return 0; }
-        if jt(jcond_N71835) {
+        if jt(jcond_N71849) {
             var l_originalPlayNImage: i64 = 0;
-            let jcond_N71943: i64 = jm_isMutable_0(l_originalImage);
+            let jcond_N71941: i64 = jm_isMutable_0(l_originalImage);
             if jexc != 0 { return 0; }
-            if jt(jcond_N71943) {
+            if jt(jcond_N71941) {
                 var l_originalHTMLImage: i64 = l_originalImage;
                 jasg(l_originalPlayNImage, jm_getImage_0(l_originalHTMLImage));
                 if jexc != 0 { return 0; }

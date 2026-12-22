@@ -18,8 +18,15 @@
 // jclass HtmlImageInput extends Object
 var HtmlImageInput__sinit: i64 = 0;
 recursive fn HtmlImageInput__clinit() -> i64 {
-    if jexc != 0 || HtmlImageInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlImageInput__sinit == 2 { return jr_noClassDef("HtmlImageInput"); }
+    if HtmlImageInput__sinit != 0 { return 0; }
     HtmlImageInput__sinit = 1;
+    HtmlImageInput__clinitBody();
+    if jexc != 0 { HtmlImageInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlImageInput__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

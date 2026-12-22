@@ -18,8 +18,15 @@
 // jclass LogTag extends TableTag
 var LogTag__sinit: i64 = 0;
 recursive fn LogTag__clinit() -> i64 {
-    if jexc != 0 || LogTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogTag__sinit == 2 { return jr_noClassDef("LogTag"); }
+    if LogTag__sinit != 0 { return 0; }
     LogTag__sinit = 1;
+    LogTag__clinitBody();
+    if jexc != 0 { LogTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

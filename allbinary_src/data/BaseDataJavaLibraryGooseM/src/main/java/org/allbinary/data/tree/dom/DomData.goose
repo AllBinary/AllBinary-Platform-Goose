@@ -33,8 +33,15 @@ var DomData__sv_INDEX: i64 = 0;
 recursive fn DomData__sget_INDEX() -> i64 { DomData__clinit(); return DomData__sv_INDEX; }
 recursive fn DomData__sset_INDEX(v: i64) -> i64 { DomData__clinit(); if jexc != 0 { return 0; } DomData__sv_INDEX = v; return v; }
 recursive fn DomData__clinit() -> i64 {
-    if jexc != 0 || DomData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DomData__sinit == 2 { return jr_noClassDef("DomData"); }
+    if DomData__sinit != 0 { return 0; }
     DomData__sinit = 1;
+    DomData__clinitBody();
+    if jexc != 0 { DomData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DomData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     DomData__sv_ID = jr_str("id");

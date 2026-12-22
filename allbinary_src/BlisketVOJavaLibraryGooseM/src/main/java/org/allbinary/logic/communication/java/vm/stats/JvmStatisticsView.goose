@@ -18,8 +18,15 @@
 // jclass JvmStatisticsView extends JvmStatisticsMapping implements DomNodeInterface
 var JvmStatisticsView__sinit: i64 = 0;
 recursive fn JvmStatisticsView__clinit() -> i64 {
-    if jexc != 0 || JvmStatisticsView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if JvmStatisticsView__sinit == 2 { return jr_noClassDef("JvmStatisticsView"); }
+    if JvmStatisticsView__sinit != 0 { return 0; }
     JvmStatisticsView__sinit = 1;
+    JvmStatisticsView__clinitBody();
+    if jexc != 0 { JvmStatisticsView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn JvmStatisticsView__clinitBody() -> i64 {
     JvmStatisticsMapping__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -48,7 +55,7 @@ recursive fn JvmStatisticsView__m_toXmlNode_1__pO(this: i64, p_document: i64) ->
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMap_0(this);
         if jexc != 0 { return 0; }
-        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, JvmStatisticsData__sget_NAME(), l_hashMap);
+        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, JvmStatisticsData__sget_NAME(), l_hashMap);
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

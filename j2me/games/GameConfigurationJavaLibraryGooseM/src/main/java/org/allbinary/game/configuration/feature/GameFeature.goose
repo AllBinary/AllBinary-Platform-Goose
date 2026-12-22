@@ -18,8 +18,15 @@
 // jclass GameFeature extends Feature
 var GameFeature__sinit: i64 = 0;
 recursive fn GameFeature__clinit() -> i64 {
-    if jexc != 0 || GameFeature__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameFeature__sinit == 2 { return jr_noClassDef("GameFeature"); }
+    if GameFeature__sinit != 0 { return 0; }
     GameFeature__sinit = 1;
+    GameFeature__clinitBody();
+    if jexc != 0 { GameFeature__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameFeature__clinitBody() -> i64 {
     Feature__clinit();
     if jexc != 0 { return 0; }
     return 0;

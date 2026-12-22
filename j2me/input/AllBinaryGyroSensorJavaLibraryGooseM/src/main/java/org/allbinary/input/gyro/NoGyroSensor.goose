@@ -18,8 +18,15 @@
 // jclass NoGyroSensor extends AllBinaryOrientationSensor implements AllBinarySensorListener
 var NoGyroSensor__sinit: i64 = 0;
 recursive fn NoGyroSensor__clinit() -> i64 {
-    if jexc != 0 || NoGyroSensor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoGyroSensor__sinit == 2 { return jr_noClassDef("NoGyroSensor"); }
+    if NoGyroSensor__sinit != 0 { return 0; }
     NoGyroSensor__sinit = 1;
+    NoGyroSensor__clinitBody();
+    if jexc != 0 { NoGyroSensor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoGyroSensor__clinitBody() -> i64 {
     AllBinaryOrientationSensor__clinit();
     if jexc != 0 { return 0; }
     return 0;

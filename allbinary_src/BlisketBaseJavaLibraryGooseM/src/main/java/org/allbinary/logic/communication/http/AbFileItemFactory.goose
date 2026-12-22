@@ -18,8 +18,15 @@
 // jclass AbFileItemFactory extends DefaultFileItemFactory
 var AbFileItemFactory__sinit: i64 = 0;
 recursive fn AbFileItemFactory__clinit() -> i64 {
-    if jexc != 0 || AbFileItemFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbFileItemFactory__sinit == 2 { return jr_noClassDef("AbFileItemFactory"); }
+    if AbFileItemFactory__sinit != 0 { return 0; }
     AbFileItemFactory__sinit = 1;
+    AbFileItemFactory__clinitBody();
+    if jexc != 0 { AbFileItemFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbFileItemFactory__clinitBody() -> i64 {
     DefaultFileItemFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield BasicTransformer logUtil streamUtil abeClientInformation
 var BasicTransformer__sinit: i64 = 0;
 recursive fn BasicTransformer__clinit() -> i64 {
-    if jexc != 0 || BasicTransformer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicTransformer__sinit == 2 { return jr_noClassDef("BasicTransformer"); }
+    if BasicTransformer__sinit != 0 { return 0; }
     BasicTransformer__sinit = 1;
+    BasicTransformer__clinitBody();
+    if jexc != 0 { BasicTransformer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicTransformer__clinitBody() -> i64 {
     AbTransformer__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -202,7 +209,7 @@ recursive fn BasicTransformer__m_setTemplateAsInputStream_0(this: i64) -> i64 {
                     jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str("setTemplateAsInputStream()"));
                     if jexc != 0 { break; }
                 }
-                let jcond_N76726: i64 = jb(jm_compareTo_1__hS(l_extension, jgetf_UNCRYPTED_EXTENSION(l_transformInfoTemplateData)) == 0);
+                let jcond_N76726: i64 = jb(jm_compareTo_1__hS__xString(l_extension, jgetf_UNCRYPTED_EXTENSION(l_transformInfoTemplateData)) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N76726) {
                     var l_stringBuffer: i64 = StringMaker__new_0();
@@ -215,15 +222,15 @@ recursive fn BasicTransformer__m_setTemplateAsInputStream_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     var l_encFile: i64 = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer));
                     if jexc != 0 { break; }
-                    let jcond_N77509: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N77511: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N77509) {
+                    if jt(jcond_N77511) {
                         jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str("setTemplateAsInputStream()"));
                         if jexc != 0 { break; }
                     }
-                    let jcond_N77644: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N77646: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N77644) {
+                    if jt(jcond_N77646) {
                         jasg(l_stringBuffer, StringMaker__new_0());
                         if jexc != 0 { break; }
                         jm_append_1__hS(l_stringBuffer, jr_str("Encrypted Template File isFile="));
@@ -237,39 +244,39 @@ recursive fn BasicTransformer__m_setTemplateAsInputStream_0(this: i64) -> i64 {
                         jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("setTemplateAsInputStream()"));
                         if jexc != 0 { break; }
                     }
-                    let jcond_N77966: i64 = jm_isFile_0(l_encFile);
+                    let jcond_N77968: i64 = jm_isFile_0(l_encFile);
                     if jexc != 0 { break; }
-                    if jt(jcond_N77966) {
+                    if jt(jcond_N77968) {
                         jm_setEncryptedTemplateFileAsInputStream_1__hO(this, l_encFile);
                         if jexc != 0 { break; }
                         if true { let jrv: i64 = 0; jretv = jrv; jret = true; break; }
                     } else {
                         var l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(jm_getTemplateFilePath_0(jm_getTransformInfoInterface_0(this)));
                         if jexc != 0 { break; }
-                        let jcond_N78077: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N78079: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N78077) {
+                        if jt(jcond_N78079) {
                             jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str("setTemplateAsInputStream()"));
                             if jexc != 0 { break; }
                         }
-                        let jcond_N78212: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N78214: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N78212) {
+                        if jt(jcond_N78214) {
                             jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jr_concat(jr_str("Template File isFile="), jr_strOfBool(jm_isFile_0(l_file))), this, jr_str("setTemplateAsInputStream()"));
                             if jexc != 0 { break; }
                         }
-                        let jcond_N78354: i64 = jm_isFile_0(l_file);
+                        let jcond_N78356: i64 = jm_isFile_0(l_file);
                         if jexc != 0 { break; }
-                        if jt(jcond_N78354) {
+                        if jt(jcond_N78356) {
                             jasg(l_inputStream, AbFileInputStream__s_createFromAbFile_1__hO(l_file));
                             if jexc != 0 { break; }
                             jasg(l_outputStream, ByteArrayOutputStream__new_0());
                             if jexc != 0 { break; }
                             jasg(l_outputStream, jm_get_3__hOOA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384)));
                             if jexc != 0 { break; }
-                            let jcond_N78567: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
+                            let jcond_N78569: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()));
                             if jexc != 0 { break; }
-                            if jt(jcond_N78567) {
+                            if jt(jcond_N78569) {
                                 jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jr_concat(jr_str("Template: "), jm_toString_0(l_outputStream)), this, jr_str("getTemplateAsInputStream()"));
                                 if jexc != 0 { break; }
                             }
@@ -281,9 +288,9 @@ recursive fn BasicTransformer__m_setTemplateAsInputStream_0(this: i64) -> i64 {
                         }
                     }
                 } else {
-                let jcond_N76783: i64 = jb(jm_compareTo_1__hS(l_extension, jgetf_ENCRYPTED_EXTENSION(l_transformInfoTemplateData)) == 0);
+                let jcond_N76784: i64 = jb(jm_compareTo_1__hS__xString(l_extension, jgetf_ENCRYPTED_EXTENSION(l_transformInfoTemplateData)) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N76783) {
+                if jt(jcond_N76784) {
                     var l_stringBuffer: i64 = StringMaker__new_0();
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, l_filePath);
@@ -294,9 +301,9 @@ recursive fn BasicTransformer__m_setTemplateAsInputStream_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     var l_file: i64 = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer));
                     if jexc != 0 { break; }
-                    let jcond_N77177: i64 = jm_isFile_0(l_file);
+                    let jcond_N77179: i64 = jm_isFile_0(l_file);
                     if jexc != 0 { break; }
-                    if jt(jcond_N77177) {
+                    if jt(jcond_N77179) {
                         jm_setEncryptedTemplateFileAsInputStream_1__hO(this, l_file);
                         if jexc != 0 { break; }
                     }
@@ -315,9 +322,9 @@ recursive fn BasicTransformer__m_setTemplateAsInputStream_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N78923: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78925: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N78923) {
+            if jt(jcond_N78925) {
                 jm_put_4__hSOSO(BasicTransformer__uget_logUtil(this), jr_str("Failed to get Template Data"), this, jr_str("setTemplateAsInputStream()"), l_e);
                 if jexc != 0 { break; }
             }

@@ -19,8 +19,15 @@
 // jfield PaymentHelper logUtil weblisketSession request value portion
 var PaymentHelper__sinit: i64 = 0;
 recursive fn PaymentHelper__clinit() -> i64 {
-    if jexc != 0 || PaymentHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentHelper__sinit == 2 { return jr_noClassDef("PaymentHelper"); }
+    if PaymentHelper__sinit != 0 { return 0; }
     PaymentHelper__sinit = 1;
+    PaymentHelper__clinitBody();
+    if jexc != 0 { PaymentHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentHelper__clinitBody() -> i64 {
     Table__clinit();
     if jexc != 0 { return 0; }
     return 0;

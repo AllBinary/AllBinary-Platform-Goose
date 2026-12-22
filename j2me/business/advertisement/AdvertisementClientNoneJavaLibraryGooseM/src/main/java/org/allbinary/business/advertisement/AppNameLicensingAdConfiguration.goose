@@ -4,8 +4,15 @@
 // jclass AppNameLicensingAdConfiguration extends AdConfiguration
 var AppNameLicensingAdConfiguration__sinit: i64 = 0;
 recursive fn AppNameLicensingAdConfiguration__clinit() -> i64 {
-    if jexc != 0 || AppNameLicensingAdConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AppNameLicensingAdConfiguration__sinit == 2 { return jr_noClassDef("AppNameLicensingAdConfiguration"); }
+    if AppNameLicensingAdConfiguration__sinit != 0 { return 0; }
     AppNameLicensingAdConfiguration__sinit = 1;
+    AppNameLicensingAdConfiguration__clinitBody();
+    if jexc != 0 { AppNameLicensingAdConfiguration__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AppNameLicensingAdConfiguration__clinitBody() -> i64 {
     AdConfiguration__clinit();
     if jexc != 0 { return 0; }
     return 0;

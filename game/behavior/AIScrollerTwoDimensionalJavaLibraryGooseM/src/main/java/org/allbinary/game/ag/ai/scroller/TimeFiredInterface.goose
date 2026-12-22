@@ -19,8 +19,15 @@
 // jabstract TimeFiredInterface getLastFireTime_0
 var TimeFiredInterface__sinit: i64 = 0;
 recursive fn TimeFiredInterface__clinit() -> i64 {
-    if jexc != 0 || TimeFiredInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimeFiredInterface__sinit == 2 { return jr_noClassDef("TimeFiredInterface"); }
+    if TimeFiredInterface__sinit != 0 { return 0; }
     TimeFiredInterface__sinit = 1;
+    TimeFiredInterface__clinitBody();
+    if jexc != 0 { TimeFiredInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimeFiredInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -21,8 +21,15 @@ var NullXmlRpcHandler__sv_NULL_XML_RPC_HANDLER: i64 = 0;
 recursive fn NullXmlRpcHandler__sget_NULL_XML_RPC_HANDLER() -> i64 { NullXmlRpcHandler__clinit(); return NullXmlRpcHandler__sv_NULL_XML_RPC_HANDLER; }
 recursive fn NullXmlRpcHandler__sset_NULL_XML_RPC_HANDLER(v: i64) -> i64 { NullXmlRpcHandler__clinit(); if jexc != 0 { return 0; } NullXmlRpcHandler__sv_NULL_XML_RPC_HANDLER = v; return v; }
 recursive fn NullXmlRpcHandler__clinit() -> i64 {
-    if jexc != 0 || NullXmlRpcHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullXmlRpcHandler__sinit == 2 { return jr_noClassDef("NullXmlRpcHandler"); }
+    if NullXmlRpcHandler__sinit != 0 { return 0; }
     NullXmlRpcHandler__sinit = 1;
+    NullXmlRpcHandler__clinitBody();
+    if jexc != 0 { NullXmlRpcHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullXmlRpcHandler__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullXmlRpcHandler__new_0(); if jexc != 0 { return 0; } NullXmlRpcHandler__sv_NULL_XML_RPC_HANDLER = jv; }

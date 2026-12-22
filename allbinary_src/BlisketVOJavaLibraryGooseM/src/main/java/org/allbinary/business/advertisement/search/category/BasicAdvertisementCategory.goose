@@ -19,8 +19,15 @@
 // jfield BasicAdvertisementCategory categoryId
 var BasicAdvertisementCategory__sinit: i64 = 0;
 recursive fn BasicAdvertisementCategory__clinit() -> i64 {
-    if jexc != 0 || BasicAdvertisementCategory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicAdvertisementCategory__sinit == 2 { return jr_noClassDef("BasicAdvertisementCategory"); }
+    if BasicAdvertisementCategory__sinit != 0 { return 0; }
     BasicAdvertisementCategory__sinit = 1;
+    BasicAdvertisementCategory__clinitBody();
+    if jexc != 0 { BasicAdvertisementCategory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicAdvertisementCategory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

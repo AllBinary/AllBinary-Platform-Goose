@@ -19,8 +19,15 @@
 // jfield BuildingLayer buildingLevelCost productivity efficiency efficiencyPerLevel trackingEvent damageFloaters damageFloatersPaintableInterface healthBar pathsHashtable local timeDelayHelper
 var BuildingLayer__sinit: i64 = 0;
 recursive fn BuildingLayer__clinit() -> i64 {
-    if jexc != 0 || BuildingLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BuildingLayer__sinit == 2 { return jr_noClassDef("BuildingLayer"); }
+    if BuildingLayer__sinit != 0 { return 0; }
     BuildingLayer__sinit = 1;
+    BuildingLayer__clinitBody();
+    if jexc != 0 { BuildingLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BuildingLayer__clinitBody() -> i64 {
     AdvancedRTSGameLayer__clinit();
     if jexc != 0 { return 0; }
     return 0;

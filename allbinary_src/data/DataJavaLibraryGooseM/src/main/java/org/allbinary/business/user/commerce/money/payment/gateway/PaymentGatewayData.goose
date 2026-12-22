@@ -115,8 +115,15 @@ var PaymentGatewayData__sv_SPECIAL9: i64 = 0;
 recursive fn PaymentGatewayData__sget_SPECIAL9() -> i64 { PaymentGatewayData__clinit(); return PaymentGatewayData__sv_SPECIAL9; }
 recursive fn PaymentGatewayData__sset_SPECIAL9(v: i64) -> i64 { PaymentGatewayData__clinit(); if jexc != 0 { return 0; } PaymentGatewayData__sv_SPECIAL9 = v; return v; }
 recursive fn PaymentGatewayData__clinit() -> i64 {
-    if jexc != 0 || PaymentGatewayData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGatewayData__sinit == 2 { return jr_noClassDef("PaymentGatewayData"); }
+    if PaymentGatewayData__sinit != 0 { return 0; }
     PaymentGatewayData__sinit = 1;
+    PaymentGatewayData__clinitBody();
+    if jexc != 0 { PaymentGatewayData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGatewayData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     PaymentGatewayData__sv_CRYPTNUM = 5;

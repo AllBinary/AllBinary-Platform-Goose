@@ -36,8 +36,15 @@ var GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH: i64 = 0;
 recursive fn GenericConfigData__sget_FREE_MMO_GAME_MODULE_RELATIVE_PATH() -> i64 { GenericConfigData__clinit(); return GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH; }
 recursive fn GenericConfigData__sset_FREE_MMO_GAME_MODULE_RELATIVE_PATH(v: i64) -> i64 { GenericConfigData__clinit(); if jexc != 0 { return 0; } GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH = v; return v; }
 recursive fn GenericConfigData__clinit() -> i64 {
-    if jexc != 0 || GenericConfigData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericConfigData__sinit == 2 { return jr_noClassDef("GenericConfigData"); }
+    if GenericConfigData__sinit != 0 { return 0; }
     GenericConfigData__sinit = 1;
+    GenericConfigData__clinitBody();
+    if jexc != 0 { GenericConfigData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericConfigData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     GenericConfigData__sv_RELATIVE_PATH = jr_str("./");

@@ -18,8 +18,15 @@
 // jclass PaymentTransactionResultTag extends TableTag
 var PaymentTransactionResultTag__sinit: i64 = 0;
 recursive fn PaymentTransactionResultTag__clinit() -> i64 {
-    if jexc != 0 || PaymentTransactionResultTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentTransactionResultTag__sinit == 2 { return jr_noClassDef("PaymentTransactionResultTag"); }
+    if PaymentTransactionResultTag__sinit != 0 { return 0; }
     PaymentTransactionResultTag__sinit = 1;
+    PaymentTransactionResultTag__clinitBody();
+    if jexc != 0 { PaymentTransactionResultTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentTransactionResultTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

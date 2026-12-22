@@ -20,8 +20,15 @@
 // jabstract RectangleResourceFactoryInterface getRectangleArrayOfArrays_1
 var RectangleResourceFactoryInterface__sinit: i64 = 0;
 recursive fn RectangleResourceFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || RectangleResourceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RectangleResourceFactoryInterface__sinit == 2 { return jr_noClassDef("RectangleResourceFactoryInterface"); }
+    if RectangleResourceFactoryInterface__sinit != 0 { return 0; }
     RectangleResourceFactoryInterface__sinit = 1;
+    RectangleResourceFactoryInterface__clinitBody();
+    if jexc != 0 { RectangleResourceFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RectangleResourceFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

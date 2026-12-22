@@ -19,8 +19,15 @@
 // jfield ConcurrentImageLoadingProcessor logUtil runnable
 var ConcurrentImageLoadingProcessor__sinit: i64 = 0;
 recursive fn ConcurrentImageLoadingProcessor__clinit() -> i64 {
-    if jexc != 0 || ConcurrentImageLoadingProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ConcurrentImageLoadingProcessor__sinit == 2 { return jr_noClassDef("ConcurrentImageLoadingProcessor"); }
+    if ConcurrentImageLoadingProcessor__sinit != 0 { return 0; }
     ConcurrentImageLoadingProcessor__sinit = 1;
+    ConcurrentImageLoadingProcessor__clinitBody();
+    if jexc != 0 { ConcurrentImageLoadingProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ConcurrentImageLoadingProcessor__clinitBody() -> i64 {
     BaseImageLoadingProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -51,9 +58,9 @@ recursive fn ConcurrentImageLoadingProcessor__new_1(p_imageCache: i64) -> i64 {
 }
 recursive fn ConcurrentImageLoadingProcessor__m_runTask_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N82213: i64 = jnot(jm_isRunning_0(ConcurrentImageLoadingProcessor__uget_runnable(this)));
+        let jcond_N82235: i64 = jnot(jm_isRunning_0(ConcurrentImageLoadingProcessor__uget_runnable(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N82213) {
+        if jt(jcond_N82235) {
             jm_runTask_1__hO(ImageThreadPool__s_getInstance_0(), ConcurrentImageLoadingProcessor__uget_runnable(this));
             if jexc != 0 { return 0; }
         }
@@ -65,8 +72,15 @@ recursive fn ConcurrentImageLoadingProcessor__m_runTask_0(this: i64) -> i64 {
 // jouter ImageCacheRunnable ConcurrentImageLoadingProcessor
 var ImageCacheRunnable__sinit: i64 = 0;
 recursive fn ImageCacheRunnable__clinit() -> i64 {
-    if jexc != 0 || ImageCacheRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageCacheRunnable__sinit == 2 { return jr_noClassDef("ImageCacheRunnable"); }
+    if ImageCacheRunnable__sinit != 0 { return 0; }
     ImageCacheRunnable__sinit = 1;
+    ImageCacheRunnable__clinitBody();
+    if jexc != 0 { ImageCacheRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageCacheRunnable__clinitBody() -> i64 {
     ABRunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -110,9 +124,9 @@ recursive fn ImageCacheRunnable__m_run_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 var l_progressCanvas: i64 = ProgressCanvasFactory__s_getInstance_0();
                 if jexc != 0 { break; }
-                let jcond_N81788: i64 = jnot(jgetf_inProgress(l_progressCanvas));
+                let jcond_N81810: i64 = jnot(jgetf_inProgress(l_progressCanvas));
                 if jexc != 0 { break; }
-                if jt(jcond_N81788) {
+                if jt(jcond_N81810) {
                     jm_endFromInitialLazyLoadingComplete_0(l_progressCanvas);
                     if jexc != 0 { break; }
                 }

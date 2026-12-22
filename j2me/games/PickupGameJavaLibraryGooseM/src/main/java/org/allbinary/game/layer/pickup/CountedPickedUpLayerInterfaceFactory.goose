@@ -22,8 +22,15 @@ var CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY: 
 recursive fn CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY() -> i64 { CountedPickedUpLayerInterfaceFactory__clinit(); return CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY; }
 recursive fn CountedPickedUpLayerInterfaceFactory__sset_NULL_COUNTED_PICKUP_LAYER_FACTORY(v: i64) -> i64 { CountedPickedUpLayerInterfaceFactory__clinit(); if jexc != 0 { return 0; } CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = v; return v; }
 recursive fn CountedPickedUpLayerInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || CountedPickedUpLayerInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CountedPickedUpLayerInterfaceFactory__sinit == 2 { return jr_noClassDef("CountedPickedUpLayerInterfaceFactory"); }
+    if CountedPickedUpLayerInterfaceFactory__sinit != 0 { return 0; }
     CountedPickedUpLayerInterfaceFactory__sinit = 1;
+    CountedPickedUpLayerInterfaceFactory__clinitBody();
+    if jexc != 0 { CountedPickedUpLayerInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CountedPickedUpLayerInterfaceFactory__clinitBody() -> i64 {
     PickedUpLayerInterfaceFactory__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CountedPickedUpLayerInterfaceFactory__new_3(jgetf_NONE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayer__sget_NULL_ICON_LAYER(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)); if jexc != 0 { return 0; } CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = jv; }

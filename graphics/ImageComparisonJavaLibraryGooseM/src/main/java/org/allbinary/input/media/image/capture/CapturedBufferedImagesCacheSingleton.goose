@@ -22,8 +22,15 @@ var CapturedBufferedImagesCacheSingleton__sv_cacheInterface: i64 = 0;
 recursive fn CapturedBufferedImagesCacheSingleton__sget_cacheInterface() -> i64 { CapturedBufferedImagesCacheSingleton__clinit(); return CapturedBufferedImagesCacheSingleton__sv_cacheInterface; }
 recursive fn CapturedBufferedImagesCacheSingleton__sset_cacheInterface(v: i64) -> i64 { CapturedBufferedImagesCacheSingleton__clinit(); if jexc != 0 { return 0; } CapturedBufferedImagesCacheSingleton__sv_cacheInterface = v; return v; }
 recursive fn CapturedBufferedImagesCacheSingleton__clinit() -> i64 {
-    if jexc != 0 || CapturedBufferedImagesCacheSingleton__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CapturedBufferedImagesCacheSingleton__sinit == 2 { return jr_noClassDef("CapturedBufferedImagesCacheSingleton"); }
+    if CapturedBufferedImagesCacheSingleton__sinit != 0 { return 0; }
     CapturedBufferedImagesCacheSingleton__sinit = 1;
+    CapturedBufferedImagesCacheSingleton__clinitBody();
+    if jexc != 0 { CapturedBufferedImagesCacheSingleton__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CapturedBufferedImagesCacheSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     CapturedBufferedImagesCacheSingleton__sv_cacheInterface = 0;

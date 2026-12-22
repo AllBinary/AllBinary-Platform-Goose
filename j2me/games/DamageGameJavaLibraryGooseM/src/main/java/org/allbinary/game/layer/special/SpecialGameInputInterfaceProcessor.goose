@@ -19,8 +19,15 @@
 // jfield SpecialGameInputInterfaceProcessor specialGameInputInterface
 var SpecialGameInputInterfaceProcessor__sinit: i64 = 0;
 recursive fn SpecialGameInputInterfaceProcessor__clinit() -> i64 {
-    if jexc != 0 || SpecialGameInputInterfaceProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialGameInputInterfaceProcessor__sinit == 2 { return jr_noClassDef("SpecialGameInputInterfaceProcessor"); }
+    if SpecialGameInputInterfaceProcessor__sinit != 0 { return 0; }
     SpecialGameInputInterfaceProcessor__sinit = 1;
+    SpecialGameInputInterfaceProcessor__clinitBody();
+    if jexc != 0 { SpecialGameInputInterfaceProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialGameInputInterfaceProcessor__clinitBody() -> i64 {
     GameInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass DownloadItemsTag extends TableTag
 var DownloadItemsTag__sinit: i64 = 0;
 recursive fn DownloadItemsTag__clinit() -> i64 {
-    if jexc != 0 || DownloadItemsTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DownloadItemsTag__sinit == 2 { return jr_noClassDef("DownloadItemsTag"); }
+    if DownloadItemsTag__sinit != 0 { return 0; }
     DownloadItemsTag__sinit = 1;
+    DownloadItemsTag__clinitBody();
+    if jexc != 0 { DownloadItemsTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DownloadItemsTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -56,7 +63,7 @@ recursive fn DownloadItemsTag__m_doStartTag_0(this: i64) -> i64 {
                 let jcond_N68375: i64 = jb(jm_getCommand_0(this) != 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N68375) {
-                    let jcond_N68408: i64 = jb(((jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0)) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0))) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(DownloadItemsTag__uget_commonStrings(this))) != 0))) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(DownloadItemsTag__uget_commonStrings(this))) != 0)));
+                    let jcond_N68408: i64 = jb(((jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0)) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_CREATE(DownloadItemsTag__uget_commonStrings(this))) != 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DROP(DownloadItemsTag__uget_commonStrings(this))) != 0)));
                     if jexc != 0 { break; }
                     if jt(jcond_N68408) {
                         var l_parentTag: i64 = jm_getParent_0(this);

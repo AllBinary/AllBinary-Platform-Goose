@@ -19,8 +19,15 @@
 // jfield HighScoresCanvasInputProcessor highScoresCanvas
 var HighScoresCanvasInputProcessor__sinit: i64 = 0;
 recursive fn HighScoresCanvasInputProcessor__clinit() -> i64 {
-    if jexc != 0 || HighScoresCanvasInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScoresCanvasInputProcessor__sinit == 2 { return jr_noClassDef("HighScoresCanvasInputProcessor"); }
+    if HighScoresCanvasInputProcessor__sinit != 0 { return 0; }
     HighScoresCanvasInputProcessor__sinit = 1;
+    HighScoresCanvasInputProcessor__clinitBody();
+    if jexc != 0 { HighScoresCanvasInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScoresCanvasInputProcessor__clinitBody() -> i64 {
     PlayerGameInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

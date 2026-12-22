@@ -19,8 +19,15 @@
 // jfield ImageUnifierProperties rows columns imageUnifierCell
 var ImageUnifierProperties__sinit: i64 = 0;
 recursive fn ImageUnifierProperties__clinit() -> i64 {
-    if jexc != 0 || ImageUnifierProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageUnifierProperties__sinit == 2 { return jr_noClassDef("ImageUnifierProperties"); }
+    if ImageUnifierProperties__sinit != 0 { return 0; }
     ImageUnifierProperties__sinit = 1;
+    ImageUnifierProperties__clinitBody();
+    if jexc != 0 { ImageUnifierProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageUnifierProperties__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

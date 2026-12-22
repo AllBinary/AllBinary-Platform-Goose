@@ -63,8 +63,15 @@ var ShippingAddressData__sv_TAX: i64 = 0;
 recursive fn ShippingAddressData__sget_TAX() -> i64 { ShippingAddressData__clinit(); return ShippingAddressData__sv_TAX; }
 recursive fn ShippingAddressData__sset_TAX(v: i64) -> i64 { ShippingAddressData__clinit(); if jexc != 0 { return 0; } ShippingAddressData__sv_TAX = v; return v; }
 recursive fn ShippingAddressData__clinit() -> i64 {
-    if jexc != 0 || ShippingAddressData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingAddressData__sinit == 2 { return jr_noClassDef("ShippingAddressData"); }
+    if ShippingAddressData__sinit != 0 { return 0; }
     ShippingAddressData__sinit = 1;
+    ShippingAddressData__clinitBody();
+    if jexc != 0 { ShippingAddressData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingAddressData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ShippingAddressData__sv_SETTOBILLINGADDRESS = jr_str("Set To Billing Address");

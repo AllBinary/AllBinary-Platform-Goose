@@ -19,8 +19,15 @@
 // jabstract HighScoresResultsListener setHighScoresArray_1
 var HighScoresResultsListener__sinit: i64 = 0;
 recursive fn HighScoresResultsListener__clinit() -> i64 {
-    if jexc != 0 || HighScoresResultsListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScoresResultsListener__sinit == 2 { return jr_noClassDef("HighScoresResultsListener"); }
+    if HighScoresResultsListener__sinit != 0 { return 0; }
     HighScoresResultsListener__sinit = 1;
+    HighScoresResultsListener__clinitBody();
+    if jexc != 0 { HighScoresResultsListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScoresResultsListener__clinitBody() -> i64 {
     return 0;
 }
 

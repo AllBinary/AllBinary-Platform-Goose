@@ -34,8 +34,15 @@ var GameSkillType__sv_TRANSPORT: i64 = 0;
 recursive fn GameSkillType__sget_TRANSPORT() -> i64 { GameSkillType__clinit(); return GameSkillType__sv_TRANSPORT; }
 recursive fn GameSkillType__sset_TRANSPORT(v: i64) -> i64 { GameSkillType__clinit(); if jexc != 0 { return 0; } GameSkillType__sv_TRANSPORT = v; return v; }
 recursive fn GameSkillType__clinit() -> i64 {
-    if jexc != 0 || GameSkillType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameSkillType__sinit == 2 { return jr_noClassDef("GameSkillType"); }
+    if GameSkillType__sinit != 0 { return 0; }
     GameSkillType__sinit = 1;
+    GameSkillType__clinitBody();
+    if jexc != 0 { GameSkillType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameSkillType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GameSkillType__new_1(jr_str("Mana")); if jexc != 0 { return 0; } GameSkillType__sv_MANA = jv; }

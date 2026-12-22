@@ -18,8 +18,15 @@
 // jclass HorizontalManeuverAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var HorizontalManeuverAIFactory__sinit: i64 = 0;
 recursive fn HorizontalManeuverAIFactory__clinit() -> i64 {
-    if jexc != 0 || HorizontalManeuverAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HorizontalManeuverAIFactory__sinit == 2 { return jr_noClassDef("HorizontalManeuverAIFactory"); }
+    if HorizontalManeuverAIFactory__sinit != 0 { return 0; }
     HorizontalManeuverAIFactory__sinit = 1;
+    HorizontalManeuverAIFactory__clinitBody();
+    if jexc != 0 { HorizontalManeuverAIFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HorizontalManeuverAIFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

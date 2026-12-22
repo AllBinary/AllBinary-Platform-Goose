@@ -19,8 +19,15 @@
 // jfield StoreFrontComponent logUtil newStoreFrontInterface
 var StoreFrontComponent__sinit: i64 = 0;
 recursive fn StoreFrontComponent__clinit() -> i64 {
-    if jexc != 0 || StoreFrontComponent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontComponent__sinit == 2 { return jr_noClassDef("StoreFrontComponent"); }
+    if StoreFrontComponent__sinit != 0 { return 0; }
     StoreFrontComponent__sinit = 1;
+    StoreFrontComponent__clinitBody();
+    if jexc != 0 { StoreFrontComponent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontComponent__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

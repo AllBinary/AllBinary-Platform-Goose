@@ -22,8 +22,15 @@ var ExceptionUtil__sv_instance: i64 = 0;
 recursive fn ExceptionUtil__sget_instance() -> i64 { ExceptionUtil__clinit(); return ExceptionUtil__sv_instance; }
 recursive fn ExceptionUtil__sset_instance(v: i64) -> i64 { ExceptionUtil__clinit(); if jexc != 0 { return 0; } ExceptionUtil__sv_instance = v; return v; }
 recursive fn ExceptionUtil__clinit() -> i64 {
-    if jexc != 0 || ExceptionUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ExceptionUtil__sinit == 2 { return jr_noClassDef("ExceptionUtil"); }
+    if ExceptionUtil__sinit != 0 { return 0; }
     ExceptionUtil__sinit = 1;
+    ExceptionUtil__clinitBody();
+    if jexc != 0 { ExceptionUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ExceptionUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ExceptionUtil__new_0(); if jexc != 0 { return 0; } ExceptionUtil__sv_instance = jv; }
@@ -60,13 +67,16 @@ recursive fn ExceptionUtil__new_0() -> i64 {
 recursive fn ExceptionUtil__m_getStackTrace_1__pO(this: i64, p_e: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_e: i64 = p_e;
-        var l_bs: i64 = ByteArrayOutputStream__new_0();
-        if jexc != 0 { return 0; }
-        jm_printStackTrace_0(l_e);
-        if jexc != 0 { return 0; }
-        var l_output: i64 = jm_toString_0(l_bs);
-        if jexc != 0 { return 0; }
-        return jr_newString1(l_output);
+        if jt(jb(l_e != 0)) {
+            var l_bs: i64 = ByteArrayOutputStream__new_0();
+            if jexc != 0 { return 0; }
+            jm_printStackTrace_0(l_e);
+            if jexc != 0 { return 0; }
+            var l_output: i64 = jm_toString_0(l_bs);
+            if jexc != 0 { return 0; }
+            return jr_newString1(l_output);
+        }
+        return ExceptionUtil__uget_NONE(this);
     return 0;
 }
 

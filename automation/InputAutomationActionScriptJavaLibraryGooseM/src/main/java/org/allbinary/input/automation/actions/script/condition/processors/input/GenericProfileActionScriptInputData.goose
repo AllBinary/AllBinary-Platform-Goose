@@ -27,8 +27,15 @@ var GenericProfileActionScriptInputData__sv_DELAY: i64 = 0;
 recursive fn GenericProfileActionScriptInputData__sget_DELAY() -> i64 { GenericProfileActionScriptInputData__clinit(); return GenericProfileActionScriptInputData__sv_DELAY; }
 recursive fn GenericProfileActionScriptInputData__sset_DELAY(v: i64) -> i64 { GenericProfileActionScriptInputData__clinit(); if jexc != 0 { return 0; } GenericProfileActionScriptInputData__sv_DELAY = v; return v; }
 recursive fn GenericProfileActionScriptInputData__clinit() -> i64 {
-    if jexc != 0 || GenericProfileActionScriptInputData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericProfileActionScriptInputData__sinit == 2 { return jr_noClassDef("GenericProfileActionScriptInputData"); }
+    if GenericProfileActionScriptInputData__sinit != 0 { return 0; }
     GenericProfileActionScriptInputData__sinit = 1;
+    GenericProfileActionScriptInputData__clinitBody();
+    if jexc != 0 { GenericProfileActionScriptInputData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericProfileActionScriptInputData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     GenericProfileActionScriptInputData__sv_NAME = jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_INPUT_NAME");

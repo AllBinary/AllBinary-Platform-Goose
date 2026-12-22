@@ -19,8 +19,15 @@
 // jfield CaptureWorkerUtil logUtil
 var CaptureWorkerUtil__sinit: i64 = 0;
 recursive fn CaptureWorkerUtil__clinit() -> i64 {
-    if jexc != 0 || CaptureWorkerUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CaptureWorkerUtil__sinit == 2 { return jr_noClassDef("CaptureWorkerUtil"); }
+    if CaptureWorkerUtil__sinit != 0 { return 0; }
     CaptureWorkerUtil__sinit = 1;
+    CaptureWorkerUtil__clinitBody();
+    if jexc != 0 { CaptureWorkerUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CaptureWorkerUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

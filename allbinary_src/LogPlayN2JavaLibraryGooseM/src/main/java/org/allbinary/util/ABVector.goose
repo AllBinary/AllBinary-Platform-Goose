@@ -18,8 +18,15 @@
 // jclass ABVector extends Vector
 var ABVector__sinit: i64 = 0;
 recursive fn ABVector__clinit() -> i64 {
-    if jexc != 0 || ABVector__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ABVector__sinit == 2 { return jr_noClassDef("ABVector"); }
+    if ABVector__sinit != 0 { return 0; }
     ABVector__sinit = 1;
+    ABVector__clinitBody();
+    if jexc != 0 { ABVector__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ABVector__clinitBody() -> i64 {
     Vector__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -165,7 +172,7 @@ recursive fn ABVector__m_add_1__pO(this: i64, p_element: i64) -> i64 {
 recursive fn ABVector__m_remove_1__pO(this: i64, p_obj: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_obj: i64 = p_obj;
-        return Vector__m_remove_1__hO(this, l_obj);
+        return Vector__m_remove_1__hO__xAny(this, l_obj);
     return 0;
 }
 recursive fn ABVector__m_add_2__pIO(this: i64, p_index: i64, p_element: i64) -> i64 {
@@ -179,7 +186,7 @@ recursive fn ABVector__m_add_2__pIO(this: i64, p_index: i64, p_element: i64) -> 
 recursive fn ABVector__m_remove_1__pI(this: i64, p_index: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
-        return Vector__m_remove_1__hI(this, l_index);
+        return Vector__m_remove_1__hI__xint(this, l_index);
     return 0;
 }
 recursive fn ABVector__m_clear_0(this: i64) -> i64 {

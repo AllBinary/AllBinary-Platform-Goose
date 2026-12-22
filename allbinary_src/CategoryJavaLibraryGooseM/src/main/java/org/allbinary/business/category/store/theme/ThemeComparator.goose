@@ -18,8 +18,15 @@
 // jclass ThemeComparator extends Object implements Comparator
 var ThemeComparator__sinit: i64 = 0;
 recursive fn ThemeComparator__clinit() -> i64 {
-    if jexc != 0 || ThemeComparator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ThemeComparator__sinit == 2 { return jr_noClassDef("ThemeComparator"); }
+    if ThemeComparator__sinit != 0 { return 0; }
     ThemeComparator__sinit = 1;
+    ThemeComparator__clinitBody();
+    if jexc != 0 { ThemeComparator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ThemeComparator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -49,7 +56,7 @@ recursive fn ThemeComparator__m_compare_2__pOO(this: i64, p_anyType: i64, p_obje
     var l_object2: i64 = p_object2;
         var l_string: i64 = l_anyType;
         var l_string2: i64 = l_object2;
-        return jm_compareTo_1__hS(l_string, l_string2);
+        return jm_compareTo_1__hS__xString(l_string, l_string2);
     return 0;
 }
 

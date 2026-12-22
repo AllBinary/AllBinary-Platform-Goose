@@ -22,8 +22,15 @@ var TimeData__sv_instance: i64 = 0;
 recursive fn TimeData__sget_instance() -> i64 { TimeData__clinit(); return TimeData__sv_instance; }
 recursive fn TimeData__sset_instance(v: i64) -> i64 { TimeData__clinit(); if jexc != 0 { return 0; } TimeData__sv_instance = v; return v; }
 recursive fn TimeData__clinit() -> i64 {
-    if jexc != 0 || TimeData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimeData__sinit == 2 { return jr_noClassDef("TimeData"); }
+    if TimeData__sinit != 0 { return 0; }
     TimeData__sinit = 1;
+    TimeData__clinitBody();
+    if jexc != 0 { TimeData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimeData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TimeData__new_0(); if jexc != 0 { return 0; } TimeData__sv_instance = jv; }

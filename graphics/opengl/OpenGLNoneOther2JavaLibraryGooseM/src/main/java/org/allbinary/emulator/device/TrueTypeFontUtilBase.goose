@@ -18,8 +18,15 @@
 // jclass TrueTypeFontUtilBase extends Object
 var TrueTypeFontUtilBase__sinit: i64 = 0;
 recursive fn TrueTypeFontUtilBase__clinit() -> i64 {
-    if jexc != 0 || TrueTypeFontUtilBase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TrueTypeFontUtilBase__sinit == 2 { return jr_noClassDef("TrueTypeFontUtilBase"); }
+    if TrueTypeFontUtilBase__sinit != 0 { return 0; }
     TrueTypeFontUtilBase__sinit = 1;
+    TrueTypeFontUtilBase__clinitBody();
+    if jexc != 0 { TrueTypeFontUtilBase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TrueTypeFontUtilBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

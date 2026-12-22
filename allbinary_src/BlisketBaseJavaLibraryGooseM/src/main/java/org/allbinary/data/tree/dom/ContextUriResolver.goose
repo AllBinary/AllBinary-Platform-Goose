@@ -19,8 +19,15 @@
 // jfield ContextUriResolver logUtil uriResolverStrings basicURIResolver
 var ContextUriResolver__sinit: i64 = 0;
 recursive fn ContextUriResolver__clinit() -> i64 {
-    if jexc != 0 || ContextUriResolver__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ContextUriResolver__sinit == 2 { return jr_noClassDef("ContextUriResolver"); }
+    if ContextUriResolver__sinit != 0 { return 0; }
     ContextUriResolver__sinit = 1;
+    ContextUriResolver__clinitBody();
+    if jexc != 0 { ContextUriResolver__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ContextUriResolver__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

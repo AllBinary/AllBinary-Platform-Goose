@@ -19,8 +19,15 @@
 // jfield ScrollSelectionFormTempHorizontalDx scrollSelectionForm
 var ScrollSelectionFormTempHorizontalDx__sinit: i64 = 0;
 recursive fn ScrollSelectionFormTempHorizontalDx__clinit() -> i64 {
-    if jexc != 0 || ScrollSelectionFormTempHorizontalDx__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScrollSelectionFormTempHorizontalDx__sinit == 2 { return jr_noClassDef("ScrollSelectionFormTempHorizontalDx"); }
+    if ScrollSelectionFormTempHorizontalDx__sinit != 0 { return 0; }
     ScrollSelectionFormTempHorizontalDx__sinit = 1;
+    ScrollSelectionFormTempHorizontalDx__clinitBody();
+    if jexc != 0 { ScrollSelectionFormTempHorizontalDx__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScrollSelectionFormTempHorizontalDx__clinitBody() -> i64 {
     ItemIndexDx__clinit();
     if jexc != 0 { return 0; }
     return 0;

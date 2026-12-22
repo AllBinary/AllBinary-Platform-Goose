@@ -19,8 +19,15 @@
 // jfield RTSLayerTextAnimation image text myFontProcessor fontHeight
 var RTSLayerTextAnimation__sinit: i64 = 0;
 recursive fn RTSLayerTextAnimation__clinit() -> i64 {
-    if jexc != 0 || RTSLayerTextAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RTSLayerTextAnimation__sinit == 2 { return jr_noClassDef("RTSLayerTextAnimation"); }
+    if RTSLayerTextAnimation__sinit != 0 { return 0; }
     RTSLayerTextAnimation__sinit = 1;
+    RTSLayerTextAnimation__clinitBody();
+    if jexc != 0 { RTSLayerTextAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RTSLayerTextAnimation__clinitBody() -> i64 {
     Animation__clinit();
     if jexc != 0 { return 0; }
     return 0;

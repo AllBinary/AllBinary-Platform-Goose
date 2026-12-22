@@ -19,8 +19,15 @@
 // jfield EmulatorCustomRenderer logUtil commonStrings renderStrings
 var EmulatorCustomRenderer__sinit: i64 = 0;
 recursive fn EmulatorCustomRenderer__clinit() -> i64 {
-    if jexc != 0 || EmulatorCustomRenderer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EmulatorCustomRenderer__sinit == 2 { return jr_noClassDef("EmulatorCustomRenderer"); }
+    if EmulatorCustomRenderer__sinit != 0 { return 0; }
     EmulatorCustomRenderer__sinit = 1;
+    EmulatorCustomRenderer__clinitBody();
+    if jexc != 0 { EmulatorCustomRenderer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EmulatorCustomRenderer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -62,10 +69,10 @@ recursive fn EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO(this: i64, p_gl: 
             loop {
                 var l_WAIT_FOR_EMULATOR: i64 = jr_str("Waiting on Emulator Initialization");
                 loop {
-                    let jcond_N71509: i64 = jnot(jm_isInitEmulator_0(l_initEmulatorFactory)); if jexc != 0 || !jt(jcond_N71509) { break; }
+                    let jcond_N71510: i64 = jnot(jm_isInitEmulator_0(l_initEmulatorFactory)); if jexc != 0 || !jt(jcond_N71510) { break; }
                     PreLogUtil__s_put_3__hSOS(l_WAIT_FOR_EMULATOR, this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)));
                     if jexc != 0 { break; }
-                    Thread__s_sleep_1__hI(180);
+                    Thread__s_sleep_1__hI__xlong(180);
                     if jexc != 0 { break; }
                 }
                 if jexc != 0 { break; }

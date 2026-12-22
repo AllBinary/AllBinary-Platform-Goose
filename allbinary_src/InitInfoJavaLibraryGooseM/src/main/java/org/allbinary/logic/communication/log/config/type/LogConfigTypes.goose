@@ -24,8 +24,15 @@ var LogConfigTypes__sv_LOGGING: i64 = 0;
 recursive fn LogConfigTypes__sget_LOGGING() -> i64 { LogConfigTypes__clinit(); return LogConfigTypes__sv_LOGGING; }
 recursive fn LogConfigTypes__sset_LOGGING(v: i64) -> i64 { LogConfigTypes__clinit(); if jexc != 0 { return 0; } LogConfigTypes__sv_LOGGING = v; return v; }
 recursive fn LogConfigTypes__clinit() -> i64 {
-    if jexc != 0 || LogConfigTypes__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogConfigTypes__sinit == 2 { return jr_noClassDef("LogConfigTypes"); }
+    if LogConfigTypes__sinit != 0 { return 0; }
     LogConfigTypes__sinit = 1;
+    LogConfigTypes__clinitBody();
+    if jexc != 0 { LogConfigTypes__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogConfigTypes__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION = jr_str("in JSP Not In Function");
@@ -114,7 +121,7 @@ recursive fn LogConfigTypes__s_getInstance_1__pO(p_node: i64) -> i64 {
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_logConfigType, jm_get_1__hI(l_availableLogConfigTypes, l_index));
             if jexc != 0 { break; }
-            let jcond_N70598: i64 = jb(jm_compareTo_1__hS(jm_getName_0(l_logConfigType), l_name) == 0);
+            let jcond_N70598: i64 = jb(jm_compareTo_1__hS__xString(jm_getName_0(l_logConfigType), l_name) == 0);
             if jexc != 0 { break; }
             if jt(jcond_N70598) {
                 return l_logConfigType;

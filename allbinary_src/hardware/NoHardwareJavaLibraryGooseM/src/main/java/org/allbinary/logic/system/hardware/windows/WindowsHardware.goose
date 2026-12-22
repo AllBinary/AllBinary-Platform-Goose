@@ -18,8 +18,15 @@
 // jclass WindowsHardware extends Object implements HardwareInterface
 var WindowsHardware__sinit: i64 = 0;
 recursive fn WindowsHardware__clinit() -> i64 {
-    if jexc != 0 || WindowsHardware__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WindowsHardware__sinit == 2 { return jr_noClassDef("WindowsHardware"); }
+    if WindowsHardware__sinit != 0 { return 0; }
     WindowsHardware__sinit = 1;
+    WindowsHardware__clinitBody();
+    if jexc != 0 { WindowsHardware__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WindowsHardware__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

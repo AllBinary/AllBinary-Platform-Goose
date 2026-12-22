@@ -18,8 +18,15 @@
 // jclass WorkflowEditorWebStoreAdminUser extends User
 var WorkflowEditorWebStoreAdminUser__sinit: i64 = 0;
 recursive fn WorkflowEditorWebStoreAdminUser__clinit() -> i64 {
-    if jexc != 0 || WorkflowEditorWebStoreAdminUser__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkflowEditorWebStoreAdminUser__sinit == 2 { return jr_noClassDef("WorkflowEditorWebStoreAdminUser"); }
+    if WorkflowEditorWebStoreAdminUser__sinit != 0 { return 0; }
     WorkflowEditorWebStoreAdminUser__sinit = 1;
+    WorkflowEditorWebStoreAdminUser__clinitBody();
+    if jexc != 0 { WorkflowEditorWebStoreAdminUser__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkflowEditorWebStoreAdminUser__clinitBody() -> i64 {
     User__clinit();
     if jexc != 0 { return 0; }
     return 0;

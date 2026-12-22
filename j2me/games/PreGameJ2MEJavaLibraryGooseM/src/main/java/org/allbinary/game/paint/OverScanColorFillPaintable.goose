@@ -18,8 +18,15 @@
 // jclass OverScanColorFillPaintable extends ColorFillPaintable
 var OverScanColorFillPaintable__sinit: i64 = 0;
 recursive fn OverScanColorFillPaintable__clinit() -> i64 {
-    if jexc != 0 || OverScanColorFillPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OverScanColorFillPaintable__sinit == 2 { return jr_noClassDef("OverScanColorFillPaintable"); }
+    if OverScanColorFillPaintable__sinit != 0 { return 0; }
     OverScanColorFillPaintable__sinit = 1;
+    OverScanColorFillPaintable__clinitBody();
+    if jexc != 0 { OverScanColorFillPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OverScanColorFillPaintable__clinitBody() -> i64 {
     ColorFillPaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

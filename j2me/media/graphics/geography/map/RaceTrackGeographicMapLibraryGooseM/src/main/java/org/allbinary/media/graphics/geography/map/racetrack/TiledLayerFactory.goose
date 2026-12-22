@@ -18,8 +18,15 @@
 // jclass TiledLayerFactory extends Object
 var TiledLayerFactory__sinit: i64 = 0;
 recursive fn TiledLayerFactory__clinit() -> i64 {
-    if jexc != 0 || TiledLayerFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TiledLayerFactory__sinit == 2 { return jr_noClassDef("TiledLayerFactory"); }
+    if TiledLayerFactory__sinit != 0 { return 0; }
     TiledLayerFactory__sinit = 1;
+    TiledLayerFactory__clinitBody();
+    if jexc != 0 { TiledLayerFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TiledLayerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

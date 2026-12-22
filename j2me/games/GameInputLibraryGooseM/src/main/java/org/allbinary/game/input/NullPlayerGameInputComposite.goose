@@ -21,8 +21,15 @@ var NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE: i64 = 0;
 recursive fn NullPlayerGameInputComposite__sget_NULL_PLAYER_GAME_INPUT_COMPOSITE() -> i64 { NullPlayerGameInputComposite__clinit(); return NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE; }
 recursive fn NullPlayerGameInputComposite__sset_NULL_PLAYER_GAME_INPUT_COMPOSITE(v: i64) -> i64 { NullPlayerGameInputComposite__clinit(); if jexc != 0 { return 0; } NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE = v; return v; }
 recursive fn NullPlayerGameInputComposite__clinit() -> i64 {
-    if jexc != 0 || NullPlayerGameInputComposite__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullPlayerGameInputComposite__sinit == 2 { return jr_noClassDef("NullPlayerGameInputComposite"); }
+    if NullPlayerGameInputComposite__sinit != 0 { return 0; }
     NullPlayerGameInputComposite__sinit = 1;
+    NullPlayerGameInputComposite__clinitBody();
+    if jexc != 0 { NullPlayerGameInputComposite__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullPlayerGameInputComposite__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullPlayerGameInputComposite__new_0(); if jexc != 0 { return 0; } NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE = jv; }

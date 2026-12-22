@@ -21,8 +21,15 @@ var VirtualKeyboardFactory__sv_virtualKeyboard: i64 = 0;
 recursive fn VirtualKeyboardFactory__sget_virtualKeyboard() -> i64 { VirtualKeyboardFactory__clinit(); return VirtualKeyboardFactory__sv_virtualKeyboard; }
 recursive fn VirtualKeyboardFactory__sset_virtualKeyboard(v: i64) -> i64 { VirtualKeyboardFactory__clinit(); if jexc != 0 { return 0; } VirtualKeyboardFactory__sv_virtualKeyboard = v; return v; }
 recursive fn VirtualKeyboardFactory__clinit() -> i64 {
-    if jexc != 0 || VirtualKeyboardFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VirtualKeyboardFactory__sinit == 2 { return jr_noClassDef("VirtualKeyboardFactory"); }
+    if VirtualKeyboardFactory__sinit != 0 { return 0; }
     VirtualKeyboardFactory__sinit = 1;
+    VirtualKeyboardFactory__clinitBody();
+    if jexc != 0 { VirtualKeyboardFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VirtualKeyboardFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = VirtualKeyboard__sget_NULL_VIRTUAL_KEYBOARD(); if jexc != 0 { return 0; } VirtualKeyboardFactory__sv_virtualKeyboard = jv; }

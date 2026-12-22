@@ -19,8 +19,15 @@
 // jabstract AllBinarySensorListener onSensorChange_0
 var AllBinarySensorListener__sinit: i64 = 0;
 recursive fn AllBinarySensorListener__clinit() -> i64 {
-    if jexc != 0 || AllBinarySensorListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinarySensorListener__sinit == 2 { return jr_noClassDef("AllBinarySensorListener"); }
+    if AllBinarySensorListener__sinit != 0 { return 0; }
     AllBinarySensorListener__sinit = 1;
+    AllBinarySensorListener__clinitBody();
+    if jexc != 0 { AllBinarySensorListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinarySensorListener__clinitBody() -> i64 {
     return 0;
 }
 

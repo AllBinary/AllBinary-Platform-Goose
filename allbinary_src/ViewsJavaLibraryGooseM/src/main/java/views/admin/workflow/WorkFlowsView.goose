@@ -19,8 +19,15 @@
 // jfield WorkFlowsView logUtil workFlowsVector
 var WorkFlowsView__sinit: i64 = 0;
 recursive fn WorkFlowsView__clinit() -> i64 {
-    if jexc != 0 || WorkFlowsView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkFlowsView__sinit == 2 { return jr_noClassDef("WorkFlowsView"); }
+    if WorkFlowsView__sinit != 0 { return 0; }
     WorkFlowsView__sinit = 1;
+    WorkFlowsView__clinitBody();
+    if jexc != 0 { WorkFlowsView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkFlowsView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield HelpPaintable displayInfo updateMyFontProcessor myFontProcessor anchor title inputInfo basicColor titleBeginWidth beginWidthArray charHeight
 var HelpPaintable__sinit: i64 = 0;
 recursive fn HelpPaintable__clinit() -> i64 {
-    if jexc != 0 || HelpPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HelpPaintable__sinit == 2 { return jr_noClassDef("HelpPaintable"); }
+    if HelpPaintable__sinit != 0 { return 0; }
     HelpPaintable__sinit = 1;
+    HelpPaintable__clinitBody();
+    if jexc != 0 { HelpPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HelpPaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

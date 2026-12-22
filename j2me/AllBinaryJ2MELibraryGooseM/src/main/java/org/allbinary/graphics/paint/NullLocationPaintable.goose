@@ -21,8 +21,15 @@ var NullLocationPaintable__sv_instanceC: i64 = 0;
 recursive fn NullLocationPaintable__sget_instanceC() -> i64 { NullLocationPaintable__clinit(); return NullLocationPaintable__sv_instanceC; }
 recursive fn NullLocationPaintable__sset_instanceC(v: i64) -> i64 { NullLocationPaintable__clinit(); if jexc != 0 { return 0; } NullLocationPaintable__sv_instanceC = v; return v; }
 recursive fn NullLocationPaintable__clinit() -> i64 {
-    if jexc != 0 || NullLocationPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullLocationPaintable__sinit == 2 { return jr_noClassDef("NullLocationPaintable"); }
+    if NullLocationPaintable__sinit != 0 { return 0; }
     NullLocationPaintable__sinit = 1;
+    NullLocationPaintable__clinitBody();
+    if jexc != 0 { NullLocationPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullLocationPaintable__clinitBody() -> i64 {
     LocationPaintable__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullLocationPaintable__new_0(); if jexc != 0 { return 0; } NullLocationPaintable__sv_instanceC = jv; }

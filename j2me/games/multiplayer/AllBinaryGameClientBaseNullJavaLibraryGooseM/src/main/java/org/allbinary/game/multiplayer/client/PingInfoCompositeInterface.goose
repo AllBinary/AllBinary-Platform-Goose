@@ -19,8 +19,15 @@
 // jabstract PingInfoCompositeInterface setPingInfo_1
 var PingInfoCompositeInterface__sinit: i64 = 0;
 recursive fn PingInfoCompositeInterface__clinit() -> i64 {
-    if jexc != 0 || PingInfoCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PingInfoCompositeInterface__sinit == 2 { return jr_noClassDef("PingInfoCompositeInterface"); }
+    if PingInfoCompositeInterface__sinit != 0 { return 0; }
     PingInfoCompositeInterface__sinit = 1;
+    PingInfoCompositeInterface__clinitBody();
+    if jexc != 0 { PingInfoCompositeInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PingInfoCompositeInterface__clinitBody() -> i64 {
     return 0;
 }
 

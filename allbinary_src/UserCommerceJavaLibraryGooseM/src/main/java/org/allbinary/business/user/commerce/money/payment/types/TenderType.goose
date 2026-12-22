@@ -19,8 +19,15 @@
 // jfield TenderType name
 var TenderType__sinit: i64 = 0;
 recursive fn TenderType__clinit() -> i64 {
-    if jexc != 0 || TenderType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TenderType__sinit == 2 { return jr_noClassDef("TenderType"); }
+    if TenderType__sinit != 0 { return 0; }
     TenderType__sinit = 1;
+    TenderType__clinitBody();
+    if jexc != 0 { TenderType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TenderType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -49,7 +56,7 @@ recursive fn TenderType__new_1(p_name: i64) -> i64 {
 recursive fn TenderType__m_isEqual_1__pO(this: i64, p_tenderType: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_tenderType: i64 = p_tenderType;
-        let jcond_N66004: i64 = jb(jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_tenderType)) == 0);
+        let jcond_N66004: i64 = jb(jm_compareTo_1__hS__xString(jm_toString_0(this), jm_toString_0(l_tenderType)) == 0);
         if jexc != 0 { return 0; }
         if jt(jcond_N66004) {
             return 1;

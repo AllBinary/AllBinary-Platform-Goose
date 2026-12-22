@@ -24,8 +24,15 @@ var PermissionItemsHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn PermissionItemsHelperFactory__sget_FACTORYNAME() -> i64 { PermissionItemsHelperFactory__clinit(); return PermissionItemsHelperFactory__sv_FACTORYNAME; }
 recursive fn PermissionItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { PermissionItemsHelperFactory__clinit(); if jexc != 0 { return 0; } PermissionItemsHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn PermissionItemsHelperFactory__clinit() -> i64 {
-    if jexc != 0 || PermissionItemsHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PermissionItemsHelperFactory__sinit == 2 { return jr_noClassDef("PermissionItemsHelperFactory"); }
+    if PermissionItemsHelperFactory__sinit != 0 { return 0; }
     PermissionItemsHelperFactory__sinit = 1;
+    PermissionItemsHelperFactory__clinitBody();
+    if jexc != 0 { PermissionItemsHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PermissionItemsHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     PermissionItemsHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.PermissionItemsHelper");

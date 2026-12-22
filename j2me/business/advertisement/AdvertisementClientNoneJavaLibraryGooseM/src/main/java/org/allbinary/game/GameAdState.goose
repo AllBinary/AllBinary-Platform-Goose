@@ -18,8 +18,15 @@
 // jclass GameAdState extends GameAdStateBase implements VirtualKeyboardEventListenerInterface
 var GameAdState__sinit: i64 = 0;
 recursive fn GameAdState__clinit() -> i64 {
-    if jexc != 0 || GameAdState__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameAdState__sinit == 2 { return jr_noClassDef("GameAdState"); }
+    if GameAdState__sinit != 0 { return 0; }
     GameAdState__sinit = 1;
+    GameAdState__clinitBody();
+    if jexc != 0 { GameAdState__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameAdState__clinitBody() -> i64 {
     GameAdStateBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

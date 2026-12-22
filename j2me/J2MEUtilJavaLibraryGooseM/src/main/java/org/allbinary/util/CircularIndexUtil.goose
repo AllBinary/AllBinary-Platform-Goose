@@ -22,8 +22,15 @@ var CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL: i64 = 0;
 recursive fn CircularIndexUtil__sget_NULL_CIRCULAR_INDEX_UTIL() -> i64 { CircularIndexUtil__clinit(); return CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL; }
 recursive fn CircularIndexUtil__sset_NULL_CIRCULAR_INDEX_UTIL(v: i64) -> i64 { CircularIndexUtil__clinit(); if jexc != 0 { return 0; } CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL = v; return v; }
 recursive fn CircularIndexUtil__clinit() -> i64 {
-    if jexc != 0 || CircularIndexUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CircularIndexUtil__sinit == 2 { return jr_noClassDef("CircularIndexUtil"); }
+    if CircularIndexUtil__sinit != 0 { return 0; }
     CircularIndexUtil__sinit = 1;
+    CircularIndexUtil__clinitBody();
+    if jexc != 0 { CircularIndexUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CircularIndexUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CircularIndexUtil__new_2(0, 0); if jexc != 0 { return 0; } CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL = jv; }

@@ -14,8 +14,15 @@ var JTreeInterfaceFactory__sv_instance: i64 = 0;
 recursive fn JTreeInterfaceFactory__sget_instance() -> i64 { JTreeInterfaceFactory__clinit(); return JTreeInterfaceFactory__sv_instance; }
 recursive fn JTreeInterfaceFactory__sset_instance(v: i64) -> i64 { JTreeInterfaceFactory__clinit(); if jexc != 0 { return 0; } JTreeInterfaceFactory__sv_instance = v; return v; }
 recursive fn JTreeInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || JTreeInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if JTreeInterfaceFactory__sinit == 2 { return jr_noClassDef("JTreeInterfaceFactory"); }
+    if JTreeInterfaceFactory__sinit != 0 { return 0; }
     JTreeInterfaceFactory__sinit = 1;
+    JTreeInterfaceFactory__clinitBody();
+    if jexc != 0 { JTreeInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn JTreeInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = JTreeInterfaceFactory__new_0(); if jexc != 0 { return 0; } JTreeInterfaceFactory__sv_instance = jv; }

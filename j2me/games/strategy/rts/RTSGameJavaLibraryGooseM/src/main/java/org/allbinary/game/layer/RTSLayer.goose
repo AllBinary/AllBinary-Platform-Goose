@@ -28,8 +28,15 @@ var RTSLayer__sv_SECONDARY_INDEX: i64 = 0;
 recursive fn RTSLayer__sget_SECONDARY_INDEX() -> i64 { RTSLayer__clinit(); return RTSLayer__sv_SECONDARY_INDEX; }
 recursive fn RTSLayer__sset_SECONDARY_INDEX(v: i64) -> i64 { RTSLayer__clinit(); if jexc != 0 { return 0; } RTSLayer__sv_SECONDARY_INDEX = v; return v; }
 recursive fn RTSLayer__clinit() -> i64 {
-    if jexc != 0 || RTSLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RTSLayer__sinit == 2 { return jr_noClassDef("RTSLayer"); }
+    if RTSLayer__sinit != 0 { return 0; }
     RTSLayer__sinit = 1;
+    RTSLayer__clinitBody();
+    if jexc != 0 { RTSLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RTSLayer__clinitBody() -> i64 {
     MultiPlayerGameLayer__clinit();
     if jexc != 0 { return 0; }
     RTSLayer__sv_id = 0;
@@ -232,9 +239,9 @@ recursive fn RTSLayer__m_processTick_1__pO(this: i64, p_allBinaryLayerManager: i
     if jexc != 0 { return 0; }
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
         loop {
-            let jcond_N90948: i64 = jm_isCompleted_0(this);
+            let jcond_N90970: i64 = jm_isCompleted_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N90948) {
+            if jt(jcond_N90970) {
                 jm_processBuiltTick_1__hO(this, l_allBinaryLayerManager);
                 if jexc != 0 { break; }
             } else {
@@ -320,9 +327,9 @@ recursive fn RTSLayer__m_isCompleted_0(this: i64) -> i64 {
 }
 recursive fn RTSLayer__m_build_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N92147: i64 = jm_isTimeTNT_0(RTSLayer__uget_buildFrameTimeHelper(this));
+        let jcond_N92169: i64 = jm_isTimeTNT_0(RTSLayer__uget_buildFrameTimeHelper(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N92147) {
+        if jt(jcond_N92169) {
             RTSLayer__uset_animationInterface(this, RTSLayer__uget_buildAnimationInterface(this));
             jm_nextFrame_0(RTSLayer__uget_verticleBuildAnimationInterface(this));
             if jexc != 0 { return 0; }
@@ -356,9 +363,9 @@ recursive fn RTSLayer__m_getUpgradeCost_0(this: i64) -> i64 {
 }
 recursive fn RTSLayer__m_isUpgradeable_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N92662: i64 = jb(jm_getLevel_0(this) < jm_getMaxLevel_0(this));
+        let jcond_N92684: i64 = jb(jm_getLevel_0(this) < jm_getMaxLevel_0(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N92662) {
+        if jt(jcond_N92684) {
             return 1;
         } else {
             return 0;
@@ -367,9 +374,9 @@ recursive fn RTSLayer__m_isUpgradeable_0(this: i64) -> i64 {
 }
 recursive fn RTSLayer__m_isDowngradeable_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N92770: i64 = jb(jm_getLevel_0(this) > 1);
+        let jcond_N92792: i64 = jb(jm_getLevel_0(this) > 1);
         if jexc != 0 { return 0; }
-        if jt(jcond_N92770) {
+        if jt(jcond_N92792) {
             return 1;
         } else {
             return 0;
@@ -462,9 +469,9 @@ recursive fn RTSLayer__m_setDestroyed_1__pZ(this: i64, p_destroyed: i64) -> i64 
     if jexc != 0 { return 0; }
     var l_destroyed: i64 = p_destroyed;
         RTSLayer__uset_destroyed(this, l_destroyed);
-        let jcond_N94066: i64 = jm_isDestroyed_0(this);
+        let jcond_N94088: i64 = jm_isDestroyed_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N94066) {
+        if jt(jcond_N94088) {
             jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), this);
             if jexc != 0 { return 0; }
             jm_removeListener_1__hO(ViewPositionEventHandler__s_getInstance_0(), this);
@@ -635,9 +642,9 @@ recursive fn RTSLayer__s_isRTSLayer_1__pO(p_layerInterface: i64) -> i64 {
     RTSLayer__clinit();
     if jexc != 0 { return 0; }
     var l_layerInterface: i64 = p_layerInterface;
-        let jcond_N96033: i64 = jb(jt(jb(jm_getType_0(l_layerInterface) >= RTSLayer__s_getMinStaticType_0())) && jt(jb(jm_getType_0(l_layerInterface) <= RTSLayer__s_getMaxStaticType_0())));
+        let jcond_N96055: i64 = jb(jt(jb(jm_getType_0(l_layerInterface) >= RTSLayer__s_getMinStaticType_0())) && jt(jb(jm_getType_0(l_layerInterface) <= RTSLayer__s_getMaxStaticType_0())));
         if jexc != 0 { return 0; }
-        if jt(jcond_N96033) {
+        if jt(jcond_N96055) {
             return 1;
         }
         return 0;

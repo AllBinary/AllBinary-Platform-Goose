@@ -18,8 +18,15 @@
 // jclass PaymentException extends Exception
 var PaymentException__sinit: i64 = 0;
 recursive fn PaymentException__clinit() -> i64 {
-    if jexc != 0 || PaymentException__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentException__sinit == 2 { return jr_noClassDef("PaymentException"); }
+    if PaymentException__sinit != 0 { return 0; }
     PaymentException__sinit = 1;
+    PaymentException__clinitBody();
+    if jexc != 0 { PaymentException__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentException__clinitBody() -> i64 {
     Exception__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass CompoundIndexedAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
 var CompoundIndexedAnimationInterfaceFactory__sinit: i64 = 0;
 recursive fn CompoundIndexedAnimationInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || CompoundIndexedAnimationInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CompoundIndexedAnimationInterfaceFactory__sinit == 2 { return jr_noClassDef("CompoundIndexedAnimationInterfaceFactory"); }
+    if CompoundIndexedAnimationInterfaceFactory__sinit != 0 { return 0; }
     CompoundIndexedAnimationInterfaceFactory__sinit = 1;
+    CompoundIndexedAnimationInterfaceFactory__clinitBody();
+    if jexc != 0 { CompoundIndexedAnimationInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CompoundIndexedAnimationInterfaceFactory__clinitBody() -> i64 {
     CompoundAnimationInterfaceFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

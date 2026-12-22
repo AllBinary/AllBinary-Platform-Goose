@@ -21,8 +21,15 @@ var BaseImageLoadingProcessor__sv_instance: i64 = 0;
 recursive fn BaseImageLoadingProcessor__sget_instance() -> i64 { BaseImageLoadingProcessor__clinit(); return BaseImageLoadingProcessor__sv_instance; }
 recursive fn BaseImageLoadingProcessor__sset_instance(v: i64) -> i64 { BaseImageLoadingProcessor__clinit(); if jexc != 0 { return 0; } BaseImageLoadingProcessor__sv_instance = v; return v; }
 recursive fn BaseImageLoadingProcessor__clinit() -> i64 {
-    if jexc != 0 || BaseImageLoadingProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseImageLoadingProcessor__sinit == 2 { return jr_noClassDef("BaseImageLoadingProcessor"); }
+    if BaseImageLoadingProcessor__sinit != 0 { return 0; }
     BaseImageLoadingProcessor__sinit = 1;
+    BaseImageLoadingProcessor__clinitBody();
+    if jexc != 0 { BaseImageLoadingProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseImageLoadingProcessor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BaseImageLoadingProcessor__new_0(); if jexc != 0 { return 0; } BaseImageLoadingProcessor__sv_instance = jv; }

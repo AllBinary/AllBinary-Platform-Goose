@@ -19,8 +19,15 @@
 // jabstract ResizableListenerInterface onResizable_1
 var ResizableListenerInterface__sinit: i64 = 0;
 recursive fn ResizableListenerInterface__clinit() -> i64 {
-    if jexc != 0 || ResizableListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ResizableListenerInterface__sinit == 2 { return jr_noClassDef("ResizableListenerInterface"); }
+    if ResizableListenerInterface__sinit != 0 { return 0; }
     ResizableListenerInterface__sinit = 1;
+    ResizableListenerInterface__clinitBody();
+    if jexc != 0 { ResizableListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ResizableListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

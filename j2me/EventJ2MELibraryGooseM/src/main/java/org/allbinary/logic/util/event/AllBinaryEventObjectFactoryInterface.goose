@@ -19,8 +19,15 @@
 // jabstract AllBinaryEventObjectFactoryInterface getInstance_0
 var AllBinaryEventObjectFactoryInterface__sinit: i64 = 0;
 recursive fn AllBinaryEventObjectFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || AllBinaryEventObjectFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryEventObjectFactoryInterface__sinit == 2 { return jr_noClassDef("AllBinaryEventObjectFactoryInterface"); }
+    if AllBinaryEventObjectFactoryInterface__sinit != 0 { return 0; }
     AllBinaryEventObjectFactoryInterface__sinit = 1;
+    AllBinaryEventObjectFactoryInterface__clinitBody();
+    if jexc != 0 { AllBinaryEventObjectFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryEventObjectFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

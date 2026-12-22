@@ -18,8 +18,15 @@
 // jclass LicensedDemoSetupFactory extends Object
 var LicensedDemoSetupFactory__sinit: i64 = 0;
 recursive fn LicensedDemoSetupFactory__clinit() -> i64 {
-    if jexc != 0 || LicensedDemoSetupFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LicensedDemoSetupFactory__sinit == 2 { return jr_noClassDef("LicensedDemoSetupFactory"); }
+    if LicensedDemoSetupFactory__sinit != 0 { return 0; }
     LicensedDemoSetupFactory__sinit = 1;
+    LicensedDemoSetupFactory__clinitBody();
+    if jexc != 0 { LicensedDemoSetupFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LicensedDemoSetupFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

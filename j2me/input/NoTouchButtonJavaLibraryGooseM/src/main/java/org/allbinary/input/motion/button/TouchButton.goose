@@ -19,8 +19,15 @@
 // jfield TouchButton logUtil commonStrings touchButtonInput animationInterface rawRectangle xBorder yBorder rectangle cellPosition animationX animationY
 var TouchButton__sinit: i64 = 0;
 recursive fn TouchButton__clinit() -> i64 {
-    if jexc != 0 || TouchButton__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButton__sinit == 2 { return jr_noClassDef("TouchButton"); }
+    if TouchButton__sinit != 0 { return 0; }
     TouchButton__sinit = 1;
+    TouchButton__clinitBody();
+    if jexc != 0 { TouchButton__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButton__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

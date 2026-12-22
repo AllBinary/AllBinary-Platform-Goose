@@ -19,8 +19,15 @@
 // jfield HeadingValidation logUtil title logo
 var HeadingValidation__sinit: i64 = 0;
 recursive fn HeadingValidation__clinit() -> i64 {
-    if jexc != 0 || HeadingValidation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HeadingValidation__sinit == 2 { return jr_noClassDef("HeadingValidation"); }
+    if HeadingValidation__sinit != 0 { return 0; }
     HeadingValidation__sinit = 1;
+    HeadingValidation__clinitBody();
+    if jexc != 0 { HeadingValidation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HeadingValidation__clinitBody() -> i64 {
     Validation__clinit();
     if jexc != 0 { return 0; }
     return 0;

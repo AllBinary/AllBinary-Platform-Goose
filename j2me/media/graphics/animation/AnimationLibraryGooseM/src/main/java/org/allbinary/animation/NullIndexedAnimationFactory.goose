@@ -25,8 +25,15 @@ var NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY: i64 = 0;
 recursive fn NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_FACTORY() -> i64 { NullIndexedAnimationFactory__clinit(); return NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY; }
 recursive fn NullIndexedAnimationFactory__sset_NULL_INDEXED_ANIMATION_FACTORY(v: i64) -> i64 { NullIndexedAnimationFactory__clinit(); if jexc != 0 { return 0; } NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY = v; return v; }
 recursive fn NullIndexedAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || NullIndexedAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullIndexedAnimationFactory__sinit == 2 { return jr_noClassDef("NullIndexedAnimationFactory"); }
+    if NullIndexedAnimationFactory__sinit != 0 { return 0; }
     NullIndexedAnimationFactory__sinit = 1;
+    NullIndexedAnimationFactory__clinitBody();
+    if jexc != 0 { NullIndexedAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullIndexedAnimationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jr_newArray(0); if jexc != 0 { return 0; } NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_ARRAY = jv; }

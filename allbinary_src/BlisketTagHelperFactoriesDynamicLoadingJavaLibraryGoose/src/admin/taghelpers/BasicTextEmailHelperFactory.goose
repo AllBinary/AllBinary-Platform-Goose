@@ -24,8 +24,15 @@ var BasicTextEmailHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn BasicTextEmailHelperFactory__sget_FACTORYNAME() -> i64 { BasicTextEmailHelperFactory__clinit(); return BasicTextEmailHelperFactory__sv_FACTORYNAME; }
 recursive fn BasicTextEmailHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BasicTextEmailHelperFactory__clinit(); if jexc != 0 { return 0; } BasicTextEmailHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn BasicTextEmailHelperFactory__clinit() -> i64 {
-    if jexc != 0 || BasicTextEmailHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicTextEmailHelperFactory__sinit == 2 { return jr_noClassDef("BasicTextEmailHelperFactory"); }
+    if BasicTextEmailHelperFactory__sinit != 0 { return 0; }
     BasicTextEmailHelperFactory__sinit = 1;
+    BasicTextEmailHelperFactory__clinitBody();
+    if jexc != 0 { BasicTextEmailHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicTextEmailHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     BasicTextEmailHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.BasicTextEmailHelper");

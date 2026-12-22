@@ -21,8 +21,15 @@ var LicensingException__sv_serialVersionUID: i64 = 0;
 recursive fn LicensingException__sget_serialVersionUID() -> i64 { LicensingException__clinit(); return LicensingException__sv_serialVersionUID; }
 recursive fn LicensingException__sset_serialVersionUID(v: i64) -> i64 { LicensingException__clinit(); if jexc != 0 { return 0; } LicensingException__sv_serialVersionUID = v; return v; }
 recursive fn LicensingException__clinit() -> i64 {
-    if jexc != 0 || LicensingException__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LicensingException__sinit == 2 { return jr_noClassDef("LicensingException"); }
+    if LicensingException__sinit != 0 { return 0; }
     LicensingException__sinit = 1;
+    LicensingException__clinitBody();
+    if jexc != 0 { LicensingException__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LicensingException__clinitBody() -> i64 {
     Exception__clinit();
     if jexc != 0 { return 0; }
     LicensingException__sv_serialVersionUID = 1;

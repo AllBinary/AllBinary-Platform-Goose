@@ -18,8 +18,15 @@
 // jclass KeyCharDefaultComboBoxModelFactory extends Object
 var KeyCharDefaultComboBoxModelFactory__sinit: i64 = 0;
 recursive fn KeyCharDefaultComboBoxModelFactory__clinit() -> i64 {
-    if jexc != 0 || KeyCharDefaultComboBoxModelFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeyCharDefaultComboBoxModelFactory__sinit == 2 { return jr_noClassDef("KeyCharDefaultComboBoxModelFactory"); }
+    if KeyCharDefaultComboBoxModelFactory__sinit != 0 { return 0; }
     KeyCharDefaultComboBoxModelFactory__sinit = 1;
+    KeyCharDefaultComboBoxModelFactory__clinitBody();
+    if jexc != 0 { KeyCharDefaultComboBoxModelFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeyCharDefaultComboBoxModelFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -58,10 +65,10 @@ recursive fn KeyCharDefaultComboBoxModelFactory__s_getInstance_0() -> i64 {
                     l_index = ji(l_index + 1);
                 }
                 jfirst_N66934 = false;
-                let jcond_N67196: i64 = jb(l_index < jr_alen(l_keyArray)); if jexc != 0 || !jt(jcond_N67196) { break; }
+                let jcond_N67198: i64 = jb(l_index < jr_alen(l_keyArray)); if jexc != 0 || !jt(jcond_N67198) { break; }
             var l_nextKey: i64 = jr_aget(l_keyArray, l_index);
             if jexc != 0 { break; }
-            var l_keyStroke: i64 = KeyStroke__s_getKeyStroke_2__hII(jm_intValue_0(l_nextKey), 0);
+            var l_keyStroke: i64 = KeyStroke__s_getKeyStroke_2__hII__xint_int(jm_intValue_0(l_nextKey), 0);
             if jexc != 0 { break; }
             var l_keyChar: i64 = /* junknown CONVERT */ KeyStrokeMap__s_getChar_1__hO(l_keyStroke);
             if jexc != 0 { break; }

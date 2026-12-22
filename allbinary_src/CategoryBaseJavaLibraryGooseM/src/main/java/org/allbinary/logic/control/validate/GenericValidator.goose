@@ -18,8 +18,15 @@
 // jclass GenericValidator extends ValidatorBase
 var GenericValidator__sinit: i64 = 0;
 recursive fn GenericValidator__clinit() -> i64 {
-    if jexc != 0 || GenericValidator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericValidator__sinit == 2 { return jr_noClassDef("GenericValidator"); }
+    if GenericValidator__sinit != 0 { return 0; }
     GenericValidator__sinit = 1;
+    GenericValidator__clinitBody();
+    if jexc != 0 { GenericValidator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericValidator__clinitBody() -> i64 {
     ValidatorBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

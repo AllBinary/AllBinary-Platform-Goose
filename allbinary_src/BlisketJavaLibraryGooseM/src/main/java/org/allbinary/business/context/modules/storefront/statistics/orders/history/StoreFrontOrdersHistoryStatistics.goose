@@ -19,8 +19,15 @@
 // jfield StoreFrontOrdersHistoryStatistics numberOfOrdersLong subTotalMoney shippingCostMoney taxesMoney totalMoney
 var StoreFrontOrdersHistoryStatistics__sinit: i64 = 0;
 recursive fn StoreFrontOrdersHistoryStatistics__clinit() -> i64 {
-    if jexc != 0 || StoreFrontOrdersHistoryStatistics__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontOrdersHistoryStatistics__sinit == 2 { return jr_noClassDef("StoreFrontOrdersHistoryStatistics"); }
+    if StoreFrontOrdersHistoryStatistics__sinit != 0 { return 0; }
     StoreFrontOrdersHistoryStatistics__sinit = 1;
+    StoreFrontOrdersHistoryStatistics__clinitBody();
+    if jexc != 0 { StoreFrontOrdersHistoryStatistics__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontOrdersHistoryStatistics__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -53,23 +60,23 @@ recursive fn StoreFrontOrdersHistoryStatistics__init_1(this: i64, p_storeFrontIn
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71090 = true;
+            var jfirst_N71112 = true;
             loop {
-                if !jfirst_N71090 {
+                if !jfirst_N71112 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71090 = false;
+                jfirst_N71112 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_orderHistoryInterface, jm_get_1__hI(l_orderHistoryInterfaceVector, l_index));
             if jexc != 0 { break; }
             l_numberOfOrders = jladd(l_numberOfOrders, 1);
-            jm_add_1__hO(StoreFrontOrdersHistoryStatistics__uget_subTotalMoney(this), jm_getSubTotal_0(l_orderHistoryInterface));
+            jm_add_1__hO__xMoney(StoreFrontOrdersHistoryStatistics__uget_subTotalMoney(this), jm_getSubTotal_0(l_orderHistoryInterface));
             if jexc != 0 { break; }
-            jm_add_1__hO(StoreFrontOrdersHistoryStatistics__uget_shippingCostMoney(this), jm_getShippingCost_0(l_orderHistoryInterface));
+            jm_add_1__hO__xMoney(StoreFrontOrdersHistoryStatistics__uget_shippingCostMoney(this), jm_getShippingCost_0(l_orderHistoryInterface));
             if jexc != 0 { break; }
-            jm_add_1__hO(StoreFrontOrdersHistoryStatistics__uget_taxesMoney(this), jm_getTaxes_0(l_orderHistoryInterface));
+            jm_add_1__hO__xMoney(StoreFrontOrdersHistoryStatistics__uget_taxesMoney(this), jm_getTaxes_0(l_orderHistoryInterface));
             if jexc != 0 { break; }
-            jm_add_1__hO(StoreFrontOrdersHistoryStatistics__uget_totalMoney(this), jm_getTotal_0(l_orderHistoryInterface));
+            jm_add_1__hO__xMoney(StoreFrontOrdersHistoryStatistics__uget_totalMoney(this), jm_getTotal_0(l_orderHistoryInterface));
             if jexc != 0 { break; }
             }
         }

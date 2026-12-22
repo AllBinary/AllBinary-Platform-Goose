@@ -21,8 +21,15 @@ var CustomItemData__sv_PACKAGE: i64 = 0;
 recursive fn CustomItemData__sget_PACKAGE() -> i64 { CustomItemData__clinit(); return CustomItemData__sv_PACKAGE; }
 recursive fn CustomItemData__sset_PACKAGE(v: i64) -> i64 { CustomItemData__clinit(); if jexc != 0 { return 0; } CustomItemData__sv_PACKAGE = v; return v; }
 recursive fn CustomItemData__clinit() -> i64 {
-    if jexc != 0 || CustomItemData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomItemData__sinit == 2 { return jr_noClassDef("CustomItemData"); }
+    if CustomItemData__sinit != 0 { return 0; }
     CustomItemData__sinit = 1;
+    CustomItemData__clinitBody();
+    if jexc != 0 { CustomItemData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomItemData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     CustomItemData__sv_PACKAGE = jr_str("CUSTOMITEM_PACKAGE");

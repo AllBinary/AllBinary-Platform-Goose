@@ -18,8 +18,15 @@
 // jclass CachingGeographicMapCellPositionFactory extends BasicGeographicMapCellPositionFactory
 var CachingGeographicMapCellPositionFactory__sinit: i64 = 0;
 recursive fn CachingGeographicMapCellPositionFactory__clinit() -> i64 {
-    if jexc != 0 || CachingGeographicMapCellPositionFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CachingGeographicMapCellPositionFactory__sinit == 2 { return jr_noClassDef("CachingGeographicMapCellPositionFactory"); }
+    if CachingGeographicMapCellPositionFactory__sinit != 0 { return 0; }
     CachingGeographicMapCellPositionFactory__sinit = 1;
+    CachingGeographicMapCellPositionFactory__clinitBody();
+    if jexc != 0 { CachingGeographicMapCellPositionFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CachingGeographicMapCellPositionFactory__clinitBody() -> i64 {
     BasicGeographicMapCellPositionFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

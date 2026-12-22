@@ -19,8 +19,15 @@
 // jfield CategoryComponent NO_TYPE
 var CategoryComponent__sinit: i64 = 0;
 recursive fn CategoryComponent__clinit() -> i64 {
-    if jexc != 0 || CategoryComponent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoryComponent__sinit == 2 { return jr_noClassDef("CategoryComponent"); }
+    if CategoryComponent__sinit != 0 { return 0; }
     CategoryComponent__sinit = 1;
+    CategoryComponent__clinitBody();
+    if jexc != 0 { CategoryComponent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoryComponent__clinitBody() -> i64 {
     CategoryView__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jinterface ProfileActionScriptOutputInterface extends ProfileActionScriptProcessorInterface
 var ProfileActionScriptOutputInterface__sinit: i64 = 0;
 recursive fn ProfileActionScriptOutputInterface__clinit() -> i64 {
-    if jexc != 0 || ProfileActionScriptOutputInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ProfileActionScriptOutputInterface__sinit == 2 { return jr_noClassDef("ProfileActionScriptOutputInterface"); }
+    if ProfileActionScriptOutputInterface__sinit != 0 { return 0; }
     ProfileActionScriptOutputInterface__sinit = 1;
+    ProfileActionScriptOutputInterface__clinitBody();
+    if jexc != 0 { ProfileActionScriptOutputInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ProfileActionScriptOutputInterface__clinitBody() -> i64 {
     return 0;
 }
 

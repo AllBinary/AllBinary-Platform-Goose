@@ -19,8 +19,15 @@
 // jfield TransformStoreDocument logUtil
 var TransformStoreDocument__sinit: i64 = 0;
 recursive fn TransformStoreDocument__clinit() -> i64 {
-    if jexc != 0 || TransformStoreDocument__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformStoreDocument__sinit == 2 { return jr_noClassDef("TransformStoreDocument"); }
+    if TransformStoreDocument__sinit != 0 { return 0; }
     TransformStoreDocument__sinit = 1;
+    TransformStoreDocument__clinitBody();
+    if jexc != 0 { TransformStoreDocument__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformStoreDocument__clinitBody() -> i64 {
     TransformHttpRequestDocument__clinit();
     if jexc != 0 { return 0; }
     return 0;

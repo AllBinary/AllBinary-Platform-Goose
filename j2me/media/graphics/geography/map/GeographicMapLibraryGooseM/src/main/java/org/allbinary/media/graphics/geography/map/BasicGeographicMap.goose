@@ -22,8 +22,15 @@ var BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY: i64 = 0;
 recursive fn BasicGeographicMap__sget_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY() -> i64 { BasicGeographicMap__clinit(); return BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY; }
 recursive fn BasicGeographicMap__sset_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY(v: i64) -> i64 { BasicGeographicMap__clinit(); if jexc != 0 { return 0; } BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = v; return v; }
 recursive fn BasicGeographicMap__clinit() -> i64 {
-    if jexc != 0 || BasicGeographicMap__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicGeographicMap__sinit == 2 { return jr_noClassDef("BasicGeographicMap"); }
+    if BasicGeographicMap__sinit != 0 { return 0; }
     BasicGeographicMap__sinit = 1;
+    BasicGeographicMap__clinitBody();
+    if jexc != 0 { BasicGeographicMap__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicGeographicMap__clinitBody() -> i64 {
     SimpleGeographicMap__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jr_newArray(0); if jexc != 0 { return 0; } BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = jv; }

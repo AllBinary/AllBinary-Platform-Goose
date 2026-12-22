@@ -19,8 +19,15 @@
 // jabstract RemoteHighScoresProcessorInterface process_3
 var RemoteHighScoresProcessorInterface__sinit: i64 = 0;
 recursive fn RemoteHighScoresProcessorInterface__clinit() -> i64 {
-    if jexc != 0 || RemoteHighScoresProcessorInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RemoteHighScoresProcessorInterface__sinit == 2 { return jr_noClassDef("RemoteHighScoresProcessorInterface"); }
+    if RemoteHighScoresProcessorInterface__sinit != 0 { return 0; }
     RemoteHighScoresProcessorInterface__sinit = 1;
+    RemoteHighScoresProcessorInterface__clinitBody();
+    if jexc != 0 { RemoteHighScoresProcessorInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RemoteHighScoresProcessorInterface__clinitBody() -> i64 {
     return 0;
 }
 

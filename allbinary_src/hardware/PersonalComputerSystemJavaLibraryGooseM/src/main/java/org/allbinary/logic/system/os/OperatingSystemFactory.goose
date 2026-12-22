@@ -22,8 +22,15 @@ var OperatingSystemFactory__sv_instance: i64 = 0;
 recursive fn OperatingSystemFactory__sget_instance() -> i64 { OperatingSystemFactory__clinit(); return OperatingSystemFactory__sv_instance; }
 recursive fn OperatingSystemFactory__sset_instance(v: i64) -> i64 { OperatingSystemFactory__clinit(); if jexc != 0 { return 0; } OperatingSystemFactory__sv_instance = v; return v; }
 recursive fn OperatingSystemFactory__clinit() -> i64 {
-    if jexc != 0 || OperatingSystemFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OperatingSystemFactory__sinit == 2 { return jr_noClassDef("OperatingSystemFactory"); }
+    if OperatingSystemFactory__sinit != 0 { return 0; }
     OperatingSystemFactory__sinit = 1;
+    OperatingSystemFactory__clinitBody();
+    if jexc != 0 { OperatingSystemFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OperatingSystemFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = OperatingSystemFactory__new_0(); if jexc != 0 { return 0; } OperatingSystemFactory__sv_instance = jv; }
@@ -78,36 +85,36 @@ recursive fn OperatingSystemFactory__m_getOperatingSystemInstance_0(this: i64) -
                 jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_concat(jr_str("osName: "), l_osName), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this)));
                 if jexc != 0 { break; }
                 OperatingSystemFactory__uset_hasDetected(this, 1);
-                let jcond_N70405: i64 = jb(jm_indexOf_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) >= 0);
+                let jcond_N70452: i64 = jb(jm_indexOf_1__hS__xString(l_osName, jgetf_LINUX(l_operatingSystems)) >= 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N70405) {
-                    let jcond_N71062: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+                if jt(jcond_N70452) {
+                    let jcond_N71112: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N71062) {
+                    if jt(jcond_N71112) {
                         jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_str("Found a Linux OS"), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                     }
                     OperatingSystemFactory__uset_genericOperatingSystem(this, jm_getOperatingSystemInstance_0(LinuxOperatingSystemFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N70462: i64 = jb(jm_indexOf_1__hS(l_osName, jgetf_WINDOWS(l_operatingSystems)) >= 0);
+                let jcond_N70510: i64 = jb(jm_indexOf_1__hS__xString(l_osName, jgetf_WINDOWS(l_operatingSystems)) >= 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N70462) {
-                    let jcond_N70868: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+                if jt(jcond_N70510) {
+                    let jcond_N70918: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N70868) {
+                    if jt(jcond_N70918) {
                         jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_str("Found a Windows OS"), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                     }
                     OperatingSystemFactory__uset_genericOperatingSystem(this, jm_getOperatingSystemInstance_0(WindowsOperatingSystemFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N70519: i64 = jb(jm_indexOf_1__hS(l_osName, jgetf_SOLARIS(l_operatingSystems)) >= 0);
+                let jcond_N70568: i64 = jb(jm_indexOf_1__hS__xString(l_osName, jgetf_SOLARIS(l_operatingSystems)) >= 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N70519) {
-                    let jcond_N70674: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+                if jt(jcond_N70568) {
+                    let jcond_N70724: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N70674) {
+                    if jt(jcond_N70724) {
                         jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_str("Found a Solaris OS"), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                     }
@@ -132,9 +139,9 @@ recursive fn OperatingSystemFactory__m_getOperatingSystemInstance_0(this: i64) -
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71556: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71607: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71556) {
+            if jt(jcond_N71607) {
                 jm_put_4__hSOSO(OperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(OperatingSystemFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }

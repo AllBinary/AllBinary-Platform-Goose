@@ -19,8 +19,15 @@
 // jfield MineLayerFactory viewPositionFactoryInterface
 var MineLayerFactory__sinit: i64 = 0;
 recursive fn MineLayerFactory__clinit() -> i64 {
-    if jexc != 0 || MineLayerFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MineLayerFactory__sinit == 2 { return jr_noClassDef("MineLayerFactory"); }
+    if MineLayerFactory__sinit != 0 { return 0; }
     MineLayerFactory__sinit = 1;
+    MineLayerFactory__clinitBody();
+    if jexc != 0 { MineLayerFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MineLayerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

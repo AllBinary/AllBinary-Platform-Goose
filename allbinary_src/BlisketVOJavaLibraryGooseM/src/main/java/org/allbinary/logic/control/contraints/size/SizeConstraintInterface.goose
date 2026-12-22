@@ -18,8 +18,15 @@
 // jinterface SizeConstraintInterface extends MinMaxIntConstraintInterface
 var SizeConstraintInterface__sinit: i64 = 0;
 recursive fn SizeConstraintInterface__clinit() -> i64 {
-    if jexc != 0 || SizeConstraintInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SizeConstraintInterface__sinit == 2 { return jr_noClassDef("SizeConstraintInterface"); }
+    if SizeConstraintInterface__sinit != 0 { return 0; }
     SizeConstraintInterface__sinit = 1;
+    SizeConstraintInterface__clinitBody();
+    if jexc != 0 { SizeConstraintInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SizeConstraintInterface__clinitBody() -> i64 {
     return 0;
 }
 

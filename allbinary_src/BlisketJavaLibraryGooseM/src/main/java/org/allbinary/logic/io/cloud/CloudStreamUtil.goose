@@ -22,8 +22,15 @@ var CloudStreamUtil__sv_instance: i64 = 0;
 recursive fn CloudStreamUtil__sget_instance() -> i64 { CloudStreamUtil__clinit(); return CloudStreamUtil__sv_instance; }
 recursive fn CloudStreamUtil__sset_instance(v: i64) -> i64 { CloudStreamUtil__clinit(); if jexc != 0 { return 0; } CloudStreamUtil__sv_instance = v; return v; }
 recursive fn CloudStreamUtil__clinit() -> i64 {
-    if jexc != 0 || CloudStreamUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CloudStreamUtil__sinit == 2 { return jr_noClassDef("CloudStreamUtil"); }
+    if CloudStreamUtil__sinit != 0 { return 0; }
     CloudStreamUtil__sinit = 1;
+    CloudStreamUtil__clinitBody();
+    if jexc != 0 { CloudStreamUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CloudStreamUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CloudStreamUtil__new_0(); if jexc != 0 { return 0; } CloudStreamUtil__sv_instance = jv; }

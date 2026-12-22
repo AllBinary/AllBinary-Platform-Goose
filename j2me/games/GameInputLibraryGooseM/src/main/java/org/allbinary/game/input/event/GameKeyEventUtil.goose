@@ -18,8 +18,15 @@
 // jclass GameKeyEventUtil extends Object
 var GameKeyEventUtil__sinit: i64 = 0;
 recursive fn GameKeyEventUtil__clinit() -> i64 {
-    if jexc != 0 || GameKeyEventUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameKeyEventUtil__sinit == 2 { return jr_noClassDef("GameKeyEventUtil"); }
+    if GameKeyEventUtil__sinit != 0 { return 0; }
     GameKeyEventUtil__sinit = 1;
+    GameKeyEventUtil__clinitBody();
+    if jexc != 0 { GameKeyEventUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameKeyEventUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

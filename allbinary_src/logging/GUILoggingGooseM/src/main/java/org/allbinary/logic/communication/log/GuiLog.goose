@@ -22,8 +22,15 @@ var GuiLog__sv_instance: i64 = 0;
 recursive fn GuiLog__sget_instance() -> i64 { GuiLog__clinit(); return GuiLog__sv_instance; }
 recursive fn GuiLog__sset_instance(v: i64) -> i64 { GuiLog__clinit(); if jexc != 0 { return 0; } GuiLog__sv_instance = v; return v; }
 recursive fn GuiLog__clinit() -> i64 {
-    if jexc != 0 || GuiLog__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GuiLog__sinit == 2 { return jr_noClassDef("GuiLog"); }
+    if GuiLog__sinit != 0 { return 0; }
     GuiLog__sinit = 1;
+    GuiLog__clinitBody();
+    if jexc != 0 { GuiLog__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GuiLog__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GuiLog__new_0(); if jexc != 0 { return 0; } GuiLog__sv_instance = jv; }
@@ -75,13 +82,13 @@ recursive fn GuiLog__m_showDialog_1__pS(this: i64, p_msg: i64) -> i64 {
             var l_y: i64 = 550;
             jm_setSize_2__hII(l_error, l_x, l_y);
             if jexc != 0 { return 0; }
-            jm_add_1__hO(jm_getContentPane_0(l_error), JScrollPane__new_1(JTextArea__new_1(l_msg)));
+            jm_add_1__hO__xComponent(jm_getContentPane_0(l_error), JScrollPane__new_1(JTextArea__new_1(l_msg)));
             if jexc != 0 { return 0; }
         } else if jt(jb(l_size > 0)) {
             var l_y: i64 = 50;
             jm_setSize_2__hII(l_error, l_x, l_y);
             if jexc != 0 { return 0; }
-            jm_add_1__hO(jm_getContentPane_0(l_error), JScrollPane__new_1(JLabel__new_1(l_msg)));
+            jm_add_1__hO__xComponent(jm_getContentPane_0(l_error), JScrollPane__new_1(JLabel__new_1(l_msg)));
             if jexc != 0 { return 0; }
         }
         jm_show_0(l_error);
@@ -93,7 +100,7 @@ recursive fn GuiLog__m_put_3__pSOS(this: i64, p_specialMessage: i64, p_anyType: 
     var l_specialMessage: i64 = p_specialMessage;
     var l_anyType: i64 = p_anyType;
     var l_functionName: i64 = p_functionName;
-        return jm_put_4__hSOSN(this, l_specialMessage, l_anyType, l_functionName, 0);
+        return jm_put_4__hSOSN__xString_Any_String_Exception(this, l_specialMessage, l_anyType, l_functionName, 0);
     return 0;
 }
 recursive fn GuiLog__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) -> i64 {
@@ -127,7 +134,7 @@ recursive fn GuiLog__m_put_3__pSSS(this: i64, p_specialMessage: i64, p_className
     var l_specialMessage: i64 = p_specialMessage;
     var l_className: i64 = p_className;
     var l_functionName: i64 = p_functionName;
-        return jm_put_4__hSSSN(this, l_specialMessage, l_className, l_functionName, 0);
+        return jm_put_4__hSSSN__xString_String_String_Exception(this, l_specialMessage, l_className, l_functionName, 0);
     return 0;
 }
 recursive fn GuiLog__m_put_4__pSSSO(this: i64, p_specialMessage: i64, p_className: i64, p_functionName: i64, p_exception: i64) -> i64 {

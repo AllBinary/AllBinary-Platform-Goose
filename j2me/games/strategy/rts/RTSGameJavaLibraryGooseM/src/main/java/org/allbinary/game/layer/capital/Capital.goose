@@ -19,8 +19,15 @@
 // jfield Capital value
 var Capital__sinit: i64 = 0;
 recursive fn Capital__clinit() -> i64 {
-    if jexc != 0 || Capital__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Capital__sinit == 2 { return jr_noClassDef("Capital"); }
+    if Capital__sinit != 0 { return 0; }
     Capital__sinit = 1;
+    Capital__clinitBody();
+    if jexc != 0 { Capital__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Capital__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

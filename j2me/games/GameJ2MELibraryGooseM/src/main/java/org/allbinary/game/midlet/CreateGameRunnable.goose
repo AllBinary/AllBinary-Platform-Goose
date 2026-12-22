@@ -19,8 +19,15 @@
 // jfield CreateGameRunnable logUtil commonStrings demoGameMidlet hashtable startGameMidletEvent
 var CreateGameRunnable__sinit: i64 = 0;
 recursive fn CreateGameRunnable__clinit() -> i64 {
-    if jexc != 0 || CreateGameRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CreateGameRunnable__sinit == 2 { return jr_noClassDef("CreateGameRunnable"); }
+    if CreateGameRunnable__sinit != 0 { return 0; }
     CreateGameRunnable__sinit = 1;
+    CreateGameRunnable__clinitBody();
+    if jexc != 0 { CreateGameRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CreateGameRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

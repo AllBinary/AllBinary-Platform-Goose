@@ -19,8 +19,15 @@
 // jfield DefaultGameInitializationListener logUtil swtJOGLProcessor firstTime
 var DefaultGameInitializationListener__sinit: i64 = 0;
 recursive fn DefaultGameInitializationListener__clinit() -> i64 {
-    if jexc != 0 || DefaultGameInitializationListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DefaultGameInitializationListener__sinit == 2 { return jr_noClassDef("DefaultGameInitializationListener"); }
+    if DefaultGameInitializationListener__sinit != 0 { return 0; }
     DefaultGameInitializationListener__sinit = 1;
+    DefaultGameInitializationListener__clinitBody();
+    if jexc != 0 { DefaultGameInitializationListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DefaultGameInitializationListener__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -72,10 +79,10 @@ recursive fn DefaultGameInitializationListener__m_onGameInitialized_1__pO(this: 
             jm_putF_3__hSOS(DefaultGameInitializationListener__uget_logUtil(this), jgetf_START(l_commonStrings), this, l_ON_GAME_INITIALIZED);
             if jexc != 0 { break; }
             loop {
-                let jcond_N77680: i64 = jnot(jm_isHolderCreated_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(this))); if jexc != 0 || !jt(jcond_N77680) { break; }
+                let jcond_N77681: i64 = jnot(jm_isHolderCreated_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(this))); if jexc != 0 || !jt(jcond_N77681) { break; }
                 jm_putF_3__hSOS(DefaultGameInitializationListener__uget_logUtil(this), jgetf_UPDATE(l_commonStrings), this, l_ON_GAME_INITIALIZED);
                 if jexc != 0 { break; }
-                Thread__s_sleep_1__hI(20);
+                Thread__s_sleep_1__hI__xlong(20);
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }

@@ -22,8 +22,15 @@ var SmallIntegerSingletonFactory__sv_instance: i64 = 0;
 recursive fn SmallIntegerSingletonFactory__sget_instance() -> i64 { SmallIntegerSingletonFactory__clinit(); return SmallIntegerSingletonFactory__sv_instance; }
 recursive fn SmallIntegerSingletonFactory__sset_instance(v: i64) -> i64 { SmallIntegerSingletonFactory__clinit(); if jexc != 0 { return 0; } SmallIntegerSingletonFactory__sv_instance = v; return v; }
 recursive fn SmallIntegerSingletonFactory__clinit() -> i64 {
-    if jexc != 0 || SmallIntegerSingletonFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SmallIntegerSingletonFactory__sinit == 2 { return jr_noClassDef("SmallIntegerSingletonFactory"); }
+    if SmallIntegerSingletonFactory__sinit != 0 { return 0; }
     SmallIntegerSingletonFactory__sinit = 1;
+    SmallIntegerSingletonFactory__clinitBody();
+    if jexc != 0 { SmallIntegerSingletonFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SmallIntegerSingletonFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = SmallIntegerSingletonFactory__new_0(); if jexc != 0 { return 0; } SmallIntegerSingletonFactory__sv_instance = jv; }

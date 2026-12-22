@@ -18,8 +18,15 @@
 // jclass BufferedImageCacheableFactory extends Object implements CacheableInterfaceFactoryInterface
 var BufferedImageCacheableFactory__sinit: i64 = 0;
 recursive fn BufferedImageCacheableFactory__clinit() -> i64 {
-    if jexc != 0 || BufferedImageCacheableFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BufferedImageCacheableFactory__sinit == 2 { return jr_noClassDef("BufferedImageCacheableFactory"); }
+    if BufferedImageCacheableFactory__sinit != 0 { return 0; }
     BufferedImageCacheableFactory__sinit = 1;
+    BufferedImageCacheableFactory__clinitBody();
+    if jexc != 0 { BufferedImageCacheableFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BufferedImageCacheableFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

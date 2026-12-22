@@ -18,8 +18,15 @@
 // jinterface GameKeyEventListenerInterface extends DownGameKeyEventListenerInterface UpGameKeyEventListenerInterface PressGameKeyEventListenerInterface
 var GameKeyEventListenerInterface__sinit: i64 = 0;
 recursive fn GameKeyEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || GameKeyEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameKeyEventListenerInterface__sinit == 2 { return jr_noClassDef("GameKeyEventListenerInterface"); }
+    if GameKeyEventListenerInterface__sinit != 0 { return 0; }
     GameKeyEventListenerInterface__sinit = 1;
+    GameKeyEventListenerInterface__clinitBody();
+    if jexc != 0 { GameKeyEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameKeyEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

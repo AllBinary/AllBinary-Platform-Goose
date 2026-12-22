@@ -19,8 +19,15 @@
 // jfield PCClipWavPlayer logUtil audioInputStream clip
 var PCClipWavPlayer__sinit: i64 = 0;
 recursive fn PCClipWavPlayer__clinit() -> i64 {
-    if jexc != 0 || PCClipWavPlayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PCClipWavPlayer__sinit == 2 { return jr_noClassDef("PCClipWavPlayer"); }
+    if PCClipWavPlayer__sinit != 0 { return 0; }
     PCClipWavPlayer__sinit = 1;
+    PCClipWavPlayer__clinitBody();
+    if jexc != 0 { PCClipWavPlayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PCClipWavPlayer__clinitBody() -> i64 {
     BasicPlayer__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -42,7 +49,7 @@ recursive fn PCClipWavPlayer__init_1(this: i64, p_inputStream: i64) -> i64 {
         var l_clip: i64 = NullClip__new_0();
         if jexc != 0 { return 0; }
         loop {
-            jasg(l_audioInputStream, AudioSystem__s_getAudioInputStream_1__hO(l_inputStream));
+            jasg(l_audioInputStream, AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream));
             if jexc != 0 { break; }
             jasg(l_clip, jm_create_1__hO(this, l_audioInputStream));
             if jexc != 0 { break; }
@@ -185,19 +192,19 @@ recursive fn PCClipWavPlayer__m_getDuration_0(this: i64) -> i64 {
 recursive fn PCClipWavPlayer__m_update_1__pO(this: i64, p_event: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_event: i64 = p_event;
-        let jcond_N86044: i64 = jm_equals_1__hO(jm_getType_0(l_event), jgetf_STOP(LineEvent__sget_Type()));
+        let jcond_N86045: i64 = jm_equals_1__hO(jm_getType_0(l_event), jgetf_STOP(LineEvent__sget_Type()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N86044) {
+        if jt(jcond_N86045) {
             var l_size: i64 = jm_size_0(PCClipWavPlayer__uget_listenersList(this));
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N86170 = true;
+                var jfirst_N86171 = true;
                 loop {
-                    if !jfirst_N86170 {
+                    if !jfirst_N86171 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N86170 = false;
+                    jfirst_N86171 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_listener: i64 = jm_get_1__hI(PCClipWavPlayer__uget_listenersList(this), l_size);
                 if jexc != 0 { break; }

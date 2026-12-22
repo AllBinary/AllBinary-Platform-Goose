@@ -19,8 +19,15 @@
 // jfield OrderHistory userName shippingAddress billingAddress payment shipDate orderDate transDate cancelDate status subTotal shippingCost taxes total
 var OrderHistory__sinit: i64 = 0;
 recursive fn OrderHistory__clinit() -> i64 {
-    if jexc != 0 || OrderHistory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderHistory__sinit == 2 { return jr_noClassDef("OrderHistory"); }
+    if OrderHistory__sinit != 0 { return 0; }
     OrderHistory__sinit = 1;
+    OrderHistory__clinitBody();
+    if jexc != 0 { OrderHistory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderHistory__clinitBody() -> i64 {
     Order__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -358,12 +365,12 @@ recursive fn OrderHistory__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N79807 = true;
+            var jfirst_N79829 = true;
             loop {
-                if !jfirst_N79807 {
+                if !jfirst_N79829 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N79807 = false;
+                jfirst_N79829 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_name: i64 = jr_aget(l_keyArray, l_i);
             if jexc != 0 { break; }
@@ -371,7 +378,7 @@ recursive fn OrderHistory__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 
             if jexc != 0 { break; }
             jasg(l_value, jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), l_value));
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
             if jexc != 0 { break; }
             }
         }

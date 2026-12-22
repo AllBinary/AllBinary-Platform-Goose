@@ -19,8 +19,15 @@
 // jfield HudTimer startTime hundredthTime maxTime modifier hundrethsString totalDigits primitiveLongUtil MAX gameTickTimeDelayHelper
 var HudTimer__sinit: i64 = 0;
 recursive fn HudTimer__clinit() -> i64 {
-    if jexc != 0 || HudTimer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HudTimer__sinit == 2 { return jr_noClassDef("HudTimer"); }
+    if HudTimer__sinit != 0 { return 0; }
     HudTimer__sinit = 1;
+    HudTimer__clinitBody();
+    if jexc != 0 { HudTimer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HudTimer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

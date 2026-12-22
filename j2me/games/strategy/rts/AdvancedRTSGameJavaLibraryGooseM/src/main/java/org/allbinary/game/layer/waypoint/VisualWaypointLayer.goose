@@ -17,8 +17,15 @@
 // jclass VisualWaypointLayer extends WaypointLayer
 var VisualWaypointLayer__sinit: i64 = 0;
 recursive fn VisualWaypointLayer__clinit() -> i64 {
-    if jexc != 0 || VisualWaypointLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VisualWaypointLayer__sinit == 2 { return jr_noClassDef("VisualWaypointLayer"); }
+    if VisualWaypointLayer__sinit != 0 { return 0; }
     VisualWaypointLayer__sinit = 1;
+    VisualWaypointLayer__clinitBody();
+    if jexc != 0 { VisualWaypointLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VisualWaypointLayer__clinitBody() -> i64 {
     WaypointLayer__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield AllBinaryLayerManager layerManagerEventHandler createLayerManagerEvent deleteLayerManagerEvent basicLayerProcessorArray
 var AllBinaryLayerManager__sinit: i64 = 0;
 recursive fn AllBinaryLayerManager__clinit() -> i64 {
-    if jexc != 0 || AllBinaryLayerManager__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryLayerManager__sinit == 2 { return jr_noClassDef("AllBinaryLayerManager"); }
+    if AllBinaryLayerManager__sinit != 0 { return 0; }
     AllBinaryLayerManager__sinit = 1;
+    AllBinaryLayerManager__clinitBody();
+    if jexc != 0 { AllBinaryLayerManager__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryLayerManager__clinitBody() -> i64 {
     LayerManager__clinit();
     if jexc != 0 { return 0; }
     return 0;

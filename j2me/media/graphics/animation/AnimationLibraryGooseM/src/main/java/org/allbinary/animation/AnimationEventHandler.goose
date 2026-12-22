@@ -21,8 +21,15 @@ var AnimationEventHandler__sv_eventHandler: i64 = 0;
 recursive fn AnimationEventHandler__sget_eventHandler() -> i64 { AnimationEventHandler__clinit(); return AnimationEventHandler__sv_eventHandler; }
 recursive fn AnimationEventHandler__sset_eventHandler(v: i64) -> i64 { AnimationEventHandler__clinit(); if jexc != 0 { return 0; } AnimationEventHandler__sv_eventHandler = v; return v; }
 recursive fn AnimationEventHandler__clinit() -> i64 {
-    if jexc != 0 || AnimationEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AnimationEventHandler__sinit == 2 { return jr_noClassDef("AnimationEventHandler"); }
+    if AnimationEventHandler__sinit != 0 { return 0; }
     AnimationEventHandler__sinit = 1;
+    AnimationEventHandler__clinitBody();
+    if jexc != 0 { AnimationEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AnimationEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AnimationEventHandler__new_0(); if jexc != 0 { return 0; } AnimationEventHandler__sv_eventHandler = jv; }

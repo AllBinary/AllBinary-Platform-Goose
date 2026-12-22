@@ -19,8 +19,15 @@
 // jfield StaticPagesHelperFactory logUtil
 var StaticPagesHelperFactory__sinit: i64 = 0;
 recursive fn StaticPagesHelperFactory__clinit() -> i64 {
-    if jexc != 0 || StaticPagesHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StaticPagesHelperFactory__sinit == 2 { return jr_noClassDef("StaticPagesHelperFactory"); }
+    if StaticPagesHelperFactory__sinit != 0 { return 0; }
     StaticPagesHelperFactory__sinit = 1;
+    StaticPagesHelperFactory__clinitBody();
+    if jexc != 0 { StaticPagesHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StaticPagesHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

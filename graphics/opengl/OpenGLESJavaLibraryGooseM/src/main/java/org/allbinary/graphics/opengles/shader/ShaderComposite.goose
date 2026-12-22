@@ -19,8 +19,15 @@
 // jfield ShaderComposite disableProgramShaderOpenGLProcessor requiresOpenGLVersion shaderArray shaderInitializer compositeShaderUpdater modelViewProjection colorOpenGLProcessor vertexOpenGLProcessor useProgramShaderOpenGLProcessor shaderMatrixOpenGLProcessor colorEnableVertexAttribArrayOpenGLProcessor normalEnableVertexAttribArrayOpenGLProcessor vertexEnableVertexAttribArrayOpenGLProcessor textureEnableVertexAttribArrayOpenGLProcessor colorDisableVertexAttribArrayOpenGLProcessor normalDisableVertexAttribArrayOpenGLProcessor vertexDisableVertexAttribArrayOpenGLProcessor textureDisableVertexAttribArrayOpenGLProcessor uniformLightPositionOpenGLProcessor uniformLightColorOpenGLProcessor uniformCameraPositionOpenGLProcessor uniformTextureUnitOpenGLProcessor programHandle
 var ShaderComposite__sinit: i64 = 0;
 recursive fn ShaderComposite__clinit() -> i64 {
-    if jexc != 0 || ShaderComposite__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShaderComposite__sinit == 2 { return jr_noClassDef("ShaderComposite"); }
+    if ShaderComposite__sinit != 0 { return 0; }
     ShaderComposite__sinit = 1;
+    ShaderComposite__clinitBody();
+    if jexc != 0 { ShaderComposite__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShaderComposite__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

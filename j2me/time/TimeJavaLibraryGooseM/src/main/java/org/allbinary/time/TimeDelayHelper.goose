@@ -19,8 +19,15 @@
 // jfield TimeDelayHelper startTime elapsedTimeAtPause delay
 var TimeDelayHelper__sinit: i64 = 0;
 recursive fn TimeDelayHelper__clinit() -> i64 {
-    if jexc != 0 || TimeDelayHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimeDelayHelper__sinit == 2 { return jr_noClassDef("TimeDelayHelper"); }
+    if TimeDelayHelper__sinit != 0 { return 0; }
     TimeDelayHelper__sinit = 1;
+    TimeDelayHelper__clinitBody();
+    if jexc != 0 { TimeDelayHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimeDelayHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

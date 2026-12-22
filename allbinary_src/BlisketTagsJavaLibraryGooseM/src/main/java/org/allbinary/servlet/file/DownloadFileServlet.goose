@@ -19,8 +19,15 @@
 // jfield DownloadFileServlet logUtil commonStrings DOWNLOAD DEFAULT_BUFFER_SIZE
 var DownloadFileServlet__sinit: i64 = 0;
 recursive fn DownloadFileServlet__clinit() -> i64 {
-    if jexc != 0 || DownloadFileServlet__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DownloadFileServlet__sinit == 2 { return jr_noClassDef("DownloadFileServlet"); }
+    if DownloadFileServlet__sinit != 0 { return 0; }
     DownloadFileServlet__sinit = 1;
+    DownloadFileServlet__clinitBody();
+    if jexc != 0 { DownloadFileServlet__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DownloadFileServlet__clinitBody() -> i64 {
     HttpServlet__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -65,7 +72,7 @@ recursive fn DownloadFileServlet__m_processRequest_2__pOO(this: i64, p_request: 
                 if jexc != 0 { break; }
                 if true { let jrv: i64 = 0; jretv = jrv; jret = true; break; }
             }
-            var l_beginIndex: i64 = jm_indexOf_1__hS(l_requestPath, DownloadFileServlet__uget_DOWNLOAD(this));
+            var l_beginIndex: i64 = jm_indexOf_1__hS__xString(l_requestPath, DownloadFileServlet__uget_DOWNLOAD(this));
             if jexc != 0 { break; }
             var l_filePath: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
             if jexc != 0 { break; }
@@ -78,23 +85,23 @@ recursive fn DownloadFileServlet__m_processRequest_2__pOO(this: i64, p_request: 
             }
             var l_file: i64 = AbFile__s_createAbFile_1__hS(jr_concat(URLGLOBALS__s_getWebappPath_0(), l_filePath));
             if jexc != 0 { break; }
-            let jcond_N73482: i64 = jnot(jm_exists_0(l_file));
+            let jcond_N73505: i64 = jnot(jm_exists_0(l_file));
             if jexc != 0 { break; }
-            if jt(jcond_N73482) {
+            if jt(jcond_N73505) {
                 jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND());
                 if jexc != 0 { break; }
                 if true { let jrv: i64 = 0; jretv = jrv; jret = true; break; }
             }
             var l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
             if jexc != 0 { break; }
-            var l_authenticationHelper: i64 = jm_getInstance_2__hOO(AuthenticationHelperFactory__new_0(), l_hashMap, l_request);
+            var l_authenticationHelper: i64 = jm_getInstance_2__hOO__xHashMap_HttpServletRequest(AuthenticationHelperFactory__new_0(), l_hashMap, l_request);
             if jexc != 0 { break; }
-            let jcond_N73722: i64 = jm_isAuthenticated_0(l_authenticationHelper);
+            let jcond_N73746: i64 = jm_isAuthenticated_0(l_authenticationHelper);
             if jexc != 0 { break; }
-            if jt(jcond_N73722) {
-                let jcond_N73804: i64 = jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath);
+            if jt(jcond_N73746) {
+                let jcond_N73828: i64 = jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath);
                 if jexc != 0 { break; }
-                if jt(jcond_N73804) {
+                if jt(jcond_N73828) {
                     jasg(l_inputStream, jm_getFile_1__hO(CloudStreamUtil__s_getInstance_0(), l_file));
                     if jexc != 0 { break; }
                     var l_contentType: i64 = jm_getMimeType_1__hS(DownloadFileServlet__u_getServletContext_0(this), jm_getName_0(l_file));
@@ -136,9 +143,9 @@ recursive fn DownloadFileServlet__m_processRequest_2__pOO(this: i64, p_request: 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74615: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74640: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74615) {
+            if jt(jcond_N74640) {
                 jm_put_4__hSOSO(DownloadFileServlet__uget_logUtil(this), jgetf_EXCEPTION(DownloadFileServlet__uget_commonStrings(this)), this, jr_str("processRequest()"), l_e);
                 if jexc != 0 { break; }
             }
@@ -148,15 +155,15 @@ recursive fn DownloadFileServlet__m_processRequest_2__pOO(this: i64, p_request: 
         break;
         }
         if true {
-            let jsave_N72813 = jexc;
-            jexc = 0; let jsaveret_N72813 = jret; jret = false;
+            let jsave_N72835 = jexc;
+            jexc = 0; let jsaveret_N72835 = jret; jret = false;
             jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response));
             if jexc != 0 { return jretv; }
-            let jcond_N72876: i64 = jnot(jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream));
+            let jcond_N72898: i64 = jnot(jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream));
             if jexc != 0 { return jretv; }
-            if jt(jcond_N72876) {
+            if jt(jcond_N72898) {
             }
-            if jexc == 0 && !jret { jexc = jsave_N72813; jret = jsaveret_N72813; }
+            if jexc == 0 && !jret { jexc = jsave_N72835; jret = jsaveret_N72835; }
         }
         if jexc != 0 || jret { return jretv; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass XmlOptionItemsTag extends TableTag
 var XmlOptionItemsTag__sinit: i64 = 0;
 recursive fn XmlOptionItemsTag__clinit() -> i64 {
-    if jexc != 0 || XmlOptionItemsTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if XmlOptionItemsTag__sinit == 2 { return jr_noClassDef("XmlOptionItemsTag"); }
+    if XmlOptionItemsTag__sinit != 0 { return 0; }
     XmlOptionItemsTag__sinit = 1;
+    XmlOptionItemsTag__clinitBody();
+    if jexc != 0 { XmlOptionItemsTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn XmlOptionItemsTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

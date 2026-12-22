@@ -19,8 +19,15 @@
 // jfield BasicItemValidation logUtil MAXWEIGHT MAXPRICE itemInterface
 var BasicItemValidation__sinit: i64 = 0;
 recursive fn BasicItemValidation__clinit() -> i64 {
-    if jexc != 0 || BasicItemValidation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicItemValidation__sinit == 2 { return jr_noClassDef("BasicItemValidation"); }
+    if BasicItemValidation__sinit != 0 { return 0; }
     BasicItemValidation__sinit = 1;
+    BasicItemValidation__clinitBody();
+    if jexc != 0 { BasicItemValidation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicItemValidation__clinitBody() -> i64 {
     Validation__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield BaseGameStatistics timeDelayHelper updateDelayHelper totalRefreshes totalFrames gameTickTimeDelayHelper DEFAULT_SCALE_FACTOR NOT EMPTY_STRING STRING_ARRAY SPACE_CHAR PLUS_CHAR X_CHAR CHAR_ARRAY primitiveLongSingleton
 var BaseGameStatistics__sinit: i64 = 0;
 recursive fn BaseGameStatistics__clinit() -> i64 {
-    if jexc != 0 || BaseGameStatistics__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseGameStatistics__sinit == 2 { return jr_noClassDef("BaseGameStatistics"); }
+    if BaseGameStatistics__sinit != 0 { return 0; }
     BaseGameStatistics__sinit = 1;
+    BaseGameStatistics__clinitBody();
+    if jexc != 0 { BaseGameStatistics__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseGameStatistics__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

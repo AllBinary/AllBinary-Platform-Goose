@@ -19,8 +19,15 @@
 // jfield CollisionHelper sourceLayerInterface
 var CollisionHelper__sinit: i64 = 0;
 recursive fn CollisionHelper__clinit() -> i64 {
-    if jexc != 0 || CollisionHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollisionHelper__sinit == 2 { return jr_noClassDef("CollisionHelper"); }
+    if CollisionHelper__sinit != 0 { return 0; }
     CollisionHelper__sinit = 1;
+    CollisionHelper__clinitBody();
+    if jexc != 0 { CollisionHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollisionHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

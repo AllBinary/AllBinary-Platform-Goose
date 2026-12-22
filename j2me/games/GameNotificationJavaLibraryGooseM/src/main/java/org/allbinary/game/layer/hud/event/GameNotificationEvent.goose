@@ -19,8 +19,15 @@
 // jfield GameNotificationEvent string seconds basicColor removeable
 var GameNotificationEvent__sinit: i64 = 0;
 recursive fn GameNotificationEvent__clinit() -> i64 {
-    if jexc != 0 || GameNotificationEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameNotificationEvent__sinit == 2 { return jr_noClassDef("GameNotificationEvent"); }
+    if GameNotificationEvent__sinit != 0 { return 0; }
     GameNotificationEvent__sinit = 1;
+    GameNotificationEvent__clinitBody();
+    if jexc != 0 { GameNotificationEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameNotificationEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

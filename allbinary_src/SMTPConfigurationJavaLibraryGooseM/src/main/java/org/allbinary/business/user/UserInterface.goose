@@ -68,8 +68,15 @@
 // jabstract UserInterface isSessionValid_0
 var UserInterface__sinit: i64 = 0;
 recursive fn UserInterface__clinit() -> i64 {
-    if jexc != 0 || UserInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserInterface__sinit == 2 { return jr_noClassDef("UserInterface"); }
+    if UserInterface__sinit != 0 { return 0; }
     UserInterface__sinit = 1;
+    UserInterface__clinitBody();
+    if jexc != 0 { UserInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserInterface__clinitBody() -> i64 {
     return 0;
 }
 

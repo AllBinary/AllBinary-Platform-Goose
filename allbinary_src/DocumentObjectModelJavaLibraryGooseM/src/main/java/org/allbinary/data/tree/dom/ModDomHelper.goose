@@ -18,8 +18,15 @@
 // jclass ModDomHelper extends Object
 var ModDomHelper__sinit: i64 = 0;
 recursive fn ModDomHelper__clinit() -> i64 {
-    if jexc != 0 || ModDomHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ModDomHelper__sinit == 2 { return jr_noClassDef("ModDomHelper"); }
+    if ModDomHelper__sinit != 0 { return 0; }
     ModDomHelper__sinit = 1;
+    ModDomHelper__clinitBody();
+    if jexc != 0 { ModDomHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ModDomHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -104,7 +111,7 @@ recursive fn ModDomHelper__s_createNameValueNodes_3__pOSS(p_document: i64, p_ele
     var l_document: i64 = p_document;
     var l_elementNameAndNameText: i64 = p_elementNameAndNameText;
     var l_valueText: i64 = p_valueText;
-        var l_newNode: i64 = ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, l_elementNameAndNameText, l_elementNameAndNameText, l_valueText);
+        var l_newNode: i64 = ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, l_elementNameAndNameText, l_elementNameAndNameText, l_valueText);
         if jexc != 0 { return 0; }
         return l_newNode;
     return 0;
@@ -116,7 +123,7 @@ recursive fn ModDomHelper__s_createNameValueIndexNodes_4__pOSIS(p_document: i64,
     var l_elementNameAndNameText: i64 = p_elementNameAndNameText;
     var l_index: i64 = p_index;
     var l_valueText: i64 = p_valueText;
-        var l_newNode: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_elementNameAndNameText, l_valueText);
+        var l_newNode: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_elementNameAndNameText, l_valueText);
         if jexc != 0 { return 0; }
         jm_appendChild_1__hO(l_newNode, ModDomHelper__s_createIndexNode_2__hOI(l_document, l_index));
         if jexc != 0 { return 0; }
@@ -131,7 +138,7 @@ recursive fn ModDomHelper__s_createNameValueNodes_3__pOSO(p_document: i64, p_roo
     var l_hashMap: i64 = p_hashMap;
         var l_node: i64 = jm_createElement_1__hS(l_document, l_rootNode);
         if jexc != 0 { return 0; }
-        return ModDomHelper__s_createNameValueNodes_3__hOOO(l_document, l_node, l_hashMap);
+        return ModDomHelper__s_createNameValueNodes_3__hOOO__xDocument_Node_HashMap(l_document, l_node, l_hashMap);
     return 0;
 }
 recursive fn ModDomHelper__s_createNameValueNodes_3__pOOO(p_document: i64, p_node: i64, p_hashMap: i64) -> i64 {
@@ -150,12 +157,12 @@ recursive fn ModDomHelper__s_createNameValueNodes_3__pOOO(p_document: i64, p_nod
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N70865 = true;
+            var jfirst_N70868 = true;
             loop {
-                if !jfirst_N70865 {
+                if !jfirst_N70868 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N70865 = false;
+                jfirst_N70868 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_objectKey: i64 = jr_aget(l_keyArray, l_i);
             if jexc != 0 { break; }
@@ -165,15 +172,15 @@ recursive fn ModDomHelper__s_createNameValueNodes_3__pOOO(p_document: i64, p_nod
             if jt(jb(l_anyType == 0)) {
                 var l_value: i64 = jgetf_EMPTY_STRING(l_stringUtil);
                 if jexc != 0 { break; }
-                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
                 if jexc != 0 { break; }
             } else if jt(jb(jisa(jclass(l_anyType), jcid_String))) {
                 var l_value: i64 = jm_getNonNull_1__hS(l_stringUtil, l_anyType);
                 if jexc != 0 { break; }
-                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
                 if jexc != 0 { break; }
             } else if jt(jb(jisa(jclass(l_anyType), jcid_HashMap))) {
-                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, l_name, l_hashMap));
+                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, l_name, l_hashMap));
                 if jexc != 0 { break; }
             } else {
                 jthrow(Exception__new_1(/* junknown CONCAT */ jr_concat(jr_str("HashMap value is the wrong instance and is: "), jr_strOf(ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))))));
@@ -200,16 +207,16 @@ recursive fn ModDomHelper__s_createNameValueNodes_4__pOSSO(p_document: i64, p_ro
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N71960 = true;
+            var jfirst_N71966 = true;
             loop {
-                if !jfirst_N71960 {
+                if !jfirst_N71966 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N71960 = false;
+                jfirst_N71966 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_value: i64 = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hI(l_valueVector, l_i));
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_duplicateNodeName, l_value));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_duplicateNodeName, l_value));
             if jexc != 0 { break; }
             }
         }
@@ -232,16 +239,16 @@ recursive fn ModDomHelper__s_createNameValueIndexNodes_4__pOSSO(p_document: i64,
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72505 = true;
+            var jfirst_N72512 = true;
             loop {
-                if !jfirst_N72505 {
+                if !jfirst_N72512 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72505 = false;
+                jfirst_N72512 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_value: i64 = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hI(l_valueVector, l_index));
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS(l_document, l_duplicateNodeName, l_index, l_value));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS__xDocument_String_int_String(l_document, l_duplicateNodeName, l_index, l_value));
             if jexc != 0 { break; }
             }
         }
@@ -257,7 +264,7 @@ recursive fn ModDomHelper__s_createNodeWithValueNodes_3__pOSO(p_document: i64, p
     var l_hashMap: i64 = p_hashMap;
         var l_node: i64 = jm_createElement_1__hS(l_document, l_rootNode);
         if jexc != 0 { return 0; }
-        return ModDomHelper__s_createNodeWithValueNodes_3__hOOO(l_document, l_node, l_hashMap);
+        return ModDomHelper__s_createNodeWithValueNodes_3__hOOO__xDocument_Node_HashMap(l_document, l_node, l_hashMap);
     return 0;
 }
 recursive fn ModDomHelper__s_createNodeWithValueNodes_3__pOOO(p_document: i64, p_node: i64, p_hashMap: i64) -> i64 {
@@ -276,12 +283,12 @@ recursive fn ModDomHelper__s_createNodeWithValueNodes_3__pOOO(p_document: i64, p
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N73317 = true;
+            var jfirst_N73326 = true;
             loop {
-                if !jfirst_N73317 {
+                if !jfirst_N73326 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N73317 = false;
+                jfirst_N73326 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_name: i64 = jr_aget(l_keyArray, l_i);
             if jexc != 0 { break; }

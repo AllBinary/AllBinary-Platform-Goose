@@ -19,8 +19,15 @@
 // jfield PaymentEntity logUtil tableName
 var PaymentEntity__sinit: i64 = 0;
 recursive fn PaymentEntity__clinit() -> i64 {
-    if jexc != 0 || PaymentEntity__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentEntity__sinit == 2 { return jr_noClassDef("PaymentEntity"); }
+    if PaymentEntity__sinit != 0 { return 0; }
     PaymentEntity__sinit = 1;
+    PaymentEntity__clinitBody();
+    if jexc != 0 { PaymentEntity__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentEntity__clinitBody() -> i64 {
     AbSqlBean__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -82,9 +89,9 @@ recursive fn PaymentEntity__m_setDefault_2__pSO(this: i64, p_userName: i64, p_in
             if jexc != 0 { break; }
             AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyAndValue, l_updateKeyAndValue);
             if jexc != 0 { break; }
-            let jcond_N76541: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76563: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N76541) {
+            if jt(jcond_N76563) {
                 jm_putF_3__hSOS(PaymentEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentEntity__uget_commonStrings(this)), this, jr_str("setDefault"));
                 if jexc != 0 { break; }
             }
@@ -93,9 +100,9 @@ recursive fn PaymentEntity__m_setDefault_2__pSO(this: i64, p_userName: i64, p_in
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N76687: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76709: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76687) {
+            if jt(jcond_N76709) {
                 jm_put_4__hSOSO(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jr_str("setDefault"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -119,12 +126,12 @@ recursive fn PaymentEntity__m_get_1__pS(this: i64, p_userName: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N77188 = true;
+                var jfirst_N77210 = true;
                 loop {
-                    if !jfirst_N77188 {
+                    if !jfirst_N77210 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N77188 = false;
+                    jfirst_N77210 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_paymentHashMap: i64 = jm_get_1__hI(l_paymentList, l_index);
                 if jexc != 0 { break; }
@@ -143,9 +150,9 @@ recursive fn PaymentEntity__m_get_1__pS(this: i64, p_userName: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77492: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77514: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77492) {
+            if jt(jcond_N77514) {
                 jm_put_4__hSOSO(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jgetf_GET(PaymentEntity__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -171,9 +178,9 @@ recursive fn PaymentEntity__m_getDefault_1__pS(this: i64, p_userName: i64) -> i6
             if jt(jb(l_paymentHashMap != 0)) {
                 var l_payment: i64 = Payment__new_1(l_paymentHashMap);
                 if jexc != 0 { break; }
-                let jcond_N78139: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N78161: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N78139) {
+                if jt(jcond_N78161) {
                     jm_putF_3__hSOS(PaymentEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentEntity__uget_commonStrings(this)), this, jr_str("getDefault"));
                     if jexc != 0 { break; }
                 }
@@ -186,9 +193,9 @@ recursive fn PaymentEntity__m_getDefault_1__pS(this: i64, p_userName: i64) -> i6
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N78314: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78336: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78314) {
+            if jt(jcond_N78336) {
                 jm_put_4__hSOSO(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jr_str("getDefault"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -210,9 +217,9 @@ recursive fn PaymentEntity__m_remove_2__pSO(this: i64, p_userName: i64, p_index:
             if jexc != 0 { break; }
             AbSqlBean__m_deleteWhere_1__hO(this, l_whereHashMap);
             if jexc != 0 { break; }
-            let jcond_N78763: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78785: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N78763) {
+            if jt(jcond_N78785) {
                 jm_putF_3__hSOS(PaymentEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentEntity__uget_commonStrings(this)), this, jr_str("remove"));
                 if jexc != 0 { break; }
             }
@@ -221,9 +228,9 @@ recursive fn PaymentEntity__m_remove_2__pSO(this: i64, p_userName: i64, p_index:
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N78909: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78931: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78909) {
+            if jt(jcond_N78931) {
                 jm_put_4__hSOSO(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jr_str("remove"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -264,9 +271,9 @@ recursive fn PaymentEntity__m_add_2__pSO(this: i64, p_userName: i64, p_paymentIn
             if jexc != 0 { break; }
             AbSqlBean__m_insert_1__hO(this, l_vector);
             if jexc != 0 { break; }
-            let jcond_N79904: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N79926: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N79904) {
+            if jt(jcond_N79926) {
                 jm_putF_3__hSOS(PaymentEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentEntity__uget_commonStrings(this)), this, jr_str("add"));
                 if jexc != 0 { break; }
             }
@@ -275,9 +282,9 @@ recursive fn PaymentEntity__m_add_2__pSO(this: i64, p_userName: i64, p_paymentIn
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N80050: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N80072: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N80050) {
+            if jt(jcond_N80072) {
                 jm_put_4__hSOSO(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jr_str("add"), l_e);
                 if jexc != 0 { return 0; }
             }

@@ -21,8 +21,15 @@
 // jabstract BuildMenuCompositeInterface getBuildingScrollSelectionForm_0
 var BuildMenuCompositeInterface__sinit: i64 = 0;
 recursive fn BuildMenuCompositeInterface__clinit() -> i64 {
-    if jexc != 0 || BuildMenuCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BuildMenuCompositeInterface__sinit == 2 { return jr_noClassDef("BuildMenuCompositeInterface"); }
+    if BuildMenuCompositeInterface__sinit != 0 { return 0; }
     BuildMenuCompositeInterface__sinit = 1;
+    BuildMenuCompositeInterface__clinitBody();
+    if jexc != 0 { BuildMenuCompositeInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BuildMenuCompositeInterface__clinitBody() -> i64 {
     return 0;
 }
 

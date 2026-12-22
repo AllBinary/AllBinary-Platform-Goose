@@ -18,8 +18,15 @@
 // jclass BasicArrayListResetablePool extends AbstractArrayListPool
 var BasicArrayListResetablePool__sinit: i64 = 0;
 recursive fn BasicArrayListResetablePool__clinit() -> i64 {
-    if jexc != 0 || BasicArrayListResetablePool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicArrayListResetablePool__sinit == 2 { return jr_noClassDef("BasicArrayListResetablePool"); }
+    if BasicArrayListResetablePool__sinit != 0 { return 0; }
     BasicArrayListResetablePool__sinit = 1;
+    BasicArrayListResetablePool__clinitBody();
+    if jexc != 0 { BasicArrayListResetablePool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicArrayListResetablePool__clinitBody() -> i64 {
     AbstractArrayListPool__clinit();
     if jexc != 0 { return 0; }
     return 0;

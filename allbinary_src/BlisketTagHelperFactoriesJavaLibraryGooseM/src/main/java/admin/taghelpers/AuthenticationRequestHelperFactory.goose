@@ -19,8 +19,15 @@
 // jfield AuthenticationRequestHelperFactory logUtil
 var AuthenticationRequestHelperFactory__sinit: i64 = 0;
 recursive fn AuthenticationRequestHelperFactory__clinit() -> i64 {
-    if jexc != 0 || AuthenticationRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AuthenticationRequestHelperFactory__sinit == 2 { return jr_noClassDef("AuthenticationRequestHelperFactory"); }
+    if AuthenticationRequestHelperFactory__sinit != 0 { return 0; }
     AuthenticationRequestHelperFactory__sinit = 1;
+    AuthenticationRequestHelperFactory__clinitBody();
+    if jexc != 0 { AuthenticationRequestHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AuthenticationRequestHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

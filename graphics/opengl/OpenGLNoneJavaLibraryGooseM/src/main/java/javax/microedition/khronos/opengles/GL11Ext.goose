@@ -73,8 +73,15 @@ var GL11Ext__sv_GL_WEIGHT_ARRAY_TYPE_OES: i64 = 0;
 recursive fn GL11Ext__sget_GL_WEIGHT_ARRAY_TYPE_OES() -> i64 { GL11Ext__clinit(); return GL11Ext__sv_GL_WEIGHT_ARRAY_TYPE_OES; }
 recursive fn GL11Ext__sset_GL_WEIGHT_ARRAY_TYPE_OES(v: i64) -> i64 { GL11Ext__clinit(); if jexc != 0 { return 0; } GL11Ext__sv_GL_WEIGHT_ARRAY_TYPE_OES = v; return v; }
 recursive fn GL11Ext__clinit() -> i64 {
-    if jexc != 0 || GL11Ext__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GL11Ext__sinit == 2 { return jr_noClassDef("GL11Ext"); }
+    if GL11Ext__sinit != 0 { return 0; }
     GL11Ext__sinit = 1;
+    GL11Ext__clinitBody();
+    if jexc != 0 { GL11Ext__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GL11Ext__clinitBody() -> i64 {
     GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES = 35742;
     GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_OES = 34884;
     GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_POINTER_OES = 34889;

@@ -19,8 +19,15 @@
 // jfield NewPasswordEmail logUtil commonStrings abeClientInformation userInterface newPassword
 var NewPasswordEmail__sinit: i64 = 0;
 recursive fn NewPasswordEmail__clinit() -> i64 {
-    if jexc != 0 || NewPasswordEmail__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NewPasswordEmail__sinit == 2 { return jr_noClassDef("NewPasswordEmail"); }
+    if NewPasswordEmail__sinit != 0 { return 0; }
     NewPasswordEmail__sinit = 1;
+    NewPasswordEmail__clinitBody();
+    if jexc != 0 { NewPasswordEmail__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NewPasswordEmail__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

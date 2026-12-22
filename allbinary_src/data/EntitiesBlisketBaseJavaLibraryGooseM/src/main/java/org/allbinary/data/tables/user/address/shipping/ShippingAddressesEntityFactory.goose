@@ -22,8 +22,15 @@ var ShippingAddressesEntityFactory__sv_instance: i64 = 0;
 recursive fn ShippingAddressesEntityFactory__sget_instance() -> i64 { ShippingAddressesEntityFactory__clinit(); return ShippingAddressesEntityFactory__sv_instance; }
 recursive fn ShippingAddressesEntityFactory__sset_instance(v: i64) -> i64 { ShippingAddressesEntityFactory__clinit(); if jexc != 0 { return 0; } ShippingAddressesEntityFactory__sv_instance = v; return v; }
 recursive fn ShippingAddressesEntityFactory__clinit() -> i64 {
-    if jexc != 0 || ShippingAddressesEntityFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingAddressesEntityFactory__sinit == 2 { return jr_noClassDef("ShippingAddressesEntityFactory"); }
+    if ShippingAddressesEntityFactory__sinit != 0 { return 0; }
     ShippingAddressesEntityFactory__sinit = 1;
+    ShippingAddressesEntityFactory__clinitBody();
+    if jexc != 0 { ShippingAddressesEntityFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingAddressesEntityFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ShippingAddressesEntityFactory__new_0(); if jexc != 0 { return 0; } ShippingAddressesEntityFactory__sv_instance = jv; }

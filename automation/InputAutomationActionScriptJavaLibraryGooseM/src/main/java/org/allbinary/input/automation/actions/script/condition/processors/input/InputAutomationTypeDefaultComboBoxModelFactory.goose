@@ -18,8 +18,15 @@
 // jclass InputAutomationTypeDefaultComboBoxModelFactory extends Object
 var InputAutomationTypeDefaultComboBoxModelFactory__sinit: i64 = 0;
 recursive fn InputAutomationTypeDefaultComboBoxModelFactory__clinit() -> i64 {
-    if jexc != 0 || InputAutomationTypeDefaultComboBoxModelFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationTypeDefaultComboBoxModelFactory__sinit == 2 { return jr_noClassDef("InputAutomationTypeDefaultComboBoxModelFactory"); }
+    if InputAutomationTypeDefaultComboBoxModelFactory__sinit != 0 { return 0; }
     InputAutomationTypeDefaultComboBoxModelFactory__sinit = 1;
+    InputAutomationTypeDefaultComboBoxModelFactory__clinitBody();
+    if jexc != 0 { InputAutomationTypeDefaultComboBoxModelFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationTypeDefaultComboBoxModelFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

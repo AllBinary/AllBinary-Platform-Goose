@@ -22,8 +22,15 @@
 // jabstract DropCellPositionGeneratorInterface isDropAllowedAt_1
 var DropCellPositionGeneratorInterface__sinit: i64 = 0;
 recursive fn DropCellPositionGeneratorInterface__clinit() -> i64 {
-    if jexc != 0 || DropCellPositionGeneratorInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DropCellPositionGeneratorInterface__sinit == 2 { return jr_noClassDef("DropCellPositionGeneratorInterface"); }
+    if DropCellPositionGeneratorInterface__sinit != 0 { return 0; }
     DropCellPositionGeneratorInterface__sinit = 1;
+    DropCellPositionGeneratorInterface__clinitBody();
+    if jexc != 0 { DropCellPositionGeneratorInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DropCellPositionGeneratorInterface__clinitBody() -> i64 {
     return 0;
 }
 

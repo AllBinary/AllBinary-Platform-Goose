@@ -19,8 +19,15 @@
 // jfield LicenseServerInitFileUtil logUtil commonStrings NULL_OUTPUT_STREAM
 var LicenseServerInitFileUtil__sinit: i64 = 0;
 recursive fn LicenseServerInitFileUtil__clinit() -> i64 {
-    if jexc != 0 || LicenseServerInitFileUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LicenseServerInitFileUtil__sinit == 2 { return jr_noClassDef("LicenseServerInitFileUtil"); }
+    if LicenseServerInitFileUtil__sinit != 0 { return 0; }
     LicenseServerInitFileUtil__sinit = 1;
+    LicenseServerInitFileUtil__clinitBody();
+    if jexc != 0 { LicenseServerInitFileUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LicenseServerInitFileUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -99,7 +106,7 @@ recursive fn LicenseServerInitFileUtil__m_write_0(this: i64) -> i64 {
                 if jt(jb(l_b == (-1))) {
                     break;
                 }
-                jm_write_1__hI(l_fileOutputStream, l_b);
+                jm_write_1__hI__xint(l_fileOutputStream, l_b);
                 if jexc != 0 { break; }
                 l_index = ji(l_index + 1);
             }

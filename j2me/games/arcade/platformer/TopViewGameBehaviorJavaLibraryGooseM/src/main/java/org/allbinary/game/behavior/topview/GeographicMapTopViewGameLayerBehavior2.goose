@@ -19,8 +19,15 @@
 // jfield GeographicMapTopViewGameLayerBehavior2 gravityUtil geographicMapBehavior autoStepBlocks offsetY previousGeographicMapCellPosition
 var GeographicMapTopViewGameLayerBehavior2__sinit: i64 = 0;
 recursive fn GeographicMapTopViewGameLayerBehavior2__clinit() -> i64 {
-    if jexc != 0 || GeographicMapTopViewGameLayerBehavior2__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeographicMapTopViewGameLayerBehavior2__sinit == 2 { return jr_noClassDef("GeographicMapTopViewGameLayerBehavior2"); }
+    if GeographicMapTopViewGameLayerBehavior2__sinit != 0 { return 0; }
     GeographicMapTopViewGameLayerBehavior2__sinit = 1;
+    GeographicMapTopViewGameLayerBehavior2__clinitBody();
+    if jexc != 0 { GeographicMapTopViewGameLayerBehavior2__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeographicMapTopViewGameLayerBehavior2__clinitBody() -> i64 {
     GeographicMapTopViewLayerBehavior__clinit();
     if jexc != 0 { return 0; }
     return 0;

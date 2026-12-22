@@ -37,8 +37,15 @@ var Email__sv_SMTP_LOCAL_HOST: i64 = 0;
 recursive fn Email__sget_SMTP_LOCAL_HOST() -> i64 { Email__clinit(); return Email__sv_SMTP_LOCAL_HOST; }
 recursive fn Email__sset_SMTP_LOCAL_HOST(v: i64) -> i64 { Email__clinit(); if jexc != 0 { return 0; } Email__sv_SMTP_LOCAL_HOST = v; return v; }
 recursive fn Email__clinit() -> i64 {
-    if jexc != 0 || Email__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Email__sinit == 2 { return jr_noClassDef("Email"); }
+    if Email__sinit != 0 { return 0; }
     Email__sinit = 1;
+    Email__clinitBody();
+    if jexc != 0 { Email__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Email__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     Email__sv_DEBUG = jr_str("mail.debug");
@@ -127,16 +134,16 @@ recursive fn Email__m_init_7__pSSSSSSS(this: i64, p_from: i64, p_to: i64, p_subj
             if jexc != 0 { break; }
             jm_setText_1__hS(jr_aget(l_mimeBodyParts, 0), l_textBody);
             if jexc != 0 { break; }
-            let jcond_N74268: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_htmlAttachment));
+            let jcond_N74290: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_htmlAttachment));
             if jexc != 0 { break; }
-            if jt(jcond_N74268) {
+            if jt(jcond_N74290) {
                 var l_internetHeaders: i64 = InternetHeaders__new_0();
                 if jexc != 0 { break; }
                 jm_addHeader_2__hSS(l_internetHeaders, jr_str("Content-Type"), jr_str("text/html"));
                 if jexc != 0 { break; }
-                let jcond_N74395: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_contentBase));
+                let jcond_N74417: i64 = jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_contentBase));
                 if jexc != 0 { break; }
-                if jt(jcond_N74395) {
+                if jt(jcond_N74417) {
                     jm_addHeader_2__hSS(l_internetHeaders, jr_str("Content-Base"), l_contentBase);
                     if jexc != 0 { break; }
                 }
@@ -150,9 +157,9 @@ recursive fn Email__m_init_7__pSSSSSSS(this: i64, p_from: i64, p_to: i64, p_subj
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74807: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74829: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74807) {
+            if jt(jcond_N74829) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_put_4__hSOSO(Email__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("emailConstructor"), l_e);
@@ -181,12 +188,12 @@ recursive fn Email__m_init_8__pSOAAAASA(this: i64, p_server: i64, p_authenticato
         loop {
             var l_hostName: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
             if jexc != 0 { break; }
-            let jcond_N75356: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_hostName);
+            let jcond_N75378: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_hostName);
             if jexc != 0 { break; }
-            if jt(jcond_N75356) {
-                let jcond_N75404: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N75378) {
+                let jcond_N75426: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N75404) {
+                if jt(jcond_N75426) {
                     jm_putF_3__hSOS(Email__uget_logUtil(this), jr_str("Unable to get HostName so using fake"), this, jr_str("init()"));
                     if jexc != 0 { break; }
                 }
@@ -198,9 +205,9 @@ recursive fn Email__m_init_8__pSOAAAASA(this: i64, p_server: i64, p_authenticato
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N75590: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75612: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75590) {
+            if jt(jcond_N75612) {
                 jm_put_4__hSOSO(Email__uget_logUtil(this), jr_str("Continuing on Exception: Unable to get HostName"), this, jr_str("init()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -240,13 +247,13 @@ recursive fn Email__m_init_8__pSOAAAASA(this: i64, p_server: i64, p_authenticato
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N76505 = true;
+            var jfirst_N76527 = true;
             loop {
-                if !jfirst_N76505 {
+                if !jfirst_N76527 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N76505 = false;
-                let jcond_N76567: i64 = jb(l_i < jr_alen(l_mimeBodyParts)); if jexc != 0 || !jt(jcond_N76567) { break; }
+                jfirst_N76527 = false;
+                let jcond_N76589: i64 = jb(l_i < jr_alen(l_mimeBodyParts)); if jexc != 0 || !jt(jcond_N76589) { break; }
             jm_addBodyPart_1__hO(l_mimeMultipart, jr_aget(l_mimeBodyParts, l_i));
             if jexc != 0 { break; }
             }
@@ -287,13 +294,13 @@ recursive fn Email__m_toHashMap_0(this: i64) -> i64 {
             if jt(jb(l_addresses != 0)) {
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N77403 = true;
+                    var jfirst_N77425 = true;
                     loop {
-                        if !jfirst_N77403 {
+                        if !jfirst_N77425 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N77403 = false;
-                        let jcond_N77492: i64 = jb(l_index < jr_alen(l_addresses)); if jexc != 0 || !jt(jcond_N77492) { break; }
+                        jfirst_N77425 = false;
+                        let jcond_N77514: i64 = jb(l_index < jr_alen(l_addresses)); if jexc != 0 || !jt(jcond_N77514) { break; }
                     jm_put_2__hSS(l_hashMap, EmailData__sget_FROM(), jm_toString_0(jr_aget(l_addresses, l_index)));
                     if jexc != 0 { break; }
                     }
@@ -305,13 +312,13 @@ recursive fn Email__m_toHashMap_0(this: i64) -> i64 {
             if jt(jb(l_addresses != 0)) {
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N77682 = true;
+                    var jfirst_N77704 = true;
                     loop {
-                        if !jfirst_N77682 {
+                        if !jfirst_N77704 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N77682 = false;
-                        let jcond_N77771: i64 = jb(l_index < jr_alen(l_addresses)); if jexc != 0 || !jt(jcond_N77771) { break; }
+                        jfirst_N77704 = false;
+                        let jcond_N77793: i64 = jb(l_index < jr_alen(l_addresses)); if jexc != 0 || !jt(jcond_N77793) { break; }
                     jm_put_2__hSS(l_hashMap, EmailData__sget_TO(), jm_toString_0(jr_aget(l_addresses, l_index)));
                     if jexc != 0 { break; }
                     }
@@ -323,13 +330,13 @@ recursive fn Email__m_toHashMap_0(this: i64) -> i64 {
             if jt(jb(l_addresses != 0)) {
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N77961 = true;
+                    var jfirst_N77983 = true;
                     loop {
-                        if !jfirst_N77961 {
+                        if !jfirst_N77983 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N77961 = false;
-                        let jcond_N78050: i64 = jb(l_index < jr_alen(l_addresses)); if jexc != 0 || !jt(jcond_N78050) { break; }
+                        jfirst_N77983 = false;
+                        let jcond_N78072: i64 = jb(l_index < jr_alen(l_addresses)); if jexc != 0 || !jt(jcond_N78072) { break; }
                     jm_put_2__hSS(l_hashMap, EmailData__sget_CC(), jm_toString_0(jr_aget(l_addresses, l_index)));
                     if jexc != 0 { break; }
                     }
@@ -341,13 +348,13 @@ recursive fn Email__m_toHashMap_0(this: i64) -> i64 {
             if jt(jb(l_addresses != 0)) {
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N78240 = true;
+                    var jfirst_N78262 = true;
                     loop {
-                        if !jfirst_N78240 {
+                        if !jfirst_N78262 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N78240 = false;
-                        let jcond_N78329: i64 = jb(l_index < jr_alen(l_addresses)); if jexc != 0 || !jt(jcond_N78329) { break; }
+                        jfirst_N78262 = false;
+                        let jcond_N78351: i64 = jb(l_index < jr_alen(l_addresses)); if jexc != 0 || !jt(jcond_N78351) { break; }
                     jm_put_2__hSS(l_hashMap, EmailData__sget_BCC(), jm_toString_0(jr_aget(l_addresses, l_index)));
                     if jexc != 0 { break; }
                     }
@@ -361,13 +368,13 @@ recursive fn Email__m_toHashMap_0(this: i64) -> i64 {
             if jt(jb(l_mimeMultipart != 0)) {
                 if true {
                     var l_index: i64 = 0;
-                    var jfirst_N78573 = true;
+                    var jfirst_N78595 = true;
                     loop {
-                        if !jfirst_N78573 {
+                        if !jfirst_N78595 {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N78573 = false;
-                        let jcond_N78721: i64 = /* junknown LESS */ jb(l_index < jm_getCount_0(l_mimeMultipart)); if jexc != 0 || !jt(jcond_N78721) { break; }
+                        jfirst_N78595 = false;
+                        let jcond_N78743: i64 = /* junknown LESS */ jb(l_index < jm_getCount_0(l_mimeMultipart)); if jexc != 0 || !jt(jcond_N78743) { break; }
                     var l_content: i64 = jm_getContent_0(jm_getBodyPart_1__hI(l_mimeMultipart, l_index));
                     if jexc != 0 { break; }
                     jm_put_2__hSS(l_hashMap, EmailData__sget_CONTENT(), l_content);
@@ -382,9 +389,9 @@ recursive fn Email__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N78832: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78854: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78832) {
+            if jt(jcond_N78854) {
                 jm_put_4__hSOSO(Email__uget_logUtil(this), jgetf_EXCEPTION(Email__uget_commonStrings(this)), this, jr_str("toHashMap()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -397,7 +404,7 @@ recursive fn Email__m_toHashMap_0(this: i64) -> i64 {
 recursive fn Email__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, EmailData__sget_NAME(), jm_toHashMap_0(this));
+        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, EmailData__sget_NAME(), jm_toHashMap_0(this));
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

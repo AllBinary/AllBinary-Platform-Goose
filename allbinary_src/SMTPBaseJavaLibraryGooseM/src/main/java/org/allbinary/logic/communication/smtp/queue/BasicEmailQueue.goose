@@ -25,8 +25,15 @@ var BasicEmailQueue__sv_basicEmailQueue: i64 = 0;
 recursive fn BasicEmailQueue__sget_basicEmailQueue() -> i64 { BasicEmailQueue__clinit(); return BasicEmailQueue__sv_basicEmailQueue; }
 recursive fn BasicEmailQueue__sset_basicEmailQueue(v: i64) -> i64 { BasicEmailQueue__clinit(); if jexc != 0 { return 0; } BasicEmailQueue__sv_basicEmailQueue = v; return v; }
 recursive fn BasicEmailQueue__clinit() -> i64 {
-    if jexc != 0 || BasicEmailQueue__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicEmailQueue__sinit == 2 { return jr_noClassDef("BasicEmailQueue"); }
+    if BasicEmailQueue__sinit != 0 { return 0; }
     BasicEmailQueue__sinit = 1;
+    BasicEmailQueue__clinitBody();
+    if jexc != 0 { BasicEmailQueue__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicEmailQueue__clinitBody() -> i64 {
     BasicQueue__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicEmailQueue__new_0(); if jexc != 0 { return 0; } BasicEmailQueue__sv_instance = jv; }
@@ -68,7 +75,7 @@ recursive fn BasicEmailQueue__s_getInstance_0() -> i64 {
 recursive fn BasicEmailQueue__m_offer_1__pO(this: i64, p_emailInterface: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_emailInterface: i64 = p_emailInterface;
-        jm_offer_1__hO(this, l_emailInterface);
+        jm_offer_1__hO__xAny(this, l_emailInterface);
         if jexc != 0 { return 0; }
         jm_post_1__hO(this, l_emailInterface);
         if jexc != 0 { return 0; }
@@ -78,7 +85,7 @@ recursive fn BasicEmailQueue__m_offer_1__pO(this: i64, p_emailInterface: i64) ->
 recursive fn BasicEmailQueue__m_remove_1__pO(this: i64, p_emailInterface: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_emailInterface: i64 = p_emailInterface;
-        jm_remove_1__hO(this, l_emailInterface);
+        jm_remove_1__hO__xAny(this, l_emailInterface);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -90,10 +97,10 @@ recursive fn BasicEmailQueue__m_remove_0(this: i64) -> i64 {
 recursive fn BasicEmailQueue__m_post_1__pO(this: i64, p_emailInterface: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_emailInterface: i64 = p_emailInterface;
-        let jcond_N69064: i64 = jm_send_1__hO(this, l_emailInterface);
+        let jcond_N69066: i64 = jm_send_1__hO(this, l_emailInterface);
         if jexc != 0 { return 0; }
-        if jt(jcond_N69064) {
-            jm_remove_1__hO(this, l_emailInterface);
+        if jt(jcond_N69066) {
+            jm_remove_1__hO__xEmailInterface(this, l_emailInterface);
             if jexc != 0 { return 0; }
             jm_processAllUnsent_0(this);
             if jexc != 0 { return 0; }
@@ -106,19 +113,19 @@ recursive fn BasicEmailQueue__m_processAllUnsent_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69262 = true;
+            var jfirst_N69265 = true;
             loop {
-                if !jfirst_N69262 {
+                if !jfirst_N69265 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69262 = false;
+                jfirst_N69265 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_emailInterface: i64 = jm_get_1__hI(BasicEmailQueue__uget_queueVector(this), l_index);
             if jexc != 0 { break; }
-            let jcond_N69346: i64 = jm_send_1__hO(this, l_emailInterface);
+            let jcond_N69349: i64 = jm_send_1__hO(this, l_emailInterface);
             if jexc != 0 { break; }
-            if jt(jcond_N69346) {
-                jm_remove_1__hO(this, l_emailInterface);
+            if jt(jcond_N69349) {
+                jm_remove_1__hO__xEmailInterface(this, l_emailInterface);
                 if jexc != 0 { break; }
                 jm_processAllUnsent_0(this);
                 if jexc != 0 { break; }
@@ -132,17 +139,17 @@ recursive fn BasicEmailQueue__m_send_1__pO(this: i64, p_emailInterface: i64) -> 
     if jexc != 0 { return 0; }
     var l_emailInterface: i64 = p_emailInterface;
         loop {
-            let jcond_N69556: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N69560: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N69556) {
+            if jt(jcond_N69560) {
                 jm_putF_3__hSOS(BasicEmailQueue__uget_logUtil(this), jr_concat(jr_str("Sending: "), jm_log_0(l_emailInterface)), this, jr_str("send"));
                 if jexc != 0 { break; }
             }
             Transport__s_send_1__hO(jm_getMimeMessage_0(l_emailInterface));
             if jexc != 0 { break; }
-            let jcond_N69747: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N69751: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N69747) {
+            if jt(jcond_N69751) {
                 jm_putF_3__hSOS(BasicEmailQueue__uget_logUtil(this), jr_concat(jr_str("Email Send Debug: "), jm_getDebugInfo_0(l_emailInterface)), this, jr_str("send"));
                 if jexc != 0 { break; }
             }
@@ -152,9 +159,9 @@ recursive fn BasicEmailQueue__m_send_1__pO(this: i64, p_emailInterface: i64) -> 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N69910: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N69914: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N69910) {
+            if jt(jcond_N69914) {
                 jm_put_4__hSOSO(BasicEmailQueue__uget_logUtil(this), jr_concat(jr_str("Failed Email Send Debug: "), jm_getDebugInfo_0(l_emailInterface)), this, jr_str("send"), l_e);
                 if jexc != 0 { return 0; }
             }

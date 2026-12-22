@@ -28,8 +28,15 @@ var UnitWaypointBehavior2__sv_TARGET_LAYER: i64 = 0;
 recursive fn UnitWaypointBehavior2__sget_TARGET_LAYER() -> i64 { UnitWaypointBehavior2__clinit(); return UnitWaypointBehavior2__sv_TARGET_LAYER; }
 recursive fn UnitWaypointBehavior2__sset_TARGET_LAYER(v: i64) -> i64 { UnitWaypointBehavior2__clinit(); if jexc != 0 { return 0; } UnitWaypointBehavior2__sv_TARGET_LAYER = v; return v; }
 recursive fn UnitWaypointBehavior2__clinit() -> i64 {
-    if jexc != 0 || UnitWaypointBehavior2__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UnitWaypointBehavior2__sinit == 2 { return jr_noClassDef("UnitWaypointBehavior2"); }
+    if UnitWaypointBehavior2__sinit != 0 { return 0; }
     UnitWaypointBehavior2__sinit = 1;
+    UnitWaypointBehavior2__clinitBody();
+    if jexc != 0 { UnitWaypointBehavior2__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UnitWaypointBehavior2__clinitBody() -> i64 {
     UnitWaypointBehavior__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } UnitWaypointBehavior2__sv_runningWaypointPathList = jv; }
@@ -776,8 +783,15 @@ recursive fn UnitWaypointBehavior2__m_buildingChase_2__pOO(this: i64, p_allbinar
 // jouter BuildingSteeringVisitor UnitWaypointBehavior2
 var BuildingSteeringVisitor__sinit: i64 = 0;
 recursive fn BuildingSteeringVisitor__clinit() -> i64 {
-    if jexc != 0 || BuildingSteeringVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BuildingSteeringVisitor__sinit == 2 { return jr_noClassDef("BuildingSteeringVisitor"); }
+    if BuildingSteeringVisitor__sinit != 0 { return 0; }
     BuildingSteeringVisitor__sinit = 1;
+    BuildingSteeringVisitor__clinitBody();
+    if jexc != 0 { BuildingSteeringVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BuildingSteeringVisitor__clinitBody() -> i64 {
     SteeringVisitor__clinit();
     if jexc != 0 { return 0; }
     return 0;

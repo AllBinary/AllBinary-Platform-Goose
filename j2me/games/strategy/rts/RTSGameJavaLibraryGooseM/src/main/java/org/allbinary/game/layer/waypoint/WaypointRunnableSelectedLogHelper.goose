@@ -22,8 +22,15 @@ var WaypointRunnableSelectedLogHelper__sv_instanceC: i64 = 0;
 recursive fn WaypointRunnableSelectedLogHelper__sget_instanceC() -> i64 { WaypointRunnableSelectedLogHelper__clinit(); return WaypointRunnableSelectedLogHelper__sv_instanceC; }
 recursive fn WaypointRunnableSelectedLogHelper__sset_instanceC(v: i64) -> i64 { WaypointRunnableSelectedLogHelper__clinit(); if jexc != 0 { return 0; } WaypointRunnableSelectedLogHelper__sv_instanceC = v; return v; }
 recursive fn WaypointRunnableSelectedLogHelper__clinit() -> i64 {
-    if jexc != 0 || WaypointRunnableSelectedLogHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WaypointRunnableSelectedLogHelper__sinit == 2 { return jr_noClassDef("WaypointRunnableSelectedLogHelper"); }
+    if WaypointRunnableSelectedLogHelper__sinit != 0 { return 0; }
     WaypointRunnableSelectedLogHelper__sinit = 1;
+    WaypointRunnableSelectedLogHelper__clinitBody();
+    if jexc != 0 { WaypointRunnableSelectedLogHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WaypointRunnableSelectedLogHelper__clinitBody() -> i64 {
     WaypointRunnableLogHelper__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = WaypointRunnableSelectedLogHelper__new_0(); if jexc != 0 { return 0; } WaypointRunnableSelectedLogHelper__sv_instanceC = jv; }

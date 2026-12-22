@@ -18,8 +18,15 @@
 // jclass PathFinderGraphHackVisitor extends BasePathFinderGraphVisitor
 var PathFinderGraphHackVisitor__sinit: i64 = 0;
 recursive fn PathFinderGraphHackVisitor__clinit() -> i64 {
-    if jexc != 0 || PathFinderGraphHackVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PathFinderGraphHackVisitor__sinit == 2 { return jr_noClassDef("PathFinderGraphHackVisitor"); }
+    if PathFinderGraphHackVisitor__sinit != 0 { return 0; }
     PathFinderGraphHackVisitor__sinit = 1;
+    PathFinderGraphHackVisitor__clinitBody();
+    if jexc != 0 { PathFinderGraphHackVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PathFinderGraphHackVisitor__clinitBody() -> i64 {
     BasePathFinderGraphVisitor__clinit();
     if jexc != 0 { return 0; }
     return 0;

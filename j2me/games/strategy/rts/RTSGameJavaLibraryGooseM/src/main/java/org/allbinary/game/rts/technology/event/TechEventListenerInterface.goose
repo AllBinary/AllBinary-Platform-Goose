@@ -18,8 +18,15 @@
 // jabstract TechEventListenerInterface onTechEvent_1
 var TechEventListenerInterface__sinit: i64 = 0;
 recursive fn TechEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || TechEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TechEventListenerInterface__sinit == 2 { return jr_noClassDef("TechEventListenerInterface"); }
+    if TechEventListenerInterface__sinit != 0 { return 0; }
     TechEventListenerInterface__sinit = 1;
+    TechEventListenerInterface__clinitBody();
+    if jexc != 0 { TechEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TechEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

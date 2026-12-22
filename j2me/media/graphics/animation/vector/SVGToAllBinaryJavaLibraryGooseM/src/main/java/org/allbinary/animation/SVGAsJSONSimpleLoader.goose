@@ -22,8 +22,15 @@ var SVGAsJSONSimpleLoader__sv_instance: i64 = 0;
 recursive fn SVGAsJSONSimpleLoader__sget_instance() -> i64 { SVGAsJSONSimpleLoader__clinit(); return SVGAsJSONSimpleLoader__sv_instance; }
 recursive fn SVGAsJSONSimpleLoader__sset_instance(v: i64) -> i64 { SVGAsJSONSimpleLoader__clinit(); if jexc != 0 { return 0; } SVGAsJSONSimpleLoader__sv_instance = v; return v; }
 recursive fn SVGAsJSONSimpleLoader__clinit() -> i64 {
-    if jexc != 0 || SVGAsJSONSimpleLoader__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SVGAsJSONSimpleLoader__sinit == 2 { return jr_noClassDef("SVGAsJSONSimpleLoader"); }
+    if SVGAsJSONSimpleLoader__sinit != 0 { return 0; }
     SVGAsJSONSimpleLoader__sinit = 1;
+    SVGAsJSONSimpleLoader__clinitBody();
+    if jexc != 0 { SVGAsJSONSimpleLoader__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SVGAsJSONSimpleLoader__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = SVGAsJSONSimpleLoader__new_0(); if jexc != 0 { return 0; } SVGAsJSONSimpleLoader__sv_instance = jv; }
@@ -303,9 +310,9 @@ recursive fn SVGAsJSONSimpleLoader__m_readInt_3__pOSI(this: i64, p_anyType: i64,
     var l_key: i64 = p_key;
     var l_defaultValue: i64 = p_defaultValue;
         loop {
-            let jcond_N75390: i64 = jm_has_1__hS(l_anyType, l_key);
+            let jcond_N75392: i64 = jm_has_1__hS(l_anyType, l_key);
             if jexc != 0 { break; }
-            if jt(jcond_N75390) {
+            if jt(jcond_N75392) {
                 var l_value: i64 = jm_get_1__hS(l_anyType, l_key);
                 if jexc != 0 { break; }
                 if true { let jrv: i64 = jm_toInt_2__hOS(this, l_value, l_key); if jexc != 0 { break; } return jrv; }
@@ -350,22 +357,22 @@ recursive fn SVGAsJSONSimpleLoader__m_asObject_2__pOS(this: i64, p_value: i64, p
 recursive fn SVGAsJSONSimpleLoader__m_toPoints_1__pO(this: i64, p_pointVector: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_pointVector: i64 = p_pointVector;
-        let jcond_N76232: i64 = jb(jm_size_0(l_pointVector) == 0);
+        let jcond_N76236: i64 = jb(jm_size_0(l_pointVector) == 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N76232) {
+        if jt(jcond_N76236) {
             return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this);
         }
         var l_points: i64 = jr_newArray2(jm_size_0(l_pointVector), 2);
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N76380 = true;
+            var jfirst_N76384 = true;
             loop {
-                if !jfirst_N76380 {
+                if !jfirst_N76384 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N76380 = false;
-                let jcond_N76524: i64 = jb(l_index < jm_size_0(l_pointVector)); if jexc != 0 || !jt(jcond_N76524) { break; }
+                jfirst_N76384 = false;
+                let jcond_N76528: i64 = jb(l_index < jm_size_0(l_pointVector)); if jexc != 0 || !jt(jcond_N76528) { break; }
             var l_point: i64 = jm_get_1__hI(l_pointVector, l_index);
             if jexc != 0 { break; }
             jr_aset(l_points, l_index, l_point);
@@ -389,23 +396,23 @@ recursive fn SVGAsJSONSimpleLoader__s_main_1__pA(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N77017 = true;
+            var jfirst_N77021 = true;
             loop {
-                if !jfirst_N77017 {
+                if !jfirst_N77021 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77017 = false;
+                jfirst_N77021 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_size2: i64 = jr_alen(jr_aget(l_points, l_index));
             if jexc != 0 { break; }
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N77095 = true;
+                var jfirst_N77099 = true;
                 loop {
-                    if !jfirst_N77095 {
+                    if !jfirst_N77099 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N77095 = false;
+                    jfirst_N77099 = false;
                     if !jt(jb(l_index2 < l_size2)) { break; }
                 jm_appendint_1__hI(l_stringBuilder, jr_aget(jr_aget(l_points, l_index), l_index2));
                 if jexc != 0 { break; }

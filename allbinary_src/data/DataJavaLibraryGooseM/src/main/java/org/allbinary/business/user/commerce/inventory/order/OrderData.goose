@@ -39,8 +39,15 @@ var OrderData__sv_STORECANCELCOMMENT: i64 = 0;
 recursive fn OrderData__sget_STORECANCELCOMMENT() -> i64 { OrderData__clinit(); return OrderData__sv_STORECANCELCOMMENT; }
 recursive fn OrderData__sset_STORECANCELCOMMENT(v: i64) -> i64 { OrderData__clinit(); if jexc != 0 { return 0; } OrderData__sv_STORECANCELCOMMENT = v; return v; }
 recursive fn OrderData__clinit() -> i64 {
-    if jexc != 0 || OrderData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderData__sinit == 2 { return jr_noClassDef("OrderData"); }
+    if OrderData__sinit != 0 { return 0; }
     OrderData__sinit = 1;
+    OrderData__clinitBody();
+    if jexc != 0 { OrderData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     OrderData__sv_ORDERS = jr_str("ORDERS");

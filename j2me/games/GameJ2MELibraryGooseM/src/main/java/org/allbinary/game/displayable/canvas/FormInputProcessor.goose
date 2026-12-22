@@ -19,8 +19,15 @@
 // jfield FormInputProcessor logUtil commonStrings gameKeyEventFactory downKeyEventHandler upGameKeyEventHandler inputFactory platformKeyFactory allBinaryGameCanvas
 var FormInputProcessor__sinit: i64 = 0;
 recursive fn FormInputProcessor__clinit() -> i64 {
-    if jexc != 0 || FormInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FormInputProcessor__sinit == 2 { return jr_noClassDef("FormInputProcessor"); }
+    if FormInputProcessor__sinit != 0 { return 0; }
     FormInputProcessor__sinit = 1;
+    FormInputProcessor__clinitBody();
+    if jexc != 0 { FormInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FormInputProcessor__clinitBody() -> i64 {
     InputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -92,9 +99,9 @@ recursive fn FormInputProcessor__m_keyReleasedByDevice_3__pOII(this: i64, p_canv
         loop {
             var l_input: i64 = jm_getInstanceById_1__hI(FormInputProcessor__uget_inputFactory(this), l_keyCode);
             if jexc != 0 { break; }
-            let jcond_N84732: i64 = jm_isEnter_1__hO(FormInputProcessor__uget_platformKeyFactory(this), l_input);
+            let jcond_N84754: i64 = jm_isEnter_1__hO(FormInputProcessor__uget_platformKeyFactory(this), l_input);
             if jexc != 0 { break; }
-            if jt(jcond_N84732) {
+            if jt(jcond_N84754) {
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this))), l_deviceId)), this, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(this)));
                 if jexc != 0 { break; }
                 var l_gameKey: i64 = jgetf_KEY_NUM0(GameKeyFactory__s_getInstance_0());

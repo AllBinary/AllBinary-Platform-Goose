@@ -18,8 +18,15 @@
 // jclass SingleLayerLayerManager extends LayerManager
 var SingleLayerLayerManager__sinit: i64 = 0;
 recursive fn SingleLayerLayerManager__clinit() -> i64 {
-    if jexc != 0 || SingleLayerLayerManager__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SingleLayerLayerManager__sinit == 2 { return jr_noClassDef("SingleLayerLayerManager"); }
+    if SingleLayerLayerManager__sinit != 0 { return 0; }
     SingleLayerLayerManager__sinit = 1;
+    SingleLayerLayerManager__clinitBody();
+    if jexc != 0 { SingleLayerLayerManager__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SingleLayerLayerManager__clinitBody() -> i64 {
     LayerManager__clinit();
     if jexc != 0 { return 0; }
     return 0;

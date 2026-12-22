@@ -19,8 +19,15 @@
 // jfield Line p1 p2 deltaX deltaY
 var Line__sinit: i64 = 0;
 recursive fn Line__clinit() -> i64 {
-    if jexc != 0 || Line__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Line__sinit == 2 { return jr_noClassDef("Line"); }
+    if Line__sinit != 0 { return 0; }
     Line__sinit = 1;
+    Line__clinitBody();
+    if jexc != 0 { Line__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Line__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

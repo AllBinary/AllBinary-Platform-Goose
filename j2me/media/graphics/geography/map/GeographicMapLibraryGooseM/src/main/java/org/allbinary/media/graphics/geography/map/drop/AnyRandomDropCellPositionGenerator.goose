@@ -19,8 +19,15 @@
 // jfield AnyRandomDropCellPositionGenerator list geographicMapInterface
 var AnyRandomDropCellPositionGenerator__sinit: i64 = 0;
 recursive fn AnyRandomDropCellPositionGenerator__clinit() -> i64 {
-    if jexc != 0 || AnyRandomDropCellPositionGenerator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AnyRandomDropCellPositionGenerator__sinit == 2 { return jr_noClassDef("AnyRandomDropCellPositionGenerator"); }
+    if AnyRandomDropCellPositionGenerator__sinit != 0 { return 0; }
     AnyRandomDropCellPositionGenerator__sinit = 1;
+    AnyRandomDropCellPositionGenerator__clinitBody();
+    if jexc != 0 { AnyRandomDropCellPositionGenerator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AnyRandomDropCellPositionGenerator__clinitBody() -> i64 {
     BaseDropCellPositionGenerator__clinit();
     if jexc != 0 { return 0; }
     return 0;

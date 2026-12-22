@@ -22,8 +22,15 @@ var AbFile__sv_NULL_FILE: i64 = 0;
 recursive fn AbFile__sget_NULL_FILE() -> i64 { AbFile__clinit(); return AbFile__sv_NULL_FILE; }
 recursive fn AbFile__sset_NULL_FILE(v: i64) -> i64 { AbFile__clinit(); if jexc != 0 { return 0; } AbFile__sv_NULL_FILE = v; return v; }
 recursive fn AbFile__clinit() -> i64 {
-    if jexc != 0 || AbFile__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbFile__sinit == 2 { return jr_noClassDef("AbFile"); }
+    if AbFile__sinit != 0 { return 0; }
     AbFile__sinit = 1;
+    AbFile__clinitBody();
+    if jexc != 0 { AbFile__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbFile__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AbFile__s_createAbFileFromRawPath_1__hS(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())); if jexc != 0 { return 0; } AbFile__sv_NULL_FILE = jv; }
@@ -217,13 +224,13 @@ recursive fn AbFile__m_listFiles_0(this: i64) -> i64 {
 recursive fn AbFile__m_listFilesFileNameFilter_1__pO(this: i64, p_filter: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_filter: i64 = p_filter;
-        return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
+        return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter);
     return 0;
 }
 recursive fn AbFile__m_listFilesFileFilter_1__pO(this: i64, p_filter: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_filter: i64 = p_filter;
-        return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
+        return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter);
     return 0;
 }
 recursive fn AbFile__m_mkdir_0(this: i64) -> i64 {
@@ -315,7 +322,7 @@ recursive fn AbFile__m_getUsableSpace_0(this: i64) -> i64 {
 recursive fn AbFile__m_compareTo_1__pO(this: i64, p_pathname: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_pathname: i64 = p_pathname;
-        return jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname);
+        return jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname);
     return 0;
 }
 recursive fn AbFile__m_equals_1__pO(this: i64, p_obj: i64) -> i64 {

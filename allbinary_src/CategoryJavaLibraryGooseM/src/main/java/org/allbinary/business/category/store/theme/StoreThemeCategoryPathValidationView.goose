@@ -18,8 +18,15 @@
 // jclass StoreThemeCategoryPathValidationView extends StoreThemeCategoryPathView implements ValidationInterface
 var StoreThemeCategoryPathValidationView__sinit: i64 = 0;
 recursive fn StoreThemeCategoryPathValidationView__clinit() -> i64 {
-    if jexc != 0 || StoreThemeCategoryPathValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreThemeCategoryPathValidationView__sinit == 2 { return jr_noClassDef("StoreThemeCategoryPathValidationView"); }
+    if StoreThemeCategoryPathValidationView__sinit != 0 { return 0; }
     StoreThemeCategoryPathValidationView__sinit = 1;
+    StoreThemeCategoryPathValidationView__clinitBody();
+    if jexc != 0 { StoreThemeCategoryPathValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreThemeCategoryPathValidationView__clinitBody() -> i64 {
     StoreThemeCategoryPathView__clinit();
     if jexc != 0 { return 0; }
     return 0;

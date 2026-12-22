@@ -48,8 +48,15 @@ var BasicGroupItemData__sv_ITEM_TEN: i64 = 0;
 recursive fn BasicGroupItemData__sget_ITEM_TEN() -> i64 { BasicGroupItemData__clinit(); return BasicGroupItemData__sv_ITEM_TEN; }
 recursive fn BasicGroupItemData__sset_ITEM_TEN(v: i64) -> i64 { BasicGroupItemData__clinit(); if jexc != 0 { return 0; } BasicGroupItemData__sv_ITEM_TEN = v; return v; }
 recursive fn BasicGroupItemData__clinit() -> i64 {
-    if jexc != 0 || BasicGroupItemData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicGroupItemData__sinit == 2 { return jr_noClassDef("BasicGroupItemData"); }
+    if BasicGroupItemData__sinit != 0 { return 0; }
     BasicGroupItemData__sinit = 1;
+    BasicGroupItemData__clinitBody();
+    if jexc != 0 { BasicGroupItemData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicGroupItemData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     BasicGroupItemData__sv_ITEM_ONE = jr_str("BASICGROUPITEM_ONE");

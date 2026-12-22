@@ -18,8 +18,15 @@
 // jclass DomDocumentFileHelper extends Object
 var DomDocumentFileHelper__sinit: i64 = 0;
 recursive fn DomDocumentFileHelper__clinit() -> i64 {
-    if jexc != 0 || DomDocumentFileHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DomDocumentFileHelper__sinit == 2 { return jr_noClassDef("DomDocumentFileHelper"); }
+    if DomDocumentFileHelper__sinit != 0 { return 0; }
     DomDocumentFileHelper__sinit = 1;
+    DomDocumentFileHelper__clinitBody();
+    if jexc != 0 { DomDocumentFileHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DomDocumentFileHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -48,7 +55,7 @@ recursive fn DomDocumentFileHelper__s_createDocument_1__pO(p_xmlFile: i64) -> i6
     if jexc != 0 { return 0; }
     var l_xmlFile: i64 = p_xmlFile;
         loop {
-            if true { let jrv: i64 = DomDocumentHelper__s_create_1__hO(AbFileInputStream__s_createFromAbFile_1__hO(l_xmlFile)); if jexc != 0 { break; } return jrv; }
+            if true { let jrv: i64 = DomDocumentHelper__s_create_1__hO__xInputStream(AbFileInputStream__s_createFromAbFile_1__hO(l_xmlFile)); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
@@ -73,9 +80,9 @@ recursive fn DomDocumentFileHelper__s_save_2__pOO(p_file: i64, p_document: i64) 
             if jexc != 0 { break; }
             var l_domSource: i64 = DOMSource__new_1(l_document);
             if jexc != 0 { break; }
-            let jcond_N71694: i64 = jm_isFile_0(l_file);
+            let jcond_N71695: i64 = jm_isFile_0(l_file);
             if jexc != 0 { break; }
-            if jt(jcond_N71694) {
+            if jt(jcond_N71695) {
                 jm_delete_0(l_file);
                 if jexc != 0 { break; }
             }
@@ -101,11 +108,11 @@ recursive fn DomDocumentFileHelper__s_save_2__pOO(p_file: i64, p_document: i64) 
         break;
         }
         if true {
-            let jsave_N71479 = jexc;
+            let jsave_N71480 = jexc;
             jexc = 0;
             jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
             if jexc != 0 { return 0; }
-            if jexc == 0 { jexc = jsave_N71479; }
+            if jexc == 0 { jexc = jsave_N71480; }
         }
         if jexc != 0 { return 0; }
     return 0;

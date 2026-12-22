@@ -18,8 +18,15 @@
 // jclass GameInputLayerManager extends LayerManager
 var GameInputLayerManager__sinit: i64 = 0;
 recursive fn GameInputLayerManager__clinit() -> i64 {
-    if jexc != 0 || GameInputLayerManager__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInputLayerManager__sinit == 2 { return jr_noClassDef("GameInputLayerManager"); }
+    if GameInputLayerManager__sinit != 0 { return 0; }
     GameInputLayerManager__sinit = 1;
+    GameInputLayerManager__clinitBody();
+    if jexc != 0 { GameInputLayerManager__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInputLayerManager__clinitBody() -> i64 {
     LayerManager__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield VelocityWidget KILOMETERS_PER_HOUR_STR totalChars velocity maxVelocity string totalDigits powerOfTenVelocity primitiveLongUtil offset offset2
 var VelocityWidget__sinit: i64 = 0;
 recursive fn VelocityWidget__clinit() -> i64 {
-    if jexc != 0 || VelocityWidget__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VelocityWidget__sinit == 2 { return jr_noClassDef("VelocityWidget"); }
+    if VelocityWidget__sinit != 0 { return 0; }
     VelocityWidget__sinit = 1;
+    VelocityWidget__clinitBody();
+    if jexc != 0 { VelocityWidget__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VelocityWidget__clinitBody() -> i64 {
     BasicHud__clinit();
     if jexc != 0 { return 0; }
     return 0;

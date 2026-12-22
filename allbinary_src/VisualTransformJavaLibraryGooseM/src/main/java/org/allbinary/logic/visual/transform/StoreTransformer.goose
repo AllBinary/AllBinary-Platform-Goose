@@ -18,8 +18,15 @@
 // jclass StoreTransformer extends BasicTransformer
 var StoreTransformer__sinit: i64 = 0;
 recursive fn StoreTransformer__clinit() -> i64 {
-    if jexc != 0 || StoreTransformer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreTransformer__sinit == 2 { return jr_noClassDef("StoreTransformer"); }
+    if StoreTransformer__sinit != 0 { return 0; }
     StoreTransformer__sinit = 1;
+    StoreTransformer__clinitBody();
+    if jexc != 0 { StoreTransformer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreTransformer__clinitBody() -> i64 {
     BasicTransformer__clinit();
     if jexc != 0 { return 0; }
     return 0;

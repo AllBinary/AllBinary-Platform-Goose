@@ -19,8 +19,15 @@
 // jfield TitleAnimation systemWrapper deltaX deltaY deltaZ basicColorArray dxArray dyArray widthP animationInterfaceArray sizeP y lastFrameStartTime displayInfoSingleton CLEAR_COLOR
 var TitleAnimation__sinit: i64 = 0;
 recursive fn TitleAnimation__clinit() -> i64 {
-    if jexc != 0 || TitleAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TitleAnimation__sinit == 2 { return jr_noClassDef("TitleAnimation"); }
+    if TitleAnimation__sinit != 0 { return 0; }
     TitleAnimation__sinit = 1;
+    TitleAnimation__clinitBody();
+    if jexc != 0 { TitleAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TitleAnimation__clinitBody() -> i64 {
     SpecialAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

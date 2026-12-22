@@ -22,8 +22,15 @@
 // jabstract CollidableInterface getCollisionTypeWith_1
 var CollidableInterface__sinit: i64 = 0;
 recursive fn CollidableInterface__clinit() -> i64 {
-    if jexc != 0 || CollidableInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableInterface__sinit == 2 { return jr_noClassDef("CollidableInterface"); }
+    if CollidableInterface__sinit != 0 { return 0; }
     CollidableInterface__sinit = 1;
+    CollidableInterface__clinitBody();
+    if jexc != 0 { CollidableInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableInterface__clinitBody() -> i64 {
     return 0;
 }
 

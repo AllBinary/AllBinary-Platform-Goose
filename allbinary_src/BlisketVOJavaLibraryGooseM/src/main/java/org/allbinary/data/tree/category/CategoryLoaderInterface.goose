@@ -21,8 +21,15 @@
 // jabstract CategoryLoaderInterface getAll_1
 var CategoryLoaderInterface__sinit: i64 = 0;
 recursive fn CategoryLoaderInterface__clinit() -> i64 {
-    if jexc != 0 || CategoryLoaderInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoryLoaderInterface__sinit == 2 { return jr_noClassDef("CategoryLoaderInterface"); }
+    if CategoryLoaderInterface__sinit != 0 { return 0; }
     CategoryLoaderInterface__sinit = 1;
+    CategoryLoaderInterface__clinitBody();
+    if jexc != 0 { CategoryLoaderInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoryLoaderInterface__clinitBody() -> i64 {
     return 0;
 }
 

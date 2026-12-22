@@ -19,8 +19,15 @@
 // jfield ResourceRelativeRelationshipFactory basicArrayListUtil hashtable initialized
 var ResourceRelativeRelationshipFactory__sinit: i64 = 0;
 recursive fn ResourceRelativeRelationshipFactory__clinit() -> i64 {
-    if jexc != 0 || ResourceRelativeRelationshipFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ResourceRelativeRelationshipFactory__sinit == 2 { return jr_noClassDef("ResourceRelativeRelationshipFactory"); }
+    if ResourceRelativeRelationshipFactory__sinit != 0 { return 0; }
     ResourceRelativeRelationshipFactory__sinit = 1;
+    ResourceRelativeRelationshipFactory__clinitBody();
+    if jexc != 0 { ResourceRelativeRelationshipFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ResourceRelativeRelationshipFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -70,9 +77,9 @@ recursive fn ResourceRelativeRelationshipFactory__m_addResourceRelativeRelations
     var l_hardPoint: i64 = p_hardPoint;
         var l_list: i64 = jm_getResourceRelativeRelationshipList_1__hS(this, l_resource);
         if jexc != 0 { return 0; }
-        let jcond_N68640: i64 = jb(l_list == jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this)));
+        let jcond_N68662: i64 = jb(l_list == jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N68640) {
+        if jt(jcond_N68662) {
             jasg(l_list, BasicArrayListD__new_0());
             if jexc != 0 { return 0; }
         }

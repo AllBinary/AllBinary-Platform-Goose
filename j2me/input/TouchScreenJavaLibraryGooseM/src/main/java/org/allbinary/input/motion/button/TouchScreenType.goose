@@ -19,8 +19,15 @@
 // jfield TouchScreenType name
 var TouchScreenType__sinit: i64 = 0;
 recursive fn TouchScreenType__clinit() -> i64 {
-    if jexc != 0 || TouchScreenType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchScreenType__sinit == 2 { return jr_noClassDef("TouchScreenType"); }
+    if TouchScreenType__sinit != 0 { return 0; }
     TouchScreenType__sinit = 1;
+    TouchScreenType__clinitBody();
+    if jexc != 0 { TouchScreenType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchScreenType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

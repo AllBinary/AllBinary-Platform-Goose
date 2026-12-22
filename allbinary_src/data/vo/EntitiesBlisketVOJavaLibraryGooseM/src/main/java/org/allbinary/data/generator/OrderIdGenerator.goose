@@ -19,8 +19,15 @@
 // jfield OrderIdGenerator IDFILE
 var OrderIdGenerator__sinit: i64 = 0;
 recursive fn OrderIdGenerator__clinit() -> i64 {
-    if jexc != 0 || OrderIdGenerator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderIdGenerator__sinit == 2 { return jr_noClassDef("OrderIdGenerator"); }
+    if OrderIdGenerator__sinit != 0 { return 0; }
     OrderIdGenerator__sinit = 1;
+    OrderIdGenerator__clinitBody();
+    if jexc != 0 { OrderIdGenerator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderIdGenerator__clinitBody() -> i64 {
     UniqueIdGenerator__clinit();
     if jexc != 0 { return 0; }
     return 0;

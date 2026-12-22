@@ -18,8 +18,15 @@
 // jclass PopupCommandFormInputProcessor extends CommandFormInputProcessor
 var PopupCommandFormInputProcessor__sinit: i64 = 0;
 recursive fn PopupCommandFormInputProcessor__clinit() -> i64 {
-    if jexc != 0 || PopupCommandFormInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PopupCommandFormInputProcessor__sinit == 2 { return jr_noClassDef("PopupCommandFormInputProcessor"); }
+    if PopupCommandFormInputProcessor__sinit != 0 { return 0; }
     PopupCommandFormInputProcessor__sinit = 1;
+    PopupCommandFormInputProcessor__clinitBody();
+    if jexc != 0 { PopupCommandFormInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PopupCommandFormInputProcessor__clinitBody() -> i64 {
     CommandFormInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield PathAnimation logUtil linePathAnimation pathFindingLayer allBinaryGameLayerManagerP startColor middleColor endColor
 var PathAnimation__sinit: i64 = 0;
 recursive fn PathAnimation__clinit() -> i64 {
-    if jexc != 0 || PathAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PathAnimation__sinit == 2 { return jr_noClassDef("PathAnimation"); }
+    if PathAnimation__sinit != 0 { return 0; }
     PathAnimation__sinit = 1;
+    PathAnimation__clinitBody();
+    if jexc != 0 { PathAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PathAnimation__clinitBody() -> i64 {
     Animation__clinit();
     if jexc != 0 { return 0; }
     return 0;

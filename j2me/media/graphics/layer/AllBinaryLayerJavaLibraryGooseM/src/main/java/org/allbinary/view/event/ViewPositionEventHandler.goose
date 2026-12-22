@@ -22,8 +22,15 @@ var ViewPositionEventHandler__sv_SINGLETON: i64 = 0;
 recursive fn ViewPositionEventHandler__sget_SINGLETON() -> i64 { ViewPositionEventHandler__clinit(); return ViewPositionEventHandler__sv_SINGLETON; }
 recursive fn ViewPositionEventHandler__sset_SINGLETON(v: i64) -> i64 { ViewPositionEventHandler__clinit(); if jexc != 0 { return 0; } ViewPositionEventHandler__sv_SINGLETON = v; return v; }
 recursive fn ViewPositionEventHandler__clinit() -> i64 {
-    if jexc != 0 || ViewPositionEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ViewPositionEventHandler__sinit == 2 { return jr_noClassDef("ViewPositionEventHandler"); }
+    if ViewPositionEventHandler__sinit != 0 { return 0; }
     ViewPositionEventHandler__sinit = 1;
+    ViewPositionEventHandler__clinitBody();
+    if jexc != 0 { ViewPositionEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ViewPositionEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ViewPositionEventHandler__new_0(); if jexc != 0 { return 0; } ViewPositionEventHandler__sv_SINGLETON = jv; }

@@ -25,8 +25,15 @@ var ResourceUtil__sv_instance: i64 = 0;
 recursive fn ResourceUtil__sget_instance() -> i64 { ResourceUtil__clinit(); return ResourceUtil__sv_instance; }
 recursive fn ResourceUtil__sset_instance(v: i64) -> i64 { ResourceUtil__clinit(); if jexc != 0 { return 0; } ResourceUtil__sv_instance = v; return v; }
 recursive fn ResourceUtil__clinit() -> i64 {
-    if jexc != 0 || ResourceUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ResourceUtil__sinit == 2 { return jr_noClassDef("ResourceUtil"); }
+    if ResourceUtil__sinit != 0 { return 0; }
     ResourceUtil__sinit = 1;
+    ResourceUtil__clinitBody();
+    if jexc != 0 { ResourceUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ResourceUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } ResourceUtil__sv_classLoader = jv; }
@@ -99,7 +106,7 @@ recursive fn ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: i64, p_reso
     var l_startIndex: i64 = p_startIndex;
         var l_commonSeps: i64 = CommonSeps__s_getInstance_0();
         if jexc != 0 { return 0; }
-        var l_index: i64 = jm_indexOf_1__hS(l_resource, jgetf_COLON(l_commonSeps));
+        var l_index: i64 = jm_indexOf_1__hS__xString(l_resource, jgetf_COLON(l_commonSeps));
         if jexc != 0 { return 0; }
         var l_resourcePath: i64 = jm_substring_1__hI(l_resource, ji(l_index + l_startIndex));
         if jexc != 0 { return 0; }

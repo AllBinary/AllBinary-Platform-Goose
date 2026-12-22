@@ -19,8 +19,15 @@
 // jfield PaymentGatewayComponent logUtil paymentGatewayInterface
 var PaymentGatewayComponent__sinit: i64 = 0;
 recursive fn PaymentGatewayComponent__clinit() -> i64 {
-    if jexc != 0 || PaymentGatewayComponent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGatewayComponent__sinit == 2 { return jr_noClassDef("PaymentGatewayComponent"); }
+    if PaymentGatewayComponent__sinit != 0 { return 0; }
     PaymentGatewayComponent__sinit = 1;
+    PaymentGatewayComponent__clinitBody();
+    if jexc != 0 { PaymentGatewayComponent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGatewayComponent__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

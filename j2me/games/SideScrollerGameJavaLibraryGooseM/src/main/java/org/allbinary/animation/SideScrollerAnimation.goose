@@ -18,8 +18,15 @@
 // jclass SideScrollerAnimation extends Object
 var SideScrollerAnimation__sinit: i64 = 0;
 recursive fn SideScrollerAnimation__clinit() -> i64 {
-    if jexc != 0 || SideScrollerAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SideScrollerAnimation__sinit == 2 { return jr_noClassDef("SideScrollerAnimation"); }
+    if SideScrollerAnimation__sinit != 0 { return 0; }
     SideScrollerAnimation__sinit = 1;
+    SideScrollerAnimation__clinitBody();
+    if jexc != 0 { SideScrollerAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SideScrollerAnimation__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@ var DisplayChangeEventHandler__sv_SINGLETON: i64 = 0;
 recursive fn DisplayChangeEventHandler__sget_SINGLETON() -> i64 { DisplayChangeEventHandler__clinit(); return DisplayChangeEventHandler__sv_SINGLETON; }
 recursive fn DisplayChangeEventHandler__sset_SINGLETON(v: i64) -> i64 { DisplayChangeEventHandler__clinit(); if jexc != 0 { return 0; } DisplayChangeEventHandler__sv_SINGLETON = v; return v; }
 recursive fn DisplayChangeEventHandler__clinit() -> i64 {
-    if jexc != 0 || DisplayChangeEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DisplayChangeEventHandler__sinit == 2 { return jr_noClassDef("DisplayChangeEventHandler"); }
+    if DisplayChangeEventHandler__sinit != 0 { return 0; }
     DisplayChangeEventHandler__sinit = 1;
+    DisplayChangeEventHandler__clinitBody();
+    if jexc != 0 { DisplayChangeEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DisplayChangeEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = DisplayChangeEventHandler__new_0(); if jexc != 0 { return 0; } DisplayChangeEventHandler__sv_SINGLETON = jv; }

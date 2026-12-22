@@ -19,8 +19,15 @@
 // jfield LayerManagerEvent layerInterface crud
 var LayerManagerEvent__sinit: i64 = 0;
 recursive fn LayerManagerEvent__clinit() -> i64 {
-    if jexc != 0 || LayerManagerEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerManagerEvent__sinit == 2 { return jr_noClassDef("LayerManagerEvent"); }
+    if LayerManagerEvent__sinit != 0 { return 0; }
     LayerManagerEvent__sinit = 1;
+    LayerManagerEvent__clinitBody();
+    if jexc != 0 { LayerManagerEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerManagerEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

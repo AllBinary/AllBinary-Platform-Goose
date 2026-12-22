@@ -28,8 +28,15 @@ var GameInputMappingCanvas__sv_DEFAULT: i64 = 0;
 recursive fn GameInputMappingCanvas__sget_DEFAULT() -> i64 { GameInputMappingCanvas__clinit(); return GameInputMappingCanvas__sv_DEFAULT; }
 recursive fn GameInputMappingCanvas__sset_DEFAULT(v: i64) -> i64 { GameInputMappingCanvas__clinit(); if jexc != 0 { return 0; } GameInputMappingCanvas__sv_DEFAULT = v; return v; }
 recursive fn GameInputMappingCanvas__clinit() -> i64 {
-    if jexc != 0 || GameInputMappingCanvas__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInputMappingCanvas__sinit == 2 { return jr_noClassDef("GameInputMappingCanvas"); }
+    if GameInputMappingCanvas__sinit != 0 { return 0; }
     GameInputMappingCanvas__sinit = 1;
+    GameInputMappingCanvas__clinitBody();
+    if jexc != 0 { GameInputMappingCanvas__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInputMappingCanvas__clinitBody() -> i64 {
     GameCommandCanvas__clinit();
     if jexc != 0 { return 0; }
     GameInputMappingCanvas__sv_NAME = jr_str("GameInputMappingCanvas");
@@ -234,9 +241,9 @@ recursive fn GameInputMappingCanvas__m_gameActionCrud_2__pOO(this: i64, p_gameKe
                 if jexc != 0 { return 0; }
             }
         } else {
-        let jcond_N87297: i64 = jm_isDelete_1__hO(GameInputMappingCanvas__uget_inputMapping(this), l_input);
+        let jcond_N87319: i64 = jm_isDelete_1__hO(GameInputMappingCanvas__uget_inputMapping(this), l_input);
         if jexc != 0 { return 0; }
-        if jt(jcond_N87297) {
+        if jt(jcond_N87319) {
             jm_deleteCurrentMapping_0(this);
             if jexc != 0 { return 0; }
         } else {
@@ -255,9 +262,9 @@ recursive fn GameInputMappingCanvas__m_addNewMapping_2__pOO(this: i64, p_gameKey
         if jexc != 0 { return 0; }
         var l_isInputAlreadyMapped: i64 = jm_isMapped_1__hO(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), l_input);
         if jexc != 0 { return 0; }
-        let jcond_N88145: i64 = jb(jt(jnot(l_isInputAlreadyMapped)) && jt(jnot(jm_isSystemInput_1__hO(GameInputMappingCanvas__uget_inputMapping(this), l_input))));
+        let jcond_N88167: i64 = jb(jt(jnot(l_isInputAlreadyMapped)) && jt(jnot(jm_isSystemInput_1__hO(GameInputMappingCanvas__uget_inputMapping(this), l_input))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N88145) {
+        if jt(jcond_N88167) {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("Add Key Mapping : GameKey: "));
@@ -288,9 +295,9 @@ recursive fn GameInputMappingCanvas__m_deleteCurrentMapping_0(this: i64) -> i64 
         var l_METHOD_NAME: i64 = jr_str("deleteCurrentMapping");
         var l_list: i64 = jm_getMappedInput_1__hO(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), GameInputMappingCanvas__uget_selectedGameKey(this));
         if jexc != 0 { return 0; }
-        let jcond_N88933: i64 = jb(jm_size_0(l_list) > 1);
+        let jcond_N88955: i64 = jb(jm_size_0(l_list) > 1);
         if jexc != 0 { return 0; }
-        if jt(jcond_N88933) {
+        if jt(jcond_N88955) {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("Start GameKey: "));

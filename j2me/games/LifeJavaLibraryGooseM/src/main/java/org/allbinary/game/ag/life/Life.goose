@@ -22,8 +22,15 @@ var Life__sv_NO_LIFE: i64 = 0;
 recursive fn Life__sget_NO_LIFE() -> i64 { Life__clinit(); return Life__sv_NO_LIFE; }
 recursive fn Life__sset_NO_LIFE(v: i64) -> i64 { Life__clinit(); if jexc != 0 { return 0; } Life__sv_NO_LIFE = v; return v; }
 recursive fn Life__clinit() -> i64 {
-    if jexc != 0 || Life__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Life__sinit == 2 { return jr_noClassDef("Life"); }
+    if Life__sinit != 0 { return 0; }
     Life__sinit = 1;
+    Life__clinitBody();
+    if jexc != 0 { Life__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Life__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = Life__s_createLife_0(); if jexc != 0 { return 0; } Life__sv_NO_LIFE = jv; }

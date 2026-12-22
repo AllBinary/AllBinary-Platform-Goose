@@ -19,8 +19,15 @@
 // jfield HighScoresHelper2 circularIndexUtil selectedHighScores
 var HighScoresHelper2__sinit: i64 = 0;
 recursive fn HighScoresHelper2__clinit() -> i64 {
-    if jexc != 0 || HighScoresHelper2__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScoresHelper2__sinit == 2 { return jr_noClassDef("HighScoresHelper2"); }
+    if HighScoresHelper2__sinit != 0 { return 0; }
     HighScoresHelper2__sinit = 1;
+    HighScoresHelper2__clinitBody();
+    if jexc != 0 { HighScoresHelper2__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScoresHelper2__clinitBody() -> i64 {
     HighScoresHelperBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

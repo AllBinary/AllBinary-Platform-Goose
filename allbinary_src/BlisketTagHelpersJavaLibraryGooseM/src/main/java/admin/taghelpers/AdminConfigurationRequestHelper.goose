@@ -19,8 +19,15 @@
 // jfield AdminConfigurationRequestHelper logUtil request
 var AdminConfigurationRequestHelper__sinit: i64 = 0;
 recursive fn AdminConfigurationRequestHelper__clinit() -> i64 {
-    if jexc != 0 || AdminConfigurationRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdminConfigurationRequestHelper__sinit == 2 { return jr_noClassDef("AdminConfigurationRequestHelper"); }
+    if AdminConfigurationRequestHelper__sinit != 0 { return 0; }
     AdminConfigurationRequestHelper__sinit = 1;
+    AdminConfigurationRequestHelper__clinitBody();
+    if jexc != 0 { AdminConfigurationRequestHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdminConfigurationRequestHelper__clinitBody() -> i64 {
     ModifyTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

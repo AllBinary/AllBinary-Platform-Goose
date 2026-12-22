@@ -22,8 +22,15 @@ var ImageJ2MEScaleUtil__sv_instance: i64 = 0;
 recursive fn ImageJ2MEScaleUtil__sget_instance() -> i64 { ImageJ2MEScaleUtil__clinit(); return ImageJ2MEScaleUtil__sv_instance; }
 recursive fn ImageJ2MEScaleUtil__sset_instance(v: i64) -> i64 { ImageJ2MEScaleUtil__clinit(); if jexc != 0 { return 0; } ImageJ2MEScaleUtil__sv_instance = v; return v; }
 recursive fn ImageJ2MEScaleUtil__clinit() -> i64 {
-    if jexc != 0 || ImageJ2MEScaleUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageJ2MEScaleUtil__sinit == 2 { return jr_noClassDef("ImageJ2MEScaleUtil"); }
+    if ImageJ2MEScaleUtil__sinit != 0 { return 0; }
     ImageJ2MEScaleUtil__sinit = 1;
+    ImageJ2MEScaleUtil__clinitBody();
+    if jexc != 0 { ImageJ2MEScaleUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageJ2MEScaleUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ImageJ2MEScaleUtil__new_0(); if jexc != 0 { return 0; } ImageJ2MEScaleUtil__sv_instance = jv; }
@@ -66,9 +73,9 @@ recursive fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: i64, p_images: i64, 
         if true {
             var l_index: i64 = jr_alen(l_images);
             if jexc != 0 { return 0; }
-            var jfirst_N72090 = true;
+            var jfirst_N72104 = true;
             loop {
-                jfirst_N72090 = false;
+                jfirst_N72104 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jr_aset(l_scaledImages, l_index, jm_scale_3__hOII(this, jr_aget(l_images, l_index), l_width, l_height));
             if jexc != 0 { break; }
@@ -84,9 +91,9 @@ recursive fn ImageJ2MEScaleUtil__m_scale_3__pOII(this: i64, p_image: i64, p_widt
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
         var l_originalPlayNImage: i64 = 0;
-        let jcond_N72430: i64 = jm_isMutable_0(l_image);
+        let jcond_N72428: i64 = jm_isMutable_0(l_image);
         if jexc != 0 { return 0; }
-        if jt(jcond_N72430) {
+        if jt(jcond_N72428) {
             var l_originalHTMLImage: i64 = l_image;
             jasg(l_originalPlayNImage, jm_getImage_0(l_originalHTMLImage));
             if jexc != 0 { return 0; }

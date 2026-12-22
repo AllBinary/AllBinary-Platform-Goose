@@ -18,8 +18,15 @@
 // jclass BasicFileFilterUtil extends Object
 var BasicFileFilterUtil__sinit: i64 = 0;
 recursive fn BasicFileFilterUtil__clinit() -> i64 {
-    if jexc != 0 || BasicFileFilterUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicFileFilterUtil__sinit == 2 { return jr_noClassDef("BasicFileFilterUtil"); }
+    if BasicFileFilterUtil__sinit != 0 { return 0; }
     BasicFileFilterUtil__sinit = 1;
+    BasicFileFilterUtil__clinitBody();
+    if jexc != 0 { BasicFileFilterUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicFileFilterUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

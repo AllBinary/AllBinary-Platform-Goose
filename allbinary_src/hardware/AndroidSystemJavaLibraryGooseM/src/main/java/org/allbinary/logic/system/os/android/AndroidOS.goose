@@ -19,8 +19,15 @@
 // jfield AndroidOS stringBuffer DEVICE_ID DEVICE_SOFTWARE_VERSION LINE_1_NUMBER OUYA
 var AndroidOS__sinit: i64 = 0;
 recursive fn AndroidOS__clinit() -> i64 {
-    if jexc != 0 || AndroidOS__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidOS__sinit == 2 { return jr_noClassDef("AndroidOS"); }
+    if AndroidOS__sinit != 0 { return 0; }
     AndroidOS__sinit = 1;
+    AndroidOS__clinitBody();
+    if jexc != 0 { AndroidOS__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidOS__clinitBody() -> i64 {
     GenericOperatingSystem__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -183,7 +190,7 @@ recursive fn AndroidOS__m_isOverScan_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_properties: i64 = AndroidSystemProperties__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N70374: i64 = jb(jm_indexOf_1__hS(jm_toLowerCase_0(jm_getDevice_0(l_properties)), AndroidOS__uget_OUYA(this)) >= 0);
+        let jcond_N70374: i64 = jb(jm_indexOf_1__hS__xString(jm_toLowerCase_0(jm_getDevice_0(l_properties)), AndroidOS__uget_OUYA(this)) >= 0);
         if jexc != 0 { return 0; }
         if jt(jcond_N70374) {
             return 1;

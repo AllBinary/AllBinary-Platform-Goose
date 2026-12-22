@@ -20,8 +20,15 @@
 // jabstract GenericModuleConfigurationInterface setSelectedGenericProfile_1
 var GenericModuleConfigurationInterface__sinit: i64 = 0;
 recursive fn GenericModuleConfigurationInterface__clinit() -> i64 {
-    if jexc != 0 || GenericModuleConfigurationInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericModuleConfigurationInterface__sinit == 2 { return jr_noClassDef("GenericModuleConfigurationInterface"); }
+    if GenericModuleConfigurationInterface__sinit != 0 { return 0; }
     GenericModuleConfigurationInterface__sinit = 1;
+    GenericModuleConfigurationInterface__clinitBody();
+    if jexc != 0 { GenericModuleConfigurationInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericModuleConfigurationInterface__clinitBody() -> i64 {
     return 0;
 }
 

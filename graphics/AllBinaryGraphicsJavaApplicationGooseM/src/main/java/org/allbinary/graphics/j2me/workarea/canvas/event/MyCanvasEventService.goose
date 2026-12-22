@@ -42,8 +42,15 @@ var MyCanvasEventService__sv_CENTER: i64 = 0;
 recursive fn MyCanvasEventService__sget_CENTER() -> i64 { MyCanvasEventService__clinit(); return MyCanvasEventService__sv_CENTER; }
 recursive fn MyCanvasEventService__sset_CENTER(v: i64) -> i64 { MyCanvasEventService__clinit(); if jexc != 0 { return 0; } MyCanvasEventService__sv_CENTER = v; return v; }
 recursive fn MyCanvasEventService__clinit() -> i64 {
-    if jexc != 0 || MyCanvasEventService__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MyCanvasEventService__sinit == 2 { return jr_noClassDef("MyCanvasEventService"); }
+    if MyCanvasEventService__sinit != 0 { return 0; }
     MyCanvasEventService__sinit = 1;
+    MyCanvasEventService__clinitBody();
+    if jexc != 0 { MyCanvasEventService__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MyCanvasEventService__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = EventListenerList__new_0(); if jexc != 0 { return 0; } MyCanvasEventService__sv_listenerList = jv; }
@@ -105,49 +112,49 @@ recursive fn MyCanvasEventService__s_fire_1__pO(p_evt: i64) -> i64 {
                     l_i = ji(l_i + 2);
                 }
                 jfirst_N67309 = false;
-                let jcond_N68500: i64 = jb(l_i < jr_alen(l_listeners)); if jexc != 0 || !jt(jcond_N68500) { break; }
+                let jcond_N68507: i64 = jb(l_i < jr_alen(l_listeners)); if jexc != 0 || !jt(jcond_N68507) { break; }
             let jcond_N67317: i64 = jb(jr_aget(l_listeners, l_i) == jr_classNameOf(jr_aget(l_listeners, ji(l_i + 1))));
             if jexc != 0 { break; }
             if jt(jcond_N67317) {
-                let jcond_N67403: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DELETE()) == 0);
+                let jcond_N67403: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DELETE()) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N67403) {
                     jm_delete_1__hO((jr_aget(l_listeners, ji(l_i + 1))), l_evt);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67469: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DUPLICATE()) == 0);
+                let jcond_N67470: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DUPLICATE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67469) {
+                if jt(jcond_N67470) {
                     jm_duplicate_1__hO((jr_aget(l_listeners, ji(l_i + 1))), l_evt);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67535: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_SELECT()) == 0);
+                let jcond_N67537: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(l_evt), MyCanvasEventService__sget_SELECT()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67535) {
+                if jt(jcond_N67537) {
                     jm_select_1__hO((jr_aget(l_listeners, ji(l_i + 1))), l_evt);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67601: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_ROTATE()) == 0);
+                let jcond_N67604: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(l_evt), MyCanvasEventService__sget_ROTATE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67601) {
+                if jt(jcond_N67604) {
                     jm_rotate_1__hO((jr_aget(l_listeners, ji(l_i + 1))), l_evt);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67667: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_EXPLODE()) == 0);
+                let jcond_N67671: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(l_evt), MyCanvasEventService__sget_EXPLODE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67667) {
+                if jt(jcond_N67671) {
                     jm_explode_1__hO((jr_aget(l_listeners, ji(l_i + 1))), l_evt);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67733: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_AUTOEXPLODE()) == 0);
+                let jcond_N67738: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(l_evt), MyCanvasEventService__sget_AUTOEXPLODE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67733) {
+                if jt(jcond_N67738) {
                     jm_autoExplode_1__hO((jr_aget(l_listeners, ji(l_i + 1))), l_evt);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67799: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_CENTER()) == 0);
+                let jcond_N67805: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(l_evt), MyCanvasEventService__sget_CENTER()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67799) {
+                if jt(jcond_N67805) {
                     jm_center_1__hO((jr_aget(l_listeners, ji(l_i + 1))), l_evt);
                     if jexc != 0 { break; }
                 }

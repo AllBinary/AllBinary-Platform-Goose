@@ -22,8 +22,15 @@ var BasicUserRoles__sv_instance: i64 = 0;
 recursive fn BasicUserRoles__sget_instance() -> i64 { BasicUserRoles__clinit(); return BasicUserRoles__sv_instance; }
 recursive fn BasicUserRoles__sset_instance(v: i64) -> i64 { BasicUserRoles__clinit(); if jexc != 0 { return 0; } BasicUserRoles__sv_instance = v; return v; }
 recursive fn BasicUserRoles__clinit() -> i64 {
-    if jexc != 0 || BasicUserRoles__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicUserRoles__sinit == 2 { return jr_noClassDef("BasicUserRoles"); }
+    if BasicUserRoles__sinit != 0 { return 0; }
     BasicUserRoles__sinit = 1;
+    BasicUserRoles__clinitBody();
+    if jexc != 0 { BasicUserRoles__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicUserRoles__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicUserRoles__new_0(); if jexc != 0 { return 0; } BasicUserRoles__sv_instance = jv; }
@@ -72,7 +79,7 @@ recursive fn BasicUserRoles__m_getRole_1__pS(this: i64, p_role: i64) -> i64 {
                 if !jt(jb(l_index < l_size)) { break; }
             var l_userRole: i64 = jm_get_1__hI(l_roleVector, l_index);
             if jexc != 0 { break; }
-            let jcond_N66799: i64 = jb(jm_compareTo_1__hS(l_role, jm_toString_0(l_userRole)) == 0);
+            let jcond_N66799: i64 = jb(jm_compareTo_1__hS__xString(l_role, jm_toString_0(l_userRole)) == 0);
             if jexc != 0 { break; }
             if jt(jcond_N66799) {
                 return l_userRole;

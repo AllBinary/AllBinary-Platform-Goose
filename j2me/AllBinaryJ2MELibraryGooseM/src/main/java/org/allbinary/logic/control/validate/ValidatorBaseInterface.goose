@@ -22,8 +22,15 @@
 // jabstract ValidatorBaseInterface toList_0
 var ValidatorBaseInterface__sinit: i64 = 0;
 recursive fn ValidatorBaseInterface__clinit() -> i64 {
-    if jexc != 0 || ValidatorBaseInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ValidatorBaseInterface__sinit == 2 { return jr_noClassDef("ValidatorBaseInterface"); }
+    if ValidatorBaseInterface__sinit != 0 { return 0; }
     ValidatorBaseInterface__sinit = 1;
+    ValidatorBaseInterface__clinitBody();
+    if jexc != 0 { ValidatorBaseInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ValidatorBaseInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jfield TitleNotRequiredValidation logUtil
 var TitleNotRequiredValidation__sinit: i64 = 0;
 recursive fn TitleNotRequiredValidation__clinit() -> i64 {
-    if jexc != 0 || TitleNotRequiredValidation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TitleNotRequiredValidation__sinit == 2 { return jr_noClassDef("TitleNotRequiredValidation"); }
+    if TitleNotRequiredValidation__sinit != 0 { return 0; }
     TitleNotRequiredValidation__sinit = 1;
+    TitleNotRequiredValidation__clinitBody();
+    if jexc != 0 { TitleNotRequiredValidation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TitleNotRequiredValidation__clinitBody() -> i64 {
     TitleView__clinit();
     if jexc != 0 { return 0; }
     return 0;

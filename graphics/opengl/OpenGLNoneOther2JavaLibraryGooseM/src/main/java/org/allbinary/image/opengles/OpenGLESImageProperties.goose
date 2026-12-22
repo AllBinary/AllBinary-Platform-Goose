@@ -19,8 +19,15 @@
 // jfield OpenGLESImageProperties textureID scaleX scaleY scaleX2 scaleY2 angle redf greenf bluef alphaf
 var OpenGLESImageProperties__sinit: i64 = 0;
 recursive fn OpenGLESImageProperties__clinit() -> i64 {
-    if jexc != 0 || OpenGLESImageProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLESImageProperties__sinit == 2 { return jr_noClassDef("OpenGLESImageProperties"); }
+    if OpenGLESImageProperties__sinit != 0 { return 0; }
     OpenGLESImageProperties__sinit = 1;
+    OpenGLESImageProperties__clinitBody();
+    if jexc != 0 { OpenGLESImageProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLESImageProperties__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

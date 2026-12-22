@@ -20,8 +20,15 @@
 // jabstract TimeIntervalActionScriptConditionInterface log_0
 var TimeIntervalActionScriptConditionInterface__sinit: i64 = 0;
 recursive fn TimeIntervalActionScriptConditionInterface__clinit() -> i64 {
-    if jexc != 0 || TimeIntervalActionScriptConditionInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimeIntervalActionScriptConditionInterface__sinit == 2 { return jr_noClassDef("TimeIntervalActionScriptConditionInterface"); }
+    if TimeIntervalActionScriptConditionInterface__sinit != 0 { return 0; }
     TimeIntervalActionScriptConditionInterface__sinit = 1;
+    TimeIntervalActionScriptConditionInterface__clinitBody();
+    if jexc != 0 { TimeIntervalActionScriptConditionInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimeIntervalActionScriptConditionInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jfield LogoImageFileUtil directory fileName imageFileAbPath
 var LogoImageFileUtil__sinit: i64 = 0;
 recursive fn LogoImageFileUtil__clinit() -> i64 {
-    if jexc != 0 || LogoImageFileUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogoImageFileUtil__sinit == 2 { return jr_noClassDef("LogoImageFileUtil"); }
+    if LogoImageFileUtil__sinit != 0 { return 0; }
     LogoImageFileUtil__sinit = 1;
+    LogoImageFileUtil__clinitBody();
+    if jexc != 0 { LogoImageFileUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogoImageFileUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -57,7 +64,7 @@ recursive fn LogoImageFileUtil__m_saveFiles_1__pO(this: i64, p_fileItem: i64) ->
             jthrow(Exception__new_1(jr_str("Image File Name Was Null")));
             if jexc != 0 { return 0; }
         }
-        let jcond_N70713: i64 = jnot(jm_create_1__hO(LogoImageFileUtil__uget_directory(this), LogoImageFileUtil__uget_imageFileAbPath(this)));
+        let jcond_N70713: i64 = jnot(jm_create_1__hO__xAbPath(LogoImageFileUtil__uget_directory(this), LogoImageFileUtil__uget_imageFileAbPath(this)));
         if jexc != 0 { return 0; }
         if jt(jcond_N70713) {
             jthrow(Exception__new_1(jr_str("Unable to save file to non creatable directory")));
@@ -67,7 +74,7 @@ recursive fn LogoImageFileUtil__m_saveFiles_1__pO(this: i64, p_fileItem: i64) ->
         if jexc != 0 { return 0; }
         jm_createNewFile_0(l_originalImageFile);
         if jexc != 0 { return 0; }
-        jm_write_2__hOO(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(jm_get_0(l_fileItem)), l_originalImageFile);
+        jm_write_2__hOO__xInputStream_AbFile(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(jm_get_0(l_fileItem)), l_originalImageFile);
         if jexc != 0 { return 0; }
     return 0;
 }

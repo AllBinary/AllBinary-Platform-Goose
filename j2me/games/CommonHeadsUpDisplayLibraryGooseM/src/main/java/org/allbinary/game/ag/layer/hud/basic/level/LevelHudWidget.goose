@@ -19,8 +19,15 @@
 // jfield LevelHudWidget level maxlevel levelString levelNumberCharArray levelNumberTotalDigits offset primitiveLongUtil
 var LevelHudWidget__sinit: i64 = 0;
 recursive fn LevelHudWidget__clinit() -> i64 {
-    if jexc != 0 || LevelHudWidget__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LevelHudWidget__sinit == 2 { return jr_noClassDef("LevelHudWidget"); }
+    if LevelHudWidget__sinit != 0 { return 0; }
     LevelHudWidget__sinit = 1;
+    LevelHudWidget__clinitBody();
+    if jexc != 0 { LevelHudWidget__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LevelHudWidget__clinitBody() -> i64 {
     BasicHud__clinit();
     if jexc != 0 { return 0; }
     return 0;

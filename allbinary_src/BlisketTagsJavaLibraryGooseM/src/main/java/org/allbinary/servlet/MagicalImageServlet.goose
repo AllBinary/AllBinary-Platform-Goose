@@ -19,8 +19,15 @@
 // jfield MagicalImageServlet logUtil commonStrings
 var MagicalImageServlet__sinit: i64 = 0;
 recursive fn MagicalImageServlet__clinit() -> i64 {
-    if jexc != 0 || MagicalImageServlet__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MagicalImageServlet__sinit == 2 { return jr_noClassDef("MagicalImageServlet"); }
+    if MagicalImageServlet__sinit != 0 { return 0; }
     MagicalImageServlet__sinit = 1;
+    MagicalImageServlet__clinitBody();
+    if jexc != 0 { MagicalImageServlet__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MagicalImageServlet__clinitBody() -> i64 {
     HttpServlet__clinit();
     if jexc != 0 { return 0; }
     return 0;

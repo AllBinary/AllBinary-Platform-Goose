@@ -19,8 +19,15 @@
 // jfield TransformTag logUtil
 var TransformTag__sinit: i64 = 0;
 recursive fn TransformTag__clinit() -> i64 {
-    if jexc != 0 || TransformTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformTag__sinit == 2 { return jr_noClassDef("TransformTag"); }
+    if TransformTag__sinit != 0 { return 0; }
     TransformTag__sinit = 1;
+    TransformTag__clinitBody();
+    if jexc != 0 { TransformTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformTag__clinitBody() -> i64 {
     TransformInfoTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -22,8 +22,15 @@ var GameInitializationUtil__sv_instance: i64 = 0;
 recursive fn GameInitializationUtil__sget_instance() -> i64 { GameInitializationUtil__clinit(); return GameInitializationUtil__sv_instance; }
 recursive fn GameInitializationUtil__sset_instance(v: i64) -> i64 { GameInitializationUtil__clinit(); if jexc != 0 { return 0; } GameInitializationUtil__sv_instance = v; return v; }
 recursive fn GameInitializationUtil__clinit() -> i64 {
-    if jexc != 0 || GameInitializationUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInitializationUtil__sinit == 2 { return jr_noClassDef("GameInitializationUtil"); }
+    if GameInitializationUtil__sinit != 0 { return 0; }
     GameInitializationUtil__sinit = 1;
+    GameInitializationUtil__clinitBody();
+    if jexc != 0 { GameInitializationUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInitializationUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GameInitializationUtil__new_0(); if jexc != 0 { return 0; } GameInitializationUtil__sv_instance = jv; }
@@ -55,22 +62,22 @@ recursive fn GameInitializationUtil__m_initDemo_3__pOOO(this: i64, p_abeClientIn
     var l_gameInitializationInterfaceFactoryInterface: i64 = p_gameInitializationInterfaceFactoryInterface;
         var l_mainFeatureFactory: i64 = MainFeatureFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N75973: i64 = jm_isChangedFeature_1__hO(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(l_mainFeatureFactory));
+        let jcond_N75995: i64 = jm_isChangedFeature_1__hO(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(l_mainFeatureFactory));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75973) {
+        if jt(jcond_N75995) {
             var l_gameInitializationInterface: i64 = jm_getInstance_0(l_gameInitializationInterfaceFactoryInterface);
             if jexc != 0 { return 0; }
             var l_features: i64 = Features__s_getInstance_0();
             if jexc != 0 { return 0; }
-            let jcond_N76131: i64 = jm_isFeature_1__hO(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory));
+            let jcond_N76153: i64 = jm_isFeature_1__hO(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76131) {
+            if jt(jcond_N76153) {
                 jm_initGame_3__hOOO(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface);
                 if jexc != 0 { return 0; }
             } else {
-            let jcond_N76176: i64 = jm_isFeature_1__hO(l_features, jgetf_LOAD_ONDEMAND(l_mainFeatureFactory));
+            let jcond_N76198: i64 = jm_isFeature_1__hO(l_features, jgetf_LOAD_ONDEMAND(l_mainFeatureFactory));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76176) {
+            if jt(jcond_N76198) {
                 var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_init_3__hOOI(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)));
@@ -92,9 +99,9 @@ recursive fn GameInitializationUtil__m_initGame_3__pOOO(this: i64, p_abeClientIn
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_canvas: i64 = p_canvas;
     var l_gameInitializationInterfaceFactoryInterface: i64 = p_gameInitializationInterfaceFactoryInterface;
-        let jcond_N76671: i64 = jm_isChangedFeature_1__hO(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()));
+        let jcond_N76693: i64 = jm_isChangedFeature_1__hO(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76671) {
+        if jt(jcond_N76693) {
             var l_gameInitializationInterface: i64 = jm_getInstance_0(l_gameInitializationInterfaceFactoryInterface);
             if jexc != 0 { return 0; }
             var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();

@@ -18,8 +18,15 @@
 // jclass GameScrollMenuPaintable extends BasicGameDemoPaintable implements ColorChangeListener
 var GameScrollMenuPaintable__sinit: i64 = 0;
 recursive fn GameScrollMenuPaintable__clinit() -> i64 {
-    if jexc != 0 || GameScrollMenuPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameScrollMenuPaintable__sinit == 2 { return jr_noClassDef("GameScrollMenuPaintable"); }
+    if GameScrollMenuPaintable__sinit != 0 { return 0; }
     GameScrollMenuPaintable__sinit = 1;
+    GameScrollMenuPaintable__clinitBody();
+    if jexc != 0 { GameScrollMenuPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameScrollMenuPaintable__clinitBody() -> i64 {
     BasicGameDemoPaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

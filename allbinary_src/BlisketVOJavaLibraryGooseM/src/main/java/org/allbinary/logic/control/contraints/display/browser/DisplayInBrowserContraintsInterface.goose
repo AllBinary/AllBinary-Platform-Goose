@@ -26,8 +26,15 @@
 // jabstract DisplayInBrowserContraintsInterface getMountedLink_0
 var DisplayInBrowserContraintsInterface__sinit: i64 = 0;
 recursive fn DisplayInBrowserContraintsInterface__clinit() -> i64 {
-    if jexc != 0 || DisplayInBrowserContraintsInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DisplayInBrowserContraintsInterface__sinit == 2 { return jr_noClassDef("DisplayInBrowserContraintsInterface"); }
+    if DisplayInBrowserContraintsInterface__sinit != 0 { return 0; }
     DisplayInBrowserContraintsInterface__sinit = 1;
+    DisplayInBrowserContraintsInterface__clinitBody();
+    if jexc != 0 { DisplayInBrowserContraintsInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DisplayInBrowserContraintsInterface__clinitBody() -> i64 {
     return 0;
 }
 

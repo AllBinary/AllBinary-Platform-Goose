@@ -22,8 +22,15 @@ var GeologicalResourceInfoHudPaintable__sv_RESOURCES: i64 = 0;
 recursive fn GeologicalResourceInfoHudPaintable__sget_RESOURCES() -> i64 { GeologicalResourceInfoHudPaintable__clinit(); return GeologicalResourceInfoHudPaintable__sv_RESOURCES; }
 recursive fn GeologicalResourceInfoHudPaintable__sset_RESOURCES(v: i64) -> i64 { GeologicalResourceInfoHudPaintable__clinit(); if jexc != 0 { return 0; } GeologicalResourceInfoHudPaintable__sv_RESOURCES = v; return v; }
 recursive fn GeologicalResourceInfoHudPaintable__clinit() -> i64 {
-    if jexc != 0 || GeologicalResourceInfoHudPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeologicalResourceInfoHudPaintable__sinit == 2 { return jr_noClassDef("GeologicalResourceInfoHudPaintable"); }
+    if GeologicalResourceInfoHudPaintable__sinit != 0 { return 0; }
     GeologicalResourceInfoHudPaintable__sinit = 1;
+    GeologicalResourceInfoHudPaintable__clinitBody();
+    if jexc != 0 { GeologicalResourceInfoHudPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeologicalResourceInfoHudPaintable__clinitBody() -> i64 {
     WaypointInfoHudPaintable__clinit();
     if jexc != 0 { return 0; }
     GeologicalResourceInfoHudPaintable__sv_RESOURCES = jr_str("Resources: ");

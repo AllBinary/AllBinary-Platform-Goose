@@ -19,8 +19,15 @@
 // jfield UserEmailEventsConfiguration logUtil commonStrings emailEventHashMap
 var UserEmailEventsConfiguration__sinit: i64 = 0;
 recursive fn UserEmailEventsConfiguration__clinit() -> i64 {
-    if jexc != 0 || UserEmailEventsConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserEmailEventsConfiguration__sinit == 2 { return jr_noClassDef("UserEmailEventsConfiguration"); }
+    if UserEmailEventsConfiguration__sinit != 0 { return 0; }
     UserEmailEventsConfiguration__sinit = 1;
+    UserEmailEventsConfiguration__clinitBody();
+    if jexc != 0 { UserEmailEventsConfiguration__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserEmailEventsConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -73,9 +80,9 @@ recursive fn UserEmailEventsConfiguration__m_init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         UserEmailEventsConfiguration__uset_emailEventHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        let jcond_N70875: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N70897: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70875) {
+        if jt(jcond_N70897) {
             jm_putF_3__hSOS(UserEmailEventsConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailEventsConfiguration__uget_commonStrings(this)), this, jr_str(" Constructor"));
             if jexc != 0 { return 0; }
         }
@@ -89,9 +96,9 @@ recursive fn UserEmailEventsConfiguration__m_getEventConfigurationHashMap_0(this
 recursive fn UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO(this: i64, p_userEmailEventConfigurationInterface: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_userEmailEventConfigurationInterface: i64 = p_userEmailEventConfigurationInterface;
-        let jcond_N71081: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N71103: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71081) {
+        if jt(jcond_N71103) {
             jm_putF_3__hSOS(UserEmailEventsConfiguration__uget_logUtil(this), jr_concat(jr_str("Adding: "), jm_log_0(l_userEmailEventConfigurationInterface)), this, jr_str("addUserEmailEventConfiguration"));
             if jexc != 0 { return 0; }
         }

@@ -33,8 +33,15 @@ var DisplayInBrowserContraintsData__sv_MOUNTABLELINK: i64 = 0;
 recursive fn DisplayInBrowserContraintsData__sget_MOUNTABLELINK() -> i64 { DisplayInBrowserContraintsData__clinit(); return DisplayInBrowserContraintsData__sv_MOUNTABLELINK; }
 recursive fn DisplayInBrowserContraintsData__sset_MOUNTABLELINK(v: i64) -> i64 { DisplayInBrowserContraintsData__clinit(); if jexc != 0 { return 0; } DisplayInBrowserContraintsData__sv_MOUNTABLELINK = v; return v; }
 recursive fn DisplayInBrowserContraintsData__clinit() -> i64 {
-    if jexc != 0 || DisplayInBrowserContraintsData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DisplayInBrowserContraintsData__sinit == 2 { return jr_noClassDef("DisplayInBrowserContraintsData"); }
+    if DisplayInBrowserContraintsData__sinit != 0 { return 0; }
     DisplayInBrowserContraintsData__sinit = 1;
+    DisplayInBrowserContraintsData__clinitBody();
+    if jexc != 0 { DisplayInBrowserContraintsData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DisplayInBrowserContraintsData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     DisplayInBrowserContraintsData__sv_NAME = jr_str("DISPLAYBROWSERCONSTRAINTS_NAME");

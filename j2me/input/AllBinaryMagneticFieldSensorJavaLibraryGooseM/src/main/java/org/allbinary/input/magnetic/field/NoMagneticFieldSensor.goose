@@ -18,8 +18,15 @@
 // jclass NoMagneticFieldSensor extends AllBinaryMagneticFieldSensor implements AllBinarySensorListener
 var NoMagneticFieldSensor__sinit: i64 = 0;
 recursive fn NoMagneticFieldSensor__clinit() -> i64 {
-    if jexc != 0 || NoMagneticFieldSensor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoMagneticFieldSensor__sinit == 2 { return jr_noClassDef("NoMagneticFieldSensor"); }
+    if NoMagneticFieldSensor__sinit != 0 { return 0; }
     NoMagneticFieldSensor__sinit = 1;
+    NoMagneticFieldSensor__clinitBody();
+    if jexc != 0 { NoMagneticFieldSensor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoMagneticFieldSensor__clinitBody() -> i64 {
     AllBinaryMagneticFieldSensor__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield HighScoreCommandsBaseFactory logUtil HIGH_SCORE_COMMANDS
 var HighScoreCommandsBaseFactory__sinit: i64 = 0;
 recursive fn HighScoreCommandsBaseFactory__clinit() -> i64 {
-    if jexc != 0 || HighScoreCommandsBaseFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScoreCommandsBaseFactory__sinit == 2 { return jr_noClassDef("HighScoreCommandsBaseFactory"); }
+    if HighScoreCommandsBaseFactory__sinit != 0 { return 0; }
     HighScoreCommandsBaseFactory__sinit = 1;
+    HighScoreCommandsBaseFactory__clinitBody();
+    if jexc != 0 { HighScoreCommandsBaseFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScoreCommandsBaseFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

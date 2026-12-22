@@ -19,8 +19,15 @@
 // jfield SteeringVisitor list
 var SteeringVisitor__sinit: i64 = 0;
 recursive fn SteeringVisitor__clinit() -> i64 {
-    if jexc != 0 || SteeringVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SteeringVisitor__sinit == 2 { return jr_noClassDef("SteeringVisitor"); }
+    if SteeringVisitor__sinit != 0 { return 0; }
     SteeringVisitor__sinit = 1;
+    SteeringVisitor__clinitBody();
+    if jexc != 0 { SteeringVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SteeringVisitor__clinitBody() -> i64 {
     Visitor__clinit();
     if jexc != 0 { return 0; }
     return 0;

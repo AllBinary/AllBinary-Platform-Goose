@@ -19,8 +19,15 @@
 // jfield ViewPosition allbinaryLayer
 var ViewPosition__sinit: i64 = 0;
 recursive fn ViewPosition__clinit() -> i64 {
-    if jexc != 0 || ViewPosition__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ViewPosition__sinit == 2 { return jr_noClassDef("ViewPosition"); }
+    if ViewPosition__sinit != 0 { return 0; }
     ViewPosition__sinit = 1;
+    ViewPosition__clinitBody();
+    if jexc != 0 { ViewPosition__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ViewPosition__clinitBody() -> i64 {
     ViewPositionBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

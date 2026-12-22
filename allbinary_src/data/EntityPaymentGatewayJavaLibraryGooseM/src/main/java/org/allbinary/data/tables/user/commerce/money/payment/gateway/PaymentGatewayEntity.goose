@@ -19,8 +19,15 @@
 // jfield PaymentGatewayEntity logUtil tableName
 var PaymentGatewayEntity__sinit: i64 = 0;
 recursive fn PaymentGatewayEntity__clinit() -> i64 {
-    if jexc != 0 || PaymentGatewayEntity__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGatewayEntity__sinit == 2 { return jr_noClassDef("PaymentGatewayEntity"); }
+    if PaymentGatewayEntity__sinit != 0 { return 0; }
     PaymentGatewayEntity__sinit = 1;
+    PaymentGatewayEntity__clinitBody();
+    if jexc != 0 { PaymentGatewayEntity__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGatewayEntity__clinitBody() -> i64 {
     AbSqlBean__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -39,9 +46,9 @@ recursive fn PaymentGatewayEntity__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setTableName_1__hS(this, PaymentGatewayEntity__uget_tableName(this));
         if jexc != 0 { return 0; }
-        let jcond_N76038: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N76060: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76038) {
+        if jt(jcond_N76060) {
             jm_putF_3__hSOS(PaymentGatewayEntity__uget_logUtil(this), jgetf_CONSTRUCTOR(PaymentGatewayEntity__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(PaymentGatewayEntity__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
@@ -59,9 +66,9 @@ recursive fn PaymentGatewayEntity__m_add_1__pO(this: i64, p_paymentGatewayInterf
     if jexc != 0 { return 0; }
     var l_paymentGatewayInterface: i64 = p_paymentGatewayInterface;
         loop {
-            let jcond_N76224: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76246: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N76224) {
+            if jt(jcond_N76246) {
                 jm_putF_3__hSOS(PaymentGatewayEntity__uget_logUtil(this), jgetf_START(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("add"));
                 if jexc != 0 { break; }
             }
@@ -81,9 +88,9 @@ recursive fn PaymentGatewayEntity__m_add_1__pO(this: i64, p_paymentGatewayInterf
             if jexc != 0 { break; }
             AbSqlBean__m_insert_1__hO(this, l_vector);
             if jexc != 0 { break; }
-            let jcond_N76766: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76788: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N76766) {
+            if jt(jcond_N76788) {
                 jm_putF_3__hSOS(PaymentGatewayEntity__uget_logUtil(this), jgetf_END(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("add"));
                 if jexc != 0 { break; }
             }
@@ -92,9 +99,9 @@ recursive fn PaymentGatewayEntity__m_add_1__pO(this: i64, p_paymentGatewayInterf
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N76912: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76934: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76912) {
+            if jt(jcond_N76934) {
                 jm_put_4__hSOSO(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("add"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -118,9 +125,9 @@ recursive fn PaymentGatewayEntity__m_update_1__pO(this: i64, p_paymentGatewayInt
             if jexc != 0 { break; }
             jm_put_2__hSS(l_whereKeyValuePairs, jm_toString_0(PaymentGatewayData__sget_NAME()), jm_getName_0(l_paymentGatewayInterface));
             if jexc != 0 { break; }
-            let jcond_N77527: i64 = jb(jm_get_1__hS(l_whereKeyValuePairs, jgetf_TIMECREATED(EntryData__s_getInstance_0())) != 0);
+            let jcond_N77549: i64 = jb(jm_get_1__hS(l_whereKeyValuePairs, jgetf_TIMECREATED(EntryData__s_getInstance_0())) != 0);
             if jexc != 0 { break; }
-            if jt(jcond_N77527) {
+            if jt(jcond_N77549) {
                 jthrow(Exception__new_1(jr_str("Don't update TimeCreated for update")));
                 if jexc != 0 { break; }
             }
@@ -128,9 +135,9 @@ recursive fn PaymentGatewayEntity__m_update_1__pO(this: i64, p_paymentGatewayInt
             if jexc != 0 { break; }
             AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyValuePairs, l_updateHashMap);
             if jexc != 0 { break; }
-            let jcond_N77732: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77754: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N77732) {
+            if jt(jcond_N77754) {
                 jm_putF_3__hSOS(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("update"));
                 if jexc != 0 { break; }
             }
@@ -139,9 +146,9 @@ recursive fn PaymentGatewayEntity__m_update_1__pO(this: i64, p_paymentGatewayInt
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77878: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77900: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77878) {
+            if jt(jcond_N77900) {
                 jm_put_4__hSOSO(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("update"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -211,26 +218,26 @@ recursive fn PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO(this: i64
                 if jexc != 0 { break; }
                 jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL9()), jm_decrypt_1__hS(l_superCrypt, l_special9));
                 if jexc != 0 { break; }
-                var l_paymentGatewayInterface: i64 = jm_getInstance_1__hO(PaymentGatewayInterfaceFactory__new_0(), l_paymentGatewayHashMap);
+                var l_paymentGatewayInterface: i64 = jm_getInstance_1__hO__xHashMap(PaymentGatewayInterfaceFactory__new_0(), l_paymentGatewayHashMap);
                 if jexc != 0 { break; }
-                let jcond_N80612: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N80636: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N80612) {
+                if jt(jcond_N80636) {
                     jm_putF_3__hSOS(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("getPaymentGatewayInterface()"));
                     if jexc != 0 { break; }
                 }
                 return l_paymentGatewayInterface;
             } else {
-                if true { let jrv: i64 = jm_getInstance_1__hO(PaymentGatewayInterfaceFactory__new_0(), l_paymentType); if jexc != 0 { break; } return jrv; }
+                if true { let jrv: i64 = jm_getInstance_1__hO__xBasicPaymentType(PaymentGatewayInterfaceFactory__new_0(), l_paymentType); if jexc != 0 { break; } return jrv; }
             }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N80774: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N80798: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N80774) {
+            if jt(jcond_N80798) {
                 jm_put_4__hSOSO(PaymentGatewayEntity__uget_logUtil(this), jr_concat(jr_str("Command Failed for paymentType: "), jm_getName_0(l_paymentType)), this, jr_str("getPaymentGatewayInterface"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -254,12 +261,12 @@ recursive fn PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS(this: i6
                 if jexc != 0 { break; }
                 if true {
                     var l_i: i64 = 0;
-                    var jfirst_N81335 = true;
+                    var jfirst_N81359 = true;
                     loop {
-                        if !jfirst_N81335 {
+                        if !jfirst_N81359 {
                             l_i = ji(l_i + 1);
                         }
-                        jfirst_N81335 = false;
+                        jfirst_N81359 = false;
                         if !jt(jb(l_i < l_size)) { break; }
                     var l_paymentTypeString: i64 = jm_get_1__hI(l_paymentGatewayNameVector, l_i);
                     if jexc != 0 { break; }
@@ -270,9 +277,9 @@ recursive fn PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS(this: i6
                     }
                 }
                 if jexc != 0 { break; }
-                let jcond_N81598: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N81622: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N81598) {
+                if jt(jcond_N81622) {
                     jm_putF_3__hSOS(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("findPaymentTypeVectorByStore()"));
                     if jexc != 0 { break; }
                 }
@@ -285,9 +292,9 @@ recursive fn PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS(this: i6
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N81760: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N81784: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N81760) {
+            if jt(jcond_N81784) {
                 jm_put_4__hSOSO(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("findPaymentTypeVectorByStore"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -309,9 +316,9 @@ recursive fn PaymentGatewayEntity__m_remove_2__pSO(this: i64, p_storeName: i64, 
             if jexc != 0 { break; }
             AbSqlBean__m_deleteWhere_1__hO(this, l_whereHashMap);
             if jexc != 0 { break; }
-            let jcond_N82228: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N82252: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N82228) {
+            if jt(jcond_N82252) {
                 jm_putF_3__hSOS(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("remove"));
                 if jexc != 0 { break; }
             }
@@ -320,9 +327,9 @@ recursive fn PaymentGatewayEntity__m_remove_2__pSO(this: i64, p_storeName: i64, 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N82374: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N82398: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N82374) {
+            if jt(jcond_N82398) {
                 jm_put_4__hSOSO(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str("remove"), l_e);
                 if jexc != 0 { return 0; }
             }

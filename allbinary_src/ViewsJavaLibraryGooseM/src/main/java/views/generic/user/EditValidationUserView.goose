@@ -19,8 +19,15 @@
 // jfield EditValidationUserView logUtil userName
 var EditValidationUserView__sinit: i64 = 0;
 recursive fn EditValidationUserView__clinit() -> i64 {
-    if jexc != 0 || EditValidationUserView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EditValidationUserView__sinit == 2 { return jr_noClassDef("EditValidationUserView"); }
+    if EditValidationUserView__sinit != 0 { return 0; }
     EditValidationUserView__sinit = 1;
+    EditValidationUserView__clinitBody();
+    if jexc != 0 { EditValidationUserView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EditValidationUserView__clinitBody() -> i64 {
     UserView__clinit();
     if jexc != 0 { return 0; }
     return 0;

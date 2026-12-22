@@ -22,8 +22,15 @@ var StoreFrontsEntityFactory__sv_instance: i64 = 0;
 recursive fn StoreFrontsEntityFactory__sget_instance() -> i64 { StoreFrontsEntityFactory__clinit(); return StoreFrontsEntityFactory__sv_instance; }
 recursive fn StoreFrontsEntityFactory__sset_instance(v: i64) -> i64 { StoreFrontsEntityFactory__clinit(); if jexc != 0 { return 0; } StoreFrontsEntityFactory__sv_instance = v; return v; }
 recursive fn StoreFrontsEntityFactory__clinit() -> i64 {
-    if jexc != 0 || StoreFrontsEntityFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontsEntityFactory__sinit == 2 { return jr_noClassDef("StoreFrontsEntityFactory"); }
+    if StoreFrontsEntityFactory__sinit != 0 { return 0; }
     StoreFrontsEntityFactory__sinit = 1;
+    StoreFrontsEntityFactory__clinitBody();
+    if jexc != 0 { StoreFrontsEntityFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontsEntityFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = StoreFrontsEntityFactory__new_0(); if jexc != 0 { return 0; } StoreFrontsEntityFactory__sv_instance = jv; }

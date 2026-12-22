@@ -19,8 +19,15 @@
 // jfield DestroyableSimpleBehavior ownerLayer destroyed
 var DestroyableSimpleBehavior__sinit: i64 = 0;
 recursive fn DestroyableSimpleBehavior__clinit() -> i64 {
-    if jexc != 0 || DestroyableSimpleBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DestroyableSimpleBehavior__sinit == 2 { return jr_noClassDef("DestroyableSimpleBehavior"); }
+    if DestroyableSimpleBehavior__sinit != 0 { return 0; }
     DestroyableSimpleBehavior__sinit = 1;
+    DestroyableSimpleBehavior__clinitBody();
+    if jexc != 0 { DestroyableSimpleBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DestroyableSimpleBehavior__clinitBody() -> i64 {
     DestroyableBaseBehavior__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield GeographicMapCellHistoryProgress totalVisitedArray geographicMapCellHistoryArray
 var GeographicMapCellHistoryProgress__sinit: i64 = 0;
 recursive fn GeographicMapCellHistoryProgress__clinit() -> i64 {
-    if jexc != 0 || GeographicMapCellHistoryProgress__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeographicMapCellHistoryProgress__sinit == 2 { return jr_noClassDef("GeographicMapCellHistoryProgress"); }
+    if GeographicMapCellHistoryProgress__sinit != 0 { return 0; }
     GeographicMapCellHistoryProgress__sinit = 1;
+    GeographicMapCellHistoryProgress__clinitBody();
+    if jexc != 0 { GeographicMapCellHistoryProgress__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeographicMapCellHistoryProgress__clinitBody() -> i64 {
     GeographicMapCellHistoryProgressBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

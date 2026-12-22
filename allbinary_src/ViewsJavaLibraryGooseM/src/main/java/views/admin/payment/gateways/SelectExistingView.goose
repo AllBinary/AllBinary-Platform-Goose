@@ -19,8 +19,15 @@
 // jfield SelectExistingView logUtil
 var SelectExistingView__sinit: i64 = 0;
 recursive fn SelectExistingView__clinit() -> i64 {
-    if jexc != 0 || SelectExistingView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SelectExistingView__sinit == 2 { return jr_noClassDef("SelectExistingView"); }
+    if SelectExistingView__sinit != 0 { return 0; }
     SelectExistingView__sinit = 1;
+    SelectExistingView__clinitBody();
+    if jexc != 0 { SelectExistingView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SelectExistingView__clinitBody() -> i64 {
     PaymentGatewayViewAbstract__clinit();
     if jexc != 0 { return 0; }
     return 0;

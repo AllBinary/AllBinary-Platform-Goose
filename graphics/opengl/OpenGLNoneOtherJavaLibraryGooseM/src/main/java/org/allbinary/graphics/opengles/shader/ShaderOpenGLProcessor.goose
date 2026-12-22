@@ -4,8 +4,15 @@
 // jclass ShaderOpenGLProcessor extends OpenGLProcessor
 var ShaderOpenGLProcessor__sinit: i64 = 0;
 recursive fn ShaderOpenGLProcessor__clinit() -> i64 {
-    if jexc != 0 || ShaderOpenGLProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShaderOpenGLProcessor__sinit == 2 { return jr_noClassDef("ShaderOpenGLProcessor"); }
+    if ShaderOpenGLProcessor__sinit != 0 { return 0; }
     ShaderOpenGLProcessor__sinit = 1;
+    ShaderOpenGLProcessor__clinitBody();
+    if jexc != 0 { ShaderOpenGLProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShaderOpenGLProcessor__clinitBody() -> i64 {
     OpenGLProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

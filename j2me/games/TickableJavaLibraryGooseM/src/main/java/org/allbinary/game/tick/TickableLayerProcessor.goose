@@ -18,8 +18,15 @@
 // jclass TickableLayerProcessor extends LayerProcessor
 var TickableLayerProcessor__sinit: i64 = 0;
 recursive fn TickableLayerProcessor__clinit() -> i64 {
-    if jexc != 0 || TickableLayerProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TickableLayerProcessor__sinit == 2 { return jr_noClassDef("TickableLayerProcessor"); }
+    if TickableLayerProcessor__sinit != 0 { return 0; }
     TickableLayerProcessor__sinit = 1;
+    TickableLayerProcessor__clinitBody();
+    if jexc != 0 { TickableLayerProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TickableLayerProcessor__clinitBody() -> i64 {
     LayerProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

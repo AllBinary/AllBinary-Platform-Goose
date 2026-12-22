@@ -19,8 +19,15 @@
 // jfield CharacterFrictionProperties WATER_FRICTION_NOMINATOR AIR_FRICTION_NOMINATOR COLLISION_FRICTION_NOMINATOR
 var CharacterFrictionProperties__sinit: i64 = 0;
 recursive fn CharacterFrictionProperties__clinit() -> i64 {
-    if jexc != 0 || CharacterFrictionProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CharacterFrictionProperties__sinit == 2 { return jr_noClassDef("CharacterFrictionProperties"); }
+    if CharacterFrictionProperties__sinit != 0 { return 0; }
     CharacterFrictionProperties__sinit = 1;
+    CharacterFrictionProperties__clinitBody();
+    if jexc != 0 { CharacterFrictionProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CharacterFrictionProperties__clinitBody() -> i64 {
     FrictionProperties__clinit();
     if jexc != 0 { return 0; }
     return 0;

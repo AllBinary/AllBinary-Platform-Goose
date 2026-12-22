@@ -22,8 +22,15 @@ var GameFeatureFormUtil__sv_instance: i64 = 0;
 recursive fn GameFeatureFormUtil__sget_instance() -> i64 { GameFeatureFormUtil__clinit(); return GameFeatureFormUtil__sv_instance; }
 recursive fn GameFeatureFormUtil__sset_instance(v: i64) -> i64 { GameFeatureFormUtil__clinit(); if jexc != 0 { return 0; } GameFeatureFormUtil__sv_instance = v; return v; }
 recursive fn GameFeatureFormUtil__clinit() -> i64 {
-    if jexc != 0 || GameFeatureFormUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameFeatureFormUtil__sinit == 2 { return jr_noClassDef("GameFeatureFormUtil"); }
+    if GameFeatureFormUtil__sinit != 0 { return 0; }
     GameFeatureFormUtil__sinit = 1;
+    GameFeatureFormUtil__clinitBody();
+    if jexc != 0 { GameFeatureFormUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameFeatureFormUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GameFeatureFormUtil__new_0(); if jexc != 0 { return 0; } GameFeatureFormUtil__sv_instance = jv; }
@@ -75,12 +82,12 @@ recursive fn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: i64, p_hashtabl
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N81263 = true;
+            var jfirst_N81297 = true;
             loop {
-                if !jfirst_N81263 {
+                if !jfirst_N81297 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N81263 = false;
+                jfirst_N81297 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_gameFeature: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
             if jexc != 0 { break; }
@@ -90,9 +97,9 @@ recursive fn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: i64, p_hashtabl
             if jexc != 0 { break; }
             jm_append_2__hSO(l_choiceGroup, jm_toString_0(l_gameFeature), NullImage__sget_NULL_IMAGE());
             if jexc != 0 { break; }
-            let jcond_N81613: i64 = jm_isFeature_1__hO(l_features, l_gameFeature);
+            let jcond_N81647: i64 = jm_isFeature_1__hO(l_features, l_gameFeature);
             if jexc != 0 { break; }
-            if jt(jcond_N81613) {
+            if jt(jcond_N81647) {
                 jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 1);
                 if jexc != 0 { break; }
             }
@@ -118,12 +125,12 @@ recursive fn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: i64, p_form: i6
         var l_name: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N82177 = true;
+            var jfirst_N82211 = true;
             loop {
-                if !jfirst_N82177 {
+                if !jfirst_N82211 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N82177 = false;
+                jfirst_N82211 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_name, jr_aget(l_objectArray, l_index));
             if jexc != 0 { break; }
@@ -131,7 +138,7 @@ recursive fn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: i64, p_form: i6
             if jexc != 0 { break; }
             jm_putF_3__hSOS(GameFeatureFormUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_ADDING_CHOICE_GROUP), l_name)), this, l_ADD_CHOICE_GROUP);
             if jexc != 0 { break; }
-            jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI(this, l_hashtable, l_name, l_option));
+            jm_appendItem_2__hOO__xCommandForm_Item(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI(this, l_hashtable, l_name, l_option));
             if jexc != 0 { break; }
             }
         }
@@ -145,12 +152,12 @@ recursive fn GameFeatureFormUtil__m_setDefault_1__pO(this: i64, p_form: i64) -> 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N82727 = true;
+            var jfirst_N82762 = true;
             loop {
-                if !jfirst_N82727 {
+                if !jfirst_N82762 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N82727 = false;
+                jfirst_N82762 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_item: i64 = jm_get_1__hI(l_form, l_index);
             if jexc != 0 { break; }

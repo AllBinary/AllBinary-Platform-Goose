@@ -33,8 +33,15 @@ var ChangedPixelsUtil__sv_CLEAR_INT_ARRAY: i64 = 0;
 recursive fn ChangedPixelsUtil__sget_CLEAR_INT_ARRAY() -> i64 { ChangedPixelsUtil__clinit(); return ChangedPixelsUtil__sv_CLEAR_INT_ARRAY; }
 recursive fn ChangedPixelsUtil__sset_CLEAR_INT_ARRAY(v: i64) -> i64 { ChangedPixelsUtil__clinit(); if jexc != 0 { return 0; } ChangedPixelsUtil__sv_CLEAR_INT_ARRAY = v; return v; }
 recursive fn ChangedPixelsUtil__clinit() -> i64 {
-    if jexc != 0 || ChangedPixelsUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ChangedPixelsUtil__sinit == 2 { return jr_noClassDef("ChangedPixelsUtil"); }
+    if ChangedPixelsUtil__sinit != 0 { return 0; }
     ChangedPixelsUtil__sinit = 1;
+    ChangedPixelsUtil__clinitBody();
+    if jexc != 0 { ChangedPixelsUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ChangedPixelsUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ChangedPixelsUtil__sv_START_X = 0;

@@ -19,8 +19,15 @@
 // jfield ImmutableBasicArrayList name
 var ImmutableBasicArrayList__sinit: i64 = 0;
 recursive fn ImmutableBasicArrayList__clinit() -> i64 {
-    if jexc != 0 || ImmutableBasicArrayList__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImmutableBasicArrayList__sinit == 2 { return jr_noClassDef("ImmutableBasicArrayList"); }
+    if ImmutableBasicArrayList__sinit != 0 { return 0; }
     ImmutableBasicArrayList__sinit = 1;
+    ImmutableBasicArrayList__clinitBody();
+    if jexc != 0 { ImmutableBasicArrayList__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImmutableBasicArrayList__clinitBody() -> i64 {
     BasicArrayListS__clinit();
     if jexc != 0 { return 0; }
     return 0;

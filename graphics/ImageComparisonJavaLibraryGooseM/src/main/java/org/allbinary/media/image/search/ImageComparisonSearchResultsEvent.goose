@@ -19,8 +19,15 @@
 // jfield ImageComparisonSearchResultsEvent imageComparisonSearch
 var ImageComparisonSearchResultsEvent__sinit: i64 = 0;
 recursive fn ImageComparisonSearchResultsEvent__clinit() -> i64 {
-    if jexc != 0 || ImageComparisonSearchResultsEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageComparisonSearchResultsEvent__sinit == 2 { return jr_noClassDef("ImageComparisonSearchResultsEvent"); }
+    if ImageComparisonSearchResultsEvent__sinit != 0 { return 0; }
     ImageComparisonSearchResultsEvent__sinit = 1;
+    ImageComparisonSearchResultsEvent__clinitBody();
+    if jexc != 0 { ImageComparisonSearchResultsEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageComparisonSearchResultsEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

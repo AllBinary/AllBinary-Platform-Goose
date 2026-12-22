@@ -19,8 +19,15 @@
 // jfield ScrollMapPlayerGameInput inputProcessorArray border inputList isSingleKeyProcessing geographicMapInterface maxBottom maxRight scrollMapEvent
 var ScrollMapPlayerGameInput__sinit: i64 = 0;
 recursive fn ScrollMapPlayerGameInput__clinit() -> i64 {
-    if jexc != 0 || ScrollMapPlayerGameInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScrollMapPlayerGameInput__sinit == 2 { return jr_noClassDef("ScrollMapPlayerGameInput"); }
+    if ScrollMapPlayerGameInput__sinit != 0 { return 0; }
     ScrollMapPlayerGameInput__sinit = 1;
+    ScrollMapPlayerGameInput__clinitBody();
+    if jexc != 0 { ScrollMapPlayerGameInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScrollMapPlayerGameInput__clinitBody() -> i64 {
     PlayerGameInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

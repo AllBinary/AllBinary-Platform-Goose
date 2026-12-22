@@ -22,8 +22,15 @@ var AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface: i64 = 0;
 recursive fn AllMotionRectanglesResultsCacheSingleton__sget_cacheInterface() -> i64 { AllMotionRectanglesResultsCacheSingleton__clinit(); return AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface; }
 recursive fn AllMotionRectanglesResultsCacheSingleton__sset_cacheInterface(v: i64) -> i64 { AllMotionRectanglesResultsCacheSingleton__clinit(); if jexc != 0 { return 0; } AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface = v; return v; }
 recursive fn AllMotionRectanglesResultsCacheSingleton__clinit() -> i64 {
-    if jexc != 0 || AllMotionRectanglesResultsCacheSingleton__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllMotionRectanglesResultsCacheSingleton__sinit == 2 { return jr_noClassDef("AllMotionRectanglesResultsCacheSingleton"); }
+    if AllMotionRectanglesResultsCacheSingleton__sinit != 0 { return 0; }
     AllMotionRectanglesResultsCacheSingleton__sinit = 1;
+    AllMotionRectanglesResultsCacheSingleton__clinitBody();
+    if jexc != 0 { AllMotionRectanglesResultsCacheSingleton__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllMotionRectanglesResultsCacheSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface = 0;

@@ -24,8 +24,15 @@ var OrderItemsHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn OrderItemsHelperFactory__sget_FACTORYNAME() -> i64 { OrderItemsHelperFactory__clinit(); return OrderItemsHelperFactory__sv_FACTORYNAME; }
 recursive fn OrderItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { OrderItemsHelperFactory__clinit(); if jexc != 0 { return 0; } OrderItemsHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn OrderItemsHelperFactory__clinit() -> i64 {
-    if jexc != 0 || OrderItemsHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderItemsHelperFactory__sinit == 2 { return jr_noClassDef("OrderItemsHelperFactory"); }
+    if OrderItemsHelperFactory__sinit != 0 { return 0; }
     OrderItemsHelperFactory__sinit = 1;
+    OrderItemsHelperFactory__clinitBody();
+    if jexc != 0 { OrderItemsHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderItemsHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     OrderItemsHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.OrderItemsHelper");

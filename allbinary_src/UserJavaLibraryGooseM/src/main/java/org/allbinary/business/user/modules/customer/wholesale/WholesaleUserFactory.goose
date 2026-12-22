@@ -18,8 +18,15 @@
 // jclass WholesaleUserFactory extends Object implements UserFactoryInterface
 var WholesaleUserFactory__sinit: i64 = 0;
 recursive fn WholesaleUserFactory__clinit() -> i64 {
-    if jexc != 0 || WholesaleUserFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WholesaleUserFactory__sinit == 2 { return jr_noClassDef("WholesaleUserFactory"); }
+    if WholesaleUserFactory__sinit != 0 { return 0; }
     WholesaleUserFactory__sinit = 1;
+    WholesaleUserFactory__clinitBody();
+    if jexc != 0 { WholesaleUserFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WholesaleUserFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

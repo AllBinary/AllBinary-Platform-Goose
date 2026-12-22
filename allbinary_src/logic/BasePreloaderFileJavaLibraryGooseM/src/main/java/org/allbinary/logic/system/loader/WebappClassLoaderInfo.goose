@@ -21,8 +21,15 @@ var WebappClassLoaderInfo__sv_classLoader: i64 = 0;
 recursive fn WebappClassLoaderInfo__sget_classLoader() -> i64 { WebappClassLoaderInfo__clinit(); return WebappClassLoaderInfo__sv_classLoader; }
 recursive fn WebappClassLoaderInfo__sset_classLoader(v: i64) -> i64 { WebappClassLoaderInfo__clinit(); if jexc != 0 { return 0; } WebappClassLoaderInfo__sv_classLoader = v; return v; }
 recursive fn WebappClassLoaderInfo__clinit() -> i64 {
-    if jexc != 0 || WebappClassLoaderInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WebappClassLoaderInfo__sinit == 2 { return jr_noClassDef("WebappClassLoaderInfo"); }
+    if WebappClassLoaderInfo__sinit != 0 { return 0; }
     WebappClassLoaderInfo__sinit = 1;
+    WebappClassLoaderInfo__clinitBody();
+    if jexc != 0 { WebappClassLoaderInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WebappClassLoaderInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } WebappClassLoaderInfo__sv_classLoader = jv; }

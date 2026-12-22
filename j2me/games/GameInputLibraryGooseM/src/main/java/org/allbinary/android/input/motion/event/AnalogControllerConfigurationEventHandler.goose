@@ -22,8 +22,15 @@ var AnalogControllerConfigurationEventHandler__sv_instance: i64 = 0;
 recursive fn AnalogControllerConfigurationEventHandler__sget_instance() -> i64 { AnalogControllerConfigurationEventHandler__clinit(); return AnalogControllerConfigurationEventHandler__sv_instance; }
 recursive fn AnalogControllerConfigurationEventHandler__sset_instance(v: i64) -> i64 { AnalogControllerConfigurationEventHandler__clinit(); if jexc != 0 { return 0; } AnalogControllerConfigurationEventHandler__sv_instance = v; return v; }
 recursive fn AnalogControllerConfigurationEventHandler__clinit() -> i64 {
-    if jexc != 0 || AnalogControllerConfigurationEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AnalogControllerConfigurationEventHandler__sinit == 2 { return jr_noClassDef("AnalogControllerConfigurationEventHandler"); }
+    if AnalogControllerConfigurationEventHandler__sinit != 0 { return 0; }
     AnalogControllerConfigurationEventHandler__sinit = 1;
+    AnalogControllerConfigurationEventHandler__clinitBody();
+    if jexc != 0 { AnalogControllerConfigurationEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AnalogControllerConfigurationEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AnalogControllerConfigurationEventHandler__new_0(); if jexc != 0 { return 0; } AnalogControllerConfigurationEventHandler__sv_instance = jv; }

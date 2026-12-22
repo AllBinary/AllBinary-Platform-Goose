@@ -54,8 +54,15 @@ var JvmStatisticsData__sv_NUMBER_OF_THREADS: i64 = 0;
 recursive fn JvmStatisticsData__sget_NUMBER_OF_THREADS() -> i64 { JvmStatisticsData__clinit(); return JvmStatisticsData__sv_NUMBER_OF_THREADS; }
 recursive fn JvmStatisticsData__sset_NUMBER_OF_THREADS(v: i64) -> i64 { JvmStatisticsData__clinit(); if jexc != 0 { return 0; } JvmStatisticsData__sv_NUMBER_OF_THREADS = v; return v; }
 recursive fn JvmStatisticsData__clinit() -> i64 {
-    if jexc != 0 || JvmStatisticsData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if JvmStatisticsData__sinit == 2 { return jr_noClassDef("JvmStatisticsData"); }
+    if JvmStatisticsData__sinit != 0 { return 0; }
     JvmStatisticsData__sinit = 1;
+    JvmStatisticsData__clinitBody();
+    if jexc != 0 { JvmStatisticsData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn JvmStatisticsData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     JvmStatisticsData__sv_JVM_STATISTICS = jr_str("JVM_STATISTICS_");

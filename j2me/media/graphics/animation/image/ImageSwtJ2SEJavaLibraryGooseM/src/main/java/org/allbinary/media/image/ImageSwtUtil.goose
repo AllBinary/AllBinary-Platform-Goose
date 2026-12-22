@@ -21,8 +21,15 @@ var ImageSwtUtil__sv_instance: i64 = 0;
 recursive fn ImageSwtUtil__sget_instance() -> i64 { ImageSwtUtil__clinit(); return ImageSwtUtil__sv_instance; }
 recursive fn ImageSwtUtil__sset_instance(v: i64) -> i64 { ImageSwtUtil__clinit(); if jexc != 0 { return 0; } ImageSwtUtil__sv_instance = v; return v; }
 recursive fn ImageSwtUtil__clinit() -> i64 {
-    if jexc != 0 || ImageSwtUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageSwtUtil__sinit == 2 { return jr_noClassDef("ImageSwtUtil"); }
+    if ImageSwtUtil__sinit != 0 { return 0; }
     ImageSwtUtil__sinit = 1;
+    ImageSwtUtil__clinitBody();
+    if jexc != 0 { ImageSwtUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageSwtUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ImageSwtUtil__new_0(); if jexc != 0 { return 0; } ImageSwtUtil__sv_instance = jv; }

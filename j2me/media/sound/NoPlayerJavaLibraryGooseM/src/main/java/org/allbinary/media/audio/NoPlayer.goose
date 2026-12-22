@@ -21,8 +21,15 @@ var NoPlayer__sv_NO_PLAYER: i64 = 0;
 recursive fn NoPlayer__sget_NO_PLAYER() -> i64 { NoPlayer__clinit(); return NoPlayer__sv_NO_PLAYER; }
 recursive fn NoPlayer__sset_NO_PLAYER(v: i64) -> i64 { NoPlayer__clinit(); if jexc != 0 { return 0; } NoPlayer__sv_NO_PLAYER = v; return v; }
 recursive fn NoPlayer__clinit() -> i64 {
-    if jexc != 0 || NoPlayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoPlayer__sinit == 2 { return jr_noClassDef("NoPlayer"); }
+    if NoPlayer__sinit != 0 { return 0; }
     NoPlayer__sinit = 1;
+    NoPlayer__clinitBody();
+    if jexc != 0 { NoPlayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoPlayer__clinitBody() -> i64 {
     BasicPlayer__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NoPlayer__new_0(); if jexc != 0 { return 0; } NoPlayer__sv_NO_PLAYER = jv; }

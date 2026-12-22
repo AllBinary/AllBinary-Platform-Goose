@@ -18,8 +18,15 @@
 // jclass UsernameValidator extends TextFieldItemValidator
 var UsernameValidator__sinit: i64 = 0;
 recursive fn UsernameValidator__clinit() -> i64 {
-    if jexc != 0 || UsernameValidator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UsernameValidator__sinit == 2 { return jr_noClassDef("UsernameValidator"); }
+    if UsernameValidator__sinit != 0 { return 0; }
     UsernameValidator__sinit = 1;
+    UsernameValidator__clinitBody();
+    if jexc != 0 { UsernameValidator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UsernameValidator__clinitBody() -> i64 {
     TextFieldItemValidator__clinit();
     if jexc != 0 { return 0; }
     return 0;

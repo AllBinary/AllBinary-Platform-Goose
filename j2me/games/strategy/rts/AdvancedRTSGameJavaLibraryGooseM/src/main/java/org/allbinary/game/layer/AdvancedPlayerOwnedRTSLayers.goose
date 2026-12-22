@@ -19,8 +19,15 @@
 // jfield AdvancedPlayerOwnedRTSLayers unitsList waypointsList buildingList baseList garrisonList houseList labList factoryList
 var AdvancedPlayerOwnedRTSLayers__sinit: i64 = 0;
 recursive fn AdvancedPlayerOwnedRTSLayers__clinit() -> i64 {
-    if jexc != 0 || AdvancedPlayerOwnedRTSLayers__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvancedPlayerOwnedRTSLayers__sinit == 2 { return jr_noClassDef("AdvancedPlayerOwnedRTSLayers"); }
+    if AdvancedPlayerOwnedRTSLayers__sinit != 0 { return 0; }
     AdvancedPlayerOwnedRTSLayers__sinit = 1;
+    AdvancedPlayerOwnedRTSLayers__clinitBody();
+    if jexc != 0 { AdvancedPlayerOwnedRTSLayers__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvancedPlayerOwnedRTSLayers__clinitBody() -> i64 {
     PlayerOwnedRTSLayers__clinit();
     if jexc != 0 { return 0; }
     return 0;

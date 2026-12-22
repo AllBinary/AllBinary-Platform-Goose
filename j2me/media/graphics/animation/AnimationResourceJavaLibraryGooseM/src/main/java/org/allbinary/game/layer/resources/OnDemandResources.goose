@@ -22,8 +22,15 @@ var OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES: i64 = 0;
 recursive fn OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES() -> i64 { OnDemandResources__clinit(); return OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES; }
 recursive fn OnDemandResources__sset_NULL_ON_DEMAND_RESOURCES(v: i64) -> i64 { OnDemandResources__clinit(); if jexc != 0 { return 0; } OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES = v; return v; }
 recursive fn OnDemandResources__clinit() -> i64 {
-    if jexc != 0 || OnDemandResources__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OnDemandResources__sinit == 2 { return jr_noClassDef("OnDemandResources"); }
+    if OnDemandResources__sinit != 0 { return 0; }
     OnDemandResources__sinit = 1;
+    OnDemandResources__clinitBody();
+    if jexc != 0 { OnDemandResources__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OnDemandResources__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = OnDemandResources__new_0(); if jexc != 0 { return 0; } OnDemandResources__sv_NULL_ON_DEMAND_RESOURCES = jv; }

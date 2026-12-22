@@ -19,8 +19,15 @@
 // jfield InventoryTag storeName
 var InventoryTag__sinit: i64 = 0;
 recursive fn InventoryTag__clinit() -> i64 {
-    if jexc != 0 || InventoryTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InventoryTag__sinit == 2 { return jr_noClassDef("InventoryTag"); }
+    if InventoryTag__sinit != 0 { return 0; }
     InventoryTag__sinit = 1;
+    InventoryTag__clinitBody();
+    if jexc != 0 { InventoryTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InventoryTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -63,7 +70,7 @@ recursive fn InventoryTag__m_doStartTag_0(this: i64) -> i64 {
                 let jcond_N68726: i64 = jb(jm_getCommand_0(this) != 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N68726) {
-                    let jcond_N68759: i64 = jb(((jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0)) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0))) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(InventoryTag__uget_commonStrings(this))) != 0))) && jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(InventoryTag__uget_commonStrings(this))) != 0)));
+                    let jcond_N68759: i64 = jb(((jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0)) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_CREATE(InventoryTag__uget_commonStrings(this))) != 0))) && jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DROP(InventoryTag__uget_commonStrings(this))) != 0)));
                     if jexc != 0 { break; }
                     if jt(jcond_N68759) {
                         var l_parentTag: i64 = jm_getParent_0(this);

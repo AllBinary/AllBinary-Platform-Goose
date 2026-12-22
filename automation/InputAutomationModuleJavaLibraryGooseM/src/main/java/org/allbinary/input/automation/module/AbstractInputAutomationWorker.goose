@@ -19,8 +19,15 @@
 // jfield AbstractInputAutomationWorker logUtil commonStrings index running inputAutomationActionInterface captureWorkerInterface imageComparisonWorker motionRectanglesWorker captureThread
 var AbstractInputAutomationWorker__sinit: i64 = 0;
 recursive fn AbstractInputAutomationWorker__clinit() -> i64 {
-    if jexc != 0 || AbstractInputAutomationWorker__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbstractInputAutomationWorker__sinit == 2 { return jr_noClassDef("AbstractInputAutomationWorker"); }
+    if AbstractInputAutomationWorker__sinit != 0 { return 0; }
     AbstractInputAutomationWorker__sinit = 1;
+    AbstractInputAutomationWorker__clinitBody();
+    if jexc != 0 { AbstractInputAutomationWorker__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbstractInputAutomationWorker__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -92,10 +99,10 @@ recursive fn AbstractInputAutomationWorker__m_startDataWorkers_0(this: i64) -> i
 recursive fn AbstractInputAutomationWorker__m_waitForDataWorkers_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N71138: i64 = AbstractInputAutomationWorker__u_isAnyDataWorkerRunning_0(this); if jexc != 0 || !jt(jcond_N71138) { break; }
+            let jcond_N71139: i64 = AbstractInputAutomationWorker__u_isAnyDataWorkerRunning_0(this); if jexc != 0 || !jt(jcond_N71139) { break; }
             jm_putF_3__hSOS(AbstractInputAutomationWorker__uget_logUtil(this), jr_str("Waiting"), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this)));
             if jexc != 0 { break; }
-            Thread__s_sleep_1__hI(250);
+            Thread__s_sleep_1__hI__xlong(250);
             if jexc != 0 { break; }
         }
         if jexc != 0 { return 0; }
@@ -123,7 +130,7 @@ recursive fn AbstractInputAutomationWorker__m_run_0(this: i64) -> i64 {
             var l_timeHelper: i64 = TimeDelayHelper__new_1(1000);
             if jexc != 0 { break; }
             loop {
-                let jcond_N71701: i64 = jm_isRunning_0(this); if jexc != 0 || !jt(jcond_N71701) { break; }
+                let jcond_N71702: i64 = jm_isRunning_0(this); if jexc != 0 || !jt(jcond_N71702) { break; }
                 jm_setStartTimeTNT_0(l_timeHelper);
                 if jexc != 0 { break; }
                 jm_process_0(this);

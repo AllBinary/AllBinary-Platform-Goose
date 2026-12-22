@@ -19,8 +19,15 @@
 // jfield GlobalsView logUtil globalsValidation
 var GlobalsView__sinit: i64 = 0;
 recursive fn GlobalsView__clinit() -> i64 {
-    if jexc != 0 || GlobalsView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GlobalsView__sinit == 2 { return jr_noClassDef("GlobalsView"); }
+    if GlobalsView__sinit != 0 { return 0; }
     GlobalsView__sinit = 1;
+    GlobalsView__clinitBody();
+    if jexc != 0 { GlobalsView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GlobalsView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

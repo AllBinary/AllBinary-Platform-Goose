@@ -19,8 +19,15 @@
 // jfield FtpConfigurationMapping ftpConfigurationInterface
 var FtpConfigurationMapping__sinit: i64 = 0;
 recursive fn FtpConfigurationMapping__clinit() -> i64 {
-    if jexc != 0 || FtpConfigurationMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FtpConfigurationMapping__sinit == 2 { return jr_noClassDef("FtpConfigurationMapping"); }
+    if FtpConfigurationMapping__sinit != 0 { return 0; }
     FtpConfigurationMapping__sinit = 1;
+    FtpConfigurationMapping__clinitBody();
+    if jexc != 0 { FtpConfigurationMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FtpConfigurationMapping__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

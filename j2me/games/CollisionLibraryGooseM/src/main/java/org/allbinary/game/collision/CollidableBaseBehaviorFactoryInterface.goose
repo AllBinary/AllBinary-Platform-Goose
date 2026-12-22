@@ -19,8 +19,15 @@
 // jabstract CollidableBaseBehaviorFactoryInterface createBehavior_0
 var CollidableBaseBehaviorFactoryInterface__sinit: i64 = 0;
 recursive fn CollidableBaseBehaviorFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || CollidableBaseBehaviorFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableBaseBehaviorFactoryInterface__sinit == 2 { return jr_noClassDef("CollidableBaseBehaviorFactoryInterface"); }
+    if CollidableBaseBehaviorFactoryInterface__sinit != 0 { return 0; }
     CollidableBaseBehaviorFactoryInterface__sinit = 1;
+    CollidableBaseBehaviorFactoryInterface__clinitBody();
+    if jexc != 0 { CollidableBaseBehaviorFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableBaseBehaviorFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

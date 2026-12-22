@@ -28,8 +28,15 @@ var WorkAreaDom__sv_FRAMES: i64 = 0;
 recursive fn WorkAreaDom__sget_FRAMES() -> i64 { WorkAreaDom__clinit(); return WorkAreaDom__sv_FRAMES; }
 recursive fn WorkAreaDom__sset_FRAMES(v: i64) -> i64 { WorkAreaDom__clinit(); if jexc != 0 { return 0; } WorkAreaDom__sv_FRAMES = v; return v; }
 recursive fn WorkAreaDom__clinit() -> i64 {
-    if jexc != 0 || WorkAreaDom__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkAreaDom__sinit == 2 { return jr_noClassDef("WorkAreaDom"); }
+    if WorkAreaDom__sinit != 0 { return 0; }
     WorkAreaDom__sinit = 1;
+    WorkAreaDom__clinitBody();
+    if jexc != 0 { WorkAreaDom__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkAreaDom__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     WorkAreaDom__sv_WORKAREA = jr_str("workArea");
@@ -55,7 +62,7 @@ recursive fn WorkAreaDom__init_1(this: i64, p_document: i64) -> i64 {
             if jt(jb(l_numberOfworkAreas == 1)) {
                 var l_numberOfNodes: i64 = jm_getLength_0(l_workAreaNodeList);
                 if jexc != 0 { return 0; }
-                var l_nameNode: i64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), WorkAreaDom__uget_NAME(this), jm_getChildNodes_0(jm_item_1__hI(l_workAreaNodeList, 0)));
+                var l_nameNode: i64 = jm_searchNodeList_2__hSO__xString_NodeList(DomHelper__s_getInstance_0(), WorkAreaDom__uget_NAME(this), jm_getChildNodes_0(jm_item_1__hI(l_workAreaNodeList, 0)));
                 if jexc != 0 { return 0; }
                 var l_nameTextNode: i64 = jm_getFirstChild_0(l_nameNode);
                 if jexc != 0 { return 0; }

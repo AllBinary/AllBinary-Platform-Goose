@@ -20,8 +20,15 @@
 // jabstract PointsInterface addPoints_1
 var PointsInterface__sinit: i64 = 0;
 recursive fn PointsInterface__clinit() -> i64 {
-    if jexc != 0 || PointsInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PointsInterface__sinit == 2 { return jr_noClassDef("PointsInterface"); }
+    if PointsInterface__sinit != 0 { return 0; }
     PointsInterface__sinit = 1;
+    PointsInterface__clinitBody();
+    if jexc != 0 { PointsInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PointsInterface__clinitBody() -> i64 {
     return 0;
 }
 

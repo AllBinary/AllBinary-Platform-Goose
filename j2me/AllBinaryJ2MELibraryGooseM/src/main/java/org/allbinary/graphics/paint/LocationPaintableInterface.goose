@@ -19,8 +19,15 @@
 // jabstract LocationPaintableInterface paintXY_3
 var LocationPaintableInterface__sinit: i64 = 0;
 recursive fn LocationPaintableInterface__clinit() -> i64 {
-    if jexc != 0 || LocationPaintableInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LocationPaintableInterface__sinit == 2 { return jr_noClassDef("LocationPaintableInterface"); }
+    if LocationPaintableInterface__sinit != 0 { return 0; }
     LocationPaintableInterface__sinit = 1;
+    LocationPaintableInterface__clinitBody();
+    if jexc != 0 { LocationPaintableInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LocationPaintableInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -8,8 +8,15 @@ var ToastUtil__sv_instance: i64 = 0;
 recursive fn ToastUtil__sget_instance() -> i64 { ToastUtil__clinit(); return ToastUtil__sv_instance; }
 recursive fn ToastUtil__sset_instance(v: i64) -> i64 { ToastUtil__clinit(); if jexc != 0 { return 0; } ToastUtil__sv_instance = v; return v; }
 recursive fn ToastUtil__clinit() -> i64 {
-    if jexc != 0 || ToastUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ToastUtil__sinit == 2 { return jr_noClassDef("ToastUtil"); }
+    if ToastUtil__sinit != 0 { return 0; }
     ToastUtil__sinit = 1;
+    ToastUtil__clinitBody();
+    if jexc != 0 { ToastUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ToastUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ToastUtil__new_0(); if jexc != 0 { return 0; } ToastUtil__sv_instance = jv; }
@@ -56,8 +63,15 @@ recursive fn ToastUtil__m_makeToast_4__pOOSI(this: i64, p_view: i64, p_context: 
 // jouter MakeToast ToastUtil
 var MakeToast__sinit: i64 = 0;
 recursive fn MakeToast__clinit() -> i64 {
-    if jexc != 0 || MakeToast__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MakeToast__sinit == 2 { return jr_noClassDef("MakeToast"); }
+    if MakeToast__sinit != 0 { return 0; }
     MakeToast__sinit = 1;
+    MakeToast__clinitBody();
+    if jexc != 0 { MakeToast__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MakeToast__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

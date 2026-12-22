@@ -19,8 +19,15 @@
 // jfield LicenseClientAndServerTest logUtil vector
 var LicenseClientAndServerTest__sinit: i64 = 0;
 recursive fn LicenseClientAndServerTest__clinit() -> i64 {
-    if jexc != 0 || LicenseClientAndServerTest__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LicenseClientAndServerTest__sinit == 2 { return jr_noClassDef("LicenseClientAndServerTest"); }
+    if LicenseClientAndServerTest__sinit != 0 { return 0; }
     LicenseClientAndServerTest__sinit = 1;
+    LicenseClientAndServerTest__clinitBody();
+    if jexc != 0 { LicenseClientAndServerTest__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LicenseClientAndServerTest__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

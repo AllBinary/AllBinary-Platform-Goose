@@ -19,8 +19,15 @@
 // jfield Monitor data
 var Monitor__sinit: i64 = 0;
 recursive fn Monitor__clinit() -> i64 {
-    if jexc != 0 || Monitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Monitor__sinit == 2 { return jr_noClassDef("Monitor"); }
+    if Monitor__sinit != 0 { return 0; }
     Monitor__sinit = 1;
+    Monitor__clinitBody();
+    if jexc != 0 { Monitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Monitor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

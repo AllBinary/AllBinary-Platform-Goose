@@ -21,8 +21,15 @@ var FallingPickupLayer__sv_NAME: i64 = 0;
 recursive fn FallingPickupLayer__sget_NAME() -> i64 { FallingPickupLayer__clinit(); return FallingPickupLayer__sv_NAME; }
 recursive fn FallingPickupLayer__sset_NAME(v: i64) -> i64 { FallingPickupLayer__clinit(); if jexc != 0 { return 0; } FallingPickupLayer__sv_NAME = v; return v; }
 recursive fn FallingPickupLayer__clinit() -> i64 {
-    if jexc != 0 || FallingPickupLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FallingPickupLayer__sinit == 2 { return jr_noClassDef("FallingPickupLayer"); }
+    if FallingPickupLayer__sinit != 0 { return 0; }
     FallingPickupLayer__sinit = 1;
+    FallingPickupLayer__clinitBody();
+    if jexc != 0 { FallingPickupLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FallingPickupLayer__clinitBody() -> i64 {
     PickupLayer__clinit();
     if jexc != 0 { return 0; }
     FallingPickupLayer__sv_NAME = jr_str("FallingPickupLayer");

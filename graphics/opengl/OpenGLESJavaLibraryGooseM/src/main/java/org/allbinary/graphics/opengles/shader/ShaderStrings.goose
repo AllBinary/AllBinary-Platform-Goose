@@ -22,8 +22,15 @@ var ShaderStrings__sv_instance: i64 = 0;
 recursive fn ShaderStrings__sget_instance() -> i64 { ShaderStrings__clinit(); return ShaderStrings__sv_instance; }
 recursive fn ShaderStrings__sset_instance(v: i64) -> i64 { ShaderStrings__clinit(); if jexc != 0 { return 0; } ShaderStrings__sv_instance = v; return v; }
 recursive fn ShaderStrings__clinit() -> i64 {
-    if jexc != 0 || ShaderStrings__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShaderStrings__sinit == 2 { return jr_noClassDef("ShaderStrings"); }
+    if ShaderStrings__sinit != 0 { return 0; }
     ShaderStrings__sinit = 1;
+    ShaderStrings__clinitBody();
+    if jexc != 0 { ShaderStrings__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShaderStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ShaderStrings__new_0(); if jexc != 0 { return 0; } ShaderStrings__sv_instance = jv; }

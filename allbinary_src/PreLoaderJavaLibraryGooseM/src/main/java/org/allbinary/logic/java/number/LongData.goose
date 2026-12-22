@@ -21,8 +21,15 @@ var LongData__sv_MAX_LONG_LENGTH: i64 = 0;
 recursive fn LongData__sget_MAX_LONG_LENGTH() -> i64 { LongData__clinit(); return LongData__sv_MAX_LONG_LENGTH; }
 recursive fn LongData__sset_MAX_LONG_LENGTH(v: i64) -> i64 { LongData__clinit(); if jexc != 0 { return 0; } LongData__sv_MAX_LONG_LENGTH = v; return v; }
 recursive fn LongData__clinit() -> i64 {
-    if jexc != 0 || LongData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LongData__sinit == 2 { return jr_noClassDef("LongData"); }
+    if LongData__sinit != 0 { return 0; }
     LongData__sinit = 1;
+    LongData__clinitBody();
+    if jexc != 0 { LongData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LongData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_length_0(jm_toString_0(Long__new_1(Long__sget_MAX_VALUE()))); if jexc != 0 { return 0; } LongData__sv_MAX_LONG_LENGTH = jv; }

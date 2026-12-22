@@ -21,8 +21,15 @@ var ServiceClientInformationInterfaceFactory__sv_instance: i64 = 0;
 recursive fn ServiceClientInformationInterfaceFactory__sget_instance() -> i64 { ServiceClientInformationInterfaceFactory__clinit(); return ServiceClientInformationInterfaceFactory__sv_instance; }
 recursive fn ServiceClientInformationInterfaceFactory__sset_instance(v: i64) -> i64 { ServiceClientInformationInterfaceFactory__clinit(); if jexc != 0 { return 0; } ServiceClientInformationInterfaceFactory__sv_instance = v; return v; }
 recursive fn ServiceClientInformationInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || ServiceClientInformationInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ServiceClientInformationInterfaceFactory__sinit == 2 { return jr_noClassDef("ServiceClientInformationInterfaceFactory"); }
+    if ServiceClientInformationInterfaceFactory__sinit != 0 { return 0; }
     ServiceClientInformationInterfaceFactory__sinit = 1;
+    ServiceClientInformationInterfaceFactory__clinitBody();
+    if jexc != 0 { ServiceClientInformationInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ServiceClientInformationInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TestClientInformation__new_0(); if jexc != 0 { return 0; } ServiceClientInformationInterfaceFactory__sv_instance = jv; }

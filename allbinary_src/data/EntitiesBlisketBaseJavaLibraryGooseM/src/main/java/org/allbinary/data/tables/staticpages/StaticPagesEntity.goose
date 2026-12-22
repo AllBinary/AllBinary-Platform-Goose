@@ -19,8 +19,15 @@
 // jfield StaticPagesEntity logUtil basicItemData TABLENAME
 var StaticPagesEntity__sinit: i64 = 0;
 recursive fn StaticPagesEntity__clinit() -> i64 {
-    if jexc != 0 || StaticPagesEntity__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StaticPagesEntity__sinit == 2 { return jr_noClassDef("StaticPagesEntity"); }
+    if StaticPagesEntity__sinit != 0 { return 0; }
     StaticPagesEntity__sinit = 1;
+    StaticPagesEntity__clinitBody();
+    if jexc != 0 { StaticPagesEntity__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StaticPagesEntity__clinitBody() -> i64 {
     AbSqlBean__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -57,9 +64,9 @@ recursive fn StaticPagesEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 
         loop {
             AbSqlBean__m_insert_1__hO(this, l_values);
             if jexc != 0 { break; }
-            let jcond_N73333: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73355: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N73333) {
+            if jt(jcond_N73355) {
                 jm_putF_3__hSOS(StaticPagesEntity__uget_logUtil(this), jgetf_SUCCESS(StaticPagesEntity__uget_commonStrings(this)), this, StaticPagesEntity__uget_INSERT(this));
                 if jexc != 0 { break; }
             }
@@ -68,9 +75,9 @@ recursive fn StaticPagesEntity__m_insert_1__pO(this: i64, p_values: i64) -> i64 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73483: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73505: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73483) {
+            if jt(jcond_N73505) {
                 jm_put_4__hSOSO(StaticPagesEntity__uget_logUtil(this), jgetf_FAILURE(StaticPagesEntity__uget_commonStrings(this)), this, StaticPagesEntity__uget_INSERT(this), l_e);
                 if jexc != 0 { return 0; }
             }

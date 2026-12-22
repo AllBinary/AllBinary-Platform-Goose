@@ -19,8 +19,15 @@
 // jfield GeographicMapCellPosition point midPoint
 var GeographicMapCellPosition__sinit: i64 = 0;
 recursive fn GeographicMapCellPosition__clinit() -> i64 {
-    if jexc != 0 || GeographicMapCellPosition__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeographicMapCellPosition__sinit == 2 { return jr_noClassDef("GeographicMapCellPosition"); }
+    if GeographicMapCellPosition__sinit != 0 { return 0; }
     GeographicMapCellPosition__sinit = 1;
+    GeographicMapCellPosition__clinitBody();
+    if jexc != 0 { GeographicMapCellPosition__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeographicMapCellPosition__clinitBody() -> i64 {
     CellPosition__clinit();
     if jexc != 0 { return 0; }
     return 0;

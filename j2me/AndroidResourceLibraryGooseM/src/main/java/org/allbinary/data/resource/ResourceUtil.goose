@@ -22,8 +22,15 @@ var ResourceUtil__sv_instance: i64 = 0;
 recursive fn ResourceUtil__sget_instance() -> i64 { ResourceUtil__clinit(); return ResourceUtil__sv_instance; }
 recursive fn ResourceUtil__sset_instance(v: i64) -> i64 { ResourceUtil__clinit(); if jexc != 0 { return 0; } ResourceUtil__sv_instance = v; return v; }
 recursive fn ResourceUtil__clinit() -> i64 {
-    if jexc != 0 || ResourceUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ResourceUtil__sinit == 2 { return jr_noClassDef("ResourceUtil"); }
+    if ResourceUtil__sinit != 0 { return 0; }
     ResourceUtil__sinit = 1;
+    ResourceUtil__clinitBody();
+    if jexc != 0 { ResourceUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ResourceUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ResourceUtil__new_0(); if jexc != 0 { return 0; } ResourceUtil__sv_instance = jv; }
@@ -92,9 +99,9 @@ recursive fn ResourceUtil__m_getResourceId_1__pS(this: i64, p_resource: i64) -> 
     var l_resource: i64 = p_resource;
         var l_value: i64 = jm_get_1__hS(ResourceUtil__uget_hashMap(this), l_resource);
         if jexc != 0 { return 0; }
-        let jcond_N73274: i64 = jb(DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0());
+        let jcond_N73296: i64 = jb(DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jcond_N73274) {
+        if jt(jcond_N73296) {
             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_resource), jgetf_COLON(CommonSeps__s_getInstance_0())), jm_toString_0(l_value))), this, jr_str("getResourceId"));
             if jexc != 0 { return 0; }
         }
@@ -105,14 +112,14 @@ recursive fn ResourceUtil__m_addResource_2__pSO(this: i64, p_resource: i64, p_va
     if jexc != 0 { return 0; }
     var l_resource: i64 = p_resource;
     var l_value: i64 = p_value;
-        let jcond_N73547: i64 = jb(DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0());
+        let jcond_N73569: i64 = jb(DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jcond_N73547) {
+        if jt(jcond_N73569) {
             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_resource), jgetf_COLON(CommonSeps__s_getInstance_0())), jm_toString_0(l_value))), this, jr_str("addResource"));
             if jexc != 0 { return 0; }
-            let jcond_N73754: i64 = jm_containsDuplicate_2__hSO(this, l_resource, l_value);
+            let jcond_N73776: i64 = jm_containsDuplicate_2__hSO(this, l_resource, l_value);
             if jexc != 0 { return 0; }
-            if jt(jcond_N73754) {
+            if jt(jcond_N73776) {
                 ForcedLogUtil__s_log_2__hSO(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Found Duplicate Resource: ")), l_resource)), this);
                 if jexc != 0 { return 0; }
             }
@@ -130,19 +137,19 @@ recursive fn ResourceUtil__m_containsDuplicate_2__pSO(this: i64, p_resource: i64
         if true {
             var l_index: i64 = jr_alen(l_objectArray);
             if jexc != 0 { return 0; }
-            var jfirst_N74088 = true;
+            var jfirst_N74110 = true;
             loop {
-                jfirst_N74088 = false;
+                jfirst_N74110 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             var l_integer: i64 = jm_get_1__hO(ResourceUtil__uget_hashMap(this), jr_aget(l_objectArray, l_index));
             if jexc != 0 { break; }
-            let jcond_N74207: i64 = jb(l_resource != jr_aget(l_objectArray, l_index));
+            let jcond_N74229: i64 = jb(l_resource != jr_aget(l_objectArray, l_index));
             if jexc != 0 { break; }
-            if jt(jcond_N74207) {
+            if jt(jcond_N74229) {
                 if jt(jb(l_value != l_integer)) {
-                    let jcond_N74288: i64 = jb(jm_intValue_0(l_value) == jm_intValue_0(l_integer));
+                    let jcond_N74310: i64 = jb(jm_intValue_0(l_value) == jm_intValue_0(l_integer));
                     if jexc != 0 { break; }
-                    if jt(jcond_N74288) {
+                    if jt(jcond_N74310) {
                         return 1;
                     }
                 }

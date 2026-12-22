@@ -19,8 +19,15 @@
 // jfield MultipartRequestParamForwardTag page command paramVector
 var MultipartRequestParamForwardTag__sinit: i64 = 0;
 recursive fn MultipartRequestParamForwardTag__clinit() -> i64 {
-    if jexc != 0 || MultipartRequestParamForwardTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MultipartRequestParamForwardTag__sinit == 2 { return jr_noClassDef("MultipartRequestParamForwardTag"); }
+    if MultipartRequestParamForwardTag__sinit != 0 { return 0; }
     MultipartRequestParamForwardTag__sinit = 1;
+    MultipartRequestParamForwardTag__clinitBody();
+    if jexc != 0 { MultipartRequestParamForwardTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MultipartRequestParamForwardTag__clinitBody() -> i64 {
     CustomTagSupport__clinit();
     if jexc != 0 { return 0; }
     return 0;

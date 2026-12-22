@@ -22,8 +22,15 @@
 // jabstract RaceTrackGeographicMapInterface setRaceTrackData_1
 var RaceTrackGeographicMapInterface__sinit: i64 = 0;
 recursive fn RaceTrackGeographicMapInterface__clinit() -> i64 {
-    if jexc != 0 || RaceTrackGeographicMapInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RaceTrackGeographicMapInterface__sinit == 2 { return jr_noClassDef("RaceTrackGeographicMapInterface"); }
+    if RaceTrackGeographicMapInterface__sinit != 0 { return 0; }
     RaceTrackGeographicMapInterface__sinit = 1;
+    RaceTrackGeographicMapInterface__clinitBody();
+    if jexc != 0 { RaceTrackGeographicMapInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RaceTrackGeographicMapInterface__clinitBody() -> i64 {
     return 0;
 }
 

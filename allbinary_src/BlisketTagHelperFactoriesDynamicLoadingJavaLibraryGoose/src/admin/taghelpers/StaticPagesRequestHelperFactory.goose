@@ -24,8 +24,15 @@ var StaticPagesRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn StaticPagesRequestHelperFactory__sget_FACTORYNAME() -> i64 { StaticPagesRequestHelperFactory__clinit(); return StaticPagesRequestHelperFactory__sv_FACTORYNAME; }
 recursive fn StaticPagesRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { StaticPagesRequestHelperFactory__clinit(); if jexc != 0 { return 0; } StaticPagesRequestHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn StaticPagesRequestHelperFactory__clinit() -> i64 {
-    if jexc != 0 || StaticPagesRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StaticPagesRequestHelperFactory__sinit == 2 { return jr_noClassDef("StaticPagesRequestHelperFactory"); }
+    if StaticPagesRequestHelperFactory__sinit != 0 { return 0; }
     StaticPagesRequestHelperFactory__sinit = 1;
+    StaticPagesRequestHelperFactory__clinitBody();
+    if jexc != 0 { StaticPagesRequestHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StaticPagesRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     StaticPagesRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.StaticPagesRequestHelper");

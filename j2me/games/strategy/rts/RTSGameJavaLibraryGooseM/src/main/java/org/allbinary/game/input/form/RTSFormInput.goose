@@ -19,8 +19,15 @@
 // jfield RTSFormInput logUtil groupCommonFactory hashtable newUnconstructedRTSLayerInterfaceArray groupInterfaceArray selectedGeographicCellPosition stickyItemSelected selectedStickyItemIndex selectedStickyItem
 var RTSFormInput__sinit: i64 = 0;
 recursive fn RTSFormInput__clinit() -> i64 {
-    if jexc != 0 || RTSFormInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RTSFormInput__sinit == 2 { return jr_noClassDef("RTSFormInput"); }
+    if RTSFormInput__sinit != 0 { return 0; }
     RTSFormInput__sinit = 1;
+    RTSFormInput__clinitBody();
+    if jexc != 0 { RTSFormInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RTSFormInput__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -51,12 +58,12 @@ recursive fn RTSFormInput__init_1(this: i64, p_groupInterfaceArray: i64) -> i64 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N84448 = true;
+            var jfirst_N84470 = true;
             loop {
-                if !jfirst_N84448 {
+                if !jfirst_N84470 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N84448 = false;
+                jfirst_N84470 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_index, CollidableDestroyableDamageableLayer__s_getNullInstance_0());
             if jexc != 0 { break; }

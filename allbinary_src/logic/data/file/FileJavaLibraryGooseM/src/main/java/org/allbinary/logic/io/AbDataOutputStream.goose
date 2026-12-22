@@ -18,8 +18,15 @@
 // jclass AbDataOutputStream extends DataOutputStream
 var AbDataOutputStream__sinit: i64 = 0;
 recursive fn AbDataOutputStream__clinit() -> i64 {
-    if jexc != 0 || AbDataOutputStream__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbDataOutputStream__sinit == 2 { return jr_noClassDef("AbDataOutputStream"); }
+    if AbDataOutputStream__sinit != 0 { return 0; }
     AbDataOutputStream__sinit = 1;
+    AbDataOutputStream__clinitBody();
+    if jexc != 0 { AbDataOutputStream__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbDataOutputStream__clinitBody() -> i64 {
     DataOutputStream__clinit();
     if jexc != 0 { return 0; }
     return 0;

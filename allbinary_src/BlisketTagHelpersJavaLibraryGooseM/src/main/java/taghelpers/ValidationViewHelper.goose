@@ -19,8 +19,15 @@
 // jfield ValidationViewHelper logUtil viewInterface
 var ValidationViewHelper__sinit: i64 = 0;
 recursive fn ValidationViewHelper__clinit() -> i64 {
-    if jexc != 0 || ValidationViewHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ValidationViewHelper__sinit == 2 { return jr_noClassDef("ValidationViewHelper"); }
+    if ValidationViewHelper__sinit != 0 { return 0; }
     ValidationViewHelper__sinit = 1;
+    ValidationViewHelper__clinitBody();
+    if jexc != 0 { ValidationViewHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ValidationViewHelper__clinitBody() -> i64 {
     ViewHelper__clinit();
     if jexc != 0 { return 0; }
     return 0;

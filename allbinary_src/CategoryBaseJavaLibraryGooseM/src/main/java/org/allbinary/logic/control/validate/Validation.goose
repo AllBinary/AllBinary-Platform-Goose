@@ -19,8 +19,15 @@
 // jfield Validation commonStrings
 var Validation__sinit: i64 = 0;
 recursive fn Validation__clinit() -> i64 {
-    if jexc != 0 || Validation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Validation__sinit == 2 { return jr_noClassDef("Validation"); }
+    if Validation__sinit != 0 { return 0; }
     Validation__sinit = 1;
+    Validation__clinitBody();
+    if jexc != 0 { Validation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Validation__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

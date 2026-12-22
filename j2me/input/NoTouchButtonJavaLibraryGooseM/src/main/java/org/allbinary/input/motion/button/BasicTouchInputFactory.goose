@@ -22,8 +22,15 @@ var BasicTouchInputFactory__sv_instance: i64 = 0;
 recursive fn BasicTouchInputFactory__sget_instance() -> i64 { BasicTouchInputFactory__clinit(); return BasicTouchInputFactory__sv_instance; }
 recursive fn BasicTouchInputFactory__sset_instance(v: i64) -> i64 { BasicTouchInputFactory__clinit(); if jexc != 0 { return 0; } BasicTouchInputFactory__sv_instance = v; return v; }
 recursive fn BasicTouchInputFactory__clinit() -> i64 {
-    if jexc != 0 || BasicTouchInputFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicTouchInputFactory__sinit == 2 { return jr_noClassDef("BasicTouchInputFactory"); }
+    if BasicTouchInputFactory__sinit != 0 { return 0; }
     BasicTouchInputFactory__sinit = 1;
+    BasicTouchInputFactory__clinitBody();
+    if jexc != 0 { BasicTouchInputFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicTouchInputFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } BasicTouchInputFactory__sv_instance = jv; }

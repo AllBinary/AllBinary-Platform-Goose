@@ -19,8 +19,15 @@
 // jfield ColorRange minRed maxRed minGreen maxGreen minBlue maxBlue
 var ColorRange__sinit: i64 = 0;
 recursive fn ColorRange__clinit() -> i64 {
-    if jexc != 0 || ColorRange__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ColorRange__sinit == 2 { return jr_noClassDef("ColorRange"); }
+    if ColorRange__sinit != 0 { return 0; }
     ColorRange__sinit = 1;
+    ColorRange__clinitBody();
+    if jexc != 0 { ColorRange__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ColorRange__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

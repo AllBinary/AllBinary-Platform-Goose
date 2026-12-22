@@ -22,8 +22,15 @@ var CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR: i64 = 0;
 recursive fn CombatBaseBehavior__sget_NULL_COMBAT_BEHAVIOR() -> i64 { CombatBaseBehavior__clinit(); return CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR; }
 recursive fn CombatBaseBehavior__sset_NULL_COMBAT_BEHAVIOR(v: i64) -> i64 { CombatBaseBehavior__clinit(); if jexc != 0 { return 0; } CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR = v; return v; }
 recursive fn CombatBaseBehavior__clinit() -> i64 {
-    if jexc != 0 || CombatBaseBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CombatBaseBehavior__sinit == 2 { return jr_noClassDef("CombatBaseBehavior"); }
+    if CombatBaseBehavior__sinit != 0 { return 0; }
     CombatBaseBehavior__sinit = 1;
+    CombatBaseBehavior__clinitBody();
+    if jexc != 0 { CombatBaseBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CombatBaseBehavior__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CombatBaseBehavior__new_2(DamageableBaseBehavior__s_getInstance_0(), DestroyableBaseBehavior__s_getInstance_0()); if jexc != 0 { return 0; } CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR = jv; }

@@ -22,8 +22,15 @@ var GameGraphicsResourceUtil__sv_instance: i64 = 0;
 recursive fn GameGraphicsResourceUtil__sget_instance() -> i64 { GameGraphicsResourceUtil__clinit(); return GameGraphicsResourceUtil__sv_instance; }
 recursive fn GameGraphicsResourceUtil__sset_instance(v: i64) -> i64 { GameGraphicsResourceUtil__clinit(); if jexc != 0 { return 0; } GameGraphicsResourceUtil__sv_instance = v; return v; }
 recursive fn GameGraphicsResourceUtil__clinit() -> i64 {
-    if jexc != 0 || GameGraphicsResourceUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameGraphicsResourceUtil__sinit == 2 { return jr_noClassDef("GameGraphicsResourceUtil"); }
+    if GameGraphicsResourceUtil__sinit != 0 { return 0; }
     GameGraphicsResourceUtil__sinit = 1;
+    GameGraphicsResourceUtil__clinitBody();
+    if jexc != 0 { GameGraphicsResourceUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameGraphicsResourceUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameGraphicsResourceUtil__sv_instance = jv; }

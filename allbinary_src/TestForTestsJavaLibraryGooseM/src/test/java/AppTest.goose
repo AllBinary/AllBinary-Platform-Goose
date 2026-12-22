@@ -3,8 +3,15 @@
 // jclass AppTest extends Object
 var AppTest__sinit: i64 = 0;
 recursive fn AppTest__clinit() -> i64 {
-    if jexc != 0 || AppTest__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AppTest__sinit == 2 { return jr_noClassDef("AppTest"); }
+    if AppTest__sinit != 0 { return 0; }
     AppTest__sinit = 1;
+    AppTest__clinitBody();
+    if jexc != 0 { AppTest__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AppTest__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

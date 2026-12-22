@@ -18,8 +18,15 @@
 // jclass WeaponLayerCircularPool extends AllBinaryLayerCircularPool
 var WeaponLayerCircularPool__sinit: i64 = 0;
 recursive fn WeaponLayerCircularPool__clinit() -> i64 {
-    if jexc != 0 || WeaponLayerCircularPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WeaponLayerCircularPool__sinit == 2 { return jr_noClassDef("WeaponLayerCircularPool"); }
+    if WeaponLayerCircularPool__sinit != 0 { return 0; }
     WeaponLayerCircularPool__sinit = 1;
+    WeaponLayerCircularPool__clinitBody();
+    if jexc != 0 { WeaponLayerCircularPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WeaponLayerCircularPool__clinitBody() -> i64 {
     AllBinaryLayerCircularPool__clinit();
     if jexc != 0 { return 0; }
     return 0;

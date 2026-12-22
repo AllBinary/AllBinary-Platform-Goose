@@ -19,8 +19,15 @@
 // jfield AllBinaryJ2SEImageRotationAnimationFactory angleIncrementP resizeCanvasForRotation
 var AllBinaryJ2SEImageRotationAnimationFactory__sinit: i64 = 0;
 recursive fn AllBinaryJ2SEImageRotationAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || AllBinaryJ2SEImageRotationAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryJ2SEImageRotationAnimationFactory__sinit == 2 { return jr_noClassDef("AllBinaryJ2SEImageRotationAnimationFactory"); }
+    if AllBinaryJ2SEImageRotationAnimationFactory__sinit != 0 { return 0; }
     AllBinaryJ2SEImageRotationAnimationFactory__sinit = 1;
+    AllBinaryJ2SEImageRotationAnimationFactory__clinitBody();
+    if jexc != 0 { AllBinaryJ2SEImageRotationAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryJ2SEImageRotationAnimationFactory__clinitBody() -> i64 {
     BaseImageAnimationFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -80,9 +87,9 @@ recursive fn AllBinaryJ2SEImageRotationAnimationFactory__m_getCanvasImage_0(this
     if jexc != 0 { return 0; }
         var l_features: i64 = Features__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N75414: i64 = jb(jt(AllBinaryJ2SEImageRotationAnimationFactory__uget_resizeCanvasForRotation(this)) && jt(jnot(jm_isDefault_1__hO(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))));
+        let jcond_N75408: i64 = jb(jt(AllBinaryJ2SEImageRotationAnimationFactory__uget_resizeCanvasForRotation(this)) && jt(jnot(jm_isDefault_1__hO(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75414) {
+        if jt(jcond_N75408) {
             return jm_createImageScale_3__hODZ(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this), jd2f(jd(1.44)), 0);
         } else {
             return jm_getImage_0(this);
@@ -104,9 +111,9 @@ recursive fn AllBinaryJ2SEImageRotationAnimationFactory__m_getInstance_1__pI(thi
         if jexc != 0 { return 0; }
         var l_copyOfScaledImage: i64 = jm_createImageForRotation_1__hO(l_imageCopyUtil, l_scaledImage);
         if jexc != 0 { return 0; }
-        let jcond_N76077: i64 = jb(jt(jb(jgetf_dx(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)) || jt(jb(jgetf_dy(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)));
+        let jcond_N76071: i64 = jb(jt(jb(jgetf_dx(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)) || jt(jb(jgetf_dy(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76077) {
+        if jt(jcond_N76071) {
             jm_processAdjust_1__hO(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), this);
             if jexc != 0 { return 0; }
             return AllBinaryAdjustedJ2SEImageRotationAnimation__new_7(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(AllBinaryJ2SEImageRotationAnimationFactory__uget_angleIncrementP(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationBehaviorFactory(this)));

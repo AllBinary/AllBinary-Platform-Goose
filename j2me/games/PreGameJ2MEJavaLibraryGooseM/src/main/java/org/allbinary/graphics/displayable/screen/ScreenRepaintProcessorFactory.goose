@@ -21,8 +21,15 @@ var ScreenRepaintProcessorFactory__sv_instance: i64 = 0;
 recursive fn ScreenRepaintProcessorFactory__sget_instance() -> i64 { ScreenRepaintProcessorFactory__clinit(); return ScreenRepaintProcessorFactory__sv_instance; }
 recursive fn ScreenRepaintProcessorFactory__sset_instance(v: i64) -> i64 { ScreenRepaintProcessorFactory__clinit(); if jexc != 0 { return 0; } ScreenRepaintProcessorFactory__sv_instance = v; return v; }
 recursive fn ScreenRepaintProcessorFactory__clinit() -> i64 {
-    if jexc != 0 || ScreenRepaintProcessorFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScreenRepaintProcessorFactory__sinit == 2 { return jr_noClassDef("ScreenRepaintProcessorFactory"); }
+    if ScreenRepaintProcessorFactory__sinit != 0 { return 0; }
     ScreenRepaintProcessorFactory__sinit = 1;
+    ScreenRepaintProcessorFactory__clinitBody();
+    if jexc != 0 { ScreenRepaintProcessorFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScreenRepaintProcessorFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ScreenRepaintProcessorFactory__new_0(); if jexc != 0 { return 0; } ScreenRepaintProcessorFactory__sv_instance = jv; }

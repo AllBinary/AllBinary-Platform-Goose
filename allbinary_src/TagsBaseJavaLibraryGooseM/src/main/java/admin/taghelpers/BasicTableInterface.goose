@@ -22,8 +22,15 @@
 // jabstract BasicTableInterface backup_0
 var BasicTableInterface__sinit: i64 = 0;
 recursive fn BasicTableInterface__clinit() -> i64 {
-    if jexc != 0 || BasicTableInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicTableInterface__sinit == 2 { return jr_noClassDef("BasicTableInterface"); }
+    if BasicTableInterface__sinit != 0 { return 0; }
     BasicTableInterface__sinit = 1;
+    BasicTableInterface__clinitBody();
+    if jexc != 0 { BasicTableInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicTableInterface__clinitBody() -> i64 {
     return 0;
 }
 

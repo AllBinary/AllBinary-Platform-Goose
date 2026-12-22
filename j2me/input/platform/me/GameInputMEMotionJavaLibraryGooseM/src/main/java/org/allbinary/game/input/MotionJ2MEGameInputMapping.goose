@@ -18,8 +18,15 @@
 // jclass MotionJ2MEGameInputMapping extends J2MEGameInputMapping
 var MotionJ2MEGameInputMapping__sinit: i64 = 0;
 recursive fn MotionJ2MEGameInputMapping__clinit() -> i64 {
-    if jexc != 0 || MotionJ2MEGameInputMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionJ2MEGameInputMapping__sinit == 2 { return jr_noClassDef("MotionJ2MEGameInputMapping"); }
+    if MotionJ2MEGameInputMapping__sinit != 0 { return 0; }
     MotionJ2MEGameInputMapping__sinit = 1;
+    MotionJ2MEGameInputMapping__clinitBody();
+    if jexc != 0 { MotionJ2MEGameInputMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionJ2MEGameInputMapping__clinitBody() -> i64 {
     J2MEGameInputMapping__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield MultipassState step iteration iteration2
 var MultipassState__sinit: i64 = 0;
 recursive fn MultipassState__clinit() -> i64 {
-    if jexc != 0 || MultipassState__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MultipassState__sinit == 2 { return jr_noClassDef("MultipassState"); }
+    if MultipassState__sinit != 0 { return 0; }
     MultipassState__sinit = 1;
+    MultipassState__clinitBody();
+    if jexc != 0 { MultipassState__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MultipassState__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

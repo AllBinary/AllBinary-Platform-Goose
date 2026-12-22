@@ -4,8 +4,15 @@
 // jclass CollisionProcessor extends Object
 var CollisionProcessor__sinit: i64 = 0;
 recursive fn CollisionProcessor__clinit() -> i64 {
-    if jexc != 0 || CollisionProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollisionProcessor__sinit == 2 { return jr_noClassDef("CollisionProcessor"); }
+    if CollisionProcessor__sinit != 0 { return 0; }
     CollisionProcessor__sinit = 1;
+    CollisionProcessor__clinitBody();
+    if jexc != 0 { CollisionProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollisionProcessor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield ShippingAddressesEntity TABLENAME
 var ShippingAddressesEntity__sinit: i64 = 0;
 recursive fn ShippingAddressesEntity__clinit() -> i64 {
-    if jexc != 0 || ShippingAddressesEntity__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingAddressesEntity__sinit == 2 { return jr_noClassDef("ShippingAddressesEntity"); }
+    if ShippingAddressesEntity__sinit != 0 { return 0; }
     ShippingAddressesEntity__sinit = 1;
+    ShippingAddressesEntity__clinitBody();
+    if jexc != 0 { ShippingAddressesEntity__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingAddressesEntity__clinitBody() -> i64 {
     StreetAddressesEntity__clinit();
     if jexc != 0 { return 0; }
     return 0;

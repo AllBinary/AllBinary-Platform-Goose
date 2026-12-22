@@ -22,8 +22,15 @@ var AdvertisementCampaignData__sv_instance: i64 = 0;
 recursive fn AdvertisementCampaignData__sget_instance() -> i64 { AdvertisementCampaignData__clinit(); return AdvertisementCampaignData__sv_instance; }
 recursive fn AdvertisementCampaignData__sset_instance(v: i64) -> i64 { AdvertisementCampaignData__clinit(); if jexc != 0 { return 0; } AdvertisementCampaignData__sv_instance = v; return v; }
 recursive fn AdvertisementCampaignData__clinit() -> i64 {
-    if jexc != 0 || AdvertisementCampaignData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementCampaignData__sinit == 2 { return jr_noClassDef("AdvertisementCampaignData"); }
+    if AdvertisementCampaignData__sinit != 0 { return 0; }
     AdvertisementCampaignData__sinit = 1;
+    AdvertisementCampaignData__clinitBody();
+    if jexc != 0 { AdvertisementCampaignData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementCampaignData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AdvertisementCampaignData__new_0(); if jexc != 0 { return 0; } AdvertisementCampaignData__sv_instance = jv; }

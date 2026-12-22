@@ -19,8 +19,15 @@
 // jfield InputAutomationModuleFactoryFactory logUtil hashMap defaultListModelHelper helpSetListenerInterface
 var InputAutomationModuleFactoryFactory__sinit: i64 = 0;
 recursive fn InputAutomationModuleFactoryFactory__clinit() -> i64 {
-    if jexc != 0 || InputAutomationModuleFactoryFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationModuleFactoryFactory__sinit == 2 { return jr_noClassDef("InputAutomationModuleFactoryFactory"); }
+    if InputAutomationModuleFactoryFactory__sinit != 0 { return 0; }
     InputAutomationModuleFactoryFactory__sinit = 1;
+    InputAutomationModuleFactoryFactory__clinitBody();
+    if jexc != 0 { InputAutomationModuleFactoryFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationModuleFactoryFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -49,7 +56,7 @@ recursive fn InputAutomationModuleFactoryFactory__init_2(this: i64, p_inputAutom
         if jexc != 0 { return 0; }
         var l_inputAutomationModuleConfiguration: i64 = 0;
         loop {
-            let jcond_N69977: i64 = jm_hasNext_0(l_iterator); if jexc != 0 || !jt(jcond_N69977) { break; }
+            let jcond_N69999: i64 = jm_hasNext_0(l_iterator); if jexc != 0 || !jt(jcond_N69999) { break; }
             jasg(l_inputAutomationModuleConfiguration, jm_next_0(l_iterator));
             if jexc != 0 { break; }
             jm_add_1__hO(this, l_inputAutomationModuleConfiguration);
@@ -81,9 +88,9 @@ recursive fn InputAutomationModuleFactoryFactory__m_add_1__pO(this: i64, p_input
         if jexc != 0 { return 0; }
         var l_helpSet: i64 = jm_getHelpSet_0(l_inputAutomationModuleInterface);
         if jexc != 0 { return 0; }
-        let jcond_N70470: i64 = jnot(JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet));
+        let jcond_N70492: i64 = jnot(JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70470) {
+        if jt(jcond_N70492) {
             var l_helpSetEvent: i64 = HelpSetEvent__new_3(this, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED());
             if jexc != 0 { return 0; }
             jm_helpSetAdded_1__hO(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this), l_helpSetEvent);

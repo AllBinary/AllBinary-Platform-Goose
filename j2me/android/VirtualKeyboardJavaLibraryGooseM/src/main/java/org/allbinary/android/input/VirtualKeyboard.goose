@@ -21,8 +21,15 @@ var VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD: i64 = 0;
 recursive fn VirtualKeyboard__sget_NULL_VIRTUAL_KEYBOARD() -> i64 { VirtualKeyboard__clinit(); return VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD; }
 recursive fn VirtualKeyboard__sset_NULL_VIRTUAL_KEYBOARD(v: i64) -> i64 { VirtualKeyboard__clinit(); if jexc != 0 { return 0; } VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD = v; return v; }
 recursive fn VirtualKeyboard__clinit() -> i64 {
-    if jexc != 0 || VirtualKeyboard__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VirtualKeyboard__sinit == 2 { return jr_noClassDef("VirtualKeyboard"); }
+    if VirtualKeyboard__sinit != 0 { return 0; }
     VirtualKeyboard__sinit = 1;
+    VirtualKeyboard__clinitBody();
+    if jexc != 0 { VirtualKeyboard__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VirtualKeyboard__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = VirtualKeyboard__new_0(); if jexc != 0 { return 0; } VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD = jv; }

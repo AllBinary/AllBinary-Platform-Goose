@@ -18,8 +18,15 @@
 // jclass UniformCameraPositionOpenGLProcessor extends OpenGLObject3dProcessor
 var UniformCameraPositionOpenGLProcessor__sinit: i64 = 0;
 recursive fn UniformCameraPositionOpenGLProcessor__clinit() -> i64 {
-    if jexc != 0 || UniformCameraPositionOpenGLProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UniformCameraPositionOpenGLProcessor__sinit == 2 { return jr_noClassDef("UniformCameraPositionOpenGLProcessor"); }
+    if UniformCameraPositionOpenGLProcessor__sinit != 0 { return 0; }
     UniformCameraPositionOpenGLProcessor__sinit = 1;
+    UniformCameraPositionOpenGLProcessor__clinitBody();
+    if jexc != 0 { UniformCameraPositionOpenGLProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UniformCameraPositionOpenGLProcessor__clinitBody() -> i64 {
     OpenGLObject3dProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

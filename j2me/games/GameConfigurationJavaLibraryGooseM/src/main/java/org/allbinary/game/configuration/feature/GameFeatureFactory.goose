@@ -22,8 +22,15 @@ var GameFeatureFactory__sv_instance: i64 = 0;
 recursive fn GameFeatureFactory__sget_instance() -> i64 { GameFeatureFactory__clinit(); return GameFeatureFactory__sv_instance; }
 recursive fn GameFeatureFactory__sset_instance(v: i64) -> i64 { GameFeatureFactory__clinit(); if jexc != 0 { return 0; } GameFeatureFactory__sv_instance = v; return v; }
 recursive fn GameFeatureFactory__clinit() -> i64 {
-    if jexc != 0 || GameFeatureFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameFeatureFactory__sinit == 2 { return jr_noClassDef("GameFeatureFactory"); }
+    if GameFeatureFactory__sinit != 0 { return 0; }
     GameFeatureFactory__sinit = 1;
+    GameFeatureFactory__clinitBody();
+    if jexc != 0 { GameFeatureFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameFeatureFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GameFeatureFactory__new_0(); if jexc != 0 { return 0; } GameFeatureFactory__sv_instance = jv; }

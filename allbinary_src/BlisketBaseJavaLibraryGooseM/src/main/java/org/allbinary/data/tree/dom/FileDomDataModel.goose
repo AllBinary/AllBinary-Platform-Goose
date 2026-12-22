@@ -19,8 +19,15 @@
 // jfield FileDomDataModel file
 var FileDomDataModel__sinit: i64 = 0;
 recursive fn FileDomDataModel__clinit() -> i64 {
-    if jexc != 0 || FileDomDataModel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FileDomDataModel__sinit == 2 { return jr_noClassDef("FileDomDataModel"); }
+    if FileDomDataModel__sinit != 0 { return 0; }
     FileDomDataModel__sinit = 1;
+    FileDomDataModel__clinitBody();
+    if jexc != 0 { FileDomDataModel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FileDomDataModel__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -53,7 +60,7 @@ recursive fn FileDomDataModel__m_toXmlNode_1__pO(this: i64, p_document: i64) -> 
         if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_toHashMap_0(l_tableMappingInterface);
         if jexc != 0 { return 0; }
-        return ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jr_str("file"), l_hashMap);
+        return ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jr_str("file"), l_hashMap);
     return 0;
 }
 

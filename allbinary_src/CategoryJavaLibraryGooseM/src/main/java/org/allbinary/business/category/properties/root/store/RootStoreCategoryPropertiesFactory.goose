@@ -19,8 +19,15 @@
 // jfield RootStoreCategoryPropertiesFactory logUtil categoryPropertiesInterface
 var RootStoreCategoryPropertiesFactory__sinit: i64 = 0;
 recursive fn RootStoreCategoryPropertiesFactory__clinit() -> i64 {
-    if jexc != 0 || RootStoreCategoryPropertiesFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RootStoreCategoryPropertiesFactory__sinit == 2 { return jr_noClassDef("RootStoreCategoryPropertiesFactory"); }
+    if RootStoreCategoryPropertiesFactory__sinit != 0 { return 0; }
     RootStoreCategoryPropertiesFactory__sinit = 1;
+    RootStoreCategoryPropertiesFactory__clinitBody();
+    if jexc != 0 { RootStoreCategoryPropertiesFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RootStoreCategoryPropertiesFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

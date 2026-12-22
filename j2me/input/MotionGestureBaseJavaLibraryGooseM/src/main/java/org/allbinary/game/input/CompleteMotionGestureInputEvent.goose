@@ -19,8 +19,15 @@
 // jfield CompleteMotionGestureInputEvent logUtil name motionGestureInput
 var CompleteMotionGestureInputEvent__sinit: i64 = 0;
 recursive fn CompleteMotionGestureInputEvent__clinit() -> i64 {
-    if jexc != 0 || CompleteMotionGestureInputEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CompleteMotionGestureInputEvent__sinit == 2 { return jr_noClassDef("CompleteMotionGestureInputEvent"); }
+    if CompleteMotionGestureInputEvent__sinit != 0 { return 0; }
     CompleteMotionGestureInputEvent__sinit = 1;
+    CompleteMotionGestureInputEvent__clinitBody();
+    if jexc != 0 { CompleteMotionGestureInputEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CompleteMotionGestureInputEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

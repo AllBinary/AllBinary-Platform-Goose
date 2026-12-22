@@ -19,8 +19,15 @@
 // jfield NewWorkAreaJDialog parent dimension xSizeJTextField ySizeJTextField nameJTextField
 var NewWorkAreaJDialog__sinit: i64 = 0;
 recursive fn NewWorkAreaJDialog__clinit() -> i64 {
-    if jexc != 0 || NewWorkAreaJDialog__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NewWorkAreaJDialog__sinit == 2 { return jr_noClassDef("NewWorkAreaJDialog"); }
+    if NewWorkAreaJDialog__sinit != 0 { return 0; }
     NewWorkAreaJDialog__sinit = 1;
+    NewWorkAreaJDialog__clinitBody();
+    if jexc != 0 { NewWorkAreaJDialog__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NewWorkAreaJDialog__clinitBody() -> i64 {
     JDialog__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -57,23 +64,23 @@ recursive fn NewWorkAreaJDialog__init_4(this: i64, p_parent: i64, p_modal: i64, 
             if jexc != 0 { break; }
             jm_setLayout_1__hO(jm_getContentPane_0(this), GridLayout__new_2(5, 2));
             if jexc != 0 { break; }
-            jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str("Please enter")));
+            jm_add_1__hO__xComponent(jm_getContentPane_0(this), JLabel__new_1(jr_str("Please enter")));
             if jexc != 0 { break; }
-            jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(" the size.")));
+            jm_add_1__hO__xComponent(jm_getContentPane_0(this), JLabel__new_1(jr_str(" the size.")));
             if jexc != 0 { break; }
-            jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str("Name:")));
+            jm_add_1__hO__xComponent(jm_getContentPane_0(this), JLabel__new_1(jr_str("Name:")));
             if jexc != 0 { break; }
-            jm_add_1__hO(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_nameJTextField(this));
+            jm_add_1__hO__xComponent(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_nameJTextField(this));
             if jexc != 0 { break; }
-            jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str("X: ")));
+            jm_add_1__hO__xComponent(jm_getContentPane_0(this), JLabel__new_1(jr_str("X: ")));
             if jexc != 0 { break; }
-            jm_add_1__hO(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_xSizeJTextField(this));
+            jm_add_1__hO__xComponent(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_xSizeJTextField(this));
             if jexc != 0 { break; }
-            jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str("Y: ")));
+            jm_add_1__hO__xComponent(jm_getContentPane_0(this), JLabel__new_1(jr_str("Y: ")));
             if jexc != 0 { break; }
-            jm_add_1__hO(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_ySizeJTextField(this));
+            jm_add_1__hO__xComponent(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_ySizeJTextField(this));
             if jexc != 0 { break; }
-            jm_add_1__hO(jm_getContentPane_0(this), l_submitButton);
+            jm_add_1__hO__xComponent(jm_getContentPane_0(this), l_submitButton);
             if jexc != 0 { break; }
             jm_show_0(this);
             if jexc != 0 { break; }
@@ -113,7 +120,7 @@ recursive fn NewWorkAreaJDialog__m_disposeNewDialog_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_setLayout_1__hO(l_workAreaJPanel, GridLayout__new_2(1, 1));
             if jexc != 0 { break; }
-            jm_add_1__hO(NewWorkAreaJDialog__uget_parent(this), l_workAreaJPanel);
+            jm_add_1__hO__xWorkAreaJPanelInterface(NewWorkAreaJDialog__uget_parent(this), l_workAreaJPanel);
             if jexc != 0 { break; }
             jm_dispose_0(this);
             if jexc != 0 { break; }

@@ -18,8 +18,15 @@
 // jclass CollidableInterfaceLayerManager extends LayerManager
 var CollidableInterfaceLayerManager__sinit: i64 = 0;
 recursive fn CollidableInterfaceLayerManager__clinit() -> i64 {
-    if jexc != 0 || CollidableInterfaceLayerManager__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableInterfaceLayerManager__sinit == 2 { return jr_noClassDef("CollidableInterfaceLayerManager"); }
+    if CollidableInterfaceLayerManager__sinit != 0 { return 0; }
     CollidableInterfaceLayerManager__sinit = 1;
+    CollidableInterfaceLayerManager__clinitBody();
+    if jexc != 0 { CollidableInterfaceLayerManager__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableInterfaceLayerManager__clinitBody() -> i64 {
     LayerManager__clinit();
     if jexc != 0 { return 0; }
     return 0;

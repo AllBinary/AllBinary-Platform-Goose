@@ -18,8 +18,15 @@
 // jclass HtmlTextInput extends HtmlLengthInput
 var HtmlTextInput__sinit: i64 = 0;
 recursive fn HtmlTextInput__clinit() -> i64 {
-    if jexc != 0 || HtmlTextInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlTextInput__sinit == 2 { return jr_noClassDef("HtmlTextInput"); }
+    if HtmlTextInput__sinit != 0 { return 0; }
     HtmlTextInput__sinit = 1;
+    HtmlTextInput__clinitBody();
+    if jexc != 0 { HtmlTextInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlTextInput__clinitBody() -> i64 {
     HtmlLengthInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

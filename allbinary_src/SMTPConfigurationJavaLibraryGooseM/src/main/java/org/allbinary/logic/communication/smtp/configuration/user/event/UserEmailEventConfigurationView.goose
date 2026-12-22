@@ -19,8 +19,15 @@
 // jfield UserEmailEventConfigurationView userEmailEventConfigurationInterface
 var UserEmailEventConfigurationView__sinit: i64 = 0;
 recursive fn UserEmailEventConfigurationView__clinit() -> i64 {
-    if jexc != 0 || UserEmailEventConfigurationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserEmailEventConfigurationView__sinit == 2 { return jr_noClassDef("UserEmailEventConfigurationView"); }
+    if UserEmailEventConfigurationView__sinit != 0 { return 0; }
     UserEmailEventConfigurationView__sinit = 1;
+    UserEmailEventConfigurationView__clinitBody();
+    if jexc != 0 { UserEmailEventConfigurationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserEmailEventConfigurationView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -85,7 +92,7 @@ recursive fn UserEmailEventConfigurationView__m_toXmlNode_1__pO(this: i64, p_doc
         if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_toHashMap_0(l_userEmailEventConfigurationMapping);
         if jexc != 0 { return 0; }
-        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserEmailEventConfigurationData__sget_NAME(), l_hashMap);
+        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, UserEmailEventConfigurationData__sget_NAME(), l_hashMap);
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

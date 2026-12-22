@@ -19,8 +19,15 @@
 // jfield CategoryHelper logUtil portion
 var CategoryHelper__sinit: i64 = 0;
 recursive fn CategoryHelper__clinit() -> i64 {
-    if jexc != 0 || CategoryHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoryHelper__sinit == 2 { return jr_noClassDef("CategoryHelper"); }
+    if CategoryHelper__sinit != 0 { return 0; }
     CategoryHelper__sinit = 1;
+    CategoryHelper__clinitBody();
+    if jexc != 0 { CategoryHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoryHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

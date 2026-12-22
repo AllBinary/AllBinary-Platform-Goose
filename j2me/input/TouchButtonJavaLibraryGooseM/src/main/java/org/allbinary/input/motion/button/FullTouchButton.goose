@@ -18,8 +18,15 @@
 // jclass FullTouchButton extends TouchButton
 var FullTouchButton__sinit: i64 = 0;
 recursive fn FullTouchButton__clinit() -> i64 {
-    if jexc != 0 || FullTouchButton__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FullTouchButton__sinit == 2 { return jr_noClassDef("FullTouchButton"); }
+    if FullTouchButton__sinit != 0 { return 0; }
     FullTouchButton__sinit = 1;
+    FullTouchButton__clinitBody();
+    if jexc != 0 { FullTouchButton__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FullTouchButton__clinitBody() -> i64 {
     TouchButton__clinit();
     if jexc != 0 { return 0; }
     return 0;

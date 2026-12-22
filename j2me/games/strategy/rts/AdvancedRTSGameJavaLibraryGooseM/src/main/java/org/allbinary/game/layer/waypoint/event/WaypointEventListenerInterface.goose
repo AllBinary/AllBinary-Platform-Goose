@@ -18,8 +18,15 @@
 // jabstract WaypointEventListenerInterface onWaypointEvent_1
 var WaypointEventListenerInterface__sinit: i64 = 0;
 recursive fn WaypointEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || WaypointEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WaypointEventListenerInterface__sinit == 2 { return jr_noClassDef("WaypointEventListenerInterface"); }
+    if WaypointEventListenerInterface__sinit != 0 { return 0; }
     WaypointEventListenerInterface__sinit = 1;
+    WaypointEventListenerInterface__clinitBody();
+    if jexc != 0 { WaypointEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WaypointEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

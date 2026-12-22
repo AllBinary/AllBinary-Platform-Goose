@@ -18,8 +18,15 @@
 // jclass ABVector extends Vector
 var ABVector__sinit: i64 = 0;
 recursive fn ABVector__clinit() -> i64 {
-    if jexc != 0 || ABVector__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ABVector__sinit == 2 { return jr_noClassDef("ABVector"); }
+    if ABVector__sinit != 0 { return 0; }
     ABVector__sinit = 1;
+    ABVector__clinitBody();
+    if jexc != 0 { ABVector__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ABVector__clinitBody() -> i64 {
     Vector__clinit();
     if jexc != 0 { return 0; }
     return 0;

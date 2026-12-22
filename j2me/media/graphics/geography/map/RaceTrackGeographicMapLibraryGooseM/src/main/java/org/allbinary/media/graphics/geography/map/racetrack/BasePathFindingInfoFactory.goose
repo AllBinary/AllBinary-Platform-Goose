@@ -19,8 +19,15 @@
 // jfield BasePathFindingInfoFactory logUtil
 var BasePathFindingInfoFactory__sinit: i64 = 0;
 recursive fn BasePathFindingInfoFactory__clinit() -> i64 {
-    if jexc != 0 || BasePathFindingInfoFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasePathFindingInfoFactory__sinit == 2 { return jr_noClassDef("BasePathFindingInfoFactory"); }
+    if BasePathFindingInfoFactory__sinit != 0 { return 0; }
     BasePathFindingInfoFactory__sinit = 1;
+    BasePathFindingInfoFactory__clinitBody();
+    if jexc != 0 { BasePathFindingInfoFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasePathFindingInfoFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -84,8 +91,15 @@ recursive fn BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(thi
 // jouter RaceTrackGeographicMapCellPositionFactoryInitVisitor BasePathFindingInfoFactory
 var RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit: i64 = 0;
 recursive fn RaceTrackGeographicMapCellPositionFactoryInitVisitor__clinit() -> i64 {
-    if jexc != 0 || RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit == 2 { return jr_noClassDef("RaceTrackGeographicMapCellPositionFactoryInitVisitor"); }
+    if RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit != 0 { return 0; }
     RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit = 1;
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__clinitBody();
+    if jexc != 0 { RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RaceTrackGeographicMapCellPositionFactoryInitVisitor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

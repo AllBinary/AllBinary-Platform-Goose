@@ -18,8 +18,15 @@
 // jclass PrimitiveFloatUtil extends Object
 var PrimitiveFloatUtil__sinit: i64 = 0;
 recursive fn PrimitiveFloatUtil__clinit() -> i64 {
-    if jexc != 0 || PrimitiveFloatUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PrimitiveFloatUtil__sinit == 2 { return jr_noClassDef("PrimitiveFloatUtil"); }
+    if PrimitiveFloatUtil__sinit != 0 { return 0; }
     PrimitiveFloatUtil__sinit = 1;
+    PrimitiveFloatUtil__clinitBody();
+    if jexc != 0 { PrimitiveFloatUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PrimitiveFloatUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass CanvasUtil extends Object
 var CanvasUtil__sinit: i64 = 0;
 recursive fn CanvasUtil__clinit() -> i64 {
-    if jexc != 0 || CanvasUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CanvasUtil__sinit == 2 { return jr_noClassDef("CanvasUtil"); }
+    if CanvasUtil__sinit != 0 { return 0; }
     CanvasUtil__sinit = 1;
+    CanvasUtil__clinitBody();
+    if jexc != 0 { CanvasUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CanvasUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

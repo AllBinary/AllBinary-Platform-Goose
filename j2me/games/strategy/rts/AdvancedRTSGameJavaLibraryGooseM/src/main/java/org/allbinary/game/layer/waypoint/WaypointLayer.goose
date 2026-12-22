@@ -18,8 +18,15 @@
 // jclass WaypointLayer extends AdvancedRTSGameLayer
 var WaypointLayer__sinit: i64 = 0;
 recursive fn WaypointLayer__clinit() -> i64 {
-    if jexc != 0 || WaypointLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WaypointLayer__sinit == 2 { return jr_noClassDef("WaypointLayer"); }
+    if WaypointLayer__sinit != 0 { return 0; }
     WaypointLayer__sinit = 1;
+    WaypointLayer__clinitBody();
+    if jexc != 0 { WaypointLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WaypointLayer__clinitBody() -> i64 {
     AdvancedRTSGameLayer__clinit();
     if jexc != 0 { return 0; }
     return 0;

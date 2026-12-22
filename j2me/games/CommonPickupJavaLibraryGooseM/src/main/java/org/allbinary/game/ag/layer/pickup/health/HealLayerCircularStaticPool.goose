@@ -18,8 +18,15 @@
 // jclass HealLayerCircularStaticPool extends AllBinaryLayerCircularPool
 var HealLayerCircularStaticPool__sinit: i64 = 0;
 recursive fn HealLayerCircularStaticPool__clinit() -> i64 {
-    if jexc != 0 || HealLayerCircularStaticPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HealLayerCircularStaticPool__sinit == 2 { return jr_noClassDef("HealLayerCircularStaticPool"); }
+    if HealLayerCircularStaticPool__sinit != 0 { return 0; }
     HealLayerCircularStaticPool__sinit = 1;
+    HealLayerCircularStaticPool__clinitBody();
+    if jexc != 0 { HealLayerCircularStaticPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HealLayerCircularStaticPool__clinitBody() -> i64 {
     AllBinaryLayerCircularPool__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield DownloadableItemValidation logUtil downloadableItem
 var DownloadableItemValidation__sinit: i64 = 0;
 recursive fn DownloadableItemValidation__clinit() -> i64 {
-    if jexc != 0 || DownloadableItemValidation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DownloadableItemValidation__sinit == 2 { return jr_noClassDef("DownloadableItemValidation"); }
+    if DownloadableItemValidation__sinit != 0 { return 0; }
     DownloadableItemValidation__sinit = 1;
+    DownloadableItemValidation__clinitBody();
+    if jexc != 0 { DownloadableItemValidation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DownloadableItemValidation__clinitBody() -> i64 {
     Validation__clinit();
     if jexc != 0 { return 0; }
     return 0;

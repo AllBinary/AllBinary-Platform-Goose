@@ -18,8 +18,15 @@
 // jclass CategoryUtil extends Object
 var CategoryUtil__sinit: i64 = 0;
 recursive fn CategoryUtil__clinit() -> i64 {
-    if jexc != 0 || CategoryUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoryUtil__sinit == 2 { return jr_noClassDef("CategoryUtil"); }
+    if CategoryUtil__sinit != 0 { return 0; }
     CategoryUtil__sinit = 1;
+    CategoryUtil__clinitBody();
+    if jexc != 0 { CategoryUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoryUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

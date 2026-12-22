@@ -19,8 +19,15 @@
 // jfield BaseSoundsFactory initialized
 var BaseSoundsFactory__sinit: i64 = 0;
 recursive fn BaseSoundsFactory__clinit() -> i64 {
-    if jexc != 0 || BaseSoundsFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseSoundsFactory__sinit == 2 { return jr_noClassDef("BaseSoundsFactory"); }
+    if BaseSoundsFactory__sinit != 0 { return 0; }
     BaseSoundsFactory__sinit = 1;
+    BaseSoundsFactory__clinitBody();
+    if jexc != 0 { BaseSoundsFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseSoundsFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

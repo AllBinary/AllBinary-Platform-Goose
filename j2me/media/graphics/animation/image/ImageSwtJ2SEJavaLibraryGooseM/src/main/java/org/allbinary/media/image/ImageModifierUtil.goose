@@ -22,8 +22,15 @@ var ImageModifierUtil__sv_instance: i64 = 0;
 recursive fn ImageModifierUtil__sget_instance() -> i64 { ImageModifierUtil__clinit(); return ImageModifierUtil__sv_instance; }
 recursive fn ImageModifierUtil__sset_instance(v: i64) -> i64 { ImageModifierUtil__clinit(); if jexc != 0 { return 0; } ImageModifierUtil__sv_instance = v; return v; }
 recursive fn ImageModifierUtil__clinit() -> i64 {
-    if jexc != 0 || ImageModifierUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageModifierUtil__sinit == 2 { return jr_noClassDef("ImageModifierUtil"); }
+    if ImageModifierUtil__sinit != 0 { return 0; }
     ImageModifierUtil__sinit = 1;
+    ImageModifierUtil__clinitBody();
+    if jexc != 0 { ImageModifierUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageModifierUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ImageModifierUtil__new_0(); if jexc != 0 { return 0; } ImageModifierUtil__sv_instance = jv; }
@@ -70,9 +77,9 @@ recursive fn ImageModifierUtil__m_setColor_4__pOOIO(this: i64, p_unusedOriginalI
     var l_imageIndex: i64 = p_imageIndex;
     var l_basicColor: i64 = p_basicColor;
         var l_newBufferedImage: i64 = 0;
-        let jcond_N74408: i64 = jm_isMutable_0(l_image);
+        let jcond_N74422: i64 = jm_isMutable_0(l_image);
         if jexc != 0 { return 0; }
-        if jt(jcond_N74408) {
+        if jt(jcond_N74422) {
             var l_swtImage: i64 = l_image;
             jasg(l_newBufferedImage, jm_getImage_0(l_swtImage));
             if jexc != 0 { return 0; }
@@ -93,30 +100,30 @@ recursive fn ImageModifierUtil__m_setColor_4__pOOIO(this: i64, p_unusedOriginalI
         if jexc != 0 { return 0; }
         var l_imageData: i64 = jm_getImageData_0(l_newBufferedImage);
         if jexc != 0 { return 0; }
-        let jcond_N75055: i64 = jb(jgetf_depth(l_imageData) == 24);
+        let jcond_N75069: i64 = jb(jgetf_depth(l_imageData) == 24);
         if jexc != 0 { return 0; }
-        if jt(jcond_N75055) {
+        if jt(jcond_N75069) {
             var l_rx: i64 = 0;
             var l_gx: i64 = 0;
             var l_bx: i64 = 0;
             var l_index3: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N75194 = true;
+                var jfirst_N75208 = true;
                 loop {
-                    if !jfirst_N75194 {
+                    if !jfirst_N75208 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N75194 = false;
+                    jfirst_N75208 = false;
                     if !jt(jb(l_index < l_width)) { break; }
                 if true {
                     var l_index2: i64 = 0;
-                    var jfirst_N75202 = true;
+                    var jfirst_N75216 = true;
                     loop {
-                        if !jfirst_N75202 {
+                        if !jfirst_N75216 {
                             l_index2 = ji(l_index2 + 1);
                         }
-                        jfirst_N75202 = false;
+                        jfirst_N75216 = false;
                         if !jt(jb(l_index2 < l_height)) { break; }
                     jasg(l_index3, ji((ji(l_index2 * jgetf_bytesPerLine(l_imageData))) + (ji(l_index * 4))));
                     if jexc != 0 { break; }
@@ -149,12 +156,12 @@ recursive fn ImageModifierUtil__m_changeColor_4__pOOIO(this: i64, p_unusedOrigin
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
     var l_basicColor: i64 = p_basicColor;
-        let jcond_N76142: i64 = jm_isFeature_1__hO(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()));
+        let jcond_N76156: i64 = jm_isFeature_1__hO(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76142) {
-            let jcond_N76205: i64 = jb(jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE());
+        if jt(jcond_N76156) {
+            let jcond_N76219: i64 = jb(jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE());
             if jexc != 0 { return 0; }
-            if jt(jcond_N76205) {
+            if jt(jcond_N76219) {
                 var l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
                 if jexc != 0 { return 0; }
                 jsetf_imageProcessor(l_openGLESImage, ModifierOpenGLESImageProcessor__s_getInstance_0());
@@ -169,9 +176,9 @@ recursive fn ImageModifierUtil__m_changeColor_4__pOOIO(this: i64, p_unusedOrigin
             }
         }
         var l_newBufferedImage: i64 = 0;
-        let jcond_N76622: i64 = jm_isMutable_0(l_image);
+        let jcond_N76636: i64 = jm_isMutable_0(l_image);
         if jexc != 0 { return 0; }
-        if jt(jcond_N76622) {
+        if jt(jcond_N76636) {
             var l_swtImage: i64 = l_image;
             jasg(l_newBufferedImage, jm_getImage_0(l_swtImage));
             if jexc != 0 { return 0; }
@@ -192,19 +199,19 @@ recursive fn ImageModifierUtil__m_changeColor_4__pOOIO(this: i64, p_unusedOrigin
         var l_bx: i64 = 0;
         var l_imageData: i64 = jm_getImageData_0(l_newBufferedImage);
         if jexc != 0 { return 0; }
-        let jcond_N77372: i64 = jb(jgetf_depth(l_imageData) == 24);
+        let jcond_N77386: i64 = jb(jgetf_depth(l_imageData) == 24);
         if jexc != 0 { return 0; }
-        if jt(jcond_N77372) {
+        if jt(jcond_N77386) {
             var l_size: i64 = jr_alen(jgetf_data(l_imageData));
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N77479 = true;
+                var jfirst_N77493 = true;
                 loop {
-                    if !jfirst_N77479 {
+                    if !jfirst_N77493 {
                         l_index = ji(l_index + 4);
                     }
-                    jfirst_N77479 = false;
+                    jfirst_N77493 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jasg(l_rx, jishl(((jr_aget(jgetf_data(l_imageData), l_index) & 0xFF)), 16));
                 if jexc != 0 { break; }
@@ -233,12 +240,12 @@ recursive fn ImageModifierUtil__m_setAlpha_4__pOOII(this: i64, p_unusedOriginalI
     var l_image: i64 = p_image;
     var l_imageIndex: i64 = p_imageIndex;
     var l_alphaInt: i64 = p_alphaInt;
-        let jcond_N78259: i64 = jm_isFeature_1__hO(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()));
+        let jcond_N78273: i64 = jm_isFeature_1__hO(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N78259) {
-            let jcond_N78322: i64 = jb(jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE());
+        if jt(jcond_N78273) {
+            let jcond_N78336: i64 = jb(jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE());
             if jexc != 0 { return 0; }
-            if jt(jcond_N78322) {
+            if jt(jcond_N78336) {
                 var l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
                 if jexc != 0 { return 0; }
                 jsetf_imageProcessor(l_openGLESImage, ModifierOpenGLESImageProcessor__s_getInstance_0());
@@ -258,9 +265,9 @@ recursive fn ImageModifierUtil__m_setAlphaSWT_2__pOI(this: i64, p_image: i64, p_
     var l_alphaInt: i64 = p_alphaInt;
         var l_alpha: i64 = jr_i8(l_alphaInt);
         var l_newBufferedImage: i64 = 0;
-        let jcond_N78833: i64 = jm_isMutable_0(l_image);
+        let jcond_N78847: i64 = jm_isMutable_0(l_image);
         if jexc != 0 { return 0; }
-        if jt(jcond_N78833) {
+        if jt(jcond_N78847) {
             var l_swtImage: i64 = l_image;
             jasg(l_newBufferedImage, jm_getImage_0(l_swtImage));
             if jexc != 0 { return 0; }
@@ -284,12 +291,12 @@ recursive fn ImageModifierUtil__m_getImageArray_1__pA(this: i64, p_originalImage
             var l_originalImage: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N79456 = true;
+                var jfirst_N79470 = true;
                 loop {
-                    if !jfirst_N79456 {
+                    if !jfirst_N79470 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N79456 = false;
+                    jfirst_N79470 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jasg(l_originalImage, jr_aget(l_originalImageArray, l_index));
                 if jexc != 0 { break; }

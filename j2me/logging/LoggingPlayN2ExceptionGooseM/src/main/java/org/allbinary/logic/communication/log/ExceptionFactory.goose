@@ -18,8 +18,15 @@
 // jclass ExceptionFactory extends Object
 var ExceptionFactory__sinit: i64 = 0;
 recursive fn ExceptionFactory__clinit() -> i64 {
-    if jexc != 0 || ExceptionFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ExceptionFactory__sinit == 2 { return jr_noClassDef("ExceptionFactory"); }
+    if ExceptionFactory__sinit != 0 { return 0; }
     ExceptionFactory__sinit = 1;
+    ExceptionFactory__clinitBody();
+    if jexc != 0 { ExceptionFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ExceptionFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@ var SetColorProcessor__sv_instanceC: i64 = 0;
 recursive fn SetColorProcessor__sget_instanceC() -> i64 { SetColorProcessor__clinit(); return SetColorProcessor__sv_instanceC; }
 recursive fn SetColorProcessor__sset_instanceC(v: i64) -> i64 { SetColorProcessor__clinit(); if jexc != 0 { return 0; } SetColorProcessor__sv_instanceC = v; return v; }
 recursive fn SetColorProcessor__clinit() -> i64 {
-    if jexc != 0 || SetColorProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SetColorProcessor__sinit == 2 { return jr_noClassDef("SetColorProcessor"); }
+    if SetColorProcessor__sinit != 0 { return 0; }
     SetColorProcessor__sinit = 1;
+    SetColorProcessor__clinitBody();
+    if jexc != 0 { SetColorProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SetColorProcessor__clinitBody() -> i64 {
     ModifierBaseProcessor__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = SetColorProcessor__new_0(); if jexc != 0 { return 0; } SetColorProcessor__sv_instanceC = jv; }

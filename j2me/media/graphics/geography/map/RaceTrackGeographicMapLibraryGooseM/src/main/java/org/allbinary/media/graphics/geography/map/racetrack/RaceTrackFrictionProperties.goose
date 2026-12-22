@@ -19,8 +19,15 @@
 // jfield RaceTrackFrictionProperties ROAD_FRICTION_NOMINATOR GROUND_FRICTION_NOMINATOR
 var RaceTrackFrictionProperties__sinit: i64 = 0;
 recursive fn RaceTrackFrictionProperties__clinit() -> i64 {
-    if jexc != 0 || RaceTrackFrictionProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RaceTrackFrictionProperties__sinit == 2 { return jr_noClassDef("RaceTrackFrictionProperties"); }
+    if RaceTrackFrictionProperties__sinit != 0 { return 0; }
     RaceTrackFrictionProperties__sinit = 1;
+    RaceTrackFrictionProperties__clinitBody();
+    if jexc != 0 { RaceTrackFrictionProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RaceTrackFrictionProperties__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

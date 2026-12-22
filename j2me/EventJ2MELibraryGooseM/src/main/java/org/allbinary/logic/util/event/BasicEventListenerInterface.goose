@@ -18,8 +18,15 @@
 // jinterface BasicEventListenerInterface extends EventListenerInterface
 var BasicEventListenerInterface__sinit: i64 = 0;
 recursive fn BasicEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || BasicEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicEventListenerInterface__sinit == 2 { return jr_noClassDef("BasicEventListenerInterface"); }
+    if BasicEventListenerInterface__sinit != 0 { return 0; }
     BasicEventListenerInterface__sinit = 1;
+    BasicEventListenerInterface__clinitBody();
+    if jexc != 0 { BasicEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

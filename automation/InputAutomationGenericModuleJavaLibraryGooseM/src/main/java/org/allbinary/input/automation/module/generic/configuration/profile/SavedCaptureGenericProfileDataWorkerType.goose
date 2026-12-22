@@ -22,8 +22,15 @@ var SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE: i64 = 0;
 recursive fn SavedCaptureGenericProfileDataWorkerType__sget_SAVED_CAPTURE() -> i64 { SavedCaptureGenericProfileDataWorkerType__clinit(); return SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE; }
 recursive fn SavedCaptureGenericProfileDataWorkerType__sset_SAVED_CAPTURE(v: i64) -> i64 { SavedCaptureGenericProfileDataWorkerType__clinit(); if jexc != 0 { return 0; } SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = v; return v; }
 recursive fn SavedCaptureGenericProfileDataWorkerType__clinit() -> i64 {
-    if jexc != 0 || SavedCaptureGenericProfileDataWorkerType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SavedCaptureGenericProfileDataWorkerType__sinit == 2 { return jr_noClassDef("SavedCaptureGenericProfileDataWorkerType"); }
+    if SavedCaptureGenericProfileDataWorkerType__sinit != 0 { return 0; }
     SavedCaptureGenericProfileDataWorkerType__sinit = 1;
+    SavedCaptureGenericProfileDataWorkerType__clinitBody();
+    if jexc != 0 { SavedCaptureGenericProfileDataWorkerType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SavedCaptureGenericProfileDataWorkerType__clinitBody() -> i64 {
     GenericProfileDataWorkerType__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = SavedCaptureGenericProfileDataWorkerType__new_3(jr_concat(jr_str("Saved "), jm_getName_0(InputImageType__sget_CAPTURE())), jr_str("c:\\share\\captures\\2\\"), 100); if jexc != 0 { return 0; } SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = jv; }

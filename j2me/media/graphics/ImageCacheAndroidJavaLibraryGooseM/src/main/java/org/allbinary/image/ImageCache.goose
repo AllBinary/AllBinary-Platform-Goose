@@ -22,8 +22,15 @@ var ImageCache__sv_NULL_IMAGE_CACHE: i64 = 0;
 recursive fn ImageCache__sget_NULL_IMAGE_CACHE() -> i64 { ImageCache__clinit(); return ImageCache__sv_NULL_IMAGE_CACHE; }
 recursive fn ImageCache__sset_NULL_IMAGE_CACHE(v: i64) -> i64 { ImageCache__clinit(); if jexc != 0 { return 0; } ImageCache__sv_NULL_IMAGE_CACHE = v; return v; }
 recursive fn ImageCache__clinit() -> i64 {
-    if jexc != 0 || ImageCache__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageCache__sinit == 2 { return jr_noClassDef("ImageCache"); }
+    if ImageCache__sinit != 0 { return 0; }
     ImageCache__sinit = 1;
+    ImageCache__clinitBody();
+    if jexc != 0 { ImageCache__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageCache__clinitBody() -> i64 {
     ImageCacheBase__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ImageCache__new_0(); if jexc != 0 { return 0; } ImageCache__sv_NULL_IMAGE_CACHE = jv; }
@@ -159,7 +166,7 @@ recursive fn ImageCache__m_getWithKey_1__pO(this: i64, p_key: i64) -> i64 {
                 if jexc != 0 { return 0; }
                 jm_putF_3__hSOS(ImageCache__uget_logUtil(this), Memory__s_getInfo_0(), this, jgetf_GET(ImageCache__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
-                Thread__s_sleep_1__hI(100);
+                Thread__s_sleep_1__hI__xlong(100);
                 if jexc != 0 { return 0; }
                 jasg(l_image, jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream));
                 if jexc != 0 { return 0; }

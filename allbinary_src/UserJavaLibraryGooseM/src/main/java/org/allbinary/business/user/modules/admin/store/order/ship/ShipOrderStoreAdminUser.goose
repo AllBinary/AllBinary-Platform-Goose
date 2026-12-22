@@ -18,8 +18,15 @@
 // jclass ShipOrderStoreAdminUser extends User
 var ShipOrderStoreAdminUser__sinit: i64 = 0;
 recursive fn ShipOrderStoreAdminUser__clinit() -> i64 {
-    if jexc != 0 || ShipOrderStoreAdminUser__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShipOrderStoreAdminUser__sinit == 2 { return jr_noClassDef("ShipOrderStoreAdminUser"); }
+    if ShipOrderStoreAdminUser__sinit != 0 { return 0; }
     ShipOrderStoreAdminUser__sinit = 1;
+    ShipOrderStoreAdminUser__clinitBody();
+    if jexc != 0 { ShipOrderStoreAdminUser__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShipOrderStoreAdminUser__clinitBody() -> i64 {
     User__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass CssElementsValidationFactory extends Object
 var CssElementsValidationFactory__sinit: i64 = 0;
 recursive fn CssElementsValidationFactory__clinit() -> i64 {
-    if jexc != 0 || CssElementsValidationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CssElementsValidationFactory__sinit == 2 { return jr_noClassDef("CssElementsValidationFactory"); }
+    if CssElementsValidationFactory__sinit != 0 { return 0; }
     CssElementsValidationFactory__sinit = 1;
+    CssElementsValidationFactory__clinitBody();
+    if jexc != 0 { CssElementsValidationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CssElementsValidationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -55,12 +62,12 @@ recursive fn CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList(
         var l_cssValidationInterface: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69486 = true;
+            var jfirst_N69508 = true;
             loop {
-                if !jfirst_N69486 {
+                if !jfirst_N69508 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69486 = false;
+                jfirst_N69508 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_cssElementStyleNode, jm_get_1__hI(l_cssElementStyleNodeList, l_index));
             if jexc != 0 { break; }

@@ -18,8 +18,15 @@
 // jinterface IndexedAnimationInterfaceCompositeInterface
 var IndexedAnimationInterfaceCompositeInterface__sinit: i64 = 0;
 recursive fn IndexedAnimationInterfaceCompositeInterface__clinit() -> i64 {
-    if jexc != 0 || IndexedAnimationInterfaceCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if IndexedAnimationInterfaceCompositeInterface__sinit == 2 { return jr_noClassDef("IndexedAnimationInterfaceCompositeInterface"); }
+    if IndexedAnimationInterfaceCompositeInterface__sinit != 0 { return 0; }
     IndexedAnimationInterfaceCompositeInterface__sinit = 1;
+    IndexedAnimationInterfaceCompositeInterface__clinitBody();
+    if jexc != 0 { IndexedAnimationInterfaceCompositeInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn IndexedAnimationInterfaceCompositeInterface__clinitBody() -> i64 {
     return 0;
 }
 

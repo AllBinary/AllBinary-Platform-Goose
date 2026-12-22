@@ -18,8 +18,15 @@
 // jclass ABStack extends Stack
 var ABStack__sinit: i64 = 0;
 recursive fn ABStack__clinit() -> i64 {
-    if jexc != 0 || ABStack__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ABStack__sinit == 2 { return jr_noClassDef("ABStack"); }
+    if ABStack__sinit != 0 { return 0; }
     ABStack__sinit = 1;
+    ABStack__clinitBody();
+    if jexc != 0 { ABStack__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ABStack__clinitBody() -> i64 {
     Stack__clinit();
     if jexc != 0 { return 0; }
     return 0;

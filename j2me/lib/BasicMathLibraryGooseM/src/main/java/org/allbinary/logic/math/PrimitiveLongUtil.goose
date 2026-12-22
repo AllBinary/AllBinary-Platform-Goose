@@ -19,8 +19,15 @@
 // jfield PrimitiveLongUtil logUtil powerOfTen maxValue maxDigits charArray currentTotalDigits primitiveLongSingleton
 var PrimitiveLongUtil__sinit: i64 = 0;
 recursive fn PrimitiveLongUtil__clinit() -> i64 {
-    if jexc != 0 || PrimitiveLongUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PrimitiveLongUtil__sinit == 2 { return jr_noClassDef("PrimitiveLongUtil"); }
+    if PrimitiveLongUtil__sinit != 0 { return 0; }
     PrimitiveLongUtil__sinit = 1;
+    PrimitiveLongUtil__clinitBody();
+    if jexc != 0 { PrimitiveLongUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PrimitiveLongUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

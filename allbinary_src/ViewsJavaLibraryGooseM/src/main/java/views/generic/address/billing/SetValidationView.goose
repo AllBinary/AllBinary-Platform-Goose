@@ -18,8 +18,15 @@
 // jclass SetValidationView extends BillingAddressView implements ValidationComponentInterface
 var SetValidationView__sinit: i64 = 0;
 recursive fn SetValidationView__clinit() -> i64 {
-    if jexc != 0 || SetValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SetValidationView__sinit == 2 { return jr_noClassDef("SetValidationView"); }
+    if SetValidationView__sinit != 0 { return 0; }
     SetValidationView__sinit = 1;
+    SetValidationView__clinitBody();
+    if jexc != 0 { SetValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SetValidationView__clinitBody() -> i64 {
     BillingAddressView__clinit();
     if jexc != 0 { return 0; }
     return 0;

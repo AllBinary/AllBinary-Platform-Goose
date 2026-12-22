@@ -177,8 +177,15 @@ var AuthorizeNetData__sv_X_DUTY: i64 = 0;
 recursive fn AuthorizeNetData__sget_X_DUTY() -> i64 { AuthorizeNetData__clinit(); return AuthorizeNetData__sv_X_DUTY; }
 recursive fn AuthorizeNetData__sset_X_DUTY(v: i64) -> i64 { AuthorizeNetData__clinit(); if jexc != 0 { return 0; } AuthorizeNetData__sv_X_DUTY = v; return v; }
 recursive fn AuthorizeNetData__clinit() -> i64 {
-    if jexc != 0 || AuthorizeNetData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AuthorizeNetData__sinit == 2 { return jr_noClassDef("AuthorizeNetData"); }
+    if AuthorizeNetData__sinit != 0 { return 0; }
     AuthorizeNetData__sinit = 1;
+    AuthorizeNetData__clinitBody();
+    if jexc != 0 { AuthorizeNetData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AuthorizeNetData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AuthorizeNetData__sv_X_LOGIN = jr_str("x_login");

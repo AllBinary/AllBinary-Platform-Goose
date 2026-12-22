@@ -21,8 +21,15 @@ var ByteUtil__sv_instance: i64 = 0;
 recursive fn ByteUtil__sget_instance() -> i64 { ByteUtil__clinit(); return ByteUtil__sv_instance; }
 recursive fn ByteUtil__sset_instance(v: i64) -> i64 { ByteUtil__clinit(); if jexc != 0 { return 0; } ByteUtil__sv_instance = v; return v; }
 recursive fn ByteUtil__clinit() -> i64 {
-    if jexc != 0 || ByteUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ByteUtil__sinit == 2 { return jr_noClassDef("ByteUtil"); }
+    if ByteUtil__sinit != 0 { return 0; }
     ByteUtil__sinit = 1;
+    ByteUtil__clinitBody();
+    if jexc != 0 { ByteUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ByteUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ByteUtil__new_0(); if jexc != 0 { return 0; } ByteUtil__sv_instance = jv; }

@@ -18,8 +18,15 @@
 // jclass KeyPressesAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var KeyPressesAIFactory__sinit: i64 = 0;
 recursive fn KeyPressesAIFactory__clinit() -> i64 {
-    if jexc != 0 || KeyPressesAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeyPressesAIFactory__sinit == 2 { return jr_noClassDef("KeyPressesAIFactory"); }
+    if KeyPressesAIFactory__sinit != 0 { return 0; }
     KeyPressesAIFactory__sinit = 1;
+    KeyPressesAIFactory__clinitBody();
+    if jexc != 0 { KeyPressesAIFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeyPressesAIFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

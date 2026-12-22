@@ -19,8 +19,15 @@
 // jfield PointsLayerFactory points
 var PointsLayerFactory__sinit: i64 = 0;
 recursive fn PointsLayerFactory__clinit() -> i64 {
-    if jexc != 0 || PointsLayerFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PointsLayerFactory__sinit == 2 { return jr_noClassDef("PointsLayerFactory"); }
+    if PointsLayerFactory__sinit != 0 { return 0; }
     PointsLayerFactory__sinit = 1;
+    PointsLayerFactory__clinitBody();
+    if jexc != 0 { PointsLayerFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PointsLayerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

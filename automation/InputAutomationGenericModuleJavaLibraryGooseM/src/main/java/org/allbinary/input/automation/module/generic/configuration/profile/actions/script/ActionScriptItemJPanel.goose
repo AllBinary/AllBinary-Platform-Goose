@@ -19,8 +19,15 @@
 // jfield ActionScriptItemJPanel childActionScriptConditionJPanel newActionScriptConditionJPanel newActionScriptInputJPanel removeJPanel scriptItemJPanel
 var ActionScriptItemJPanel__sinit: i64 = 0;
 recursive fn ActionScriptItemJPanel__clinit() -> i64 {
-    if jexc != 0 || ActionScriptItemJPanel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ActionScriptItemJPanel__sinit == 2 { return jr_noClassDef("ActionScriptItemJPanel"); }
+    if ActionScriptItemJPanel__sinit != 0 { return 0; }
     ActionScriptItemJPanel__sinit = 1;
+    ActionScriptItemJPanel__clinitBody();
+    if jexc != 0 { ActionScriptItemJPanel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ActionScriptItemJPanel__clinitBody() -> i64 {
     JPanel__clinit();
     if jexc != 0 { return 0; }
     return 0;

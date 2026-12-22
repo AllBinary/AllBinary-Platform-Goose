@@ -19,8 +19,15 @@
 // jfield GameRunnable WAIT FAST waitInMillis
 var GameRunnable__sinit: i64 = 0;
 recursive fn GameRunnable__clinit() -> i64 {
-    if jexc != 0 || GameRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameRunnable__sinit == 2 { return jr_noClassDef("GameRunnable"); }
+    if GameRunnable__sinit != 0 { return 0; }
     GameRunnable__sinit = 1;
+    GameRunnable__clinitBody();
+    if jexc != 0 { GameRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -55,7 +62,7 @@ recursive fn GameRunnable__m_run_0(this: i64) -> i64 {
 }
 recursive fn GameRunnable__m_processLoopSleep_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        Thread__s_sleep_1__hL(GameRunnable__uget_waitInMillis(this));
+        Thread__s_sleep_1__hL__xlong(GameRunnable__uget_waitInMillis(this));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -19,8 +19,15 @@
 // jfield BasicEmailInfo logUtil subject textBody emailServerConfigurationInterface
 var BasicEmailInfo__sinit: i64 = 0;
 recursive fn BasicEmailInfo__clinit() -> i64 {
-    if jexc != 0 || BasicEmailInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicEmailInfo__sinit == 2 { return jr_noClassDef("BasicEmailInfo"); }
+    if BasicEmailInfo__sinit != 0 { return 0; }
     BasicEmailInfo__sinit = 1;
+    BasicEmailInfo__clinitBody();
+    if jexc != 0 { BasicEmailInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicEmailInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

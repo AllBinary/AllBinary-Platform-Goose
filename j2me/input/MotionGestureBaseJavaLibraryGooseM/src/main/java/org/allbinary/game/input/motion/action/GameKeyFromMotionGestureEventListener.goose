@@ -19,8 +19,15 @@
 // jfield GameKeyFromMotionGestureEventListener logUtil previousGameKeyEvent
 var GameKeyFromMotionGestureEventListener__sinit: i64 = 0;
 recursive fn GameKeyFromMotionGestureEventListener__clinit() -> i64 {
-    if jexc != 0 || GameKeyFromMotionGestureEventListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameKeyFromMotionGestureEventListener__sinit == 2 { return jr_noClassDef("GameKeyFromMotionGestureEventListener"); }
+    if GameKeyFromMotionGestureEventListener__sinit != 0 { return 0; }
     GameKeyFromMotionGestureEventListener__sinit = 1;
+    GameKeyFromMotionGestureEventListener__clinitBody();
+    if jexc != 0 { GameKeyFromMotionGestureEventListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameKeyFromMotionGestureEventListener__clinitBody() -> i64 {
     CompleteMotionGestureInputEventListener__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -5,8 +5,15 @@
 // jfield MusicManager PLAY FOR commonStrings musicStrings commonStateStrings basicArrayListUtil resourceUtil androidServicesUtil gameTickTimeDelayHelper timeDelayHelper timeDelayHelper2 songList currentSongSound nextSongSound leftVolume rightVolume musicServiceClass currentIntent
 var MusicManager__sinit: i64 = 0;
 recursive fn MusicManager__clinit() -> i64 {
-    if jexc != 0 || MusicManager__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MusicManager__sinit == 2 { return jr_noClassDef("MusicManager"); }
+    if MusicManager__sinit != 0 { return 0; }
     MusicManager__sinit = 1;
+    MusicManager__clinitBody();
+    if jexc != 0 { MusicManager__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MusicManager__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield ScreenRepaintProcessor displayable
 var ScreenRepaintProcessor__sinit: i64 = 0;
 recursive fn ScreenRepaintProcessor__clinit() -> i64 {
-    if jexc != 0 || ScreenRepaintProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScreenRepaintProcessor__sinit == 2 { return jr_noClassDef("ScreenRepaintProcessor"); }
+    if ScreenRepaintProcessor__sinit != 0 { return 0; }
     ScreenRepaintProcessor__sinit = 1;
+    ScreenRepaintProcessor__clinitBody();
+    if jexc != 0 { ScreenRepaintProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScreenRepaintProcessor__clinitBody() -> i64 {
     Processor__clinit();
     if jexc != 0 { return 0; }
     return 0;

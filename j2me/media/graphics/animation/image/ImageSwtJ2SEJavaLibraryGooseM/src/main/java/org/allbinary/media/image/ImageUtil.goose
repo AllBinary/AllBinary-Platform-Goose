@@ -22,8 +22,15 @@ var ImageUtil__sv_instance: i64 = 0;
 recursive fn ImageUtil__sget_instance() -> i64 { ImageUtil__clinit(); return ImageUtil__sv_instance; }
 recursive fn ImageUtil__sset_instance(v: i64) -> i64 { ImageUtil__clinit(); if jexc != 0 { return 0; } ImageUtil__sv_instance = v; return v; }
 recursive fn ImageUtil__clinit() -> i64 {
-    if jexc != 0 || ImageUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageUtil__sinit == 2 { return jr_noClassDef("ImageUtil"); }
+    if ImageUtil__sinit != 0 { return 0; }
     ImageUtil__sinit = 1;
+    ImageUtil__clinitBody();
+    if jexc != 0 { ImageUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ImageUtil__new_0(); if jexc != 0 { return 0; } ImageUtil__sv_instance = jv; }
@@ -96,12 +103,12 @@ recursive fn ImageUtil__m_createBufferedImage_3__pAIZ(this: i64, p_bufferedImage
         var l_imageData: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N97090 = true;
+            var jfirst_N97137 = true;
             loop {
-                if !jfirst_N97090 {
+                if !jfirst_N97137 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N97090 = false;
+                jfirst_N97137 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_bufferedImage, jr_aget(l_bufferedImageArray, l_index));
             if jexc != 0 { break; }
@@ -132,12 +139,12 @@ recursive fn ImageUtil__m_createBufferedImage2_3__pADZ(this: i64, p_bufferedImag
         var l_imageData: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N97854 = true;
+            var jfirst_N97901 = true;
             loop {
-                if !jfirst_N97854 {
+                if !jfirst_N97901 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N97854 = false;
+                jfirst_N97901 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_bufferedImage, jr_aget(l_bufferedImageArray, l_index));
             if jexc != 0 { break; }
@@ -167,12 +174,12 @@ recursive fn ImageUtil__m_createBufferedImage3_4__pAIIZ(this: i64, p_bufferedIma
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N98540 = true;
+            var jfirst_N98587 = true;
             loop {
-                if !jfirst_N98540 {
+                if !jfirst_N98587 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N98540 = false;
+                jfirst_N98587 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, jr_aget(l_bufferedImageArray, l_index), l_width, l_height, l_scale));
             if jexc != 0 { break; }

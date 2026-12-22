@@ -19,8 +19,15 @@
 // jfield OrientationToGameKeyEvent allBinaryGyroSensor MIN
 var OrientationToGameKeyEvent__sinit: i64 = 0;
 recursive fn OrientationToGameKeyEvent__clinit() -> i64 {
-    if jexc != 0 || OrientationToGameKeyEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrientationToGameKeyEvent__sinit == 2 { return jr_noClassDef("OrientationToGameKeyEvent"); }
+    if OrientationToGameKeyEvent__sinit != 0 { return 0; }
     OrientationToGameKeyEvent__sinit = 1;
+    OrientationToGameKeyEvent__clinitBody();
+    if jexc != 0 { OrientationToGameKeyEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrientationToGameKeyEvent__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

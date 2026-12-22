@@ -42,8 +42,15 @@
 // jabstract AbFileInterface toURI_0
 var AbFileInterface__sinit: i64 = 0;
 recursive fn AbFileInterface__clinit() -> i64 {
-    if jexc != 0 || AbFileInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbFileInterface__sinit == 2 { return jr_noClassDef("AbFileInterface"); }
+    if AbFileInterface__sinit != 0 { return 0; }
     AbFileInterface__sinit = 1;
+    AbFileInterface__clinitBody();
+    if jexc != 0 { AbFileInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbFileInterface__clinitBody() -> i64 {
     return 0;
 }
 

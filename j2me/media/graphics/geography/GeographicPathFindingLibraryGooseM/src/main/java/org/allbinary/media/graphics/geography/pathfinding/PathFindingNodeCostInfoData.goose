@@ -22,8 +22,15 @@ var PathFindingNodeCostInfoData__sv_instance: i64 = 0;
 recursive fn PathFindingNodeCostInfoData__sget_instance() -> i64 { PathFindingNodeCostInfoData__clinit(); return PathFindingNodeCostInfoData__sv_instance; }
 recursive fn PathFindingNodeCostInfoData__sset_instance(v: i64) -> i64 { PathFindingNodeCostInfoData__clinit(); if jexc != 0 { return 0; } PathFindingNodeCostInfoData__sv_instance = v; return v; }
 recursive fn PathFindingNodeCostInfoData__clinit() -> i64 {
-    if jexc != 0 || PathFindingNodeCostInfoData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PathFindingNodeCostInfoData__sinit == 2 { return jr_noClassDef("PathFindingNodeCostInfoData"); }
+    if PathFindingNodeCostInfoData__sinit != 0 { return 0; }
     PathFindingNodeCostInfoData__sinit = 1;
+    PathFindingNodeCostInfoData__clinitBody();
+    if jexc != 0 { PathFindingNodeCostInfoData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PathFindingNodeCostInfoData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PathFindingNodeCostInfoData__new_0(); if jexc != 0 { return 0; } PathFindingNodeCostInfoData__sv_instance = jv; }

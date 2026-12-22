@@ -19,8 +19,15 @@
 // jfield BasicWorkFlowTag logUtil
 var BasicWorkFlowTag__sinit: i64 = 0;
 recursive fn BasicWorkFlowTag__clinit() -> i64 {
-    if jexc != 0 || BasicWorkFlowTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicWorkFlowTag__sinit == 2 { return jr_noClassDef("BasicWorkFlowTag"); }
+    if BasicWorkFlowTag__sinit != 0 { return 0; }
     BasicWorkFlowTag__sinit = 1;
+    BasicWorkFlowTag__clinitBody();
+    if jexc != 0 { BasicWorkFlowTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicWorkFlowTag__clinitBody() -> i64 {
     StoreWorkFlowTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

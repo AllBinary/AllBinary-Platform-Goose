@@ -19,8 +19,15 @@
 // jfield PageValidation logUtil title
 var PageValidation__sinit: i64 = 0;
 recursive fn PageValidation__clinit() -> i64 {
-    if jexc != 0 || PageValidation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PageValidation__sinit == 2 { return jr_noClassDef("PageValidation"); }
+    if PageValidation__sinit != 0 { return 0; }
     PageValidation__sinit = 1;
+    PageValidation__clinitBody();
+    if jexc != 0 { PageValidation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PageValidation__clinitBody() -> i64 {
     Validation__clinit();
     if jexc != 0 { return 0; }
     return 0;

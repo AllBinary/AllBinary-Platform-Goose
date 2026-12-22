@@ -24,8 +24,15 @@ var StoreFrontsRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn StoreFrontsRequestHelperFactory__sget_FACTORYNAME() -> i64 { StoreFrontsRequestHelperFactory__clinit(); return StoreFrontsRequestHelperFactory__sv_FACTORYNAME; }
 recursive fn StoreFrontsRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { StoreFrontsRequestHelperFactory__clinit(); if jexc != 0 { return 0; } StoreFrontsRequestHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn StoreFrontsRequestHelperFactory__clinit() -> i64 {
-    if jexc != 0 || StoreFrontsRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontsRequestHelperFactory__sinit == 2 { return jr_noClassDef("StoreFrontsRequestHelperFactory"); }
+    if StoreFrontsRequestHelperFactory__sinit != 0 { return 0; }
     StoreFrontsRequestHelperFactory__sinit = 1;
+    StoreFrontsRequestHelperFactory__clinitBody();
+    if jexc != 0 { StoreFrontsRequestHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontsRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     StoreFrontsRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.StoreFrontsRequestHelper");

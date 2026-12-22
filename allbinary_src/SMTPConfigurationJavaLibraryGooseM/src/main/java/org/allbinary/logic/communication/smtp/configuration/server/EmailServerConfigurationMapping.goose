@@ -19,8 +19,15 @@
 // jfield EmailServerConfigurationMapping emailServerConfigurationInterface
 var EmailServerConfigurationMapping__sinit: i64 = 0;
 recursive fn EmailServerConfigurationMapping__clinit() -> i64 {
-    if jexc != 0 || EmailServerConfigurationMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EmailServerConfigurationMapping__sinit == 2 { return jr_noClassDef("EmailServerConfigurationMapping"); }
+    if EmailServerConfigurationMapping__sinit != 0 { return 0; }
     EmailServerConfigurationMapping__sinit = 1;
+    EmailServerConfigurationMapping__clinitBody();
+    if jexc != 0 { EmailServerConfigurationMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EmailServerConfigurationMapping__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

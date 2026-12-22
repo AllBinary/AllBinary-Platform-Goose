@@ -22,8 +22,15 @@ var PathUtil__sv_instance: i64 = 0;
 recursive fn PathUtil__sget_instance() -> i64 { PathUtil__clinit(); return PathUtil__sv_instance; }
 recursive fn PathUtil__sset_instance(v: i64) -> i64 { PathUtil__clinit(); if jexc != 0 { return 0; } PathUtil__sv_instance = v; return v; }
 recursive fn PathUtil__clinit() -> i64 {
-    if jexc != 0 || PathUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PathUtil__sinit == 2 { return jr_noClassDef("PathUtil"); }
+    if PathUtil__sinit != 0 { return 0; }
     PathUtil__sinit = 1;
+    PathUtil__clinitBody();
+    if jexc != 0 { PathUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PathUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PathUtil__new_0(); if jexc != 0 { return 0; } PathUtil__sv_instance = jv; }
@@ -175,7 +182,7 @@ recursive fn PathUtil__m_adjust_1__pS(this: i64, p_path: i64) -> i64 {
         if jt(jcond_N68694) {
             return jgetf_SEPARATOR(PathUtil__uget_abPathData(this));
         }
-        let jcond_N68763: i64 = jb(jm_indexOf_1__hS(l_path, jr_str("\\")) >= 0);
+        let jcond_N68763: i64 = jb(jm_indexOf_1__hS__xString(l_path, jr_str("\\")) >= 0);
         if jexc != 0 { return 0; }
         if jt(jcond_N68763) {
             jasg(l_path, String__m_replaceChar_2(l_path, 92, jgetf_SEPARATORCHAR(PathUtil__uget_abPathData(this))));
@@ -187,7 +194,7 @@ recursive fn PathUtil__m_adjust_1__pS(this: i64, p_path: i64) -> i64 {
 recursive fn PathUtil__m_removeNameFromPath_1__pS(this: i64, p_path: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_path: i64 = p_path;
-        var l_endIndex: i64 = jm_lastIndexOf_1__hS(l_path, jgetf_SEPARATOR(PathUtil__uget_abPathData(this)));
+        var l_endIndex: i64 = jm_lastIndexOf_1__hS__xString(l_path, jgetf_SEPARATOR(PathUtil__uget_abPathData(this)));
         if jexc != 0 { return 0; }
         if jt(jb(l_endIndex < 0)) {
             jasg(l_endIndex, String__m_lastIndexOfChar_1(l_path, jgetf_SEPARATORCHAR(PathUtil__uget_filePathData(this))));
@@ -196,9 +203,9 @@ recursive fn PathUtil__m_removeNameFromPath_1__pS(this: i64, p_path: i64) -> i64
         if jt(jb(l_endIndex < 0)) {
             return AbPath__s_createAbPath_0();
         }
-        let jcond_N69182: i64 = jb(jm_length_0(l_path) == ji(l_endIndex + 1));
+        let jcond_N69186: i64 = jb(jm_length_0(l_path) == ji(l_endIndex + 1));
         if jexc != 0 { return 0; }
-        if jt(jcond_N69182) {
+        if jt(jcond_N69186) {
             return jm_removeNameFromPath_1__hS(this, jm_substring_2__hII(l_path, 0, ji(l_endIndex - 1)));
         } else {
             var l_pathWithoutName: i64 = jm_substring_2__hII(l_path, 0, l_endIndex);

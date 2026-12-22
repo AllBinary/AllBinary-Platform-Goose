@@ -30,8 +30,15 @@
 // jabstract BasicVelocityInterface addVelocityi_3
 var BasicVelocityInterface__sinit: i64 = 0;
 recursive fn BasicVelocityInterface__clinit() -> i64 {
-    if jexc != 0 || BasicVelocityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicVelocityInterface__sinit == 2 { return jr_noClassDef("BasicVelocityInterface"); }
+    if BasicVelocityInterface__sinit != 0 { return 0; }
     BasicVelocityInterface__sinit = 1;
+    BasicVelocityInterface__clinitBody();
+    if jexc != 0 { BasicVelocityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicVelocityInterface__clinitBody() -> i64 {
     return 0;
 }
 

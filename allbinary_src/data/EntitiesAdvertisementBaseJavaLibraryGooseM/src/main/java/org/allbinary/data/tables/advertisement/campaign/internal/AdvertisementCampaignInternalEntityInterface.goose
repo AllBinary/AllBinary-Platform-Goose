@@ -21,8 +21,15 @@
 // jabstract AdvertisementCampaignInternalEntityInterface update_1
 var AdvertisementCampaignInternalEntityInterface__sinit: i64 = 0;
 recursive fn AdvertisementCampaignInternalEntityInterface__clinit() -> i64 {
-    if jexc != 0 || AdvertisementCampaignInternalEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementCampaignInternalEntityInterface__sinit == 2 { return jr_noClassDef("AdvertisementCampaignInternalEntityInterface"); }
+    if AdvertisementCampaignInternalEntityInterface__sinit != 0 { return 0; }
     AdvertisementCampaignInternalEntityInterface__sinit = 1;
+    AdvertisementCampaignInternalEntityInterface__clinitBody();
+    if jexc != 0 { AdvertisementCampaignInternalEntityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementCampaignInternalEntityInterface__clinitBody() -> i64 {
     return 0;
 }
 

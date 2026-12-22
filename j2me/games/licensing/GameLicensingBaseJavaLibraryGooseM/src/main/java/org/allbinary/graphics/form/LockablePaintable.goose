@@ -19,8 +19,15 @@
 // jfield LockablePaintable animation lockedIndex
 var LockablePaintable__sinit: i64 = 0;
 recursive fn LockablePaintable__clinit() -> i64 {
-    if jexc != 0 || LockablePaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LockablePaintable__sinit == 2 { return jr_noClassDef("LockablePaintable"); }
+    if LockablePaintable__sinit != 0 { return 0; }
     LockablePaintable__sinit = 1;
+    LockablePaintable__clinitBody();
+    if jexc != 0 { LockablePaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LockablePaintable__clinitBody() -> i64 {
     ItemPaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

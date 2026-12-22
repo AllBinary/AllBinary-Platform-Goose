@@ -19,8 +19,15 @@
 // jfield Money units DEFAULT_CURRENCY
 var Money__sinit: i64 = 0;
 recursive fn Money__clinit() -> i64 {
-    if jexc != 0 || Money__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Money__sinit == 2 { return jr_noClassDef("Money"); }
+    if Money__sinit != 0 { return 0; }
     Money__sinit = 1;
+    Money__clinitBody();
+    if jexc != 0 { Money__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Money__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -122,7 +129,7 @@ recursive fn Money__m_isValid_0(this: i64) -> i64 {
 recursive fn Money__m_add_1__pO(this: i64, p_moreMoney: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_moreMoney: i64 = p_moreMoney;
-        jm_add_1__hS(this, jm_toString_0(l_moreMoney));
+        jm_add_1__hS__xString(this, jm_toString_0(l_moreMoney));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -159,9 +166,9 @@ recursive fn Money__m_convertUnitsTo_1__pS(this: i64, p_currency: i64) -> i64 {
     var l_currency: i64 = p_currency;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        let jcond_N68316: i64 = jb(jm_compareTo_1__hS(l_currency, Money__uget_DEFAULT_CURRENCY(this)) == 0);
+        let jcond_N68317: i64 = jb(jm_compareTo_1__hS__xString(l_currency, Money__uget_DEFAULT_CURRENCY(this)) == 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N68316) {
+        if jt(jcond_N68317) {
             var l_dollar: i64 = jldiv(jm_longValue_0(Money__uget_units(this)), 100);
             if jexc != 0 { return 0; }
             var l_cents: i64 = jlsub(jm_longValue_0(Money__uget_units(this)), (jlmul(l_dollar, 100)));
@@ -184,7 +191,7 @@ recursive fn Money__m_convertUsdToUnits_1__pS(this: i64, p_usDollarStr: i64) -> 
     if jexc != 0 { return 0; }
     var l_usDollarStr: i64 = p_usDollarStr;
         var l_localUnit: i64 = 0;
-        var l_index: i64 = jm_indexOf_1__hS(l_usDollarStr, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()));
+        var l_index: i64 = jm_indexOf_1__hS__xString(l_usDollarStr, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()));
         if jexc != 0 { return 0; }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }

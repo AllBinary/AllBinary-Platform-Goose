@@ -19,8 +19,15 @@
 // jfield PermissionItemsHelperFactory logUtil
 var PermissionItemsHelperFactory__sinit: i64 = 0;
 recursive fn PermissionItemsHelperFactory__clinit() -> i64 {
-    if jexc != 0 || PermissionItemsHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PermissionItemsHelperFactory__sinit == 2 { return jr_noClassDef("PermissionItemsHelperFactory"); }
+    if PermissionItemsHelperFactory__sinit != 0 { return 0; }
     PermissionItemsHelperFactory__sinit = 1;
+    PermissionItemsHelperFactory__clinitBody();
+    if jexc != 0 { PermissionItemsHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PermissionItemsHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

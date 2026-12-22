@@ -19,8 +19,15 @@
 // jfield BasicGenerator logUtil
 var BasicGenerator__sinit: i64 = 0;
 recursive fn BasicGenerator__clinit() -> i64 {
-    if jexc != 0 || BasicGenerator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicGenerator__sinit == 2 { return jr_noClassDef("BasicGenerator"); }
+    if BasicGenerator__sinit != 0 { return 0; }
     BasicGenerator__sinit = 1;
+    BasicGenerator__clinitBody();
+    if jexc != 0 { BasicGenerator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicGenerator__clinitBody() -> i64 {
     TransformInfoObjectConfigGenerator__clinit();
     if jexc != 0 { return 0; }
     return 0;

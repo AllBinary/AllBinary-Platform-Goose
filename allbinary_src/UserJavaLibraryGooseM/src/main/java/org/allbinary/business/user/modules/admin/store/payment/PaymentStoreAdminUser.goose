@@ -18,8 +18,15 @@
 // jclass PaymentStoreAdminUser extends User
 var PaymentStoreAdminUser__sinit: i64 = 0;
 recursive fn PaymentStoreAdminUser__clinit() -> i64 {
-    if jexc != 0 || PaymentStoreAdminUser__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentStoreAdminUser__sinit == 2 { return jr_noClassDef("PaymentStoreAdminUser"); }
+    if PaymentStoreAdminUser__sinit != 0 { return 0; }
     PaymentStoreAdminUser__sinit = 1;
+    PaymentStoreAdminUser__clinitBody();
+    if jexc != 0 { PaymentStoreAdminUser__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentStoreAdminUser__clinitBody() -> i64 {
     User__clinit();
     if jexc != 0 { return 0; }
     return 0;

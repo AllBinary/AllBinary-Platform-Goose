@@ -19,8 +19,15 @@
 // jfield LogConfigType name description
 var LogConfigType__sinit: i64 = 0;
 recursive fn LogConfigType__clinit() -> i64 {
-    if jexc != 0 || LogConfigType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogConfigType__sinit == 2 { return jr_noClassDef("LogConfigType"); }
+    if LogConfigType__sinit != 0 { return 0; }
     LogConfigType__sinit = 1;
+    LogConfigType__clinitBody();
+    if jexc != 0 { LogConfigType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogConfigType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

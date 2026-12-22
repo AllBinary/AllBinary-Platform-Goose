@@ -22,8 +22,15 @@ var SavedCaptureImagesWorker__sv_index: i64 = 0;
 recursive fn SavedCaptureImagesWorker__sget_index() -> i64 { SavedCaptureImagesWorker__clinit(); return SavedCaptureImagesWorker__sv_index; }
 recursive fn SavedCaptureImagesWorker__sset_index(v: i64) -> i64 { SavedCaptureImagesWorker__clinit(); if jexc != 0 { return 0; } SavedCaptureImagesWorker__sv_index = v; return v; }
 recursive fn SavedCaptureImagesWorker__clinit() -> i64 {
-    if jexc != 0 || SavedCaptureImagesWorker__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SavedCaptureImagesWorker__sinit == 2 { return jr_noClassDef("SavedCaptureImagesWorker"); }
+    if SavedCaptureImagesWorker__sinit != 0 { return 0; }
     SavedCaptureImagesWorker__sinit = 1;
+    SavedCaptureImagesWorker__clinitBody();
+    if jexc != 0 { SavedCaptureImagesWorker__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SavedCaptureImagesWorker__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -83,7 +90,7 @@ recursive fn SavedCaptureImagesWorker__m_run_0(this: i64) -> i64 {
             var l_timeHelper: i64 = TimeDelayHelper__new_1(1000);
             if jexc != 0 { break; }
             loop {
-                let jcond_N73282: i64 = jm_isRunning_0(this); if jexc != 0 || !jt(jcond_N73282) { break; }
+                let jcond_N73283: i64 = jm_isRunning_0(this); if jexc != 0 || !jt(jcond_N73283) { break; }
                 jm_setStartTimeTNT_0(l_timeHelper);
                 if jexc != 0 { break; }
                 var l_frame: i64 = Long__new_1(SavedCaptureImagesWorker__uget_index(this));
@@ -105,7 +112,7 @@ recursive fn SavedCaptureImagesWorker__m_run_0(this: i64) -> i64 {
                 let jcond_N72766: i64 = jm_isFile_0(l_file);
                 if jexc != 0 { break; }
                 if jt(jcond_N72766) {
-                    var l_bufferedImage: i64 = ImageIO__s_read_1__hO(l_file);
+                    var l_bufferedImage: i64 = ImageIO__s_read_1__hO__xFile(l_file);
                     if jexc != 0 { break; }
                     SavedCaptureImagesWorker__sset_index(jladd(SavedCaptureImagesWorker__sget_index(), 1));
                     if jexc != 0 { break; }

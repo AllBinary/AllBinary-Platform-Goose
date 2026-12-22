@@ -18,8 +18,15 @@
 // jclass DamageWeaponLayer extends WeaponLayer
 var DamageWeaponLayer__sinit: i64 = 0;
 recursive fn DamageWeaponLayer__clinit() -> i64 {
-    if jexc != 0 || DamageWeaponLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DamageWeaponLayer__sinit == 2 { return jr_noClassDef("DamageWeaponLayer"); }
+    if DamageWeaponLayer__sinit != 0 { return 0; }
     DamageWeaponLayer__sinit = 1;
+    DamageWeaponLayer__clinitBody();
+    if jexc != 0 { DamageWeaponLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DamageWeaponLayer__clinitBody() -> i64 {
     WeaponLayer__clinit();
     if jexc != 0 { return 0; }
     return 0;

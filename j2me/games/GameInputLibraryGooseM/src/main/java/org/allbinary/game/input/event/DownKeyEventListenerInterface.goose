@@ -20,8 +20,15 @@
 // jabstract DownKeyEventListenerInterface onDownKey_1
 var DownKeyEventListenerInterface__sinit: i64 = 0;
 recursive fn DownKeyEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || DownKeyEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DownKeyEventListenerInterface__sinit == 2 { return jr_noClassDef("DownKeyEventListenerInterface"); }
+    if DownKeyEventListenerInterface__sinit != 0 { return 0; }
     DownKeyEventListenerInterface__sinit = 1;
+    DownKeyEventListenerInterface__clinitBody();
+    if jexc != 0 { DownKeyEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DownKeyEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

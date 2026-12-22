@@ -21,8 +21,15 @@ var NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER: i64 = 0;
 recursive fn NotificationBuilder__sget_NULL_NOTIFICATION_BUILDER() -> i64 { NotificationBuilder__clinit(); return NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER; }
 recursive fn NotificationBuilder__sset_NULL_NOTIFICATION_BUILDER(v: i64) -> i64 { NotificationBuilder__clinit(); if jexc != 0 { return 0; } NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER = v; return v; }
 recursive fn NotificationBuilder__clinit() -> i64 {
-    if jexc != 0 || NotificationBuilder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NotificationBuilder__sinit == 2 { return jr_noClassDef("NotificationBuilder"); }
+    if NotificationBuilder__sinit != 0 { return 0; }
     NotificationBuilder__sinit = 1;
+    NotificationBuilder__clinitBody();
+    if jexc != 0 { NotificationBuilder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NotificationBuilder__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NotificationBuilder__new_0(); if jexc != 0 { return 0; } NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER = jv; }

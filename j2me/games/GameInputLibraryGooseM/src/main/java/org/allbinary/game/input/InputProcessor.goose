@@ -19,8 +19,15 @@
 // jfield InputProcessor gameInputStrings
 var InputProcessor__sinit: i64 = 0;
 recursive fn InputProcessor__clinit() -> i64 {
-    if jexc != 0 || InputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputProcessor__sinit == 2 { return jr_noClassDef("InputProcessor"); }
+    if InputProcessor__sinit != 0 { return 0; }
     InputProcessor__sinit = 1;
+    InputProcessor__clinitBody();
+    if jexc != 0 { InputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputProcessor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

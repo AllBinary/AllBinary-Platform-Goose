@@ -18,8 +18,15 @@
 // jclass NoAccelerometerSensor extends AllBinaryOrientationSensor
 var NoAccelerometerSensor__sinit: i64 = 0;
 recursive fn NoAccelerometerSensor__clinit() -> i64 {
-    if jexc != 0 || NoAccelerometerSensor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoAccelerometerSensor__sinit == 2 { return jr_noClassDef("NoAccelerometerSensor"); }
+    if NoAccelerometerSensor__sinit != 0 { return 0; }
     NoAccelerometerSensor__sinit = 1;
+    NoAccelerometerSensor__clinitBody();
+    if jexc != 0 { NoAccelerometerSensor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoAccelerometerSensor__clinitBody() -> i64 {
     AllBinaryOrientationSensor__clinit();
     if jexc != 0 { return 0; }
     return 0;

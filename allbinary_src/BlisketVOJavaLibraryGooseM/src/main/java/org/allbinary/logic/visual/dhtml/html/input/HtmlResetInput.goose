@@ -18,8 +18,15 @@
 // jclass HtmlResetInput extends Object
 var HtmlResetInput__sinit: i64 = 0;
 recursive fn HtmlResetInput__clinit() -> i64 {
-    if jexc != 0 || HtmlResetInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlResetInput__sinit == 2 { return jr_noClassDef("HtmlResetInput"); }
+    if HtmlResetInput__sinit != 0 { return 0; }
     HtmlResetInput__sinit = 1;
+    HtmlResetInput__clinitBody();
+    if jexc != 0 { HtmlResetInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlResetInput__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

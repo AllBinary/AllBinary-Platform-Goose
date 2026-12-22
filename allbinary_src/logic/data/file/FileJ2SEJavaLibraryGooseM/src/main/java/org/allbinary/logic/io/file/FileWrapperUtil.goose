@@ -18,8 +18,15 @@
 // jclass FileWrapperUtil extends Object
 var FileWrapperUtil__sinit: i64 = 0;
 recursive fn FileWrapperUtil__clinit() -> i64 {
-    if jexc != 0 || FileWrapperUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FileWrapperUtil__sinit == 2 { return jr_noClassDef("FileWrapperUtil"); }
+    if FileWrapperUtil__sinit != 0 { return 0; }
     FileWrapperUtil__sinit = 1;
+    FileWrapperUtil__clinitBody();
+    if jexc != 0 { FileWrapperUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FileWrapperUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

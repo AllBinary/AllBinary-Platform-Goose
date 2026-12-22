@@ -19,8 +19,15 @@
 // jfield BasicTopViewGeographicMapCellTypeFactory BLOCK_CELL_TYPE OFF_MAP_CELL_TYPE FLOOR_CELL_TYPE DOOR_CELL_TYPE STAIRS_UP_CELL_TYPE STAIRS_DOWN_CELL_TYPE OTHER_CELL_TYPE maxTileId
 var BasicTopViewGeographicMapCellTypeFactory__sinit: i64 = 0;
 recursive fn BasicTopViewGeographicMapCellTypeFactory__clinit() -> i64 {
-    if jexc != 0 || BasicTopViewGeographicMapCellTypeFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicTopViewGeographicMapCellTypeFactory__sinit == 2 { return jr_noClassDef("BasicTopViewGeographicMapCellTypeFactory"); }
+    if BasicTopViewGeographicMapCellTypeFactory__sinit != 0 { return 0; }
     BasicTopViewGeographicMapCellTypeFactory__sinit = 1;
+    BasicTopViewGeographicMapCellTypeFactory__clinitBody();
+    if jexc != 0 { BasicTopViewGeographicMapCellTypeFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicTopViewGeographicMapCellTypeFactory__clinitBody() -> i64 {
     GeographicMapCellTypeFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

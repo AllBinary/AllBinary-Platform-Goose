@@ -8,8 +8,15 @@ var ScreenInfo__sv_instance: i64 = 0;
 recursive fn ScreenInfo__sget_instance() -> i64 { ScreenInfo__clinit(); return ScreenInfo__sv_instance; }
 recursive fn ScreenInfo__sset_instance(v: i64) -> i64 { ScreenInfo__clinit(); if jexc != 0 { return 0; } ScreenInfo__sv_instance = v; return v; }
 recursive fn ScreenInfo__clinit() -> i64 {
-    if jexc != 0 || ScreenInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScreenInfo__sinit == 2 { return jr_noClassDef("ScreenInfo"); }
+    if ScreenInfo__sinit != 0 { return 0; }
     ScreenInfo__sinit = 1;
+    ScreenInfo__clinitBody();
+    if jexc != 0 { ScreenInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScreenInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ScreenInfo__new_0(); if jexc != 0 { return 0; } ScreenInfo__sv_instance = jv; }

@@ -18,8 +18,15 @@
 // jclass AbSqlTablePresentation extends AbSqlBasic
 var AbSqlTablePresentation__sinit: i64 = 0;
 recursive fn AbSqlTablePresentation__clinit() -> i64 {
-    if jexc != 0 || AbSqlTablePresentation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbSqlTablePresentation__sinit == 2 { return jr_noClassDef("AbSqlTablePresentation"); }
+    if AbSqlTablePresentation__sinit != 0 { return 0; }
     AbSqlTablePresentation__sinit = 1;
+    AbSqlTablePresentation__clinitBody();
+    if jexc != 0 { AbSqlTablePresentation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbSqlTablePresentation__clinitBody() -> i64 {
     AbSqlBasic__clinit();
     if jexc != 0 { return 0; }
     return 0;

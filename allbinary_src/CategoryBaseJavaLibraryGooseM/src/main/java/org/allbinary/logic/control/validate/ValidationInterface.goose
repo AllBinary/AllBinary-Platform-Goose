@@ -22,8 +22,15 @@
 // jabstract ValidationInterface validationInfo_0
 var ValidationInterface__sinit: i64 = 0;
 recursive fn ValidationInterface__clinit() -> i64 {
-    if jexc != 0 || ValidationInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ValidationInterface__sinit == 2 { return jr_noClassDef("ValidationInterface"); }
+    if ValidationInterface__sinit != 0 { return 0; }
     ValidationInterface__sinit = 1;
+    ValidationInterface__clinitBody();
+    if jexc != 0 { ValidationInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ValidationInterface__clinitBody() -> i64 {
     return 0;
 }
 

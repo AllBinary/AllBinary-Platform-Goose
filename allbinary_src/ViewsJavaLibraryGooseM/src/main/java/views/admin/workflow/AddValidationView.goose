@@ -19,8 +19,15 @@
 // jfield AddValidationView logUtil abeClientInformation
 var AddValidationView__sinit: i64 = 0;
 recursive fn AddValidationView__clinit() -> i64 {
-    if jexc != 0 || AddValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AddValidationView__sinit == 2 { return jr_noClassDef("AddValidationView"); }
+    if AddValidationView__sinit != 0 { return 0; }
     AddValidationView__sinit = 1;
+    AddValidationView__clinitBody();
+    if jexc != 0 { AddValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AddValidationView__clinitBody() -> i64 {
     WorkFlowView__clinit();
     if jexc != 0 { return 0; }
     return 0;

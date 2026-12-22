@@ -21,8 +21,15 @@ var MusicThreadPool__sv_THREAD_POOL: i64 = 0;
 recursive fn MusicThreadPool__sget_THREAD_POOL() -> i64 { MusicThreadPool__clinit(); return MusicThreadPool__sv_THREAD_POOL; }
 recursive fn MusicThreadPool__sset_THREAD_POOL(v: i64) -> i64 { MusicThreadPool__clinit(); if jexc != 0 { return 0; } MusicThreadPool__sv_THREAD_POOL = v; return v; }
 recursive fn MusicThreadPool__clinit() -> i64 {
-    if jexc != 0 || MusicThreadPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MusicThreadPool__sinit == 2 { return jr_noClassDef("MusicThreadPool"); }
+    if MusicThreadPool__sinit != 0 { return 0; }
     MusicThreadPool__sinit = 1;
+    MusicThreadPool__clinitBody();
+    if jexc != 0 { MusicThreadPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MusicThreadPool__clinitBody() -> i64 {
     ThreadPool__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ThreadPool__new_3(jr_str("Music"), 2, ThreadPool__sget_NORMAL_PRIORITY()); if jexc != 0 { return 0; } MusicThreadPool__sv_THREAD_POOL = jv; }

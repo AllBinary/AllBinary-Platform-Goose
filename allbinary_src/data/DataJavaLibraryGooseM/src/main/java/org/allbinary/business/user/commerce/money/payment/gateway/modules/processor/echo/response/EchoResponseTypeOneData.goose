@@ -21,8 +21,15 @@ var EchoResponseTypeOneData__sv_NAME: i64 = 0;
 recursive fn EchoResponseTypeOneData__sget_NAME() -> i64 { EchoResponseTypeOneData__clinit(); return EchoResponseTypeOneData__sv_NAME; }
 recursive fn EchoResponseTypeOneData__sset_NAME(v: i64) -> i64 { EchoResponseTypeOneData__clinit(); if jexc != 0 { return 0; } EchoResponseTypeOneData__sv_NAME = v; return v; }
 recursive fn EchoResponseTypeOneData__clinit() -> i64 {
-    if jexc != 0 || EchoResponseTypeOneData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EchoResponseTypeOneData__sinit == 2 { return jr_noClassDef("EchoResponseTypeOneData"); }
+    if EchoResponseTypeOneData__sinit != 0 { return 0; }
     EchoResponseTypeOneData__sinit = 1;
+    EchoResponseTypeOneData__clinitBody();
+    if jexc != 0 { EchoResponseTypeOneData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EchoResponseTypeOneData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     EchoResponseTypeOneData__sv_NAME = jr_str("ECHOTYPE1");

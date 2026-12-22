@@ -19,8 +19,15 @@
 // jfield AdminConfigurationHelperFactory logUtil
 var AdminConfigurationHelperFactory__sinit: i64 = 0;
 recursive fn AdminConfigurationHelperFactory__clinit() -> i64 {
-    if jexc != 0 || AdminConfigurationHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdminConfigurationHelperFactory__sinit == 2 { return jr_noClassDef("AdminConfigurationHelperFactory"); }
+    if AdminConfigurationHelperFactory__sinit != 0 { return 0; }
     AdminConfigurationHelperFactory__sinit = 1;
+    AdminConfigurationHelperFactory__clinitBody();
+    if jexc != 0 { AdminConfigurationHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdminConfigurationHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

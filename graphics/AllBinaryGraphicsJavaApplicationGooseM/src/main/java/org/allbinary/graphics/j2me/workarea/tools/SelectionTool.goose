@@ -22,8 +22,15 @@ var SelectionTool__sv_NAME: i64 = 0;
 recursive fn SelectionTool__sget_NAME() -> i64 { SelectionTool__clinit(); return SelectionTool__sv_NAME; }
 recursive fn SelectionTool__sset_NAME(v: i64) -> i64 { SelectionTool__clinit(); if jexc != 0 { return 0; } SelectionTool__sv_NAME = v; return v; }
 recursive fn SelectionTool__clinit() -> i64 {
-    if jexc != 0 || SelectionTool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SelectionTool__sinit == 2 { return jr_noClassDef("SelectionTool"); }
+    if SelectionTool__sinit != 0 { return 0; }
     SelectionTool__sinit = 1;
+    SelectionTool__clinitBody();
+    if jexc != 0 { SelectionTool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SelectionTool__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     SelectionTool__sv_NAME = jr_str("Selection Tool");
@@ -152,21 +159,21 @@ recursive fn SelectionTool__m_makeSelection_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78400 = true;
+            var jfirst_N78402 = true;
             loop {
-                if !jfirst_N78400 {
+                if !jfirst_N78402 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78400 = false;
+                jfirst_N78402 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_item: i64 = jm_get_1__hO(l_hashMap, jr_aget(l_graphicItemArray, l_index));
             if jexc != 0 { break; }
-            let jcond_N78501: i64 = jb(jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0());
+            let jcond_N78503: i64 = jb(jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0());
             if jexc != 0 { break; }
-            if jt(jcond_N78501) {
-                let jcond_N78553: i64 = RectangleCollisionPointUtil__s_allPointsInsideCell_7__hIIIIOII(l_xRect, l_yRect, l_xRect2, l_yRect2, jm_getPoints_0(jm_getPointsInterface_0(l_item)), jm_getXPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)), jm_getYPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)));
+            if jt(jcond_N78503) {
+                let jcond_N78555: i64 = RectangleCollisionPointUtil__s_allPointsInsideCell_7__hIIIIOII(l_xRect, l_yRect, l_xRect2, l_yRect2, jm_getPoints_0(jm_getPointsInterface_0(l_item)), jm_getXPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)), jm_getYPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)));
                 if jexc != 0 { break; }
-                if jt(jcond_N78553) {
+                if jt(jcond_N78555) {
                     jm_setColor_1__hO(l_item, Color__sget_YELLOW());
                     if jexc != 0 { break; }
                     jm_activate_0(l_item);
@@ -319,9 +326,9 @@ recursive fn SelectionTool__m_mouseDragged_3__pOII(this: i64, p_mouseEvent: i64,
 recursive fn SelectionTool__m_keyPressed_1__pO(this: i64, p_keyEvent: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_keyEvent: i64 = p_keyEvent;
-        let jcond_N81407: i64 = jb(jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent));
+        let jcond_N81411: i64 = jb(jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent));
         if jexc != 0 { return 0; }
-        if jt(jcond_N81407) {
+        if jt(jcond_N81411) {
             SelectionTool__uset_controlIdDown(this, 1);
         }
     return 0;
@@ -329,9 +336,9 @@ recursive fn SelectionTool__m_keyPressed_1__pO(this: i64, p_keyEvent: i64) -> i6
 recursive fn SelectionTool__m_keyReleased_1__pO(this: i64, p_keyEvent: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_keyEvent: i64 = p_keyEvent;
-        let jcond_N81536: i64 = jb(jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent));
+        let jcond_N81540: i64 = jb(jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent));
         if jexc != 0 { return 0; }
-        if jt(jcond_N81536) {
+        if jt(jcond_N81540) {
             SelectionTool__uset_controlIdDown(this, 0);
         }
     return 0;

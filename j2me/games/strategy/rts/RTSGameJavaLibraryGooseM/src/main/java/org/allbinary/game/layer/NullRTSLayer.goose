@@ -21,8 +21,15 @@ var NullRTSLayer__sv_NULL_RTS_LAYER: i64 = 0;
 recursive fn NullRTSLayer__sget_NULL_RTS_LAYER() -> i64 { NullRTSLayer__clinit(); return NullRTSLayer__sv_NULL_RTS_LAYER; }
 recursive fn NullRTSLayer__sset_NULL_RTS_LAYER(v: i64) -> i64 { NullRTSLayer__clinit(); if jexc != 0 { return 0; } NullRTSLayer__sv_NULL_RTS_LAYER = v; return v; }
 recursive fn NullRTSLayer__clinit() -> i64 {
-    if jexc != 0 || NullRTSLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullRTSLayer__sinit == 2 { return jr_noClassDef("NullRTSLayer"); }
+    if NullRTSLayer__sinit != 0 { return 0; }
     NullRTSLayer__sinit = 1;
+    NullRTSLayer__clinitBody();
+    if jexc != 0 { NullRTSLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullRTSLayer__clinitBody() -> i64 {
     NullPathFindingLayer__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullRTSLayer__new_0(); if jexc != 0 { return 0; } NullRTSLayer__sv_NULL_RTS_LAYER = jv; }

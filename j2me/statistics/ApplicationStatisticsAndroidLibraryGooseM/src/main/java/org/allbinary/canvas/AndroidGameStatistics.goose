@@ -19,8 +19,15 @@
 // jfield AndroidGameStatistics view totalOnDraws ANDROID_STRING_ARRAY TOTAL_ONDRAWS ONDRAWS_RATE
 var AndroidGameStatistics__sinit: i64 = 0;
 recursive fn AndroidGameStatistics__clinit() -> i64 {
-    if jexc != 0 || AndroidGameStatistics__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidGameStatistics__sinit == 2 { return jr_noClassDef("AndroidGameStatistics"); }
+    if AndroidGameStatistics__sinit != 0 { return 0; }
     AndroidGameStatistics__sinit = 1;
+    AndroidGameStatistics__clinitBody();
+    if jexc != 0 { AndroidGameStatistics__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidGameStatistics__clinitBody() -> i64 {
     BaseGameStatistics__clinit();
     if jexc != 0 { return 0; }
     return 0;

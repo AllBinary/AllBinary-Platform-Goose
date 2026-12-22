@@ -19,8 +19,15 @@
 // jfield AffiliateSalesEntity logUtil tableName
 var AffiliateSalesEntity__sinit: i64 = 0;
 recursive fn AffiliateSalesEntity__clinit() -> i64 {
-    if jexc != 0 || AffiliateSalesEntity__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AffiliateSalesEntity__sinit == 2 { return jr_noClassDef("AffiliateSalesEntity"); }
+    if AffiliateSalesEntity__sinit != 0 { return 0; }
     AffiliateSalesEntity__sinit = 1;
+    AffiliateSalesEntity__clinitBody();
+    if jexc != 0 { AffiliateSalesEntity__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AffiliateSalesEntity__clinitBody() -> i64 {
     AbSqlBean__clinit();
     if jexc != 0 { return 0; }
     return 0;

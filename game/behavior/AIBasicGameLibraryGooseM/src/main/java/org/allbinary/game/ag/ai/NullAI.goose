@@ -18,8 +18,15 @@
 // jclass NullAI extends ArtificialIntelligence
 var NullAI__sinit: i64 = 0;
 recursive fn NullAI__clinit() -> i64 {
-    if jexc != 0 || NullAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullAI__sinit == 2 { return jr_noClassDef("NullAI"); }
+    if NullAI__sinit != 0 { return 0; }
     NullAI__sinit = 1;
+    NullAI__clinitBody();
+    if jexc != 0 { NullAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullAI__clinitBody() -> i64 {
     ArtificialIntelligence__clinit();
     if jexc != 0 { return 0; }
     return 0;

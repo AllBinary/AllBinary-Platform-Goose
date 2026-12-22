@@ -19,8 +19,15 @@
 // jfield InventoryRequestHelper logUtil basicItemData itemInterface
 var InventoryRequestHelper__sinit: i64 = 0;
 recursive fn InventoryRequestHelper__clinit() -> i64 {
-    if jexc != 0 || InventoryRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InventoryRequestHelper__sinit == 2 { return jr_noClassDef("InventoryRequestHelper"); }
+    if InventoryRequestHelper__sinit != 0 { return 0; }
     InventoryRequestHelper__sinit = 1;
+    InventoryRequestHelper__clinitBody();
+    if jexc != 0 { InventoryRequestHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InventoryRequestHelper__clinitBody() -> i64 {
     ModifyTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

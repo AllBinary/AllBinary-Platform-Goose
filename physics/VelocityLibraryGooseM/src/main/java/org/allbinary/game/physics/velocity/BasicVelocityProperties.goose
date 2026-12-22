@@ -19,8 +19,15 @@
 // jfield BasicVelocityProperties logUtil velocityXBasicDecimal velocityYBasicDecimal velocityZBasicDecimal axisMathVectorUtil directionUtil
 var BasicVelocityProperties__sinit: i64 = 0;
 recursive fn BasicVelocityProperties__clinit() -> i64 {
-    if jexc != 0 || BasicVelocityProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicVelocityProperties__sinit == 2 { return jr_noClassDef("BasicVelocityProperties"); }
+    if BasicVelocityProperties__sinit != 0 { return 0; }
     BasicVelocityProperties__sinit = 1;
+    BasicVelocityProperties__clinitBody();
+    if jexc != 0 { BasicVelocityProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicVelocityProperties__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

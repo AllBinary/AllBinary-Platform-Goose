@@ -19,8 +19,15 @@
 // jfield CaptionAnimation animationInterface overlayAnimationInterface captionDx captionDy dx dy
 var CaptionAnimation__sinit: i64 = 0;
 recursive fn CaptionAnimation__clinit() -> i64 {
-    if jexc != 0 || CaptionAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CaptionAnimation__sinit == 2 { return jr_noClassDef("CaptionAnimation"); }
+    if CaptionAnimation__sinit != 0 { return 0; }
     CaptionAnimation__sinit = 1;
+    CaptionAnimation__clinitBody();
+    if jexc != 0 { CaptionAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CaptionAnimation__clinitBody() -> i64 {
     Animation__clinit();
     if jexc != 0 { return 0; }
     return 0;

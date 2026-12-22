@@ -19,8 +19,15 @@
 // jfield MultiKeyPressesAI toggleTimeHelper gameTickTimeDelayHelper
 var MultiKeyPressesAI__sinit: i64 = 0;
 recursive fn MultiKeyPressesAI__clinit() -> i64 {
-    if jexc != 0 || MultiKeyPressesAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MultiKeyPressesAI__sinit == 2 { return jr_noClassDef("MultiKeyPressesAI"); }
+    if MultiKeyPressesAI__sinit != 0 { return 0; }
     MultiKeyPressesAI__sinit = 1;
+    MultiKeyPressesAI__clinitBody();
+    if jexc != 0 { MultiKeyPressesAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MultiKeyPressesAI__clinitBody() -> i64 {
     KeyPressesAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

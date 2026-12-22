@@ -4,8 +4,15 @@
 // jclass CustomDisplayable extends Object
 var CustomDisplayable__sinit: i64 = 0;
 recursive fn CustomDisplayable__clinit() -> i64 {
-    if jexc != 0 || CustomDisplayable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomDisplayable__sinit == 2 { return jr_noClassDef("CustomDisplayable"); }
+    if CustomDisplayable__sinit != 0 { return 0; }
     CustomDisplayable__sinit = 1;
+    CustomDisplayable__clinitBody();
+    if jexc != 0 { CustomDisplayable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomDisplayable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield LicenseType name
 var LicenseType__sinit: i64 = 0;
 recursive fn LicenseType__clinit() -> i64 {
-    if jexc != 0 || LicenseType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LicenseType__sinit == 2 { return jr_noClassDef("LicenseType"); }
+    if LicenseType__sinit != 0 { return 0; }
     LicenseType__sinit = 1;
+    LicenseType__clinitBody();
+    if jexc != 0 { LicenseType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LicenseType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

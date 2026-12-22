@@ -34,8 +34,15 @@ var GenericProfileDataWorkerType__sv_MOTION: i64 = 0;
 recursive fn GenericProfileDataWorkerType__sget_MOTION() -> i64 { GenericProfileDataWorkerType__clinit(); return GenericProfileDataWorkerType__sv_MOTION; }
 recursive fn GenericProfileDataWorkerType__sset_MOTION(v: i64) -> i64 { GenericProfileDataWorkerType__clinit(); if jexc != 0 { return 0; } GenericProfileDataWorkerType__sv_MOTION = v; return v; }
 recursive fn GenericProfileDataWorkerType__clinit() -> i64 {
-    if jexc != 0 || GenericProfileDataWorkerType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericProfileDataWorkerType__sinit == 2 { return jr_noClassDef("GenericProfileDataWorkerType"); }
+    if GenericProfileDataWorkerType__sinit != 0 { return 0; }
     GenericProfileDataWorkerType__sinit = 1;
+    GenericProfileDataWorkerType__clinitBody();
+    if jexc != 0 { GenericProfileDataWorkerType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericProfileDataWorkerType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } GenericProfileDataWorkerType__sv_hashMap = jv; }

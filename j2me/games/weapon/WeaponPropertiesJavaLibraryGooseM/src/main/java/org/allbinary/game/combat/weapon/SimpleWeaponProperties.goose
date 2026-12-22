@@ -19,8 +19,15 @@
 // jfield SimpleWeaponProperties damage dissipation range
 var SimpleWeaponProperties__sinit: i64 = 0;
 recursive fn SimpleWeaponProperties__clinit() -> i64 {
-    if jexc != 0 || SimpleWeaponProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SimpleWeaponProperties__sinit == 2 { return jr_noClassDef("SimpleWeaponProperties"); }
+    if SimpleWeaponProperties__sinit != 0 { return 0; }
     SimpleWeaponProperties__sinit = 1;
+    SimpleWeaponProperties__clinitBody();
+    if jexc != 0 { SimpleWeaponProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SimpleWeaponProperties__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

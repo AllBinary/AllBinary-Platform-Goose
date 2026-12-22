@@ -28,8 +28,15 @@ var GameMode__sv_CLIENT: i64 = 0;
 recursive fn GameMode__sget_CLIENT() -> i64 { GameMode__clinit(); return GameMode__sv_CLIENT; }
 recursive fn GameMode__sset_CLIENT(v: i64) -> i64 { GameMode__clinit(); if jexc != 0 { return 0; } GameMode__sv_CLIENT = v; return v; }
 recursive fn GameMode__clinit() -> i64 {
-    if jexc != 0 || GameMode__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameMode__sinit == 2 { return jr_noClassDef("GameMode"); }
+    if GameMode__sinit != 0 { return 0; }
     GameMode__sinit = 1;
+    GameMode__clinitBody();
+    if jexc != 0 { GameMode__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameMode__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GameMode__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())); if jexc != 0 { return 0; } GameMode__sv_NONE = jv; }

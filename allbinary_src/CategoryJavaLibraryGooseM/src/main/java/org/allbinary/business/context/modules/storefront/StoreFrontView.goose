@@ -19,8 +19,15 @@
 // jfield StoreFrontView logUtil storeFrontInterface
 var StoreFrontView__sinit: i64 = 0;
 recursive fn StoreFrontView__clinit() -> i64 {
-    if jexc != 0 || StoreFrontView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontView__sinit == 2 { return jr_noClassDef("StoreFrontView"); }
+    if StoreFrontView__sinit != 0 { return 0; }
     StoreFrontView__sinit = 1;
+    StoreFrontView__clinitBody();
+    if jexc != 0 { StoreFrontView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -73,7 +80,7 @@ recursive fn StoreFrontView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i6
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, BasketData__sget_NAME(), jm_getBasketName_0(StoreFrontView__uget_storeFrontInterface(this)));
         if jexc != 0 { return 0; }
-        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(l_storeFrontData), l_hashMap);
+        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(l_storeFrontData), l_hashMap);
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

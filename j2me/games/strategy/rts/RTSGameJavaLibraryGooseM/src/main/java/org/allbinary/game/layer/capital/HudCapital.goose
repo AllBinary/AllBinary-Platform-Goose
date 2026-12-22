@@ -19,8 +19,15 @@
 // jfield HudCapital capitalGraphic
 var HudCapital__sinit: i64 = 0;
 recursive fn HudCapital__clinit() -> i64 {
-    if jexc != 0 || HudCapital__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HudCapital__sinit == 2 { return jr_noClassDef("HudCapital"); }
+    if HudCapital__sinit != 0 { return 0; }
     HudCapital__sinit = 1;
+    HudCapital__clinitBody();
+    if jexc != 0 { HudCapital__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HudCapital__clinitBody() -> i64 {
     Capital__clinit();
     if jexc != 0 { return 0; }
     return 0;

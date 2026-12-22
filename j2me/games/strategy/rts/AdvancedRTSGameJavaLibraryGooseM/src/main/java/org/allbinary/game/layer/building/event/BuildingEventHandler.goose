@@ -21,8 +21,15 @@ var BuildingEventHandler__sv_eventHandler: i64 = 0;
 recursive fn BuildingEventHandler__sget_eventHandler() -> i64 { BuildingEventHandler__clinit(); return BuildingEventHandler__sv_eventHandler; }
 recursive fn BuildingEventHandler__sset_eventHandler(v: i64) -> i64 { BuildingEventHandler__clinit(); if jexc != 0 { return 0; } BuildingEventHandler__sv_eventHandler = v; return v; }
 recursive fn BuildingEventHandler__clinit() -> i64 {
-    if jexc != 0 || BuildingEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BuildingEventHandler__sinit == 2 { return jr_noClassDef("BuildingEventHandler"); }
+    if BuildingEventHandler__sinit != 0 { return 0; }
     BuildingEventHandler__sinit = 1;
+    BuildingEventHandler__clinitBody();
+    if jexc != 0 { BuildingEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BuildingEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BuildingEventHandler__new_0(); if jexc != 0 { return 0; } BuildingEventHandler__sv_eventHandler = jv; }

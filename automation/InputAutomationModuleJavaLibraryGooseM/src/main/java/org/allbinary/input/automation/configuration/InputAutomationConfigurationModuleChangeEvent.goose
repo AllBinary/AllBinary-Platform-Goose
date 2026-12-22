@@ -19,8 +19,15 @@
 // jfield InputAutomationConfigurationModuleChangeEvent inputAutomationModuleConfiguration
 var InputAutomationConfigurationModuleChangeEvent__sinit: i64 = 0;
 recursive fn InputAutomationConfigurationModuleChangeEvent__clinit() -> i64 {
-    if jexc != 0 || InputAutomationConfigurationModuleChangeEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationConfigurationModuleChangeEvent__sinit == 2 { return jr_noClassDef("InputAutomationConfigurationModuleChangeEvent"); }
+    if InputAutomationConfigurationModuleChangeEvent__sinit != 0 { return 0; }
     InputAutomationConfigurationModuleChangeEvent__sinit = 1;
+    InputAutomationConfigurationModuleChangeEvent__clinitBody();
+    if jexc != 0 { InputAutomationConfigurationModuleChangeEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationConfigurationModuleChangeEvent__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

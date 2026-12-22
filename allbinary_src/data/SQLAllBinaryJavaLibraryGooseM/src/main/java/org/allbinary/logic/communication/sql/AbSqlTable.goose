@@ -19,8 +19,15 @@
 // jfield AbSqlTable logUtil tableName METHOD_CREATED_TABLE METHOD_DROP_TABLE TABLE_CREATION_SUCCESS DROPPED_SUCCESS
 var AbSqlTable__sinit: i64 = 0;
 recursive fn AbSqlTable__clinit() -> i64 {
-    if jexc != 0 || AbSqlTable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbSqlTable__sinit == 2 { return jr_noClassDef("AbSqlTable"); }
+    if AbSqlTable__sinit != 0 { return 0; }
     AbSqlTable__sinit = 1;
+    AbSqlTable__clinitBody();
+    if jexc != 0 { AbSqlTable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbSqlTable__clinitBody() -> i64 {
     AbSqlBasic__clinit();
     if jexc != 0 { return 0; }
     return 0;

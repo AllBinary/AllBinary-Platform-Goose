@@ -19,8 +19,15 @@
 // jfield DirectoryOrIncludeFileExtensionBooleanFileVisitor includesString
 var DirectoryOrIncludeFileExtensionBooleanFileVisitor__sinit: i64 = 0;
 recursive fn DirectoryOrIncludeFileExtensionBooleanFileVisitor__clinit() -> i64 {
-    if jexc != 0 || DirectoryOrIncludeFileExtensionBooleanFileVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DirectoryOrIncludeFileExtensionBooleanFileVisitor__sinit == 2 { return jr_noClassDef("DirectoryOrIncludeFileExtensionBooleanFileVisitor"); }
+    if DirectoryOrIncludeFileExtensionBooleanFileVisitor__sinit != 0 { return 0; }
     DirectoryOrIncludeFileExtensionBooleanFileVisitor__sinit = 1;
+    DirectoryOrIncludeFileExtensionBooleanFileVisitor__clinitBody();
+    if jexc != 0 { DirectoryOrIncludeFileExtensionBooleanFileVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DirectoryOrIncludeFileExtensionBooleanFileVisitor__clinitBody() -> i64 {
     IncludeFileExtensionsBooleanFileVisitor__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -73,10 +80,10 @@ recursive fn DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO(th
         if jt(jcond_N68056) {
             return Boolean__s_valueOf_1(1);
         }
-        let jcond_N68109: i64 = jb(jt(jb(DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this) == 0)) || jt(jb(jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this)) >= 0)));
+        let jcond_N68109: i64 = jb(jt(jb(DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this) == 0)) || jt(jb(jm_indexOf_1__hS__xString(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this)) >= 0)));
         if jexc != 0 { return 0; }
         if jt(jcond_N68109) {
-            return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this, l_file);
+            return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file);
         } else {
             return Boolean__s_valueOf_1(0);
         }

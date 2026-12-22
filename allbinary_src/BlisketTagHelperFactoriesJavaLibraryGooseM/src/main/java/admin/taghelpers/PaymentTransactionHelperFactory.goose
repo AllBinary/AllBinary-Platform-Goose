@@ -19,8 +19,15 @@
 // jfield PaymentTransactionHelperFactory logUtil
 var PaymentTransactionHelperFactory__sinit: i64 = 0;
 recursive fn PaymentTransactionHelperFactory__clinit() -> i64 {
-    if jexc != 0 || PaymentTransactionHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentTransactionHelperFactory__sinit == 2 { return jr_noClassDef("PaymentTransactionHelperFactory"); }
+    if PaymentTransactionHelperFactory__sinit != 0 { return 0; }
     PaymentTransactionHelperFactory__sinit = 1;
+    PaymentTransactionHelperFactory__clinitBody();
+    if jexc != 0 { PaymentTransactionHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentTransactionHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

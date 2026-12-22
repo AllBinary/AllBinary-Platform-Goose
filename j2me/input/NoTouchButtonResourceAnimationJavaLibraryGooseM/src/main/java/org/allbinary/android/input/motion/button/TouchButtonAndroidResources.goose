@@ -18,8 +18,15 @@
 // jclass TouchButtonAndroidResources extends Init
 var TouchButtonAndroidResources__sinit: i64 = 0;
 recursive fn TouchButtonAndroidResources__clinit() -> i64 {
-    if jexc != 0 || TouchButtonAndroidResources__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButtonAndroidResources__sinit == 2 { return jr_noClassDef("TouchButtonAndroidResources"); }
+    if TouchButtonAndroidResources__sinit != 0 { return 0; }
     TouchButtonAndroidResources__sinit = 1;
+    TouchButtonAndroidResources__clinitBody();
+    if jexc != 0 { TouchButtonAndroidResources__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButtonAndroidResources__clinitBody() -> i64 {
     Init__clinit();
     if jexc != 0 { return 0; }
     return 0;

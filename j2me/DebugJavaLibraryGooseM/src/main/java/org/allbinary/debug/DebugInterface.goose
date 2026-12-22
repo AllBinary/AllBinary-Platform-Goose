@@ -23,8 +23,15 @@
 // jabstract DebugInterface isRunning_0
 var DebugInterface__sinit: i64 = 0;
 recursive fn DebugInterface__clinit() -> i64 {
-    if jexc != 0 || DebugInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DebugInterface__sinit == 2 { return jr_noClassDef("DebugInterface"); }
+    if DebugInterface__sinit != 0 { return 0; }
     DebugInterface__sinit = 1;
+    DebugInterface__clinitBody();
+    if jexc != 0 { DebugInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DebugInterface__clinitBody() -> i64 {
     return 0;
 }
 

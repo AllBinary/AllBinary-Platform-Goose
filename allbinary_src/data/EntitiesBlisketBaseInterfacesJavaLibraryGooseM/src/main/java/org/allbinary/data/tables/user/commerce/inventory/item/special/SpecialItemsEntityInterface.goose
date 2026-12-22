@@ -21,8 +21,15 @@
 // jabstract SpecialItemsEntityInterface update_1
 var SpecialItemsEntityInterface__sinit: i64 = 0;
 recursive fn SpecialItemsEntityInterface__clinit() -> i64 {
-    if jexc != 0 || SpecialItemsEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialItemsEntityInterface__sinit == 2 { return jr_noClassDef("SpecialItemsEntityInterface"); }
+    if SpecialItemsEntityInterface__sinit != 0 { return 0; }
     SpecialItemsEntityInterface__sinit = 1;
+    SpecialItemsEntityInterface__clinitBody();
+    if jexc != 0 { SpecialItemsEntityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialItemsEntityInterface__clinitBody() -> i64 {
     return 0;
 }
 

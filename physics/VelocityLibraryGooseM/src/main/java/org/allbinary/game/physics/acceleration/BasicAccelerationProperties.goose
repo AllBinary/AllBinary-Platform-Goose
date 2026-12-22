@@ -19,8 +19,15 @@
 // jfield BasicAccelerationProperties forward reverse
 var BasicAccelerationProperties__sinit: i64 = 0;
 recursive fn BasicAccelerationProperties__clinit() -> i64 {
-    if jexc != 0 || BasicAccelerationProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicAccelerationProperties__sinit == 2 { return jr_noClassDef("BasicAccelerationProperties"); }
+    if BasicAccelerationProperties__sinit != 0 { return 0; }
     BasicAccelerationProperties__sinit = 1;
+    BasicAccelerationProperties__clinitBody();
+    if jexc != 0 { BasicAccelerationProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicAccelerationProperties__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jabstract DirectionCompositeInterface getDirection_0
 var DirectionCompositeInterface__sinit: i64 = 0;
 recursive fn DirectionCompositeInterface__clinit() -> i64 {
-    if jexc != 0 || DirectionCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DirectionCompositeInterface__sinit == 2 { return jr_noClassDef("DirectionCompositeInterface"); }
+    if DirectionCompositeInterface__sinit != 0 { return 0; }
     DirectionCompositeInterface__sinit = 1;
+    DirectionCompositeInterface__clinitBody();
+    if jexc != 0 { DirectionCompositeInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DirectionCompositeInterface__clinitBody() -> i64 {
     return 0;
 }
 

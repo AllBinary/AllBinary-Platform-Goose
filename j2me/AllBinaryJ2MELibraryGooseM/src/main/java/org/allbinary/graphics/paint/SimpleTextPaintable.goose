@@ -19,8 +19,15 @@
 // jfield SimpleTextPaintable displayInfoSingleton updateMyFontProcessor myFontProcessor text basicColor topScoresWidth fontHeight anchor
 var SimpleTextPaintable__sinit: i64 = 0;
 recursive fn SimpleTextPaintable__clinit() -> i64 {
-    if jexc != 0 || SimpleTextPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SimpleTextPaintable__sinit == 2 { return jr_noClassDef("SimpleTextPaintable"); }
+    if SimpleTextPaintable__sinit != 0 { return 0; }
     SimpleTextPaintable__sinit = 1;
+    SimpleTextPaintable__clinitBody();
+    if jexc != 0 { SimpleTextPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SimpleTextPaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

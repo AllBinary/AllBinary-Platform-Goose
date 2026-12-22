@@ -19,8 +19,15 @@
 // jfield InputAutomationModuleServiceFactory logUtil commonStrings inputAutomationModuleInterfaceArray
 var InputAutomationModuleServiceFactory__sinit: i64 = 0;
 recursive fn InputAutomationModuleServiceFactory__clinit() -> i64 {
-    if jexc != 0 || InputAutomationModuleServiceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationModuleServiceFactory__sinit == 2 { return jr_noClassDef("InputAutomationModuleServiceFactory"); }
+    if InputAutomationModuleServiceFactory__sinit != 0 { return 0; }
     InputAutomationModuleServiceFactory__sinit = 1;
+    InputAutomationModuleServiceFactory__clinitBody();
+    if jexc != 0 { InputAutomationModuleServiceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationModuleServiceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

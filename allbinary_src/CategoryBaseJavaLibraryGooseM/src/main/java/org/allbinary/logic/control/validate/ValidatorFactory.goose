@@ -18,8 +18,15 @@
 // jclass ValidatorFactory extends Object
 var ValidatorFactory__sinit: i64 = 0;
 recursive fn ValidatorFactory__clinit() -> i64 {
-    if jexc != 0 || ValidatorFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ValidatorFactory__sinit == 2 { return jr_noClassDef("ValidatorFactory"); }
+    if ValidatorFactory__sinit != 0 { return 0; }
     ValidatorFactory__sinit = 1;
+    ValidatorFactory__clinitBody();
+    if jexc != 0 { ValidatorFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ValidatorFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield SpeedTechnology level maxLevel
 var SpeedTechnology__sinit: i64 = 0;
 recursive fn SpeedTechnology__clinit() -> i64 {
-    if jexc != 0 || SpeedTechnology__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpeedTechnology__sinit == 2 { return jr_noClassDef("SpeedTechnology"); }
+    if SpeedTechnology__sinit != 0 { return 0; }
     SpeedTechnology__sinit = 1;
+    SpeedTechnology__clinitBody();
+    if jexc != 0 { SpeedTechnology__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpeedTechnology__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

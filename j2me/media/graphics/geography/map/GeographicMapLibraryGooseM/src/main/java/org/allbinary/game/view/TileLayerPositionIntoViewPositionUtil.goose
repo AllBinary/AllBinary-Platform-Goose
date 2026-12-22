@@ -18,8 +18,15 @@
 // jclass TileLayerPositionIntoViewPositionUtil extends Object
 var TileLayerPositionIntoViewPositionUtil__sinit: i64 = 0;
 recursive fn TileLayerPositionIntoViewPositionUtil__clinit() -> i64 {
-    if jexc != 0 || TileLayerPositionIntoViewPositionUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TileLayerPositionIntoViewPositionUtil__sinit == 2 { return jr_noClassDef("TileLayerPositionIntoViewPositionUtil"); }
+    if TileLayerPositionIntoViewPositionUtil__sinit != 0 { return 0; }
     TileLayerPositionIntoViewPositionUtil__sinit = 1;
+    TileLayerPositionIntoViewPositionUtil__clinitBody();
+    if jexc != 0 { TileLayerPositionIntoViewPositionUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TileLayerPositionIntoViewPositionUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

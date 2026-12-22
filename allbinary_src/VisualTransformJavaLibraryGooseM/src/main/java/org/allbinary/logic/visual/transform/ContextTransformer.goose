@@ -18,8 +18,15 @@
 // jclass ContextTransformer extends BasicTransformer
 var ContextTransformer__sinit: i64 = 0;
 recursive fn ContextTransformer__clinit() -> i64 {
-    if jexc != 0 || ContextTransformer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ContextTransformer__sinit == 2 { return jr_noClassDef("ContextTransformer"); }
+    if ContextTransformer__sinit != 0 { return 0; }
     ContextTransformer__sinit = 1;
+    ContextTransformer__clinitBody();
+    if jexc != 0 { ContextTransformer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ContextTransformer__clinitBody() -> i64 {
     BasicTransformer__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -22,8 +22,15 @@ var BasicGeographicMapUtil__sv_instance: i64 = 0;
 recursive fn BasicGeographicMapUtil__sget_instance() -> i64 { BasicGeographicMapUtil__clinit(); return BasicGeographicMapUtil__sv_instance; }
 recursive fn BasicGeographicMapUtil__sset_instance(v: i64) -> i64 { BasicGeographicMapUtil__clinit(); if jexc != 0 { return 0; } BasicGeographicMapUtil__sv_instance = v; return v; }
 recursive fn BasicGeographicMapUtil__clinit() -> i64 {
-    if jexc != 0 || BasicGeographicMapUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicGeographicMapUtil__sinit == 2 { return jr_noClassDef("BasicGeographicMapUtil"); }
+    if BasicGeographicMapUtil__sinit != 0 { return 0; }
     BasicGeographicMapUtil__sinit = 1;
+    BasicGeographicMapUtil__clinitBody();
+    if jexc != 0 { BasicGeographicMapUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicGeographicMapUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicGeographicMapUtil__new_0(); if jexc != 0 { return 0; } BasicGeographicMapUtil__sv_instance = jv; }

@@ -22,8 +22,15 @@ var AndroidOperatingSystemFactory__sv_instance: i64 = 0;
 recursive fn AndroidOperatingSystemFactory__sget_instance() -> i64 { AndroidOperatingSystemFactory__clinit(); return AndroidOperatingSystemFactory__sv_instance; }
 recursive fn AndroidOperatingSystemFactory__sset_instance(v: i64) -> i64 { AndroidOperatingSystemFactory__clinit(); if jexc != 0 { return 0; } AndroidOperatingSystemFactory__sv_instance = v; return v; }
 recursive fn AndroidOperatingSystemFactory__clinit() -> i64 {
-    if jexc != 0 || AndroidOperatingSystemFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidOperatingSystemFactory__sinit == 2 { return jr_noClassDef("AndroidOperatingSystemFactory"); }
+    if AndroidOperatingSystemFactory__sinit != 0 { return 0; }
     AndroidOperatingSystemFactory__sinit = 1;
+    AndroidOperatingSystemFactory__clinitBody();
+    if jexc != 0 { AndroidOperatingSystemFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidOperatingSystemFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AndroidOperatingSystemFactory__new_0(); if jexc != 0 { return 0; } AndroidOperatingSystemFactory__sv_instance = jv; }
@@ -66,15 +73,15 @@ recursive fn AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0(this:
             if jexc != 0 { break; }
             var l_osName: i64 = jm_getName_0(l_systemProperties);
             if jexc != 0 { break; }
-            let jcond_N68603: i64 = jb(jm_compareTo_2__hSS(AndroidOperatingSystemFactory__uget_tsUtil(this), l_osName, jgetf_ANDROID(OperatingSystems__s_getInstance_0())) == 0);
+            let jcond_N68650: i64 = jb(jm_compareTo_2__hSS(AndroidOperatingSystemFactory__uget_tsUtil(this), l_osName, jgetf_ANDROID(OperatingSystems__s_getInstance_0())) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N68603) {
+            if jt(jcond_N68650) {
                 jasg(l_GenericOperatingSystem, AndroidOS__new_0());
                 if jexc != 0 { break; }
             } else {
-                let jcond_N68687: i64 = jm_isUnknownSpecificOSAllowed_0(OperatingSystems__s_getInstance_0());
+                let jcond_N68734: i64 = jm_isUnknownSpecificOSAllowed_0(OperatingSystems__s_getInstance_0());
                 if jexc != 0 { break; }
-                if jt(jcond_N68687) {
+                if jt(jcond_N68734) {
                     jasg(l_GenericOperatingSystem, AndroidOS__new_0());
                     if jexc != 0 { break; }
                 } else {

@@ -18,8 +18,15 @@
 // jfield FakeLayerManager geographicMapInterfaceArray cachedGeographicMapCellTypes
 var FakeLayerManager__sinit: i64 = 0;
 recursive fn FakeLayerManager__clinit() -> i64 {
-    if jexc != 0 || FakeLayerManager__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FakeLayerManager__sinit == 2 { return jr_noClassDef("FakeLayerManager"); }
+    if FakeLayerManager__sinit != 0 { return 0; }
     FakeLayerManager__sinit = 1;
+    FakeLayerManager__clinitBody();
+    if jexc != 0 { FakeLayerManager__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FakeLayerManager__clinitBody() -> i64 {
     AllBinaryGameLayerManager__clinit();
     if jexc != 0 { return 0; }
     return 0;

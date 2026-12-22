@@ -19,8 +19,15 @@
 // jfield ThemeCustomizerView logUtil validationInterface
 var ThemeCustomizerView__sinit: i64 = 0;
 recursive fn ThemeCustomizerView__clinit() -> i64 {
-    if jexc != 0 || ThemeCustomizerView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ThemeCustomizerView__sinit == 2 { return jr_noClassDef("ThemeCustomizerView"); }
+    if ThemeCustomizerView__sinit != 0 { return 0; }
     ThemeCustomizerView__sinit = 1;
+    ThemeCustomizerView__clinitBody();
+    if jexc != 0 { ThemeCustomizerView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ThemeCustomizerView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

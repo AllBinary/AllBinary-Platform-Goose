@@ -24,8 +24,15 @@ var PaymentProcessHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn PaymentProcessHelperFactory__sget_FACTORYNAME() -> i64 { PaymentProcessHelperFactory__clinit(); return PaymentProcessHelperFactory__sv_FACTORYNAME; }
 recursive fn PaymentProcessHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { PaymentProcessHelperFactory__clinit(); if jexc != 0 { return 0; } PaymentProcessHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn PaymentProcessHelperFactory__clinit() -> i64 {
-    if jexc != 0 || PaymentProcessHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentProcessHelperFactory__sinit == 2 { return jr_noClassDef("PaymentProcessHelperFactory"); }
+    if PaymentProcessHelperFactory__sinit != 0 { return 0; }
     PaymentProcessHelperFactory__sinit = 1;
+    PaymentProcessHelperFactory__clinitBody();
+    if jexc != 0 { PaymentProcessHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentProcessHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     PaymentProcessHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.PaymentProcessHelper");

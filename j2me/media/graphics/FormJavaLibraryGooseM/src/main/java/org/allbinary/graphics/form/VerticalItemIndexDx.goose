@@ -19,8 +19,15 @@
 // jfield VerticalItemIndexDx scrollCurrentSelectionForm
 var VerticalItemIndexDx__sinit: i64 = 0;
 recursive fn VerticalItemIndexDx__clinit() -> i64 {
-    if jexc != 0 || VerticalItemIndexDx__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VerticalItemIndexDx__sinit == 2 { return jr_noClassDef("VerticalItemIndexDx"); }
+    if VerticalItemIndexDx__sinit != 0 { return 0; }
     VerticalItemIndexDx__sinit = 1;
+    VerticalItemIndexDx__clinitBody();
+    if jexc != 0 { VerticalItemIndexDx__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VerticalItemIndexDx__clinitBody() -> i64 {
     ItemIndexDx__clinit();
     if jexc != 0 { return 0; }
     return 0;

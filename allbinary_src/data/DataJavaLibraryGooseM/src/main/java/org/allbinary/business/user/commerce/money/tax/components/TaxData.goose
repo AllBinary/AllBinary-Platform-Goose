@@ -24,8 +24,15 @@ var TaxData__sv_RATE: i64 = 0;
 recursive fn TaxData__sget_RATE() -> i64 { TaxData__clinit(); return TaxData__sv_RATE; }
 recursive fn TaxData__sset_RATE(v: i64) -> i64 { TaxData__clinit(); if jexc != 0 { return 0; } TaxData__sv_RATE = v; return v; }
 recursive fn TaxData__clinit() -> i64 {
-    if jexc != 0 || TaxData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TaxData__sinit == 2 { return jr_noClassDef("TaxData"); }
+    if TaxData__sinit != 0 { return 0; }
     TaxData__sinit = 1;
+    TaxData__clinitBody();
+    if jexc != 0 { TaxData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TaxData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     TaxData__sv_NAME = jr_str("TAX_NAME");

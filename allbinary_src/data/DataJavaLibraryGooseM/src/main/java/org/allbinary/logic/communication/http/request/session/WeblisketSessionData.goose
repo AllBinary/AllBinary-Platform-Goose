@@ -42,8 +42,15 @@ var WeblisketSessionData__sv_AUTHENTICATED: i64 = 0;
 recursive fn WeblisketSessionData__sget_AUTHENTICATED() -> i64 { WeblisketSessionData__clinit(); return WeblisketSessionData__sv_AUTHENTICATED; }
 recursive fn WeblisketSessionData__sset_AUTHENTICATED(v: i64) -> i64 { WeblisketSessionData__clinit(); if jexc != 0 { return 0; } WeblisketSessionData__sv_AUTHENTICATED = v; return v; }
 recursive fn WeblisketSessionData__clinit() -> i64 {
-    if jexc != 0 || WeblisketSessionData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WeblisketSessionData__sinit == 2 { return jr_noClassDef("WeblisketSessionData"); }
+    if WeblisketSessionData__sinit != 0 { return 0; }
     WeblisketSessionData__sinit = 1;
+    WeblisketSessionData__clinitBody();
+    if jexc != 0 { WeblisketSessionData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WeblisketSessionData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     WeblisketSessionData__sv_INVALIDATESESSION = jr_str("SESSION_INVALIDATE_SESSION");

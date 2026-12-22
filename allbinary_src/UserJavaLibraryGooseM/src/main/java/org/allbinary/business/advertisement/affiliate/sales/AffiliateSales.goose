@@ -18,8 +18,15 @@
 // jclass AffiliateSales extends Object
 var AffiliateSales__sinit: i64 = 0;
 recursive fn AffiliateSales__clinit() -> i64 {
-    if jexc != 0 || AffiliateSales__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AffiliateSales__sinit == 2 { return jr_noClassDef("AffiliateSales"); }
+    if AffiliateSales__sinit != 0 { return 0; }
     AffiliateSales__sinit = 1;
+    AffiliateSales__clinitBody();
+    if jexc != 0 { AffiliateSales__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AffiliateSales__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

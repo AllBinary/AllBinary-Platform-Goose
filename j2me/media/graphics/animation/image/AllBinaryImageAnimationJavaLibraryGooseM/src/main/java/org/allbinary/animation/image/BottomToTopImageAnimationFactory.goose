@@ -18,8 +18,15 @@
 // jclass BottomToTopImageAnimationFactory extends BaseImageAnimationFactory
 var BottomToTopImageAnimationFactory__sinit: i64 = 0;
 recursive fn BottomToTopImageAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || BottomToTopImageAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BottomToTopImageAnimationFactory__sinit == 2 { return jr_noClassDef("BottomToTopImageAnimationFactory"); }
+    if BottomToTopImageAnimationFactory__sinit != 0 { return 0; }
     BottomToTopImageAnimationFactory__sinit = 1;
+    BottomToTopImageAnimationFactory__clinitBody();
+    if jexc != 0 { BottomToTopImageAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BottomToTopImageAnimationFactory__clinitBody() -> i64 {
     BaseImageAnimationFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

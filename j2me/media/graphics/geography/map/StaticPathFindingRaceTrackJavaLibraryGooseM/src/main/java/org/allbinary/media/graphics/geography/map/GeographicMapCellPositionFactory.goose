@@ -22,8 +22,15 @@ var GeographicMapCellPositionFactory__sv_hashtable: i64 = 0;
 recursive fn GeographicMapCellPositionFactory__sget_hashtable() -> i64 { GeographicMapCellPositionFactory__clinit(); return GeographicMapCellPositionFactory__sv_hashtable; }
 recursive fn GeographicMapCellPositionFactory__sset_hashtable(v: i64) -> i64 { GeographicMapCellPositionFactory__clinit(); if jexc != 0 { return 0; } GeographicMapCellPositionFactory__sv_hashtable = v; return v; }
 recursive fn GeographicMapCellPositionFactory__clinit() -> i64 {
-    if jexc != 0 || GeographicMapCellPositionFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeographicMapCellPositionFactory__sinit == 2 { return jr_noClassDef("GeographicMapCellPositionFactory"); }
+    if GeographicMapCellPositionFactory__sinit != 0 { return 0; }
     GeographicMapCellPositionFactory__sinit = 1;
+    GeographicMapCellPositionFactory__clinitBody();
+    if jexc != 0 { GeographicMapCellPositionFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeographicMapCellPositionFactory__clinitBody() -> i64 {
     GeographicMapCellPositionBaseFactory__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } GeographicMapCellPositionFactory__sv_hashtable = jv; }

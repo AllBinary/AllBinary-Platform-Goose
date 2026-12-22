@@ -22,8 +22,15 @@ var HttpData__sv_instance: i64 = 0;
 recursive fn HttpData__sget_instance() -> i64 { HttpData__clinit(); return HttpData__sv_instance; }
 recursive fn HttpData__sset_instance(v: i64) -> i64 { HttpData__clinit(); if jexc != 0 { return 0; } HttpData__sv_instance = v; return v; }
 recursive fn HttpData__clinit() -> i64 {
-    if jexc != 0 || HttpData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HttpData__sinit == 2 { return jr_noClassDef("HttpData"); }
+    if HttpData__sinit != 0 { return 0; }
     HttpData__sinit = 1;
+    HttpData__clinitBody();
+    if jexc != 0 { HttpData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HttpData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = HttpData__new_0(); if jexc != 0 { return 0; } HttpData__sv_instance = jv; }

@@ -21,8 +21,15 @@ var PreLogUtil__sv_LABEL: i64 = 0;
 recursive fn PreLogUtil__sget_LABEL() -> i64 { PreLogUtil__clinit(); return PreLogUtil__sv_LABEL; }
 recursive fn PreLogUtil__sset_LABEL(v: i64) -> i64 { PreLogUtil__clinit(); if jexc != 0 { return 0; } PreLogUtil__sv_LABEL = v; return v; }
 recursive fn PreLogUtil__clinit() -> i64 {
-    if jexc != 0 || PreLogUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PreLogUtil__sinit == 2 { return jr_noClassDef("PreLogUtil"); }
+    if PreLogUtil__sinit != 0 { return 0; }
     PreLogUtil__sinit = 1;
+    PreLogUtil__clinitBody();
+    if jexc != 0 { PreLogUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PreLogUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     PreLogUtil__sv_LABEL = jr_str("org.allbinary");
@@ -72,7 +79,7 @@ recursive fn PreLogUtil__s_putOE_4__pSOSO(p_specialMessage: i64, p_anyType: i64,
         }
         var l_message: i64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
         if jexc != 0 { return 0; }
-        jm_i_2__hSS(jgetf_Log(android__sget_util()), PreLogUtil__sget_LABEL(), l_message);
+        Log__s_i_2__hSS(PreLogUtil__sget_LABEL(), l_message);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -95,7 +102,7 @@ recursive fn PreLogUtil__s_putSE_4__pSSSO(p_specialMessage: i64, p_className: i6
     var l_exception: i64 = p_exception;
         var l_message: i64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
         if jexc != 0 { return 0; }
-        jm_i_2__hSS(jgetf_Log(android__sget_util()), l_className, l_message);
+        Log__s_i_2__hSS(l_className, l_message);
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -19,8 +19,15 @@
 // jfield BaseRaceTrackGeographicMap logUtil raceTrackInfo raceTrackData miniGeographicMap
 var BaseRaceTrackGeographicMap__sinit: i64 = 0;
 recursive fn BaseRaceTrackGeographicMap__clinit() -> i64 {
-    if jexc != 0 || BaseRaceTrackGeographicMap__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseRaceTrackGeographicMap__sinit == 2 { return jr_noClassDef("BaseRaceTrackGeographicMap"); }
+    if BaseRaceTrackGeographicMap__sinit != 0 { return 0; }
     BaseRaceTrackGeographicMap__sinit = 1;
+    BaseRaceTrackGeographicMap__clinitBody();
+    if jexc != 0 { BaseRaceTrackGeographicMap__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseRaceTrackGeographicMap__clinitBody() -> i64 {
     BasicGeographicMap__clinit();
     if jexc != 0 { return 0; }
     return 0;

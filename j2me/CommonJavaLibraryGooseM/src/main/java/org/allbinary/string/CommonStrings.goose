@@ -22,8 +22,15 @@ var CommonStrings__sv_instance: i64 = 0;
 recursive fn CommonStrings__sget_instance() -> i64 { CommonStrings__clinit(); return CommonStrings__sv_instance; }
 recursive fn CommonStrings__sset_instance(v: i64) -> i64 { CommonStrings__clinit(); if jexc != 0 { return 0; } CommonStrings__sv_instance = v; return v; }
 recursive fn CommonStrings__clinit() -> i64 {
-    if jexc != 0 || CommonStrings__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CommonStrings__sinit == 2 { return jr_noClassDef("CommonStrings"); }
+    if CommonStrings__sinit != 0 { return 0; }
     CommonStrings__sinit = 1;
+    CommonStrings__clinitBody();
+    if jexc != 0 { CommonStrings__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CommonStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CommonStrings__new_0(); if jexc != 0 { return 0; } CommonStrings__sv_instance = jv; }

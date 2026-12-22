@@ -19,8 +19,15 @@
 // jfield BillingAddressesView logUtil request streetAddresses
 var BillingAddressesView__sinit: i64 = 0;
 recursive fn BillingAddressesView__clinit() -> i64 {
-    if jexc != 0 || BillingAddressesView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BillingAddressesView__sinit == 2 { return jr_noClassDef("BillingAddressesView"); }
+    if BillingAddressesView__sinit != 0 { return 0; }
     BillingAddressesView__sinit = 1;
+    BillingAddressesView__clinitBody();
+    if jexc != 0 { BillingAddressesView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BillingAddressesView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -80,7 +87,7 @@ recursive fn BillingAddressesView__m_toXmlNode_1__pO(this: i64, p_document: i64)
                 }
             }
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_billingAddressesNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, StreetAddressData__sget_NUMBEROFADDRESSES(), jm_toString_0(Integer__new_1(jm_size_0(BillingAddressesView__uget_streetAddresses(this))))));
+            jm_appendChild_1__hO(l_billingAddressesNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_NUMBEROFADDRESSES(), jm_toString_0(Integer__new_1(jm_size_0(BillingAddressesView__uget_streetAddresses(this))))));
             if jexc != 0 { break; }
             return l_billingAddressesNode;
             break;
@@ -88,9 +95,9 @@ recursive fn BillingAddressesView__m_toXmlNode_1__pO(this: i64, p_document: i64)
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72909: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72910: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72909) {
+            if jt(jcond_N72910) {
                 jm_put_4__hSOSO(BillingAddressesView__uget_logUtil(this), jgetf_FAILURE(BillingAddressesView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -116,9 +123,9 @@ recursive fn BillingAddressesView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73255: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73256: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73255) {
+            if jt(jcond_N73256) {
                 jm_put_4__hSOSO(BillingAddressesView__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressesView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

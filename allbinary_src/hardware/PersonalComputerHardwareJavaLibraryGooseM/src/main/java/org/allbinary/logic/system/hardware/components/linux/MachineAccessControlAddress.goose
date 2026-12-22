@@ -18,8 +18,15 @@
 // jclass MachineAccessControlAddress extends Object implements HardwareComponentInterface MachineAccessControlAddressInterface
 var MachineAccessControlAddress__sinit: i64 = 0;
 recursive fn MachineAccessControlAddress__clinit() -> i64 {
-    if jexc != 0 || MachineAccessControlAddress__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MachineAccessControlAddress__sinit == 2 { return jr_noClassDef("MachineAccessControlAddress"); }
+    if MachineAccessControlAddress__sinit != 0 { return 0; }
     MachineAccessControlAddress__sinit = 1;
+    MachineAccessControlAddress__clinitBody();
+    if jexc != 0 { MachineAccessControlAddress__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MachineAccessControlAddress__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

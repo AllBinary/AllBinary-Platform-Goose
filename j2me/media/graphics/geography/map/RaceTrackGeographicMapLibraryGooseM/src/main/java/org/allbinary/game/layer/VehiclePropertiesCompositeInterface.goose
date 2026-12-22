@@ -19,8 +19,15 @@
 // jabstract VehiclePropertiesCompositeInterface getVehicleProperties_0
 var VehiclePropertiesCompositeInterface__sinit: i64 = 0;
 recursive fn VehiclePropertiesCompositeInterface__clinit() -> i64 {
-    if jexc != 0 || VehiclePropertiesCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VehiclePropertiesCompositeInterface__sinit == 2 { return jr_noClassDef("VehiclePropertiesCompositeInterface"); }
+    if VehiclePropertiesCompositeInterface__sinit != 0 { return 0; }
     VehiclePropertiesCompositeInterface__sinit = 1;
+    VehiclePropertiesCompositeInterface__clinitBody();
+    if jexc != 0 { VehiclePropertiesCompositeInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VehiclePropertiesCompositeInterface__clinitBody() -> i64 {
     return 0;
 }
 

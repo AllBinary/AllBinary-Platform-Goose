@@ -19,8 +19,15 @@
 // jfield PathFindingNodeCostInfoFactory pathFindingNodeCostInfoAdjacencyList
 var PathFindingNodeCostInfoFactory__sinit: i64 = 0;
 recursive fn PathFindingNodeCostInfoFactory__clinit() -> i64 {
-    if jexc != 0 || PathFindingNodeCostInfoFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PathFindingNodeCostInfoFactory__sinit == 2 { return jr_noClassDef("PathFindingNodeCostInfoFactory"); }
+    if PathFindingNodeCostInfoFactory__sinit != 0 { return 0; }
     PathFindingNodeCostInfoFactory__sinit = 1;
+    PathFindingNodeCostInfoFactory__clinitBody();
+    if jexc != 0 { PathFindingNodeCostInfoFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PathFindingNodeCostInfoFactory__clinitBody() -> i64 {
     PathFindingNodeCostInfoFactoryBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

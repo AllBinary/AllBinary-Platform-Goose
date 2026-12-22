@@ -30,8 +30,15 @@
 // jabstract WorkAreaJPanelInterface toDocument_0
 var WorkAreaJPanelInterface__sinit: i64 = 0;
 recursive fn WorkAreaJPanelInterface__clinit() -> i64 {
-    if jexc != 0 || WorkAreaJPanelInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkAreaJPanelInterface__sinit == 2 { return jr_noClassDef("WorkAreaJPanelInterface"); }
+    if WorkAreaJPanelInterface__sinit != 0 { return 0; }
     WorkAreaJPanelInterface__sinit = 1;
+    WorkAreaJPanelInterface__clinitBody();
+    if jexc != 0 { WorkAreaJPanelInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkAreaJPanelInterface__clinitBody() -> i64 {
     return 0;
 }
 

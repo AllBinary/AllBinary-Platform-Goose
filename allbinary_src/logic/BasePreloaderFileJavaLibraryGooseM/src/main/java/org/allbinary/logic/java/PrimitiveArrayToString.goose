@@ -18,8 +18,15 @@
 // jclass PrimitiveArrayToString extends Object
 var PrimitiveArrayToString__sinit: i64 = 0;
 recursive fn PrimitiveArrayToString__clinit() -> i64 {
-    if jexc != 0 || PrimitiveArrayToString__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PrimitiveArrayToString__sinit == 2 { return jr_noClassDef("PrimitiveArrayToString"); }
+    if PrimitiveArrayToString__sinit != 0 { return 0; }
     PrimitiveArrayToString__sinit = 1;
+    PrimitiveArrayToString__clinitBody();
+    if jexc != 0 { PrimitiveArrayToString__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PrimitiveArrayToString__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield NoShippingModuleView logUtil
 var NoShippingModuleView__sinit: i64 = 0;
 recursive fn NoShippingModuleView__clinit() -> i64 {
-    if jexc != 0 || NoShippingModuleView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoShippingModuleView__sinit == 2 { return jr_noClassDef("NoShippingModuleView"); }
+    if NoShippingModuleView__sinit != 0 { return 0; }
     NoShippingModuleView__sinit = 1;
+    NoShippingModuleView__clinitBody();
+    if jexc != 0 { NoShippingModuleView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoShippingModuleView__clinitBody() -> i64 {
     NoShippingModule__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -73,9 +80,9 @@ recursive fn NoShippingModuleView__m_toXmlNode_1__pO(this: i64, p_document: i64)
         loop {
             var l_shippingMethodNode: i64 = jm_createElement_1__hS(l_document, ShippingMethodData__sget_NAME());
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)));
+            jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)));
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)));
+            jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)));
             if jexc != 0 { break; }
             return l_shippingMethodNode;
             break;
@@ -83,9 +90,9 @@ recursive fn NoShippingModuleView__m_toXmlNode_1__pO(this: i64, p_document: i64)
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N70935: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70937: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70935) {
+            if jt(jcond_N70937) {
                 jm_put_4__hSOSO(NoShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(NoShippingModuleView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }

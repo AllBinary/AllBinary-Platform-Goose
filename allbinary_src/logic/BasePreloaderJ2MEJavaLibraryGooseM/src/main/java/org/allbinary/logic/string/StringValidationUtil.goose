@@ -22,8 +22,15 @@ var StringValidationUtil__sv_instance: i64 = 0;
 recursive fn StringValidationUtil__sget_instance() -> i64 { StringValidationUtil__clinit(); return StringValidationUtil__sv_instance; }
 recursive fn StringValidationUtil__sset_instance(v: i64) -> i64 { StringValidationUtil__clinit(); if jexc != 0 { return 0; } StringValidationUtil__sv_instance = v; return v; }
 recursive fn StringValidationUtil__clinit() -> i64 {
-    if jexc != 0 || StringValidationUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StringValidationUtil__sinit == 2 { return jr_noClassDef("StringValidationUtil"); }
+    if StringValidationUtil__sinit != 0 { return 0; }
     StringValidationUtil__sinit = 1;
+    StringValidationUtil__clinitBody();
+    if jexc != 0 { StringValidationUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StringValidationUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = StringValidationUtil__new_0(); if jexc != 0 { return 0; } StringValidationUtil__sv_instance = jv; }
@@ -75,18 +82,18 @@ recursive fn StringValidationUtil__m_isNumber_1__pS(this: i64, p_value: i64) -> 
         var l_numberOfDecimalPoints: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66551 = true;
+            var jfirst_N66552 = true;
             loop {
-                if !jfirst_N66551 {
+                if !jfirst_N66552 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66551 = false;
-                let jcond_N66789: i64 = jb(l_index < jm_length_0(l_value)); if jexc != 0 || !jt(jcond_N66789) { break; }
+                jfirst_N66552 = false;
+                let jcond_N66790: i64 = jb(l_index < jm_length_0(l_value)); if jexc != 0 || !jt(jcond_N66790) { break; }
             var l_digit: i64 = jm_charAt_1__hI(l_value, l_index);
             if jexc != 0 { break; }
-            let jcond_N66617: i64 = jb(jt(jnot(jm_isNumberFromChar_1__hC(this, l_digit))) && jt(jb(l_digit != 46)));
+            let jcond_N66618: i64 = jb(jt(jnot(jm_isNumberFromChar_1__hC(this, l_digit))) && jt(jb(l_digit != 46)));
             if jexc != 0 { break; }
-            if jt(jcond_N66617) {
+            if jt(jcond_N66618) {
                 return 0;
             }
             if jt(jb(l_digit == 46)) {
@@ -115,9 +122,9 @@ recursive fn StringValidationUtil__m_isValidRequired_3__pSII(this: i64, p_value:
     var l_value: i64 = p_value;
     var l_min: i64 = p_min;
     var l_max: i64 = p_max;
-        let jcond_N67251: i64 = jb(jt(jb(jm_length_0(l_value) < l_min)) || jt(jb(jm_length_0(l_value) > l_max)));
+        let jcond_N67252: i64 = jb(jt(jb(jm_length_0(l_value) < l_min)) || jt(jb(jm_length_0(l_value) > l_max)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N67251) {
+        if jt(jcond_N67252) {
             return 0;
         }
         return 1;
@@ -128,14 +135,14 @@ recursive fn StringValidationUtil__m_isValidRequiredNumber_3__pSII(this: i64, p_
     var l_value: i64 = p_value;
     var l_min: i64 = p_min;
     var l_max: i64 = p_max;
-        let jcond_N67437: i64 = jb((jt(jm_isEmpty_1__hS(this, l_value)) || jt(jb(jm_length_0(l_value) < l_min))) || jt(jb(jm_length_0(l_value) > l_max)));
+        let jcond_N67438: i64 = jb((jt(jm_isEmpty_1__hS(this, l_value)) || jt(jb(jm_length_0(l_value) < l_min))) || jt(jb(jm_length_0(l_value) > l_max)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N67437) {
+        if jt(jcond_N67438) {
             return 0;
         }
-        let jcond_N67567: i64 = jnot(jm_isNumber_1__hS(this, l_value));
+        let jcond_N67568: i64 = jnot(jm_isNumber_1__hS(this, l_value));
         if jexc != 0 { return 0; }
-        if jt(jcond_N67567) {
+        if jt(jcond_N67568) {
             return 0;
         }
         return 1;
@@ -146,12 +153,12 @@ recursive fn StringValidationUtil__m_isValidNotRequired_3__pSII(this: i64, p_val
     var l_value: i64 = p_value;
     var l_min: i64 = p_min;
     var l_max: i64 = p_max;
-        let jcond_N67701: i64 = jb(jm_length_0(l_value) > 0);
+        let jcond_N67702: i64 = jb(jm_length_0(l_value) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N67701) {
-            let jcond_N67744: i64 = jb(jt(jb(jm_length_0(l_value) < l_min)) || jt(jb(jm_length_0(l_value) > l_max)));
+        if jt(jcond_N67702) {
+            let jcond_N67745: i64 = jb(jt(jb(jm_length_0(l_value) < l_min)) || jt(jb(jm_length_0(l_value) > l_max)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N67744) {
+            if jt(jcond_N67745) {
                 return 0;
             }
         }
@@ -163,17 +170,17 @@ recursive fn StringValidationUtil__m_isValidNotRequiredNumber_3__pSII(this: i64,
     var l_value: i64 = p_value;
     var l_min: i64 = p_min;
     var l_max: i64 = p_max;
-        let jcond_N67929: i64 = jb(jm_length_0(l_value) > 0);
+        let jcond_N67930: i64 = jb(jm_length_0(l_value) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N67929) {
-            let jcond_N67972: i64 = jb((jt(jb(jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_value, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) == 0)) || jt(jb(jm_length_0(l_value) < l_min))) || jt(jb(jm_length_0(l_value) > l_max)));
+        if jt(jcond_N67930) {
+            let jcond_N67973: i64 = jb((jt(jb(jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_value, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) == 0)) || jt(jb(jm_length_0(l_value) < l_min))) || jt(jb(jm_length_0(l_value) > l_max)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N67972) {
+            if jt(jcond_N67973) {
                 return 0;
             }
-            let jcond_N68147: i64 = jnot(jm_isNumber_1__hS(this, l_value));
+            let jcond_N68148: i64 = jnot(jm_isNumber_1__hS(this, l_value));
             if jexc != 0 { return 0; }
-            if jt(jcond_N68147) {
+            if jt(jcond_N68148) {
                 return 0;
             }
         }
@@ -183,9 +190,9 @@ recursive fn StringValidationUtil__m_isValidNotRequiredNumber_3__pSII(this: i64,
 recursive fn StringValidationUtil__m_isEmpty_1__pS(this: i64, p_string: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_string: i64 = p_string;
-        let jcond_N68284: i64 = jb(jt(jb(jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) != 0)) && jt(jb(jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_EMPTY_STRING(StringValidationUtil__uget_stringUtil(this))) != 0)));
+        let jcond_N68285: i64 = jb(jt(jb(jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) != 0)) && jt(jb(jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_EMPTY_STRING(StringValidationUtil__uget_stringUtil(this))) != 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N68284) {
+        if jt(jcond_N68285) {
             return 0;
         } else {
             return 1;

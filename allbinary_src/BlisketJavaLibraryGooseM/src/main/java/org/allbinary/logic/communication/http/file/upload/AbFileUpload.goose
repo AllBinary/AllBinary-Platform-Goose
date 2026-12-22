@@ -18,8 +18,15 @@
 // jclass AbFileUpload extends FileUpload
 var AbFileUpload__sinit: i64 = 0;
 recursive fn AbFileUpload__clinit() -> i64 {
-    if jexc != 0 || AbFileUpload__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbFileUpload__sinit == 2 { return jr_noClassDef("AbFileUpload"); }
+    if AbFileUpload__sinit != 0 { return 0; }
     AbFileUpload__sinit = 1;
+    AbFileUpload__clinitBody();
+    if jexc != 0 { AbFileUpload__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbFileUpload__clinitBody() -> i64 {
     FileUpload__clinit();
     if jexc != 0 { return 0; }
     return 0;

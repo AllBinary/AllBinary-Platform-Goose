@@ -18,8 +18,15 @@
 // jclass AllBinaryTiledLayerFactory extends Object implements AllBinaryTiledLayerFactoryInterface
 var AllBinaryTiledLayerFactory__sinit: i64 = 0;
 recursive fn AllBinaryTiledLayerFactory__clinit() -> i64 {
-    if jexc != 0 || AllBinaryTiledLayerFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryTiledLayerFactory__sinit == 2 { return jr_noClassDef("AllBinaryTiledLayerFactory"); }
+    if AllBinaryTiledLayerFactory__sinit != 0 { return 0; }
     AllBinaryTiledLayerFactory__sinit = 1;
+    AllBinaryTiledLayerFactory__clinitBody();
+    if jexc != 0 { AllBinaryTiledLayerFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryTiledLayerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

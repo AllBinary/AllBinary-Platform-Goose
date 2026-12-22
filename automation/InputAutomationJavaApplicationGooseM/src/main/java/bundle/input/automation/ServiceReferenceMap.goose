@@ -19,8 +19,15 @@
 // jfield ServiceReferenceMap serviceReference
 var ServiceReferenceMap__sinit: i64 = 0;
 recursive fn ServiceReferenceMap__clinit() -> i64 {
-    if jexc != 0 || ServiceReferenceMap__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ServiceReferenceMap__sinit == 2 { return jr_noClassDef("ServiceReferenceMap"); }
+    if ServiceReferenceMap__sinit != 0 { return 0; }
     ServiceReferenceMap__sinit = 1;
+    ServiceReferenceMap__clinitBody();
+    if jexc != 0 { ServiceReferenceMap__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ServiceReferenceMap__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

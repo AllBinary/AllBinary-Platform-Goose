@@ -19,8 +19,15 @@
 // jfield BasicAIProcessor name geographicMapCellHistory geographicMapCellPositionBasicArrayList geographicMapCellPathHistoryInfo basicAI geographicMapDirectionUtil
 var BasicAIProcessor__sinit: i64 = 0;
 recursive fn BasicAIProcessor__clinit() -> i64 {
-    if jexc != 0 || BasicAIProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicAIProcessor__sinit == 2 { return jr_noClassDef("BasicAIProcessor"); }
+    if BasicAIProcessor__sinit != 0 { return 0; }
     BasicAIProcessor__sinit = 1;
+    BasicAIProcessor__clinitBody();
+    if jexc != 0 { BasicAIProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicAIProcessor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

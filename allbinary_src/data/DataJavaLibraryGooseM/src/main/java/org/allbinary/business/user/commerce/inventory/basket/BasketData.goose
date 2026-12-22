@@ -51,8 +51,15 @@ var BasketData__sv_ADJUST: i64 = 0;
 recursive fn BasketData__sget_ADJUST() -> i64 { BasketData__clinit(); return BasketData__sv_ADJUST; }
 recursive fn BasketData__sset_ADJUST(v: i64) -> i64 { BasketData__clinit(); if jexc != 0 { return 0; } BasketData__sv_ADJUST = v; return v; }
 recursive fn BasketData__clinit() -> i64 {
-    if jexc != 0 || BasketData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasketData__sinit == 2 { return jr_noClassDef("BasketData"); }
+    if BasketData__sinit != 0 { return 0; }
     BasketData__sinit = 1;
+    BasketData__clinitBody();
+    if jexc != 0 { BasketData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasketData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     BasketData__sv_BASKET = jr_str("BASKET");

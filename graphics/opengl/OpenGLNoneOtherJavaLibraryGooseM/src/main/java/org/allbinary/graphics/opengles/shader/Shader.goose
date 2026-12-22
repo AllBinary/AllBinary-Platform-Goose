@@ -19,8 +19,15 @@
 // jfield Shader shaderName shaderStringList shaderAsString shaderHandle
 var Shader__sinit: i64 = 0;
 recursive fn Shader__clinit() -> i64 {
-    if jexc != 0 || Shader__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Shader__sinit == 2 { return jr_noClassDef("Shader"); }
+    if Shader__sinit != 0 { return 0; }
     Shader__sinit = 1;
+    Shader__clinitBody();
+    if jexc != 0 { Shader__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Shader__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

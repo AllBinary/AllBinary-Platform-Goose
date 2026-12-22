@@ -21,8 +21,15 @@ var MESSAGES__sv_CONTACTADMIN: i64 = 0;
 recursive fn MESSAGES__sget_CONTACTADMIN() -> i64 { MESSAGES__clinit(); return MESSAGES__sv_CONTACTADMIN; }
 recursive fn MESSAGES__sset_CONTACTADMIN(v: i64) -> i64 { MESSAGES__clinit(); if jexc != 0 { return 0; } MESSAGES__sv_CONTACTADMIN = v; return v; }
 recursive fn MESSAGES__clinit() -> i64 {
-    if jexc != 0 || MESSAGES__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MESSAGES__sinit == 2 { return jr_noClassDef("MESSAGES"); }
+    if MESSAGES__sinit != 0 { return 0; }
     MESSAGES__sinit = 1;
+    MESSAGES__clinitBody();
+    if jexc != 0 { MESSAGES__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MESSAGES__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     MESSAGES__sv_CONTACTADMIN = jr_str("Please contact the administrator.");

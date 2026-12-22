@@ -19,8 +19,15 @@
 // jfield InsertCustomizerValidationView logUtil viewName
 var InsertCustomizerValidationView__sinit: i64 = 0;
 recursive fn InsertCustomizerValidationView__clinit() -> i64 {
-    if jexc != 0 || InsertCustomizerValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InsertCustomizerValidationView__sinit == 2 { return jr_noClassDef("InsertCustomizerValidationView"); }
+    if InsertCustomizerValidationView__sinit != 0 { return 0; }
     InsertCustomizerValidationView__sinit = 1;
+    InsertCustomizerValidationView__clinitBody();
+    if jexc != 0 { InsertCustomizerValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InsertCustomizerValidationView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -111,13 +118,13 @@ recursive fn InsertCustomizerValidationView__m_isValid_0(this: i64) -> i64 {
                         jm_putF_3__hSOS(InsertCustomizerValidationView__uget_logUtil(this), jr_concat(jr_str("Setting Template Component with ViewName: "), l_transformInfoName), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                     }
-                    var l_componentInterface: i64 = jm_getInstance_3__hOSO(TransformFactory__s_getInstance_0(), InsertCustomizerValidationView__uget_abeClientInformation(this), l_transformInfoName, jm_getTransformInfoInterface_0(this));
+                    var l_componentInterface: i64 = jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface(TransformFactory__s_getInstance_0(), InsertCustomizerValidationView__uget_abeClientInformation(this), l_transformInfoName, jm_getTransformInfoInterface_0(this));
                     if jexc != 0 { break; }
                     var l_templateViewObjectConfig: i64 = InsertTemplateCustomizerTransformInfoObjectConfig__new_2(jm_getTransformInfoInterface_0(l_componentInterface), jm_toXmlDoc_0(jm_getObjectConfigInterface_0(jm_getTransformInfoInterface_0(l_componentInterface))));
                     if jexc != 0 { break; }
                     var l_storeName: i64 = jm_getStoreName_0(jm_getTransformInfoInterface_0(this));
                     if jexc != 0 { break; }
-                    var l_endIndex: i64 = ji(jm_indexOf_1__hS(InsertCustomizerValidationView__uget_viewName(this), l_storeName) + jm_length_0(l_storeName));
+                    var l_endIndex: i64 = ji(jm_indexOf_1__hS__xString(InsertCustomizerValidationView__uget_viewName(this), l_storeName) + jm_length_0(l_storeName));
                     if jexc != 0 { break; }
                     var l_storePrepend: i64 = jm_substring_2__hII(InsertCustomizerValidationView__uget_viewName(this), 0, l_endIndex);
                     if jexc != 0 { break; }
@@ -131,17 +138,17 @@ recursive fn InsertCustomizerValidationView__m_isValid_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     var l_transformInfosData: i64 = TransformInfosData__s_getInstance_0();
                     if jexc != 0 { break; }
-                    let jcond_N75926: i64 = jb(jm_indexOf_1__hS(l_transformInfoName, jgetf_SMALL_PREVIEW(l_transformInfosData)) >= 0);
+                    let jcond_N75928: i64 = jb(jm_indexOf_1__hS__xString(l_transformInfoName, jgetf_SMALL_PREVIEW(l_transformInfosData)) >= 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N75926) {
+                    if jt(jcond_N75928) {
                         jm_append_1__hS(l_newViewNameStringBuffer, jgetf_SPACE(l_commonSeps));
                         if jexc != 0 { break; }
                         jm_append_1__hS(l_newViewNameStringBuffer, jgetf_SMALL_PREVIEW(l_transformInfosData));
                         if jexc != 0 { break; }
                     } else {
-                    let jcond_N75983: i64 = jb(jm_indexOf_1__hS(l_transformInfoName, jgetf_PREVIEW(l_transformInfosData)) >= 0);
+                    let jcond_N75986: i64 = jb(jm_indexOf_1__hS__xString(l_transformInfoName, jgetf_PREVIEW(l_transformInfosData)) >= 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N75983) {
+                    if jt(jcond_N75986) {
                         jm_append_1__hS(l_newViewNameStringBuffer, jgetf_SPACE(l_commonSeps));
                         if jexc != 0 { break; }
                         jm_append_1__hS(l_newViewNameStringBuffer, jgetf_PREVIEW(l_transformInfosData));
@@ -152,9 +159,9 @@ recursive fn InsertCustomizerValidationView__m_isValid_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_newViewNameStringBuffer, l_viewNamePostfix);
                     if jexc != 0 { break; }
-                    let jcond_N76325: i64 = jb(jm_indexOf_1__hS(l_transformInfoName, GeneratorTransformInfoData__sget_NAME()) >= 0);
+                    let jcond_N76329: i64 = jb(jm_indexOf_1__hS__xString(l_transformInfoName, GeneratorTransformInfoData__sget_NAME()) >= 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N76325) {
+                    if jt(jcond_N76329) {
                         jm_append_1__hS(l_newViewNameStringBuffer, jgetf_SPACE(l_commonSeps));
                         if jexc != 0 { break; }
                         jm_append_1__hS(l_newViewNameStringBuffer, GeneratorTransformInfoData__sget_NAME());
@@ -162,9 +169,9 @@ recursive fn InsertCustomizerValidationView__m_isValid_0(this: i64) -> i64 {
                     }
                     var l_newViewName: i64 = jm_toString_0(l_newViewNameStringBuffer);
                     if jexc != 0 { break; }
-                    let jcond_N76533: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N76538: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N76533) {
+                    if jt(jcond_N76538) {
                         var l_stringBuffer: i64 = StringMaker__new_0();
                         if jexc != 0 { break; }
                         jm_append_1__hS(l_stringBuffer, jr_str("Template Component: "));
@@ -180,9 +187,9 @@ recursive fn InsertCustomizerValidationView__m_isValid_0(this: i64) -> i64 {
                     }
                     jm_set_1__hS(l_templateViewObjectConfig, l_newViewName);
                     if jexc != 0 { break; }
-                    let jcond_N76893: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N76898: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N76893) {
+                    if jt(jcond_N76898) {
                         var l_stringBuffer: i64 = StringMaker__new_0();
                         if jexc != 0 { break; }
                         jm_append_1__hS(l_stringBuffer, jr_str("Template Component: "));
@@ -212,9 +219,9 @@ recursive fn InsertCustomizerValidationView__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77524: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77529: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77524) {
+            if jt(jcond_N77529) {
                 jm_put_4__hSOSO(InsertCustomizerValidationView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -236,9 +243,9 @@ recursive fn InsertCustomizerValidationView__m_validationInfo_0(this: i64) -> i6
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77861: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77866: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77861) {
+            if jt(jcond_N77866) {
                 jm_put_4__hSOSO(InsertCustomizerValidationView__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }

@@ -19,8 +19,15 @@
 // jfield StatesView logUtil commonStrings
 var StatesView__sinit: i64 = 0;
 recursive fn StatesView__clinit() -> i64 {
-    if jexc != 0 || StatesView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StatesView__sinit == 2 { return jr_noClassDef("StatesView"); }
+    if StatesView__sinit != 0 { return 0; }
     StatesView__sinit = 1;
+    StatesView__clinitBody();
+    if jexc != 0 { StatesView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StatesView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -59,10 +66,10 @@ recursive fn StatesView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
             var l_lineReader: i64 = LineReader__new_1(l_statesFile);
             if jexc != 0 { break; }
             loop {
-                let jcond_N71688: i64 = jm_hasNext_0(l_lineReader); if jexc != 0 || !jt(jcond_N71688) { break; }
+                let jcond_N71689: i64 = jm_hasNext_0(l_lineReader); if jexc != 0 || !jt(jcond_N71689) { break; }
                 var l_option: i64 = jm_next_0(l_lineReader);
                 if jexc != 0 { break; }
-                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, StreetAddressData__sget_STATE(), l_option));
+                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_STATE(), l_option));
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
@@ -72,9 +79,9 @@ recursive fn StatesView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71733: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71734: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71733) {
+            if jt(jcond_N71734) {
                 jm_put_4__hSOSO(StatesView__uget_logUtil(this), jgetf_FAILURE(StatesView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }

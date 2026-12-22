@@ -19,8 +19,15 @@
 // jfield RectangleFilledAnimation widthP heightP
 var RectangleFilledAnimation__sinit: i64 = 0;
 recursive fn RectangleFilledAnimation__clinit() -> i64 {
-    if jexc != 0 || RectangleFilledAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RectangleFilledAnimation__sinit == 2 { return jr_noClassDef("RectangleFilledAnimation"); }
+    if RectangleFilledAnimation__sinit != 0 { return 0; }
     RectangleFilledAnimation__sinit = 1;
+    RectangleFilledAnimation__clinitBody();
+    if jexc != 0 { RectangleFilledAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RectangleFilledAnimation__clinitBody() -> i64 {
     Animation__clinit();
     if jexc != 0 { return 0; }
     return 0;

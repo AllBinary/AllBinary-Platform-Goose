@@ -19,8 +19,15 @@
 // jfield EmailServerConfigurationView emailServerConfigurationInterface
 var EmailServerConfigurationView__sinit: i64 = 0;
 recursive fn EmailServerConfigurationView__clinit() -> i64 {
-    if jexc != 0 || EmailServerConfigurationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EmailServerConfigurationView__sinit == 2 { return jr_noClassDef("EmailServerConfigurationView"); }
+    if EmailServerConfigurationView__sinit != 0 { return 0; }
     EmailServerConfigurationView__sinit = 1;
+    EmailServerConfigurationView__clinitBody();
+    if jexc != 0 { EmailServerConfigurationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EmailServerConfigurationView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -85,7 +92,7 @@ recursive fn EmailServerConfigurationView__m_toXmlNode_1__pO(this: i64, p_docume
         if jexc != 0 { return 0; }
         var l_hashMap: i64 = jm_toHashMap_0(l_emailConfigurationMapping);
         if jexc != 0 { return 0; }
-        var l_node: i64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, EmailServerConfigurationData__sget_NAME(), l_hashMap);
+        var l_node: i64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, EmailServerConfigurationData__sget_NAME(), l_hashMap);
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

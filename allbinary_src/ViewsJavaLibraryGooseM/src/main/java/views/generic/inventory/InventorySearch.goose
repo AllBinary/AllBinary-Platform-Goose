@@ -19,8 +19,15 @@
 // jfield InventorySearch logUtil commonStrings basicItemData searchRequest
 var InventorySearch__sinit: i64 = 0;
 recursive fn InventorySearch__clinit() -> i64 {
-    if jexc != 0 || InventorySearch__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InventorySearch__sinit == 2 { return jr_noClassDef("InventorySearch"); }
+    if InventorySearch__sinit != 0 { return 0; }
     InventorySearch__sinit = 1;
+    InventorySearch__clinitBody();
+    if jexc != 0 { InventorySearch__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InventorySearch__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

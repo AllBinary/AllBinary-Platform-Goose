@@ -19,8 +19,15 @@
 // jfield MeteredGameObject ratios good dropping minX maxX y size RATIOS_LABEL IS_GOOD_LABEL IS_DROPPPING_LABEL
 var MeteredGameObject__sinit: i64 = 0;
 recursive fn MeteredGameObject__clinit() -> i64 {
-    if jexc != 0 || MeteredGameObject__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MeteredGameObject__sinit == 2 { return jr_noClassDef("MeteredGameObject"); }
+    if MeteredGameObject__sinit != 0 { return 0; }
     MeteredGameObject__sinit = 1;
+    MeteredGameObject__clinitBody();
+    if jexc != 0 { MeteredGameObject__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MeteredGameObject__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

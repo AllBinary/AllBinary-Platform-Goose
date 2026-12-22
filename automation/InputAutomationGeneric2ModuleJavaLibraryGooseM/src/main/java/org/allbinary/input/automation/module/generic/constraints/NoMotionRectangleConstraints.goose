@@ -18,8 +18,15 @@
 // jclass NoMotionRectangleConstraints extends MotionRectangleConstraints
 var NoMotionRectangleConstraints__sinit: i64 = 0;
 recursive fn NoMotionRectangleConstraints__clinit() -> i64 {
-    if jexc != 0 || NoMotionRectangleConstraints__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoMotionRectangleConstraints__sinit == 2 { return jr_noClassDef("NoMotionRectangleConstraints"); }
+    if NoMotionRectangleConstraints__sinit != 0 { return 0; }
     NoMotionRectangleConstraints__sinit = 1;
+    NoMotionRectangleConstraints__clinitBody();
+    if jexc != 0 { NoMotionRectangleConstraints__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoMotionRectangleConstraints__clinitBody() -> i64 {
     MotionRectangleConstraints__clinit();
     if jexc != 0 { return 0; }
     return 0;

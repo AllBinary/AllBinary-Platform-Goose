@@ -22,8 +22,15 @@ var ConsolidateMotionRectangles__sv_NAME: i64 = 0;
 recursive fn ConsolidateMotionRectangles__sget_NAME() -> i64 { ConsolidateMotionRectangles__clinit(); return ConsolidateMotionRectangles__sv_NAME; }
 recursive fn ConsolidateMotionRectangles__sset_NAME(v: i64) -> i64 { ConsolidateMotionRectangles__clinit(); if jexc != 0 { return 0; } ConsolidateMotionRectangles__sv_NAME = v; return v; }
 recursive fn ConsolidateMotionRectangles__clinit() -> i64 {
-    if jexc != 0 || ConsolidateMotionRectangles__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ConsolidateMotionRectangles__sinit == 2 { return jr_noClassDef("ConsolidateMotionRectangles"); }
+    if ConsolidateMotionRectangles__sinit != 0 { return 0; }
     ConsolidateMotionRectangles__sinit = 1;
+    ConsolidateMotionRectangles__clinitBody();
+    if jexc != 0 { ConsolidateMotionRectangles__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ConsolidateMotionRectangles__clinitBody() -> i64 {
     MotionRectangles__clinit();
     if jexc != 0 { return 0; }
     ConsolidateMotionRectangles__sv_NAME = jr_str("consolidatedMotionRectangles_");
@@ -47,12 +54,12 @@ recursive fn ConsolidateMotionRectangles__init_1(this: i64, p_motionRectangles: 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69170 = true;
+            var jfirst_N69192 = true;
             loop {
-                if !jfirst_N69170 {
+                if !jfirst_N69192 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69170 = false;
+                jfirst_N69192 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_motionRectangle: i64 = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }
@@ -85,24 +92,24 @@ recursive fn ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(this: 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69672 = true;
+            var jfirst_N69694 = true;
             loop {
-                if !jfirst_N69672 {
+                if !jfirst_N69694 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69672 = false;
+                jfirst_N69694 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_motionRectangle: i64 = jm_get_1__hI(l_vector, l_index);
             if jexc != 0 { break; }
             if true {
                 var l_i: i64 = ji(l_index + 1);
-                var jfirst_N69756 = true;
+                var jfirst_N69778 = true;
                 loop {
-                    if !jfirst_N69756 {
+                    if !jfirst_N69778 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N69756 = false;
-                    let jcond_N70443: i64 = jb(l_i < jm_size_0(l_vector)); if jexc != 0 || !jt(jcond_N70443) { break; }
+                    jfirst_N69778 = false;
+                    let jcond_N70465: i64 = jb(l_i < jm_size_0(l_vector)); if jexc != 0 || !jt(jcond_N70465) { break; }
                 var l_motionRectangle2: i64 = jm_get_1__hI(l_vector, l_i);
                 if jexc != 0 { break; }
                 var l_rectangle: i64 = jm_getRectangle_0(l_motionRectangle);
@@ -117,9 +124,9 @@ recursive fn ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(this: 
                 if jexc != 0 { break; }
                 var l_bottomY: i64 = ji(jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2));
                 if jexc != 0 { break; }
-                let jcond_N70232: i64 = jb(((jt(jb(jgetf_x(l_rectangle) <= jgetf_x(l_rectangle2))) && jt(jb(jgetf_y(l_rectangle) <= jgetf_y(l_rectangle2)))) && jt(jb(l_x2 >= l_rightX))) && jt(jb(l_y2 >= l_bottomY)));
+                let jcond_N70254: i64 = jb(((jt(jb(jgetf_x(l_rectangle) <= jgetf_x(l_rectangle2))) && jt(jb(jgetf_y(l_rectangle) <= jgetf_y(l_rectangle2)))) && jt(jb(l_x2 >= l_rightX))) && jt(jb(l_y2 >= l_bottomY)));
                 if jexc != 0 { break; }
-                if jt(jcond_N70232) {
+                if jt(jcond_N70254) {
                     jm_add_1__hO(l_removeVector, l_motionRectangle2);
                     if jexc != 0 { break; }
                 }
@@ -142,12 +149,12 @@ recursive fn ConsolidateMotionRectangles__m_remove_1__pO(this: i64, p_removeVect
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70777 = true;
+            var jfirst_N70799 = true;
             loop {
-                if !jfirst_N70777 {
+                if !jfirst_N70799 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70777 = false;
+                jfirst_N70799 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_remove_1__hO(l_vector, jm_get_1__hI(l_removeVector, l_index));
             if jexc != 0 { break; }

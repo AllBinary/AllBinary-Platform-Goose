@@ -19,8 +19,15 @@
 // jfield WaypointPathRunnableBase layerDistanceUtil pathFindingLayer targetPathFindingLayer priorityP runningP
 var WaypointPathRunnableBase__sinit: i64 = 0;
 recursive fn WaypointPathRunnableBase__clinit() -> i64 {
-    if jexc != 0 || WaypointPathRunnableBase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WaypointPathRunnableBase__sinit == 2 { return jr_noClassDef("WaypointPathRunnableBase"); }
+    if WaypointPathRunnableBase__sinit != 0 { return 0; }
     WaypointPathRunnableBase__sinit = 1;
+    WaypointPathRunnableBase__clinitBody();
+    if jexc != 0 { WaypointPathRunnableBase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WaypointPathRunnableBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -22,8 +22,15 @@ var RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP: i64 = 0;
 recursive fn RelativeRelationship__sget_NULL_RELATIVE_RELATIONSHIP() -> i64 { RelativeRelationship__clinit(); return RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP; }
 recursive fn RelativeRelationship__sset_NULL_RELATIVE_RELATIONSHIP(v: i64) -> i64 { RelativeRelationship__clinit(); if jexc != 0 { return 0; } RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP = v; return v; }
 recursive fn RelativeRelationship__clinit() -> i64 {
-    if jexc != 0 || RelativeRelationship__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RelativeRelationship__sinit == 2 { return jr_noClassDef("RelativeRelationship"); }
+    if RelativeRelationship__sinit != 0 { return 0; }
     RelativeRelationship__sinit = 1;
+    RelativeRelationship__clinitBody();
+    if jexc != 0 { RelativeRelationship__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RelativeRelationship__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = RelativeRelationship__new_2(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())); if jexc != 0 { return 0; } RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP = jv; }

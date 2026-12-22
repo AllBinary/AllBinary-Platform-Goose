@@ -18,8 +18,15 @@
 // jclass ForcedLogUtil extends Object
 var ForcedLogUtil__sinit: i64 = 0;
 recursive fn ForcedLogUtil__clinit() -> i64 {
-    if jexc != 0 || ForcedLogUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ForcedLogUtil__sinit == 2 { return jr_noClassDef("ForcedLogUtil"); }
+    if ForcedLogUtil__sinit != 0 { return 0; }
     ForcedLogUtil__sinit = 1;
+    ForcedLogUtil__clinitBody();
+    if jexc != 0 { ForcedLogUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ForcedLogUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield UserConfiguration userEmailConfigurationInterface timeCreated timeLastModified
 var UserConfiguration__sinit: i64 = 0;
 recursive fn UserConfiguration__clinit() -> i64 {
-    if jexc != 0 || UserConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserConfiguration__sinit == 2 { return jr_noClassDef("UserConfiguration"); }
+    if UserConfiguration__sinit != 0 { return 0; }
     UserConfiguration__sinit = 1;
+    UserConfiguration__clinitBody();
+    if jexc != 0 { UserConfiguration__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

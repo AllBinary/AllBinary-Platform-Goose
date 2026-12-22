@@ -19,8 +19,15 @@
 // jabstract GroupItemArrayFactoryInterface getInstance_1
 var GroupItemArrayFactoryInterface__sinit: i64 = 0;
 recursive fn GroupItemArrayFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || GroupItemArrayFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GroupItemArrayFactoryInterface__sinit == 2 { return jr_noClassDef("GroupItemArrayFactoryInterface"); }
+    if GroupItemArrayFactoryInterface__sinit != 0 { return 0; }
     GroupItemArrayFactoryInterface__sinit = 1;
+    GroupItemArrayFactoryInterface__clinitBody();
+    if jexc != 0 { GroupItemArrayFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GroupItemArrayFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -4,8 +4,15 @@
 // jclass AndroidGameKey extends Input
 var AndroidGameKey__sinit: i64 = 0;
 recursive fn AndroidGameKey__clinit() -> i64 {
-    if jexc != 0 || AndroidGameKey__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidGameKey__sinit == 2 { return jr_noClassDef("AndroidGameKey"); }
+    if AndroidGameKey__sinit != 0 { return 0; }
     AndroidGameKey__sinit = 1;
+    AndroidGameKey__clinitBody();
+    if jexc != 0 { AndroidGameKey__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidGameKey__clinitBody() -> i64 {
     Input__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@ var ProcessingFrameIndexFactory__sv_currentFrame: i64 = 0;
 recursive fn ProcessingFrameIndexFactory__sget_currentFrame() -> i64 { ProcessingFrameIndexFactory__clinit(); return ProcessingFrameIndexFactory__sv_currentFrame; }
 recursive fn ProcessingFrameIndexFactory__sset_currentFrame(v: i64) -> i64 { ProcessingFrameIndexFactory__clinit(); if jexc != 0 { return 0; } ProcessingFrameIndexFactory__sv_currentFrame = v; return v; }
 recursive fn ProcessingFrameIndexFactory__clinit() -> i64 {
-    if jexc != 0 || ProcessingFrameIndexFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ProcessingFrameIndexFactory__sinit == 2 { return jr_noClassDef("ProcessingFrameIndexFactory"); }
+    if ProcessingFrameIndexFactory__sinit != 0 { return 0; }
     ProcessingFrameIndexFactory__sinit = 1;
+    ProcessingFrameIndexFactory__clinitBody();
+    if jexc != 0 { ProcessingFrameIndexFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ProcessingFrameIndexFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ProcessingFrameIndexFactory__sv_currentFrame = 0;

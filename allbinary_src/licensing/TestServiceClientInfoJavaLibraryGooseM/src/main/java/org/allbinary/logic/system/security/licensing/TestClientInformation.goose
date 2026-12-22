@@ -18,8 +18,15 @@
 // jclass TestClientInformation extends AbeClientInformation
 var TestClientInformation__sinit: i64 = 0;
 recursive fn TestClientInformation__clinit() -> i64 {
-    if jexc != 0 || TestClientInformation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TestClientInformation__sinit == 2 { return jr_noClassDef("TestClientInformation"); }
+    if TestClientInformation__sinit != 0 { return 0; }
     TestClientInformation__sinit = 1;
+    TestClientInformation__clinitBody();
+    if jexc != 0 { TestClientInformation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TestClientInformation__clinitBody() -> i64 {
     AbeClientInformation__clinit();
     if jexc != 0 { return 0; }
     return 0;

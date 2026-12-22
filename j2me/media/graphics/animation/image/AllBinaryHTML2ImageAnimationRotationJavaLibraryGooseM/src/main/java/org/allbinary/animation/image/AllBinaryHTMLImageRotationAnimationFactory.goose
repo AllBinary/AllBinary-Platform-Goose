@@ -19,8 +19,15 @@
 // jfield AllBinaryHTMLImageRotationAnimationFactory angleIncrement
 var AllBinaryHTMLImageRotationAnimationFactory__sinit: i64 = 0;
 recursive fn AllBinaryHTMLImageRotationAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || AllBinaryHTMLImageRotationAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryHTMLImageRotationAnimationFactory__sinit == 2 { return jr_noClassDef("AllBinaryHTMLImageRotationAnimationFactory"); }
+    if AllBinaryHTMLImageRotationAnimationFactory__sinit != 0 { return 0; }
     AllBinaryHTMLImageRotationAnimationFactory__sinit = 1;
+    AllBinaryHTMLImageRotationAnimationFactory__clinitBody();
+    if jexc != 0 { AllBinaryHTMLImageRotationAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryHTMLImageRotationAnimationFactory__clinitBody() -> i64 {
     BaseImageAnimationFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -88,9 +95,9 @@ recursive fn AllBinaryHTMLImageRotationAnimationFactory__m_getInstance_1__pI(thi
         if jexc != 0 { return 0; }
         var l_copyOfScaledImage: i64 = jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), l_scaledImage);
         if jexc != 0 { return 0; }
-        let jcond_N74999: i64 = jb(jt(jb(jgetf_dx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)) || jt(jb(jgetf_dy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)));
+        let jcond_N74993: i64 = jb(jt(jb(jgetf_dx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)) || jt(jb(jgetf_dy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74999) {
+        if jt(jcond_N74993) {
             jm_processAdjust_1__hO(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), this);
             if jexc != 0 { return 0; }
             return AllBinaryAdjustedHTMLImageRotationAnimation__new_7(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(jm_getAngleIncrement_0(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(AllBinaryHTMLImageRotationAnimationFactory__uget_animationBehaviorFactory(this)));

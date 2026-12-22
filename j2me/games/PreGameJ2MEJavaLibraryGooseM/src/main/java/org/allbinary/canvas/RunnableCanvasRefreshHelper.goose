@@ -19,8 +19,15 @@
 // jfield RunnableCanvasRefreshHelper runnableCanvas
 var RunnableCanvasRefreshHelper__sinit: i64 = 0;
 recursive fn RunnableCanvasRefreshHelper__clinit() -> i64 {
-    if jexc != 0 || RunnableCanvasRefreshHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RunnableCanvasRefreshHelper__sinit == 2 { return jr_noClassDef("RunnableCanvasRefreshHelper"); }
+    if RunnableCanvasRefreshHelper__sinit != 0 { return 0; }
     RunnableCanvasRefreshHelper__sinit = 1;
+    RunnableCanvasRefreshHelper__clinitBody();
+    if jexc != 0 { RunnableCanvasRefreshHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RunnableCanvasRefreshHelper__clinitBody() -> i64 {
     Processor__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield PacePatrolAI trackingList firingDistance isFollowLimitedByTerrain
 var PacePatrolAI__sinit: i64 = 0;
 recursive fn PacePatrolAI__clinit() -> i64 {
-    if jexc != 0 || PacePatrolAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PacePatrolAI__sinit == 2 { return jr_noClassDef("PacePatrolAI"); }
+    if PacePatrolAI__sinit != 0 { return 0; }
     PacePatrolAI__sinit = 1;
+    PacePatrolAI__clinitBody();
+    if jexc != 0 { PacePatrolAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PacePatrolAI__clinitBody() -> i64 {
     BasePatrolAI__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -132,20 +139,20 @@ recursive fn PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this: i64) -
             var l_absYDistance: i64 = jr_iabs(l_yDistance);
             if jexc != 0 { break; }
             if jt(jb(l_absYDistance <= 100)) {
-                let jcond_N80075: i64 = jb(l_absXDistance < jidiv(PacePatrolAI__u_getFiringDistance_0(this), 2));
+                let jcond_N80077: i64 = jb(l_absXDistance < jidiv(PacePatrolAI__u_getFiringDistance_0(this), 2));
                 if jexc != 0 { break; }
-                if jt(jcond_N80075) {
+                if jt(jcond_N80077) {
                     jasg(l_directionCompositeInterface, jm_getOwnerLayerInterface_0(this));
                     if jexc != 0 { break; }
-                    let jcond_N80169: i64 = jb(jt(jb(l_xDistance < 0)) && jt(jb(jm_getDirection_0(l_directionCompositeInterface) == jgetf_RIGHT(l_directionFactory))));
+                    let jcond_N80171: i64 = jb(jt(jb(l_xDistance < 0)) && jt(jb(jm_getDirection_0(l_directionCompositeInterface) == jgetf_RIGHT(l_directionFactory))));
                     if jexc != 0 { break; }
-                    if jt(jcond_N80169) {
+                    if jt(jcond_N80171) {
                         jasg(l_direction, jgetf_RIGHT(l_directionFactory));
                         if jexc != 0 { break; }
                     } else {
-                    let jcond_N80244: i64 = jb(jt(jb(l_xDistance > 0)) && jt(jb(jm_getDirection_0(l_directionCompositeInterface) == jgetf_LEFT(l_directionFactory))));
+                    let jcond_N80246: i64 = jb(jt(jb(l_xDistance > 0)) && jt(jb(jm_getDirection_0(l_directionCompositeInterface) == jgetf_LEFT(l_directionFactory))));
                     if jexc != 0 { break; }
-                    if jt(jcond_N80244) {
+                    if jt(jcond_N80246) {
                         jasg(l_direction, jgetf_LEFT(l_directionFactory));
                         if jexc != 0 { break; }
                     }

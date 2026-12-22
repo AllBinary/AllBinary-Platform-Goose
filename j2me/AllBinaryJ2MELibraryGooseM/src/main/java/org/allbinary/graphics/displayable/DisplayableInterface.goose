@@ -23,8 +23,15 @@
 // jabstract DisplayableInterface setCommandListener_1
 var DisplayableInterface__sinit: i64 = 0;
 recursive fn DisplayableInterface__clinit() -> i64 {
-    if jexc != 0 || DisplayableInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DisplayableInterface__sinit == 2 { return jr_noClassDef("DisplayableInterface"); }
+    if DisplayableInterface__sinit != 0 { return 0; }
     DisplayableInterface__sinit = 1;
+    DisplayableInterface__clinitBody();
+    if jexc != 0 { DisplayableInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DisplayableInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jfield ColorCompositeSpriteIndexedAnimationFactory animationFactorySpriteScaleUtil basicColorArray
 var ColorCompositeSpriteIndexedAnimationFactory__sinit: i64 = 0;
 recursive fn ColorCompositeSpriteIndexedAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || ColorCompositeSpriteIndexedAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ColorCompositeSpriteIndexedAnimationFactory__sinit == 2 { return jr_noClassDef("ColorCompositeSpriteIndexedAnimationFactory"); }
+    if ColorCompositeSpriteIndexedAnimationFactory__sinit != 0 { return 0; }
     ColorCompositeSpriteIndexedAnimationFactory__sinit = 1;
+    ColorCompositeSpriteIndexedAnimationFactory__clinitBody();
+    if jexc != 0 { ColorCompositeSpriteIndexedAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ColorCompositeSpriteIndexedAnimationFactory__clinitBody() -> i64 {
     BaseImageAnimationFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

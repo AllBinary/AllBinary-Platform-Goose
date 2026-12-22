@@ -87,8 +87,15 @@ var PaymentData__sv_MAGNETICINKCHECKREADER: i64 = 0;
 recursive fn PaymentData__sget_MAGNETICINKCHECKREADER() -> i64 { PaymentData__clinit(); return PaymentData__sv_MAGNETICINKCHECKREADER; }
 recursive fn PaymentData__sset_MAGNETICINKCHECKREADER(v: i64) -> i64 { PaymentData__clinit(); if jexc != 0 { return 0; } PaymentData__sv_MAGNETICINKCHECKREADER = v; return v; }
 recursive fn PaymentData__clinit() -> i64 {
-    if jexc != 0 || PaymentData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentData__sinit == 2 { return jr_noClassDef("PaymentData"); }
+    if PaymentData__sinit != 0 { return 0; }
     PaymentData__sinit = 1;
+    PaymentData__clinitBody();
+    if jexc != 0 { PaymentData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     PaymentData__sv_MIN = 4;

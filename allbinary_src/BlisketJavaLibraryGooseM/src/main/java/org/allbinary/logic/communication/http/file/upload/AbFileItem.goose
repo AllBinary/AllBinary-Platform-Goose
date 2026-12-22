@@ -19,8 +19,15 @@
 // jfield AbFileItem logUtil commonStrings name fieldName byteArray
 var AbFileItem__sinit: i64 = 0;
 recursive fn AbFileItem__clinit() -> i64 {
-    if jexc != 0 || AbFileItem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbFileItem__sinit == 2 { return jr_noClassDef("AbFileItem"); }
+    if AbFileItem__sinit != 0 { return 0; }
     AbFileItem__sinit = 1;
+    AbFileItem__clinitBody();
+    if jexc != 0 { AbFileItem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbFileItem__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -94,15 +101,15 @@ recursive fn AbFileItem__m_getString_1__pS(this: i64, p_encoding: i64) -> i64 {
 recursive fn AbFileItem__m_getString_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            if true { let jrv: i64 = jm_getString_1__hA(FileItemUtil__s_getInstance_0(), AbFileItem__uget_byteArray(this)); if jexc != 0 { break; } return jrv; }
+            if true { let jrv: i64 = jm_getString_1__hA__xbyteA(FileItemUtil__s_getInstance_0(), AbFileItem__uget_byteArray(this)); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N72175: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72176: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72175) {
+            if jt(jcond_N72176) {
                 jm_put_4__hSOSO(AbFileItem__uget_logUtil(this), jgetf_EXCEPTION(AbFileItem__uget_commonStrings(this)), this, jr_str("getString"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -144,9 +151,9 @@ recursive fn AbFileItem__m_setFieldName_1__pS(this: i64, p_name: i64) -> i64 {
 }
 recursive fn AbFileItem__m_isFormField_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N72807: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), AbFileItem__uget_fieldName(this));
+        let jcond_N72808: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), AbFileItem__uget_fieldName(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72807) {
+        if jt(jcond_N72808) {
             return 0;
         } else {
             return 1;

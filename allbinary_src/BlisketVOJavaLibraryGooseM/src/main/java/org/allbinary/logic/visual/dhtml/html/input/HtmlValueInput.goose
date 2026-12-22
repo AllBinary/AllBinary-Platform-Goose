@@ -19,8 +19,15 @@
 // jfield HtmlValueInput value VALUE
 var HtmlValueInput__sinit: i64 = 0;
 recursive fn HtmlValueInput__clinit() -> i64 {
-    if jexc != 0 || HtmlValueInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlValueInput__sinit == 2 { return jr_noClassDef("HtmlValueInput"); }
+    if HtmlValueInput__sinit != 0 { return 0; }
     HtmlValueInput__sinit = 1;
+    HtmlValueInput__clinitBody();
+    if jexc != 0 { HtmlValueInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlValueInput__clinitBody() -> i64 {
     HtmlInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

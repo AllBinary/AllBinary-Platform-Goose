@@ -22,8 +22,15 @@ var Globals__sv_instance: i64 = 0;
 recursive fn Globals__sget_instance() -> i64 { Globals__clinit(); return Globals__sv_instance; }
 recursive fn Globals__sset_instance(v: i64) -> i64 { Globals__clinit(); if jexc != 0 { return 0; } Globals__sv_instance = v; return v; }
 recursive fn Globals__clinit() -> i64 {
-    if jexc != 0 || Globals__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Globals__sinit == 2 { return jr_noClassDef("Globals"); }
+    if Globals__sinit != 0 { return 0; }
     Globals__sinit = 1;
+    Globals__clinitBody();
+    if jexc != 0 { Globals__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Globals__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = Globals__new_0(); if jexc != 0 { return 0; } Globals__sv_instance = jv; }

@@ -18,8 +18,15 @@
 // jclass TransformInfoEntityFactory extends Object
 var TransformInfoEntityFactory__sinit: i64 = 0;
 recursive fn TransformInfoEntityFactory__clinit() -> i64 {
-    if jexc != 0 || TransformInfoEntityFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoEntityFactory__sinit == 2 { return jr_noClassDef("TransformInfoEntityFactory"); }
+    if TransformInfoEntityFactory__sinit != 0 { return 0; }
     TransformInfoEntityFactory__sinit = 1;
+    TransformInfoEntityFactory__clinitBody();
+    if jexc != 0 { TransformInfoEntityFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoEntityFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

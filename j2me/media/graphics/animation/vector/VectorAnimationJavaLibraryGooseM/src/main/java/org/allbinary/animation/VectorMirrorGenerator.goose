@@ -22,8 +22,15 @@ var VectorMirrorGenerator__sv_instance: i64 = 0;
 recursive fn VectorMirrorGenerator__sget_instance() -> i64 { VectorMirrorGenerator__clinit(); return VectorMirrorGenerator__sv_instance; }
 recursive fn VectorMirrorGenerator__sset_instance(v: i64) -> i64 { VectorMirrorGenerator__clinit(); if jexc != 0 { return 0; } VectorMirrorGenerator__sv_instance = v; return v; }
 recursive fn VectorMirrorGenerator__clinit() -> i64 {
-    if jexc != 0 || VectorMirrorGenerator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VectorMirrorGenerator__sinit == 2 { return jr_noClassDef("VectorMirrorGenerator"); }
+    if VectorMirrorGenerator__sinit != 0 { return 0; }
     VectorMirrorGenerator__sinit = 1;
+    VectorMirrorGenerator__clinitBody();
+    if jexc != 0 { VectorMirrorGenerator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VectorMirrorGenerator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = VectorMirrorGenerator__new_0(); if jexc != 0 { return 0; } VectorMirrorGenerator__sv_instance = jv; }
@@ -114,8 +121,8 @@ recursive fn VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i6
                         l_index = ji(l_index + 1);
                     }
                     jfirst_N69203 = false;
-                    let jcond_N69316: i64 = jb(l_index < jr_alen(l_points)); if jexc != 0 || !jt(jcond_N69316) { break; }
-                jm_add_1__hO(l_pointsBasicArrayList, jm_getInstance_2__hOI(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width));
+                    let jcond_N69317: i64 = jb(l_index < jr_alen(l_points)); if jexc != 0 || !jt(jcond_N69317) { break; }
+                jm_add_1__hO(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width));
                 if jexc != 0 { break; }
                 }
             }

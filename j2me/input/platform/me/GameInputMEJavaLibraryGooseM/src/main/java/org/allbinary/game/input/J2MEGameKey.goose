@@ -18,8 +18,15 @@
 // jclass J2MEGameKey extends Input
 var J2MEGameKey__sinit: i64 = 0;
 recursive fn J2MEGameKey__clinit() -> i64 {
-    if jexc != 0 || J2MEGameKey__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if J2MEGameKey__sinit == 2 { return jr_noClassDef("J2MEGameKey"); }
+    if J2MEGameKey__sinit != 0 { return 0; }
     J2MEGameKey__sinit = 1;
+    J2MEGameKey__clinitBody();
+    if jexc != 0 { J2MEGameKey__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn J2MEGameKey__clinitBody() -> i64 {
     Input__clinit();
     if jexc != 0 { return 0; }
     return 0;

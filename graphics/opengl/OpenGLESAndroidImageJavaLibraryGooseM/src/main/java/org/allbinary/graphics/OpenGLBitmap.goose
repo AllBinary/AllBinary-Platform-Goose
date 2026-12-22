@@ -5,8 +5,15 @@
 // jfield OpenGLBitmap bitmap
 var OpenGLBitmap__sinit: i64 = 0;
 recursive fn OpenGLBitmap__clinit() -> i64 {
-    if jexc != 0 || OpenGLBitmap__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLBitmap__sinit == 2 { return jr_noClassDef("OpenGLBitmap"); }
+    if OpenGLBitmap__sinit != 0 { return 0; }
     OpenGLBitmap__sinit = 1;
+    OpenGLBitmap__clinitBody();
+    if jexc != 0 { OpenGLBitmap__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLBitmap__clinitBody() -> i64 {
     PlatformBitmapBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

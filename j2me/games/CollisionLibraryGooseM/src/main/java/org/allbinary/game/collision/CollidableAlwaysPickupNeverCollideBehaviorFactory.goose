@@ -22,8 +22,15 @@ var CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC: i64 = 0;
 recursive fn CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC() -> i64 { CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit(); return CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC; }
 recursive fn CollidableAlwaysPickupNeverCollideBehaviorFactory__sset_instanceC(v: i64) -> i64 { CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit(); if jexc != 0 { return 0; } CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = v; return v; }
 recursive fn CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit() -> i64 {
-    if jexc != 0 || CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit == 2 { return jr_noClassDef("CollidableAlwaysPickupNeverCollideBehaviorFactory"); }
+    if CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit != 0 { return 0; }
     CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit = 1;
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__clinitBody();
+    if jexc != 0 { CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableAlwaysPickupNeverCollideBehaviorFactory__clinitBody() -> i64 {
     CollidableBaseBehaviorFactory__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0(); if jexc != 0 { return 0; } CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = jv; }

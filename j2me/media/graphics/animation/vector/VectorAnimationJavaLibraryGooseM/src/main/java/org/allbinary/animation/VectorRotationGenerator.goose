@@ -22,8 +22,15 @@ var VectorRotationGenerator__sv_instance: i64 = 0;
 recursive fn VectorRotationGenerator__sget_instance() -> i64 { VectorRotationGenerator__clinit(); return VectorRotationGenerator__sv_instance; }
 recursive fn VectorRotationGenerator__sset_instance(v: i64) -> i64 { VectorRotationGenerator__clinit(); if jexc != 0 { return 0; } VectorRotationGenerator__sv_instance = v; return v; }
 recursive fn VectorRotationGenerator__clinit() -> i64 {
-    if jexc != 0 || VectorRotationGenerator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VectorRotationGenerator__sinit == 2 { return jr_noClassDef("VectorRotationGenerator"); }
+    if VectorRotationGenerator__sinit != 0 { return 0; }
     VectorRotationGenerator__sinit = 1;
+    VectorRotationGenerator__clinitBody();
+    if jexc != 0 { VectorRotationGenerator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VectorRotationGenerator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = VectorRotationGenerator__new_0(); if jexc != 0 { return 0; } VectorRotationGenerator__sv_instance = jv; }

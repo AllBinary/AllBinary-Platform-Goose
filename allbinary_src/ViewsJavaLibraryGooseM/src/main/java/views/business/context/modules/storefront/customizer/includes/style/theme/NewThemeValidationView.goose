@@ -19,8 +19,15 @@
 // jfield NewThemeValidationView logUtil
 var NewThemeValidationView__sinit: i64 = 0;
 recursive fn NewThemeValidationView__clinit() -> i64 {
-    if jexc != 0 || NewThemeValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NewThemeValidationView__sinit == 2 { return jr_noClassDef("NewThemeValidationView"); }
+    if NewThemeValidationView__sinit != 0 { return 0; }
     NewThemeValidationView__sinit = 1;
+    NewThemeValidationView__clinitBody();
+    if jexc != 0 { NewThemeValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NewThemeValidationView__clinitBody() -> i64 {
     CssCustomizerView__clinit();
     if jexc != 0 { return 0; }
     return 0;

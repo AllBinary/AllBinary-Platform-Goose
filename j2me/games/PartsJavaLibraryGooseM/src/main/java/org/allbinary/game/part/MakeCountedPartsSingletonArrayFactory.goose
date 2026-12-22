@@ -22,8 +22,15 @@ var MakeCountedPartsSingletonArrayFactory__sv_instance: i64 = 0;
 recursive fn MakeCountedPartsSingletonArrayFactory__sget_instance() -> i64 { MakeCountedPartsSingletonArrayFactory__clinit(); return MakeCountedPartsSingletonArrayFactory__sv_instance; }
 recursive fn MakeCountedPartsSingletonArrayFactory__sset_instance(v: i64) -> i64 { MakeCountedPartsSingletonArrayFactory__clinit(); if jexc != 0 { return 0; } MakeCountedPartsSingletonArrayFactory__sv_instance = v; return v; }
 recursive fn MakeCountedPartsSingletonArrayFactory__clinit() -> i64 {
-    if jexc != 0 || MakeCountedPartsSingletonArrayFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MakeCountedPartsSingletonArrayFactory__sinit == 2 { return jr_noClassDef("MakeCountedPartsSingletonArrayFactory"); }
+    if MakeCountedPartsSingletonArrayFactory__sinit != 0 { return 0; }
     MakeCountedPartsSingletonArrayFactory__sinit = 1;
+    MakeCountedPartsSingletonArrayFactory__clinitBody();
+    if jexc != 0 { MakeCountedPartsSingletonArrayFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MakeCountedPartsSingletonArrayFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = MakeCountedPartsSingletonArrayFactory__new_0(); if jexc != 0 { return 0; } MakeCountedPartsSingletonArrayFactory__sv_instance = jv; }

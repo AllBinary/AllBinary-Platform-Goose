@@ -18,8 +18,15 @@
 // jclass PacePatrolAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var PacePatrolAIFactory__sinit: i64 = 0;
 recursive fn PacePatrolAIFactory__clinit() -> i64 {
-    if jexc != 0 || PacePatrolAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PacePatrolAIFactory__sinit == 2 { return jr_noClassDef("PacePatrolAIFactory"); }
+    if PacePatrolAIFactory__sinit != 0 { return 0; }
     PacePatrolAIFactory__sinit = 1;
+    PacePatrolAIFactory__clinitBody();
+    if jexc != 0 { PacePatrolAIFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PacePatrolAIFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield UpdateMyFontProcessor updateMeasurementProcessor
 var UpdateMyFontProcessor__sinit: i64 = 0;
 recursive fn UpdateMyFontProcessor__clinit() -> i64 {
-    if jexc != 0 || UpdateMyFontProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UpdateMyFontProcessor__sinit == 2 { return jr_noClassDef("UpdateMyFontProcessor"); }
+    if UpdateMyFontProcessor__sinit != 0 { return 0; }
     UpdateMyFontProcessor__sinit = 1;
+    UpdateMyFontProcessor__clinitBody();
+    if jexc != 0 { UpdateMyFontProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UpdateMyFontProcessor__clinitBody() -> i64 {
     MyFontProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

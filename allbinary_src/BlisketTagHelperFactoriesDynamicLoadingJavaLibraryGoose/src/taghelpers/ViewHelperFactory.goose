@@ -24,8 +24,15 @@ var ViewHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn ViewHelperFactory__sget_FACTORYNAME() -> i64 { ViewHelperFactory__clinit(); return ViewHelperFactory__sv_FACTORYNAME; }
 recursive fn ViewHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { ViewHelperFactory__clinit(); if jexc != 0 { return 0; } ViewHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn ViewHelperFactory__clinit() -> i64 {
-    if jexc != 0 || ViewHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ViewHelperFactory__sinit == 2 { return jr_noClassDef("ViewHelperFactory"); }
+    if ViewHelperFactory__sinit != 0 { return 0; }
     ViewHelperFactory__sinit = 1;
+    ViewHelperFactory__clinitBody();
+    if jexc != 0 { ViewHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ViewHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ViewHelperFactory__sv_CLASSNAME = jr_str("taghelpers.ViewHelper");

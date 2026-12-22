@@ -22,8 +22,15 @@ var SmallBasicColorCacheFactory__sv_instance: i64 = 0;
 recursive fn SmallBasicColorCacheFactory__sget_instance() -> i64 { SmallBasicColorCacheFactory__clinit(); return SmallBasicColorCacheFactory__sv_instance; }
 recursive fn SmallBasicColorCacheFactory__sset_instance(v: i64) -> i64 { SmallBasicColorCacheFactory__clinit(); if jexc != 0 { return 0; } SmallBasicColorCacheFactory__sv_instance = v; return v; }
 recursive fn SmallBasicColorCacheFactory__clinit() -> i64 {
-    if jexc != 0 || SmallBasicColorCacheFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SmallBasicColorCacheFactory__sinit == 2 { return jr_noClassDef("SmallBasicColorCacheFactory"); }
+    if SmallBasicColorCacheFactory__sinit != 0 { return 0; }
     SmallBasicColorCacheFactory__sinit = 1;
+    SmallBasicColorCacheFactory__clinitBody();
+    if jexc != 0 { SmallBasicColorCacheFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SmallBasicColorCacheFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = SmallBasicColorCacheFactory__new_0(); if jexc != 0 { return 0; } SmallBasicColorCacheFactory__sv_instance = jv; }

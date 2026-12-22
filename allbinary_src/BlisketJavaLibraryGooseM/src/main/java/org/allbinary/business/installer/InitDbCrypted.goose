@@ -19,8 +19,15 @@
 // jfield InitDbCrypted logUtil userDbInitInfo inventoryDbInitInfo historyDbInitInfo staticpagesDbInitInfo logDbInitInfo SQL_FILE
 var InitDbCrypted__sinit: i64 = 0;
 recursive fn InitDbCrypted__clinit() -> i64 {
-    if jexc != 0 || InitDbCrypted__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InitDbCrypted__sinit == 2 { return jr_noClassDef("InitDbCrypted"); }
+    if InitDbCrypted__sinit != 0 { return 0; }
     InitDbCrypted__sinit = 1;
+    InitDbCrypted__clinitBody();
+    if jexc != 0 { InitDbCrypted__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InitDbCrypted__clinitBody() -> i64 {
     AbDatabaseManagement__clinit();
     if jexc != 0 { return 0; }
     return 0;

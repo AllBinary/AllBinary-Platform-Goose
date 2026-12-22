@@ -19,8 +19,15 @@
 // jfield KeyFactoryInitializer logUtil
 var KeyFactoryInitializer__sinit: i64 = 0;
 recursive fn KeyFactoryInitializer__clinit() -> i64 {
-    if jexc != 0 || KeyFactoryInitializer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeyFactoryInitializer__sinit == 2 { return jr_noClassDef("KeyFactoryInitializer"); }
+    if KeyFactoryInitializer__sinit != 0 { return 0; }
     KeyFactoryInitializer__sinit = 1;
+    KeyFactoryInitializer__clinitBody();
+    if jexc != 0 { KeyFactoryInitializer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeyFactoryInitializer__clinitBody() -> i64 {
     Init__clinit();
     if jexc != 0 { return 0; }
     return 0;

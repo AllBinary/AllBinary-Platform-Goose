@@ -18,8 +18,15 @@
 // jclass MidletActivityBase extends Activity implements GameFeatureListenerInterface GameInitializedListenerInterface SimpleProgressActivityInterface KeyInputViewCompositeInterface GenericMotionEventVerifyInterface
 var MidletActivityBase__sinit: i64 = 0;
 recursive fn MidletActivityBase__clinit() -> i64 {
-    if jexc != 0 || MidletActivityBase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MidletActivityBase__sinit == 2 { return jr_noClassDef("MidletActivityBase"); }
+    if MidletActivityBase__sinit != 0 { return 0; }
     MidletActivityBase__sinit = 1;
+    MidletActivityBase__clinitBody();
+    if jexc != 0 { MidletActivityBase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MidletActivityBase__clinitBody() -> i64 {
     Activity__clinit();
     if jexc != 0 { return 0; }
     return 0;

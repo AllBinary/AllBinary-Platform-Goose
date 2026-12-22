@@ -4,8 +4,15 @@
 // jclass ABImageStringItem extends Object
 var ABImageStringItem__sinit: i64 = 0;
 recursive fn ABImageStringItem__clinit() -> i64 {
-    if jexc != 0 || ABImageStringItem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ABImageStringItem__sinit == 2 { return jr_noClassDef("ABImageStringItem"); }
+    if ABImageStringItem__sinit != 0 { return 0; }
     ABImageStringItem__sinit = 1;
+    ABImageStringItem__clinitBody();
+    if jexc != 0 { ABImageStringItem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ABImageStringItem__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

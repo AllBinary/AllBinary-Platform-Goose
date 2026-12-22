@@ -21,8 +21,15 @@
 // jabstract RunnableInterface setThread_1
 var RunnableInterface__sinit: i64 = 0;
 recursive fn RunnableInterface__clinit() -> i64 {
-    if jexc != 0 || RunnableInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RunnableInterface__sinit == 2 { return jr_noClassDef("RunnableInterface"); }
+    if RunnableInterface__sinit != 0 { return 0; }
     RunnableInterface__sinit = 1;
+    RunnableInterface__clinitBody();
+    if jexc != 0 { RunnableInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RunnableInterface__clinitBody() -> i64 {
     return 0;
 }
 

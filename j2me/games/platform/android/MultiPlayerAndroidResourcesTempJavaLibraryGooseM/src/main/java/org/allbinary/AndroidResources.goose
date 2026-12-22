@@ -8,8 +8,15 @@ var AndroidResources__sv_instance: i64 = 0;
 recursive fn AndroidResources__sget_instance() -> i64 { AndroidResources__clinit(); return AndroidResources__sv_instance; }
 recursive fn AndroidResources__sset_instance(v: i64) -> i64 { AndroidResources__clinit(); if jexc != 0 { return 0; } AndroidResources__sv_instance = v; return v; }
 recursive fn AndroidResources__clinit() -> i64 {
-    if jexc != 0 || AndroidResources__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidResources__sinit == 2 { return jr_noClassDef("AndroidResources"); }
+    if AndroidResources__sinit != 0 { return 0; }
     AndroidResources__sinit = 1;
+    AndroidResources__clinitBody();
+    if jexc != 0 { AndroidResources__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidResources__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AndroidResources__new_0(); if jexc != 0 { return 0; } AndroidResources__sv_instance = jv; }

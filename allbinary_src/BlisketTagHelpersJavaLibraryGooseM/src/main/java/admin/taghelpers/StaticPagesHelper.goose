@@ -19,8 +19,15 @@
 // jfield StaticPagesHelper logUtil portion
 var StaticPagesHelper__sinit: i64 = 0;
 recursive fn StaticPagesHelper__clinit() -> i64 {
-    if jexc != 0 || StaticPagesHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StaticPagesHelper__sinit == 2 { return jr_noClassDef("StaticPagesHelper"); }
+    if StaticPagesHelper__sinit != 0 { return 0; }
     StaticPagesHelper__sinit = 1;
+    StaticPagesHelper__clinitBody();
+    if jexc != 0 { StaticPagesHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StaticPagesHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

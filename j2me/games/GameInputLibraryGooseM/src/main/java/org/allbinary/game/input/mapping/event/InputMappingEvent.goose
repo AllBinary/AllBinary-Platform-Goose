@@ -19,8 +19,15 @@
 // jfield InputMappingEvent inputToGameKeyMapping
 var InputMappingEvent__sinit: i64 = 0;
 recursive fn InputMappingEvent__clinit() -> i64 {
-    if jexc != 0 || InputMappingEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputMappingEvent__sinit == 2 { return jr_noClassDef("InputMappingEvent"); }
+    if InputMappingEvent__sinit != 0 { return 0; }
     InputMappingEvent__sinit = 1;
+    InputMappingEvent__clinitBody();
+    if jexc != 0 { InputMappingEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputMappingEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

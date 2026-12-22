@@ -21,8 +21,15 @@ var SecondaryPlayerQueueFactory__sv_SINGLETON: i64 = 0;
 recursive fn SecondaryPlayerQueueFactory__sget_SINGLETON() -> i64 { SecondaryPlayerQueueFactory__clinit(); return SecondaryPlayerQueueFactory__sv_SINGLETON; }
 recursive fn SecondaryPlayerQueueFactory__sset_SINGLETON(v: i64) -> i64 { SecondaryPlayerQueueFactory__clinit(); if jexc != 0 { return 0; } SecondaryPlayerQueueFactory__sv_SINGLETON = v; return v; }
 recursive fn SecondaryPlayerQueueFactory__clinit() -> i64 {
-    if jexc != 0 || SecondaryPlayerQueueFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SecondaryPlayerQueueFactory__sinit == 2 { return jr_noClassDef("SecondaryPlayerQueueFactory"); }
+    if SecondaryPlayerQueueFactory__sinit != 0 { return 0; }
     SecondaryPlayerQueueFactory__sinit = 1;
+    SecondaryPlayerQueueFactory__clinitBody();
+    if jexc != 0 { SecondaryPlayerQueueFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SecondaryPlayerQueueFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PlayerQueue__new_1(4); if jexc != 0 { return 0; } SecondaryPlayerQueueFactory__sv_SINGLETON = jv; }

@@ -19,8 +19,15 @@
 // jfield TextAnimation updateMyFontProcessor myFontProcessor textArrayP anchor fontHeight offsetY textChangeListener
 var TextAnimation__sinit: i64 = 0;
 recursive fn TextAnimation__clinit() -> i64 {
-    if jexc != 0 || TextAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TextAnimation__sinit == 2 { return jr_noClassDef("TextAnimation"); }
+    if TextAnimation__sinit != 0 { return 0; }
     TextAnimation__sinit = 1;
+    TextAnimation__clinitBody();
+    if jexc != 0 { TextAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TextAnimation__clinitBody() -> i64 {
     IndexedAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -155,21 +162,21 @@ recursive fn TextAnimation__m_setText_1__pS(this: i64, p_text: i64) -> i64 {
             }
             if jexc != 0 { return 0; }
         }
-        let jcond_N78538: i64 = jb(jm_size_0(l_list) > 0);
+        let jcond_N78539: i64 = jb(jm_size_0(l_list) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N78538) {
+        if jt(jcond_N78539) {
             var l_textArray: i64 = jr_newArray(jm_size_0(l_list));
             if jexc != 0 { return 0; }
             var l_size: i64 = jm_size_0(l_list);
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N78778 = true;
+                var jfirst_N78779 = true;
                 loop {
-                    if !jfirst_N78778 {
+                    if !jfirst_N78779 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N78778 = false;
+                    jfirst_N78779 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jr_aset(l_textArray, l_index, jm_get_1__hI(l_list, l_index));
                 if jexc != 0 { break; }

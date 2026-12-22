@@ -18,8 +18,15 @@
 // jclass ValidationView extends PaymentView implements ValidationComponentInterface
 var ValidationView__sinit: i64 = 0;
 recursive fn ValidationView__clinit() -> i64 {
-    if jexc != 0 || ValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ValidationView__sinit == 2 { return jr_noClassDef("ValidationView"); }
+    if ValidationView__sinit != 0 { return 0; }
     ValidationView__sinit = 1;
+    ValidationView__clinitBody();
+    if jexc != 0 { ValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ValidationView__clinitBody() -> i64 {
     PaymentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

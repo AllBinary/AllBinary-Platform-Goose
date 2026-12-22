@@ -19,8 +19,15 @@
 // jfield NewMetaValidationView logUtil
 var NewMetaValidationView__sinit: i64 = 0;
 recursive fn NewMetaValidationView__clinit() -> i64 {
-    if jexc != 0 || NewMetaValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NewMetaValidationView__sinit == 2 { return jr_noClassDef("NewMetaValidationView"); }
+    if NewMetaValidationView__sinit != 0 { return 0; }
     NewMetaValidationView__sinit = 1;
+    NewMetaValidationView__clinitBody();
+    if jexc != 0 { NewMetaValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NewMetaValidationView__clinitBody() -> i64 {
     MetaView__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield VectorExplosionAnimationFactory vectorExplosionGenerator basicColor animationBehaviorFactory
 var VectorExplosionAnimationFactory__sinit: i64 = 0;
 recursive fn VectorExplosionAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || VectorExplosionAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VectorExplosionAnimationFactory__sinit == 2 { return jr_noClassDef("VectorExplosionAnimationFactory"); }
+    if VectorExplosionAnimationFactory__sinit != 0 { return 0; }
     VectorExplosionAnimationFactory__sinit = 1;
+    VectorExplosionAnimationFactory__clinitBody();
+    if jexc != 0 { VectorExplosionAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VectorExplosionAnimationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

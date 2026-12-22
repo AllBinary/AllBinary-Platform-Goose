@@ -19,8 +19,15 @@
 // jfield UserNameOrderHistoryView logUtil request userName shipped partiallyShipped processing preprocessing cancelled ON
 var UserNameOrderHistoryView__sinit: i64 = 0;
 recursive fn UserNameOrderHistoryView__clinit() -> i64 {
-    if jexc != 0 || UserNameOrderHistoryView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserNameOrderHistoryView__sinit == 2 { return jr_noClassDef("UserNameOrderHistoryView"); }
+    if UserNameOrderHistoryView__sinit != 0 { return 0; }
     UserNameOrderHistoryView__sinit = 1;
+    UserNameOrderHistoryView__clinitBody();
+    if jexc != 0 { UserNameOrderHistoryView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserNameOrderHistoryView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -129,17 +136,17 @@ recursive fn UserNameOrderHistoryView__m_toXmlNode_1__pO(this: i64, p_document: 
                 jm_putF_3__hSOS(UserNameOrderHistoryView__uget_logUtil(this), jr_str("Attempt to View a users order history"), this, jr_str("view"));
                 if jexc != 0 { break; }
             }
-            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()));
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()));
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()));
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()));
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()));
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW()));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW()));
             if jexc != 0 { break; }
             return l_node;
             break;
@@ -147,9 +154,9 @@ recursive fn UserNameOrderHistoryView__m_toXmlNode_1__pO(this: i64, p_document: 
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N79478: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N79484: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N79478) {
+            if jt(jcond_N79484) {
                 jm_put_4__hSOSO(UserNameOrderHistoryView__uget_logUtil(this), jgetf_FAILURE(UserNameOrderHistoryView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -160,15 +167,15 @@ recursive fn UserNameOrderHistoryView__m_toXmlNode_1__pO(this: i64, p_document: 
 }
 recursive fn UserNameOrderHistoryView__m_isValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N79701: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N79707: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N79701) {
+        if jt(jcond_N79707) {
             jm_putF_3__hSOS(UserNameOrderHistoryView__uget_logUtil(this), jr_str("Started"), this, jgetf_IS_VALID(UserNameOrderHistoryView__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
-        let jcond_N79835: i64 = jb(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), UserNameOrderHistoryView__uget_userName(this))) == 1);
+        let jcond_N79841: i64 = jb(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), UserNameOrderHistoryView__uget_userName(this))) == 1);
         if jexc != 0 { return 0; }
-        if jt(jcond_N79835) {
+        if jt(jcond_N79841) {
             return Boolean__s_valueOf_1(1);
         }
         return Boolean__s_valueOf_1(0);
@@ -190,9 +197,9 @@ recursive fn UserNameOrderHistoryView__m_validationInfo_0(this: i64) -> i64 {
         if jt(jb(UserNameOrderHistoryView__uget_userName(this) == 0)) {
             return jr_str("No User Name Specified<br />");
         }
-        let jcond_N80123: i64 = jb(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), UserNameOrderHistoryView__uget_userName(this))) == 0);
+        let jcond_N80129: i64 = jb(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), UserNameOrderHistoryView__uget_userName(this))) == 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N80123) {
+        if jt(jcond_N80129) {
             return jr_str("Invalid User Name<br />");
         }
         return jr_str("Unknown Error<br />");

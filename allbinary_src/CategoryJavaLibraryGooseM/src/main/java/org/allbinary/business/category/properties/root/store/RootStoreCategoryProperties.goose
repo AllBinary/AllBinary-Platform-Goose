@@ -19,8 +19,15 @@
 // jfield RootStoreCategoryProperties logUtil pathData fileAbPath abPath category isRealRoot webAppAbPath transformInfoInterface
 var RootStoreCategoryProperties__sinit: i64 = 0;
 recursive fn RootStoreCategoryProperties__clinit() -> i64 {
-    if jexc != 0 || RootStoreCategoryProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RootStoreCategoryProperties__sinit == 2 { return jr_noClassDef("RootStoreCategoryProperties"); }
+    if RootStoreCategoryProperties__sinit != 0 { return 0; }
     RootStoreCategoryProperties__sinit = 1;
+    RootStoreCategoryProperties__clinitBody();
+    if jexc != 0 { RootStoreCategoryProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RootStoreCategoryProperties__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -71,9 +78,9 @@ recursive fn RootStoreCategoryProperties__init_2(this: i64, p_transformInfoInter
         RootStoreCategoryProperties__uset_abPath(this, l_categoryAbPath);
         RootStoreCategoryProperties__uset_category(this, jm_getNameFromPath_1__hS(RootStoreCategoryProperties__uget_pathData(this), jm_toString_0(l_categoryAbPath)));
         if jexc != 0 { return 0; }
-        let jcond_N74836: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), RootStoreCategoryProperties__uget_category(this));
+        let jcond_N74858: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), RootStoreCategoryProperties__uget_category(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74836) {
+        if jt(jcond_N74858) {
             RootStoreCategoryProperties__uset_isRealRoot(this, 1);
             RootStoreCategoryProperties__uset_category(this, jgetf_ROOTCATEGORY(CategoryData__s_getInstance_0()));
             if jexc != 0 { return 0; }
@@ -107,9 +114,9 @@ recursive fn RootStoreCategoryProperties__init_b_2(this: i64, p_transformInfoInt
         if jexc != 0 { return 0; }
         RootStoreCategoryProperties__uset_category(this, jm_getNameFromPath_1__hS(RootStoreCategoryProperties__uget_pathData(this), l_categoryPath));
         if jexc != 0 { return 0; }
-        let jcond_N75333: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), RootStoreCategoryProperties__uget_category(this));
+        let jcond_N75355: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), RootStoreCategoryProperties__uget_category(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75333) {
+        if jt(jcond_N75355) {
             RootStoreCategoryProperties__uset_isRealRoot(this, 1);
             RootStoreCategoryProperties__uset_category(this, jgetf_ROOTCATEGORY(CategoryData__s_getInstance_0()));
             if jexc != 0 { return 0; }
@@ -143,9 +150,9 @@ recursive fn RootStoreCategoryProperties__init_c_2(this: i64, p_transformInfoInt
         if jexc != 0 { return 0; }
         RootStoreCategoryProperties__uset_category(this, jm_getNameFromPath_1__hS(RootStoreCategoryProperties__uget_pathData(this), l_categoryPath));
         if jexc != 0 { return 0; }
-        let jcond_N75879: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), RootStoreCategoryProperties__uget_category(this));
+        let jcond_N75901: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), RootStoreCategoryProperties__uget_category(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75879) {
+        if jt(jcond_N75901) {
             RootStoreCategoryProperties__uset_isRealRoot(this, 1);
             RootStoreCategoryProperties__uset_category(this, jgetf_ROOTCATEGORY(CategoryData__s_getInstance_0()));
             if jexc != 0 { return 0; }
@@ -279,9 +286,9 @@ recursive fn RootStoreCategoryProperties__m_validationInfo_0(this: i64) -> i64 {
 }
 recursive fn RootStoreCategoryProperties__m_log_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N77936: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N77958: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N77936) {
+        if jt(jcond_N77958) {
             jm_putF_3__hSOS(RootStoreCategoryProperties__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("filePath = ")), jm_toString_0(RootStoreCategoryProperties__uget_fileAbPath(this))), jr_str("\npath = ")), jm_toString_0(RootStoreCategoryProperties__uget_abPath(this))), jr_str("\ncategory = ")), RootStoreCategoryProperties__uget_category(this))), this, jr_str("log()"));
             if jexc != 0 { return 0; }
         }

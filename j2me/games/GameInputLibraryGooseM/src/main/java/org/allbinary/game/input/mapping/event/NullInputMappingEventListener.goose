@@ -21,8 +21,15 @@ var NullInputMappingEventListener__sv_NULL_INPUT_MAPPING_EVENT_LISTENER: i64 = 0
 recursive fn NullInputMappingEventListener__sget_NULL_INPUT_MAPPING_EVENT_LISTENER() -> i64 { NullInputMappingEventListener__clinit(); return NullInputMappingEventListener__sv_NULL_INPUT_MAPPING_EVENT_LISTENER; }
 recursive fn NullInputMappingEventListener__sset_NULL_INPUT_MAPPING_EVENT_LISTENER(v: i64) -> i64 { NullInputMappingEventListener__clinit(); if jexc != 0 { return 0; } NullInputMappingEventListener__sv_NULL_INPUT_MAPPING_EVENT_LISTENER = v; return v; }
 recursive fn NullInputMappingEventListener__clinit() -> i64 {
-    if jexc != 0 || NullInputMappingEventListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullInputMappingEventListener__sinit == 2 { return jr_noClassDef("NullInputMappingEventListener"); }
+    if NullInputMappingEventListener__sinit != 0 { return 0; }
     NullInputMappingEventListener__sinit = 1;
+    NullInputMappingEventListener__clinitBody();
+    if jexc != 0 { NullInputMappingEventListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullInputMappingEventListener__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullInputMappingEventListener__new_0(); if jexc != 0 { return 0; } NullInputMappingEventListener__sv_NULL_INPUT_MAPPING_EVENT_LISTENER = jv; }

@@ -22,8 +22,15 @@ var AndroidServicesUtil__sv_instance: i64 = 0;
 recursive fn AndroidServicesUtil__sget_instance() -> i64 { AndroidServicesUtil__clinit(); return AndroidServicesUtil__sv_instance; }
 recursive fn AndroidServicesUtil__sset_instance(v: i64) -> i64 { AndroidServicesUtil__clinit(); if jexc != 0 { return 0; } AndroidServicesUtil__sv_instance = v; return v; }
 recursive fn AndroidServicesUtil__clinit() -> i64 {
-    if jexc != 0 || AndroidServicesUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidServicesUtil__sinit == 2 { return jr_noClassDef("AndroidServicesUtil"); }
+    if AndroidServicesUtil__sinit != 0 { return 0; }
     AndroidServicesUtil__sinit = 1;
+    AndroidServicesUtil__clinitBody();
+    if jexc != 0 { AndroidServicesUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidServicesUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AndroidServicesUtil__new_0(); if jexc != 0 { return 0; } AndroidServicesUtil__sv_instance = jv; }
@@ -86,7 +93,7 @@ recursive fn AndroidServicesUtil__m_isServiceRunning_1__pS(this: i64, p_name: i6
             if jexc != 0 { break; }
             jasg(l_serviceName, jm_toString_0(l_serviceComponent));
             if jexc != 0 { break; }
-            let jcond_N77857: i64 = jb(jm_indexOf_1__hS(l_serviceName, l_name) >= 0);
+            let jcond_N77857: i64 = jb(jm_indexOf_1__hS__xString(l_serviceName, l_name) >= 0);
             if jexc != 0 { break; }
             if jt(jcond_N77857) {
                 return 1;

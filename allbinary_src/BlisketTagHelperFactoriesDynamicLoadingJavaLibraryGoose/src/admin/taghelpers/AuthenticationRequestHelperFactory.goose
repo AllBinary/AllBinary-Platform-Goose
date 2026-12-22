@@ -24,8 +24,15 @@ var AuthenticationRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn AuthenticationRequestHelperFactory__sget_FACTORYNAME() -> i64 { AuthenticationRequestHelperFactory__clinit(); return AuthenticationRequestHelperFactory__sv_FACTORYNAME; }
 recursive fn AuthenticationRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { AuthenticationRequestHelperFactory__clinit(); if jexc != 0 { return 0; } AuthenticationRequestHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn AuthenticationRequestHelperFactory__clinit() -> i64 {
-    if jexc != 0 || AuthenticationRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AuthenticationRequestHelperFactory__sinit == 2 { return jr_noClassDef("AuthenticationRequestHelperFactory"); }
+    if AuthenticationRequestHelperFactory__sinit != 0 { return 0; }
     AuthenticationRequestHelperFactory__sinit = 1;
+    AuthenticationRequestHelperFactory__clinitBody();
+    if jexc != 0 { AuthenticationRequestHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AuthenticationRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AuthenticationRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.AuthenticationRequestHelper");

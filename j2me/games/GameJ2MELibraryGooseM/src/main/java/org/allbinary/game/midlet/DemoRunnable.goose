@@ -19,8 +19,15 @@
 // jfield DemoRunnable logUtil commonStrings demoGameMidlet startDemoGameMidletEvent
 var DemoRunnable__sinit: i64 = 0;
 recursive fn DemoRunnable__clinit() -> i64 {
-    if jexc != 0 || DemoRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DemoRunnable__sinit == 2 { return jr_noClassDef("DemoRunnable"); }
+    if DemoRunnable__sinit != 0 { return 0; }
     DemoRunnable__sinit = 1;
+    DemoRunnable__clinitBody();
+    if jexc != 0 { DemoRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DemoRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

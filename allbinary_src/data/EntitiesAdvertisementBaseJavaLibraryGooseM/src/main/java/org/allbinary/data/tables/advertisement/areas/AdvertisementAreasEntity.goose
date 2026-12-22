@@ -19,8 +19,15 @@
 // jfield AdvertisementAreasEntity logUtil tableName
 var AdvertisementAreasEntity__sinit: i64 = 0;
 recursive fn AdvertisementAreasEntity__clinit() -> i64 {
-    if jexc != 0 || AdvertisementAreasEntity__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementAreasEntity__sinit == 2 { return jr_noClassDef("AdvertisementAreasEntity"); }
+    if AdvertisementAreasEntity__sinit != 0 { return 0; }
     AdvertisementAreasEntity__sinit = 1;
+    AdvertisementAreasEntity__clinitBody();
+    if jexc != 0 { AdvertisementAreasEntity__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementAreasEntity__clinitBody() -> i64 {
     AbSqlBean__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -55,9 +62,9 @@ recursive fn AdvertisementAreasEntity__m_delete_1__pS(this: i64, p_value: i64) -
         loop {
             AbSqlBean__m_deleteWhere_2__hSS(this, jgetf_ID(EntryData__s_getInstance_0()), l_value);
             if jexc != 0 { break; }
-            let jcond_N73420: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73442: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N73420) {
+            if jt(jcond_N73442) {
                 jm_putF_3__hSOS(AdvertisementAreasEntity__uget_logUtil(this), jgetf_SUCCESS(AdvertisementAreasEntity__uget_commonStrings(this)), this, jgetf_delete(AdvertisementAreasEntity__uget_commonStrings(this)));
                 if jexc != 0 { break; }
             }
@@ -66,9 +73,9 @@ recursive fn AdvertisementAreasEntity__m_delete_1__pS(this: i64, p_value: i64) -
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73584: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73606: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73584) {
+            if jt(jcond_N73606) {
                 jm_put_4__hSOSO(AdvertisementAreasEntity__uget_logUtil(this), jgetf_FAILURE(AdvertisementAreasEntity__uget_commonStrings(this)), this, jgetf_delete(AdvertisementAreasEntity__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -91,12 +98,12 @@ recursive fn AdvertisementAreasEntity__m_get_1__pS(this: i64, p_storeName: i64) 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74094 = true;
+            var jfirst_N74116 = true;
             loop {
-                if !jfirst_N74094 {
+                if !jfirst_N74116 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74094 = false;
+                jfirst_N74116 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_hashMap: i64 = jm_get_1__hI(l_hashMapVector, l_index);
             if jexc != 0 { break; }

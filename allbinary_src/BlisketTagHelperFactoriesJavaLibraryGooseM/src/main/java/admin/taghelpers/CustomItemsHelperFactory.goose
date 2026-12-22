@@ -19,8 +19,15 @@
 // jfield CustomItemsHelperFactory logUtil
 var CustomItemsHelperFactory__sinit: i64 = 0;
 recursive fn CustomItemsHelperFactory__clinit() -> i64 {
-    if jexc != 0 || CustomItemsHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomItemsHelperFactory__sinit == 2 { return jr_noClassDef("CustomItemsHelperFactory"); }
+    if CustomItemsHelperFactory__sinit != 0 { return 0; }
     CustomItemsHelperFactory__sinit = 1;
+    CustomItemsHelperFactory__clinitBody();
+    if jexc != 0 { CustomItemsHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomItemsHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

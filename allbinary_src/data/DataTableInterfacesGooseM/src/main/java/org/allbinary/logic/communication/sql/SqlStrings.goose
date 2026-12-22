@@ -8,8 +8,15 @@ var SqlStrings__sv_instance: i64 = 0;
 recursive fn SqlStrings__sget_instance() -> i64 { SqlStrings__clinit(); return SqlStrings__sv_instance; }
 recursive fn SqlStrings__sset_instance(v: i64) -> i64 { SqlStrings__clinit(); if jexc != 0 { return 0; } SqlStrings__sv_instance = v; return v; }
 recursive fn SqlStrings__clinit() -> i64 {
-    if jexc != 0 || SqlStrings__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SqlStrings__sinit == 2 { return jr_noClassDef("SqlStrings"); }
+    if SqlStrings__sinit != 0 { return 0; }
     SqlStrings__sinit = 1;
+    SqlStrings__clinitBody();
+    if jexc != 0 { SqlStrings__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SqlStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = SqlStrings__new_0(); if jexc != 0 { return 0; } SqlStrings__sv_instance = jv; }

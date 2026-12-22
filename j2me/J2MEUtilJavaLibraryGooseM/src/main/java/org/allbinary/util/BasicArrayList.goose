@@ -8,8 +8,15 @@ var BasicArrayList__sv_SIZE: i64 = 0;
 recursive fn BasicArrayList__sget_SIZE() -> i64 { BasicArrayList__clinit(); return BasicArrayList__sv_SIZE; }
 recursive fn BasicArrayList__sset_SIZE(v: i64) -> i64 { BasicArrayList__clinit(); if jexc != 0 { return 0; } BasicArrayList__sv_SIZE = v; return v; }
 recursive fn BasicArrayList__clinit() -> i64 {
-    if jexc != 0 || BasicArrayList__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicArrayList__sinit == 2 { return jr_noClassDef("BasicArrayList"); }
+    if BasicArrayList__sinit != 0 { return 0; }
     BasicArrayList__sinit = 1;
+    BasicArrayList__clinitBody();
+    if jexc != 0 { BasicArrayList__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicArrayList__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     BasicArrayList__sv_SIZE = jr_str(", Size: ");

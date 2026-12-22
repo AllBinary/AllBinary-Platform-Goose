@@ -19,8 +19,15 @@
 // jfield BillingAddressView logUtil request streetAddress
 var BillingAddressView__sinit: i64 = 0;
 recursive fn BillingAddressView__clinit() -> i64 {
-    if jexc != 0 || BillingAddressView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BillingAddressView__sinit == 2 { return jr_noClassDef("BillingAddressView"); }
+    if BillingAddressView__sinit != 0 { return 0; }
     BillingAddressView__sinit = 1;
+    BillingAddressView__clinitBody();
+    if jexc != 0 { BillingAddressView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BillingAddressView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

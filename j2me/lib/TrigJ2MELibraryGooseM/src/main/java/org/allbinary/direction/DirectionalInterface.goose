@@ -22,8 +22,15 @@
 // jabstract DirectionalInterface adjustFrame_1
 var DirectionalInterface__sinit: i64 = 0;
 recursive fn DirectionalInterface__clinit() -> i64 {
-    if jexc != 0 || DirectionalInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DirectionalInterface__sinit == 2 { return jr_noClassDef("DirectionalInterface"); }
+    if DirectionalInterface__sinit != 0 { return 0; }
     DirectionalInterface__sinit = 1;
+    DirectionalInterface__clinitBody();
+    if jexc != 0 { DirectionalInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DirectionalInterface__clinitBody() -> i64 {
     return 0;
 }
 

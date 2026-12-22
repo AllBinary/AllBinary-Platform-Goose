@@ -19,8 +19,15 @@
 // jfield SecretComposite byteUtil cipher secretKey key
 var SecretComposite__sinit: i64 = 0;
 recursive fn SecretComposite__clinit() -> i64 {
-    if jexc != 0 || SecretComposite__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SecretComposite__sinit == 2 { return jr_noClassDef("SecretComposite"); }
+    if SecretComposite__sinit != 0 { return 0; }
     SecretComposite__sinit = 1;
+    SecretComposite__clinitBody();
+    if jexc != 0 { SecretComposite__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SecretComposite__clinitBody() -> i64 {
     BaseSecretComposite__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -57,7 +64,7 @@ recursive fn SecretComposite__m_encrypt_1__pA(this: i64, p_array: i64) -> i64 {
     var l_array: i64 = p_array;
         jasg(l_array, jm_mutilate_1__hA(this, l_array));
         if jexc != 0 { return 0; }
-        jm_init_2__hIO(SecretComposite__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), SecretComposite__uget_secretKey(this));
+        jm_init_2__hIO__xint_Key(SecretComposite__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), SecretComposite__uget_secretKey(this));
         if jexc != 0 { return 0; }
         return jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array);
     return 0;
@@ -65,7 +72,7 @@ recursive fn SecretComposite__m_encrypt_1__pA(this: i64, p_array: i64) -> i64 {
 recursive fn SecretComposite__m_decrypt_1__pA(this: i64, p_array: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_array: i64 = p_array;
-        jm_init_2__hIO(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this));
+        jm_init_2__hIO__xint_Key(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this));
         if jexc != 0 { return 0; }
         return jm_mutilate_1__hA(this, jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array));
     return 0;
@@ -75,13 +82,13 @@ recursive fn SecretComposite__m_mutilate_1__pA(this: i64, p_array: i64) -> i64 {
     var l_array: i64 = p_array;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N66907 = true;
+            var jfirst_N66909 = true;
             loop {
-                if !jfirst_N66907 {
+                if !jfirst_N66909 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N66907 = false;
-                let jcond_N67107: i64 = jb(l_index < jr_alen(SecretComposite__uget_key(this))); if jexc != 0 || !jt(jcond_N67107) { break; }
+                jfirst_N66909 = false;
+                let jcond_N67109: i64 = jb(l_index < jr_alen(SecretComposite__uget_key(this))); if jexc != 0 || !jt(jcond_N67109) { break; }
             var l_value: i64 = jr_aget(SecretComposite__uget_key(this), l_index);
             if jexc != 0 { break; }
             if jt(jb(jt(jb(l_value < 8)) && jt(jb(l_value > 0)))) {

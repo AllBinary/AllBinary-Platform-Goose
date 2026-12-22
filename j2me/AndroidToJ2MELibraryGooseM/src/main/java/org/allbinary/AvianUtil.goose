@@ -18,8 +18,15 @@
 // jclass AvianUtil extends Object
 var AvianUtil__sinit: i64 = 0;
 recursive fn AvianUtil__clinit() -> i64 {
-    if jexc != 0 || AvianUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AvianUtil__sinit == 2 { return jr_noClassDef("AvianUtil"); }
+    if AvianUtil__sinit != 0 { return 0; }
     AvianUtil__sinit = 1;
+    AvianUtil__clinitBody();
+    if jexc != 0 { AvianUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AvianUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

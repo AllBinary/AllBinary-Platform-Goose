@@ -18,8 +18,15 @@
 // jclass DemoSetup extends Object
 var DemoSetup__sinit: i64 = 0;
 recursive fn DemoSetup__clinit() -> i64 {
-    if jexc != 0 || DemoSetup__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DemoSetup__sinit == 2 { return jr_noClassDef("DemoSetup"); }
+    if DemoSetup__sinit != 0 { return 0; }
     DemoSetup__sinit = 1;
+    DemoSetup__clinitBody();
+    if jexc != 0 { DemoSetup__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DemoSetup__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

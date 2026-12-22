@@ -19,8 +19,15 @@
 // jfield TestInputAutomationWorker captureWorker imageComparisonWorker motionRectanglesWorker changedPixelsImageComparisonResultsWorker saveMotionRectanglesAsImagesWorker moveMouseToFirstMotionRectanglesResultsWorker
 var TestInputAutomationWorker__sinit: i64 = 0;
 recursive fn TestInputAutomationWorker__clinit() -> i64 {
-    if jexc != 0 || TestInputAutomationWorker__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TestInputAutomationWorker__sinit == 2 { return jr_noClassDef("TestInputAutomationWorker"); }
+    if TestInputAutomationWorker__sinit != 0 { return 0; }
     TestInputAutomationWorker__sinit = 1;
+    TestInputAutomationWorker__clinitBody();
+    if jexc != 0 { TestInputAutomationWorker__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TestInputAutomationWorker__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

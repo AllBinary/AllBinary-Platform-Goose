@@ -60,8 +60,15 @@ var StreetAddressData__sv_COUNTRY: i64 = 0;
 recursive fn StreetAddressData__sget_COUNTRY() -> i64 { StreetAddressData__clinit(); return StreetAddressData__sv_COUNTRY; }
 recursive fn StreetAddressData__sset_COUNTRY(v: i64) -> i64 { StreetAddressData__clinit(); if jexc != 0 { return 0; } StreetAddressData__sv_COUNTRY = v; return v; }
 recursive fn StreetAddressData__clinit() -> i64 {
-    if jexc != 0 || StreetAddressData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StreetAddressData__sinit == 2 { return jr_noClassDef("StreetAddressData"); }
+    if StreetAddressData__sinit != 0 { return 0; }
     StreetAddressData__sinit = 1;
+    StreetAddressData__clinitBody();
+    if jexc != 0 { StreetAddressData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StreetAddressData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     StreetAddressData__sv_MAX = 255;

@@ -19,8 +19,15 @@
 // jfield NamedAngle name
 var NamedAngle__sinit: i64 = 0;
 recursive fn NamedAngle__clinit() -> i64 {
-    if jexc != 0 || NamedAngle__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NamedAngle__sinit == 2 { return jr_noClassDef("NamedAngle"); }
+    if NamedAngle__sinit != 0 { return 0; }
     NamedAngle__sinit = 1;
+    NamedAngle__clinitBody();
+    if jexc != 0 { NamedAngle__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NamedAngle__clinitBody() -> i64 {
     Angle__clinit();
     if jexc != 0 { return 0; }
     return 0;

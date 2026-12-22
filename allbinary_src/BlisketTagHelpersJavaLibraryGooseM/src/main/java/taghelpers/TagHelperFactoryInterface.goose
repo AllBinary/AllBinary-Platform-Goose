@@ -19,8 +19,15 @@
 // jabstract TagHelperFactoryInterface getInstance_2
 var TagHelperFactoryInterface__sinit: i64 = 0;
 recursive fn TagHelperFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || TagHelperFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TagHelperFactoryInterface__sinit == 2 { return jr_noClassDef("TagHelperFactoryInterface"); }
+    if TagHelperFactoryInterface__sinit != 0 { return 0; }
     TagHelperFactoryInterface__sinit = 1;
+    TagHelperFactoryInterface__clinitBody();
+    if jexc != 0 { TagHelperFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TagHelperFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

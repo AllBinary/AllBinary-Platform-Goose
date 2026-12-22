@@ -18,8 +18,15 @@
 // jclass DemoCanvasBasicStartInputProcessor extends BasicMenuInputProcessor
 var DemoCanvasBasicStartInputProcessor__sinit: i64 = 0;
 recursive fn DemoCanvasBasicStartInputProcessor__clinit() -> i64 {
-    if jexc != 0 || DemoCanvasBasicStartInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DemoCanvasBasicStartInputProcessor__sinit == 2 { return jr_noClassDef("DemoCanvasBasicStartInputProcessor"); }
+    if DemoCanvasBasicStartInputProcessor__sinit != 0 { return 0; }
     DemoCanvasBasicStartInputProcessor__sinit = 1;
+    DemoCanvasBasicStartInputProcessor__clinitBody();
+    if jexc != 0 { DemoCanvasBasicStartInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DemoCanvasBasicStartInputProcessor__clinitBody() -> i64 {
     BasicMenuInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -54,12 +61,12 @@ recursive fn DemoCanvasBasicStartInputProcessor__m_processInputList_0(this: i64)
         var l_gameKeyEvent: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N76839 = true;
+            var jfirst_N76861 = true;
             loop {
-                if !jfirst_N76839 {
+                if !jfirst_N76861 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N76839 = false;
+                jfirst_N76861 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_gameKeyEvent, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }

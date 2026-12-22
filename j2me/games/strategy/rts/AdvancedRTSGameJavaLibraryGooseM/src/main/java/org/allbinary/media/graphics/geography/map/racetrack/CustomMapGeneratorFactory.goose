@@ -18,8 +18,15 @@
 // jclass CustomMapGeneratorFactory extends CustomMapGeneratorBaseFactory
 var CustomMapGeneratorFactory__sinit: i64 = 0;
 recursive fn CustomMapGeneratorFactory__clinit() -> i64 {
-    if jexc != 0 || CustomMapGeneratorFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomMapGeneratorFactory__sinit == 2 { return jr_noClassDef("CustomMapGeneratorFactory"); }
+    if CustomMapGeneratorFactory__sinit != 0 { return 0; }
     CustomMapGeneratorFactory__sinit = 1;
+    CustomMapGeneratorFactory__clinitBody();
+    if jexc != 0 { CustomMapGeneratorFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomMapGeneratorFactory__clinitBody() -> i64 {
     CustomMapGeneratorBaseFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

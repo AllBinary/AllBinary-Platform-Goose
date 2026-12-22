@@ -18,8 +18,15 @@
 // jclass MyGraphicItemEvent extends EventObject
 var MyGraphicItemEvent__sinit: i64 = 0;
 recursive fn MyGraphicItemEvent__clinit() -> i64 {
-    if jexc != 0 || MyGraphicItemEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MyGraphicItemEvent__sinit == 2 { return jr_noClassDef("MyGraphicItemEvent"); }
+    if MyGraphicItemEvent__sinit != 0 { return 0; }
     MyGraphicItemEvent__sinit = 1;
+    MyGraphicItemEvent__clinitBody();
+    if jexc != 0 { MyGraphicItemEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MyGraphicItemEvent__clinitBody() -> i64 {
     EventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

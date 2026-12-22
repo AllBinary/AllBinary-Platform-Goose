@@ -19,8 +19,15 @@
 // jfield TransformInfoBasic storeFrontInterface
 var TransformInfoBasic__sinit: i64 = 0;
 recursive fn TransformInfoBasic__clinit() -> i64 {
-    if jexc != 0 || TransformInfoBasic__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoBasic__sinit == 2 { return jr_noClassDef("TransformInfoBasic"); }
+    if TransformInfoBasic__sinit != 0 { return 0; }
     TransformInfoBasic__sinit = 1;
+    TransformInfoBasic__clinitBody();
+    if jexc != 0 { TransformInfoBasic__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoBasic__clinitBody() -> i64 {
     AbContext__clinit();
     if jexc != 0 { return 0; }
     return 0;

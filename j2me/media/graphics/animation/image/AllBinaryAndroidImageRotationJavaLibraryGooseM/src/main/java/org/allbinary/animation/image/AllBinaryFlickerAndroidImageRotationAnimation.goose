@@ -19,8 +19,15 @@
 // jfield AllBinaryFlickerAndroidImageRotationAnimation imageModifierUtil androidImageUtil matrix halfWidth halfHeight increment originalImage
 var AllBinaryFlickerAndroidImageRotationAnimation__sinit: i64 = 0;
 recursive fn AllBinaryFlickerAndroidImageRotationAnimation__clinit() -> i64 {
-    if jexc != 0 || AllBinaryFlickerAndroidImageRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryFlickerAndroidImageRotationAnimation__sinit == 2 { return jr_noClassDef("AllBinaryFlickerAndroidImageRotationAnimation"); }
+    if AllBinaryFlickerAndroidImageRotationAnimation__sinit != 0 { return 0; }
     AllBinaryFlickerAndroidImageRotationAnimation__sinit = 1;
+    AllBinaryFlickerAndroidImageRotationAnimation__clinitBody();
+    if jexc != 0 { AllBinaryFlickerAndroidImageRotationAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryFlickerAndroidImageRotationAnimation__clinitBody() -> i64 {
     ImageBaseRotationAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -66,9 +73,9 @@ recursive fn AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__
     if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         var l_changed: i64 = 0;
-        let jcond_N73471: i64 = jb(jt(jb(jm_getBasicColorP_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))));
+        let jcond_N73465: i64 = jb(jt(jb(jm_getBasicColorP_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73471) {
+        if jt(jcond_N73465) {
             jm_setColor_4__hOOIO(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), jm_getImage_0(this), 0, l_basicColor);
             if jexc != 0 { return 0; }
             l_changed = 1;

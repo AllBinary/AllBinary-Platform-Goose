@@ -22,8 +22,15 @@ var MyRandomFactory__sv_instance: i64 = 0;
 recursive fn MyRandomFactory__sget_instance() -> i64 { MyRandomFactory__clinit(); return MyRandomFactory__sv_instance; }
 recursive fn MyRandomFactory__sset_instance(v: i64) -> i64 { MyRandomFactory__clinit(); if jexc != 0 { return 0; } MyRandomFactory__sv_instance = v; return v; }
 recursive fn MyRandomFactory__clinit() -> i64 {
-    if jexc != 0 || MyRandomFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MyRandomFactory__sinit == 2 { return jr_noClassDef("MyRandomFactory"); }
+    if MyRandomFactory__sinit != 0 { return 0; }
     MyRandomFactory__sinit = 1;
+    MyRandomFactory__clinitBody();
+    if jexc != 0 { MyRandomFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MyRandomFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = MyRandomFactory__new_0(); if jexc != 0 { return 0; } MyRandomFactory__sv_instance = jv; }
@@ -215,12 +222,12 @@ recursive fn MyRandomFactory__s_main_1__pA(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70090 = true;
+            var jfirst_N70091 = true;
             loop {
-                if !jfirst_N70090 {
+                if !jfirst_N70091 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70090 = false;
+                jfirst_N70091 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jr_aset(l_intArray, l_index, l_index);
             if jexc != 0 { break; }
@@ -233,12 +240,12 @@ recursive fn MyRandomFactory__s_main_1__pA(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70307 = true;
+            var jfirst_N70308 = true;
             loop {
-                if !jfirst_N70307 {
+                if !jfirst_N70308 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70307 = false;
+                jfirst_N70308 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray, l_index)), jgetf_COMMA(l_commonSeps));
             if jexc != 0 { break; }
@@ -251,12 +258,12 @@ recursive fn MyRandomFactory__s_main_1__pA(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70578 = true;
+            var jfirst_N70580 = true;
             loop {
-                if !jfirst_N70578 {
+                if !jfirst_N70580 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70578 = false;
+                jfirst_N70580 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray2, l_index)), jgetf_COMMA(l_commonSeps));
             if jexc != 0 { break; }
@@ -268,26 +275,26 @@ recursive fn MyRandomFactory__s_main_1__pA(p_args: i64) -> i64 {
         var l_found: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70826 = true;
+            var jfirst_N70829 = true;
             loop {
-                if !jfirst_N70826 {
+                if !jfirst_N70829 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70826 = false;
+                jfirst_N70829 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             l_found = 0;
             if true {
                 var l_index2: i64 = 0;
-                var jfirst_N70858 = true;
+                var jfirst_N70861 = true;
                 loop {
-                    if !jfirst_N70858 {
+                    if !jfirst_N70861 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    jfirst_N70858 = false;
+                    jfirst_N70861 = false;
                     if !jt(jb(l_index2 < l_size)) { break; }
-                let jcond_N70866: i64 = jb(jr_aget(l_intArray, l_index2) == l_index);
+                let jcond_N70869: i64 = jb(jr_aget(l_intArray, l_index2) == l_index);
                 if jexc != 0 { break; }
-                if jt(jcond_N70866) {
+                if jt(jcond_N70869) {
                     l_found = 1;
                 }
                 }

@@ -21,8 +21,15 @@ var NullRecordComparator__sv_NULL_RECORD_COMPARATOR: i64 = 0;
 recursive fn NullRecordComparator__sget_NULL_RECORD_COMPARATOR() -> i64 { NullRecordComparator__clinit(); return NullRecordComparator__sv_NULL_RECORD_COMPARATOR; }
 recursive fn NullRecordComparator__sset_NULL_RECORD_COMPARATOR(v: i64) -> i64 { NullRecordComparator__clinit(); if jexc != 0 { return 0; } NullRecordComparator__sv_NULL_RECORD_COMPARATOR = v; return v; }
 recursive fn NullRecordComparator__clinit() -> i64 {
-    if jexc != 0 || NullRecordComparator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullRecordComparator__sinit == 2 { return jr_noClassDef("NullRecordComparator"); }
+    if NullRecordComparator__sinit != 0 { return 0; }
     NullRecordComparator__sinit = 1;
+    NullRecordComparator__clinitBody();
+    if jexc != 0 { NullRecordComparator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullRecordComparator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullRecordComparator__new_0(); if jexc != 0 { return 0; } NullRecordComparator__sv_NULL_RECORD_COMPARATOR = jv; }

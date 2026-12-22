@@ -19,8 +19,15 @@
 // jfield TextItemNumberVisitor logUtil
 var TextItemNumberVisitor__sinit: i64 = 0;
 recursive fn TextItemNumberVisitor__clinit() -> i64 {
-    if jexc != 0 || TextItemNumberVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TextItemNumberVisitor__sinit == 2 { return jr_noClassDef("TextItemNumberVisitor"); }
+    if TextItemNumberVisitor__sinit != 0 { return 0; }
     TextItemNumberVisitor__sinit = 1;
+    TextItemNumberVisitor__clinitBody();
+    if jexc != 0 { TextItemNumberVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TextItemNumberVisitor__clinitBody() -> i64 {
     Visitor__clinit();
     if jexc != 0 { return 0; }
     return 0;

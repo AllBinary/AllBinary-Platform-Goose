@@ -19,8 +19,15 @@
 // jfield ImageCacheable name
 var ImageCacheable__sinit: i64 = 0;
 recursive fn ImageCacheable__clinit() -> i64 {
-    if jexc != 0 || ImageCacheable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageCacheable__sinit == 2 { return jr_noClassDef("ImageCacheable"); }
+    if ImageCacheable__sinit != 0 { return 0; }
     ImageCacheable__sinit = 1;
+    ImageCacheable__clinitBody();
+    if jexc != 0 { ImageCacheable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageCacheable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

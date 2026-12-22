@@ -19,8 +19,15 @@
 // jfield KeyValueDrawString myFontProcessor LABEL labelX valueX value
 var KeyValueDrawString__sinit: i64 = 0;
 recursive fn KeyValueDrawString__clinit() -> i64 {
-    if jexc != 0 || KeyValueDrawString__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeyValueDrawString__sinit == 2 { return jr_noClassDef("KeyValueDrawString"); }
+    if KeyValueDrawString__sinit != 0 { return 0; }
     KeyValueDrawString__sinit = 1;
+    KeyValueDrawString__clinitBody();
+    if jexc != 0 { KeyValueDrawString__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeyValueDrawString__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

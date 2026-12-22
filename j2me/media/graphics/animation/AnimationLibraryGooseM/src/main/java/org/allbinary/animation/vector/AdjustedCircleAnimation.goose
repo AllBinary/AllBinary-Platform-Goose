@@ -19,8 +19,15 @@
 // jfield AdjustedCircleAnimation xAdjustment yAdjustment
 var AdjustedCircleAnimation__sinit: i64 = 0;
 recursive fn AdjustedCircleAnimation__clinit() -> i64 {
-    if jexc != 0 || AdjustedCircleAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdjustedCircleAnimation__sinit == 2 { return jr_noClassDef("AdjustedCircleAnimation"); }
+    if AdjustedCircleAnimation__sinit != 0 { return 0; }
     AdjustedCircleAnimation__sinit = 1;
+    AdjustedCircleAnimation__clinitBody();
+    if jexc != 0 { AdjustedCircleAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdjustedCircleAnimation__clinitBody() -> i64 {
     CircleAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

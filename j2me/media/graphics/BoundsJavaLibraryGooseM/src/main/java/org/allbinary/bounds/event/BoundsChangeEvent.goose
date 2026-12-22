@@ -18,8 +18,15 @@
 // jclass BoundsChangeEvent extends AllBinaryEventObject
 var BoundsChangeEvent__sinit: i64 = 0;
 recursive fn BoundsChangeEvent__clinit() -> i64 {
-    if jexc != 0 || BoundsChangeEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BoundsChangeEvent__sinit == 2 { return jr_noClassDef("BoundsChangeEvent"); }
+    if BoundsChangeEvent__sinit != 0 { return 0; }
     BoundsChangeEvent__sinit = 1;
+    BoundsChangeEvent__clinitBody();
+    if jexc != 0 { BoundsChangeEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BoundsChangeEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

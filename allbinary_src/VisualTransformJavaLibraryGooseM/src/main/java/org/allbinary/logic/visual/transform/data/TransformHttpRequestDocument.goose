@@ -25,8 +25,15 @@ var TransformHttpRequestDocument__sv_local: i64 = 0;
 recursive fn TransformHttpRequestDocument__sget_local() -> i64 { TransformHttpRequestDocument__clinit(); return TransformHttpRequestDocument__sv_local; }
 recursive fn TransformHttpRequestDocument__sset_local(v: i64) -> i64 { TransformHttpRequestDocument__clinit(); if jexc != 0 { return 0; } TransformHttpRequestDocument__sv_local = v; return v; }
 recursive fn TransformHttpRequestDocument__clinit() -> i64 {
-    if jexc != 0 || TransformHttpRequestDocument__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformHttpRequestDocument__sinit == 2 { return jr_noClassDef("TransformHttpRequestDocument"); }
+    if TransformHttpRequestDocument__sinit != 0 { return 0; }
     TransformHttpRequestDocument__sinit = 1;
+    TransformHttpRequestDocument__clinitBody();
+    if jexc != 0 { TransformHttpRequestDocument__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformHttpRequestDocument__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     TransformHttpRequestDocument__sv_language = jr_str("en");

@@ -21,8 +21,15 @@ var TsUtil__sv_instance: i64 = 0;
 recursive fn TsUtil__sget_instance() -> i64 { TsUtil__clinit(); return TsUtil__sv_instance; }
 recursive fn TsUtil__sset_instance(v: i64) -> i64 { TsUtil__clinit(); if jexc != 0 { return 0; } TsUtil__sv_instance = v; return v; }
 recursive fn TsUtil__clinit() -> i64 {
-    if jexc != 0 || TsUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TsUtil__sinit == 2 { return jr_noClassDef("TsUtil"); }
+    if TsUtil__sinit != 0 { return 0; }
     TsUtil__sinit = 1;
+    TsUtil__clinitBody();
+    if jexc != 0 { TsUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TsUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TsUtil__new_0(); if jexc != 0 { return 0; } TsUtil__sv_instance = jv; }
@@ -97,7 +104,7 @@ recursive fn TsUtil__m_compareTo_2__pSS(this: i64, p_a: i64, p_b: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_a: i64 = p_a;
     var l_b: i64 = p_b;
-        return jm_compareTo_1__hS(l_a, l_b);
+        return jm_compareTo_1__hS__xString(l_a, l_b);
     return 0;
 }
 recursive fn TsUtil__m_equalIgnoreCase_2__pSS(this: i64, p_a: i64, p_b: i64) -> i64 {

@@ -33,8 +33,15 @@ var ShippingMethodData__sv_COST: i64 = 0;
 recursive fn ShippingMethodData__sget_COST() -> i64 { ShippingMethodData__clinit(); return ShippingMethodData__sv_COST; }
 recursive fn ShippingMethodData__sset_COST(v: i64) -> i64 { ShippingMethodData__clinit(); if jexc != 0 { return 0; } ShippingMethodData__sv_COST = v; return v; }
 recursive fn ShippingMethodData__clinit() -> i64 {
-    if jexc != 0 || ShippingMethodData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingMethodData__sinit == 2 { return jr_noClassDef("ShippingMethodData"); }
+    if ShippingMethodData__sinit != 0 { return 0; }
     ShippingMethodData__sinit = 1;
+    ShippingMethodData__clinitBody();
+    if jexc != 0 { ShippingMethodData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingMethodData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ShippingMethodData__sv_DESCRIPTION = jr_str("SHIPPINGMETHOD_DESCRIPTION");

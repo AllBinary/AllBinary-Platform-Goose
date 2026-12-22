@@ -18,8 +18,15 @@
 // jclass StaticTileLayerViewPositionFactory extends Object implements ViewPositionFactoryInterface
 var StaticTileLayerViewPositionFactory__sinit: i64 = 0;
 recursive fn StaticTileLayerViewPositionFactory__clinit() -> i64 {
-    if jexc != 0 || StaticTileLayerViewPositionFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StaticTileLayerViewPositionFactory__sinit == 2 { return jr_noClassDef("StaticTileLayerViewPositionFactory"); }
+    if StaticTileLayerViewPositionFactory__sinit != 0 { return 0; }
     StaticTileLayerViewPositionFactory__sinit = 1;
+    StaticTileLayerViewPositionFactory__clinitBody();
+    if jexc != 0 { StaticTileLayerViewPositionFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StaticTileLayerViewPositionFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

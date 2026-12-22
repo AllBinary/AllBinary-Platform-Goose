@@ -19,8 +19,15 @@
 // jfield TransformInfoHttpContext logUtil
 var TransformInfoHttpContext__sinit: i64 = 0;
 recursive fn TransformInfoHttpContext__clinit() -> i64 {
-    if jexc != 0 || TransformInfoHttpContext__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoHttpContext__sinit == 2 { return jr_noClassDef("TransformInfoHttpContext"); }
+    if TransformInfoHttpContext__sinit != 0 { return 0; }
     TransformInfoHttpContext__sinit = 1;
+    TransformInfoHttpContext__clinitBody();
+    if jexc != 0 { TransformInfoHttpContext__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoHttpContext__clinitBody() -> i64 {
     TransformInfoHttp__clinit();
     if jexc != 0 { return 0; }
     return 0;

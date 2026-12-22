@@ -22,8 +22,15 @@ var WaypointBase__sv_NULL_WAYPOINT_BASE: i64 = 0;
 recursive fn WaypointBase__sget_NULL_WAYPOINT_BASE() -> i64 { WaypointBase__clinit(); return WaypointBase__sv_NULL_WAYPOINT_BASE; }
 recursive fn WaypointBase__sset_NULL_WAYPOINT_BASE(v: i64) -> i64 { WaypointBase__clinit(); if jexc != 0 { return 0; } WaypointBase__sv_NULL_WAYPOINT_BASE = v; return v; }
 recursive fn WaypointBase__clinit() -> i64 {
-    if jexc != 0 || WaypointBase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WaypointBase__sinit == 2 { return jr_noClassDef("WaypointBase"); }
+    if WaypointBase__sinit != 0 { return 0; }
     WaypointBase__sinit = 1;
+    WaypointBase__clinitBody();
+    if jexc != 0 { WaypointBase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WaypointBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = WaypointBase__new_1(NoSound__s_getInstance_0()); if jexc != 0 { return 0; } WaypointBase__sv_NULL_WAYPOINT_BASE = jv; }

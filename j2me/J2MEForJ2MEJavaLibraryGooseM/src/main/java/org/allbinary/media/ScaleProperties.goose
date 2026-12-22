@@ -22,8 +22,15 @@ var ScaleProperties__sv_instance: i64 = 0;
 recursive fn ScaleProperties__sget_instance() -> i64 { ScaleProperties__clinit(); return ScaleProperties__sv_instance; }
 recursive fn ScaleProperties__sset_instance(v: i64) -> i64 { ScaleProperties__clinit(); if jexc != 0 { return 0; } ScaleProperties__sv_instance = v; return v; }
 recursive fn ScaleProperties__clinit() -> i64 {
-    if jexc != 0 || ScaleProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScaleProperties__sinit == 2 { return jr_noClassDef("ScaleProperties"); }
+    if ScaleProperties__sinit != 0 { return 0; }
     ScaleProperties__sinit = 1;
+    ScaleProperties__clinitBody();
+    if jexc != 0 { ScaleProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScaleProperties__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ScaleProperties__new_0(); if jexc != 0 { return 0; } ScaleProperties__sv_instance = jv; }

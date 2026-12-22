@@ -18,8 +18,15 @@
 // jclass LifeLayerFactory extends Object implements AllBinaryLayerFactoryInterface
 var LifeLayerFactory__sinit: i64 = 0;
 recursive fn LifeLayerFactory__clinit() -> i64 {
-    if jexc != 0 || LifeLayerFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LifeLayerFactory__sinit == 2 { return jr_noClassDef("LifeLayerFactory"); }
+    if LifeLayerFactory__sinit != 0 { return 0; }
     LifeLayerFactory__sinit = 1;
+    LifeLayerFactory__clinitBody();
+    if jexc != 0 { LifeLayerFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LifeLayerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

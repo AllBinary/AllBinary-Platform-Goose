@@ -19,8 +19,15 @@
 // jfield TouchButtonsListBuilder baseTouchInputList
 var TouchButtonsListBuilder__sinit: i64 = 0;
 recursive fn TouchButtonsListBuilder__clinit() -> i64 {
-    if jexc != 0 || TouchButtonsListBuilder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButtonsListBuilder__sinit == 2 { return jr_noClassDef("TouchButtonsListBuilder"); }
+    if TouchButtonsListBuilder__sinit != 0 { return 0; }
     TouchButtonsListBuilder__sinit = 1;
+    TouchButtonsListBuilder__clinitBody();
+    if jexc != 0 { TouchButtonsListBuilder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButtonsListBuilder__clinitBody() -> i64 {
     BaseTouchInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

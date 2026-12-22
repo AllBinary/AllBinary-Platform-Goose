@@ -19,8 +19,15 @@
 // jfield BasicWorkFlow logUtil commonStrings workFlowDoc workFlowName storeName
 var BasicWorkFlow__sinit: i64 = 0;
 recursive fn BasicWorkFlow__clinit() -> i64 {
-    if jexc != 0 || BasicWorkFlow__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicWorkFlow__sinit == 2 { return jr_noClassDef("BasicWorkFlow"); }
+    if BasicWorkFlow__sinit != 0 { return 0; }
     BasicWorkFlow__sinit = 1;
+    BasicWorkFlow__clinitBody();
+    if jexc != 0 { BasicWorkFlow__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicWorkFlow__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -72,7 +79,7 @@ recursive fn BasicWorkFlow__init_2(this: i64, p_hashMap: i64, p_pageContext: i64
         if jexc != 0 { return 0; }
         BasicWorkFlow__uset_workFlowName(this, jm_get_1__hS(l_requestHashMap, jgetf_NAME(WorkFlowData__s_getInstance_0())));
         if jexc != 0 { return 0; }
-        BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hS(jm_get_1__hS(l_requestHashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))));
+        BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hS__xString(jm_get_1__hS(l_requestHashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -95,7 +102,7 @@ recursive fn BasicWorkFlow__init_1(this: i64, p_hashMap: i64) -> i64 {
         if jexc != 0 { return 0; }
         BasicWorkFlow__uset_storeName(this, jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())));
         if jexc != 0 { return 0; }
-        BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hS(jm_get_1__hS(l_hashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))));
+        BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hS__xString(jm_get_1__hS(l_hashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -178,18 +185,18 @@ recursive fn BasicWorkFlow__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N76409 = true;
+                var jfirst_N76433 = true;
                 loop {
-                    if !jfirst_N76409 {
+                    if !jfirst_N76433 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N76409 = false;
+                    jfirst_N76433 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_name: i64 = jr_aget(l_nameArray, l_index);
                 if jexc != 0 { break; }
                 var l_value: i64 = jm_get_1__hS(l_hashMap, l_name);
                 if jexc != 0 { break; }
-                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
                 if jexc != 0 { break; }
                 }
             }
@@ -200,9 +207,9 @@ recursive fn BasicWorkFlow__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N76736: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76761: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76736) {
+            if jt(jcond_N76761) {
                 jm_put_4__hSOSO(BasicWorkFlow__uget_logUtil(this), jgetf_EXCEPTION(BasicWorkFlow__uget_commonStrings(this)), this, jr_str("toXmlNode()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -220,9 +227,9 @@ recursive fn BasicWorkFlow__m_toXmlDoc_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77013: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77038: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77013) {
+            if jt(jcond_N77038) {
                 jm_put_4__hSOSO(BasicWorkFlow__uget_logUtil(this), jgetf_EXCEPTION(BasicWorkFlow__uget_commonStrings(this)), this, jr_str("toXmlDoc()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -244,9 +251,9 @@ recursive fn BasicWorkFlow__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77368: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77393: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77368) {
+            if jt(jcond_N77393) {
                 jm_put_4__hSOSO(BasicWorkFlow__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(BasicWorkFlow__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -270,9 +277,9 @@ recursive fn BasicWorkFlow__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77736: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77761: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77736) {
+            if jt(jcond_N77761) {
                 jm_put_4__hSOSO(BasicWorkFlow__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }

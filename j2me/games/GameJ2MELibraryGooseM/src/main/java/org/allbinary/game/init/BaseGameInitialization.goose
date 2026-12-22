@@ -22,8 +22,15 @@ var BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION: i64 = 0;
 recursive fn BaseGameInitialization__sget_NULL_BASE_GAME_INITIALIZATION() -> i64 { BaseGameInitialization__clinit(); return BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION; }
 recursive fn BaseGameInitialization__sset_NULL_BASE_GAME_INITIALIZATION(v: i64) -> i64 { BaseGameInitialization__clinit(); if jexc != 0 { return 0; } BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION = v; return v; }
 recursive fn BaseGameInitialization__clinit() -> i64 {
-    if jexc != 0 || BaseGameInitialization__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseGameInitialization__sinit == 2 { return jr_noClassDef("BaseGameInitialization"); }
+    if BaseGameInitialization__sinit != 0 { return 0; }
     BaseGameInitialization__sinit = 1;
+    BaseGameInitialization__clinitBody();
+    if jexc != 0 { BaseGameInitialization__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseGameInitialization__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BaseGameInitialization__new_2(jr_newArray(0), 0); if jexc != 0 { return 0; } BaseGameInitialization__sv_NULL_BASE_GAME_INITIALIZATION = jv; }
@@ -65,9 +72,9 @@ recursive fn BaseGameInitialization__m_initKeyMapping_2__pOI(this: i64, p_abeCli
     if jexc != 0 { return 0; }
     var l_abeClientInformation: i64 = p_abeClientInformation;
     var l_portion: i64 = p_portion;
-        let jcond_N82654: i64 = jm_isChangedFeature_1__hO(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()));
+        let jcond_N82676: i64 = jm_isChangedFeature_1__hO(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N82654) {
+        if jt(jcond_N82676) {
             jm_init_1__hO(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation);
             if jexc != 0 { return 0; }
             jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str("Game Keys"));
@@ -84,13 +91,13 @@ recursive fn BaseGameInitialization__m_init_3__pOOI(this: i64, p_abeClientInform
     var l_level: i64 = p_level;
         var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N83020: i64 = jb(jt(jnot(jm_isInitialized_0(this))) && (jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))) || jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))))));
+        let jcond_N83042: i64 = jb(jt(jnot(jm_isInitialized_0(this))) && (jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))) || jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83020) {
+        if jt(jcond_N83042) {
             var l_localPortion: i64 = 40;
-            let jcond_N83192: i64 = jb(l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)));
+            let jcond_N83214: i64 = jb(l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N83192) {
+            if jt(jcond_N83214) {
                 l_localPortion = 8;
             }
             jm_setInitialized_1__hZ(this, 1);
@@ -129,24 +136,24 @@ recursive fn BaseGameInitialization__m_resourceInitialization_1__pI(this: i64, p
     var l_level: i64 = p_level;
         var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N84062: i64 = jb(jt(jm_resourceAnimationChange_0(this)) && jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)))));
+        let jcond_N84084: i64 = jb(jt(jm_resourceAnimationChange_0(this)) && jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N84062) {
+        if jt(jcond_N84084) {
             jm_clearResources_0(this);
             if jexc != 0 { return 0; }
             jm_init_0(jr_aget(BaseGameInitialization__uget_resourceInitializationArray(this), BaseGameInitialization__uget_EARLY_CHANGABLE_RESOURCES(this)));
             if jexc != 0 { return 0; }
         }
-        let jcond_N84204: i64 = jb(jt(jm_resourceAnimationChange_0(this)) && jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))));
+        let jcond_N84226: i64 = jb(jt(jm_resourceAnimationChange_0(this)) && jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N84204) {
+        if jt(jcond_N84226) {
             if jt(BaseGameInitialization__uget_allLoaded(this)) {
                 jm_clearResources_0(this);
                 if jexc != 0 { return 0; }
             }
-            let jcond_N84320: i64 = jb(jm_size_0(jm_getList_0(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0())) == 0);
+            let jcond_N84342: i64 = jb(jm_size_0(jm_getList_0(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0())) == 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N84320) {
+            if jt(jcond_N84342) {
                 jm_init_0(jr_aget(BaseGameInitialization__uget_resourceInitializationArray(this), BaseGameInitialization__uget_EARLY_CHANGABLE_RESOURCES(this)));
                 if jexc != 0 { return 0; }
             }
@@ -162,14 +169,14 @@ recursive fn BaseGameInitialization__m_resourceAnimationChange_0(this: i64) -> i
         if jexc != 0 { return 0; }
         var l_gameConfigurationCentral: i64 = GameConfigurationCentral__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N84660: i64 = jm_isChangedGameConfiguration_1__hO(l_changedGameFeatureListener, jgetf_SCALE(l_gameConfigurationCentral));
+        let jcond_N84682: i64 = jm_isChangedGameConfiguration_1__hO(l_changedGameFeatureListener, jgetf_SCALE(l_gameConfigurationCentral));
         if jexc != 0 { return 0; }
-        if jt(jcond_N84660) {
+        if jt(jcond_N84682) {
             return 1;
         }
-        let jcond_N84722: i64 = jm_isChangedFeature_1__hO(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()));
+        let jcond_N84744: i64 = jm_isChangedFeature_1__hO(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N84722) {
+        if jt(jcond_N84744) {
             return 1;
         }
         return 0;

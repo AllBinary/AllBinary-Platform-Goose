@@ -19,8 +19,15 @@
 // jfield InsertCssValidationView logUtil
 var InsertCssValidationView__sinit: i64 = 0;
 recursive fn InsertCssValidationView__clinit() -> i64 {
-    if jexc != 0 || InsertCssValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InsertCssValidationView__sinit == 2 { return jr_noClassDef("InsertCssValidationView"); }
+    if InsertCssValidationView__sinit != 0 { return 0; }
     InsertCssValidationView__sinit = 1;
+    InsertCssValidationView__clinitBody();
+    if jexc != 0 { InsertCssValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InsertCssValidationView__clinitBody() -> i64 {
     CssCustomizerView__clinit();
     if jexc != 0 { return 0; }
     return 0;

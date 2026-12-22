@@ -22,8 +22,15 @@ var LevelLayersFinder__sv_instance: i64 = 0;
 recursive fn LevelLayersFinder__sget_instance() -> i64 { LevelLayersFinder__clinit(); return LevelLayersFinder__sv_instance; }
 recursive fn LevelLayersFinder__sset_instance(v: i64) -> i64 { LevelLayersFinder__clinit(); if jexc != 0 { return 0; } LevelLayersFinder__sv_instance = v; return v; }
 recursive fn LevelLayersFinder__clinit() -> i64 {
-    if jexc != 0 || LevelLayersFinder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LevelLayersFinder__sinit == 2 { return jr_noClassDef("LevelLayersFinder"); }
+    if LevelLayersFinder__sinit != 0 { return 0; }
     LevelLayersFinder__sinit = 1;
+    LevelLayersFinder__clinitBody();
+    if jexc != 0 { LevelLayersFinder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LevelLayersFinder__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = LevelLayersFinder__new_0(); if jexc != 0 { return 0; } LevelLayersFinder__sv_instance = jv; }

@@ -22,8 +22,15 @@ var LogoData__sv_instance: i64 = 0;
 recursive fn LogoData__sget_instance() -> i64 { LogoData__clinit(); return LogoData__sv_instance; }
 recursive fn LogoData__sset_instance(v: i64) -> i64 { LogoData__clinit(); if jexc != 0 { return 0; } LogoData__sv_instance = v; return v; }
 recursive fn LogoData__clinit() -> i64 {
-    if jexc != 0 || LogoData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogoData__sinit == 2 { return jr_noClassDef("LogoData"); }
+    if LogoData__sinit != 0 { return 0; }
     LogoData__sinit = 1;
+    LogoData__clinitBody();
+    if jexc != 0 { LogoData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogoData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = LogoData__new_0(); if jexc != 0 { return 0; } LogoData__sv_instance = jv; }

@@ -19,8 +19,15 @@
 // jfield HelperFactory logUtil
 var HelperFactory__sinit: i64 = 0;
 recursive fn HelperFactory__clinit() -> i64 {
-    if jexc != 0 || HelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HelperFactory__sinit == 2 { return jr_noClassDef("HelperFactory"); }
+    if HelperFactory__sinit != 0 { return 0; }
     HelperFactory__sinit = 1;
+    HelperFactory__clinitBody();
+    if jexc != 0 { HelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

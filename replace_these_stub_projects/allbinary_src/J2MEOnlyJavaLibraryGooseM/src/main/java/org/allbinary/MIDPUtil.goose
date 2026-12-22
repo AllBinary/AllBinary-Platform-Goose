@@ -21,8 +21,15 @@ var MIDPUtil__sv_instance: i64 = 0;
 recursive fn MIDPUtil__sget_instance() -> i64 { MIDPUtil__clinit(); return MIDPUtil__sv_instance; }
 recursive fn MIDPUtil__sset_instance(v: i64) -> i64 { MIDPUtil__clinit(); if jexc != 0 { return 0; } MIDPUtil__sv_instance = v; return v; }
 recursive fn MIDPUtil__clinit() -> i64 {
-    if jexc != 0 || MIDPUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MIDPUtil__sinit == 2 { return jr_noClassDef("MIDPUtil"); }
+    if MIDPUtil__sinit != 0 { return 0; }
     MIDPUtil__sinit = 1;
+    MIDPUtil__clinitBody();
+    if jexc != 0 { MIDPUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MIDPUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = MIDPUtil__new_0(); if jexc != 0 { return 0; } MIDPUtil__sv_instance = jv; }

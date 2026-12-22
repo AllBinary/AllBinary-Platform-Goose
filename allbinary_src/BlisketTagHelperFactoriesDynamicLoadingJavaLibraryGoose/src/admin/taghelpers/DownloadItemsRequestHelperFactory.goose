@@ -24,8 +24,15 @@ var DownloadItemsRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn DownloadItemsRequestHelperFactory__sget_FACTORYNAME() -> i64 { DownloadItemsRequestHelperFactory__clinit(); return DownloadItemsRequestHelperFactory__sv_FACTORYNAME; }
 recursive fn DownloadItemsRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { DownloadItemsRequestHelperFactory__clinit(); if jexc != 0 { return 0; } DownloadItemsRequestHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn DownloadItemsRequestHelperFactory__clinit() -> i64 {
-    if jexc != 0 || DownloadItemsRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DownloadItemsRequestHelperFactory__sinit == 2 { return jr_noClassDef("DownloadItemsRequestHelperFactory"); }
+    if DownloadItemsRequestHelperFactory__sinit != 0 { return 0; }
     DownloadItemsRequestHelperFactory__sinit = 1;
+    DownloadItemsRequestHelperFactory__clinitBody();
+    if jexc != 0 { DownloadItemsRequestHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DownloadItemsRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     DownloadItemsRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.DownloadItemsRequestHelper");

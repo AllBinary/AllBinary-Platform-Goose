@@ -19,8 +19,15 @@
 // jfield InsertTitleBodyValidationView logUtil
 var InsertTitleBodyValidationView__sinit: i64 = 0;
 recursive fn InsertTitleBodyValidationView__clinit() -> i64 {
-    if jexc != 0 || InsertTitleBodyValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InsertTitleBodyValidationView__sinit == 2 { return jr_noClassDef("InsertTitleBodyValidationView"); }
+    if InsertTitleBodyValidationView__sinit != 0 { return 0; }
     InsertTitleBodyValidationView__sinit = 1;
+    InsertTitleBodyValidationView__clinitBody();
+    if jexc != 0 { InsertTitleBodyValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InsertTitleBodyValidationView__clinitBody() -> i64 {
     TitleBodyCustomizerView__clinit();
     if jexc != 0 { return 0; }
     return 0;

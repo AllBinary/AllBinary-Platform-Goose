@@ -22,8 +22,15 @@ var PathCacheFactory__sv_pathFactory: i64 = 0;
 recursive fn PathCacheFactory__sget_pathFactory() -> i64 { PathCacheFactory__clinit(); return PathCacheFactory__sv_pathFactory; }
 recursive fn PathCacheFactory__sset_pathFactory(v: i64) -> i64 { PathCacheFactory__clinit(); if jexc != 0 { return 0; } PathCacheFactory__sv_pathFactory = v; return v; }
 recursive fn PathCacheFactory__clinit() -> i64 {
-    if jexc != 0 || PathCacheFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PathCacheFactory__sinit == 2 { return jr_noClassDef("PathCacheFactory"); }
+    if PathCacheFactory__sinit != 0 { return 0; }
     PathCacheFactory__sinit = 1;
+    PathCacheFactory__clinitBody();
+    if jexc != 0 { PathCacheFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PathCacheFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PathCacheFactory__new_0(); if jexc != 0 { return 0; } PathCacheFactory__sv_pathFactory = jv; }
@@ -82,9 +89,9 @@ recursive fn PathCacheFactory__m_removeAll_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         jm_clear_0(PathCacheFactory__uget_hashtable(this));
         if jexc != 0 { return 0; }
-        let jcond_N68600: i64 = jb(jm_size_0(PathCacheFactory__uget_hashtable(this)) > 0);
+        let jcond_N68622: i64 = jb(jm_size_0(PathCacheFactory__uget_hashtable(this)) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N68600) {
+        if jt(jcond_N68622) {
             jthrow(Exception__new_1(jr_str("Did not clear")));
             if jexc != 0 { return 0; }
         }

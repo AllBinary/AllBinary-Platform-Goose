@@ -18,8 +18,15 @@
 // jclass MotionJ2MEDefaultGameInputMapping extends PersistentInputMapping
 var MotionJ2MEDefaultGameInputMapping__sinit: i64 = 0;
 recursive fn MotionJ2MEDefaultGameInputMapping__clinit() -> i64 {
-    if jexc != 0 || MotionJ2MEDefaultGameInputMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionJ2MEDefaultGameInputMapping__sinit == 2 { return jr_noClassDef("MotionJ2MEDefaultGameInputMapping"); }
+    if MotionJ2MEDefaultGameInputMapping__sinit != 0 { return 0; }
     MotionJ2MEDefaultGameInputMapping__sinit = 1;
+    MotionJ2MEDefaultGameInputMapping__clinitBody();
+    if jexc != 0 { MotionJ2MEDefaultGameInputMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionJ2MEDefaultGameInputMapping__clinitBody() -> i64 {
     PersistentInputMapping__clinit();
     if jexc != 0 { return 0; }
     return 0;

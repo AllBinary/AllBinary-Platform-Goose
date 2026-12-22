@@ -22,8 +22,15 @@ var StoreCustomizerComponentUtil__sv_instance: i64 = 0;
 recursive fn StoreCustomizerComponentUtil__sget_instance() -> i64 { StoreCustomizerComponentUtil__clinit(); return StoreCustomizerComponentUtil__sv_instance; }
 recursive fn StoreCustomizerComponentUtil__sset_instance(v: i64) -> i64 { StoreCustomizerComponentUtil__clinit(); if jexc != 0 { return 0; } StoreCustomizerComponentUtil__sv_instance = v; return v; }
 recursive fn StoreCustomizerComponentUtil__clinit() -> i64 {
-    if jexc != 0 || StoreCustomizerComponentUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreCustomizerComponentUtil__sinit == 2 { return jr_noClassDef("StoreCustomizerComponentUtil"); }
+    if StoreCustomizerComponentUtil__sinit != 0 { return 0; }
     StoreCustomizerComponentUtil__sinit = 1;
+    StoreCustomizerComponentUtil__clinitBody();
+    if jexc != 0 { StoreCustomizerComponentUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreCustomizerComponentUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = StoreCustomizerComponentUtil__new_0(); if jexc != 0 { return 0; } StoreCustomizerComponentUtil__sv_instance = jv; }
@@ -127,7 +134,7 @@ recursive fn StoreCustomizerComponentUtil__m_generate_3__pOOO(this: i64, p_abeCl
                 jm_putF_3__hSOS(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str("Retrieved: "), jm_getName_0(l_specifiedTransformInfoInterface)), this, jr_str("generateModifiedViews()"));
                 if jexc != 0 { break; }
             }
-            jm_generate_3__hOOO(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface);
+            jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface);
             if jexc != 0 { break; }
             }
         }

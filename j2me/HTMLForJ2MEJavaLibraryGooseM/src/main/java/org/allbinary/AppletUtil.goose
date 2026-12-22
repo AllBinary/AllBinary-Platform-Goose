@@ -18,8 +18,15 @@
 // jclass AppletUtil extends Object
 var AppletUtil__sinit: i64 = 0;
 recursive fn AppletUtil__clinit() -> i64 {
-    if jexc != 0 || AppletUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AppletUtil__sinit == 2 { return jr_noClassDef("AppletUtil"); }
+    if AppletUtil__sinit != 0 { return 0; }
     AppletUtil__sinit = 1;
+    AppletUtil__clinitBody();
+    if jexc != 0 { AppletUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AppletUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

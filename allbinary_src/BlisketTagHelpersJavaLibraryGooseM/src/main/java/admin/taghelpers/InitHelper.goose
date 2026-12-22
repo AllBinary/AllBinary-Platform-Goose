@@ -19,8 +19,15 @@
 // jfield InitHelper logUtil
 var InitHelper__sinit: i64 = 0;
 recursive fn InitHelper__clinit() -> i64 {
-    if jexc != 0 || InitHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InitHelper__sinit == 2 { return jr_noClassDef("InitHelper"); }
+    if InitHelper__sinit != 0 { return 0; }
     InitHelper__sinit = 1;
+    InitHelper__clinitBody();
+    if jexc != 0 { InitHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InitHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

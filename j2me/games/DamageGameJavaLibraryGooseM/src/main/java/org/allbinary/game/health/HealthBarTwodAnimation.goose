@@ -18,8 +18,15 @@
 // jclass HealthBarTwodAnimation extends HealthBarAnimation
 var HealthBarTwodAnimation__sinit: i64 = 0;
 recursive fn HealthBarTwodAnimation__clinit() -> i64 {
-    if jexc != 0 || HealthBarTwodAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HealthBarTwodAnimation__sinit == 2 { return jr_noClassDef("HealthBarTwodAnimation"); }
+    if HealthBarTwodAnimation__sinit != 0 { return 0; }
     HealthBarTwodAnimation__sinit = 1;
+    HealthBarTwodAnimation__clinitBody();
+    if jexc != 0 { HealthBarTwodAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HealthBarTwodAnimation__clinitBody() -> i64 {
     HealthBarAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

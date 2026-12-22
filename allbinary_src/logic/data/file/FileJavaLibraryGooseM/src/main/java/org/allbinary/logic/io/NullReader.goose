@@ -21,8 +21,15 @@ var NullReader__sv_NULL_READER: i64 = 0;
 recursive fn NullReader__sget_NULL_READER() -> i64 { NullReader__clinit(); return NullReader__sv_NULL_READER; }
 recursive fn NullReader__sset_NULL_READER(v: i64) -> i64 { NullReader__clinit(); if jexc != 0 { return 0; } NullReader__sv_NULL_READER = v; return v; }
 recursive fn NullReader__clinit() -> i64 {
-    if jexc != 0 || NullReader__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullReader__sinit == 2 { return jr_noClassDef("NullReader"); }
+    if NullReader__sinit != 0 { return 0; }
     NullReader__sinit = 1;
+    NullReader__clinitBody();
+    if jexc != 0 { NullReader__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullReader__clinitBody() -> i64 {
     Reader__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullReader__new_0(); if jexc != 0 { return 0; } NullReader__sv_NULL_READER = jv; }

@@ -24,8 +24,15 @@ var LoggingInitInfo__sv_hasRead: i64 = 0;
 recursive fn LoggingInitInfo__sget_hasRead() -> i64 { LoggingInitInfo__clinit(); return LoggingInitInfo__sv_hasRead; }
 recursive fn LoggingInitInfo__sset_hasRead(v: i64) -> i64 { LoggingInitInfo__clinit(); if jexc != 0 { return 0; } LoggingInitInfo__sv_hasRead = v; return v; }
 recursive fn LoggingInitInfo__clinit() -> i64 {
-    if jexc != 0 || LoggingInitInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LoggingInitInfo__sinit == 2 { return jr_noClassDef("LoggingInitInfo"); }
+    if LoggingInitInfo__sinit != 0 { return 0; }
     LoggingInitInfo__sinit = 1;
+    LoggingInitInfo__clinitBody();
+    if jexc != 0 { LoggingInitInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LoggingInitInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     LoggingInitInfo__sv_logConfigInfoList = 0;

@@ -19,8 +19,15 @@
 // jfield RectangleFilledAdjustedAnimation offsetX offsetY
 var RectangleFilledAdjustedAnimation__sinit: i64 = 0;
 recursive fn RectangleFilledAdjustedAnimation__clinit() -> i64 {
-    if jexc != 0 || RectangleFilledAdjustedAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RectangleFilledAdjustedAnimation__sinit == 2 { return jr_noClassDef("RectangleFilledAdjustedAnimation"); }
+    if RectangleFilledAdjustedAnimation__sinit != 0 { return 0; }
     RectangleFilledAdjustedAnimation__sinit = 1;
+    RectangleFilledAdjustedAnimation__clinitBody();
+    if jexc != 0 { RectangleFilledAdjustedAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RectangleFilledAdjustedAnimation__clinitBody() -> i64 {
     RectangleFilledAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

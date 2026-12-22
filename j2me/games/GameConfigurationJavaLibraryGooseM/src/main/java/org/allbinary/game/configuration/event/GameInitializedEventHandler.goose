@@ -21,8 +21,15 @@ var GameInitializedEventHandler__sv_gameKeyEventHandler: i64 = 0;
 recursive fn GameInitializedEventHandler__sget_gameKeyEventHandler() -> i64 { GameInitializedEventHandler__clinit(); return GameInitializedEventHandler__sv_gameKeyEventHandler; }
 recursive fn GameInitializedEventHandler__sset_gameKeyEventHandler(v: i64) -> i64 { GameInitializedEventHandler__clinit(); if jexc != 0 { return 0; } GameInitializedEventHandler__sv_gameKeyEventHandler = v; return v; }
 recursive fn GameInitializedEventHandler__clinit() -> i64 {
-    if jexc != 0 || GameInitializedEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInitializedEventHandler__sinit == 2 { return jr_noClassDef("GameInitializedEventHandler"); }
+    if GameInitializedEventHandler__sinit != 0 { return 0; }
     GameInitializedEventHandler__sinit = 1;
+    GameInitializedEventHandler__clinitBody();
+    if jexc != 0 { GameInitializedEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInitializedEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GameInitializedEventHandler__new_0(); if jexc != 0 { return 0; } GameInitializedEventHandler__sv_gameKeyEventHandler = jv; }

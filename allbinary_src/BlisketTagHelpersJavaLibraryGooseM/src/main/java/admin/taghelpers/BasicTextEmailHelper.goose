@@ -19,8 +19,15 @@
 // jfield BasicTextEmailHelper abeClientInformation hashMap pageContext
 var BasicTextEmailHelper__sinit: i64 = 0;
 recursive fn BasicTextEmailHelper__clinit() -> i64 {
-    if jexc != 0 || BasicTextEmailHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicTextEmailHelper__sinit == 2 { return jr_noClassDef("BasicTextEmailHelper"); }
+    if BasicTextEmailHelper__sinit != 0 { return 0; }
     BasicTextEmailHelper__sinit = 1;
+    BasicTextEmailHelper__clinitBody();
+    if jexc != 0 { BasicTextEmailHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicTextEmailHelper__clinitBody() -> i64 {
     TagHelper__clinit();
     if jexc != 0 { return 0; }
     return 0;

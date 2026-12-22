@@ -18,8 +18,15 @@
 // jinterface CaptureWorkerInterface extends RunnableInterface BasicEventHandlerInterface
 var CaptureWorkerInterface__sinit: i64 = 0;
 recursive fn CaptureWorkerInterface__clinit() -> i64 {
-    if jexc != 0 || CaptureWorkerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CaptureWorkerInterface__sinit == 2 { return jr_noClassDef("CaptureWorkerInterface"); }
+    if CaptureWorkerInterface__sinit != 0 { return 0; }
     CaptureWorkerInterface__sinit = 1;
+    CaptureWorkerInterface__clinitBody();
+    if jexc != 0 { CaptureWorkerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CaptureWorkerInterface__clinitBody() -> i64 {
     return 0;
 }
 

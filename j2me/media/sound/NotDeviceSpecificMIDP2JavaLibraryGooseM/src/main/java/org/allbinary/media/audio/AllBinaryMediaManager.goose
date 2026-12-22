@@ -21,8 +21,15 @@ var AllBinaryMediaManager__sv_THIS: i64 = 0;
 recursive fn AllBinaryMediaManager__sget_THIS() -> i64 { AllBinaryMediaManager__clinit(); return AllBinaryMediaManager__sv_THIS; }
 recursive fn AllBinaryMediaManager__sset_THIS(v: i64) -> i64 { AllBinaryMediaManager__clinit(); if jexc != 0 { return 0; } AllBinaryMediaManager__sv_THIS = v; return v; }
 recursive fn AllBinaryMediaManager__clinit() -> i64 {
-    if jexc != 0 || AllBinaryMediaManager__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryMediaManager__sinit == 2 { return jr_noClassDef("AllBinaryMediaManager"); }
+    if AllBinaryMediaManager__sinit != 0 { return 0; }
     AllBinaryMediaManager__sinit = 1;
+    AllBinaryMediaManager__clinitBody();
+    if jexc != 0 { AllBinaryMediaManager__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryMediaManager__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AllBinaryMediaManager__sv_THIS = jr_str("AllBinaryMediaManagerNoMIPD2");
@@ -97,12 +104,12 @@ recursive fn AllBinaryMediaManager__s_createPlayer_1__pS(p_resource: i64) -> i64
     AllBinaryMediaManager__clinit();
     if jexc != 0 { return 0; }
     var l_resource: i64 = p_resource;
-        let jcond_N77161: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()));
+        let jcond_N77167: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N77161) {
-            let jcond_N77258: i64 = jb(jm_compareTo_2__hSS(TsUtil__s_getInstance_0(), l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) == 0);
+        if jt(jcond_N77167) {
+            let jcond_N77264: i64 = jb(jm_compareTo_2__hSS(TsUtil__s_getInstance_0(), l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) == 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N77258) {
+            if jt(jcond_N77264) {
                 return Manager__s_createPlayer_1__hS(l_resource);
             } else {
                 var l_inputStream: i64 = jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_resource);
@@ -120,9 +127,9 @@ recursive fn AllBinaryMediaManager__s_playTone_3__pIII(p_frequency: i64, p_time:
     var l_frequency: i64 = p_frequency;
     var l_time: i64 = p_time;
     var l_volume: i64 = p_volume;
-        let jcond_N77601: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()));
+        let jcond_N77607: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N77601) {
+        if jt(jcond_N77607) {
             Manager__s_playTone_3__hIII(l_frequency, l_time, l_volume);
             if jexc != 0 { return 0; }
         }

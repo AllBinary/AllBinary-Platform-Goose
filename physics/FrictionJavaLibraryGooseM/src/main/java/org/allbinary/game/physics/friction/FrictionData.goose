@@ -21,8 +21,15 @@ var FrictionData__sv_FRICTION_DENOMINATOR: i64 = 0;
 recursive fn FrictionData__sget_FRICTION_DENOMINATOR() -> i64 { FrictionData__clinit(); return FrictionData__sv_FRICTION_DENOMINATOR; }
 recursive fn FrictionData__sset_FRICTION_DENOMINATOR(v: i64) -> i64 { FrictionData__clinit(); if jexc != 0 { return 0; } FrictionData__sv_FRICTION_DENOMINATOR = v; return v; }
 recursive fn FrictionData__clinit() -> i64 {
-    if jexc != 0 || FrictionData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FrictionData__sinit == 2 { return jr_noClassDef("FrictionData"); }
+    if FrictionData__sinit != 0 { return 0; }
     FrictionData__sinit = 1;
+    FrictionData__clinitBody();
+    if jexc != 0 { FrictionData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FrictionData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     FrictionData__sv_FRICTION_DENOMINATOR = 100;

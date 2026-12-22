@@ -20,8 +20,15 @@ var LocalPlayerBuildingEventHandler__sv_eventHandler: i64 = 0;
 recursive fn LocalPlayerBuildingEventHandler__sget_eventHandler() -> i64 { LocalPlayerBuildingEventHandler__clinit(); return LocalPlayerBuildingEventHandler__sv_eventHandler; }
 recursive fn LocalPlayerBuildingEventHandler__sset_eventHandler(v: i64) -> i64 { LocalPlayerBuildingEventHandler__clinit(); if jexc != 0 { return 0; } LocalPlayerBuildingEventHandler__sv_eventHandler = v; return v; }
 recursive fn LocalPlayerBuildingEventHandler__clinit() -> i64 {
-    if jexc != 0 || LocalPlayerBuildingEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LocalPlayerBuildingEventHandler__sinit == 2 { return jr_noClassDef("LocalPlayerBuildingEventHandler"); }
+    if LocalPlayerBuildingEventHandler__sinit != 0 { return 0; }
     LocalPlayerBuildingEventHandler__sinit = 1;
+    LocalPlayerBuildingEventHandler__clinitBody();
+    if jexc != 0 { LocalPlayerBuildingEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LocalPlayerBuildingEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = LocalPlayerBuildingEventHandler__new_0(); if jexc != 0 { return 0; } LocalPlayerBuildingEventHandler__sv_eventHandler = jv; }

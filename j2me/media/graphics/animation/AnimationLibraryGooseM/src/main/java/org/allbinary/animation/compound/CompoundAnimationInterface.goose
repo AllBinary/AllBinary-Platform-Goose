@@ -22,8 +22,15 @@
 // jabstract CompoundAnimationInterface getCurrentAnimation_0
 var CompoundAnimationInterface__sinit: i64 = 0;
 recursive fn CompoundAnimationInterface__clinit() -> i64 {
-    if jexc != 0 || CompoundAnimationInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CompoundAnimationInterface__sinit == 2 { return jr_noClassDef("CompoundAnimationInterface"); }
+    if CompoundAnimationInterface__sinit != 0 { return 0; }
     CompoundAnimationInterface__sinit = 1;
+    CompoundAnimationInterface__clinitBody();
+    if jexc != 0 { CompoundAnimationInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CompoundAnimationInterface__clinitBody() -> i64 {
     return 0;
 }
 

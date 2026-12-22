@@ -18,8 +18,15 @@
 // jclass FrictionProperties extends Object
 var FrictionProperties__sinit: i64 = 0;
 recursive fn FrictionProperties__clinit() -> i64 {
-    if jexc != 0 || FrictionProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FrictionProperties__sinit == 2 { return jr_noClassDef("FrictionProperties"); }
+    if FrictionProperties__sinit != 0 { return 0; }
     FrictionProperties__sinit = 1;
+    FrictionProperties__clinitBody();
+    if jexc != 0 { FrictionProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FrictionProperties__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

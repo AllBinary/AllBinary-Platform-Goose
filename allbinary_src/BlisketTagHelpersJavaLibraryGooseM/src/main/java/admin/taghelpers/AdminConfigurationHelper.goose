@@ -19,8 +19,15 @@
 // jfield AdminConfigurationHelper logUtil
 var AdminConfigurationHelper__sinit: i64 = 0;
 recursive fn AdminConfigurationHelper__clinit() -> i64 {
-    if jexc != 0 || AdminConfigurationHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdminConfigurationHelper__sinit == 2 { return jr_noClassDef("AdminConfigurationHelper"); }
+    if AdminConfigurationHelper__sinit != 0 { return 0; }
     AdminConfigurationHelper__sinit = 1;
+    AdminConfigurationHelper__clinitBody();
+    if jexc != 0 { AdminConfigurationHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdminConfigurationHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

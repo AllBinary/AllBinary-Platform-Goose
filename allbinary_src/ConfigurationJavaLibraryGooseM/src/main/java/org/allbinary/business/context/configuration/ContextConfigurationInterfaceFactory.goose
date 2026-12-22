@@ -21,8 +21,15 @@ var ContextConfigurationInterfaceFactory__sv_instance: i64 = 0;
 recursive fn ContextConfigurationInterfaceFactory__sget_instance() -> i64 { ContextConfigurationInterfaceFactory__clinit(); return ContextConfigurationInterfaceFactory__sv_instance; }
 recursive fn ContextConfigurationInterfaceFactory__sset_instance(v: i64) -> i64 { ContextConfigurationInterfaceFactory__clinit(); if jexc != 0 { return 0; } ContextConfigurationInterfaceFactory__sv_instance = v; return v; }
 recursive fn ContextConfigurationInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || ContextConfigurationInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ContextConfigurationInterfaceFactory__sinit == 2 { return jr_noClassDef("ContextConfigurationInterfaceFactory"); }
+    if ContextConfigurationInterfaceFactory__sinit != 0 { return 0; }
     ContextConfigurationInterfaceFactory__sinit = 1;
+    ContextConfigurationInterfaceFactory__clinitBody();
+    if jexc != 0 { ContextConfigurationInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ContextConfigurationInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ContextConfigurationInterfaceFactory__new_0(); if jexc != 0 { return 0; } ContextConfigurationInterfaceFactory__sv_instance = jv; }
@@ -72,9 +79,9 @@ recursive fn ContextConfigurationInterfaceFactory__m_getInstance_1__pS(this: i64
         if jexc != 0 { return 0; }
         var l_documentString: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData)), l_abPath);
         if jexc != 0 { return 0; }
-        var l_document: i64 = DomDocumentHelper__s_create_1__hS(l_documentString);
+        var l_document: i64 = DomDocumentHelper__s_create_1__hS__xString(l_documentString);
         if jexc != 0 { return 0; }
-        return jm_getInstance_1__hO(this, l_document);
+        return jm_getInstance_1__hO__xDocument(this, l_document);
     return 0;
 }
 

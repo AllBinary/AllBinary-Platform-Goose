@@ -19,8 +19,15 @@
 // jabstract CustomTreeNodeInterface getJPopupMenu_0
 var CustomTreeNodeInterface__sinit: i64 = 0;
 recursive fn CustomTreeNodeInterface__clinit() -> i64 {
-    if jexc != 0 || CustomTreeNodeInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomTreeNodeInterface__sinit == 2 { return jr_noClassDef("CustomTreeNodeInterface"); }
+    if CustomTreeNodeInterface__sinit != 0 { return 0; }
     CustomTreeNodeInterface__sinit = 1;
+    CustomTreeNodeInterface__clinitBody();
+    if jexc != 0 { CustomTreeNodeInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomTreeNodeInterface__clinitBody() -> i64 {
     return 0;
 }
 

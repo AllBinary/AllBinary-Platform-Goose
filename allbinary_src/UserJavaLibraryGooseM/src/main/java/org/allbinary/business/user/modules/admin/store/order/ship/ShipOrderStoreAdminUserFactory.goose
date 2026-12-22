@@ -18,8 +18,15 @@
 // jclass ShipOrderStoreAdminUserFactory extends Object implements UserFactoryInterface
 var ShipOrderStoreAdminUserFactory__sinit: i64 = 0;
 recursive fn ShipOrderStoreAdminUserFactory__clinit() -> i64 {
-    if jexc != 0 || ShipOrderStoreAdminUserFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShipOrderStoreAdminUserFactory__sinit == 2 { return jr_noClassDef("ShipOrderStoreAdminUserFactory"); }
+    if ShipOrderStoreAdminUserFactory__sinit != 0 { return 0; }
     ShipOrderStoreAdminUserFactory__sinit = 1;
+    ShipOrderStoreAdminUserFactory__clinitBody();
+    if jexc != 0 { ShipOrderStoreAdminUserFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShipOrderStoreAdminUserFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

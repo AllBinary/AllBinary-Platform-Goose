@@ -19,8 +19,15 @@
 // jfield CommandTextItem command
 var CommandTextItem__sinit: i64 = 0;
 recursive fn CommandTextItem__clinit() -> i64 {
-    if jexc != 0 || CommandTextItem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CommandTextItem__sinit == 2 { return jr_noClassDef("CommandTextItem"); }
+    if CommandTextItem__sinit != 0 { return 0; }
     CommandTextItem__sinit = 1;
+    CommandTextItem__clinitBody();
+    if jexc != 0 { CommandTextItem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CommandTextItem__clinitBody() -> i64 {
     ABTextItem__clinit();
     if jexc != 0 { return 0; }
     return 0;

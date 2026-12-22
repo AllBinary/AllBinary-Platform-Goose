@@ -19,8 +19,15 @@
 // jfield GameCanvasInputProcessor logUtil allBinaryGameCanvas downGameKeyEventHandler upGameKeyEventHandler downKeyEventHandler smallIntegerSingletonFactory inputToGameKeyMapping NONE gameKeyEventFactory
 var GameCanvasInputProcessor__sinit: i64 = 0;
 recursive fn GameCanvasInputProcessor__clinit() -> i64 {
-    if jexc != 0 || GameCanvasInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameCanvasInputProcessor__sinit == 2 { return jr_noClassDef("GameCanvasInputProcessor"); }
+    if GameCanvasInputProcessor__sinit != 0 { return 0; }
     GameCanvasInputProcessor__sinit = 1;
+    GameCanvasInputProcessor__clinitBody();
+    if jexc != 0 { GameCanvasInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameCanvasInputProcessor__clinitBody() -> i64 {
     InputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

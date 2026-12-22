@@ -4,8 +4,15 @@
 // jclass SwtOpenGLESImageBridge extends Object
 var SwtOpenGLESImageBridge__sinit: i64 = 0;
 recursive fn SwtOpenGLESImageBridge__clinit() -> i64 {
-    if jexc != 0 || SwtOpenGLESImageBridge__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SwtOpenGLESImageBridge__sinit == 2 { return jr_noClassDef("SwtOpenGLESImageBridge"); }
+    if SwtOpenGLESImageBridge__sinit != 0 { return 0; }
     SwtOpenGLESImageBridge__sinit = 1;
+    SwtOpenGLESImageBridge__clinitBody();
+    if jexc != 0 { SwtOpenGLESImageBridge__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SwtOpenGLESImageBridge__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

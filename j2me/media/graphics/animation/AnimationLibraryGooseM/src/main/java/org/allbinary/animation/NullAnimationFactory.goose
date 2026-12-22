@@ -25,8 +25,15 @@ var NullAnimationFactory__sv_NULL_ANIMATION_FACTORY: i64 = 0;
 recursive fn NullAnimationFactory__sget_NULL_ANIMATION_FACTORY() -> i64 { NullAnimationFactory__clinit(); return NullAnimationFactory__sv_NULL_ANIMATION_FACTORY; }
 recursive fn NullAnimationFactory__sset_NULL_ANIMATION_FACTORY(v: i64) -> i64 { NullAnimationFactory__clinit(); if jexc != 0 { return 0; } NullAnimationFactory__sv_NULL_ANIMATION_FACTORY = v; return v; }
 recursive fn NullAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || NullAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullAnimationFactory__sinit == 2 { return jr_noClassDef("NullAnimationFactory"); }
+    if NullAnimationFactory__sinit != 0 { return 0; }
     NullAnimationFactory__sinit = 1;
+    NullAnimationFactory__clinitBody();
+    if jexc != 0 { NullAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullAnimationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullAnimationFactory__new_0(); if jexc != 0 { return 0; } NullAnimationFactory__sv_NULL_NOT_FOR_USE_ANIMATION_FACTORY = jv; }

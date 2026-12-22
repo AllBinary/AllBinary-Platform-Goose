@@ -18,8 +18,15 @@
 // jclass MotionGestureInput extends Input
 var MotionGestureInput__sinit: i64 = 0;
 recursive fn MotionGestureInput__clinit() -> i64 {
-    if jexc != 0 || MotionGestureInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionGestureInput__sinit == 2 { return jr_noClassDef("MotionGestureInput"); }
+    if MotionGestureInput__sinit != 0 { return 0; }
     MotionGestureInput__sinit = 1;
+    MotionGestureInput__clinitBody();
+    if jexc != 0 { MotionGestureInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionGestureInput__clinitBody() -> i64 {
     Input__clinit();
     if jexc != 0 { return 0; }
     return 0;

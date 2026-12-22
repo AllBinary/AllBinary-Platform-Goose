@@ -19,8 +19,15 @@
 // jfield Item group tax shippingType shippingCost shippedDate shippingAddress special
 var Item__sinit: i64 = 0;
 recursive fn Item__clinit() -> i64 {
-    if jexc != 0 || Item__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Item__sinit == 2 { return jr_noClassDef("Item"); }
+    if Item__sinit != 0 { return 0; }
     Item__sinit = 1;
+    Item__clinitBody();
+    if jexc != 0 { Item__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Item__clinitBody() -> i64 {
     BasicItem__clinit();
     if jexc != 0 { return 0; }
     return 0;

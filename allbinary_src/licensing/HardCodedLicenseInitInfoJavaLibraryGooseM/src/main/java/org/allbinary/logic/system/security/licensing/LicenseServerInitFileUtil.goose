@@ -18,8 +18,15 @@
 // jclass LicenseServerInitFileUtil extends Object
 var LicenseServerInitFileUtil__sinit: i64 = 0;
 recursive fn LicenseServerInitFileUtil__clinit() -> i64 {
-    if jexc != 0 || LicenseServerInitFileUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LicenseServerInitFileUtil__sinit == 2 { return jr_noClassDef("LicenseServerInitFileUtil"); }
+    if LicenseServerInitFileUtil__sinit != 0 { return 0; }
     LicenseServerInitFileUtil__sinit = 1;
+    LicenseServerInitFileUtil__clinitBody();
+    if jexc != 0 { LicenseServerInitFileUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LicenseServerInitFileUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

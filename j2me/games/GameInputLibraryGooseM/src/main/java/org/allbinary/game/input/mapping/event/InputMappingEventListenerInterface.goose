@@ -19,8 +19,15 @@
 // jabstract InputMappingEventListenerInterface onInputMappingEvent_1
 var InputMappingEventListenerInterface__sinit: i64 = 0;
 recursive fn InputMappingEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || InputMappingEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputMappingEventListenerInterface__sinit == 2 { return jr_noClassDef("InputMappingEventListenerInterface"); }
+    if InputMappingEventListenerInterface__sinit != 0 { return 0; }
     InputMappingEventListenerInterface__sinit = 1;
+    InputMappingEventListenerInterface__clinitBody();
+    if jexc != 0 { InputMappingEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputMappingEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jfield PixelDelta point colorDelta key
 var PixelDelta__sinit: i64 = 0;
 recursive fn PixelDelta__clinit() -> i64 {
-    if jexc != 0 || PixelDelta__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PixelDelta__sinit == 2 { return jr_noClassDef("PixelDelta"); }
+    if PixelDelta__sinit != 0 { return 0; }
     PixelDelta__sinit = 1;
+    PixelDelta__clinitBody();
+    if jexc != 0 { PixelDelta__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PixelDelta__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

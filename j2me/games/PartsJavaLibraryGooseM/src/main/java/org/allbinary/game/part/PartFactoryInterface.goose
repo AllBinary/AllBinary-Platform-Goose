@@ -19,8 +19,15 @@
 // jabstract PartFactoryInterface getInstance_2
 var PartFactoryInterface__sinit: i64 = 0;
 recursive fn PartFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || PartFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PartFactoryInterface__sinit == 2 { return jr_noClassDef("PartFactoryInterface"); }
+    if PartFactoryInterface__sinit != 0 { return 0; }
     PartFactoryInterface__sinit = 1;
+    PartFactoryInterface__clinitBody();
+    if jexc != 0 { PartFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PartFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

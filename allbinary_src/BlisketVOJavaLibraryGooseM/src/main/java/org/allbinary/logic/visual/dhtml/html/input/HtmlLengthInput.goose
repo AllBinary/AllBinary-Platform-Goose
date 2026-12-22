@@ -19,8 +19,15 @@
 // jfield HtmlLengthInput MAXLENGTH SIZE length size
 var HtmlLengthInput__sinit: i64 = 0;
 recursive fn HtmlLengthInput__clinit() -> i64 {
-    if jexc != 0 || HtmlLengthInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlLengthInput__sinit == 2 { return jr_noClassDef("HtmlLengthInput"); }
+    if HtmlLengthInput__sinit != 0 { return 0; }
     HtmlLengthInput__sinit = 1;
+    HtmlLengthInput__clinitBody();
+    if jexc != 0 { HtmlLengthInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlLengthInput__clinitBody() -> i64 {
     HtmlValueInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

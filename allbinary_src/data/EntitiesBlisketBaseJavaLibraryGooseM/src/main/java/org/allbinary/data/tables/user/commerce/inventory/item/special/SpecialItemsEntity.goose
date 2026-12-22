@@ -19,8 +19,15 @@
 // jfield SpecialItemsEntity logUtil basicItemData tableName
 var SpecialItemsEntity__sinit: i64 = 0;
 recursive fn SpecialItemsEntity__clinit() -> i64 {
-    if jexc != 0 || SpecialItemsEntity__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialItemsEntity__sinit == 2 { return jr_noClassDef("SpecialItemsEntity"); }
+    if SpecialItemsEntity__sinit != 0 { return 0; }
     SpecialItemsEntity__sinit = 1;
+    SpecialItemsEntity__clinitBody();
+    if jexc != 0 { SpecialItemsEntity__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialItemsEntity__clinitBody() -> i64 {
     AbSqlBean__clinit();
     if jexc != 0 { return 0; }
     return 0;

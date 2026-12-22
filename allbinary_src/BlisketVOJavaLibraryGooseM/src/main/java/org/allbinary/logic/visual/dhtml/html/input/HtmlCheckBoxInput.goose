@@ -18,8 +18,15 @@
 // jclass HtmlCheckBoxInput extends Object
 var HtmlCheckBoxInput__sinit: i64 = 0;
 recursive fn HtmlCheckBoxInput__clinit() -> i64 {
-    if jexc != 0 || HtmlCheckBoxInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlCheckBoxInput__sinit == 2 { return jr_noClassDef("HtmlCheckBoxInput"); }
+    if HtmlCheckBoxInput__sinit != 0 { return 0; }
     HtmlCheckBoxInput__sinit = 1;
+    HtmlCheckBoxInput__clinitBody();
+    if jexc != 0 { HtmlCheckBoxInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlCheckBoxInput__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield StoreFrontTag logUtil command storeName propertiesHashMap
 var StoreFrontTag__sinit: i64 = 0;
 recursive fn StoreFrontTag__clinit() -> i64 {
-    if jexc != 0 || StoreFrontTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontTag__sinit == 2 { return jr_noClassDef("StoreFrontTag"); }
+    if StoreFrontTag__sinit != 0 { return 0; }
     StoreFrontTag__sinit = 1;
+    StoreFrontTag__clinitBody();
+    if jexc != 0 { StoreFrontTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontTag__clinitBody() -> i64 {
     CustomTagSupport__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -80,9 +87,9 @@ recursive fn StoreFrontTag__m_getCurrentLocation_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to retrieve current location");
-            let jcond_N71285: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71307: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71285) {
+            if jt(jcond_N71307) {
                 jm_put_4__hSOSO(StoreFrontTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontTag__uget_commonStrings(this)), this, jr_str("getCurrentLocation()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -113,9 +120,9 @@ recursive fn StoreFrontTag__m_getCurrentHomeLocation_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to retrieve current home location");
-            let jcond_N71847: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71869: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71847) {
+            if jt(jcond_N71869) {
                 jm_put_4__hSOSO(StoreFrontTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontTag__uget_commonStrings(this)), this, jr_str("getCurrentHomeLocation()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -132,15 +139,15 @@ recursive fn StoreFrontTag__m_doStartTag_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 jm_put_2__hSS(StoreFrontTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), StoreFrontTag__uget_storeName(this));
                 if jexc != 0 { break; }
-                let jcond_N72229: i64 = jb(jm_compareTo_1__hS(StoreFrontTag__uget_command(this), GLOBALS2__sget_GETCURRENTLOCATION()) == 0);
+                let jcond_N72251: i64 = jb(jm_compareTo_1__hS__xString(StoreFrontTag__uget_command(this), GLOBALS2__sget_GETCURRENTLOCATION()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72229) {
+                if jt(jcond_N72251) {
                     jm_print_1__hS(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jm_getCurrentLocation_0(this));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N72287: i64 = jb(jm_compareTo_1__hS(StoreFrontTag__uget_command(this), GLOBALS2__sget_GETCURRENTHOMELOCATION()) == 0);
+                let jcond_N72310: i64 = jb(jm_compareTo_1__hS__xString(StoreFrontTag__uget_command(this), GLOBALS2__sget_GETCURRENTHOMELOCATION()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72287) {
+                if jt(jcond_N72310) {
                     jm_print_1__hS(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jm_getCurrentHomeLocation_0(this));
                     if jexc != 0 { break; }
                 }

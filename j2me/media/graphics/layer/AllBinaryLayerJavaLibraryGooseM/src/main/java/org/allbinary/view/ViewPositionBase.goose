@@ -21,8 +21,15 @@ var ViewPositionBase__sv_NULL_VIEW_POSITION: i64 = 0;
 recursive fn ViewPositionBase__sget_NULL_VIEW_POSITION() -> i64 { ViewPositionBase__clinit(); return ViewPositionBase__sv_NULL_VIEW_POSITION; }
 recursive fn ViewPositionBase__sset_NULL_VIEW_POSITION(v: i64) -> i64 { ViewPositionBase__clinit(); if jexc != 0 { return 0; } ViewPositionBase__sv_NULL_VIEW_POSITION = v; return v; }
 recursive fn ViewPositionBase__clinit() -> i64 {
-    if jexc != 0 || ViewPositionBase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ViewPositionBase__sinit == 2 { return jr_noClassDef("ViewPositionBase"); }
+    if ViewPositionBase__sinit != 0 { return 0; }
     ViewPositionBase__sinit = 1;
+    ViewPositionBase__clinitBody();
+    if jexc != 0 { ViewPositionBase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ViewPositionBase__clinitBody() -> i64 {
     GPoint__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ViewPositionBase__new_3(0, 0, 0); if jexc != 0 { return 0; } ViewPositionBase__sv_NULL_VIEW_POSITION = jv; }

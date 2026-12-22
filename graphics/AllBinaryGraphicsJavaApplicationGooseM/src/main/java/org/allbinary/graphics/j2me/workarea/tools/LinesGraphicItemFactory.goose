@@ -18,8 +18,15 @@
 // jclass LinesGraphicItemFactory extends Object implements GraphicsItemInterfaceFactoryInterface
 var LinesGraphicItemFactory__sinit: i64 = 0;
 recursive fn LinesGraphicItemFactory__clinit() -> i64 {
-    if jexc != 0 || LinesGraphicItemFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LinesGraphicItemFactory__sinit == 2 { return jr_noClassDef("LinesGraphicItemFactory"); }
+    if LinesGraphicItemFactory__sinit != 0 { return 0; }
     LinesGraphicItemFactory__sinit = 1;
+    LinesGraphicItemFactory__clinitBody();
+    if jexc != 0 { LinesGraphicItemFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LinesGraphicItemFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

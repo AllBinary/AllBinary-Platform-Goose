@@ -19,8 +19,15 @@
 // jfield NonPlayerTopViewCharacterBehavior geographicMapBehavior CLIFF
 var NonPlayerTopViewCharacterBehavior__sinit: i64 = 0;
 recursive fn NonPlayerTopViewCharacterBehavior__clinit() -> i64 {
-    if jexc != 0 || NonPlayerTopViewCharacterBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NonPlayerTopViewCharacterBehavior__sinit == 2 { return jr_noClassDef("NonPlayerTopViewCharacterBehavior"); }
+    if NonPlayerTopViewCharacterBehavior__sinit != 0 { return 0; }
     NonPlayerTopViewCharacterBehavior__sinit = 1;
+    NonPlayerTopViewCharacterBehavior__clinitBody();
+    if jexc != 0 { NonPlayerTopViewCharacterBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NonPlayerTopViewCharacterBehavior__clinitBody() -> i64 {
     TopViewCharacterBehavior__clinit();
     if jexc != 0 { return 0; }
     return 0;

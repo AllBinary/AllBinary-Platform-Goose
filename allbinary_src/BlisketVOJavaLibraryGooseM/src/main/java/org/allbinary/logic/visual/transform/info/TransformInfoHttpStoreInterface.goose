@@ -20,8 +20,15 @@
 // jabstract TransformInfoHttpStoreInterface getStoreName_0
 var TransformInfoHttpStoreInterface__sinit: i64 = 0;
 recursive fn TransformInfoHttpStoreInterface__clinit() -> i64 {
-    if jexc != 0 || TransformInfoHttpStoreInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoHttpStoreInterface__sinit == 2 { return jr_noClassDef("TransformInfoHttpStoreInterface"); }
+    if TransformInfoHttpStoreInterface__sinit != 0 { return 0; }
     TransformInfoHttpStoreInterface__sinit = 1;
+    TransformInfoHttpStoreInterface__clinitBody();
+    if jexc != 0 { TransformInfoHttpStoreInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoHttpStoreInterface__clinitBody() -> i64 {
     return 0;
 }
 

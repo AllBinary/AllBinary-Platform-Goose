@@ -28,8 +28,15 @@ var OpenGLESImage__sv_TYPE: i64 = 0;
 recursive fn OpenGLESImage__sget_TYPE() -> i64 { OpenGLESImage__clinit(); return OpenGLESImage__sv_TYPE; }
 recursive fn OpenGLESImage__sset_TYPE(v: i64) -> i64 { OpenGLESImage__clinit(); if jexc != 0 { return 0; } OpenGLESImage__sv_TYPE = v; return v; }
 recursive fn OpenGLESImage__clinit() -> i64 {
-    if jexc != 0 || OpenGLESImage__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLESImage__sinit == 2 { return jr_noClassDef("OpenGLESImage"); }
+    if OpenGLESImage__sinit != 0 { return 0; }
     OpenGLESImage__sinit = 1;
+    OpenGLESImage__clinitBody();
+    if jexc != 0 { OpenGLESImage__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLESImage__clinitBody() -> i64 {
     Image__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = OpenGLESImage__new_3(NullImage__sget_NULL_IMAGE(), PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY(), PlatformTextureBaseFactory__sget_NULL_PLATFORM_TEXTURE_BASE_FACTORY()); if jexc != 0 { return 0; } OpenGLESImage__sv_NULL_OPENGL_IMAGE = jv; }

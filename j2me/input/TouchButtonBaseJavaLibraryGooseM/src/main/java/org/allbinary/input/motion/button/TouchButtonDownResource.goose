@@ -21,8 +21,15 @@ var TouchButtonDownResource__sv_instance: i64 = 0;
 recursive fn TouchButtonDownResource__sget_instance() -> i64 { TouchButtonDownResource__clinit(); return TouchButtonDownResource__sv_instance; }
 recursive fn TouchButtonDownResource__sset_instance(v: i64) -> i64 { TouchButtonDownResource__clinit(); if jexc != 0 { return 0; } TouchButtonDownResource__sv_instance = v; return v; }
 recursive fn TouchButtonDownResource__clinit() -> i64 {
-    if jexc != 0 || TouchButtonDownResource__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButtonDownResource__sinit == 2 { return jr_noClassDef("TouchButtonDownResource"); }
+    if TouchButtonDownResource__sinit != 0 { return 0; }
     TouchButtonDownResource__sinit = 1;
+    TouchButtonDownResource__clinitBody();
+    if jexc != 0 { TouchButtonDownResource__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButtonDownResource__clinitBody() -> i64 {
     TouchButtonResource__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TouchButtonDownResource__new_0(); if jexc != 0 { return 0; } TouchButtonDownResource__sv_instance = jv; }

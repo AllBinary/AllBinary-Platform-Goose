@@ -18,8 +18,15 @@
 // jclass ActivityFractureInputUtilFactory extends Object
 var ActivityFractureInputUtilFactory__sinit: i64 = 0;
 recursive fn ActivityFractureInputUtilFactory__clinit() -> i64 {
-    if jexc != 0 || ActivityFractureInputUtilFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ActivityFractureInputUtilFactory__sinit == 2 { return jr_noClassDef("ActivityFractureInputUtilFactory"); }
+    if ActivityFractureInputUtilFactory__sinit != 0 { return 0; }
     ActivityFractureInputUtilFactory__sinit = 1;
+    ActivityFractureInputUtilFactory__clinitBody();
+    if jexc != 0 { ActivityFractureInputUtilFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ActivityFractureInputUtilFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

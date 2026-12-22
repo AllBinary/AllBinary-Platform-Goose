@@ -19,8 +19,15 @@
 // jfield IndexedBasicArrayListCache commonStrings size index
 var IndexedBasicArrayListCache__sinit: i64 = 0;
 recursive fn IndexedBasicArrayListCache__clinit() -> i64 {
-    if jexc != 0 || IndexedBasicArrayListCache__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if IndexedBasicArrayListCache__sinit == 2 { return jr_noClassDef("IndexedBasicArrayListCache"); }
+    if IndexedBasicArrayListCache__sinit != 0 { return 0; }
     IndexedBasicArrayListCache__sinit = 1;
+    IndexedBasicArrayListCache__clinitBody();
+    if jexc != 0 { IndexedBasicArrayListCache__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn IndexedBasicArrayListCache__clinitBody() -> i64 {
     BaseBasicArrayListCache__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass AdjustOrderStoreAdminUser extends User
 var AdjustOrderStoreAdminUser__sinit: i64 = 0;
 recursive fn AdjustOrderStoreAdminUser__clinit() -> i64 {
-    if jexc != 0 || AdjustOrderStoreAdminUser__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdjustOrderStoreAdminUser__sinit == 2 { return jr_noClassDef("AdjustOrderStoreAdminUser"); }
+    if AdjustOrderStoreAdminUser__sinit != 0 { return 0; }
     AdjustOrderStoreAdminUser__sinit = 1;
+    AdjustOrderStoreAdminUser__clinitBody();
+    if jexc != 0 { AdjustOrderStoreAdminUser__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdjustOrderStoreAdminUser__clinitBody() -> i64 {
     User__clinit();
     if jexc != 0 { return 0; }
     return 0;

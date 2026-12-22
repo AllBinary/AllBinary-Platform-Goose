@@ -25,8 +25,15 @@ var InputAutomationBundleActivator__sv_bundleContext: i64 = 0;
 recursive fn InputAutomationBundleActivator__sget_bundleContext() -> i64 { InputAutomationBundleActivator__clinit(); return InputAutomationBundleActivator__sv_bundleContext; }
 recursive fn InputAutomationBundleActivator__sset_bundleContext(v: i64) -> i64 { InputAutomationBundleActivator__clinit(); if jexc != 0 { return 0; } InputAutomationBundleActivator__sv_bundleContext = v; return v; }
 recursive fn InputAutomationBundleActivator__clinit() -> i64 {
-    if jexc != 0 || InputAutomationBundleActivator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationBundleActivator__sinit == 2 { return jr_noClassDef("InputAutomationBundleActivator"); }
+    if InputAutomationBundleActivator__sinit != 0 { return 0; }
     InputAutomationBundleActivator__sinit = 1;
+    InputAutomationBundleActivator__clinitBody();
+    if jexc != 0 { InputAutomationBundleActivator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationBundleActivator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

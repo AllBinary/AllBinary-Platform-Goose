@@ -19,8 +19,15 @@
 // jfield LayerInterfaceFactoryImageItem animationArray layerInterfaceFactoryInterface
 var LayerInterfaceFactoryImageItem__sinit: i64 = 0;
 recursive fn LayerInterfaceFactoryImageItem__clinit() -> i64 {
-    if jexc != 0 || LayerInterfaceFactoryImageItem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerInterfaceFactoryImageItem__sinit == 2 { return jr_noClassDef("LayerInterfaceFactoryImageItem"); }
+    if LayerInterfaceFactoryImageItem__sinit != 0 { return 0; }
     LayerInterfaceFactoryImageItem__sinit = 1;
+    LayerInterfaceFactoryImageItem__clinitBody();
+    if jexc != 0 { LayerInterfaceFactoryImageItem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerInterfaceFactoryImageItem__clinitBody() -> i64 {
     ABCustomImageItem__clinit();
     if jexc != 0 { return 0; }
     return 0;

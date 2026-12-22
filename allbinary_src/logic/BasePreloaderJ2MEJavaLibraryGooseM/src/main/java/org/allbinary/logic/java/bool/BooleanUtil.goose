@@ -22,8 +22,15 @@ var BooleanUtil__sv_instance: i64 = 0;
 recursive fn BooleanUtil__sget_instance() -> i64 { BooleanUtil__clinit(); return BooleanUtil__sv_instance; }
 recursive fn BooleanUtil__sset_instance(v: i64) -> i64 { BooleanUtil__clinit(); if jexc != 0 { return 0; } BooleanUtil__sv_instance = v; return v; }
 recursive fn BooleanUtil__clinit() -> i64 {
-    if jexc != 0 || BooleanUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BooleanUtil__sinit == 2 { return jr_noClassDef("BooleanUtil"); }
+    if BooleanUtil__sinit != 0 { return 0; }
     BooleanUtil__sinit = 1;
+    BooleanUtil__clinitBody();
+    if jexc != 0 { BooleanUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BooleanUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BooleanUtil__new_0(); if jexc != 0 { return 0; } BooleanUtil__sv_instance = jv; }
@@ -93,7 +100,7 @@ recursive fn BooleanUtil__m_isStringBoolean_1__pS(this: i64, p_booleanString: i6
         if jexc != 0 { return 0; }
         var l_booleanStringLowerCase: i64 = jm_toLowerCase_0(l_booleanString);
         if jexc != 0 { return 0; }
-        let jcond_N67333: i64 = jb(jt(jb(jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0)) || jt(jb(jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0)));
+        let jcond_N67333: i64 = jb(jt(jb(jm_compareTo_1__hS__xString(l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0)) || jt(jb(jm_compareTo_1__hS__xString(l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0)));
         if jexc != 0 { return 0; }
         if jt(jcond_N67333) {
             return 1;
@@ -110,12 +117,12 @@ recursive fn BooleanUtil__m_toStringFromBooleanArray_1__pA(this: i64, p_booleanA
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67651 = true;
+            var jfirst_N67653 = true;
             loop {
-                if !jfirst_N67651 {
+                if !jfirst_N67653 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67651 = false;
+                jfirst_N67653 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_appendboolean_1__hZ(l_stringMaker, jr_aget(l_booleanArray, l_index));
             if jexc != 0 { break; }

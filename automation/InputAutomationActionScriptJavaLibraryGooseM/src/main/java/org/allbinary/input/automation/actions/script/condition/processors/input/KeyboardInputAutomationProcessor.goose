@@ -18,8 +18,15 @@
 // jclass KeyboardInputAutomationProcessor extends Object
 var KeyboardInputAutomationProcessor__sinit: i64 = 0;
 recursive fn KeyboardInputAutomationProcessor__clinit() -> i64 {
-    if jexc != 0 || KeyboardInputAutomationProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeyboardInputAutomationProcessor__sinit == 2 { return jr_noClassDef("KeyboardInputAutomationProcessor"); }
+    if KeyboardInputAutomationProcessor__sinit != 0 { return 0; }
     KeyboardInputAutomationProcessor__sinit = 1;
+    KeyboardInputAutomationProcessor__clinitBody();
+    if jexc != 0 { KeyboardInputAutomationProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeyboardInputAutomationProcessor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -62,37 +69,37 @@ recursive fn KeyboardInputAutomationProcessor__s_process_1__pO(p_keyActionScript
         if jt(jcond_N70203) {
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N70771 = true;
+                var jfirst_N70773 = true;
                 loop {
-                    if !jfirst_N70771 {
+                    if !jfirst_N70773 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70771 = false;
-                    let jcond_N70863: i64 = jb(l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface))); if jexc != 0 || !jt(jcond_N70863) { break; }
-                let jcond_N70779: i64 = jm_isPress_0(l_keyActionScriptInputInterface);
+                    jfirst_N70773 = false;
+                    let jcond_N70865: i64 = jb(l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface))); if jexc != 0 || !jt(jcond_N70865) { break; }
+                let jcond_N70781: i64 = jm_isPress_0(l_keyActionScriptInputInterface);
                 if jexc != 0 { break; }
-                if jt(jcond_N70779) {
+                if jt(jcond_N70781) {
                     jm_keyPress_1__hO(l_inputRobotInterface, jr_aget(l_integer, l_index));
                     if jexc != 0 { break; }
                 }
                 }
             }
             if jexc != 0 { return 0; }
-            Thread__s_sleep_1__hI(jm_getTime_0(l_keyActionScriptInputInterface));
+            Thread__s_sleep_1__hI__xlong(jm_getTime_0(l_keyActionScriptInputInterface));
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = ji(jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)) - 1);
                 if jexc != 0 { return 0; }
-                var jfirst_N71001 = true;
+                var jfirst_N71004 = true;
                 loop {
-                    if !jfirst_N71001 {
+                    if !jfirst_N71004 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N71001 = false;
+                    jfirst_N71004 = false;
                     if !jt(jb(l_index >= 0)) { break; }
-                let jcond_N71009: i64 = jm_isRelease_0(l_keyActionScriptInputInterface);
+                let jcond_N71012: i64 = jm_isRelease_0(l_keyActionScriptInputInterface);
                 if jexc != 0 { break; }
-                if jt(jcond_N71009) {
+                if jt(jcond_N71012) {
                     jm_keyRelease_1__hO(l_inputRobotInterface, jr_aget(l_integer, l_index));
                     if jexc != 0 { break; }
                 }
@@ -108,18 +115,18 @@ recursive fn KeyboardInputAutomationProcessor__s_process_1__pO(p_keyActionScript
                         l_index = ji(l_index + 1);
                     }
                     jfirst_N70242 = false;
-                    let jcond_N70671: i64 = jb(l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface))); if jexc != 0 || !jt(jcond_N70671) { break; }
+                    let jcond_N70673: i64 = jb(l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface))); if jexc != 0 || !jt(jcond_N70673) { break; }
                 let jcond_N70250: i64 = jm_isPress_0(l_keyActionScriptInputInterface);
                 if jexc != 0 { break; }
                 if jt(jcond_N70250) {
                     jm_keyPress_1__hO(l_inputRobotInterface, jr_aget(l_integer, l_index));
                     if jexc != 0 { break; }
                 }
-                Thread__s_sleep_1__hI(jm_getTime_0(l_keyActionScriptInputInterface));
+                Thread__s_sleep_1__hI__xlong(jm_getTime_0(l_keyActionScriptInputInterface));
                 if jexc != 0 { break; }
-                let jcond_N70377: i64 = jm_isRelease_0(l_keyActionScriptInputInterface);
+                let jcond_N70378: i64 = jm_isRelease_0(l_keyActionScriptInputInterface);
                 if jexc != 0 { break; }
-                if jt(jcond_N70377) {
+                if jt(jcond_N70378) {
                     jm_keyRelease_1__hO(l_inputRobotInterface, jr_aget(l_integer, l_index));
                     if jexc != 0 { break; }
                 }
@@ -127,9 +134,9 @@ recursive fn KeyboardInputAutomationProcessor__s_process_1__pO(p_keyActionScript
                 if jexc != 0 { break; }
                 var l_toLong: i64 = 0;
                 loop {
-                    let jcond_N70615: i64 = jb(jt(jnot(jm_isTimeTNT_0(l_timeHelper))) || jt(jb(l_toLong > 6000))); if jexc != 0 || !jt(jcond_N70615) { break; }
+                    let jcond_N70617: i64 = jb(jt(jnot(jm_isTimeTNT_0(l_timeHelper))) || jt(jb(l_toLong > 6000))); if jexc != 0 || !jt(jcond_N70617) { break; }
                     l_toLong = ji(l_toLong + 1);
-                    Thread__s_sleep_1__hI(50);
+                    Thread__s_sleep_1__hI__xlong(50);
                     if jexc != 0 { break; }
                 }
                 if jexc != 0 { break; }

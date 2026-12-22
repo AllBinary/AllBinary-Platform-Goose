@@ -19,8 +19,15 @@
 // jfield PaymentGateway storeName name enable paymentMethod mode testProtocol testServer testPort testPath serverProtocol server serverPort serverPath timeout userName password proxyProtocol proxyServer proxyPort proxyPath proxyUserName proxyPassword proxyTimeout special1 special2 special3 special4 special5 special6 special7 special8 special9 lastModified timeEntered
 var PaymentGateway__sinit: i64 = 0;
 recursive fn PaymentGateway__clinit() -> i64 {
-    if jexc != 0 || PaymentGateway__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGateway__sinit == 2 { return jr_noClassDef("PaymentGateway"); }
+    if PaymentGateway__sinit != 0 { return 0; }
     PaymentGateway__sinit = 1;
+    PaymentGateway__clinitBody();
+    if jexc != 0 { PaymentGateway__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGateway__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

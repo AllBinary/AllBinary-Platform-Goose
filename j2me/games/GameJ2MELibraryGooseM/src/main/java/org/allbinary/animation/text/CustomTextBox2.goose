@@ -18,8 +18,15 @@
 // jclass CustomTextBox2 extends CustomTextBox
 var CustomTextBox2__sinit: i64 = 0;
 recursive fn CustomTextBox2__clinit() -> i64 {
-    if jexc != 0 || CustomTextBox2__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomTextBox2__sinit == 2 { return jr_noClassDef("CustomTextBox2"); }
+    if CustomTextBox2__sinit != 0 { return 0; }
     CustomTextBox2__sinit = 1;
+    CustomTextBox2__clinitBody();
+    if jexc != 0 { CustomTextBox2__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomTextBox2__clinitBody() -> i64 {
     CustomTextBox__clinit();
     if jexc != 0 { return 0; }
     return 0;

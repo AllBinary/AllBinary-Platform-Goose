@@ -22,8 +22,15 @@ var AdvertisementData__sv_instance: i64 = 0;
 recursive fn AdvertisementData__sget_instance() -> i64 { AdvertisementData__clinit(); return AdvertisementData__sv_instance; }
 recursive fn AdvertisementData__sset_instance(v: i64) -> i64 { AdvertisementData__clinit(); if jexc != 0 { return 0; } AdvertisementData__sv_instance = v; return v; }
 recursive fn AdvertisementData__clinit() -> i64 {
-    if jexc != 0 || AdvertisementData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementData__sinit == 2 { return jr_noClassDef("AdvertisementData"); }
+    if AdvertisementData__sinit != 0 { return 0; }
     AdvertisementData__sinit = 1;
+    AdvertisementData__clinitBody();
+    if jexc != 0 { AdvertisementData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AdvertisementData__new_0(); if jexc != 0 { return 0; } AdvertisementData__sv_instance = jv; }

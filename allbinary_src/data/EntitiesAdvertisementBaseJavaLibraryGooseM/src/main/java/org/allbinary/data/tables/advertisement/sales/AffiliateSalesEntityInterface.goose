@@ -21,8 +21,15 @@
 // jabstract AffiliateSalesEntityInterface update_1
 var AffiliateSalesEntityInterface__sinit: i64 = 0;
 recursive fn AffiliateSalesEntityInterface__clinit() -> i64 {
-    if jexc != 0 || AffiliateSalesEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AffiliateSalesEntityInterface__sinit == 2 { return jr_noClassDef("AffiliateSalesEntityInterface"); }
+    if AffiliateSalesEntityInterface__sinit != 0 { return 0; }
     AffiliateSalesEntityInterface__sinit = 1;
+    AffiliateSalesEntityInterface__clinitBody();
+    if jexc != 0 { AffiliateSalesEntityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AffiliateSalesEntityInterface__clinitBody() -> i64 {
     return 0;
 }
 

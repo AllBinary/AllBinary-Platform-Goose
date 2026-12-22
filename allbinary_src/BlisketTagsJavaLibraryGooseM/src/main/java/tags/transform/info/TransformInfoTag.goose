@@ -19,8 +19,15 @@
 // jfield TransformInfoTag logUtil name storeName objectFile anyType objectConfigFile objectConfig templateFile template dataFile data type
 var TransformInfoTag__sinit: i64 = 0;
 recursive fn TransformInfoTag__clinit() -> i64 {
-    if jexc != 0 || TransformInfoTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoTag__sinit == 2 { return jr_noClassDef("TransformInfoTag"); }
+    if TransformInfoTag__sinit != 0 { return 0; }
     TransformInfoTag__sinit = 1;
+    TransformInfoTag__clinitBody();
+    if jexc != 0 { TransformInfoTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoTag__clinitBody() -> i64 {
     ModifyTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

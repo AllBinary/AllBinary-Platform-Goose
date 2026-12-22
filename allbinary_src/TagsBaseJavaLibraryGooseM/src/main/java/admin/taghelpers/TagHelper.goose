@@ -19,8 +19,15 @@
 // jfield TagHelper commonStrings
 var TagHelper__sinit: i64 = 0;
 recursive fn TagHelper__clinit() -> i64 {
-    if jexc != 0 || TagHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TagHelper__sinit == 2 { return jr_noClassDef("TagHelper"); }
+    if TagHelper__sinit != 0 { return 0; }
     TagHelper__sinit = 1;
+    TagHelper__clinitBody();
+    if jexc != 0 { TagHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TagHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

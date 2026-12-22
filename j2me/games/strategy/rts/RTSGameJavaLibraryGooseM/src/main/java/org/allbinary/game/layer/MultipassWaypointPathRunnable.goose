@@ -19,8 +19,15 @@
 // jfield MultipassWaypointPathRunnable logUtil basicArrayListUtil multipassState done list pathFindingInfo FIRST_RUNNABLE SECOND_RUNNABLE END_RUNNABLE ALREADY_ENDED_RUNNABLE currentPassRunnable
 var MultipassWaypointPathRunnable__sinit: i64 = 0;
 recursive fn MultipassWaypointPathRunnable__clinit() -> i64 {
-    if jexc != 0 || MultipassWaypointPathRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MultipassWaypointPathRunnable__sinit == 2 { return jr_noClassDef("MultipassWaypointPathRunnable"); }
+    if MultipassWaypointPathRunnable__sinit != 0 { return 0; }
     MultipassWaypointPathRunnable__sinit = 1;
+    MultipassWaypointPathRunnable__clinitBody();
+    if jexc != 0 { MultipassWaypointPathRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MultipassWaypointPathRunnable__clinitBody() -> i64 {
     WaypointPathRunnableBase__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -236,8 +243,15 @@ recursive fn MultipassWaypointPathRunnable__m_processEndRunnable_0(this: i64) ->
 // jouter FirstRunnable MultipassWaypointPathRunnable
 var FirstRunnable__sinit: i64 = 0;
 recursive fn FirstRunnable__clinit() -> i64 {
-    if jexc != 0 || FirstRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FirstRunnable__sinit == 2 { return jr_noClassDef("FirstRunnable"); }
+    if FirstRunnable__sinit != 0 { return 0; }
     FirstRunnable__sinit = 1;
+    FirstRunnable__clinitBody();
+    if jexc != 0 { FirstRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FirstRunnable__clinitBody() -> i64 {
     ARunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -276,8 +290,15 @@ recursive fn FirstRunnable__m_run_0(this: i64) -> i64 {
 // jouter SecondRunnable MultipassWaypointPathRunnable
 var SecondRunnable__sinit: i64 = 0;
 recursive fn SecondRunnable__clinit() -> i64 {
-    if jexc != 0 || SecondRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SecondRunnable__sinit == 2 { return jr_noClassDef("SecondRunnable"); }
+    if SecondRunnable__sinit != 0 { return 0; }
     SecondRunnable__sinit = 1;
+    SecondRunnable__clinitBody();
+    if jexc != 0 { SecondRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SecondRunnable__clinitBody() -> i64 {
     ARunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -316,8 +337,15 @@ recursive fn SecondRunnable__m_run_0(this: i64) -> i64 {
 // jouter EndRunnable MultipassWaypointPathRunnable
 var EndRunnable__sinit: i64 = 0;
 recursive fn EndRunnable__clinit() -> i64 {
-    if jexc != 0 || EndRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EndRunnable__sinit == 2 { return jr_noClassDef("EndRunnable"); }
+    if EndRunnable__sinit != 0 { return 0; }
     EndRunnable__sinit = 1;
+    EndRunnable__clinitBody();
+    if jexc != 0 { EndRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EndRunnable__clinitBody() -> i64 {
     ARunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;

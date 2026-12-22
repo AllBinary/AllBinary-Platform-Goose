@@ -20,8 +20,15 @@
 // jabstract StoreFrontUsersStatisticsInterface getNumberOfUsersByRole_1
 var StoreFrontUsersStatisticsInterface__sinit: i64 = 0;
 recursive fn StoreFrontUsersStatisticsInterface__clinit() -> i64 {
-    if jexc != 0 || StoreFrontUsersStatisticsInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontUsersStatisticsInterface__sinit == 2 { return jr_noClassDef("StoreFrontUsersStatisticsInterface"); }
+    if StoreFrontUsersStatisticsInterface__sinit != 0 { return 0; }
     StoreFrontUsersStatisticsInterface__sinit = 1;
+    StoreFrontUsersStatisticsInterface__clinitBody();
+    if jexc != 0 { StoreFrontUsersStatisticsInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontUsersStatisticsInterface__clinitBody() -> i64 {
     return 0;
 }
 

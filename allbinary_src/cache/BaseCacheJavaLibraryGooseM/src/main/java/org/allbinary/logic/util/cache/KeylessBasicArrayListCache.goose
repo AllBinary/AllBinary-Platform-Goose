@@ -19,8 +19,15 @@
 // jfield KeylessBasicArrayListCache logUtil basicArrayListUtil
 var KeylessBasicArrayListCache__sinit: i64 = 0;
 recursive fn KeylessBasicArrayListCache__clinit() -> i64 {
-    if jexc != 0 || KeylessBasicArrayListCache__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeylessBasicArrayListCache__sinit == 2 { return jr_noClassDef("KeylessBasicArrayListCache"); }
+    if KeylessBasicArrayListCache__sinit != 0 { return 0; }
     KeylessBasicArrayListCache__sinit = 1;
+    KeylessBasicArrayListCache__clinitBody();
+    if jexc != 0 { KeylessBasicArrayListCache__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeylessBasicArrayListCache__clinitBody() -> i64 {
     IndexedBasicArrayListCache__clinit();
     if jexc != 0 { return 0; }
     return 0;

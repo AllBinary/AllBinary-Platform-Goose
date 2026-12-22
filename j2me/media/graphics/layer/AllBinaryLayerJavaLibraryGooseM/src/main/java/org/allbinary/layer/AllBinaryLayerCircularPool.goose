@@ -18,8 +18,15 @@
 // jclass AllBinaryLayerCircularPool extends BaseCircularPool
 var AllBinaryLayerCircularPool__sinit: i64 = 0;
 recursive fn AllBinaryLayerCircularPool__clinit() -> i64 {
-    if jexc != 0 || AllBinaryLayerCircularPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryLayerCircularPool__sinit == 2 { return jr_noClassDef("AllBinaryLayerCircularPool"); }
+    if AllBinaryLayerCircularPool__sinit != 0 { return 0; }
     AllBinaryLayerCircularPool__sinit = 1;
+    AllBinaryLayerCircularPool__clinitBody();
+    if jexc != 0 { AllBinaryLayerCircularPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryLayerCircularPool__clinitBody() -> i64 {
     BaseCircularPool__clinit();
     if jexc != 0 { return 0; }
     return 0;

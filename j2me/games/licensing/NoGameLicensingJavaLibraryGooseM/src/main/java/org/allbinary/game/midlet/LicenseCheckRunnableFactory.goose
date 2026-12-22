@@ -18,8 +18,15 @@
 // jclass LicenseCheckRunnableFactory extends Object
 var LicenseCheckRunnableFactory__sinit: i64 = 0;
 recursive fn LicenseCheckRunnableFactory__clinit() -> i64 {
-    if jexc != 0 || LicenseCheckRunnableFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LicenseCheckRunnableFactory__sinit == 2 { return jr_noClassDef("LicenseCheckRunnableFactory"); }
+    if LicenseCheckRunnableFactory__sinit != 0 { return 0; }
     LicenseCheckRunnableFactory__sinit = 1;
+    LicenseCheckRunnableFactory__clinitBody();
+    if jexc != 0 { LicenseCheckRunnableFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LicenseCheckRunnableFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

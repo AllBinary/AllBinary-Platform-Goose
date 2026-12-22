@@ -19,8 +19,15 @@
 // jfield GameCanvasRunnable logUtil gameTickDisplayInfoSingleton allBinaryGameCanvas gameTickTimeDelayHelper
 var GameCanvasRunnable__sinit: i64 = 0;
 recursive fn GameCanvasRunnable__clinit() -> i64 {
-    if jexc != 0 || GameCanvasRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameCanvasRunnable__sinit == 2 { return jr_noClassDef("GameCanvasRunnable"); }
+    if GameCanvasRunnable__sinit != 0 { return 0; }
     GameCanvasRunnable__sinit = 1;
+    GameCanvasRunnable__clinitBody();
+    if jexc != 0 { GameCanvasRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameCanvasRunnable__clinitBody() -> i64 {
     GameRunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;

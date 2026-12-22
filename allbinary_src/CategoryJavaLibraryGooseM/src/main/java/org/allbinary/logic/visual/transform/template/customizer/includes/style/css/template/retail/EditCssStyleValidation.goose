@@ -18,8 +18,15 @@
 // jclass EditCssStyleValidation extends CssStyleValidation implements ValidationInterface DomNodeInterface
 var EditCssStyleValidation__sinit: i64 = 0;
 recursive fn EditCssStyleValidation__clinit() -> i64 {
-    if jexc != 0 || EditCssStyleValidation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EditCssStyleValidation__sinit == 2 { return jr_noClassDef("EditCssStyleValidation"); }
+    if EditCssStyleValidation__sinit != 0 { return 0; }
     EditCssStyleValidation__sinit = 1;
+    EditCssStyleValidation__clinitBody();
+    if jexc != 0 { EditCssStyleValidation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EditCssStyleValidation__clinitBody() -> i64 {
     CssStyleValidation__clinit();
     if jexc != 0 { return 0; }
     return 0;

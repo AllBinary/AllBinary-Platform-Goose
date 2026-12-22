@@ -22,8 +22,15 @@ var ImageCache__sv_NULL_IMAGE_CACHE: i64 = 0;
 recursive fn ImageCache__sget_NULL_IMAGE_CACHE() -> i64 { ImageCache__clinit(); return ImageCache__sv_NULL_IMAGE_CACHE; }
 recursive fn ImageCache__sset_NULL_IMAGE_CACHE(v: i64) -> i64 { ImageCache__clinit(); if jexc != 0 { return 0; } ImageCache__sv_NULL_IMAGE_CACHE = v; return v; }
 recursive fn ImageCache__clinit() -> i64 {
-    if jexc != 0 || ImageCache__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageCache__sinit == 2 { return jr_noClassDef("ImageCache"); }
+    if ImageCache__sinit != 0 { return 0; }
     ImageCache__sinit = 1;
+    ImageCache__clinitBody();
+    if jexc != 0 { ImageCache__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageCache__clinitBody() -> i64 {
     ImageCacheBase__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ImageCache__new_0(); if jexc != 0 { return 0; } ImageCache__sv_NULL_IMAGE_CACHE = jv; }
@@ -123,7 +130,7 @@ recursive fn ImageCache__m_get_1__pO(this: i64, p_key: i64) -> i64 {
                 if jexc != 0 { return 0; }
                 jm_putF_3__hSOS(ImageCache__uget_logUtil(this), Memory__s_getInfo_0(), this, jgetf_GET(ImageCache__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
-                Thread__s_sleep_1__hI(100);
+                Thread__s_sleep_1__hI__xlong(100);
                 if jexc != 0 { return 0; }
                 jasg(l_image, jm_createImage_2__hOO(this, l_key, l_inputStream));
                 if jexc != 0 { return 0; }
@@ -146,16 +153,16 @@ recursive fn ImageCache__m_getIndex_1__pO(this: i64, p_key: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78044 = true;
+            var jfirst_N78045 = true;
             loop {
-                if !jfirst_N78044 {
+                if !jfirst_N78045 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78044 = false;
+                jfirst_N78045 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            let jcond_N78052: i64 = jb(jr_aget(l_resourceStringArray, l_index) == l_key);
+            let jcond_N78053: i64 = jb(jr_aget(l_resourceStringArray, l_index) == l_key);
             if jexc != 0 { break; }
-            if jt(jcond_N78052) {
+            if jt(jcond_N78053) {
                 return l_index;
             }
             }

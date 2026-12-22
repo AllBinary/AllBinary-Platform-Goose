@@ -22,8 +22,15 @@ var RaceTrackGeographicMapCellTypes__sv_instance: i64 = 0;
 recursive fn RaceTrackGeographicMapCellTypes__sget_instance() -> i64 { RaceTrackGeographicMapCellTypes__clinit(); return RaceTrackGeographicMapCellTypes__sv_instance; }
 recursive fn RaceTrackGeographicMapCellTypes__sset_instance(v: i64) -> i64 { RaceTrackGeographicMapCellTypes__clinit(); if jexc != 0 { return 0; } RaceTrackGeographicMapCellTypes__sv_instance = v; return v; }
 recursive fn RaceTrackGeographicMapCellTypes__clinit() -> i64 {
-    if jexc != 0 || RaceTrackGeographicMapCellTypes__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RaceTrackGeographicMapCellTypes__sinit == 2 { return jr_noClassDef("RaceTrackGeographicMapCellTypes"); }
+    if RaceTrackGeographicMapCellTypes__sinit != 0 { return 0; }
     RaceTrackGeographicMapCellTypes__sinit = 1;
+    RaceTrackGeographicMapCellTypes__clinitBody();
+    if jexc != 0 { RaceTrackGeographicMapCellTypes__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RaceTrackGeographicMapCellTypes__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = RaceTrackGeographicMapCellTypes__new_0(); if jexc != 0 { return 0; } RaceTrackGeographicMapCellTypes__sv_instance = jv; }

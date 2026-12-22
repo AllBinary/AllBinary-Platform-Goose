@@ -19,8 +19,15 @@
 // jfield CompoundComponentView logUtil
 var CompoundComponentView__sinit: i64 = 0;
 recursive fn CompoundComponentView__clinit() -> i64 {
-    if jexc != 0 || CompoundComponentView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CompoundComponentView__sinit == 2 { return jr_noClassDef("CompoundComponentView"); }
+    if CompoundComponentView__sinit != 0 { return 0; }
     CompoundComponentView__sinit = 1;
+    CompoundComponentView__clinitBody();
+    if jexc != 0 { CompoundComponentView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CompoundComponentView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass UserEntityFactory extends Object
 var UserEntityFactory__sinit: i64 = 0;
 recursive fn UserEntityFactory__clinit() -> i64 {
-    if jexc != 0 || UserEntityFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserEntityFactory__sinit == 2 { return jr_noClassDef("UserEntityFactory"); }
+    if UserEntityFactory__sinit != 0 { return 0; }
     UserEntityFactory__sinit = 1;
+    UserEntityFactory__clinitBody();
+    if jexc != 0 { UserEntityFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserEntityFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

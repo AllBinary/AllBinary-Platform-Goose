@@ -18,8 +18,15 @@
 // jclass OpenGLESGL11ExtImageFactory extends OpenGLImageFactory
 var OpenGLESGL11ExtImageFactory__sinit: i64 = 0;
 recursive fn OpenGLESGL11ExtImageFactory__clinit() -> i64 {
-    if jexc != 0 || OpenGLESGL11ExtImageFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLESGL11ExtImageFactory__sinit == 2 { return jr_noClassDef("OpenGLESGL11ExtImageFactory"); }
+    if OpenGLESGL11ExtImageFactory__sinit != 0 { return 0; }
     OpenGLESGL11ExtImageFactory__sinit = 1;
+    OpenGLESGL11ExtImageFactory__clinitBody();
+    if jexc != 0 { OpenGLESGL11ExtImageFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLESGL11ExtImageFactory__clinitBody() -> i64 {
     OpenGLImageFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jabstract LayerInterfaceVisitor visit_1
 var LayerInterfaceVisitor__sinit: i64 = 0;
 recursive fn LayerInterfaceVisitor__clinit() -> i64 {
-    if jexc != 0 || LayerInterfaceVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerInterfaceVisitor__sinit == 2 { return jr_noClassDef("LayerInterfaceVisitor"); }
+    if LayerInterfaceVisitor__sinit != 0 { return 0; }
     LayerInterfaceVisitor__sinit = 1;
+    LayerInterfaceVisitor__clinitBody();
+    if jexc != 0 { LayerInterfaceVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerInterfaceVisitor__clinitBody() -> i64 {
     return 0;
 }
 

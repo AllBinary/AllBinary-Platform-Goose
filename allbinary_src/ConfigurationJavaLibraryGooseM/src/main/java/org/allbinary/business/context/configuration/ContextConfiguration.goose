@@ -19,8 +19,15 @@
 // jfield ContextConfiguration logUtil commonStrings emailServerConfigurationInterface
 var ContextConfiguration__sinit: i64 = 0;
 recursive fn ContextConfiguration__clinit() -> i64 {
-    if jexc != 0 || ContextConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ContextConfiguration__sinit == 2 { return jr_noClassDef("ContextConfiguration"); }
+    if ContextConfiguration__sinit != 0 { return 0; }
     ContextConfiguration__sinit = 1;
+    ContextConfiguration__clinitBody();
+    if jexc != 0 { ContextConfiguration__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ContextConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

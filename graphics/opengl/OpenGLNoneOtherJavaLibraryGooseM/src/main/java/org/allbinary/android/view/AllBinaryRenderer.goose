@@ -21,8 +21,15 @@ var AllBinaryRenderer__sv_instance: i64 = 0;
 recursive fn AllBinaryRenderer__sget_instance() -> i64 { AllBinaryRenderer__clinit(); return AllBinaryRenderer__sv_instance; }
 recursive fn AllBinaryRenderer__sset_instance(v: i64) -> i64 { AllBinaryRenderer__clinit(); if jexc != 0 { return 0; } AllBinaryRenderer__sv_instance = v; return v; }
 recursive fn AllBinaryRenderer__clinit() -> i64 {
-    if jexc != 0 || AllBinaryRenderer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryRenderer__sinit == 2 { return jr_noClassDef("AllBinaryRenderer"); }
+    if AllBinaryRenderer__sinit != 0 { return 0; }
     AllBinaryRenderer__sinit = 1;
+    AllBinaryRenderer__clinitBody();
+    if jexc != 0 { AllBinaryRenderer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryRenderer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AllBinaryRenderer__new_0(); if jexc != 0 { return 0; } AllBinaryRenderer__sv_instance = jv; }

@@ -19,8 +19,15 @@
 // jfield HighScoreRunnable highScoresCanvas
 var HighScoreRunnable__sinit: i64 = 0;
 recursive fn HighScoreRunnable__clinit() -> i64 {
-    if jexc != 0 || HighScoreRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScoreRunnable__sinit == 2 { return jr_noClassDef("HighScoreRunnable"); }
+    if HighScoreRunnable__sinit != 0 { return 0; }
     HighScoreRunnable__sinit = 1;
+    HighScoreRunnable__clinitBody();
+    if jexc != 0 { HighScoreRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScoreRunnable__clinitBody() -> i64 {
     ARunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -58,7 +65,7 @@ recursive fn HighScoreRunnable__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if jt(jnot(l_isHTML)) {
                 loop {
-                    let jcond_N79030: i64 = jnot(jgetf_hasPainted(l_highScoresCanvas)); if jexc != 0 || !jt(jcond_N79030) { break; }
+                    let jcond_N79052: i64 = jnot(jgetf_hasPainted(l_highScoresCanvas)); if jexc != 0 || !jt(jcond_N79052) { break; }
                 }
                 if jexc != 0 { break; }
                 jsetf_hasPainted(l_highScoresCanvas, 0);
@@ -76,7 +83,7 @@ recursive fn HighScoreRunnable__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if jt(jnot(l_isHTML)) {
                 loop {
-                    let jcond_N79439: i64 = jnot(jgetf_hasPainted(l_highScoresCanvas)); if jexc != 0 || !jt(jcond_N79439) { break; }
+                    let jcond_N79461: i64 = jnot(jgetf_hasPainted(l_highScoresCanvas)); if jexc != 0 || !jt(jcond_N79461) { break; }
                 }
                 if jexc != 0 { break; }
             }

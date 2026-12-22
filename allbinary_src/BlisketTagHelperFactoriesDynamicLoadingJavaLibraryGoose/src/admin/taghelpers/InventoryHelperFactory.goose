@@ -24,8 +24,15 @@ var InventoryHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn InventoryHelperFactory__sget_FACTORYNAME() -> i64 { InventoryHelperFactory__clinit(); return InventoryHelperFactory__sv_FACTORYNAME; }
 recursive fn InventoryHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { InventoryHelperFactory__clinit(); if jexc != 0 { return 0; } InventoryHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn InventoryHelperFactory__clinit() -> i64 {
-    if jexc != 0 || InventoryHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InventoryHelperFactory__sinit == 2 { return jr_noClassDef("InventoryHelperFactory"); }
+    if InventoryHelperFactory__sinit != 0 { return 0; }
     InventoryHelperFactory__sinit = 1;
+    InventoryHelperFactory__clinitBody();
+    if jexc != 0 { InventoryHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InventoryHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     InventoryHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.InventoryHelper");

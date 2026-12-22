@@ -22,8 +22,15 @@ var AuthenticationHelperUtil__sv_instance: i64 = 0;
 recursive fn AuthenticationHelperUtil__sget_instance() -> i64 { AuthenticationHelperUtil__clinit(); return AuthenticationHelperUtil__sv_instance; }
 recursive fn AuthenticationHelperUtil__sset_instance(v: i64) -> i64 { AuthenticationHelperUtil__clinit(); if jexc != 0 { return 0; } AuthenticationHelperUtil__sv_instance = v; return v; }
 recursive fn AuthenticationHelperUtil__clinit() -> i64 {
-    if jexc != 0 || AuthenticationHelperUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AuthenticationHelperUtil__sinit == 2 { return jr_noClassDef("AuthenticationHelperUtil"); }
+    if AuthenticationHelperUtil__sinit != 0 { return 0; }
     AuthenticationHelperUtil__sinit = 1;
+    AuthenticationHelperUtil__clinitBody();
+    if jexc != 0 { AuthenticationHelperUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AuthenticationHelperUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AuthenticationHelperUtil__new_0(); if jexc != 0 { return 0; } AuthenticationHelperUtil__sv_instance = jv; }

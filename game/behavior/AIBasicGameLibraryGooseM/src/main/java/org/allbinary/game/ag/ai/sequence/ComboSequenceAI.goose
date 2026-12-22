@@ -18,8 +18,15 @@
 // jclass ComboSequenceAI extends SequenceAI
 var ComboSequenceAI__sinit: i64 = 0;
 recursive fn ComboSequenceAI__clinit() -> i64 {
-    if jexc != 0 || ComboSequenceAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ComboSequenceAI__sinit == 2 { return jr_noClassDef("ComboSequenceAI"); }
+    if ComboSequenceAI__sinit != 0 { return 0; }
     ComboSequenceAI__sinit = 1;
+    ComboSequenceAI__clinitBody();
+    if jexc != 0 { ComboSequenceAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ComboSequenceAI__clinitBody() -> i64 {
     SequenceAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

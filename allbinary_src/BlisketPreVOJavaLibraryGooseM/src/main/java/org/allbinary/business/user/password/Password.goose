@@ -19,8 +19,15 @@
 // jfield Password logUtil password
 var Password__sinit: i64 = 0;
 recursive fn Password__clinit() -> i64 {
-    if jexc != 0 || Password__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Password__sinit == 2 { return jr_noClassDef("Password"); }
+    if Password__sinit != 0 { return 0; }
     Password__sinit = 1;
+    Password__clinitBody();
+    if jexc != 0 { Password__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Password__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -65,18 +72,18 @@ recursive fn Password__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         loop {
             var l_valid: i64 = Boolean__s_valueOf_1(1);
-            let jcond_N70775: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70797: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N70775) {
+            if jt(jcond_N70797) {
                 jm_putF_3__hSOS(Password__uget_logUtil(this), jr_concat(jr_str("Password: "), Password__uget_password(this)), this, jgetf_IS_VALID(l_commonStrings));
                 if jexc != 0 { break; }
             }
-            let jcond_N70924: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), Password__uget_password(this), 6, UserData__sget_MAXLEN()));
+            let jcond_N70946: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), Password__uget_password(this), 6, UserData__sget_MAXLEN()));
             if jexc != 0 { break; }
-            if jt(jcond_N70924) {
-                let jcond_N71007: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N70946) {
+                let jcond_N71029: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N71007) {
+                if jt(jcond_N71029) {
                     jm_putF_3__hSOS(Password__uget_logUtil(this), jr_str("Password is invalid"), this, jgetf_IS_VALID(l_commonStrings));
                     if jexc != 0 { break; }
                 }
@@ -88,9 +95,9 @@ recursive fn Password__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71203: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATIONERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71225: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATIONERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71203) {
+            if jt(jcond_N71225) {
                 jm_put_4__hSSSO(Password__uget_logUtil(this), jr_str("Failed to validate form"), jr_str("Password"), jgetf_IS_VALID(l_commonStrings), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -101,9 +108,9 @@ recursive fn Password__m_isValid_0(this: i64) -> i64 {
 }
 recursive fn Password__m_getValidationInfo_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N71418: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), Password__uget_password(this), 6, UserData__sget_MAXLEN()));
+        let jcond_N71440: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), Password__uget_password(this), 6, UserData__sget_MAXLEN()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71418) {
+        if jt(jcond_N71440) {
             return jr_str("Please enter a Password with more than 6 characters.<br />");
         }
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();

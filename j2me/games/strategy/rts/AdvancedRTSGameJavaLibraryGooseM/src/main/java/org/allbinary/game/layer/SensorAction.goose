@@ -19,8 +19,15 @@
 // jfield SensorAction name
 var SensorAction__sinit: i64 = 0;
 recursive fn SensorAction__clinit() -> i64 {
-    if jexc != 0 || SensorAction__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SensorAction__sinit == 2 { return jr_noClassDef("SensorAction"); }
+    if SensorAction__sinit != 0 { return 0; }
     SensorAction__sinit = 1;
+    SensorAction__clinitBody();
+    if jexc != 0 { SensorAction__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SensorAction__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@ var NullEmulatorView__sv_NULL_EMULATOR_VIEW: i64 = 0;
 recursive fn NullEmulatorView__sget_NULL_EMULATOR_VIEW() -> i64 { NullEmulatorView__clinit(); return NullEmulatorView__sv_NULL_EMULATOR_VIEW; }
 recursive fn NullEmulatorView__sset_NULL_EMULATOR_VIEW(v: i64) -> i64 { NullEmulatorView__clinit(); if jexc != 0 { return 0; } NullEmulatorView__sv_NULL_EMULATOR_VIEW = v; return v; }
 recursive fn NullEmulatorView__clinit() -> i64 {
-    if jexc != 0 || NullEmulatorView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullEmulatorView__sinit == 2 { return jr_noClassDef("NullEmulatorView"); }
+    if NullEmulatorView__sinit != 0 { return 0; }
     NullEmulatorView__sinit = 1;
+    NullEmulatorView__clinitBody();
+    if jexc != 0 { NullEmulatorView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullEmulatorView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullEmulatorView__new_0(); if jexc != 0 { return 0; } NullEmulatorView__sv_NULL_EMULATOR_VIEW = jv; }

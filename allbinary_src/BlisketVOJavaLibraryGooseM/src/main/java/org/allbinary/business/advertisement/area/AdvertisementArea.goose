@@ -19,8 +19,15 @@
 // jfield AdvertisementArea name storeName description advertisementAreaConstraintsInterface campaign
 var AdvertisementArea__sinit: i64 = 0;
 recursive fn AdvertisementArea__clinit() -> i64 {
-    if jexc != 0 || AdvertisementArea__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementArea__sinit == 2 { return jr_noClassDef("AdvertisementArea"); }
+    if AdvertisementArea__sinit != 0 { return 0; }
     AdvertisementArea__sinit = 1;
+    AdvertisementArea__clinitBody();
+    if jexc != 0 { AdvertisementArea__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementArea__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -43,7 +50,7 @@ recursive fn AdvertisementArea__init_1(this: i64, p_hashMap: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_constraintsDomString: i64 = jm_get_1__hS(l_hashMap, jgetf_CONSTRAINTS(AdvertisementAreaData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        var l_document: i64 = DomDocumentHelper__s_create_1__hS(l_constraintsDomString);
+        var l_document: i64 = DomDocumentHelper__s_create_1__hS__xString(l_constraintsDomString);
         if jexc != 0 { return 0; }
         AdvertisementArea__uset_advertisementAreaConstraintsInterface(this, AdvertisementAreaConstraints__new_1(l_document));
         if jexc != 0 { return 0; }

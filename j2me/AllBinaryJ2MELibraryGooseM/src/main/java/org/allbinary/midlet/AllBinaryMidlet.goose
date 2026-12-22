@@ -22,8 +22,15 @@ var AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET: i64 = 0;
 recursive fn AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET() -> i64 { AllBinaryMidlet__clinit(); return AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET; }
 recursive fn AllBinaryMidlet__sset_NULL_ALLBINARY_MIDLET(v: i64) -> i64 { AllBinaryMidlet__clinit(); if jexc != 0 { return 0; } AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = v; return v; }
 recursive fn AllBinaryMidlet__clinit() -> i64 {
-    if jexc != 0 || AllBinaryMidlet__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryMidlet__sinit == 2 { return jr_noClassDef("AllBinaryMidlet"); }
+    if AllBinaryMidlet__sinit != 0 { return 0; }
     AllBinaryMidlet__sinit = 1;
+    AllBinaryMidlet__clinitBody();
+    if jexc != 0 { AllBinaryMidlet__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryMidlet__clinitBody() -> i64 {
     MIDlet__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = jv; }
@@ -45,9 +52,9 @@ recursive fn AllBinaryMidlet__initFields(this: i64) -> i64 {
 recursive fn AllBinaryMidlet__s_getNullInstance_0() -> i64 {
     AllBinaryMidlet__clinit();
     if jexc != 0 { return 0; }
-        let jcond_N86856: i64 = jb(AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        let jcond_N86878: i64 = jb(AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N86856) {
+        if jt(jcond_N86878) {
             AllBinaryMidlet__sset_NULL_ALLBINARY_MIDLET(AllBinaryMidlet__new_0());
             if jexc != 0 { return 0; }
         }
@@ -77,11 +84,15 @@ recursive fn AllBinaryMidlet__m_setDisplay_1__pO(this: i64, p_newDisplay: i64) -
     var l_newDisplay: i64 = p_newDisplay;
         var l_title: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        let jcond_N87546: i64 = jb(l_newDisplay != NullCanvas__sget_NULL_CANVAS());
+        let jcond_N87568: i64 = jb(l_newDisplay != NullCanvas__sget_NULL_CANVAS());
         if jexc != 0 { return 0; }
-        if jt(jcond_N87546) {
+        if jt(jcond_N87568) {
             jasg(l_title, jm_getTitle_0(l_newDisplay));
             if jexc != 0 { return 0; }
+            if jt(jb(l_title == 0)) {
+                jasg(l_title, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+                if jexc != 0 { return 0; }
+            }
             jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this));
             if jexc != 0 { return 0; }
         }

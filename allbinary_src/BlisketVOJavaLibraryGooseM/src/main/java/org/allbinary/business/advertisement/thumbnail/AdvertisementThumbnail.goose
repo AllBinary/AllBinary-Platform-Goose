@@ -19,8 +19,15 @@
 // jfield AdvertisementThumbnail imageFileName imageUrl constraint
 var AdvertisementThumbnail__sinit: i64 = 0;
 recursive fn AdvertisementThumbnail__clinit() -> i64 {
-    if jexc != 0 || AdvertisementThumbnail__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementThumbnail__sinit == 2 { return jr_noClassDef("AdvertisementThumbnail"); }
+    if AdvertisementThumbnail__sinit != 0 { return 0; }
     AdvertisementThumbnail__sinit = 1;
+    AdvertisementThumbnail__clinitBody();
+    if jexc != 0 { AdvertisementThumbnail__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementThumbnail__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield InsertGenericBodyValidationView logUtil
 var InsertGenericBodyValidationView__sinit: i64 = 0;
 recursive fn InsertGenericBodyValidationView__clinit() -> i64 {
-    if jexc != 0 || InsertGenericBodyValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InsertGenericBodyValidationView__sinit == 2 { return jr_noClassDef("InsertGenericBodyValidationView"); }
+    if InsertGenericBodyValidationView__sinit != 0 { return 0; }
     InsertGenericBodyValidationView__sinit = 1;
+    InsertGenericBodyValidationView__clinitBody();
+    if jexc != 0 { InsertGenericBodyValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InsertGenericBodyValidationView__clinitBody() -> i64 {
     GenericBodyCustomizerView__clinit();
     if jexc != 0 { return 0; }
     return 0;

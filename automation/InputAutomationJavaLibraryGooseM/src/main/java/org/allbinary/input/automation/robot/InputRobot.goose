@@ -22,8 +22,15 @@ var InputRobot__sv_NAME: i64 = 0;
 recursive fn InputRobot__sget_NAME() -> i64 { InputRobot__clinit(); return InputRobot__sv_NAME; }
 recursive fn InputRobot__sset_NAME(v: i64) -> i64 { InputRobot__clinit(); if jexc != 0 { return 0; } InputRobot__sv_NAME = v; return v; }
 recursive fn InputRobot__clinit() -> i64 {
-    if jexc != 0 || InputRobot__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputRobot__sinit == 2 { return jr_noClassDef("InputRobot"); }
+    if InputRobot__sinit != 0 { return 0; }
     InputRobot__sinit = 1;
+    InputRobot__clinitBody();
+    if jexc != 0 { InputRobot__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputRobot__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     InputRobot__sv_NAME = jr_str("Java Robot");
@@ -88,7 +95,7 @@ recursive fn InputRobot__m_mouseMoveToTarget_3__pOOO(this: i64, p_rectangle: i64
 recursive fn InputRobot__m_mouseMove_1__pO(this: i64, p_point: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_point: i64 = p_point;
-        jm_mouseMove_2__hII(this, jgetf_x(l_point), jgetf_y(l_point));
+        jm_mouseMove_2__hII__xint_int(this, jgetf_x(l_point), jgetf_y(l_point));
         if jexc != 0 { return 0; }
     return 0;
 }

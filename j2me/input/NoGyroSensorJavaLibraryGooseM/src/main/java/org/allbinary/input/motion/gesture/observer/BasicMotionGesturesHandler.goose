@@ -21,8 +21,15 @@ var BasicMotionGesturesHandler__sv_SINGLETON: i64 = 0;
 recursive fn BasicMotionGesturesHandler__sget_SINGLETON() -> i64 { BasicMotionGesturesHandler__clinit(); return BasicMotionGesturesHandler__sv_SINGLETON; }
 recursive fn BasicMotionGesturesHandler__sset_SINGLETON(v: i64) -> i64 { BasicMotionGesturesHandler__clinit(); if jexc != 0 { return 0; } BasicMotionGesturesHandler__sv_SINGLETON = v; return v; }
 recursive fn BasicMotionGesturesHandler__clinit() -> i64 {
-    if jexc != 0 || BasicMotionGesturesHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicMotionGesturesHandler__sinit == 2 { return jr_noClassDef("BasicMotionGesturesHandler"); }
+    if BasicMotionGesturesHandler__sinit != 0 { return 0; }
     BasicMotionGesturesHandler__sinit = 1;
+    BasicMotionGesturesHandler__clinitBody();
+    if jexc != 0 { BasicMotionGesturesHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicMotionGesturesHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicMotionGesturesHandler__new_0(); if jexc != 0 { return 0; } BasicMotionGesturesHandler__sv_SINGLETON = jv; }

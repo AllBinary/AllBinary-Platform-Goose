@@ -19,8 +19,15 @@
 // jfield ImageArraySpecialAnimation timeDelayHelper loopCount loopCountTotal
 var ImageArraySpecialAnimation__sinit: i64 = 0;
 recursive fn ImageArraySpecialAnimation__clinit() -> i64 {
-    if jexc != 0 || ImageArraySpecialAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageArraySpecialAnimation__sinit == 2 { return jr_noClassDef("ImageArraySpecialAnimation"); }
+    if ImageArraySpecialAnimation__sinit != 0 { return 0; }
     ImageArraySpecialAnimation__sinit = 1;
+    ImageArraySpecialAnimation__clinitBody();
+    if jexc != 0 { ImageArraySpecialAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageArraySpecialAnimation__clinitBody() -> i64 {
     ImageArrayAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

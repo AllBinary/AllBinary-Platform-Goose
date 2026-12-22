@@ -18,8 +18,15 @@
 // jclass RandomPatrolAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var RandomPatrolAIFactory__sinit: i64 = 0;
 recursive fn RandomPatrolAIFactory__clinit() -> i64 {
-    if jexc != 0 || RandomPatrolAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RandomPatrolAIFactory__sinit == 2 { return jr_noClassDef("RandomPatrolAIFactory"); }
+    if RandomPatrolAIFactory__sinit != 0 { return 0; }
     RandomPatrolAIFactory__sinit = 1;
+    RandomPatrolAIFactory__clinitBody();
+    if jexc != 0 { RandomPatrolAIFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RandomPatrolAIFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

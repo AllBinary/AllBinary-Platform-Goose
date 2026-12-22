@@ -19,8 +19,15 @@
 // jabstract PressGameKeyEventListenerInterface onPressGameKeyEvent_1
 var PressGameKeyEventListenerInterface__sinit: i64 = 0;
 recursive fn PressGameKeyEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || PressGameKeyEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PressGameKeyEventListenerInterface__sinit == 2 { return jr_noClassDef("PressGameKeyEventListenerInterface"); }
+    if PressGameKeyEventListenerInterface__sinit != 0 { return 0; }
     PressGameKeyEventListenerInterface__sinit = 1;
+    PressGameKeyEventListenerInterface__clinitBody();
+    if jexc != 0 { PressGameKeyEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PressGameKeyEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

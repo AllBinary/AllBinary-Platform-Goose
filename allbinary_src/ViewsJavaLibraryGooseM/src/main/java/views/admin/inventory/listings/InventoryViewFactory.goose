@@ -18,8 +18,15 @@
 // jclass InventoryViewFactory extends Object
 var InventoryViewFactory__sinit: i64 = 0;
 recursive fn InventoryViewFactory__clinit() -> i64 {
-    if jexc != 0 || InventoryViewFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InventoryViewFactory__sinit == 2 { return jr_noClassDef("InventoryViewFactory"); }
+    if InventoryViewFactory__sinit != 0 { return 0; }
     InventoryViewFactory__sinit = 1;
+    InventoryViewFactory__clinitBody();
+    if jexc != 0 { InventoryViewFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InventoryViewFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

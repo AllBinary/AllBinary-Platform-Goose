@@ -22,8 +22,15 @@ var BasicGameResources__sv_stringBuffer: i64 = 0;
 recursive fn BasicGameResources__sget_stringBuffer() -> i64 { BasicGameResources__clinit(); return BasicGameResources__sv_stringBuffer; }
 recursive fn BasicGameResources__sset_stringBuffer(v: i64) -> i64 { BasicGameResources__clinit(); if jexc != 0 { return 0; } BasicGameResources__sv_stringBuffer = v; return v; }
 recursive fn BasicGameResources__clinit() -> i64 {
-    if jexc != 0 || BasicGameResources__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicGameResources__sinit == 2 { return jr_noClassDef("BasicGameResources"); }
+    if BasicGameResources__sinit != 0 { return 0; }
     BasicGameResources__sinit = 1;
+    BasicGameResources__clinitBody();
+    if jexc != 0 { BasicGameResources__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicGameResources__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = StringMaker__new_0(); if jexc != 0 { return 0; } BasicGameResources__sv_stringBuffer = jv; }

@@ -21,8 +21,15 @@ var AlphaProcessor__sv_instanceC: i64 = 0;
 recursive fn AlphaProcessor__sget_instanceC() -> i64 { AlphaProcessor__clinit(); return AlphaProcessor__sv_instanceC; }
 recursive fn AlphaProcessor__sset_instanceC(v: i64) -> i64 { AlphaProcessor__clinit(); if jexc != 0 { return 0; } AlphaProcessor__sv_instanceC = v; return v; }
 recursive fn AlphaProcessor__clinit() -> i64 {
-    if jexc != 0 || AlphaProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AlphaProcessor__sinit == 2 { return jr_noClassDef("AlphaProcessor"); }
+    if AlphaProcessor__sinit != 0 { return 0; }
     AlphaProcessor__sinit = 1;
+    AlphaProcessor__clinitBody();
+    if jexc != 0 { AlphaProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AlphaProcessor__clinitBody() -> i64 {
     ModifierBaseProcessor__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AlphaProcessor__new_0(); if jexc != 0 { return 0; } AlphaProcessor__sv_instanceC = jv; }

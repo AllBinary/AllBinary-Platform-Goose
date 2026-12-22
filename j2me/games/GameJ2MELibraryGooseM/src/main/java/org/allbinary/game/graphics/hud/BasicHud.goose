@@ -19,8 +19,15 @@
 // jfield BasicHud logUtil commonStrings canvasStrings basicSetColorUtil displayInfo updateMyFontProcessor myFontProcessor location direction bufferZone bufferZoneY hudGraphicsPosition x y basicColor color updateMaxWidth updateMaxHeight offsetY
 var BasicHud__sinit: i64 = 0;
 recursive fn BasicHud__clinit() -> i64 {
-    if jexc != 0 || BasicHud__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicHud__sinit == 2 { return jr_noClassDef("BasicHud"); }
+    if BasicHud__sinit != 0 { return 0; }
     BasicHud__sinit = 1;
+    BasicHud__clinitBody();
+    if jexc != 0 { BasicHud__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicHud__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

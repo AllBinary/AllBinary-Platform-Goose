@@ -22,8 +22,15 @@ var FileFactory__sv_SINGLETON: i64 = 0;
 recursive fn FileFactory__sget_SINGLETON() -> i64 { FileFactory__clinit(); return FileFactory__sv_SINGLETON; }
 recursive fn FileFactory__sset_SINGLETON(v: i64) -> i64 { FileFactory__clinit(); if jexc != 0 { return 0; } FileFactory__sv_SINGLETON = v; return v; }
 recursive fn FileFactory__clinit() -> i64 {
-    if jexc != 0 || FileFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FileFactory__sinit == 2 { return jr_noClassDef("FileFactory"); }
+    if FileFactory__sinit != 0 { return 0; }
     FileFactory__sinit = 1;
+    FileFactory__clinitBody();
+    if jexc != 0 { FileFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FileFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = FileFactory__new_1(jm_getContext_0(ResourceUtil__s_getInstance_0())); if jexc != 0 { return 0; } FileFactory__sv_SINGLETON = jv; }

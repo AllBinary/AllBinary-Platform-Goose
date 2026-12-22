@@ -19,8 +19,15 @@
 // jfield XmlValidationTransformTag logUtil
 var XmlValidationTransformTag__sinit: i64 = 0;
 recursive fn XmlValidationTransformTag__clinit() -> i64 {
-    if jexc != 0 || XmlValidationTransformTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if XmlValidationTransformTag__sinit == 2 { return jr_noClassDef("XmlValidationTransformTag"); }
+    if XmlValidationTransformTag__sinit != 0 { return 0; }
     XmlValidationTransformTag__sinit = 1;
+    XmlValidationTransformTag__clinitBody();
+    if jexc != 0 { XmlValidationTransformTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn XmlValidationTransformTag__clinitBody() -> i64 {
     TransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

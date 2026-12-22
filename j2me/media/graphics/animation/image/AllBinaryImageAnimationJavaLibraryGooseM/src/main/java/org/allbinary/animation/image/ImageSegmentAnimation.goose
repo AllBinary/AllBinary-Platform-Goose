@@ -19,8 +19,15 @@
 // jfield ImageSegmentAnimation startX startY drawWidth drawHeight circularIndexUtil sequenceArray
 var ImageSegmentAnimation__sinit: i64 = 0;
 recursive fn ImageSegmentAnimation__clinit() -> i64 {
-    if jexc != 0 || ImageSegmentAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageSegmentAnimation__sinit == 2 { return jr_noClassDef("ImageSegmentAnimation"); }
+    if ImageSegmentAnimation__sinit != 0 { return 0; }
     ImageSegmentAnimation__sinit = 1;
+    ImageSegmentAnimation__clinitBody();
+    if jexc != 0 { ImageSegmentAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageSegmentAnimation__clinitBody() -> i64 {
     ImageAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

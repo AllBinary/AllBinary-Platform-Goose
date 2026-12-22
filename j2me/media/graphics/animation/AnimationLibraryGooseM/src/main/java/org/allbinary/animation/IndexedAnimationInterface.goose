@@ -21,8 +21,15 @@
 // jabstract IndexedAnimationInterface getFrame_0
 var IndexedAnimationInterface__sinit: i64 = 0;
 recursive fn IndexedAnimationInterface__clinit() -> i64 {
-    if jexc != 0 || IndexedAnimationInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if IndexedAnimationInterface__sinit == 2 { return jr_noClassDef("IndexedAnimationInterface"); }
+    if IndexedAnimationInterface__sinit != 0 { return 0; }
     IndexedAnimationInterface__sinit = 1;
+    IndexedAnimationInterface__clinitBody();
+    if jexc != 0 { IndexedAnimationInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn IndexedAnimationInterface__clinitBody() -> i64 {
     return 0;
 }
 

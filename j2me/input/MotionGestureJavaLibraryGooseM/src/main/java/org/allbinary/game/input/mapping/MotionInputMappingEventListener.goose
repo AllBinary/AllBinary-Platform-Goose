@@ -18,8 +18,15 @@
 // jclass MotionInputMappingEventListener extends Object implements InputMappingEventListenerInterface
 var MotionInputMappingEventListener__sinit: i64 = 0;
 recursive fn MotionInputMappingEventListener__clinit() -> i64 {
-    if jexc != 0 || MotionInputMappingEventListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionInputMappingEventListener__sinit == 2 { return jr_noClassDef("MotionInputMappingEventListener"); }
+    if MotionInputMappingEventListener__sinit != 0 { return 0; }
     MotionInputMappingEventListener__sinit = 1;
+    MotionInputMappingEventListener__clinitBody();
+    if jexc != 0 { MotionInputMappingEventListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionInputMappingEventListener__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

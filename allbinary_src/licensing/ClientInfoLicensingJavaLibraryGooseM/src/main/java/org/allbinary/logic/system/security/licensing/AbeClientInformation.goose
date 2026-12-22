@@ -19,8 +19,15 @@
 // jfield AbeClientInformation logUtil
 var AbeClientInformation__sinit: i64 = 0;
 recursive fn AbeClientInformation__clinit() -> i64 {
-    if jexc != 0 || AbeClientInformation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbeClientInformation__sinit == 2 { return jr_noClassDef("AbeClientInformation"); }
+    if AbeClientInformation__sinit != 0 { return 0; }
     AbeClientInformation__sinit = 1;
+    AbeClientInformation__clinitBody();
+    if jexc != 0 { AbeClientInformation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbeClientInformation__clinitBody() -> i64 {
     ClientInformation__clinit();
     if jexc != 0 { return 0; }
     return 0;

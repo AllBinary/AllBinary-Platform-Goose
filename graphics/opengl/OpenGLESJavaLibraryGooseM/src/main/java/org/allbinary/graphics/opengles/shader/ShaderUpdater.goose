@@ -22,8 +22,15 @@ var ShaderUpdater__sv_instance: i64 = 0;
 recursive fn ShaderUpdater__sget_instance() -> i64 { ShaderUpdater__clinit(); return ShaderUpdater__sv_instance; }
 recursive fn ShaderUpdater__sset_instance(v: i64) -> i64 { ShaderUpdater__clinit(); if jexc != 0 { return 0; } ShaderUpdater__sv_instance = v; return v; }
 recursive fn ShaderUpdater__clinit() -> i64 {
-    if jexc != 0 || ShaderUpdater__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShaderUpdater__sinit == 2 { return jr_noClassDef("ShaderUpdater"); }
+    if ShaderUpdater__sinit != 0 { return 0; }
     ShaderUpdater__sinit = 1;
+    ShaderUpdater__clinitBody();
+    if jexc != 0 { ShaderUpdater__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShaderUpdater__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ShaderUpdater__new_0(); if jexc != 0 { return 0; } ShaderUpdater__sv_instance = jv; }

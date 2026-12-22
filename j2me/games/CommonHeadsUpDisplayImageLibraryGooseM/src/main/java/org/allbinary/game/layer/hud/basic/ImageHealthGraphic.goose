@@ -19,8 +19,15 @@
 // jfield ImageHealthGraphic image
 var ImageHealthGraphic__sinit: i64 = 0;
 recursive fn ImageHealthGraphic__clinit() -> i64 {
-    if jexc != 0 || ImageHealthGraphic__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageHealthGraphic__sinit == 2 { return jr_noClassDef("ImageHealthGraphic"); }
+    if ImageHealthGraphic__sinit != 0 { return 0; }
     ImageHealthGraphic__sinit = 1;
+    ImageHealthGraphic__clinitBody();
+    if jexc != 0 { ImageHealthGraphic__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageHealthGraphic__clinitBody() -> i64 {
     HealthGraphic__clinit();
     if jexc != 0 { return 0; }
     return 0;

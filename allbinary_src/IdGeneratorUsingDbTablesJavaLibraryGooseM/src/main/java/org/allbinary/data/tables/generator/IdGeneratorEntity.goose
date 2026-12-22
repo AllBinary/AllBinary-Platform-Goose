@@ -19,8 +19,15 @@
 // jfield IdGeneratorEntity logUtil tableName tableData NAME VALUE
 var IdGeneratorEntity__sinit: i64 = 0;
 recursive fn IdGeneratorEntity__clinit() -> i64 {
-    if jexc != 0 || IdGeneratorEntity__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if IdGeneratorEntity__sinit == 2 { return jr_noClassDef("IdGeneratorEntity"); }
+    if IdGeneratorEntity__sinit != 0 { return 0; }
     IdGeneratorEntity__sinit = 1;
+    IdGeneratorEntity__clinitBody();
+    if jexc != 0 { IdGeneratorEntity__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn IdGeneratorEntity__clinitBody() -> i64 {
     AbSqlBean__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -62,9 +69,9 @@ recursive fn IdGeneratorEntity__m_get_1__pS(this: i64, p_name: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_hashMap: i64 = AbSqlBean__m_getRow_1__hO(this, l_keysAndValues);
         if jexc != 0 { return 0; }
-        let jcond_N72647: i64 = jb(jm_compareTo_1__hS((jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this))), l_name) != 0);
+        let jcond_N72669: i64 = jb(jm_compareTo_1__hS__xString((jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this))), l_name) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N72647) {
+        if jt(jcond_N72669) {
             jthrow(Exception__new_1(jr_str("results do not match")));
             if jexc != 0 { return 0; }
         }

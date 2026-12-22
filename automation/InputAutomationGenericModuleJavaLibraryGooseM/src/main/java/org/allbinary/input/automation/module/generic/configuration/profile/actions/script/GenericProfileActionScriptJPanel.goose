@@ -19,8 +19,15 @@
 // jfield GenericProfileActionScriptJPanel logUtil commonStrings defaultMutableTreeNode genericProfileActionScript actionScriptJTree jScrollPane1
 var GenericProfileActionScriptJPanel__sinit: i64 = 0;
 recursive fn GenericProfileActionScriptJPanel__clinit() -> i64 {
-    if jexc != 0 || GenericProfileActionScriptJPanel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericProfileActionScriptJPanel__sinit == 2 { return jr_noClassDef("GenericProfileActionScriptJPanel"); }
+    if GenericProfileActionScriptJPanel__sinit != 0 { return 0; }
     GenericProfileActionScriptJPanel__sinit = 1;
+    GenericProfileActionScriptJPanel__clinitBody();
+    if jexc != 0 { GenericProfileActionScriptJPanel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericProfileActionScriptJPanel__clinitBody() -> i64 {
     JPanel__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -102,7 +109,7 @@ recursive fn GenericProfileActionScriptJPanel__m_initComponents_0(this: i64) -> 
         if jexc != 0 { return 0; }
         jm_setViewportView_1__hO(GenericProfileActionScriptJPanel__uget_jScrollPane1(this), GenericProfileActionScriptJPanel__uget_actionScriptJTree(this));
         if jexc != 0 { return 0; }
-        GenericProfileActionScriptJPanel__u_add_1__hO(this, GenericProfileActionScriptJPanel__uget_jScrollPane1(this));
+        GenericProfileActionScriptJPanel__u_add_1__hO__xComponent(this, GenericProfileActionScriptJPanel__uget_jScrollPane1(this));
         if jexc != 0 { return 0; }
     return 0;
 }

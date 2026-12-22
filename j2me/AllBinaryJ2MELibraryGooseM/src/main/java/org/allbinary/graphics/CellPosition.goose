@@ -19,8 +19,15 @@
 // jfield CellPosition id column row
 var CellPosition__sinit: i64 = 0;
 recursive fn CellPosition__clinit() -> i64 {
-    if jexc != 0 || CellPosition__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CellPosition__sinit == 2 { return jr_noClassDef("CellPosition"); }
+    if CellPosition__sinit != 0 { return 0; }
     CellPosition__sinit = 1;
+    CellPosition__clinitBody();
+    if jexc != 0 { CellPosition__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CellPosition__clinitBody() -> i64 {
     V__clinit();
     if jexc != 0 { return 0; }
     return 0;

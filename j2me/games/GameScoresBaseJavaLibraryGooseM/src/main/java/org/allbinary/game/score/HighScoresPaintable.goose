@@ -19,8 +19,15 @@
 // jfield HighScoresPaintable displayInfoSingleton myFontProcessor basicColor highScores anchor charHeight
 var HighScoresPaintable__sinit: i64 = 0;
 recursive fn HighScoresPaintable__clinit() -> i64 {
-    if jexc != 0 || HighScoresPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScoresPaintable__sinit == 2 { return jr_noClassDef("HighScoresPaintable"); }
+    if HighScoresPaintable__sinit != 0 { return 0; }
     HighScoresPaintable__sinit = 1;
+    HighScoresPaintable__clinitBody();
+    if jexc != 0 { HighScoresPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScoresPaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

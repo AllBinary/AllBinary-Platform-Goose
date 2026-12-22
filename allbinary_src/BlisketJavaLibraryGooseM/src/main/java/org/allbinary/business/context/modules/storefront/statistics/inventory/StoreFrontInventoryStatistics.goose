@@ -19,8 +19,15 @@
 // jfield StoreFrontInventoryStatistics totalNumberOfItems totalInventorySaleValueMoney
 var StoreFrontInventoryStatistics__sinit: i64 = 0;
 recursive fn StoreFrontInventoryStatistics__clinit() -> i64 {
-    if jexc != 0 || StoreFrontInventoryStatistics__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontInventoryStatistics__sinit == 2 { return jr_noClassDef("StoreFrontInventoryStatistics"); }
+    if StoreFrontInventoryStatistics__sinit != 0 { return 0; }
     StoreFrontInventoryStatistics__sinit = 1;
+    StoreFrontInventoryStatistics__clinitBody();
+    if jexc != 0 { StoreFrontInventoryStatistics__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontInventoryStatistics__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -45,12 +52,12 @@ recursive fn StoreFrontInventoryStatistics__init_1(this: i64, p_storeFrontInterf
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69935 = true;
+            var jfirst_N69957 = true;
             loop {
-                if !jfirst_N69935 {
+                if !jfirst_N69957 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69935 = false;
+                jfirst_N69957 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_itemInterface: i64 = jm_get_1__hI(l_itemVector, l_index);
             if jexc != 0 { break; }
@@ -59,9 +66,9 @@ recursive fn StoreFrontInventoryStatistics__init_1(this: i64, p_storeFrontInterf
             StoreFrontInventoryStatistics__uset_totalNumberOfItems(this, jladd(StoreFrontInventoryStatistics__uget_totalNumberOfItems(this), l_numberInStock));
             var l_itemPriceMoney: i64 = jm_getPrice_0(l_itemInterface);
             if jexc != 0 { break; }
-            jm_multiply_1__hI(l_itemPriceMoney, l_numberInStock);
+            jm_multiply_1__hI__xint(l_itemPriceMoney, l_numberInStock);
             if jexc != 0 { break; }
-            jm_add_1__hS(StoreFrontInventoryStatistics__uget_totalInventorySaleValueMoney(this), jm_toString_0(l_itemPriceMoney));
+            jm_add_1__hS__xString(StoreFrontInventoryStatistics__uget_totalInventorySaleValueMoney(this), jm_toString_0(l_itemPriceMoney));
             if jexc != 0 { break; }
             }
         }

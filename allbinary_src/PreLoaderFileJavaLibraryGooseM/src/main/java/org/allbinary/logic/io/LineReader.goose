@@ -19,8 +19,15 @@
 // jfield LineReader logUtil commonStrings fileName string index idFile idData
 var LineReader__sinit: i64 = 0;
 recursive fn LineReader__clinit() -> i64 {
-    if jexc != 0 || LineReader__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LineReader__sinit == 2 { return jr_noClassDef("LineReader"); }
+    if LineReader__sinit != 0 { return 0; }
     LineReader__sinit = 1;
+    LineReader__clinitBody();
+    if jexc != 0 { LineReader__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LineReader__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -74,7 +81,7 @@ recursive fn LineReader__new_1(p_fileName: i64) -> i64 {
 recursive fn LineReader__m_hasNext_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            var l_nextIndex: i64 = jm_indexOf_2__hSI(LineReader__uget_string(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()), LineReader__uget_index(this));
+            var l_nextIndex: i64 = jm_indexOf_2__hSI__xString_int(LineReader__uget_string(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()), LineReader__uget_index(this));
             if jexc != 0 { break; }
             if jt(jb(l_nextIndex == (-1))) {
                 return 0;
@@ -97,7 +104,7 @@ recursive fn LineReader__m_hasNext_0(this: i64) -> i64 {
 recursive fn LineReader__m_next_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            var l_nextIndex: i64 = jm_indexOf_2__hSI(LineReader__uget_string(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()), LineReader__uget_index(this));
+            var l_nextIndex: i64 = jm_indexOf_2__hSI__xString_int(LineReader__uget_string(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()), LineReader__uget_index(this));
             if jexc != 0 { break; }
             if jt(jb(l_nextIndex == (-1))) {
                 jthrow(Exception__new_1(jr_str("next() should have been called first")));

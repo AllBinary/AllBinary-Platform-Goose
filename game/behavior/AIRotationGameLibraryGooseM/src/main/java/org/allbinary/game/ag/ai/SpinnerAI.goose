@@ -19,8 +19,15 @@
 // jfield SpinnerAI isEven direction
 var SpinnerAI__sinit: i64 = 0;
 recursive fn SpinnerAI__clinit() -> i64 {
-    if jexc != 0 || SpinnerAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpinnerAI__sinit == 2 { return jr_noClassDef("SpinnerAI"); }
+    if SpinnerAI__sinit != 0 { return 0; }
     SpinnerAI__sinit = 1;
+    SpinnerAI__clinitBody();
+    if jexc != 0 { SpinnerAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpinnerAI__clinitBody() -> i64 {
     BasicAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

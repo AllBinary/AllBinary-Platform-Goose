@@ -19,8 +19,15 @@
 // jfield TouchButtonRecognizer logUtil rectangleCollisionUtil upGameKeyEventHandler downGameKeyEventHandler lastPressedTouchButtonInput currentlyPressedTouchButtonSingleton releaseHelper
 var TouchButtonRecognizer__sinit: i64 = 0;
 recursive fn TouchButtonRecognizer__clinit() -> i64 {
-    if jexc != 0 || TouchButtonRecognizer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButtonRecognizer__sinit == 2 { return jr_noClassDef("TouchButtonRecognizer"); }
+    if TouchButtonRecognizer__sinit != 0 { return 0; }
     TouchButtonRecognizer__sinit = 1;
+    TouchButtonRecognizer__clinitBody();
+    if jexc != 0 { TouchButtonRecognizer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButtonRecognizer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

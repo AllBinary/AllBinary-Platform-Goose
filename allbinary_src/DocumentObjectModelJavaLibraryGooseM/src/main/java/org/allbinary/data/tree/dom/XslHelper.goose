@@ -22,8 +22,15 @@ var XslHelper__sv_instance: i64 = 0;
 recursive fn XslHelper__sget_instance() -> i64 { XslHelper__clinit(); return XslHelper__sv_instance; }
 recursive fn XslHelper__sset_instance(v: i64) -> i64 { XslHelper__clinit(); if jexc != 0 { return 0; } XslHelper__sv_instance = v; return v; }
 recursive fn XslHelper__clinit() -> i64 {
-    if jexc != 0 || XslHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if XslHelper__sinit == 2 { return jr_noClassDef("XslHelper"); }
+    if XslHelper__sinit != 0 { return 0; }
     XslHelper__sinit = 1;
+    XslHelper__clinitBody();
+    if jexc != 0 { XslHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn XslHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = XslHelper__new_0(); if jexc != 0 { return 0; } XslHelper__sv_instance = jv; }
@@ -154,7 +161,7 @@ recursive fn XslHelper__m_translate_2__pOO__xStreamSource_Document(this: i64, p_
         loop {
             var l_outputStream: i64 = ByteArrayOutputStream__new_0();
             if jexc != 0 { break; }
-            if true { let jrv: i64 = jm_toString_0(jm_translate_3__hOOO(this, l_xsltStreamSource, StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO(l_xmlDocument))), StreamResult__new_1(l_outputStream))); if jexc != 0 { break; } return jrv; }
+            if true { let jrv: i64 = jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO(l_xmlDocument))), StreamResult__new_1(l_outputStream))); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
@@ -173,7 +180,7 @@ recursive fn XslHelper__m_translate_2__pOO__xStreamSource_StreamSource(this: i64
         loop {
             var l_outputStream: i64 = ByteArrayOutputStream__new_0();
             if jexc != 0 { break; }
-            if true { let jrv: i64 = jm_toString_0(jm_translate_3__hOOO(this, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream))); if jexc != 0 { break; } return jrv; }
+            if true { let jrv: i64 = jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream))); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
@@ -213,7 +220,7 @@ recursive fn XslHelper__m_export_3__pOSO(this: i64, p_outputFile: i64, p_xsltFil
         loop {
             jm_createNewFile_0(l_outputFile);
             if jexc != 0 { break; }
-            jm_translate_3__hOOO(this, StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO(l_xmlDocument))), StreamResult__new_1(l_outputFile));
+            jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO(l_xmlDocument))), StreamResult__new_1(l_outputFile));
             if jexc != 0 { break; }
             break;
         }
@@ -253,8 +260,15 @@ var XslHelper_Processor__sv_QUIXSLT: i64 = 0;
 recursive fn XslHelper_Processor__sget_QUIXSLT() -> i64 { XslHelper_Processor__clinit(); return XslHelper_Processor__sv_QUIXSLT; }
 recursive fn XslHelper_Processor__sset_QUIXSLT(v: i64) -> i64 { XslHelper_Processor__clinit(); if jexc != 0 { return 0; } XslHelper_Processor__sv_QUIXSLT = v; return v; }
 recursive fn XslHelper_Processor__clinit() -> i64 {
-    if jexc != 0 || XslHelper_Processor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if XslHelper_Processor__sinit == 2 { return jr_noClassDef("XslHelper_Processor"); }
+    if XslHelper_Processor__sinit != 0 { return 0; }
     XslHelper_Processor__sinit = 1;
+    XslHelper_Processor__clinitBody();
+    if jexc != 0 { XslHelper_Processor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn XslHelper_Processor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY = jr_str("allbinary.xslt.quixslt.factory");
@@ -334,8 +348,15 @@ recursive fn XslHelper_Processor__m_toString_0(this: i64) -> i64 {
 // jouter TemplatesCache XslHelper
 var TemplatesCache__sinit: i64 = 0;
 recursive fn TemplatesCache__clinit() -> i64 {
-    if jexc != 0 || TemplatesCache__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TemplatesCache__sinit == 2 { return jr_noClassDef("TemplatesCache"); }
+    if TemplatesCache__sinit != 0 { return 0; }
     TemplatesCache__sinit = 1;
+    TemplatesCache__clinitBody();
+    if jexc != 0 { TemplatesCache__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TemplatesCache__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

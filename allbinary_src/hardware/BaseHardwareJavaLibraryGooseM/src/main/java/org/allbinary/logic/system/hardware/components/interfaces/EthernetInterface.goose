@@ -18,8 +18,15 @@
 // jinterface EthernetInterface
 var EthernetInterface__sinit: i64 = 0;
 recursive fn EthernetInterface__clinit() -> i64 {
-    if jexc != 0 || EthernetInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EthernetInterface__sinit == 2 { return jr_noClassDef("EthernetInterface"); }
+    if EthernetInterface__sinit != 0 { return 0; }
     EthernetInterface__sinit = 1;
+    EthernetInterface__clinitBody();
+    if jexc != 0 { EthernetInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EthernetInterface__clinitBody() -> i64 {
     return 0;
 }
 

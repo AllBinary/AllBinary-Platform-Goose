@@ -19,8 +19,15 @@
 // jfield StartIntermissionPaintable fontDebugFactory basicSetColorUtil gameCanvas stringArray fontSize font lastWidth updateMyFontProcessor myFontProcessor basicColor color lineYOffsetArray hasChanged anchor fontHeightP BEGIN_LEVEL EMPTY_STRING
 var StartIntermissionPaintable__sinit: i64 = 0;
 recursive fn StartIntermissionPaintable__clinit() -> i64 {
-    if jexc != 0 || StartIntermissionPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StartIntermissionPaintable__sinit == 2 { return jr_noClassDef("StartIntermissionPaintable"); }
+    if StartIntermissionPaintable__sinit != 0 { return 0; }
     StartIntermissionPaintable__sinit = 1;
+    StartIntermissionPaintable__clinitBody();
+    if jexc != 0 { StartIntermissionPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StartIntermissionPaintable__clinitBody() -> i64 {
     InitUpdatePaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -104,12 +111,12 @@ recursive fn StartIntermissionPaintable__m_paint_1__pO(this: i64, p_graphics: i6
         if true {
             var l_index: i64 = ji(jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N83937 = true;
+            var jfirst_N83959 = true;
             loop {
-                if !jfirst_N83937 {
+                if !jfirst_N83959 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N83937 = false;
+                jfirst_N83959 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             if jt(StartIntermissionPaintable__uget_hasChanged(this)) {
                 jr_aset(StartIntermissionPaintable__uget_lastWidth(this), l_index, (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), jr_aget(StartIntermissionPaintable__uget_stringArray(this), l_index)), 1)));
@@ -136,12 +143,12 @@ recursive fn StartIntermissionPaintable__m_update_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = ji(jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N84814 = true;
+            var jfirst_N84836 = true;
             loop {
-                if !jfirst_N84814 {
+                if !jfirst_N84836 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N84814 = false;
+                jfirst_N84836 = false;
                 if !jt(jb(l_index >= 1)) { break; }
             jr_aset(StartIntermissionPaintable__uget_stringArray(this), l_index, StartIntermissionPaintable__uget_EMPTY_STRING(this));
             if jexc != 0 { break; }

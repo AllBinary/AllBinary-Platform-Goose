@@ -18,8 +18,15 @@
 // jclass AffiliateUserFactory extends Object implements UserFactoryInterface
 var AffiliateUserFactory__sinit: i64 = 0;
 recursive fn AffiliateUserFactory__clinit() -> i64 {
-    if jexc != 0 || AffiliateUserFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AffiliateUserFactory__sinit == 2 { return jr_noClassDef("AffiliateUserFactory"); }
+    if AffiliateUserFactory__sinit != 0 { return 0; }
     AffiliateUserFactory__sinit = 1;
+    AffiliateUserFactory__clinitBody();
+    if jexc != 0 { AffiliateUserFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AffiliateUserFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

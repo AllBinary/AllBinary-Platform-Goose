@@ -18,8 +18,15 @@
 // jclass AnalogControllerVisitor extends Object
 var AnalogControllerVisitor__sinit: i64 = 0;
 recursive fn AnalogControllerVisitor__clinit() -> i64 {
-    if jexc != 0 || AnalogControllerVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AnalogControllerVisitor__sinit == 2 { return jr_noClassDef("AnalogControllerVisitor"); }
+    if AnalogControllerVisitor__sinit != 0 { return 0; }
     AnalogControllerVisitor__sinit = 1;
+    AnalogControllerVisitor__clinitBody();
+    if jexc != 0 { AnalogControllerVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AnalogControllerVisitor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield CaptionAnimationHelper timeHelper textAnimation captionAnimation animation
 var CaptionAnimationHelper__sinit: i64 = 0;
 recursive fn CaptionAnimationHelper__clinit() -> i64 {
-    if jexc != 0 || CaptionAnimationHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CaptionAnimationHelper__sinit == 2 { return jr_noClassDef("CaptionAnimationHelper"); }
+    if CaptionAnimationHelper__sinit != 0 { return 0; }
     CaptionAnimationHelper__sinit = 1;
+    CaptionAnimationHelper__clinitBody();
+    if jexc != 0 { CaptionAnimationHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CaptionAnimationHelper__clinitBody() -> i64 {
     CaptionAnimationHelperBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

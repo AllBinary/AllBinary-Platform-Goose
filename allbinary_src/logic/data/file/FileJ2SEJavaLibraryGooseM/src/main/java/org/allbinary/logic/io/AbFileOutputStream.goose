@@ -18,8 +18,15 @@
 // jclass AbFileOutputStream extends FileOutputStream
 var AbFileOutputStream__sinit: i64 = 0;
 recursive fn AbFileOutputStream__clinit() -> i64 {
-    if jexc != 0 || AbFileOutputStream__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbFileOutputStream__sinit == 2 { return jr_noClassDef("AbFileOutputStream"); }
+    if AbFileOutputStream__sinit != 0 { return 0; }
     AbFileOutputStream__sinit = 1;
+    AbFileOutputStream__clinitBody();
+    if jexc != 0 { AbFileOutputStream__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbFileOutputStream__clinitBody() -> i64 {
     FileOutputStream__clinit();
     if jexc != 0 { return 0; }
     return 0;

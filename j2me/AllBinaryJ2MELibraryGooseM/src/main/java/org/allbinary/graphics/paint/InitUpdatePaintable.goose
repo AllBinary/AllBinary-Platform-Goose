@@ -18,8 +18,15 @@
 // jclass InitUpdatePaintable extends Paintable implements InitUpdatePaintableInterface
 var InitUpdatePaintable__sinit: i64 = 0;
 recursive fn InitUpdatePaintable__clinit() -> i64 {
-    if jexc != 0 || InitUpdatePaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InitUpdatePaintable__sinit == 2 { return jr_noClassDef("InitUpdatePaintable"); }
+    if InitUpdatePaintable__sinit != 0 { return 0; }
     InitUpdatePaintable__sinit = 1;
+    InitUpdatePaintable__clinitBody();
+    if jexc != 0 { InitUpdatePaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InitUpdatePaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

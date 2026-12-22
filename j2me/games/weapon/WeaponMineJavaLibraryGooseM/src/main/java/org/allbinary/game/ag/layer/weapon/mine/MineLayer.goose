@@ -22,8 +22,15 @@ var MineLayer__sv_NAME: i64 = 0;
 recursive fn MineLayer__sget_NAME() -> i64 { MineLayer__clinit(); return MineLayer__sv_NAME; }
 recursive fn MineLayer__sset_NAME(v: i64) -> i64 { MineLayer__clinit(); if jexc != 0 { return 0; } MineLayer__sv_NAME = v; return v; }
 recursive fn MineLayer__clinit() -> i64 {
-    if jexc != 0 || MineLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MineLayer__sinit == 2 { return jr_noClassDef("MineLayer"); }
+    if MineLayer__sinit != 0 { return 0; }
     MineLayer__sinit = 1;
+    MineLayer__clinitBody();
+    if jexc != 0 { MineLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MineLayer__clinitBody() -> i64 {
     SimpleWeaponLayer__clinit();
     if jexc != 0 { return 0; }
     MineLayer__sv_NAME = jr_str("MineLayer");

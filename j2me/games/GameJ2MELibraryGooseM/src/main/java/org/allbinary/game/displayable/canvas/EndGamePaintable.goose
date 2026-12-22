@@ -19,8 +19,15 @@
 // jfield EndGamePaintable gameCanvas
 var EndGamePaintable__sinit: i64 = 0;
 recursive fn EndGamePaintable__clinit() -> i64 {
-    if jexc != 0 || EndGamePaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EndGamePaintable__sinit == 2 { return jr_noClassDef("EndGamePaintable"); }
+    if EndGamePaintable__sinit != 0 { return 0; }
     EndGamePaintable__sinit = 1;
+    EndGamePaintable__clinitBody();
+    if jexc != 0 { EndGamePaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EndGamePaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

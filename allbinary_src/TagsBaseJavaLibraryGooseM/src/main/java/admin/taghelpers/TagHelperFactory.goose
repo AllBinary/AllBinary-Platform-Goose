@@ -19,8 +19,15 @@
 // jfield TagHelperFactory commonStrings
 var TagHelperFactory__sinit: i64 = 0;
 recursive fn TagHelperFactory__clinit() -> i64 {
-    if jexc != 0 || TagHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TagHelperFactory__sinit == 2 { return jr_noClassDef("TagHelperFactory"); }
+    if TagHelperFactory__sinit != 0 { return 0; }
     TagHelperFactory__sinit = 1;
+    TagHelperFactory__clinitBody();
+    if jexc != 0 { TagHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TagHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

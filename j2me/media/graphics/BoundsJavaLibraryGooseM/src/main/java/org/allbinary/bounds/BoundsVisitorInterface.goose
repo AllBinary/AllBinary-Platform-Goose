@@ -24,8 +24,15 @@
 // jabstract BoundsVisitorInterface minY_0
 var BoundsVisitorInterface__sinit: i64 = 0;
 recursive fn BoundsVisitorInterface__clinit() -> i64 {
-    if jexc != 0 || BoundsVisitorInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BoundsVisitorInterface__sinit == 2 { return jr_noClassDef("BoundsVisitorInterface"); }
+    if BoundsVisitorInterface__sinit != 0 { return 0; }
     BoundsVisitorInterface__sinit = 1;
+    BoundsVisitorInterface__clinitBody();
+    if jexc != 0 { BoundsVisitorInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BoundsVisitorInterface__clinitBody() -> i64 {
     return 0;
 }
 

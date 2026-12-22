@@ -19,8 +19,15 @@
 // jfield CircleAnimation TOTAL_ANGLE width height
 var CircleAnimation__sinit: i64 = 0;
 recursive fn CircleAnimation__clinit() -> i64 {
-    if jexc != 0 || CircleAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CircleAnimation__sinit == 2 { return jr_noClassDef("CircleAnimation"); }
+    if CircleAnimation__sinit != 0 { return 0; }
     CircleAnimation__sinit = 1;
+    CircleAnimation__clinitBody();
+    if jexc != 0 { CircleAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CircleAnimation__clinitBody() -> i64 {
     Animation__clinit();
     if jexc != 0 { return 0; }
     return 0;

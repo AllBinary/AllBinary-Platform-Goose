@@ -18,8 +18,15 @@
 // jclass ABHashSet extends HashSet
 var ABHashSet__sinit: i64 = 0;
 recursive fn ABHashSet__clinit() -> i64 {
-    if jexc != 0 || ABHashSet__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ABHashSet__sinit == 2 { return jr_noClassDef("ABHashSet"); }
+    if ABHashSet__sinit != 0 { return 0; }
     ABHashSet__sinit = 1;
+    ABHashSet__clinitBody();
+    if jexc != 0 { ABHashSet__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ABHashSet__clinitBody() -> i64 {
     HashSet__clinit();
     if jexc != 0 { return 0; }
     return 0;

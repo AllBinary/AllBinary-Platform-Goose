@@ -19,8 +19,15 @@
 // jfield EndLevelTouchButtonsBuilder logUtil
 var EndLevelTouchButtonsBuilder__sinit: i64 = 0;
 recursive fn EndLevelTouchButtonsBuilder__clinit() -> i64 {
-    if jexc != 0 || EndLevelTouchButtonsBuilder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EndLevelTouchButtonsBuilder__sinit == 2 { return jr_noClassDef("EndLevelTouchButtonsBuilder"); }
+    if EndLevelTouchButtonsBuilder__sinit != 0 { return 0; }
     EndLevelTouchButtonsBuilder__sinit = 1;
+    EndLevelTouchButtonsBuilder__clinitBody();
+    if jexc != 0 { EndLevelTouchButtonsBuilder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EndLevelTouchButtonsBuilder__clinitBody() -> i64 {
     TouchButtonsListBuilder__clinit();
     if jexc != 0 { return 0; }
     return 0;

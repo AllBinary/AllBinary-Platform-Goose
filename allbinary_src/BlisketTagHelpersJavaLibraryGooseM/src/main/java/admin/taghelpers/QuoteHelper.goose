@@ -19,8 +19,15 @@
 // jfield QuoteHelper logUtil abeClientInformation weblisketSession storeFrontInterface portion
 var QuoteHelper__sinit: i64 = 0;
 recursive fn QuoteHelper__clinit() -> i64 {
-    if jexc != 0 || QuoteHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if QuoteHelper__sinit == 2 { return jr_noClassDef("QuoteHelper"); }
+    if QuoteHelper__sinit != 0 { return 0; }
     QuoteHelper__sinit = 1;
+    QuoteHelper__clinitBody();
+    if jexc != 0 { QuoteHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn QuoteHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

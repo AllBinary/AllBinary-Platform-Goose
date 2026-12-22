@@ -19,8 +19,15 @@
 // jfield SelectedRTSLayersPlayerGameInput inputProcessorArray list isSingleKeyProcessing selectedRTSLayersList preSelectedRTSLayersList paintSelectedRTSLayersList rtsPlayerLayerInterface selectRTSLayerVisitorInterface upgradeGameNotificationEvent noMoneyGameNotificationEvent downgradeGameNotificationEvent
 var SelectedRTSLayersPlayerGameInput__sinit: i64 = 0;
 recursive fn SelectedRTSLayersPlayerGameInput__clinit() -> i64 {
-    if jexc != 0 || SelectedRTSLayersPlayerGameInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SelectedRTSLayersPlayerGameInput__sinit == 2 { return jr_noClassDef("SelectedRTSLayersPlayerGameInput"); }
+    if SelectedRTSLayersPlayerGameInput__sinit != 0 { return 0; }
     SelectedRTSLayersPlayerGameInput__sinit = 1;
+    SelectedRTSLayersPlayerGameInput__clinitBody();
+    if jexc != 0 { SelectedRTSLayersPlayerGameInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SelectedRTSLayersPlayerGameInput__clinitBody() -> i64 {
     PlayerGameInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

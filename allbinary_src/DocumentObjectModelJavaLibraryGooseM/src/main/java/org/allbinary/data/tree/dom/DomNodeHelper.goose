@@ -18,8 +18,15 @@
 // jclass DomNodeHelper extends Object
 var DomNodeHelper__sinit: i64 = 0;
 recursive fn DomNodeHelper__clinit() -> i64 {
-    if jexc != 0 || DomNodeHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DomNodeHelper__sinit == 2 { return jr_noClassDef("DomNodeHelper"); }
+    if DomNodeHelper__sinit != 0 { return 0; }
     DomNodeHelper__sinit = 1;
+    DomNodeHelper__clinitBody();
+    if jexc != 0 { DomNodeHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DomNodeHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

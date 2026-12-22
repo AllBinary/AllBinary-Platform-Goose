@@ -18,8 +18,15 @@
 // jclass StaticViewPosition extends ViewPosition
 var StaticViewPosition__sinit: i64 = 0;
 recursive fn StaticViewPosition__clinit() -> i64 {
-    if jexc != 0 || StaticViewPosition__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StaticViewPosition__sinit == 2 { return jr_noClassDef("StaticViewPosition"); }
+    if StaticViewPosition__sinit != 0 { return 0; }
     StaticViewPosition__sinit = 1;
+    StaticViewPosition__clinitBody();
+    if jexc != 0 { StaticViewPosition__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StaticViewPosition__clinitBody() -> i64 {
     ViewPosition__clinit();
     if jexc != 0 { return 0; }
     return 0;

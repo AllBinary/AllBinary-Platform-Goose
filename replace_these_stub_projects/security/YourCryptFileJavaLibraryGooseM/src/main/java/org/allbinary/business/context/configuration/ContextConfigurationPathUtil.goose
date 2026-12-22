@@ -4,8 +4,15 @@
 // jclass ContextConfigurationPathUtil extends Object
 var ContextConfigurationPathUtil__sinit: i64 = 0;
 recursive fn ContextConfigurationPathUtil__clinit() -> i64 {
-    if jexc != 0 || ContextConfigurationPathUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ContextConfigurationPathUtil__sinit == 2 { return jr_noClassDef("ContextConfigurationPathUtil"); }
+    if ContextConfigurationPathUtil__sinit != 0 { return 0; }
     ContextConfigurationPathUtil__sinit = 1;
+    ContextConfigurationPathUtil__clinitBody();
+    if jexc != 0 { ContextConfigurationPathUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ContextConfigurationPathUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

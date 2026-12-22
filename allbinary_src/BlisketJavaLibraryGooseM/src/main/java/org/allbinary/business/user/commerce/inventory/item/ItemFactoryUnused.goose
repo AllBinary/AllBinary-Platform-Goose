@@ -18,8 +18,15 @@
 // jclass ItemFactoryUnused extends Object
 var ItemFactoryUnused__sinit: i64 = 0;
 recursive fn ItemFactoryUnused__clinit() -> i64 {
-    if jexc != 0 || ItemFactoryUnused__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ItemFactoryUnused__sinit == 2 { return jr_noClassDef("ItemFactoryUnused"); }
+    if ItemFactoryUnused__sinit != 0 { return 0; }
     ItemFactoryUnused__sinit = 1;
+    ItemFactoryUnused__clinitBody();
+    if jexc != 0 { ItemFactoryUnused__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ItemFactoryUnused__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

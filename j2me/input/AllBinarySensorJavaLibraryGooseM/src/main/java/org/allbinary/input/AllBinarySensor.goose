@@ -25,8 +25,15 @@ var AllBinarySensor__sv_max: i64 = 0;
 recursive fn AllBinarySensor__sget_max() -> i64 { AllBinarySensor__clinit(); return AllBinarySensor__sv_max; }
 recursive fn AllBinarySensor__sset_max(v: i64) -> i64 { AllBinarySensor__clinit(); if jexc != 0 { return 0; } AllBinarySensor__sv_max = v; return v; }
 recursive fn AllBinarySensor__clinit() -> i64 {
-    if jexc != 0 || AllBinarySensor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinarySensor__sinit == 2 { return jr_noClassDef("AllBinarySensor"); }
+    if AllBinarySensor__sinit != 0 { return 0; }
     AllBinarySensor__sinit = 1;
+    AllBinarySensor__clinitBody();
+    if jexc != 0 { AllBinarySensor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinarySensor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AllBinarySensor__new_0(); if jexc != 0 { return 0; } AllBinarySensor__sv_NULL_ALLBINARY_SENSOR = jv; }

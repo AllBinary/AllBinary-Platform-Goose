@@ -19,8 +19,15 @@
 // jfield MultiSelectPaintable rootNameList totalCharArray rootNamesString TOTAL backgroundColor totalWidth textLine2Y
 var MultiSelectPaintable__sinit: i64 = 0;
 recursive fn MultiSelectPaintable__clinit() -> i64 {
-    if jexc != 0 || MultiSelectPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MultiSelectPaintable__sinit == 2 { return jr_noClassDef("MultiSelectPaintable"); }
+    if MultiSelectPaintable__sinit != 0 { return 0; }
     MultiSelectPaintable__sinit = 1;
+    MultiSelectPaintable__clinitBody();
+    if jexc != 0 { MultiSelectPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MultiSelectPaintable__clinitBody() -> i64 {
     SelectionHudPaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

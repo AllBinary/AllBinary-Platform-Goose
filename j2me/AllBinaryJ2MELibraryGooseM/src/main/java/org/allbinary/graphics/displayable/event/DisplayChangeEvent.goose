@@ -18,8 +18,15 @@
 // jclass DisplayChangeEvent extends AllBinaryEventObject
 var DisplayChangeEvent__sinit: i64 = 0;
 recursive fn DisplayChangeEvent__clinit() -> i64 {
-    if jexc != 0 || DisplayChangeEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DisplayChangeEvent__sinit == 2 { return jr_noClassDef("DisplayChangeEvent"); }
+    if DisplayChangeEvent__sinit != 0 { return 0; }
     DisplayChangeEvent__sinit = 1;
+    DisplayChangeEvent__clinitBody();
+    if jexc != 0 { DisplayChangeEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DisplayChangeEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield BuildingScrollTouchButtonsBuilder logUtil
 var BuildingScrollTouchButtonsBuilder__sinit: i64 = 0;
 recursive fn BuildingScrollTouchButtonsBuilder__clinit() -> i64 {
-    if jexc != 0 || BuildingScrollTouchButtonsBuilder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BuildingScrollTouchButtonsBuilder__sinit == 2 { return jr_noClassDef("BuildingScrollTouchButtonsBuilder"); }
+    if BuildingScrollTouchButtonsBuilder__sinit != 0 { return 0; }
     BuildingScrollTouchButtonsBuilder__sinit = 1;
+    BuildingScrollTouchButtonsBuilder__clinitBody();
+    if jexc != 0 { BuildingScrollTouchButtonsBuilder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BuildingScrollTouchButtonsBuilder__clinitBody() -> i64 {
     BaseTouchInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

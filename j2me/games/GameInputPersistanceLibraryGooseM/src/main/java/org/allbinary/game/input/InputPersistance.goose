@@ -19,8 +19,15 @@
 // jfield InputPersistance tsUtil hashtableUtil
 var InputPersistance__sinit: i64 = 0;
 recursive fn InputPersistance__clinit() -> i64 {
-    if jexc != 0 || InputPersistance__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputPersistance__sinit == 2 { return jr_noClassDef("InputPersistance"); }
+    if InputPersistance__sinit != 0 { return 0; }
     InputPersistance__sinit = 1;
+    InputPersistance__clinitBody();
+    if jexc != 0 { InputPersistance__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputPersistance__clinitBody() -> i64 {
     BasicPersitance__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -78,7 +85,7 @@ recursive fn InputPersistance__m_loadAll_1__pO(this: i64, p_abeClientInformation
             var l_byteArrayInputStream: i64 = 0;
             var l_inputStream: i64 = 0;
             loop {
-                let jcond_N75590: i64 = jm_hasNextElement_0(l_recordEnum); if jexc != 0 || !jt(jcond_N75590) { break; }
+                let jcond_N75612: i64 = jm_hasNextElement_0(l_recordEnum); if jexc != 0 || !jt(jcond_N75612) { break; }
                 var l_id: i64 = jm_nextRecordId_0(l_recordEnum);
                 if jexc != 0 { break; }
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
@@ -96,7 +103,7 @@ recursive fn InputPersistance__m_loadAll_1__pO(this: i64, p_abeClientInformation
                     if jexc != 0 { break; }
                     var l_value: i64 = 0;
                     loop {
-                        let jcond_N75448: i64 = jb(jm_available_0(l_inputStream) > 0); if jexc != 0 || !jt(jcond_N75448) { break; }
+                        let jcond_N75470: i64 = jb(jm_available_0(l_inputStream) > 0); if jexc != 0 || !jt(jcond_N75470) { break; }
                         var l_gameActionInputIdAsString: i64 = jm_readUTF_0(l_inputStream);
                         if jexc != 0 { break; }
                         jasg(l_value, Integer__s_parseInt_1__hS(l_gameActionInputIdAsString));
@@ -111,14 +118,14 @@ recursive fn InputPersistance__m_loadAll_1__pO(this: i64, p_abeClientInformation
                         if jexc != 0 { break; }
                         jasg(l_input, jm_getInstanceById_1__hI(l_inputFactory, ji(l_inputId)));
                         if jexc != 0 { break; }
-                        let jcond_N74657: i64 = jb(jt(jb(l_input == jgetf_NO_INPUT(l_inputFactory))) || jt(jb(l_gameActionInput == 0)));
+                        let jcond_N74679: i64 = jb(jt(jb(l_input == jgetf_NO_INPUT(l_inputFactory))) || jt(jb(l_gameActionInput == 0)));
                         if jexc != 0 { break; }
-                        if jt(jcond_N74657) {
+                        if jt(jcond_N74679) {
                             jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                             if jexc != 0 { break; }
-                            let jcond_N74780: i64 = jb(l_input == jgetf_NO_INPUT(l_inputFactory));
+                            let jcond_N74802: i64 = jb(l_input == jgetf_NO_INPUT(l_inputFactory));
                             if jexc != 0 { break; }
-                            if jt(jcond_N74780) {
+                            if jt(jcond_N74802) {
                                 jm_append_1__hS(l_stringBuffer, jgetf_ERROR_LOADING_ID(InputPersistance__uget_persistanceStrings(this)));
                                 if jexc != 0 { break; }
                                 jm_appendlong_1__hL(l_stringBuffer, l_inputId);
@@ -170,7 +177,7 @@ recursive fn InputPersistance__m_loadAll_1__pO(this: i64, p_abeClientInformation
         break;
         }
         if true {
-            let jsave_N72907 = jexc;
+            let jsave_N72929 = jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this)));
@@ -178,7 +185,7 @@ recursive fn InputPersistance__m_loadAll_1__pO(this: i64, p_abeClientInformation
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N72907; }
+            if jexc == 0 { jexc = jsave_N72929; }
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -214,12 +221,12 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N76665 = true;
+                var jfirst_N76687 = true;
                 loop {
-                    if !jfirst_N76665 {
+                    if !jfirst_N76687 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N76665 = false;
+                    jfirst_N76687 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jasg(l_gameActionInput, jr_aget(l_inputObjectArray, l_index));
                 if jexc != 0 { break; }
@@ -227,13 +234,13 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
                 if jexc != 0 { break; }
                 if true {
                     var l_index2: i64 = 0;
-                    var jfirst_N76828 = true;
+                    var jfirst_N76850 = true;
                     loop {
-                        if !jfirst_N76828 {
+                        if !jfirst_N76850 {
                             l_index2 = ji(l_index2 + 1);
                         }
-                        jfirst_N76828 = false;
-                        let jcond_N77215: i64 = jb(l_index2 < jm_size_0(l_list)); if jexc != 0 || !jt(jcond_N77215) { break; }
+                        jfirst_N76850 = false;
+                        let jcond_N77237: i64 = jb(l_index2 < jm_size_0(l_list)); if jexc != 0 || !jt(jcond_N77237) { break; }
                     var l_gameActionInputIdAsString: i64 = jm_toString_0(jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_getId_0(l_gameActionInput)));
                     if jexc != 0 { break; }
                     jm_writeUTF_1__hS(l_outputStream, l_gameActionInputIdAsString);
@@ -268,7 +275,7 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
         break;
         }
         if true {
-            let jsave_N75769 = jexc;
+            let jsave_N75791 = jexc;
             jexc = 0;
             if jt(jb(l_recordStore != 0)) {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
@@ -276,7 +283,7 @@ recursive fn InputPersistance__m_save_2__pOO(this: i64, p_abeClientInformation: 
                 jm_closeRecordStore_0(l_recordStore);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N75769; }
+            if jexc == 0 { jexc = jsave_N75791; }
         }
         if jexc != 0 { return 0; }
     return 0;

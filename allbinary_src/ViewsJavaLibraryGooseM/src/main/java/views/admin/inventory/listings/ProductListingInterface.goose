@@ -20,8 +20,15 @@
 // jabstract ProductListingInterface generateAll_1
 var ProductListingInterface__sinit: i64 = 0;
 recursive fn ProductListingInterface__clinit() -> i64 {
-    if jexc != 0 || ProductListingInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ProductListingInterface__sinit == 2 { return jr_noClassDef("ProductListingInterface"); }
+    if ProductListingInterface__sinit != 0 { return 0; }
     ProductListingInterface__sinit = 1;
+    ProductListingInterface__clinitBody();
+    if jexc != 0 { ProductListingInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ProductListingInterface__clinitBody() -> i64 {
     return 0;
 }
 

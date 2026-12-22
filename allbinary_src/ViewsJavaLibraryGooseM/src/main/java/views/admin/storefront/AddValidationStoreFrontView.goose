@@ -19,8 +19,15 @@
 // jfield AddValidationStoreFrontView logUtil newStoreFrontInterface
 var AddValidationStoreFrontView__sinit: i64 = 0;
 recursive fn AddValidationStoreFrontView__clinit() -> i64 {
-    if jexc != 0 || AddValidationStoreFrontView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AddValidationStoreFrontView__sinit == 2 { return jr_noClassDef("AddValidationStoreFrontView"); }
+    if AddValidationStoreFrontView__sinit != 0 { return 0; }
     AddValidationStoreFrontView__sinit = 1;
+    AddValidationStoreFrontView__clinitBody();
+    if jexc != 0 { AddValidationStoreFrontView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AddValidationStoreFrontView__clinitBody() -> i64 {
     HttpContextView__clinit();
     if jexc != 0 { return 0; }
     return 0;

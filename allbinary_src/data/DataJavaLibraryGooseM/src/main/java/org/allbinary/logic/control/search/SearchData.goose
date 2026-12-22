@@ -87,8 +87,15 @@ var SearchData__sv_MAKEPUBLIC: i64 = 0;
 recursive fn SearchData__sget_MAKEPUBLIC() -> i64 { SearchData__clinit(); return SearchData__sv_MAKEPUBLIC; }
 recursive fn SearchData__sset_MAKEPUBLIC(v: i64) -> i64 { SearchData__clinit(); if jexc != 0 { return 0; } SearchData__sv_MAKEPUBLIC = v; return v; }
 recursive fn SearchData__clinit() -> i64 {
-    if jexc != 0 || SearchData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SearchData__sinit == 2 { return jr_noClassDef("SearchData"); }
+    if SearchData__sinit != 0 { return 0; }
     SearchData__sinit = 1;
+    SearchData__clinitBody();
+    if jexc != 0 { SearchData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SearchData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     SearchData__sv_TOTAL_NUMBER_PAGES = jr_str("SEARCHDATA_TOTALNUMBEROFPAGES");

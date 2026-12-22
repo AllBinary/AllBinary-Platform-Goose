@@ -19,8 +19,15 @@
 // jfield AddTaxValidationView logUtil
 var AddTaxValidationView__sinit: i64 = 0;
 recursive fn AddTaxValidationView__clinit() -> i64 {
-    if jexc != 0 || AddTaxValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AddTaxValidationView__sinit == 2 { return jr_noClassDef("AddTaxValidationView"); }
+    if AddTaxValidationView__sinit != 0 { return 0; }
     AddTaxValidationView__sinit = 1;
+    AddTaxValidationView__clinitBody();
+    if jexc != 0 { AddTaxValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AddTaxValidationView__clinitBody() -> i64 {
     ShippingAddressView__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -84,7 +91,7 @@ recursive fn AddTaxValidationView__m_isValid_0(this: i64) -> i64 {
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_aStreetAddress: i64 = jm_get_1__hI(l_streetAddressList, l_index);
                 if jexc != 0 { break; }
-                let jcond_N76982: i64 = jb(jm_compareTo_1__hS(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0);
+                let jcond_N76982: i64 = jb(jm_compareTo_1__hS__xString(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N76982) {
                     return Boolean__s_valueOf_1(0);
@@ -98,9 +105,9 @@ recursive fn AddTaxValidationView__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77185: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77186: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77185) {
+            if jt(jcond_N77186) {
                 jm_put_4__hSOSO(AddTaxValidationView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(AddTaxValidationView__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -122,9 +129,9 @@ recursive fn AddTaxValidationView__m_validationInfo_0(this: i64) -> i64 {
                 jm_append_1__hS(l_stringBuffer, jr_str("Unable to Load Tax Component<br/>"));
                 if jexc != 0 { break; }
             } else {
-                let jcond_N77655: i64 = jb(jm_booleanValue_0(jm_isValid_2__hOO(l_taxInterface, AddTaxValidationView__uget_streetAddress(this), l_storeFrontInterface)) == 0);
+                let jcond_N77656: i64 = jb(jm_booleanValue_0(jm_isValid_2__hOO(l_taxInterface, AddTaxValidationView__uget_streetAddress(this), l_storeFrontInterface)) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N77655) {
+                if jt(jcond_N77656) {
                     jm_append_1__hS(l_stringBuffer, jr_str("Unable to validate address with Tax Component<br/>"));
                     if jexc != 0 { break; }
                 }
@@ -137,18 +144,18 @@ recursive fn AddTaxValidationView__m_validationInfo_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N77987 = true;
+                var jfirst_N77988 = true;
                 loop {
-                    if !jfirst_N77987 {
+                    if !jfirst_N77988 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N77987 = false;
+                    jfirst_N77988 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_aStreetAddress: i64 = jm_get_1__hI(l_streetAddressList, l_index);
                 if jexc != 0 { break; }
-                let jcond_N78071: i64 = jb(jm_compareTo_1__hS(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0);
+                let jcond_N78072: i64 = jb(jm_compareTo_1__hS__xString(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N78071) {
+                if jt(jcond_N78072) {
                     jm_append_1__hS(l_stringBuffer, jr_str("Not a valid tax location<br/>"));
                     if jexc != 0 { break; }
                 }
@@ -161,9 +168,9 @@ recursive fn AddTaxValidationView__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N78282: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78284: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78282) {
+            if jt(jcond_N78284) {
                 jm_put_4__hSOSO(AddTaxValidationView__uget_logUtil(this), jr_str("Failed to create validateInfo"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }

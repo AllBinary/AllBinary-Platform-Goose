@@ -26,3 +26,9 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/WoutervanOortmerssen_Goose.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/WoutervanOortmerssen_Goose.png" width="400" alt="Wouter van Oortmerssen — Goose"></a>
+<!-- /polyglot-cards -->

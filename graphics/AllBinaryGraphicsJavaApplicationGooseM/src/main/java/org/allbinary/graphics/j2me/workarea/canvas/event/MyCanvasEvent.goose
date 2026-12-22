@@ -18,8 +18,15 @@
 // jclass MyCanvasEvent extends EventObject
 var MyCanvasEvent__sinit: i64 = 0;
 recursive fn MyCanvasEvent__clinit() -> i64 {
-    if jexc != 0 || MyCanvasEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MyCanvasEvent__sinit == 2 { return jr_noClassDef("MyCanvasEvent"); }
+    if MyCanvasEvent__sinit != 0 { return 0; }
     MyCanvasEvent__sinit = 1;
+    MyCanvasEvent__clinitBody();
+    if jexc != 0 { MyCanvasEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MyCanvasEvent__clinitBody() -> i64 {
     EventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

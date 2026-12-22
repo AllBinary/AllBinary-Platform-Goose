@@ -22,8 +22,15 @@
 // jabstract MinMaxDoubleConstraintInterface setMin_1
 var MinMaxDoubleConstraintInterface__sinit: i64 = 0;
 recursive fn MinMaxDoubleConstraintInterface__clinit() -> i64 {
-    if jexc != 0 || MinMaxDoubleConstraintInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MinMaxDoubleConstraintInterface__sinit == 2 { return jr_noClassDef("MinMaxDoubleConstraintInterface"); }
+    if MinMaxDoubleConstraintInterface__sinit != 0 { return 0; }
     MinMaxDoubleConstraintInterface__sinit = 1;
+    MinMaxDoubleConstraintInterface__clinitBody();
+    if jexc != 0 { MinMaxDoubleConstraintInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MinMaxDoubleConstraintInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -4,8 +4,15 @@
 // jclass CryptFileWriter extends Object
 var CryptFileWriter__sinit: i64 = 0;
 recursive fn CryptFileWriter__clinit() -> i64 {
-    if jexc != 0 || CryptFileWriter__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CryptFileWriter__sinit == 2 { return jr_noClassDef("CryptFileWriter"); }
+    if CryptFileWriter__sinit != 0 { return 0; }
     CryptFileWriter__sinit = 1;
+    CryptFileWriter__clinitBody();
+    if jexc != 0 { CryptFileWriter__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CryptFileWriter__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield CompoundContextTransformInfoObjectConfig logUtil
 var CompoundContextTransformInfoObjectConfig__sinit: i64 = 0;
 recursive fn CompoundContextTransformInfoObjectConfig__clinit() -> i64 {
-    if jexc != 0 || CompoundContextTransformInfoObjectConfig__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CompoundContextTransformInfoObjectConfig__sinit == 2 { return jr_noClassDef("CompoundContextTransformInfoObjectConfig"); }
+    if CompoundContextTransformInfoObjectConfig__sinit != 0 { return 0; }
     CompoundContextTransformInfoObjectConfig__sinit = 1;
+    CompoundContextTransformInfoObjectConfig__clinitBody();
+    if jexc != 0 { CompoundContextTransformInfoObjectConfig__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CompoundContextTransformInfoObjectConfig__clinitBody() -> i64 {
     GenericStoreTransformInfoObjectConfig__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -109,13 +116,13 @@ recursive fn CompoundContextTransformInfoObjectConfig__m_get_0(this: i64) -> i64
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, RootTransformInfoData__sget_NAME());
         if jexc != 0 { return 0; }
-        var l_rootComponentInterface: i64 = jm_getInstance_3__hOSO(TransformFactory__s_getInstance_0(), CompoundContextTransformInfoObjectConfig__uget_abeClientInformation(this), jm_toString_0(l_stringBuffer), jm_getTransformInfoInterface_0(this));
+        var l_rootComponentInterface: i64 = jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface(TransformFactory__s_getInstance_0(), CompoundContextTransformInfoObjectConfig__uget_abeClientInformation(this), jm_toString_0(l_stringBuffer), jm_getTransformInfoInterface_0(this));
         if jexc != 0 { return 0; }
         var l_viewVector: i64 = jm_getTransformDomNodes_0(this);
         if jexc != 0 { return 0; }
-        let jcond_N74935: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N74936: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74935) {
+        if jt(jcond_N74936) {
             jm_putF_3__hSOS(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str("Root View Called with: "), jr_strOfLong(jm_size_0(l_viewVector))), this, jr_str("get(transformInfoInterface)"));
             if jexc != 0 { return 0; }
         }
@@ -127,18 +134,18 @@ recursive fn CompoundContextTransformInfoObjectConfig__m_get_0(this: i64) -> i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N75264 = true;
+            var jfirst_N75265 = true;
             loop {
-                if !jfirst_N75264 {
+                if !jfirst_N75265 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N75264 = false;
+                jfirst_N75265 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_objectConfigTransformInfoDomNode: i64 = jm_get_1__hI(l_viewVector, l_index);
             if jexc != 0 { break; }
             var l_templateKey: i64 = jm_getReplaceKey_0(l_objectConfigTransformInfoDomNode);
             if jexc != 0 { break; }
-            var l_componentInterface: i64 = jm_getInstance_3__hOSO(TransformFactory__s_getInstance_0(), CompoundContextTransformInfoObjectConfig__uget_abeClientInformation(this), jm_getName_0(jm_getTransformInfoInterface_0(l_objectConfigTransformInfoDomNode)), jm_getTransformInfoInterface_0(this));
+            var l_componentInterface: i64 = jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface(TransformFactory__s_getInstance_0(), CompoundContextTransformInfoObjectConfig__uget_abeClientInformation(this), jm_getName_0(jm_getTransformInfoInterface_0(l_objectConfigTransformInfoDomNode)), jm_getTransformInfoInterface_0(this));
             if jexc != 0 { break; }
             var l_replacementViewString: i64 = jm_view_0(l_componentInterface);
             if jexc != 0 { break; }
@@ -154,9 +161,9 @@ recursive fn CompoundContextTransformInfoObjectConfig__m_get_0(this: i64) -> i64
             if jexc != 0 { break; }
             var l_templateValue: i64 = jm_toString_0(l_stringBuffer);
             if jexc != 0 { break; }
-            let jcond_N75819: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75821: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N75819) {
+            if jt(jcond_N75821) {
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jr_str("Replacing: "));
@@ -177,9 +184,9 @@ recursive fn CompoundContextTransformInfoObjectConfig__m_get_0(this: i64) -> i64
             }
         }
         if jexc != 0 { return 0; }
-        let jcond_N76322: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N76324: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76322) {
+        if jt(jcond_N76324) {
             jm_putF_3__hSOS(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str("End: Result of a compound view: "), l_rootView), this, jr_str("get()"));
             if jexc != 0 { return 0; }
         }
@@ -192,9 +199,9 @@ recursive fn CompoundContextTransformInfoObjectConfig__m_createInputStream_0(thi
         if jexc != 0 { return 0; }
         var l_bais: i64 = ByteArrayInputStream__new_1(l_completeTemplateViewBytes);
         if jexc != 0 { return 0; }
-        let jcond_N76625: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N76627: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76625) {
+        if jt(jcond_N76627) {
             jm_putF_3__hSOS(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str("Template: "), jm_toString_0(jr_newString1(l_completeTemplateViewBytes))), this, jr_str("createInputStream()"));
             if jexc != 0 { return 0; }
         }

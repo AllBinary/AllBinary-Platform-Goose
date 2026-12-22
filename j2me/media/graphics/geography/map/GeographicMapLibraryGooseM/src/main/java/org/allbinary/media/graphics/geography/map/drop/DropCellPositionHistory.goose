@@ -22,8 +22,15 @@ var DropCellPositionHistory__sv_SINGLETON: i64 = 0;
 recursive fn DropCellPositionHistory__sget_SINGLETON() -> i64 { DropCellPositionHistory__clinit(); return DropCellPositionHistory__sv_SINGLETON; }
 recursive fn DropCellPositionHistory__sset_SINGLETON(v: i64) -> i64 { DropCellPositionHistory__clinit(); if jexc != 0 { return 0; } DropCellPositionHistory__sv_SINGLETON = v; return v; }
 recursive fn DropCellPositionHistory__clinit() -> i64 {
-    if jexc != 0 || DropCellPositionHistory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DropCellPositionHistory__sinit == 2 { return jr_noClassDef("DropCellPositionHistory"); }
+    if DropCellPositionHistory__sinit != 0 { return 0; }
     DropCellPositionHistory__sinit = 1;
+    DropCellPositionHistory__clinitBody();
+    if jexc != 0 { DropCellPositionHistory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DropCellPositionHistory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = DropCellPositionHistory__new_0(); if jexc != 0 { return 0; } DropCellPositionHistory__sv_SINGLETON = jv; }

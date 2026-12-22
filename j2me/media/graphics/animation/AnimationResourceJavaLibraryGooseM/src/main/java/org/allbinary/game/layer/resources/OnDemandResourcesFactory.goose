@@ -18,8 +18,15 @@
 // jclass OnDemandResourcesFactory extends Object
 var OnDemandResourcesFactory__sinit: i64 = 0;
 recursive fn OnDemandResourcesFactory__clinit() -> i64 {
-    if jexc != 0 || OnDemandResourcesFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OnDemandResourcesFactory__sinit == 2 { return jr_noClassDef("OnDemandResourcesFactory"); }
+    if OnDemandResourcesFactory__sinit != 0 { return 0; }
     OnDemandResourcesFactory__sinit = 1;
+    OnDemandResourcesFactory__clinitBody();
+    if jexc != 0 { OnDemandResourcesFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OnDemandResourcesFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

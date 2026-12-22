@@ -22,8 +22,15 @@ var WorkFlowEntityFactory__sv_instance: i64 = 0;
 recursive fn WorkFlowEntityFactory__sget_instance() -> i64 { WorkFlowEntityFactory__clinit(); return WorkFlowEntityFactory__sv_instance; }
 recursive fn WorkFlowEntityFactory__sset_instance(v: i64) -> i64 { WorkFlowEntityFactory__clinit(); if jexc != 0 { return 0; } WorkFlowEntityFactory__sv_instance = v; return v; }
 recursive fn WorkFlowEntityFactory__clinit() -> i64 {
-    if jexc != 0 || WorkFlowEntityFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkFlowEntityFactory__sinit == 2 { return jr_noClassDef("WorkFlowEntityFactory"); }
+    if WorkFlowEntityFactory__sinit != 0 { return 0; }
     WorkFlowEntityFactory__sinit = 1;
+    WorkFlowEntityFactory__clinitBody();
+    if jexc != 0 { WorkFlowEntityFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkFlowEntityFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = WorkFlowEntityFactory__new_0(); if jexc != 0 { return 0; } WorkFlowEntityFactory__sv_instance = jv; }

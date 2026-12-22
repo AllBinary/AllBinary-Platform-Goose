@@ -21,8 +21,15 @@ var ScrolledMotionGesturesHandler__sv_SINGLETON: i64 = 0;
 recursive fn ScrolledMotionGesturesHandler__sget_SINGLETON() -> i64 { ScrolledMotionGesturesHandler__clinit(); return ScrolledMotionGesturesHandler__sv_SINGLETON; }
 recursive fn ScrolledMotionGesturesHandler__sset_SINGLETON(v: i64) -> i64 { ScrolledMotionGesturesHandler__clinit(); if jexc != 0 { return 0; } ScrolledMotionGesturesHandler__sv_SINGLETON = v; return v; }
 recursive fn ScrolledMotionGesturesHandler__clinit() -> i64 {
-    if jexc != 0 || ScrolledMotionGesturesHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScrolledMotionGesturesHandler__sinit == 2 { return jr_noClassDef("ScrolledMotionGesturesHandler"); }
+    if ScrolledMotionGesturesHandler__sinit != 0 { return 0; }
     ScrolledMotionGesturesHandler__sinit = 1;
+    ScrolledMotionGesturesHandler__clinitBody();
+    if jexc != 0 { ScrolledMotionGesturesHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScrolledMotionGesturesHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ScrolledMotionGesturesHandler__new_0(); if jexc != 0 { return 0; } ScrolledMotionGesturesHandler__sv_SINGLETON = jv; }

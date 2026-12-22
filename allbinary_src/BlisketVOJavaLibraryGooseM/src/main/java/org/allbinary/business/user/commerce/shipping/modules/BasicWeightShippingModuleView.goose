@@ -19,8 +19,15 @@
 // jfield BasicWeightShippingModuleView logUtil
 var BasicWeightShippingModuleView__sinit: i64 = 0;
 recursive fn BasicWeightShippingModuleView__clinit() -> i64 {
-    if jexc != 0 || BasicWeightShippingModuleView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicWeightShippingModuleView__sinit == 2 { return jr_noClassDef("BasicWeightShippingModuleView"); }
+    if BasicWeightShippingModuleView__sinit != 0 { return 0; }
     BasicWeightShippingModuleView__sinit = 1;
+    BasicWeightShippingModuleView__clinitBody();
+    if jexc != 0 { BasicWeightShippingModuleView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicWeightShippingModuleView__clinitBody() -> i64 {
     BasicWeightShippingModule__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -73,9 +80,9 @@ recursive fn BasicWeightShippingModuleView__m_toXmlNode_1__pO(this: i64, p_docum
         loop {
             var l_shippingMethodNode: i64 = jm_createElement_1__hS(l_document, ShippingMethodData__sget_NAME());
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)));
+            jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)));
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)));
+            jm_appendChild_1__hO(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)));
             if jexc != 0 { break; }
             return l_shippingMethodNode;
             break;
@@ -83,9 +90,9 @@ recursive fn BasicWeightShippingModuleView__m_toXmlNode_1__pO(this: i64, p_docum
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71010: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71012: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71010) {
+            if jt(jcond_N71012) {
                 jm_put_4__hSOSO(BasicWeightShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(BasicWeightShippingModuleView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -105,9 +112,9 @@ recursive fn BasicWeightShippingModuleView__m_toXmlDoc_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71323: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71325: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71323) {
+            if jt(jcond_N71325) {
                 jm_put_4__hSOSO(BasicWeightShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(BasicWeightShippingModuleView__uget_commonStrings(this)), this, jr_str("toXmlDoc"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -125,9 +132,9 @@ recursive fn BasicWeightShippingModuleView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71573: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71575: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71573) {
+            if jt(jcond_N71575) {
                 jm_put_4__hSOSO(BasicWeightShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(BasicWeightShippingModuleView__uget_commonStrings(this)), this, jr_str("view"), l_e);
                 if jexc != 0 { return 0; }
             }

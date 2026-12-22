@@ -22,8 +22,15 @@ var BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO: i64 = 0;
 recursive fn BasicTerrainInfo__sget_NULL_BASIC_TERRAIN_INFO() -> i64 { BasicTerrainInfo__clinit(); return BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO; }
 recursive fn BasicTerrainInfo__sset_NULL_BASIC_TERRAIN_INFO(v: i64) -> i64 { BasicTerrainInfo__clinit(); if jexc != 0 { return 0; } BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO = v; return v; }
 recursive fn BasicTerrainInfo__clinit() -> i64 {
-    if jexc != 0 || BasicTerrainInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicTerrainInfo__sinit == 2 { return jr_noClassDef("BasicTerrainInfo"); }
+    if BasicTerrainInfo__sinit != 0 { return 0; }
     BasicTerrainInfo__sinit = 1;
+    BasicTerrainInfo__clinitBody();
+    if jexc != 0 { BasicTerrainInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicTerrainInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicTerrainInfo__new_1(jgetf_NOT_ANGLE(AngleFactory__s_getInstance_0())); if jexc != 0 { return 0; } BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO = jv; }

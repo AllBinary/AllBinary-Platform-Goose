@@ -19,8 +19,15 @@
 // jfield TableSearchRequest xslFile pageName contentType keywords searchParams
 var TableSearchRequest__sinit: i64 = 0;
 recursive fn TableSearchRequest__clinit() -> i64 {
-    if jexc != 0 || TableSearchRequest__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TableSearchRequest__sinit == 2 { return jr_noClassDef("TableSearchRequest"); }
+    if TableSearchRequest__sinit != 0 { return 0; }
     TableSearchRequest__sinit = 1;
+    TableSearchRequest__clinitBody();
+    if jexc != 0 { TableSearchRequest__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TableSearchRequest__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -113,7 +120,7 @@ recursive fn TableSearchRequest__m_getContentType_0(this: i64) -> i64 {
 recursive fn TableSearchRequest__m_getFileBaseNameNode_1__pO(this: i64, p_document: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this));
+        return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this));
     return 0;
 }
 

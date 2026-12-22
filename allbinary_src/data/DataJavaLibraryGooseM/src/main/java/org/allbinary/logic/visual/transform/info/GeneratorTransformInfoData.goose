@@ -21,8 +21,15 @@ var GeneratorTransformInfoData__sv_NAME: i64 = 0;
 recursive fn GeneratorTransformInfoData__sget_NAME() -> i64 { GeneratorTransformInfoData__clinit(); return GeneratorTransformInfoData__sv_NAME; }
 recursive fn GeneratorTransformInfoData__sset_NAME(v: i64) -> i64 { GeneratorTransformInfoData__clinit(); if jexc != 0 { return 0; } GeneratorTransformInfoData__sv_NAME = v; return v; }
 recursive fn GeneratorTransformInfoData__clinit() -> i64 {
-    if jexc != 0 || GeneratorTransformInfoData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeneratorTransformInfoData__sinit == 2 { return jr_noClassDef("GeneratorTransformInfoData"); }
+    if GeneratorTransformInfoData__sinit != 0 { return 0; }
     GeneratorTransformInfoData__sinit = 1;
+    GeneratorTransformInfoData__clinitBody();
+    if jexc != 0 { GeneratorTransformInfoData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeneratorTransformInfoData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     GeneratorTransformInfoData__sv_NAME = jr_str("GENERATOR_TRANSFORM_INFO_NAME");

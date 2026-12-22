@@ -21,8 +21,15 @@ var NoDebug__sv_SINGLETON: i64 = 0;
 recursive fn NoDebug__sget_SINGLETON() -> i64 { NoDebug__clinit(); return NoDebug__sv_SINGLETON; }
 recursive fn NoDebug__sset_SINGLETON(v: i64) -> i64 { NoDebug__clinit(); if jexc != 0 { return 0; } NoDebug__sv_SINGLETON = v; return v; }
 recursive fn NoDebug__clinit() -> i64 {
-    if jexc != 0 || NoDebug__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoDebug__sinit == 2 { return jr_noClassDef("NoDebug"); }
+    if NoDebug__sinit != 0 { return 0; }
     NoDebug__sinit = 1;
+    NoDebug__clinitBody();
+    if jexc != 0 { NoDebug__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoDebug__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NoDebug__new_0(); if jexc != 0 { return 0; } NoDebug__sv_SINGLETON = jv; }

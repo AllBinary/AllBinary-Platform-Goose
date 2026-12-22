@@ -19,8 +19,15 @@
 // jfield Waypoint logUtil basicArrayListUtil ownerLayer endList paths
 var Waypoint__sinit: i64 = 0;
 recursive fn Waypoint__clinit() -> i64 {
-    if jexc != 0 || Waypoint__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Waypoint__sinit == 2 { return jr_noClassDef("Waypoint"); }
+    if Waypoint__sinit != 0 { return 0; }
     Waypoint__sinit = 1;
+    Waypoint__clinitBody();
+    if jexc != 0 { Waypoint__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Waypoint__clinitBody() -> i64 {
     WaypointBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

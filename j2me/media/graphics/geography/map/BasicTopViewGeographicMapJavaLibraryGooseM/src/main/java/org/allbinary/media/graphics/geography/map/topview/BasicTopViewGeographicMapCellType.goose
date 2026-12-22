@@ -19,8 +19,15 @@
 // jfield BasicTopViewGeographicMapCellType logUtil name cost types
 var BasicTopViewGeographicMapCellType__sinit: i64 = 0;
 recursive fn BasicTopViewGeographicMapCellType__clinit() -> i64 {
-    if jexc != 0 || BasicTopViewGeographicMapCellType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicTopViewGeographicMapCellType__sinit == 2 { return jr_noClassDef("BasicTopViewGeographicMapCellType"); }
+    if BasicTopViewGeographicMapCellType__sinit != 0 { return 0; }
     BasicTopViewGeographicMapCellType__sinit = 1;
+    BasicTopViewGeographicMapCellType__clinitBody();
+    if jexc != 0 { BasicTopViewGeographicMapCellType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicTopViewGeographicMapCellType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

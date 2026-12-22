@@ -18,8 +18,15 @@
 // jclass RightToLeftImageAnimationFactory extends BaseImageAnimationFactory
 var RightToLeftImageAnimationFactory__sinit: i64 = 0;
 recursive fn RightToLeftImageAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || RightToLeftImageAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RightToLeftImageAnimationFactory__sinit == 2 { return jr_noClassDef("RightToLeftImageAnimationFactory"); }
+    if RightToLeftImageAnimationFactory__sinit != 0 { return 0; }
     RightToLeftImageAnimationFactory__sinit = 1;
+    RightToLeftImageAnimationFactory__clinitBody();
+    if jexc != 0 { RightToLeftImageAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RightToLeftImageAnimationFactory__clinitBody() -> i64 {
     BaseImageAnimationFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

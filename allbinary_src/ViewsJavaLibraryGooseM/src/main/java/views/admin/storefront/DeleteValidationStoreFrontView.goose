@@ -19,8 +19,15 @@
 // jfield DeleteValidationStoreFrontView logUtil
 var DeleteValidationStoreFrontView__sinit: i64 = 0;
 recursive fn DeleteValidationStoreFrontView__clinit() -> i64 {
-    if jexc != 0 || DeleteValidationStoreFrontView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DeleteValidationStoreFrontView__sinit == 2 { return jr_noClassDef("DeleteValidationStoreFrontView"); }
+    if DeleteValidationStoreFrontView__sinit != 0 { return 0; }
     DeleteValidationStoreFrontView__sinit = 1;
+    DeleteValidationStoreFrontView__clinitBody();
+    if jexc != 0 { DeleteValidationStoreFrontView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DeleteValidationStoreFrontView__clinitBody() -> i64 {
     StoreFrontComponent__clinit();
     if jexc != 0 { return 0; }
     return 0;

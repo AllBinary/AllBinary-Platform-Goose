@@ -21,8 +21,15 @@ var MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR: i64 = 0;
 recursive fn MultiplayerBehavior__sget_NULL_MULTIPLAYER_BEHAVIOR() -> i64 { MultiplayerBehavior__clinit(); return MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR; }
 recursive fn MultiplayerBehavior__sset_NULL_MULTIPLAYER_BEHAVIOR(v: i64) -> i64 { MultiplayerBehavior__clinit(); if jexc != 0 { return 0; } MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR = v; return v; }
 recursive fn MultiplayerBehavior__clinit() -> i64 {
-    if jexc != 0 || MultiplayerBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MultiplayerBehavior__sinit == 2 { return jr_noClassDef("MultiplayerBehavior"); }
+    if MultiplayerBehavior__sinit != 0 { return 0; }
     MultiplayerBehavior__sinit = 1;
+    MultiplayerBehavior__clinitBody();
+    if jexc != 0 { MultiplayerBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MultiplayerBehavior__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = MultiplayerBehavior__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())); if jexc != 0 { return 0; } MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR = jv; }

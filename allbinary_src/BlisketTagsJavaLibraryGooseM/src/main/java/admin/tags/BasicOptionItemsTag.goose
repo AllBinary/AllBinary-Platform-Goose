@@ -19,8 +19,15 @@
 // jfield BasicOptionItemsTag propertiesHashMap
 var BasicOptionItemsTag__sinit: i64 = 0;
 recursive fn BasicOptionItemsTag__clinit() -> i64 {
-    if jexc != 0 || BasicOptionItemsTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicOptionItemsTag__sinit == 2 { return jr_noClassDef("BasicOptionItemsTag"); }
+    if BasicOptionItemsTag__sinit != 0 { return 0; }
     BasicOptionItemsTag__sinit = 1;
+    BasicOptionItemsTag__clinitBody();
+    if jexc != 0 { BasicOptionItemsTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicOptionItemsTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

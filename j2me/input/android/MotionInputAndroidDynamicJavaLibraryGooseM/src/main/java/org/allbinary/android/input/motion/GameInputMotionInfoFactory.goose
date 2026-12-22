@@ -18,8 +18,15 @@
 // jclass GameInputMotionInfoFactory extends Object
 var GameInputMotionInfoFactory__sinit: i64 = 0;
 recursive fn GameInputMotionInfoFactory__clinit() -> i64 {
-    if jexc != 0 || GameInputMotionInfoFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInputMotionInfoFactory__sinit == 2 { return jr_noClassDef("GameInputMotionInfoFactory"); }
+    if GameInputMotionInfoFactory__sinit != 0 { return 0; }
     GameInputMotionInfoFactory__sinit = 1;
+    GameInputMotionInfoFactory__clinitBody();
+    if jexc != 0 { GameInputMotionInfoFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInputMotionInfoFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

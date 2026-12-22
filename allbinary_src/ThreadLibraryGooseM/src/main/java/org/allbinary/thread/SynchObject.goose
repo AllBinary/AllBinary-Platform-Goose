@@ -18,8 +18,15 @@
 // jclass SynchObject extends Object
 var SynchObject__sinit: i64 = 0;
 recursive fn SynchObject__clinit() -> i64 {
-    if jexc != 0 || SynchObject__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SynchObject__sinit == 2 { return jr_noClassDef("SynchObject"); }
+    if SynchObject__sinit != 0 { return 0; }
     SynchObject__sinit = 1;
+    SynchObject__clinitBody();
+    if jexc != 0 { SynchObject__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SynchObject__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

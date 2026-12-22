@@ -19,8 +19,15 @@
 // jfield BufferedImageInfo width height type
 var BufferedImageInfo__sinit: i64 = 0;
 recursive fn BufferedImageInfo__clinit() -> i64 {
-    if jexc != 0 || BufferedImageInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BufferedImageInfo__sinit == 2 { return jr_noClassDef("BufferedImageInfo"); }
+    if BufferedImageInfo__sinit != 0 { return 0; }
     BufferedImageInfo__sinit = 1;
+    BufferedImageInfo__clinitBody();
+    if jexc != 0 { BufferedImageInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BufferedImageInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

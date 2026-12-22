@@ -22,8 +22,15 @@ var ImageRotationUtil__sv_instance: i64 = 0;
 recursive fn ImageRotationUtil__sget_instance() -> i64 { ImageRotationUtil__clinit(); return ImageRotationUtil__sv_instance; }
 recursive fn ImageRotationUtil__sset_instance(v: i64) -> i64 { ImageRotationUtil__clinit(); if jexc != 0 { return 0; } ImageRotationUtil__sv_instance = v; return v; }
 recursive fn ImageRotationUtil__clinit() -> i64 {
-    if jexc != 0 || ImageRotationUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageRotationUtil__sinit == 2 { return jr_noClassDef("ImageRotationUtil"); }
+    if ImageRotationUtil__sinit != 0 { return 0; }
     ImageRotationUtil__sinit = 1;
+    ImageRotationUtil__clinitBody();
+    if jexc != 0 { ImageRotationUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageRotationUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ImageRotationUtil__new_0(); if jexc != 0 { return 0; } ImageRotationUtil__sv_instance = jv; }
@@ -64,12 +71,12 @@ recursive fn ImageRotationUtil__m_rotateImage_3__pOOI(this: i64, p_originalImage
     var l_image: i64 = p_image;
     var l_totalAngle: i64 = p_totalAngle;
         var l_originalImage2: i64 = l_originalImage;
-        let jcond_N73898: i64 = jm_isFeature_1__hO(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()));
+        let jcond_N73918: i64 = jm_isFeature_1__hO(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73898) {
-            let jcond_N73961: i64 = jb(jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE());
+        if jt(jcond_N73918) {
+            let jcond_N73981: i64 = jb(jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE());
             if jexc != 0 { return 0; }
-            if jt(jcond_N73961) {
+            if jt(jcond_N73981) {
                 var l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
                 if jexc != 0 { return 0; }
                 jsetf_angle(jgetf_openGLESImageProperties(l_openGLESImage), l_totalAngle);
@@ -84,9 +91,9 @@ recursive fn ImageRotationUtil__m_rotateImage_3__pOOI(this: i64, p_originalImage
         if jexc != 0 { return 0; }
         var l_gc: i64 = 0;
         var l_copySwtImage: i64 = 0;
-        let jcond_N74486: i64 = jm_isMutable_0(l_image);
+        let jcond_N74506: i64 = jm_isMutable_0(l_image);
         if jexc != 0 { return 0; }
-        if jt(jcond_N74486) {
+        if jt(jcond_N74506) {
             var l_swtImage: i64 = l_image;
             jasg(l_copySwtImage, jm_getImage_0(l_swtImage));
             if jexc != 0 { return 0; }

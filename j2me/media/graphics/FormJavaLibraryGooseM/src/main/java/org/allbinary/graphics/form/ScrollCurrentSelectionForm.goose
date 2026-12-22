@@ -19,8 +19,15 @@
 // jfield ScrollCurrentSelectionForm moveForSmallScreen updateMyFontProcessor myFontProcessor processor preItemIndexDx dx dy maxWidth
 var ScrollCurrentSelectionForm__sinit: i64 = 0;
 recursive fn ScrollCurrentSelectionForm__clinit() -> i64 {
-    if jexc != 0 || ScrollCurrentSelectionForm__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScrollCurrentSelectionForm__sinit == 2 { return jr_noClassDef("ScrollCurrentSelectionForm"); }
+    if ScrollCurrentSelectionForm__sinit != 0 { return 0; }
     ScrollCurrentSelectionForm__sinit = 1;
+    ScrollCurrentSelectionForm__clinitBody();
+    if jexc != 0 { ScrollCurrentSelectionForm__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScrollCurrentSelectionForm__clinitBody() -> i64 {
     ScrollSelectionForm__clinit();
     if jexc != 0 { return 0; }
     return 0;

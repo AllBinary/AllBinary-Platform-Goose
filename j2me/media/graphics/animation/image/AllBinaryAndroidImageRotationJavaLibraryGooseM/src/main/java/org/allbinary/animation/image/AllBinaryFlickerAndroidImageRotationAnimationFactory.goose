@@ -19,8 +19,15 @@
 // jfield AllBinaryFlickerAndroidImageRotationAnimationFactory image angleIncrement animationBehaviorFactory
 var AllBinaryFlickerAndroidImageRotationAnimationFactory__sinit: i64 = 0;
 recursive fn AllBinaryFlickerAndroidImageRotationAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || AllBinaryFlickerAndroidImageRotationAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryFlickerAndroidImageRotationAnimationFactory__sinit == 2 { return jr_noClassDef("AllBinaryFlickerAndroidImageRotationAnimationFactory"); }
+    if AllBinaryFlickerAndroidImageRotationAnimationFactory__sinit != 0 { return 0; }
     AllBinaryFlickerAndroidImageRotationAnimationFactory__sinit = 1;
+    AllBinaryFlickerAndroidImageRotationAnimationFactory__clinitBody();
+    if jexc != 0 { AllBinaryFlickerAndroidImageRotationAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryFlickerAndroidImageRotationAnimationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

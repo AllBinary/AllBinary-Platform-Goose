@@ -19,8 +19,15 @@
 // jfield MotionRectangle rectangle pixelDeltaVector
 var MotionRectangle__sinit: i64 = 0;
 recursive fn MotionRectangle__clinit() -> i64 {
-    if jexc != 0 || MotionRectangle__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionRectangle__sinit == 2 { return jr_noClassDef("MotionRectangle"); }
+    if MotionRectangle__sinit != 0 { return 0; }
     MotionRectangle__sinit = 1;
+    MotionRectangle__clinitBody();
+    if jexc != 0 { MotionRectangle__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionRectangle__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

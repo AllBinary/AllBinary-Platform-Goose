@@ -21,8 +21,15 @@ var ItemPaintableFactory__sv_instance: i64 = 0;
 recursive fn ItemPaintableFactory__sget_instance() -> i64 { ItemPaintableFactory__clinit(); return ItemPaintableFactory__sv_instance; }
 recursive fn ItemPaintableFactory__sset_instance(v: i64) -> i64 { ItemPaintableFactory__clinit(); if jexc != 0 { return 0; } ItemPaintableFactory__sv_instance = v; return v; }
 recursive fn ItemPaintableFactory__clinit() -> i64 {
-    if jexc != 0 || ItemPaintableFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ItemPaintableFactory__sinit == 2 { return jr_noClassDef("ItemPaintableFactory"); }
+    if ItemPaintableFactory__sinit != 0 { return 0; }
     ItemPaintableFactory__sinit = 1;
+    ItemPaintableFactory__clinitBody();
+    if jexc != 0 { ItemPaintableFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ItemPaintableFactory__clinitBody() -> i64 {
     ItemPaintable__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ItemPaintableFactory__new_0(); if jexc != 0 { return 0; } ItemPaintableFactory__sv_instance = jv; }

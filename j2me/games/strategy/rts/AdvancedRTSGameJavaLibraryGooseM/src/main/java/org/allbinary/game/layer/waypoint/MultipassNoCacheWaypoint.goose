@@ -19,8 +19,15 @@
 // jfield MultipassNoCacheWaypoint logUtil ownerLayer
 var MultipassNoCacheWaypoint__sinit: i64 = 0;
 recursive fn MultipassNoCacheWaypoint__clinit() -> i64 {
-    if jexc != 0 || MultipassNoCacheWaypoint__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MultipassNoCacheWaypoint__sinit == 2 { return jr_noClassDef("MultipassNoCacheWaypoint"); }
+    if MultipassNoCacheWaypoint__sinit != 0 { return 0; }
     MultipassNoCacheWaypoint__sinit = 1;
+    MultipassNoCacheWaypoint__clinitBody();
+    if jexc != 0 { MultipassNoCacheWaypoint__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MultipassNoCacheWaypoint__clinitBody() -> i64 {
     WaypointBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

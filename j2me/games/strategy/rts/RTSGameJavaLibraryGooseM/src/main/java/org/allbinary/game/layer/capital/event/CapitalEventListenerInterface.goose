@@ -18,8 +18,15 @@
 // jabstract CapitalEventListenerInterface onCapitalChangeEvent_1
 var CapitalEventListenerInterface__sinit: i64 = 0;
 recursive fn CapitalEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || CapitalEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CapitalEventListenerInterface__sinit == 2 { return jr_noClassDef("CapitalEventListenerInterface"); }
+    if CapitalEventListenerInterface__sinit != 0 { return 0; }
     CapitalEventListenerInterface__sinit = 1;
+    CapitalEventListenerInterface__clinitBody();
+    if jexc != 0 { CapitalEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CapitalEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

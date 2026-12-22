@@ -19,8 +19,15 @@
 // jfield UpdateFileValidationView logUtil commonStrings
 var UpdateFileValidationView__sinit: i64 = 0;
 recursive fn UpdateFileValidationView__clinit() -> i64 {
-    if jexc != 0 || UpdateFileValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UpdateFileValidationView__sinit == 2 { return jr_noClassDef("UpdateFileValidationView"); }
+    if UpdateFileValidationView__sinit != 0 { return 0; }
     UpdateFileValidationView__sinit = 1;
+    UpdateFileValidationView__clinitBody();
+    if jexc != 0 { UpdateFileValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UpdateFileValidationView__clinitBody() -> i64 {
     DownloadableInventoryItemView__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -54,12 +61,12 @@ recursive fn UpdateFileValidationView__m_isValid_0(this: i64) -> i64 {
         loop {
             var l_command: i64 = jm_get_1__hS(jm_getRequestHashMap_0(this), GLOBALS2__sget_ADMINCOMMAND());
             if jexc != 0 { break; }
-            let jcond_N79247: i64 = jb(jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command)) || jt(jb(jm_compareTo_1__hS(l_command, jgetf_UPDATE(UpdateFileValidationView__uget_commonStrings(this))) != 0)));
+            let jcond_N79247: i64 = jb(jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command)) || jt(jb(jm_compareTo_1__hS__xString(l_command, jgetf_UPDATE(UpdateFileValidationView__uget_commonStrings(this))) != 0)));
             if jexc != 0 { break; }
             if jt(jcond_N79247) {
-                let jcond_N79360: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N79361: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N79360) {
+                if jt(jcond_N79361) {
                     jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_str("Invalid AdminCommand="), l_command), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
@@ -75,29 +82,29 @@ recursive fn UpdateFileValidationView__m_isValid_0(this: i64) -> i64 {
             if jexc != 0 && (jr_catch(jcid_MoneyException)) {
                 var l_e: i64 = jexc;
                 jexc = 0;
-                let jcond_N79673: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N79674: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N79673) {
+                if jt(jcond_N79674) {
                     jm_put_4__hSOSO(UpdateFileValidationView__uget_logUtil(this), jr_str("Existing Item With MoneyException"), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)), l_e);
                     if jexc != 0 { break; }
                 }
             }
             if jexc != 0 { break; }
             if jt(jb(UpdateFileValidationView__uget_itemInterface(this) == 0)) {
-                let jcond_N79869: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N79870: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N79869) {
+                if jt(jcond_N79870) {
                     jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_str("Item Does Not Exist"), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
                 return Boolean__s_valueOf_1(0);
             }
-            let jcond_N80029: i64 = jb(jm_booleanValue_0(jm_isValid_0(BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this)))) == 0);
+            let jcond_N80030: i64 = jb(jm_booleanValue_0(jm_isValid_0(BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this)))) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N80029) {
-                let jcond_N80102: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N80030) {
+                let jcond_N80103: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N80102) {
+                if jt(jcond_N80103) {
                     jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_str("BasicItem is not valid"), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
@@ -109,12 +116,12 @@ recursive fn UpdateFileValidationView__m_isValid_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_categoryFile: i64 = AbFile__s_createAbFile_1__hS(l_fullCategory);
             if jexc != 0 { break; }
-            let jcond_N80565: i64 = jnot(jm_isDirectory_0(l_categoryFile));
+            let jcond_N80566: i64 = jnot(jm_isDirectory_0(l_categoryFile));
             if jexc != 0 { break; }
-            if jt(jcond_N80565) {
-                let jcond_N80599: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N80566) {
+                let jcond_N80600: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N80599) {
+                if jt(jcond_N80600) {
                     jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_str("Category Does Not Exist: "), l_fullCategory), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
@@ -122,19 +129,19 @@ recursive fn UpdateFileValidationView__m_isValid_0(this: i64) -> i64 {
             }
             var l_downloadableFileObject: i64 = jm_get_1__hS(jm_getRequestHashMap_0(this), DownloadItemData__sget_FILE());
             if jexc != 0 { break; }
-            let jcond_N80849: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject);
+            let jcond_N80850: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject);
             if jexc != 0 { break; }
-            if jt(jcond_N80849) {
+            if jt(jcond_N80850) {
                 var l_fileItem: i64 = l_downloadableFileObject;
                 var l_fileName: i64 = jm_getName_0(l_fileItem);
                 if jexc != 0 { break; }
                 var l_size: i64 = /* junknown CONVERT */ jm_getSize_0(l_fileItem);
                 if jexc != 0 { break; }
-                HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+                HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem);
                 if jexc != 0 { break; }
-                let jcond_N81133: i64 = jb(jm_booleanValue_0(jm_isValid_2__hSL(this, l_fileName, l_size)) == 0);
+                let jcond_N81135: i64 = jb(jm_booleanValue_0(jm_isValid_2__hSL(this, l_fileName, l_size)) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N81133) {
+                if jt(jcond_N81135) {
                     return Boolean__s_valueOf_1(0);
                 } else {
                     jm_processFile_1__hO(this, l_fileItem);
@@ -148,19 +155,19 @@ recursive fn UpdateFileValidationView__m_isValid_0(this: i64) -> i64 {
             }
             var l_licenseFileObject: i64 = jm_get_1__hS(jm_getRequestHashMap_0(this), DownloadItemData__sget_LICENSE_FILE());
             if jexc != 0 { break; }
-            let jcond_N81425: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject);
+            let jcond_N81427: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject);
             if jexc != 0 { break; }
-            if jt(jcond_N81425) {
+            if jt(jcond_N81427) {
                 var l_fileItem: i64 = l_licenseFileObject;
                 var l_fileName: i64 = jm_getName_0(l_fileItem);
                 if jexc != 0 { break; }
                 var l_size: i64 = /* junknown CONVERT */ jm_getSize_0(l_fileItem);
                 if jexc != 0 { break; }
-                HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+                HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem);
                 if jexc != 0 { break; }
-                let jcond_N81709: i64 = jb(jm_booleanValue_0(jm_isValid_2__hSL(this, l_fileName, l_size)) == 0);
+                let jcond_N81712: i64 = jb(jm_booleanValue_0(jm_isValid_2__hSL(this, l_fileName, l_size)) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N81709) {
+                if jt(jcond_N81712) {
                 } else {
                     jm_processFile_1__hO(this, l_fileItem);
                     if jexc != 0 { break; }
@@ -171,19 +178,19 @@ recursive fn UpdateFileValidationView__m_isValid_0(this: i64) -> i64 {
             }
             var l_extraFilesObject: i64 = jm_get_1__hS(jm_getRequestHashMap_0(this), DownloadItemData__sget_EXTRA_FILES());
             if jexc != 0 { break; }
-            let jcond_N81891: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject);
+            let jcond_N81894: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject);
             if jexc != 0 { break; }
-            if jt(jcond_N81891) {
+            if jt(jcond_N81894) {
                 var l_fileItem: i64 = l_extraFilesObject;
                 var l_fileName: i64 = jm_getName_0(l_fileItem);
                 if jexc != 0 { break; }
                 var l_size: i64 = /* junknown CONVERT */ jm_getSize_0(l_fileItem);
                 if jexc != 0 { break; }
-                HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+                HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem);
                 if jexc != 0 { break; }
-                let jcond_N82175: i64 = jb(jm_booleanValue_0(jm_isValid_2__hSL(this, l_fileName, l_size)) == 0);
+                let jcond_N82179: i64 = jb(jm_booleanValue_0(jm_isValid_2__hSL(this, l_fileName, l_size)) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N82175) {
+                if jt(jcond_N82179) {
                 } else {
                     jm_processFile_1__hO(this, l_fileItem);
                     if jexc != 0 { break; }
@@ -220,12 +227,12 @@ recursive fn UpdateFileValidationView__m_isValid_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_downloadableItemValidation: i64 = DownloadableItemValidation__new_1(UpdateFileValidationView__uget_downloadableItem(this));
             if jexc != 0 { break; }
-            let jcond_N83057: i64 = jb(jm_booleanValue_0(jm_isValid_0(l_downloadableItemValidation)) == 0);
+            let jcond_N83061: i64 = jb(jm_booleanValue_0(jm_isValid_0(l_downloadableItemValidation)) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N83057) {
-                let jcond_N83109: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N83061) {
+                let jcond_N83113: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N83109) {
+                if jt(jcond_N83113) {
                     jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_str("DownloadableItem is not valid"), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }
@@ -237,9 +244,9 @@ recursive fn UpdateFileValidationView__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N83304: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N83308: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N83304) {
+            if jt(jcond_N83308) {
                 jm_put_4__hSOSO(UpdateFileValidationView__uget_logUtil(this), jr_str("Exception in validation"), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -266,16 +273,16 @@ recursive fn UpdateFileValidationView__m_validationInfo_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_command: i64 = jm_get_1__hS(jm_getRequestHashMap_0(this), GLOBALS2__sget_ADMINCOMMAND());
             if jexc != 0 { break; }
-            let jcond_N83760: i64 = jb(jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command)) || jt(jb(jm_compareTo_1__hS(l_command, jgetf_UPDATE(UpdateFileValidationView__uget_commonStrings(this))) != 0)));
+            let jcond_N83764: i64 = jb(jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command)) || jt(jb(jm_compareTo_1__hS__xString(l_command, jgetf_UPDATE(UpdateFileValidationView__uget_commonStrings(this))) != 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N83760) {
+            if jt(jcond_N83764) {
                 if true { let jrv: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()); if jexc != 0 { break; } return jrv; }
             }
             if jt(jb(UpdateFileValidationView__uget_itemInterface(this) == 0)) {
                 var l_ITEM_NOT_FOUND: i64 = jr_str("Item Does Not Exist");
-                let jcond_N83983: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N83988: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N83983) {
+                if jt(jcond_N83988) {
                     jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), l_ITEM_NOT_FOUND, this, jr_str("validationInfo()"));
                     if jexc != 0 { break; }
                 }
@@ -283,9 +290,9 @@ recursive fn UpdateFileValidationView__m_validationInfo_0(this: i64) -> i64 {
             }
             var l_basicItemValidation: i64 = BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this));
             if jexc != 0 { break; }
-            let jcond_N84179: i64 = jb(jm_booleanValue_0(jm_isValid_0(l_basicItemValidation)) == 0);
+            let jcond_N84184: i64 = jb(jm_booleanValue_0(jm_isValid_0(l_basicItemValidation)) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N84179) {
+            if jt(jcond_N84184) {
                 jm_append_1__hS(l_stringBuffer, jm_validationInfo_0(l_basicItemValidation));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jr_str("<br/>"));
@@ -295,17 +302,17 @@ recursive fn UpdateFileValidationView__m_validationInfo_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_fullCategory: i64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), URLGLOBALS__s_getWebappPath_0()), jm_getCurrentHostNamePath_0(l_storeFrontInterface)), jm_getCategory_0(UpdateFileValidationView__uget_itemInterface(this))));
             if jexc != 0 { break; }
-            let jcond_N84545: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N84550: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N84545) {
+            if jt(jcond_N84550) {
                 jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_str("Category: "), l_fullCategory), this, jr_str("validationInfo()"));
                 if jexc != 0 { break; }
             }
             var l_categoryFile: i64 = AbFile__s_createAbFile_1__hS(l_fullCategory);
             if jexc != 0 { break; }
-            let jcond_N84736: i64 = jnot(jm_isDirectory_0(l_categoryFile));
+            let jcond_N84741: i64 = jnot(jm_isDirectory_0(l_categoryFile));
             if jexc != 0 { break; }
-            if jt(jcond_N84736) {
+            if jt(jcond_N84741) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Category "));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jm_getCategory_0(UpdateFileValidationView__uget_itemInterface(this)));
@@ -317,9 +324,9 @@ recursive fn UpdateFileValidationView__m_validationInfo_0(this: i64) -> i64 {
             }
             var l_downloadableFileObject: i64 = jm_get_1__hS(jm_getRequestHashMap_0(this), DownloadItemData__sget_FILE());
             if jexc != 0 { break; }
-            let jcond_N84991: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject);
+            let jcond_N84996: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject);
             if jexc != 0 { break; }
-            if jt(jcond_N84991) {
+            if jt(jcond_N84996) {
                 var l_fileItem: i64 = l_downloadableFileObject;
                 var l_fileName: i64 = jm_getName_0(l_fileItem);
                 if jexc != 0 { break; }
@@ -335,9 +342,9 @@ recursive fn UpdateFileValidationView__m_validationInfo_0(this: i64) -> i64 {
             }
             var l_licenseFileObject: i64 = jm_get_1__hS(jm_getRequestHashMap_0(this), DownloadItemData__sget_LICENSE_FILE());
             if jexc != 0 { break; }
-            let jcond_N85381: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject);
+            let jcond_N85386: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject);
             if jexc != 0 { break; }
-            if jt(jcond_N85381) {
+            if jt(jcond_N85386) {
                 var l_fileItem: i64 = l_licenseFileObject;
                 var l_fileName: i64 = jm_getName_0(l_fileItem);
                 if jexc != 0 { break; }
@@ -349,9 +356,9 @@ recursive fn UpdateFileValidationView__m_validationInfo_0(this: i64) -> i64 {
             }
             var l_extraFilesObject: i64 = jm_get_1__hS(jm_getRequestHashMap_0(this), DownloadItemData__sget_EXTRA_FILES());
             if jexc != 0 { break; }
-            let jcond_N85705: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject);
+            let jcond_N85710: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject);
             if jexc != 0 { break; }
-            if jt(jcond_N85705) {
+            if jt(jcond_N85710) {
                 var l_fileItem: i64 = l_extraFilesObject;
                 var l_fileName: i64 = jm_getName_0(l_fileItem);
                 if jexc != 0 { break; }
@@ -364,14 +371,14 @@ recursive fn UpdateFileValidationView__m_validationInfo_0(this: i64) -> i64 {
             if jt(jb(UpdateFileValidationView__uget_downloadableItem(this) != 0)) {
                 var l_downloadableItemValidation: i64 = DownloadableItemValidation__new_1(UpdateFileValidationView__uget_downloadableItem(this));
                 if jexc != 0 { break; }
-                let jcond_N86046: i64 = jb(jm_booleanValue_0(jm_isValid_0(l_downloadableItemValidation)) == 0);
+                let jcond_N86051: i64 = jb(jm_booleanValue_0(jm_isValid_0(l_downloadableItemValidation)) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N86046) {
+                if jt(jcond_N86051) {
                     var l_log: i64 = jm_validationInfo_0(l_downloadableItemValidation);
                     if jexc != 0 { break; }
-                    let jcond_N86155: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N86160: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N86155) {
+                    if jt(jcond_N86160) {
                         jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), l_log, this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                     }
@@ -387,9 +394,9 @@ recursive fn UpdateFileValidationView__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N86400: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N86405: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N86400) {
+            if jt(jcond_N86405) {
                 jm_put_4__hSOSO(UpdateFileValidationView__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -404,18 +411,18 @@ recursive fn UpdateFileValidationView__m_isValid_2__pSL(this: i64, p_fileName: i
     var l_size: i64 = p_size;
         var l_fileData: i64 = FileData__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N86634: i64 = jb(l_size > jgetf_MINDOWNLOADABLEFILESIZE(l_fileData));
+        let jcond_N86639: i64 = jb(l_size > jgetf_MINDOWNLOADABLEFILESIZE(l_fileData));
         if jexc != 0 { return 0; }
-        if jt(jcond_N86634) {
-            let jcond_N87043: i64 = jb(l_size < jgetf_MAXDOWNLOADABLEFILESIZE(l_fileData));
+        if jt(jcond_N86639) {
+            let jcond_N87048: i64 = jb(l_size < jgetf_MAXDOWNLOADABLEFILESIZE(l_fileData));
             if jexc != 0 { return 0; }
-            if jt(jcond_N87043) {
-                let jcond_N87452: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)));
+            if jt(jcond_N87048) {
+                let jcond_N87457: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N87452) {
-                    let jcond_N87549: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                if jt(jcond_N87457) {
+                    let jcond_N87554: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { return 0; }
-                    if jt(jcond_N87549) {
+                    if jt(jcond_N87554) {
                         var l_stringBuffer: i64 = StringMaker__new_0();
                         if jexc != 0 { return 0; }
                         jm_append_1__hS(l_stringBuffer, jr_str("File name is not valid: "));
@@ -429,9 +436,9 @@ recursive fn UpdateFileValidationView__m_isValid_2__pSL(this: i64, p_fileName: i
                 } else {
                 }
             } else {
-                let jcond_N87086: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N87091: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N87086) {
+                if jt(jcond_N87091) {
                     var l_stringBuffer: i64 = StringMaker__new_0();
                     if jexc != 0 { return 0; }
                     jm_append_1__hS(l_stringBuffer, jr_str("File Size To Large: "));
@@ -448,9 +455,9 @@ recursive fn UpdateFileValidationView__m_isValid_2__pSL(this: i64, p_fileName: i
                 return Boolean__s_valueOf_1(0);
             }
         } else {
-            let jcond_N86677: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N86682: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N86677) {
+            if jt(jcond_N86682) {
                 var l_stringBuffer: i64 = StringMaker__new_0();
                 if jexc != 0 { return 0; }
                 jm_append_1__hS(l_stringBuffer, jr_str("File Size To Small: "));
@@ -476,15 +483,15 @@ recursive fn UpdateFileValidationView__m_validationInfo_3__pOSL(this: i64, p_str
     var l_size: i64 = p_size;
         var l_fileData: i64 = FileData__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N87986: i64 = jb(l_size > jgetf_MINDOWNLOADABLEFILESIZE(l_fileData));
+        let jcond_N87991: i64 = jb(l_size > jgetf_MINDOWNLOADABLEFILESIZE(l_fileData));
         if jexc != 0 { return 0; }
-        if jt(jcond_N87986) {
-            let jcond_N88029: i64 = jb(l_size < jgetf_MAXDOWNLOADABLEFILESIZE(l_fileData));
+        if jt(jcond_N87991) {
+            let jcond_N88034: i64 = jb(l_size < jgetf_MAXDOWNLOADABLEFILESIZE(l_fileData));
             if jexc != 0 { return 0; }
-            if jt(jcond_N88029) {
-                let jcond_N88264: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)));
+            if jt(jcond_N88034) {
+                let jcond_N88269: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N88264) {
+                if jt(jcond_N88269) {
                     jm_append_1__hS(l_stringBuffer, jr_str("File Name must be more than "));
                     if jexc != 0 { return 0; }
                     jm_appendint_1__hI(l_stringBuffer, jgetf_MINLEN(l_fileData));

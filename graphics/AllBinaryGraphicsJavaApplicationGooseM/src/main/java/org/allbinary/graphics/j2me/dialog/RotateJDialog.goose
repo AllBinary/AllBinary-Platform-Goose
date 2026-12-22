@@ -19,8 +19,15 @@
 // jfield RotateJDialog logUtil hashMap angleIncrementJTextField jButton1 jLabel1 jLabel2 jPanel1 totalRotationJTextField
 var RotateJDialog__sinit: i64 = 0;
 recursive fn RotateJDialog__clinit() -> i64 {
-    if jexc != 0 || RotateJDialog__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RotateJDialog__sinit == 2 { return jr_noClassDef("RotateJDialog"); }
+    if RotateJDialog__sinit != 0 { return 0; }
     RotateJDialog__sinit = 1;
+    RotateJDialog__clinitBody();
+    if jexc != 0 { RotateJDialog__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RotateJDialog__clinitBody() -> i64 {
     JDialog__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -94,7 +101,7 @@ recursive fn RotateJDialog__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setHorizontalGroup_1__hO(l_layout, jm_addComponent_5__hOOIII(jm_addGroup_1__hO(jm_createParallelGroup_1__hO(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hO(jm_addPreferredGap_1__hO(jm_addGroup_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hO(l_layout, jgetf_TRAILING(GroupLayout__sget_Alignment())), RotateJDialog__uget_jLabel1(this)), RotateJDialog__uget_jLabel2(this))), jgetf_UNRELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_5__hOOIII(jm_addComponent_5__hOOIII(jm_createParallelGroup_1__hO(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), RotateJDialog__uget_totalRotationJTextField(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 31, Short__sget_MAX_VALUE()), RotateJDialog__uget_angleIncrementJTextField(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_PREFERRED_SIZE(), 31, GroupLayout__sget_PREFERRED_SIZE())))), RotateJDialog__uget_jPanel1(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()));
         if jexc != 0 { return 0; }
-        jm_setVerticalGroup_1__hO(l_layout, jm_addGroup_1__hO(jm_createParallelGroup_1__hO(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addComponent_4__hOIII(jm_addPreferredGap_3__hOII(jm_addGroup_1__hO(jm_addPreferredGap_1__hO(jm_addGroup_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), jm_addComponent_1__hO(jm_addComponent_4__hOIII(jm_createParallelGroup_1__hO(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), RotateJDialog__uget_angleIncrementJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), RotateJDialog__uget_jLabel1(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_4__hOIII(jm_createParallelGroup_1__hO(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), RotateJDialog__uget_totalRotationJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), RotateJDialog__uget_jLabel2(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 16, Short__sget_MAX_VALUE()), RotateJDialog__uget_jPanel1(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()))));
+        jm_setVerticalGroup_1__hO(l_layout, jm_addGroup_1__hO(jm_createParallelGroup_1__hO(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addComponent_4__hOIII(jm_addPreferredGap_3__hOII__xComponentPlacement_int_int(jm_addGroup_1__hO(jm_addPreferredGap_1__hO(jm_addGroup_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), jm_addComponent_1__hO(jm_addComponent_4__hOIII(jm_createParallelGroup_1__hO(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), RotateJDialog__uget_angleIncrementJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), RotateJDialog__uget_jLabel1(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_4__hOIII(jm_createParallelGroup_1__hO(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), RotateJDialog__uget_totalRotationJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), RotateJDialog__uget_jLabel2(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 16, Short__sget_MAX_VALUE()), RotateJDialog__uget_jPanel1(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()))));
         if jexc != 0 { return 0; }
         RotateJDialog__u_pack_0(this);
         if jexc != 0 { return 0; }
@@ -104,9 +111,9 @@ recursive fn RotateJDialog__m_jButton1ActionPerformed_1__pO(this: i64, p_evt: i6
     if jexc != 0 { return 0; }
     var l_evt: i64 = p_evt;
         loop {
-            jm_put_2__hOO(RotateJDialog__uget_hashMap(this), Integer__s_valueOf_1__hI(0), Integer__s_valueOfString_1(jm_getText_0(RotateJDialog__uget_angleIncrementJTextField(this))));
+            jm_put_2__hOO(RotateJDialog__uget_hashMap(this), Integer__s_valueOf_1__hI__xint(0), Integer__s_valueOfString_1(jm_getText_0(RotateJDialog__uget_angleIncrementJTextField(this))));
             if jexc != 0 { break; }
-            jm_put_2__hOO(RotateJDialog__uget_hashMap(this), Integer__s_valueOf_1__hI(1), Integer__s_valueOfString_1(jm_getText_0(RotateJDialog__uget_totalRotationJTextField(this))));
+            jm_put_2__hOO(RotateJDialog__uget_hashMap(this), Integer__s_valueOf_1__hI__xint(1), Integer__s_valueOfString_1(jm_getText_0(RotateJDialog__uget_totalRotationJTextField(this))));
             if jexc != 0 { break; }
             jm_onHashMap_1__hO((jm_getParent_0(this)), RotateJDialog__uget_hashMap(this));
             if jexc != 0 { break; }

@@ -19,8 +19,15 @@
 // jfield LastKeyAIVisitor logUtil TRUE
 var LastKeyAIVisitor__sinit: i64 = 0;
 recursive fn LastKeyAIVisitor__clinit() -> i64 {
-    if jexc != 0 || LastKeyAIVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LastKeyAIVisitor__sinit == 2 { return jr_noClassDef("LastKeyAIVisitor"); }
+    if LastKeyAIVisitor__sinit != 0 { return 0; }
     LastKeyAIVisitor__sinit = 1;
+    LastKeyAIVisitor__clinitBody();
+    if jexc != 0 { LastKeyAIVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LastKeyAIVisitor__clinitBody() -> i64 {
     Visitor__clinit();
     if jexc != 0 { return 0; }
     return 0;

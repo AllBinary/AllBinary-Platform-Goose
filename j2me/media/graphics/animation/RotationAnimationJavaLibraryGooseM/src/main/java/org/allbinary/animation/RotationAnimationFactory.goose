@@ -19,8 +19,15 @@
 // jfield RotationAnimationFactory totalAngle angleIncrement
 var RotationAnimationFactory__sinit: i64 = 0;
 recursive fn RotationAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || RotationAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RotationAnimationFactory__sinit == 2 { return jr_noClassDef("RotationAnimationFactory"); }
+    if RotationAnimationFactory__sinit != 0 { return 0; }
     RotationAnimationFactory__sinit = 1;
+    RotationAnimationFactory__clinitBody();
+    if jexc != 0 { RotationAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RotationAnimationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

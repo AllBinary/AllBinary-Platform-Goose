@@ -21,8 +21,15 @@
 // jabstract MeteredGameObjectInterface isDropping_0
 var MeteredGameObjectInterface__sinit: i64 = 0;
 recursive fn MeteredGameObjectInterface__clinit() -> i64 {
-    if jexc != 0 || MeteredGameObjectInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MeteredGameObjectInterface__sinit == 2 { return jr_noClassDef("MeteredGameObjectInterface"); }
+    if MeteredGameObjectInterface__sinit != 0 { return 0; }
     MeteredGameObjectInterface__sinit = 1;
+    MeteredGameObjectInterface__clinitBody();
+    if jexc != 0 { MeteredGameObjectInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MeteredGameObjectInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -22,8 +22,15 @@ var SimpleFileUtil__sv_instance: i64 = 0;
 recursive fn SimpleFileUtil__sget_instance() -> i64 { SimpleFileUtil__clinit(); return SimpleFileUtil__sv_instance; }
 recursive fn SimpleFileUtil__sset_instance(v: i64) -> i64 { SimpleFileUtil__clinit(); if jexc != 0 { return 0; } SimpleFileUtil__sv_instance = v; return v; }
 recursive fn SimpleFileUtil__clinit() -> i64 {
-    if jexc != 0 || SimpleFileUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SimpleFileUtil__sinit == 2 { return jr_noClassDef("SimpleFileUtil"); }
+    if SimpleFileUtil__sinit != 0 { return 0; }
     SimpleFileUtil__sinit = 1;
+    SimpleFileUtil__clinitBody();
+    if jexc != 0 { SimpleFileUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SimpleFileUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = SimpleFileUtil__new_0(); if jexc != 0 { return 0; } SimpleFileUtil__sv_instance = jv; }

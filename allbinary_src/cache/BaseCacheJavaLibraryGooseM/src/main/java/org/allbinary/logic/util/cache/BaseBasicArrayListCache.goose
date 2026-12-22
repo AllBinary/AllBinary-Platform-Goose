@@ -19,8 +19,15 @@
 // jfield BaseBasicArrayListCache list
 var BaseBasicArrayListCache__sinit: i64 = 0;
 recursive fn BaseBasicArrayListCache__clinit() -> i64 {
-    if jexc != 0 || BaseBasicArrayListCache__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseBasicArrayListCache__sinit == 2 { return jr_noClassDef("BaseBasicArrayListCache"); }
+    if BaseBasicArrayListCache__sinit != 0 { return 0; }
     BaseBasicArrayListCache__sinit = 1;
+    BaseBasicArrayListCache__clinitBody();
+    if jexc != 0 { BaseBasicArrayListCache__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseBasicArrayListCache__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

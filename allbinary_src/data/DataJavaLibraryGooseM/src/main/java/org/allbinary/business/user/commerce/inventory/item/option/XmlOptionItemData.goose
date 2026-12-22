@@ -24,8 +24,15 @@ var XmlOptionItemData__sv_OPTION_XML_FILE: i64 = 0;
 recursive fn XmlOptionItemData__sget_OPTION_XML_FILE() -> i64 { XmlOptionItemData__clinit(); return XmlOptionItemData__sv_OPTION_XML_FILE; }
 recursive fn XmlOptionItemData__sset_OPTION_XML_FILE(v: i64) -> i64 { XmlOptionItemData__clinit(); if jexc != 0 { return 0; } XmlOptionItemData__sv_OPTION_XML_FILE = v; return v; }
 recursive fn XmlOptionItemData__clinit() -> i64 {
-    if jexc != 0 || XmlOptionItemData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if XmlOptionItemData__sinit == 2 { return jr_noClassDef("XmlOptionItemData"); }
+    if XmlOptionItemData__sinit != 0 { return 0; }
     XmlOptionItemData__sinit = 1;
+    XmlOptionItemData__clinitBody();
+    if jexc != 0 { XmlOptionItemData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn XmlOptionItemData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     XmlOptionItemData__sv_XML_FILE_STATUS = jr_str("XMLOPTIONITEM_XML_FILE_STATUS");

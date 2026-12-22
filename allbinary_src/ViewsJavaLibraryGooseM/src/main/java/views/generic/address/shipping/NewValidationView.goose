@@ -18,8 +18,15 @@
 // jclass NewValidationView extends ShippingAddressView implements ValidationComponentInterface
 var NewValidationView__sinit: i64 = 0;
 recursive fn NewValidationView__clinit() -> i64 {
-    if jexc != 0 || NewValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NewValidationView__sinit == 2 { return jr_noClassDef("NewValidationView"); }
+    if NewValidationView__sinit != 0 { return 0; }
     NewValidationView__sinit = 1;
+    NewValidationView__clinitBody();
+    if jexc != 0 { NewValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NewValidationView__clinitBody() -> i64 {
     ShippingAddressView__clinit();
     if jexc != 0 { return 0; }
     return 0;

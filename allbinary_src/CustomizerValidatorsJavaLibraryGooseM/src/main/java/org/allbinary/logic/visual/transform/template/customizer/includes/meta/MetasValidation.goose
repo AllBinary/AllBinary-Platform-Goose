@@ -19,8 +19,15 @@
 // jfield MetasValidation logUtil storeFrontInterface metaValidationVector
 var MetasValidation__sinit: i64 = 0;
 recursive fn MetasValidation__clinit() -> i64 {
-    if jexc != 0 || MetasValidation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MetasValidation__sinit == 2 { return jr_noClassDef("MetasValidation"); }
+    if MetasValidation__sinit != 0 { return 0; }
     MetasValidation__sinit = 1;
+    MetasValidation__clinitBody();
+    if jexc != 0 { MetasValidation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MetasValidation__clinitBody() -> i64 {
     Validation__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -94,9 +101,9 @@ recursive fn MetasValidation__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73929: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73951: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73929) {
+            if jt(jcond_N73951) {
                 jm_put_4__hSOSO(MetasValidation__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(MetasValidation__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -116,9 +123,9 @@ recursive fn MetasValidation__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74243: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74265: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74243) {
+            if jt(jcond_N74265) {
                 jm_put_4__hSOSO(MetasValidation__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -149,12 +156,12 @@ recursive fn MetasValidation__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N74784 = true;
+            var jfirst_N74806 = true;
             loop {
-                if !jfirst_N74784 {
+                if !jfirst_N74806 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N74784 = false;
+                jfirst_N74806 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_metaValidation: i64 = jr_aget(l_metaArray, l_i);
             if jexc != 0 { break; }

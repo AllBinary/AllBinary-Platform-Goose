@@ -19,8 +19,15 @@
 // jfield OscillateVelocityMovement oscillateMin oscillateMax oscillate oscillatePositive
 var OscillateVelocityMovement__sinit: i64 = 0;
 recursive fn OscillateVelocityMovement__clinit() -> i64 {
-    if jexc != 0 || OscillateVelocityMovement__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OscillateVelocityMovement__sinit == 2 { return jr_noClassDef("OscillateVelocityMovement"); }
+    if OscillateVelocityMovement__sinit != 0 { return 0; }
     OscillateVelocityMovement__sinit = 1;
+    OscillateVelocityMovement__clinitBody();
+    if jexc != 0 { OscillateVelocityMovement__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OscillateVelocityMovement__clinitBody() -> i64 {
     BasicConstantVelocityMovement__clinit();
     if jexc != 0 { return 0; }
     return 0;

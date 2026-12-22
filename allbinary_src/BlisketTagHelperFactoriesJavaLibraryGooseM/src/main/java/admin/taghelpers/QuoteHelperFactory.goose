@@ -19,8 +19,15 @@
 // jfield QuoteHelperFactory logUtil
 var QuoteHelperFactory__sinit: i64 = 0;
 recursive fn QuoteHelperFactory__clinit() -> i64 {
-    if jexc != 0 || QuoteHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if QuoteHelperFactory__sinit == 2 { return jr_noClassDef("QuoteHelperFactory"); }
+    if QuoteHelperFactory__sinit != 0 { return 0; }
     QuoteHelperFactory__sinit = 1;
+    QuoteHelperFactory__clinitBody();
+    if jexc != 0 { QuoteHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn QuoteHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass HighScoresCanvasNoInputProcessorFactory extends Object implements HighScoresCanvasInputProcessorFactoryInterface
 var HighScoresCanvasNoInputProcessorFactory__sinit: i64 = 0;
 recursive fn HighScoresCanvasNoInputProcessorFactory__clinit() -> i64 {
-    if jexc != 0 || HighScoresCanvasNoInputProcessorFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScoresCanvasNoInputProcessorFactory__sinit == 2 { return jr_noClassDef("HighScoresCanvasNoInputProcessorFactory"); }
+    if HighScoresCanvasNoInputProcessorFactory__sinit != 0 { return 0; }
     HighScoresCanvasNoInputProcessorFactory__sinit = 1;
+    HighScoresCanvasNoInputProcessorFactory__clinitBody();
+    if jexc != 0 { HighScoresCanvasNoInputProcessorFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScoresCanvasNoInputProcessorFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

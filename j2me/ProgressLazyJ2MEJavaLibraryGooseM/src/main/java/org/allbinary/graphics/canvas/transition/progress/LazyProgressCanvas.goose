@@ -18,8 +18,15 @@
 // jclass LazyProgressCanvas extends ProgressCanvas
 var LazyProgressCanvas__sinit: i64 = 0;
 recursive fn LazyProgressCanvas__clinit() -> i64 {
-    if jexc != 0 || LazyProgressCanvas__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LazyProgressCanvas__sinit == 2 { return jr_noClassDef("LazyProgressCanvas"); }
+    if LazyProgressCanvas__sinit != 0 { return 0; }
     LazyProgressCanvas__sinit = 1;
+    LazyProgressCanvas__clinitBody();
+    if jexc != 0 { LazyProgressCanvas__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LazyProgressCanvas__clinitBody() -> i64 {
     ProgressCanvas__clinit();
     if jexc != 0 { return 0; }
     return 0;

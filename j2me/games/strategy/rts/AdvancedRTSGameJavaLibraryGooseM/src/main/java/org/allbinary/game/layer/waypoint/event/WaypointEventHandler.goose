@@ -17,8 +17,15 @@
 // jclass WaypointEventHandler extends BasicEventHandler
 var WaypointEventHandler__sinit: i64 = 0;
 recursive fn WaypointEventHandler__clinit() -> i64 {
-    if jexc != 0 || WaypointEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WaypointEventHandler__sinit == 2 { return jr_noClassDef("WaypointEventHandler"); }
+    if WaypointEventHandler__sinit != 0 { return 0; }
     WaypointEventHandler__sinit = 1;
+    WaypointEventHandler__clinitBody();
+    if jexc != 0 { WaypointEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WaypointEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     return 0;

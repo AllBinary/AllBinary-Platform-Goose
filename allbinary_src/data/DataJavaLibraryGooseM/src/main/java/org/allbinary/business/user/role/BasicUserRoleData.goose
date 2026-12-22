@@ -21,8 +21,15 @@ var BasicUserRoleData__sv_NAME: i64 = 0;
 recursive fn BasicUserRoleData__sget_NAME() -> i64 { BasicUserRoleData__clinit(); return BasicUserRoleData__sv_NAME; }
 recursive fn BasicUserRoleData__sset_NAME(v: i64) -> i64 { BasicUserRoleData__clinit(); if jexc != 0 { return 0; } BasicUserRoleData__sv_NAME = v; return v; }
 recursive fn BasicUserRoleData__clinit() -> i64 {
-    if jexc != 0 || BasicUserRoleData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicUserRoleData__sinit == 2 { return jr_noClassDef("BasicUserRoleData"); }
+    if BasicUserRoleData__sinit != 0 { return 0; }
     BasicUserRoleData__sinit = 1;
+    BasicUserRoleData__clinitBody();
+    if jexc != 0 { BasicUserRoleData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicUserRoleData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     BasicUserRoleData__sv_NAME = jr_str("BASIC_USER_ROLE_NAME");

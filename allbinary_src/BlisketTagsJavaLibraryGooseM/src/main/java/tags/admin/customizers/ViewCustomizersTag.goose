@@ -18,8 +18,15 @@
 // jclass ViewCustomizersTag extends StoreValidationTransformTag
 var ViewCustomizersTag__sinit: i64 = 0;
 recursive fn ViewCustomizersTag__clinit() -> i64 {
-    if jexc != 0 || ViewCustomizersTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ViewCustomizersTag__sinit == 2 { return jr_noClassDef("ViewCustomizersTag"); }
+    if ViewCustomizersTag__sinit != 0 { return 0; }
     ViewCustomizersTag__sinit = 1;
+    ViewCustomizersTag__clinitBody();
+    if jexc != 0 { ViewCustomizersTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ViewCustomizersTag__clinitBody() -> i64 {
     StoreValidationTransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

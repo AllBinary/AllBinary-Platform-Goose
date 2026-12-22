@@ -19,8 +19,15 @@
 // jabstract IdentifierInterface getId_0
 var IdentifierInterface__sinit: i64 = 0;
 recursive fn IdentifierInterface__clinit() -> i64 {
-    if jexc != 0 || IdentifierInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if IdentifierInterface__sinit == 2 { return jr_noClassDef("IdentifierInterface"); }
+    if IdentifierInterface__sinit != 0 { return 0; }
     IdentifierInterface__sinit = 1;
+    IdentifierInterface__clinitBody();
+    if jexc != 0 { IdentifierInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn IdentifierInterface__clinitBody() -> i64 {
     return 0;
 }
 

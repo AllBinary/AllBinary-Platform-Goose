@@ -28,8 +28,15 @@ var RawKeyEventHandler__sv_LISTENER_LABEL: i64 = 0;
 recursive fn RawKeyEventHandler__sget_LISTENER_LABEL() -> i64 { RawKeyEventHandler__clinit(); return RawKeyEventHandler__sv_LISTENER_LABEL; }
 recursive fn RawKeyEventHandler__sset_LISTENER_LABEL(v: i64) -> i64 { RawKeyEventHandler__clinit(); if jexc != 0 { return 0; } RawKeyEventHandler__sv_LISTENER_LABEL = v; return v; }
 recursive fn RawKeyEventHandler__clinit() -> i64 {
-    if jexc != 0 || RawKeyEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RawKeyEventHandler__sinit == 2 { return jr_noClassDef("RawKeyEventHandler"); }
+    if RawKeyEventHandler__sinit != 0 { return 0; }
     RawKeyEventHandler__sinit = 1;
+    RawKeyEventHandler__clinitBody();
+    if jexc != 0 { RawKeyEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RawKeyEventHandler__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = RawKeyEventHandler__new_0(); if jexc != 0 { return 0; } RawKeyEventHandler__sv_instance = jv; }

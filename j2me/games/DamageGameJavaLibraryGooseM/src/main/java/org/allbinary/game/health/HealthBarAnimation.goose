@@ -19,8 +19,15 @@
 // jfield HealthBarAnimation basicColorFactory x2 thickness location allbinaryLayer
 var HealthBarAnimation__sinit: i64 = 0;
 recursive fn HealthBarAnimation__clinit() -> i64 {
-    if jexc != 0 || HealthBarAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HealthBarAnimation__sinit == 2 { return jr_noClassDef("HealthBarAnimation"); }
+    if HealthBarAnimation__sinit != 0 { return 0; }
     HealthBarAnimation__sinit = 1;
+    HealthBarAnimation__clinitBody();
+    if jexc != 0 { HealthBarAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HealthBarAnimation__clinitBody() -> i64 {
     Animation__clinit();
     if jexc != 0 { return 0; }
     return 0;

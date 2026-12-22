@@ -19,8 +19,15 @@
 // jfield ViewWrapper view
 var ViewWrapper__sinit: i64 = 0;
 recursive fn ViewWrapper__clinit() -> i64 {
-    if jexc != 0 || ViewWrapper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ViewWrapper__sinit == 2 { return jr_noClassDef("ViewWrapper"); }
+    if ViewWrapper__sinit != 0 { return 0; }
     ViewWrapper__sinit = 1;
+    ViewWrapper__clinitBody();
+    if jexc != 0 { ViewWrapper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ViewWrapper__clinitBody() -> i64 {
     BaseViewWrapper__clinit();
     if jexc != 0 { return 0; }
     return 0;

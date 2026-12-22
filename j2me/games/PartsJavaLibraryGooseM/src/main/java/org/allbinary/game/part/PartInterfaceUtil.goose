@@ -21,8 +21,15 @@ var PartInterfaceUtil__sv_SINGLETON: i64 = 0;
 recursive fn PartInterfaceUtil__sget_SINGLETON() -> i64 { PartInterfaceUtil__clinit(); return PartInterfaceUtil__sv_SINGLETON; }
 recursive fn PartInterfaceUtil__sset_SINGLETON(v: i64) -> i64 { PartInterfaceUtil__clinit(); if jexc != 0 { return 0; } PartInterfaceUtil__sv_SINGLETON = v; return v; }
 recursive fn PartInterfaceUtil__clinit() -> i64 {
-    if jexc != 0 || PartInterfaceUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PartInterfaceUtil__sinit == 2 { return jr_noClassDef("PartInterfaceUtil"); }
+    if PartInterfaceUtil__sinit != 0 { return 0; }
     PartInterfaceUtil__sinit = 1;
+    PartInterfaceUtil__clinitBody();
+    if jexc != 0 { PartInterfaceUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PartInterfaceUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jr_newArray(0); if jexc != 0 { return 0; } PartInterfaceUtil__sv_SINGLETON = jv; }

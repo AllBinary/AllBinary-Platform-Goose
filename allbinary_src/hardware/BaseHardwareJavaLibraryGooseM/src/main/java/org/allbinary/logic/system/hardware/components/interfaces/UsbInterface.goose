@@ -18,8 +18,15 @@
 // jinterface UsbInterface
 var UsbInterface__sinit: i64 = 0;
 recursive fn UsbInterface__clinit() -> i64 {
-    if jexc != 0 || UsbInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UsbInterface__sinit == 2 { return jr_noClassDef("UsbInterface"); }
+    if UsbInterface__sinit != 0 { return 0; }
     UsbInterface__sinit = 1;
+    UsbInterface__clinitBody();
+    if jexc != 0 { UsbInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UsbInterface__clinitBody() -> i64 {
     return 0;
 }
 

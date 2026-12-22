@@ -19,8 +19,15 @@
 // jfield CommandRunnable logUtil commonStrings commandFormInputProcessor command
 var CommandRunnable__sinit: i64 = 0;
 recursive fn CommandRunnable__clinit() -> i64 {
-    if jexc != 0 || CommandRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CommandRunnable__sinit == 2 { return jr_noClassDef("CommandRunnable"); }
+    if CommandRunnable__sinit != 0 { return 0; }
     CommandRunnable__sinit = 1;
+    CommandRunnable__clinitBody();
+    if jexc != 0 { CommandRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CommandRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

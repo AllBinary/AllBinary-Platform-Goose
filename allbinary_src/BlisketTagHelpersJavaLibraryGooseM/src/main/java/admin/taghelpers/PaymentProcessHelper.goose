@@ -19,8 +19,15 @@
 // jfield PaymentProcessHelper paymentProcessorComponent
 var PaymentProcessHelper__sinit: i64 = 0;
 recursive fn PaymentProcessHelper__clinit() -> i64 {
-    if jexc != 0 || PaymentProcessHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentProcessHelper__sinit == 2 { return jr_noClassDef("PaymentProcessHelper"); }
+    if PaymentProcessHelper__sinit != 0 { return 0; }
     PaymentProcessHelper__sinit = 1;
+    PaymentProcessHelper__clinitBody();
+    if jexc != 0 { PaymentProcessHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentProcessHelper__clinitBody() -> i64 {
     TagHelper__clinit();
     if jexc != 0 { return 0; }
     return 0;

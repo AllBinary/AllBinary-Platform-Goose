@@ -19,8 +19,15 @@
 // jfield PaymentTransactionHelper logUtil portion
 var PaymentTransactionHelper__sinit: i64 = 0;
 recursive fn PaymentTransactionHelper__clinit() -> i64 {
-    if jexc != 0 || PaymentTransactionHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentTransactionHelper__sinit == 2 { return jr_noClassDef("PaymentTransactionHelper"); }
+    if PaymentTransactionHelper__sinit != 0 { return 0; }
     PaymentTransactionHelper__sinit = 1;
+    PaymentTransactionHelper__clinitBody();
+    if jexc != 0 { PaymentTransactionHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentTransactionHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

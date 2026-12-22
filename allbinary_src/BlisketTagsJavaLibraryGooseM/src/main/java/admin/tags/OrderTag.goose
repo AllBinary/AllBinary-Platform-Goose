@@ -19,8 +19,15 @@
 // jfield OrderTag logUtil command storeName propertiesHashMap
 var OrderTag__sinit: i64 = 0;
 recursive fn OrderTag__clinit() -> i64 {
-    if jexc != 0 || OrderTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderTag__sinit == 2 { return jr_noClassDef("OrderTag"); }
+    if OrderTag__sinit != 0 { return 0; }
     OrderTag__sinit = 1;
+    OrderTag__clinitBody();
+    if jexc != 0 { OrderTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderTag__clinitBody() -> i64 {
     CustomTagSupport__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -82,9 +89,9 @@ recursive fn OrderTag__m_process_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to Process Order: ");
-            let jcond_N71945: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71967: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71945) {
+            if jt(jcond_N71967) {
                 jm_put_4__hSOSO(OrderTag__uget_logUtil(this), jgetf_EXCEPTION(OrderTag__uget_commonStrings(this)), this, jgetf_PROCESS(OrderTag__uget_commonStrings(this)), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -117,9 +124,9 @@ recursive fn OrderTag__m_setPaymentGateway_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to setPaymentGateway for Order");
-            let jcond_N72565: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72587: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72565) {
+            if jt(jcond_N72587) {
                 jm_put_4__hSOSO(OrderTag__uget_logUtil(this), jgetf_EXCEPTION(OrderTag__uget_commonStrings(this)), this, jr_str("setPaymentGateway()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -136,18 +143,18 @@ recursive fn OrderTag__m_doStartTag_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 jm_put_2__hSS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this));
                 if jexc != 0 { break; }
-                let jcond_N72957: i64 = jb(jm_compareTo_1__hS(OrderTag__uget_command(this), GLOBALS2__sget_PROCESS()) == 0);
+                let jcond_N72979: i64 = jb(jm_compareTo_1__hS__xString(OrderTag__uget_command(this), GLOBALS2__sget_PROCESS()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72957) {
+                if jt(jcond_N72979) {
                     jm_process_0(this);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N73015: i64 = jb(jm_compareTo_1__hS(OrderTag__uget_command(this), jm_toString_0(PaymentGatewayData__sget_NAME())) == 0);
+                let jcond_N73038: i64 = jb(jm_compareTo_1__hS__xString(OrderTag__uget_command(this), jm_toString_0(PaymentGatewayData__sget_NAME())) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N73015) {
-                    let jcond_N73090: i64 = jb(jm_booleanValue_0(jm_setPaymentGateway_0(this)) == 1);
+                if jt(jcond_N73038) {
+                    let jcond_N73114: i64 = jb(jm_booleanValue_0(jm_setPaymentGateway_0(this)) == 1);
                     if jexc != 0 { break; }
-                    if jt(jcond_N73090) {
+                    if jt(jcond_N73114) {
                         return /* junknown CONVERT */ TagSupport__sget_EVAL_BODY_INCLUDE();
                     }
                 }

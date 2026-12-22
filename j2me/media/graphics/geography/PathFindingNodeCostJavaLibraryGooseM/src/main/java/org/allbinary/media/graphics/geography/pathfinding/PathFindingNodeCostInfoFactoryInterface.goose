@@ -21,8 +21,15 @@
 // jabstract PathFindingNodeCostInfoFactoryInterface getTotalCost_2
 var PathFindingNodeCostInfoFactoryInterface__sinit: i64 = 0;
 recursive fn PathFindingNodeCostInfoFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || PathFindingNodeCostInfoFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PathFindingNodeCostInfoFactoryInterface__sinit == 2 { return jr_noClassDef("PathFindingNodeCostInfoFactoryInterface"); }
+    if PathFindingNodeCostInfoFactoryInterface__sinit != 0 { return 0; }
     PathFindingNodeCostInfoFactoryInterface__sinit = 1;
+    PathFindingNodeCostInfoFactoryInterface__clinitBody();
+    if jexc != 0 { PathFindingNodeCostInfoFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PathFindingNodeCostInfoFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

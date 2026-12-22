@@ -22,8 +22,15 @@ var GameCommandCanvas__sv_id: i64 = 0;
 recursive fn GameCommandCanvas__sget_id() -> i64 { GameCommandCanvas__clinit(); return GameCommandCanvas__sv_id; }
 recursive fn GameCommandCanvas__sset_id(v: i64) -> i64 { GameCommandCanvas__clinit(); if jexc != 0 { return 0; } GameCommandCanvas__sv_id = v; return v; }
 recursive fn GameCommandCanvas__clinit() -> i64 {
-    if jexc != 0 || GameCommandCanvas__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameCommandCanvas__sinit == 2 { return jr_noClassDef("GameCommandCanvas"); }
+    if GameCommandCanvas__sinit != 0 { return 0; }
     GameCommandCanvas__sinit = 1;
+    GameCommandCanvas__clinitBody();
+    if jexc != 0 { GameCommandCanvas__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameCommandCanvas__clinitBody() -> i64 {
     MyCanvas__clinit();
     if jexc != 0 { return 0; }
     GameCommandCanvas__sv_id = 0;
@@ -78,9 +85,9 @@ recursive fn GameCommandCanvas__init_4(this: i64, p_cmdListener: i64, p_name: i6
         if jexc != 0 { return 0; }
         jm_initCommands_1__hO(this, l_cmdListener);
         if jexc != 0 { return 0; }
-        let jcond_N86801: i64 = jb(l_cmdListener != NullCommandListener__sget_NULL_COMMAND_LISTENER());
+        let jcond_N86823: i64 = jb(l_cmdListener != NullCommandListener__sget_NULL_COMMAND_LISTENER());
         if jexc != 0 { return 0; }
-        if jt(jcond_N86801) {
+        if jt(jcond_N86823) {
             loop {
                 jm_initMenu_0(this);
                 if jexc != 0 { break; }
@@ -166,9 +173,9 @@ recursive fn GameCommandCanvas__m_initMenu_0(this: i64) -> i64 {
         var l_form: i64 = jm_createForm_0(this);
         if jexc != 0 { return 0; }
         GameCommandCanvas__uset_menuForm(this, l_form);
-        let jcond_N88471: i64 = jb(l_form != ScrollSelectionFormNoneFactory__s_getInstance_0());
+        let jcond_N88493: i64 = jb(l_form != ScrollSelectionFormNoneFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jcond_N88471) {
+        if jt(jcond_N88493) {
             jm_setMenuInputProcessor_1__hO(this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, l_form));
             if jexc != 0 { return 0; }
             GameCommandCanvas__uset_menuPaintable(this, FormPaintable__new_1(l_form));
@@ -292,9 +299,9 @@ recursive fn GameCommandCanvas__m_addGameKeyEvent_3__pIIZ(this: i64, p_keyCode: 
         loop {
             var l_gameKey: i64 = jm_getInstanceForCanvas_2__hOI(GameCommandCanvas__uget_inputToGameKeyMapping(this), this, l_keyCode);
             if jexc != 0 { break; }
-            let jcond_N91066: i64 = jb(l_gameKey != jgetf_NONE(GameCommandCanvas__uget_gameKeyFactory(this)));
+            let jcond_N91088: i64 = jb(l_gameKey != jgetf_NONE(GameCommandCanvas__uget_gameKeyFactory(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N91066) {
+            if jt(jcond_N91088) {
                 var l_gameKeyEvent: i64 = jm_getInstanceForInput_2__hOO(GameCommandCanvas__uget_gameKeyEventFactory(this), this, l_gameKey);
                 if jexc != 0 { break; }
                 jm_fireEvent_1__hO(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_gameKeyEvent);
@@ -324,9 +331,9 @@ recursive fn GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(this: i64, p_keyCod
         loop {
             var l_gameKey: i64 = jm_getInstanceForCanvas_2__hOI(GameCommandCanvas__uget_inputToGameKeyMapping(this), this, l_keyCode);
             if jexc != 0 { break; }
-            let jcond_N91732: i64 = jb(l_gameKey != jgetf_NONE(GameCommandCanvas__uget_gameKeyFactory(this)));
+            let jcond_N91754: i64 = jb(l_gameKey != jgetf_NONE(GameCommandCanvas__uget_gameKeyFactory(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N91732) {
+            if jt(jcond_N91754) {
                 var l_gameKeyEvent: i64 = jm_getInstanceForInput_2__hOO(GameCommandCanvas__uget_gameKeyEventFactory(this), this, l_gameKey);
                 if jexc != 0 { break; }
                 jm_fireEvent_1__hO(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_gameKeyEvent);

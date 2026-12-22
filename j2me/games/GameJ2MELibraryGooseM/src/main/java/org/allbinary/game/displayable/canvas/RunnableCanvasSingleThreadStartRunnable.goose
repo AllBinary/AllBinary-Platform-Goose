@@ -19,8 +19,15 @@
 // jfield RunnableCanvasSingleThreadStartRunnable logUtil runnableCanvas
 var RunnableCanvasSingleThreadStartRunnable__sinit: i64 = 0;
 recursive fn RunnableCanvasSingleThreadStartRunnable__clinit() -> i64 {
-    if jexc != 0 || RunnableCanvasSingleThreadStartRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RunnableCanvasSingleThreadStartRunnable__sinit == 2 { return jr_noClassDef("RunnableCanvasSingleThreadStartRunnable"); }
+    if RunnableCanvasSingleThreadStartRunnable__sinit != 0 { return 0; }
     RunnableCanvasSingleThreadStartRunnable__sinit = 1;
+    RunnableCanvasSingleThreadStartRunnable__clinitBody();
+    if jexc != 0 { RunnableCanvasSingleThreadStartRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RunnableCanvasSingleThreadStartRunnable__clinitBody() -> i64 {
     GameRunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;

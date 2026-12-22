@@ -5,8 +5,15 @@
 // jfield ObjectPermutationVisitor data stringBuilder
 var ObjectPermutationVisitor__sinit: i64 = 0;
 recursive fn ObjectPermutationVisitor__clinit() -> i64 {
-    if jexc != 0 || ObjectPermutationVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ObjectPermutationVisitor__sinit == 2 { return jr_noClassDef("ObjectPermutationVisitor"); }
+    if ObjectPermutationVisitor__sinit != 0 { return 0; }
     ObjectPermutationVisitor__sinit = 1;
+    ObjectPermutationVisitor__clinitBody();
+    if jexc != 0 { ObjectPermutationVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ObjectPermutationVisitor__clinitBody() -> i64 {
     Visitor__clinit();
     if jexc != 0 { return 0; }
     return 0;

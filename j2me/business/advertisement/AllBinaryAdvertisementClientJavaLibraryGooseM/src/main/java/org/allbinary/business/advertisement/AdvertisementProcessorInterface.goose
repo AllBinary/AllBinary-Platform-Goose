@@ -18,8 +18,15 @@
 // jclass AdvertisementProcessorInterface extends Object
 var AdvertisementProcessorInterface__sinit: i64 = 0;
 recursive fn AdvertisementProcessorInterface__clinit() -> i64 {
-    if jexc != 0 || AdvertisementProcessorInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementProcessorInterface__sinit == 2 { return jr_noClassDef("AdvertisementProcessorInterface"); }
+    if AdvertisementProcessorInterface__sinit != 0 { return 0; }
     AdvertisementProcessorInterface__sinit = 1;
+    AdvertisementProcessorInterface__clinitBody();
+    if jexc != 0 { AdvertisementProcessorInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementProcessorInterface__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

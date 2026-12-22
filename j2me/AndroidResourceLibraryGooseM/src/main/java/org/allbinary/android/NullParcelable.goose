@@ -21,8 +21,15 @@ var NullParcelable__sv_NULL_PARCELABLE: i64 = 0;
 recursive fn NullParcelable__sget_NULL_PARCELABLE() -> i64 { NullParcelable__clinit(); return NullParcelable__sv_NULL_PARCELABLE; }
 recursive fn NullParcelable__sset_NULL_PARCELABLE(v: i64) -> i64 { NullParcelable__clinit(); if jexc != 0 { return 0; } NullParcelable__sv_NULL_PARCELABLE = v; return v; }
 recursive fn NullParcelable__clinit() -> i64 {
-    if jexc != 0 || NullParcelable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullParcelable__sinit == 2 { return jr_noClassDef("NullParcelable"); }
+    if NullParcelable__sinit != 0 { return 0; }
     NullParcelable__sinit = 1;
+    NullParcelable__clinitBody();
+    if jexc != 0 { NullParcelable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullParcelable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullParcelable__new_0(); if jexc != 0 { return 0; } NullParcelable__sv_NULL_PARCELABLE = jv; }

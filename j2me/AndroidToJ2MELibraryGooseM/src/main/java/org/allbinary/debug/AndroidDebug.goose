@@ -19,8 +19,15 @@
 // jfield AndroidDebug startTime running bufferSize
 var AndroidDebug__sinit: i64 = 0;
 recursive fn AndroidDebug__clinit() -> i64 {
-    if jexc != 0 || AndroidDebug__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidDebug__sinit == 2 { return jr_noClassDef("AndroidDebug"); }
+    if AndroidDebug__sinit != 0 { return 0; }
     AndroidDebug__sinit = 1;
+    AndroidDebug__clinitBody();
+    if jexc != 0 { AndroidDebug__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidDebug__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

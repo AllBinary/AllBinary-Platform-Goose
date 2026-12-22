@@ -19,8 +19,15 @@
 // jfield GenericCssStyleValidation logUtil
 var GenericCssStyleValidation__sinit: i64 = 0;
 recursive fn GenericCssStyleValidation__clinit() -> i64 {
-    if jexc != 0 || GenericCssStyleValidation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericCssStyleValidation__sinit == 2 { return jr_noClassDef("GenericCssStyleValidation"); }
+    if GenericCssStyleValidation__sinit != 0 { return 0; }
     GenericCssStyleValidation__sinit = 1;
+    GenericCssStyleValidation__clinitBody();
+    if jexc != 0 { GenericCssStyleValidation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericCssStyleValidation__clinitBody() -> i64 {
     Validation__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -158,7 +165,7 @@ recursive fn GenericCssStyleValidation__m_toValidationInfoNode_1__pO(this: i64, 
 recursive fn GenericCssStyleValidation__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(BodyData__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(BodyData__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

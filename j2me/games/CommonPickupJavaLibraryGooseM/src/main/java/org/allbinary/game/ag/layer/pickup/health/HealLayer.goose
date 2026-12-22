@@ -18,8 +18,15 @@
 // jclass HealLayer extends AllBinaryLayer implements HealthVisitorInterface
 var HealLayer__sinit: i64 = 0;
 recursive fn HealLayer__clinit() -> i64 {
-    if jexc != 0 || HealLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HealLayer__sinit == 2 { return jr_noClassDef("HealLayer"); }
+    if HealLayer__sinit != 0 { return 0; }
     HealLayer__sinit = 1;
+    HealLayer__clinitBody();
+    if jexc != 0 { HealLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HealLayer__clinitBody() -> i64 {
     AllBinaryLayer__clinit();
     if jexc != 0 { return 0; }
     return 0;

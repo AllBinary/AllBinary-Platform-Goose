@@ -19,8 +19,15 @@
 // jabstract StoreWorkFlowInterface getStoreName_0
 var StoreWorkFlowInterface__sinit: i64 = 0;
 recursive fn StoreWorkFlowInterface__clinit() -> i64 {
-    if jexc != 0 || StoreWorkFlowInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreWorkFlowInterface__sinit == 2 { return jr_noClassDef("StoreWorkFlowInterface"); }
+    if StoreWorkFlowInterface__sinit != 0 { return 0; }
     StoreWorkFlowInterface__sinit = 1;
+    StoreWorkFlowInterface__clinitBody();
+    if jexc != 0 { StoreWorkFlowInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreWorkFlowInterface__clinitBody() -> i64 {
     return 0;
 }
 

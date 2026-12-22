@@ -19,8 +19,15 @@
 // jfield HighScoresHelper circularIndexUtil lastIndex
 var HighScoresHelper__sinit: i64 = 0;
 recursive fn HighScoresHelper__clinit() -> i64 {
-    if jexc != 0 || HighScoresHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScoresHelper__sinit == 2 { return jr_noClassDef("HighScoresHelper"); }
+    if HighScoresHelper__sinit != 0 { return 0; }
     HighScoresHelper__sinit = 1;
+    HighScoresHelper__clinitBody();
+    if jexc != 0 { HighScoresHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScoresHelper__clinitBody() -> i64 {
     HighScoresHelperBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

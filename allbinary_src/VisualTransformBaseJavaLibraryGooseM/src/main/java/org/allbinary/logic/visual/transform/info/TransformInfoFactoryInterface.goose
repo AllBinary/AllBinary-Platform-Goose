@@ -19,8 +19,15 @@
 // jabstract TransformInfoFactoryInterface getInstance_3
 var TransformInfoFactoryInterface__sinit: i64 = 0;
 recursive fn TransformInfoFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || TransformInfoFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoFactoryInterface__sinit == 2 { return jr_noClassDef("TransformInfoFactoryInterface"); }
+    if TransformInfoFactoryInterface__sinit != 0 { return 0; }
     TransformInfoFactoryInterface__sinit = 1;
+    TransformInfoFactoryInterface__clinitBody();
+    if jexc != 0 { TransformInfoFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

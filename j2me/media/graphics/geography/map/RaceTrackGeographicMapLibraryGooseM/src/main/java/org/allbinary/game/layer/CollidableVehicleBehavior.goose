@@ -19,8 +19,15 @@
 // jfield CollidableVehicleBehavior totalImpactVelocity halfImpactVelocityX halfImpactVelocityY
 var CollidableVehicleBehavior__sinit: i64 = 0;
 recursive fn CollidableVehicleBehavior__clinit() -> i64 {
-    if jexc != 0 || CollidableVehicleBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableVehicleBehavior__sinit == 2 { return jr_noClassDef("CollidableVehicleBehavior"); }
+    if CollidableVehicleBehavior__sinit != 0 { return 0; }
     CollidableVehicleBehavior__sinit = 1;
+    CollidableVehicleBehavior__clinitBody();
+    if jexc != 0 { CollidableVehicleBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableVehicleBehavior__clinitBody() -> i64 {
     CollidableDestroyableDamageableBehavior__clinit();
     if jexc != 0 { return 0; }
     return 0;

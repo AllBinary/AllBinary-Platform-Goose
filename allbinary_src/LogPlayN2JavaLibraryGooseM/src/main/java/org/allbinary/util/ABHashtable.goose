@@ -18,8 +18,15 @@
 // jclass ABHashtable extends Hashtable
 var ABHashtable__sinit: i64 = 0;
 recursive fn ABHashtable__clinit() -> i64 {
-    if jexc != 0 || ABHashtable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ABHashtable__sinit == 2 { return jr_noClassDef("ABHashtable"); }
+    if ABHashtable__sinit != 0 { return 0; }
     ABHashtable__sinit = 1;
+    ABHashtable__clinitBody();
+    if jexc != 0 { ABHashtable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ABHashtable__clinitBody() -> i64 {
     Hashtable__clinit();
     if jexc != 0 { return 0; }
     return 0;

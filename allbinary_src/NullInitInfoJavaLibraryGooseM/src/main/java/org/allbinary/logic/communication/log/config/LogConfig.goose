@@ -19,8 +19,15 @@
 // jfield LogConfig isEnabled name description path fileName
 var LogConfig__sinit: i64 = 0;
 recursive fn LogConfig__clinit() -> i64 {
-    if jexc != 0 || LogConfig__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogConfig__sinit == 2 { return jr_noClassDef("LogConfig"); }
+    if LogConfig__sinit != 0 { return 0; }
     LogConfig__sinit = 1;
+    LogConfig__clinitBody();
+    if jexc != 0 { LogConfig__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogConfig__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

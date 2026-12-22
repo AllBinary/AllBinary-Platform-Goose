@@ -19,8 +19,15 @@
 // jfield DownloadItemsHelper logUtil portion
 var DownloadItemsHelper__sinit: i64 = 0;
 recursive fn DownloadItemsHelper__clinit() -> i64 {
-    if jexc != 0 || DownloadItemsHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DownloadItemsHelper__sinit == 2 { return jr_noClassDef("DownloadItemsHelper"); }
+    if DownloadItemsHelper__sinit != 0 { return 0; }
     DownloadItemsHelper__sinit = 1;
+    DownloadItemsHelper__clinitBody();
+    if jexc != 0 { DownloadItemsHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DownloadItemsHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

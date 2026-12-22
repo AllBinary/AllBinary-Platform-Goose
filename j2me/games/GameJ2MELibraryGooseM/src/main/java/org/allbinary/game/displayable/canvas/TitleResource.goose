@@ -21,8 +21,15 @@ var TitleResource__sv_RESOURCE_TITLE: i64 = 0;
 recursive fn TitleResource__sget_RESOURCE_TITLE() -> i64 { TitleResource__clinit(); return TitleResource__sv_RESOURCE_TITLE; }
 recursive fn TitleResource__sset_RESOURCE_TITLE(v: i64) -> i64 { TitleResource__clinit(); if jexc != 0 { return 0; } TitleResource__sv_RESOURCE_TITLE = v; return v; }
 recursive fn TitleResource__clinit() -> i64 {
-    if jexc != 0 || TitleResource__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TitleResource__sinit == 2 { return jr_noClassDef("TitleResource"); }
+    if TitleResource__sinit != 0 { return 0; }
     TitleResource__sinit = 1;
+    TitleResource__clinitBody();
+    if jexc != 0 { TitleResource__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TitleResource__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     TitleResource__sv_RESOURCE_TITLE = jr_str("/title_sprite_100_by_100.png");

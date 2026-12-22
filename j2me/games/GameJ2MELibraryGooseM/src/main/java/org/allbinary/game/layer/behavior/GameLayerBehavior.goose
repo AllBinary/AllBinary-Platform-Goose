@@ -18,8 +18,15 @@
 // jclass GameLayerBehavior extends Object
 var GameLayerBehavior__sinit: i64 = 0;
 recursive fn GameLayerBehavior__clinit() -> i64 {
-    if jexc != 0 || GameLayerBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameLayerBehavior__sinit == 2 { return jr_noClassDef("GameLayerBehavior"); }
+    if GameLayerBehavior__sinit != 0 { return 0; }
     GameLayerBehavior__sinit = 1;
+    GameLayerBehavior__clinitBody();
+    if jexc != 0 { GameLayerBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameLayerBehavior__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass SelectNewValidationView extends HttpStoreComponentView implements ValidationComponentInterface
 var SelectNewValidationView__sinit: i64 = 0;
 recursive fn SelectNewValidationView__clinit() -> i64 {
-    if jexc != 0 || SelectNewValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SelectNewValidationView__sinit == 2 { return jr_noClassDef("SelectNewValidationView"); }
+    if SelectNewValidationView__sinit != 0 { return 0; }
     SelectNewValidationView__sinit = 1;
+    SelectNewValidationView__clinitBody();
+    if jexc != 0 { SelectNewValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SelectNewValidationView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

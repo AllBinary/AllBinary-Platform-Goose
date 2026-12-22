@@ -22,8 +22,15 @@ var TransformsGeneratorUtil__sv_instance: i64 = 0;
 recursive fn TransformsGeneratorUtil__sget_instance() -> i64 { TransformsGeneratorUtil__clinit(); return TransformsGeneratorUtil__sv_instance; }
 recursive fn TransformsGeneratorUtil__sset_instance(v: i64) -> i64 { TransformsGeneratorUtil__clinit(); if jexc != 0 { return 0; } TransformsGeneratorUtil__sv_instance = v; return v; }
 recursive fn TransformsGeneratorUtil__clinit() -> i64 {
-    if jexc != 0 || TransformsGeneratorUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformsGeneratorUtil__sinit == 2 { return jr_noClassDef("TransformsGeneratorUtil"); }
+    if TransformsGeneratorUtil__sinit != 0 { return 0; }
     TransformsGeneratorUtil__sinit = 1;
+    TransformsGeneratorUtil__clinitBody();
+    if jexc != 0 { TransformsGeneratorUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformsGeneratorUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TransformsGeneratorUtil__new_0(); if jexc != 0 { return 0; } TransformsGeneratorUtil__sv_instance = jv; }
@@ -129,14 +136,14 @@ recursive fn TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pO
                 if !jt(jb(l_index < l_size)) { break; }
             var l_transformInfoObjectConfigComponent: i64 = jm_get_1__hI(l_transformInfoObjectConfigComponentVector, l_index);
             if jexc != 0 { break; }
-            jm_generate_3__hOOO(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_transformInfoObjectConfigComponent, l_transformInfoInterface);
+            jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_transformInfoObjectConfigComponent, l_transformInfoInterface);
             if jexc != 0 { break; }
             }
         }
         if jexc != 0 { return 0; }
-        let jcond_N71114: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N71115: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71114) {
+        if jt(jcond_N71115) {
             jm_putF_3__hSOS(TransformsGeneratorUtil__uget_logUtil(this), jr_concat(jr_str("Done Group: "), l_group), this, jr_str("generateComponentsFromObjectConfig()"));
             if jexc != 0 { return 0; }
         }

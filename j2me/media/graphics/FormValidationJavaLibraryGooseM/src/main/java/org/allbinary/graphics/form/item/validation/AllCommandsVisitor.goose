@@ -18,8 +18,15 @@
 // jclass AllCommandsVisitor extends Visitor
 var AllCommandsVisitor__sinit: i64 = 0;
 recursive fn AllCommandsVisitor__clinit() -> i64 {
-    if jexc != 0 || AllCommandsVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllCommandsVisitor__sinit == 2 { return jr_noClassDef("AllCommandsVisitor"); }
+    if AllCommandsVisitor__sinit != 0 { return 0; }
     AllCommandsVisitor__sinit = 1;
+    AllCommandsVisitor__clinitBody();
+    if jexc != 0 { AllCommandsVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllCommandsVisitor__clinitBody() -> i64 {
     Visitor__clinit();
     if jexc != 0 { return 0; }
     return 0;

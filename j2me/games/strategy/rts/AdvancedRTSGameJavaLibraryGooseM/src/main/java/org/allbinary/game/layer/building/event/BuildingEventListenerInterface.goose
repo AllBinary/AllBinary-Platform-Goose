@@ -18,8 +18,15 @@
 // jabstract BuildingEventListenerInterface onBuildingEvent_1
 var BuildingEventListenerInterface__sinit: i64 = 0;
 recursive fn BuildingEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || BuildingEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BuildingEventListenerInterface__sinit == 2 { return jr_noClassDef("BuildingEventListenerInterface"); }
+    if BuildingEventListenerInterface__sinit != 0 { return 0; }
     BuildingEventListenerInterface__sinit = 1;
+    BuildingEventListenerInterface__clinitBody();
+    if jexc != 0 { BuildingEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BuildingEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

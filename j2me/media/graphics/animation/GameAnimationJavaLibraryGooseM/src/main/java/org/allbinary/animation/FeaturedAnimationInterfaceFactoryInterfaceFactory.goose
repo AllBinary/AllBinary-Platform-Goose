@@ -21,8 +21,15 @@ var FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE: i64 = 0;
 recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__sget_INSTANCE() -> i64 { FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit(); return FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE; }
 recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__sset_INSTANCE(v: i64) -> i64 { FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit(); if jexc != 0 { return 0; } FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE = v; return v; }
 recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit == 2 { return jr_noClassDef("FeaturedAnimationInterfaceFactoryInterfaceFactory"); }
+    if FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit != 0 { return 0; }
     FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit = 1;
+    FeaturedAnimationInterfaceFactoryInterfaceFactory__clinitBody();
+    if jexc != 0 { FeaturedAnimationInterfaceFactoryInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FeaturedAnimationInterfaceFactoryInterfaceFactory__clinitBody() -> i64 {
     FeaturedResourceFactory__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = FeaturedAnimationInterfaceFactoryInterfaceFactory__new_0(); if jexc != 0 { return 0; } FeaturedAnimationInterfaceFactoryInterfaceFactory__sv_INSTANCE = jv; }

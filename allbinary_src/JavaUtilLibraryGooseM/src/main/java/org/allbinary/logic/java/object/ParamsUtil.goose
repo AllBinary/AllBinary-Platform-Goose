@@ -18,8 +18,15 @@
 // jclass ParamsUtil extends Object
 var ParamsUtil__sinit: i64 = 0;
 recursive fn ParamsUtil__clinit() -> i64 {
-    if jexc != 0 || ParamsUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ParamsUtil__sinit == 2 { return jr_noClassDef("ParamsUtil"); }
+    if ParamsUtil__sinit != 0 { return 0; }
     ParamsUtil__sinit = 1;
+    ParamsUtil__clinitBody();
+    if jexc != 0 { ParamsUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ParamsUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

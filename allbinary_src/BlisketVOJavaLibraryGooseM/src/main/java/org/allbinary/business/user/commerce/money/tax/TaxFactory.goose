@@ -22,8 +22,15 @@ var TaxFactory__sv_instance: i64 = 0;
 recursive fn TaxFactory__sget_instance() -> i64 { TaxFactory__clinit(); return TaxFactory__sv_instance; }
 recursive fn TaxFactory__sset_instance(v: i64) -> i64 { TaxFactory__clinit(); if jexc != 0 { return 0; } TaxFactory__sv_instance = v; return v; }
 recursive fn TaxFactory__clinit() -> i64 {
-    if jexc != 0 || TaxFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TaxFactory__sinit == 2 { return jr_noClassDef("TaxFactory"); }
+    if TaxFactory__sinit != 0 { return 0; }
     TaxFactory__sinit = 1;
+    TaxFactory__clinitBody();
+    if jexc != 0 { TaxFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TaxFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TaxFactory__new_0(); if jexc != 0 { return 0; } TaxFactory__sv_instance = jv; }
@@ -87,19 +94,19 @@ recursive fn TaxFactory__m_getInstance_2__pOO(this: i64, p_abeClientInformation:
         if jexc != 0 { return 0; }
         var l_data: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(l_transformInfoObjectConfigData)), l_abPath);
         if jexc != 0 { return 0; }
-        var l_document: i64 = DomDocumentHelper__s_create_1__hS(l_data);
+        var l_document: i64 = DomDocumentHelper__s_create_1__hS__xString(l_data);
         if jexc != 0 { return 0; }
         var l_taxNameNodeList: i64 = jm_getElementsByTagName_1__hS(l_document, TaxData__sget_NAME());
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74328 = true;
+            var jfirst_N74329 = true;
             loop {
-                if !jfirst_N74328 {
+                if !jfirst_N74329 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74328 = false;
-                let jcond_N75030: i64 = jb(l_index < jm_getLength_0(l_taxNameNodeList)); if jexc != 0 || !jt(jcond_N75030) { break; }
+                jfirst_N74329 = false;
+                let jcond_N75031: i64 = jb(l_index < jm_getLength_0(l_taxNameNodeList)); if jexc != 0 || !jt(jcond_N75031) { break; }
             var l_node: i64 = jm_item_1__hI(l_taxNameNodeList, l_index);
             if jexc != 0 { break; }
             var l_nodeList: i64 = jm_getChildNodes_0(l_node);
@@ -112,17 +119,17 @@ recursive fn TaxFactory__m_getInstance_2__pOO(this: i64, p_abeClientInformation:
                     if jexc != 0 { break; }
                     return jm_getInstance_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className);
                 } else {
-                    let jcond_N74746: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N74747: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N74746) {
+                    if jt(jcond_N74747) {
                         jm_putF_3__hSOS(TaxFactory__uget_logUtil(this), jr_str("Class Node Null"), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this)));
                         if jexc != 0 { break; }
                     }
                 }
             } else {
-                let jcond_N74493: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N74494: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N74493) {
+                if jt(jcond_N74494) {
                     jm_putF_3__hSOS(TaxFactory__uget_logUtil(this), jr_str("Tax Name Node Node Children"), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this)));
                     if jexc != 0 { break; }
                 }

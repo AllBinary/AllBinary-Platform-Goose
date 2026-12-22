@@ -18,8 +18,15 @@
 // jclass SimultaneousCompoundRotationAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
 var SimultaneousCompoundRotationAnimationInterfaceFactory__sinit: i64 = 0;
 recursive fn SimultaneousCompoundRotationAnimationInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || SimultaneousCompoundRotationAnimationInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SimultaneousCompoundRotationAnimationInterfaceFactory__sinit == 2 { return jr_noClassDef("SimultaneousCompoundRotationAnimationInterfaceFactory"); }
+    if SimultaneousCompoundRotationAnimationInterfaceFactory__sinit != 0 { return 0; }
     SimultaneousCompoundRotationAnimationInterfaceFactory__sinit = 1;
+    SimultaneousCompoundRotationAnimationInterfaceFactory__clinitBody();
+    if jexc != 0 { SimultaneousCompoundRotationAnimationInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SimultaneousCompoundRotationAnimationInterfaceFactory__clinitBody() -> i64 {
     CompoundAnimationInterfaceFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

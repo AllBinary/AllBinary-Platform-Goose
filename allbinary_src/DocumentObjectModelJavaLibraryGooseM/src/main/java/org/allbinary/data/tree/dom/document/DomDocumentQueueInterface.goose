@@ -20,8 +20,15 @@
 // jabstract DomDocumentQueueInterface remove_0
 var DomDocumentQueueInterface__sinit: i64 = 0;
 recursive fn DomDocumentQueueInterface__clinit() -> i64 {
-    if jexc != 0 || DomDocumentQueueInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DomDocumentQueueInterface__sinit == 2 { return jr_noClassDef("DomDocumentQueueInterface"); }
+    if DomDocumentQueueInterface__sinit != 0 { return 0; }
     DomDocumentQueueInterface__sinit = 1;
+    DomDocumentQueueInterface__clinitBody();
+    if jexc != 0 { DomDocumentQueueInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DomDocumentQueueInterface__clinitBody() -> i64 {
     return 0;
 }
 

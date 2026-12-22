@@ -19,8 +19,15 @@
 // jfield NoButtonsBuilder logUtil
 var NoButtonsBuilder__sinit: i64 = 0;
 recursive fn NoButtonsBuilder__clinit() -> i64 {
-    if jexc != 0 || NoButtonsBuilder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoButtonsBuilder__sinit == 2 { return jr_noClassDef("NoButtonsBuilder"); }
+    if NoButtonsBuilder__sinit != 0 { return 0; }
     NoButtonsBuilder__sinit = 1;
+    NoButtonsBuilder__clinitBody();
+    if jexc != 0 { NoButtonsBuilder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoButtonsBuilder__clinitBody() -> i64 {
     BaseTouchInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

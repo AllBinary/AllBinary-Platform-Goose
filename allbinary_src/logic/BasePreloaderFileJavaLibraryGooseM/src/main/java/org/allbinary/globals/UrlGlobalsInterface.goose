@@ -18,8 +18,15 @@
 // jclass UrlGlobalsInterface extends Object
 var UrlGlobalsInterface__sinit: i64 = 0;
 recursive fn UrlGlobalsInterface__clinit() -> i64 {
-    if jexc != 0 || UrlGlobalsInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UrlGlobalsInterface__sinit == 2 { return jr_noClassDef("UrlGlobalsInterface"); }
+    if UrlGlobalsInterface__sinit != 0 { return 0; }
     UrlGlobalsInterface__sinit = 1;
+    UrlGlobalsInterface__clinitBody();
+    if jexc != 0 { UrlGlobalsInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UrlGlobalsInterface__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

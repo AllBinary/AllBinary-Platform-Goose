@@ -18,8 +18,15 @@
 // jinterface MonitorInterface
 var MonitorInterface__sinit: i64 = 0;
 recursive fn MonitorInterface__clinit() -> i64 {
-    if jexc != 0 || MonitorInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MonitorInterface__sinit == 2 { return jr_noClassDef("MonitorInterface"); }
+    if MonitorInterface__sinit != 0 { return 0; }
     MonitorInterface__sinit = 1;
+    MonitorInterface__clinitBody();
+    if jexc != 0 { MonitorInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MonitorInterface__clinitBody() -> i64 {
     return 0;
 }
 

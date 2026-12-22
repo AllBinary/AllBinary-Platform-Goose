@@ -22,8 +22,15 @@ var GameSkill__sv_hashMap: i64 = 0;
 recursive fn GameSkill__sget_hashMap() -> i64 { GameSkill__clinit(); return GameSkill__sv_hashMap; }
 recursive fn GameSkill__sset_hashMap(v: i64) -> i64 { GameSkill__clinit(); if jexc != 0 { return 0; } GameSkill__sv_hashMap = v; return v; }
 recursive fn GameSkill__clinit() -> i64 {
-    if jexc != 0 || GameSkill__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameSkill__sinit == 2 { return jr_noClassDef("GameSkill"); }
+    if GameSkill__sinit != 0 { return 0; }
     GameSkill__sinit = 1;
+    GameSkill__clinitBody();
+    if jexc != 0 { GameSkill__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameSkill__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameSkill__sv_hashMap = jv; }

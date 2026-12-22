@@ -21,8 +21,15 @@ var GroupData__sv_NAME: i64 = 0;
 recursive fn GroupData__sget_NAME() -> i64 { GroupData__clinit(); return GroupData__sv_NAME; }
 recursive fn GroupData__sset_NAME(v: i64) -> i64 { GroupData__clinit(); if jexc != 0 { return 0; } GroupData__sv_NAME = v; return v; }
 recursive fn GroupData__clinit() -> i64 {
-    if jexc != 0 || GroupData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GroupData__sinit == 2 { return jr_noClassDef("GroupData"); }
+    if GroupData__sinit != 0 { return 0; }
     GroupData__sinit = 1;
+    GroupData__clinitBody();
+    if jexc != 0 { GroupData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GroupData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     GroupData__sv_NAME = jr_str("GROUP_NAME");

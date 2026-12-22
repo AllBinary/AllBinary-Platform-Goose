@@ -19,8 +19,15 @@
 // jfield ThemePropertiesView themeInterface
 var ThemePropertiesView__sinit: i64 = 0;
 recursive fn ThemePropertiesView__clinit() -> i64 {
-    if jexc != 0 || ThemePropertiesView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ThemePropertiesView__sinit == 2 { return jr_noClassDef("ThemePropertiesView"); }
+    if ThemePropertiesView__sinit != 0 { return 0; }
     ThemePropertiesView__sinit = 1;
+    ThemePropertiesView__clinitBody();
+    if jexc != 0 { ThemePropertiesView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ThemePropertiesView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -49,7 +56,7 @@ recursive fn ThemePropertiesView__new_1(p_themeInterface: i64) -> i64 {
 recursive fn ThemePropertiesView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(ThemePropertiesView__uget_themeInterface(this)));
+        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(ThemePropertiesView__uget_themeInterface(this)));
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

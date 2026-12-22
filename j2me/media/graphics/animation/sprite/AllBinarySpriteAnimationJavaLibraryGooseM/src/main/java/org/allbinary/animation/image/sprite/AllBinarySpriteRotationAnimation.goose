@@ -18,8 +18,15 @@
 // jclass AllBinarySpriteRotationAnimation extends HackRotationSpriteIndexedAnimation
 var AllBinarySpriteRotationAnimation__sinit: i64 = 0;
 recursive fn AllBinarySpriteRotationAnimation__clinit() -> i64 {
-    if jexc != 0 || AllBinarySpriteRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinarySpriteRotationAnimation__sinit == 2 { return jr_noClassDef("AllBinarySpriteRotationAnimation"); }
+    if AllBinarySpriteRotationAnimation__sinit != 0 { return 0; }
     AllBinarySpriteRotationAnimation__sinit = 1;
+    AllBinarySpriteRotationAnimation__clinitBody();
+    if jexc != 0 { AllBinarySpriteRotationAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinarySpriteRotationAnimation__clinitBody() -> i64 {
     HackRotationSpriteIndexedAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

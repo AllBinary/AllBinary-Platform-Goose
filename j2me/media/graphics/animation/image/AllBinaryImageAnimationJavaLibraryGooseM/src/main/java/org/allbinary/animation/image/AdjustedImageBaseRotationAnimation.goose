@@ -19,8 +19,15 @@
 // jfield AdjustedImageBaseRotationAnimation dx dy
 var AdjustedImageBaseRotationAnimation__sinit: i64 = 0;
 recursive fn AdjustedImageBaseRotationAnimation__clinit() -> i64 {
-    if jexc != 0 || AdjustedImageBaseRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdjustedImageBaseRotationAnimation__sinit == 2 { return jr_noClassDef("AdjustedImageBaseRotationAnimation"); }
+    if AdjustedImageBaseRotationAnimation__sinit != 0 { return 0; }
     AdjustedImageBaseRotationAnimation__sinit = 1;
+    AdjustedImageBaseRotationAnimation__clinitBody();
+    if jexc != 0 { AdjustedImageBaseRotationAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdjustedImageBaseRotationAnimation__clinitBody() -> i64 {
     ImageBaseRotationAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

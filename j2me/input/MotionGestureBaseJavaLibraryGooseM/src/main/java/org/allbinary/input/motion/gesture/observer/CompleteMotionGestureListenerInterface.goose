@@ -19,8 +19,15 @@
 // jabstract CompleteMotionGestureListenerInterface onMotionGestureCompleted_1
 var CompleteMotionGestureListenerInterface__sinit: i64 = 0;
 recursive fn CompleteMotionGestureListenerInterface__clinit() -> i64 {
-    if jexc != 0 || CompleteMotionGestureListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CompleteMotionGestureListenerInterface__sinit == 2 { return jr_noClassDef("CompleteMotionGestureListenerInterface"); }
+    if CompleteMotionGestureListenerInterface__sinit != 0 { return 0; }
     CompleteMotionGestureListenerInterface__sinit = 1;
+    CompleteMotionGestureListenerInterface__clinitBody();
+    if jexc != 0 { CompleteMotionGestureListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CompleteMotionGestureListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

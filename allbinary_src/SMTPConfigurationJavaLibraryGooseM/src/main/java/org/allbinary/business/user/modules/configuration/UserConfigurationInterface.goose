@@ -24,8 +24,15 @@
 // jabstract UserConfigurationInterface setTimeLastModified_1
 var UserConfigurationInterface__sinit: i64 = 0;
 recursive fn UserConfigurationInterface__clinit() -> i64 {
-    if jexc != 0 || UserConfigurationInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserConfigurationInterface__sinit == 2 { return jr_noClassDef("UserConfigurationInterface"); }
+    if UserConfigurationInterface__sinit != 0 { return 0; }
     UserConfigurationInterface__sinit = 1;
+    UserConfigurationInterface__clinitBody();
+    if jexc != 0 { UserConfigurationInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserConfigurationInterface__clinitBody() -> i64 {
     return 0;
 }
 

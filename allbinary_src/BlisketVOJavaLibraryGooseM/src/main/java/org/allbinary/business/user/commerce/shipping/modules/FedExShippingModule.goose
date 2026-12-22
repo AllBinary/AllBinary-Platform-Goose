@@ -19,8 +19,15 @@
 // jfield FedExShippingModule name description
 var FedExShippingModule__sinit: i64 = 0;
 recursive fn FedExShippingModule__clinit() -> i64 {
-    if jexc != 0 || FedExShippingModule__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FedExShippingModule__sinit == 2 { return jr_noClassDef("FedExShippingModule"); }
+    if FedExShippingModule__sinit != 0 { return 0; }
     FedExShippingModule__sinit = 1;
+    FedExShippingModule__clinitBody();
+    if jexc != 0 { FedExShippingModule__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FedExShippingModule__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

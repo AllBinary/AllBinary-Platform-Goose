@@ -19,8 +19,15 @@
 // jfield HorizontaRotationManeuverAI circularIndexUtil currentSpeedDivisor rotationAnimationInterface baseVelocityInterface velocityInterface
 var HorizontaRotationManeuverAI__sinit: i64 = 0;
 recursive fn HorizontaRotationManeuverAI__clinit() -> i64 {
-    if jexc != 0 || HorizontaRotationManeuverAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HorizontaRotationManeuverAI__sinit == 2 { return jr_noClassDef("HorizontaRotationManeuverAI"); }
+    if HorizontaRotationManeuverAI__sinit != 0 { return 0; }
     HorizontaRotationManeuverAI__sinit = 1;
+    HorizontaRotationManeuverAI__clinitBody();
+    if jexc != 0 { HorizontaRotationManeuverAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HorizontaRotationManeuverAI__clinitBody() -> i64 {
     BasicAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

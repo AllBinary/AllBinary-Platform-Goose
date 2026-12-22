@@ -18,8 +18,15 @@
 // jclass HtmlSubmitInput extends HtmlValueInput
 var HtmlSubmitInput__sinit: i64 = 0;
 recursive fn HtmlSubmitInput__clinit() -> i64 {
-    if jexc != 0 || HtmlSubmitInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlSubmitInput__sinit == 2 { return jr_noClassDef("HtmlSubmitInput"); }
+    if HtmlSubmitInput__sinit != 0 { return 0; }
     HtmlSubmitInput__sinit = 1;
+    HtmlSubmitInput__clinitBody();
+    if jexc != 0 { HtmlSubmitInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlSubmitInput__clinitBody() -> i64 {
     HtmlValueInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

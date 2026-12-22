@@ -19,8 +19,15 @@
 // jfield RealTimeStoreFrontStatisticsView storeFrontStatisticsInterface userRole
 var RealTimeStoreFrontStatisticsView__sinit: i64 = 0;
 recursive fn RealTimeStoreFrontStatisticsView__clinit() -> i64 {
-    if jexc != 0 || RealTimeStoreFrontStatisticsView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RealTimeStoreFrontStatisticsView__sinit == 2 { return jr_noClassDef("RealTimeStoreFrontStatisticsView"); }
+    if RealTimeStoreFrontStatisticsView__sinit != 0 { return 0; }
     RealTimeStoreFrontStatisticsView__sinit = 1;
+    RealTimeStoreFrontStatisticsView__clinitBody();
+    if jexc != 0 { RealTimeStoreFrontStatisticsView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RealTimeStoreFrontStatisticsView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass RaceTrackPickupLayerFactory extends Object implements AllBinaryLayerFactoryInterface
 var RaceTrackPickupLayerFactory__sinit: i64 = 0;
 recursive fn RaceTrackPickupLayerFactory__clinit() -> i64 {
-    if jexc != 0 || RaceTrackPickupLayerFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RaceTrackPickupLayerFactory__sinit == 2 { return jr_noClassDef("RaceTrackPickupLayerFactory"); }
+    if RaceTrackPickupLayerFactory__sinit != 0 { return 0; }
     RaceTrackPickupLayerFactory__sinit = 1;
+    RaceTrackPickupLayerFactory__clinitBody();
+    if jexc != 0 { RaceTrackPickupLayerFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RaceTrackPickupLayerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

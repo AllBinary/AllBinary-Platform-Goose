@@ -19,8 +19,15 @@
 // jfield NoZBasicConstantVelocityMovement velocityProperties speedBasicDecimal axisMathVectorUtil
 var NoZBasicConstantVelocityMovement__sinit: i64 = 0;
 recursive fn NoZBasicConstantVelocityMovement__clinit() -> i64 {
-    if jexc != 0 || NoZBasicConstantVelocityMovement__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoZBasicConstantVelocityMovement__sinit == 2 { return jr_noClassDef("NoZBasicConstantVelocityMovement"); }
+    if NoZBasicConstantVelocityMovement__sinit != 0 { return 0; }
     NoZBasicConstantVelocityMovement__sinit = 1;
+    NoZBasicConstantVelocityMovement__clinitBody();
+    if jexc != 0 { NoZBasicConstantVelocityMovement__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoZBasicConstantVelocityMovement__clinitBody() -> i64 {
     Movement__clinit();
     if jexc != 0 { return 0; }
     return 0;

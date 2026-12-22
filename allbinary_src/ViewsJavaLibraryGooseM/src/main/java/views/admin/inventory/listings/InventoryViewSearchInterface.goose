@@ -22,8 +22,15 @@
 // jabstract InventoryViewSearchInterface getProduct_1
 var InventoryViewSearchInterface__sinit: i64 = 0;
 recursive fn InventoryViewSearchInterface__clinit() -> i64 {
-    if jexc != 0 || InventoryViewSearchInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InventoryViewSearchInterface__sinit == 2 { return jr_noClassDef("InventoryViewSearchInterface"); }
+    if InventoryViewSearchInterface__sinit != 0 { return 0; }
     InventoryViewSearchInterface__sinit = 1;
+    InventoryViewSearchInterface__clinitBody();
+    if jexc != 0 { InventoryViewSearchInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InventoryViewSearchInterface__clinitBody() -> i64 {
     return 0;
 }
 

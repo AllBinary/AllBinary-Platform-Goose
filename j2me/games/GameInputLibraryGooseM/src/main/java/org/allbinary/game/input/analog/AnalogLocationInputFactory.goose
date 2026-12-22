@@ -8,8 +8,15 @@ var AnalogLocationInputFactory__sv_instance: i64 = 0;
 recursive fn AnalogLocationInputFactory__sget_instance() -> i64 { AnalogLocationInputFactory__clinit(); return AnalogLocationInputFactory__sv_instance; }
 recursive fn AnalogLocationInputFactory__sset_instance(v: i64) -> i64 { AnalogLocationInputFactory__clinit(); if jexc != 0 { return 0; } AnalogLocationInputFactory__sv_instance = v; return v; }
 recursive fn AnalogLocationInputFactory__clinit() -> i64 {
-    if jexc != 0 || AnalogLocationInputFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AnalogLocationInputFactory__sinit == 2 { return jr_noClassDef("AnalogLocationInputFactory"); }
+    if AnalogLocationInputFactory__sinit != 0 { return 0; }
     AnalogLocationInputFactory__sinit = 1;
+    AnalogLocationInputFactory__clinitBody();
+    if jexc != 0 { AnalogLocationInputFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AnalogLocationInputFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AnalogLocationInputFactory__new_0(); if jexc != 0 { return 0; } AnalogLocationInputFactory__sv_instance = jv; }

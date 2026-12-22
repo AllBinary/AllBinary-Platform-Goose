@@ -19,8 +19,15 @@
 // jfield StoreFrontsRequestHelper logUtil abeClientInformation pageContext request weblisketSession storeName modifyingStoreFrontInterface portion
 var StoreFrontsRequestHelper__sinit: i64 = 0;
 recursive fn StoreFrontsRequestHelper__clinit() -> i64 {
-    if jexc != 0 || StoreFrontsRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontsRequestHelper__sinit == 2 { return jr_noClassDef("StoreFrontsRequestHelper"); }
+    if StoreFrontsRequestHelper__sinit != 0 { return 0; }
     StoreFrontsRequestHelper__sinit = 1;
+    StoreFrontsRequestHelper__clinitBody();
+    if jexc != 0 { StoreFrontsRequestHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontsRequestHelper__clinitBody() -> i64 {
     ModifyTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

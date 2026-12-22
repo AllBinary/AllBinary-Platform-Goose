@@ -19,8 +19,15 @@
 // jfield DefaultListModelHelper defaultListModel vector
 var DefaultListModelHelper__sinit: i64 = 0;
 recursive fn DefaultListModelHelper__clinit() -> i64 {
-    if jexc != 0 || DefaultListModelHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DefaultListModelHelper__sinit == 2 { return jr_noClassDef("DefaultListModelHelper"); }
+    if DefaultListModelHelper__sinit != 0 { return 0; }
     DefaultListModelHelper__sinit = 1;
+    DefaultListModelHelper__clinitBody();
+    if jexc != 0 { DefaultListModelHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DefaultListModelHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -56,12 +63,12 @@ recursive fn DefaultListModelHelper__m_initDefaultModelList_0(this: i64) -> i64 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67619 = true;
+            var jfirst_N67641 = true;
             loop {
-                if !jfirst_N67619 {
+                if !jfirst_N67641 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67619 = false;
+                jfirst_N67641 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_moduleName: i64 = jm_get_1__hI(DefaultListModelHelper__uget_vector(this), l_index);
             if jexc != 0 { break; }

@@ -27,8 +27,15 @@
 // jabstract CpuInterface compareTo_1
 var CpuInterface__sinit: i64 = 0;
 recursive fn CpuInterface__clinit() -> i64 {
-    if jexc != 0 || CpuInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CpuInterface__sinit == 2 { return jr_noClassDef("CpuInterface"); }
+    if CpuInterface__sinit != 0 { return 0; }
     CpuInterface__sinit = 1;
+    CpuInterface__clinitBody();
+    if jexc != 0 { CpuInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CpuInterface__clinitBody() -> i64 {
     return 0;
 }
 

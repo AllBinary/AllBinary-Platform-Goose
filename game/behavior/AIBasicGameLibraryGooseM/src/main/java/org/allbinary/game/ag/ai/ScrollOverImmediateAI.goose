@@ -18,8 +18,15 @@
 // jclass ScrollOverImmediateAI extends BasicAI
 var ScrollOverImmediateAI__sinit: i64 = 0;
 recursive fn ScrollOverImmediateAI__clinit() -> i64 {
-    if jexc != 0 || ScrollOverImmediateAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScrollOverImmediateAI__sinit == 2 { return jr_noClassDef("ScrollOverImmediateAI"); }
+    if ScrollOverImmediateAI__sinit != 0 { return 0; }
     ScrollOverImmediateAI__sinit = 1;
+    ScrollOverImmediateAI__clinitBody();
+    if jexc != 0 { ScrollOverImmediateAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScrollOverImmediateAI__clinitBody() -> i64 {
     BasicAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

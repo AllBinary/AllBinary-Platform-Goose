@@ -22,8 +22,15 @@ var ImageActionScriptOutput__sv_NAME: i64 = 0;
 recursive fn ImageActionScriptOutput__sget_NAME() -> i64 { ImageActionScriptOutput__clinit(); return ImageActionScriptOutput__sv_NAME; }
 recursive fn ImageActionScriptOutput__sset_NAME(v: i64) -> i64 { ImageActionScriptOutput__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutput__sv_NAME = v; return v; }
 recursive fn ImageActionScriptOutput__clinit() -> i64 {
-    if jexc != 0 || ImageActionScriptOutput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageActionScriptOutput__sinit == 2 { return jr_noClassDef("ImageActionScriptOutput"); }
+    if ImageActionScriptOutput__sinit != 0 { return 0; }
     ImageActionScriptOutput__sinit = 1;
+    ImageActionScriptOutput__clinitBody();
+    if jexc != 0 { ImageActionScriptOutput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageActionScriptOutput__clinitBody() -> i64 {
     BasicProfileActionScriptOutput__clinit();
     if jexc != 0 { return 0; }
     ImageActionScriptOutput__sv_NAME = jr_str("Captures");
@@ -52,34 +59,34 @@ recursive fn ImageActionScriptOutput__init_1(this: i64, p_node: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N71805 = true;
+                var jfirst_N71827 = true;
                 loop {
-                    if !jfirst_N71805 {
+                    if !jfirst_N71827 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71805 = false;
-                    let jcond_N72418: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N72418) { break; }
+                    jfirst_N71827 = false;
+                    let jcond_N72443: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N72443) { break; }
                 var l_childNode: i64 = jm_item_1__hI(l_nodeList, l_index);
                 if jexc != 0 { break; }
-                let jcond_N71875: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_SAVE()) == 0);
+                let jcond_N71897: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_SAVE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N71875) {
+                if jt(jcond_N71897) {
                     var l_booleanString: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
                     if jexc != 0 { break; }
                     jm_setSaved_1__hZ(this, jm_booleanValue_0(Boolean__new_1(l_booleanString)));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N71941: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_DISPLAY()) == 0);
+                let jcond_N71964: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_DISPLAY()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N71941) {
+                if jt(jcond_N71964) {
                     var l_booleanString: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
                     if jexc != 0 { break; }
                     jm_setSaved_1__hZ(this, jm_booleanValue_0(Boolean__new_1(l_booleanString)));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N72007: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_TYPES()) == 0);
+                let jcond_N72031: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_TYPES()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72007) {
+                if jt(jcond_N72031) {
                     jm_setImageTypes_1__hO(this, ImageTypes__new_1(l_childNode));
                     if jexc != 0 { break; }
                 } else {
@@ -154,7 +161,7 @@ recursive fn ImageActionScriptOutput__m_toXmlNode_1__pO(this: i64, p_document: i
     var l_document: i64 = p_document;
         var l_node: i64 = BasicProfileActionScriptOutput__m_toXmlNode_1__hO(this, l_document);
         if jexc != 0 { return 0; }
-        var l_newNode: i64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, ImageActionScriptOutputData__sget_NAME(), jm_toHashMap_0(this));
+        var l_newNode: i64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, ImageActionScriptOutputData__sget_NAME(), jm_toHashMap_0(this));
         if jexc != 0 { return 0; }
         jm_appendChild_1__hO(l_newNode, jm_toXmlNode_1__hO(jm_getImageTypes_0(this), l_document));
         if jexc != 0 { return 0; }

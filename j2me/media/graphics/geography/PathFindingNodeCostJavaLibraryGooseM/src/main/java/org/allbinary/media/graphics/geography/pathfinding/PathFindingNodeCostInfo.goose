@@ -19,8 +19,15 @@
 // jfield PathFindingNodeCostInfo pathFindingNodeCostInfoData costFromStartP costToEndP totalCostP
 var PathFindingNodeCostInfo__sinit: i64 = 0;
 recursive fn PathFindingNodeCostInfo__clinit() -> i64 {
-    if jexc != 0 || PathFindingNodeCostInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PathFindingNodeCostInfo__sinit == 2 { return jr_noClassDef("PathFindingNodeCostInfo"); }
+    if PathFindingNodeCostInfo__sinit != 0 { return 0; }
     PathFindingNodeCostInfo__sinit = 1;
+    PathFindingNodeCostInfo__clinitBody();
+    if jexc != 0 { PathFindingNodeCostInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PathFindingNodeCostInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield EndGameInfo NORMAL_GAME_OVER_WIN TEASER_DEMO_GAME_END_LAST_LEVEL TEASER_DEMO_GAME_END gameOverStr winStr
 var EndGameInfo__sinit: i64 = 0;
 recursive fn EndGameInfo__clinit() -> i64 {
-    if jexc != 0 || EndGameInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EndGameInfo__sinit == 2 { return jr_noClassDef("EndGameInfo"); }
+    if EndGameInfo__sinit != 0 { return 0; }
     EndGameInfo__sinit = 1;
+    EndGameInfo__clinitBody();
+    if jexc != 0 { EndGameInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EndGameInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -52,9 +59,9 @@ recursive fn EndGameInfo__m_update_2__pOO(this: i64, p_gameInfo: i64, p_myCanvas
     if jexc != 0 { return 0; }
     var l_gameInfo: i64 = p_gameInfo;
     var l_myCanvas: i64 = p_myCanvas;
-        let jcond_N76117: i64 = jm_isLastLevel_0(l_gameInfo);
+        let jcond_N76139: i64 = jm_isLastLevel_0(l_gameInfo);
         if jexc != 0 { return 0; }
-        if jt(jcond_N76117) {
+        if jt(jcond_N76139) {
             jm_setWinStr_1__hS(this, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this));
             if jexc != 0 { return 0; }
             jm_setGameOverStr_1__hS(this, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this));

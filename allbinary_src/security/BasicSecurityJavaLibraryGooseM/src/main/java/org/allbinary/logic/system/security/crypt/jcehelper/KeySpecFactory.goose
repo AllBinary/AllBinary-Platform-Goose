@@ -22,8 +22,15 @@ var KeySpecFactory__sv_instance: i64 = 0;
 recursive fn KeySpecFactory__sget_instance() -> i64 { KeySpecFactory__clinit(); return KeySpecFactory__sv_instance; }
 recursive fn KeySpecFactory__sset_instance(v: i64) -> i64 { KeySpecFactory__clinit(); if jexc != 0 { return 0; } KeySpecFactory__sv_instance = v; return v; }
 recursive fn KeySpecFactory__clinit() -> i64 {
-    if jexc != 0 || KeySpecFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeySpecFactory__sinit == 2 { return jr_noClassDef("KeySpecFactory"); }
+    if KeySpecFactory__sinit != 0 { return 0; }
     KeySpecFactory__sinit = 1;
+    KeySpecFactory__clinitBody();
+    if jexc != 0 { KeySpecFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeySpecFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = KeySpecFactory__new_0(); if jexc != 0 { return 0; } KeySpecFactory__sv_instance = jv; }

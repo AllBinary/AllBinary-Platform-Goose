@@ -18,8 +18,15 @@
 // jclass TickableLayerManager extends LayerManager
 var TickableLayerManager__sinit: i64 = 0;
 recursive fn TickableLayerManager__clinit() -> i64 {
-    if jexc != 0 || TickableLayerManager__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TickableLayerManager__sinit == 2 { return jr_noClassDef("TickableLayerManager"); }
+    if TickableLayerManager__sinit != 0 { return 0; }
     TickableLayerManager__sinit = 1;
+    TickableLayerManager__clinitBody();
+    if jexc != 0 { TickableLayerManager__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TickableLayerManager__clinitBody() -> i64 {
     LayerManager__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@ var TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY: i64 = 0;
 recursive fn TouchButtonsBuilderFactory__sget_NO_TOUCH_BUTTON_BUILDER_FACTORY() -> i64 { TouchButtonsBuilderFactory__clinit(); return TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY; }
 recursive fn TouchButtonsBuilderFactory__sset_NO_TOUCH_BUTTON_BUILDER_FACTORY(v: i64) -> i64 { TouchButtonsBuilderFactory__clinit(); if jexc != 0 { return 0; } TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = v; return v; }
 recursive fn TouchButtonsBuilderFactory__clinit() -> i64 {
-    if jexc != 0 || TouchButtonsBuilderFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButtonsBuilderFactory__sinit == 2 { return jr_noClassDef("TouchButtonsBuilderFactory"); }
+    if TouchButtonsBuilderFactory__sinit != 0 { return 0; }
     TouchButtonsBuilderFactory__sinit = 1;
+    TouchButtonsBuilderFactory__clinitBody();
+    if jexc != 0 { TouchButtonsBuilderFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButtonsBuilderFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TouchButtonsBuilderFactory__new_0(); if jexc != 0 { return 0; } TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = jv; }

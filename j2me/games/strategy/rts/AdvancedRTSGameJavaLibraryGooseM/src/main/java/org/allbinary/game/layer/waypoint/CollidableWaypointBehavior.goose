@@ -18,8 +18,15 @@
 // jclass CollidableWaypointBehavior extends CollidableRTSBehavior
 var CollidableWaypointBehavior__sinit: i64 = 0;
 recursive fn CollidableWaypointBehavior__clinit() -> i64 {
-    if jexc != 0 || CollidableWaypointBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableWaypointBehavior__sinit == 2 { return jr_noClassDef("CollidableWaypointBehavior"); }
+    if CollidableWaypointBehavior__sinit != 0 { return 0; }
     CollidableWaypointBehavior__sinit = 1;
+    CollidableWaypointBehavior__clinitBody();
+    if jexc != 0 { CollidableWaypointBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableWaypointBehavior__clinitBody() -> i64 {
     CollidableRTSBehavior__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass CollidableAlwaysPickupNeverCollideBehavior extends CollidableNeverCollideBehavior
 var CollidableAlwaysPickupNeverCollideBehavior__sinit: i64 = 0;
 recursive fn CollidableAlwaysPickupNeverCollideBehavior__clinit() -> i64 {
-    if jexc != 0 || CollidableAlwaysPickupNeverCollideBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableAlwaysPickupNeverCollideBehavior__sinit == 2 { return jr_noClassDef("CollidableAlwaysPickupNeverCollideBehavior"); }
+    if CollidableAlwaysPickupNeverCollideBehavior__sinit != 0 { return 0; }
     CollidableAlwaysPickupNeverCollideBehavior__sinit = 1;
+    CollidableAlwaysPickupNeverCollideBehavior__clinitBody();
+    if jexc != 0 { CollidableAlwaysPickupNeverCollideBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableAlwaysPickupNeverCollideBehavior__clinitBody() -> i64 {
     CollidableNeverCollideBehavior__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass WorkFlowTag extends TableTag
 var WorkFlowTag__sinit: i64 = 0;
 recursive fn WorkFlowTag__clinit() -> i64 {
-    if jexc != 0 || WorkFlowTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkFlowTag__sinit == 2 { return jr_noClassDef("WorkFlowTag"); }
+    if WorkFlowTag__sinit != 0 { return 0; }
     WorkFlowTag__sinit = 1;
+    WorkFlowTag__clinitBody();
+    if jexc != 0 { WorkFlowTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkFlowTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

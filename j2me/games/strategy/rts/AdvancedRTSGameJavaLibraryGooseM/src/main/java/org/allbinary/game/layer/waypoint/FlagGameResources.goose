@@ -31,8 +31,15 @@ var FlagGameResources__sv_ICON_BUILD: i64 = 0;
 recursive fn FlagGameResources__sget_ICON_BUILD() -> i64 { FlagGameResources__clinit(); return FlagGameResources__sv_ICON_BUILD; }
 recursive fn FlagGameResources__sset_ICON_BUILD(v: i64) -> i64 { FlagGameResources__clinit(); if jexc != 0 { return 0; } FlagGameResources__sv_ICON_BUILD = v; return v; }
 recursive fn FlagGameResources__clinit() -> i64 {
-    if jexc != 0 || FlagGameResources__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FlagGameResources__sinit == 2 { return jr_noClassDef("FlagGameResources"); }
+    if FlagGameResources__sinit != 0 { return 0; }
     FlagGameResources__sinit = 1;
+    FlagGameResources__clinitBody();
+    if jexc != 0 { FlagGameResources__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FlagGameResources__clinitBody() -> i64 {
     BasicGameResources__clinit();
     if jexc != 0 { return 0; }
     FlagGameResources__sv_ICON = jr_str("_icon");

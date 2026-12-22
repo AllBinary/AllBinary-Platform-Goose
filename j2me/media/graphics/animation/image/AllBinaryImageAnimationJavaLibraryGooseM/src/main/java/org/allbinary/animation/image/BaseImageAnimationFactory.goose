@@ -19,8 +19,15 @@
 // jfield BaseImageAnimationFactory animationFactoryImageScaleUtil image animationBehaviorFactory sequenceArray animationFactoryInitializationVisitor scaleProperties
 var BaseImageAnimationFactory__sinit: i64 = 0;
 recursive fn BaseImageAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || BaseImageAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseImageAnimationFactory__sinit == 2 { return jr_noClassDef("BaseImageAnimationFactory"); }
+    if BaseImageAnimationFactory__sinit != 0 { return 0; }
     BaseImageAnimationFactory__sinit = 1;
+    BaseImageAnimationFactory__clinitBody();
+    if jexc != 0 { BaseImageAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseImageAnimationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

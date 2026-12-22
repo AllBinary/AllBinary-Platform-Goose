@@ -19,8 +19,15 @@
 // jfield PermissionItemsRequestHelper logUtil basicItemData request id enabled number who what type remoteAddr startTime endTime price timeEntered lastModified
 var PermissionItemsRequestHelper__sinit: i64 = 0;
 recursive fn PermissionItemsRequestHelper__clinit() -> i64 {
-    if jexc != 0 || PermissionItemsRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PermissionItemsRequestHelper__sinit == 2 { return jr_noClassDef("PermissionItemsRequestHelper"); }
+    if PermissionItemsRequestHelper__sinit != 0 { return 0; }
     PermissionItemsRequestHelper__sinit = 1;
+    PermissionItemsRequestHelper__clinitBody();
+    if jexc != 0 { PermissionItemsRequestHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PermissionItemsRequestHelper__clinitBody() -> i64 {
     ModifyTable__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -151,9 +158,9 @@ recursive fn PermissionItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             jm_insert_1__hO(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), l_values);
             if jexc != 0 { break; }
             var l_success: i64 = jr_concat(jr_concat(jr_str("Successfully inserted "), PermissionItemsRequestHelper__uget_id(this)), jr_str(" into items table"));
-            let jcond_N74418: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74440: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74418) {
+            if jt(jcond_N74440) {
                 jm_putF_3__hSOS(PermissionItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"));
                 if jexc != 0 { break; }
             }
@@ -164,9 +171,9 @@ recursive fn PermissionItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_concat(jr_concat(jr_str("Failed to insert "), PermissionItemsRequestHelper__uget_id(this)), jr_str(" into items table"));
-            let jcond_N74625: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74647: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74625) {
+            if jt(jcond_N74647) {
                 jm_put_4__hSOSO(PermissionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(PermissionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("inserts()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -181,9 +188,9 @@ recursive fn PermissionItemsRequestHelper__m_delete_0(this: i64) -> i64 {
             jm_delete_1__hS(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), PermissionItemsRequestHelper__uget_id(this));
             if jexc != 0 { break; }
             var l_success: i64 = jr_str("Successfully deleted");
-            let jcond_N74932: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74954: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74932) {
+            if jt(jcond_N74954) {
                 jm_putF_3__hSOS(PermissionItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"));
                 if jexc != 0 { break; }
             }
@@ -194,9 +201,9 @@ recursive fn PermissionItemsRequestHelper__m_delete_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to delete");
-            let jcond_N75109: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75131: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75109) {
+            if jt(jcond_N75131) {
                 jm_put_4__hSOSO(PermissionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(PermissionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("delete()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -213,9 +220,9 @@ recursive fn PermissionItemsRequestHelper__m_update_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_update_1__hO(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), l_values);
             if jexc != 0 { break; }
-            let jcond_N75457: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75479: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N75457) {
+            if jt(jcond_N75479) {
                 jm_putF_3__hSOS(PermissionItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), PermissionItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str("update()"));
                 if jexc != 0 { break; }
             }
@@ -226,9 +233,9 @@ recursive fn PermissionItemsRequestHelper__m_update_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_concat(jr_str("Failed to update: "), PermissionItemsRequestHelper__uget_id(this));
-            let jcond_N75759: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75781: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75759) {
+            if jt(jcond_N75781) {
                 jm_put_4__hSOSO(PermissionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(PermissionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
                 if jexc != 0 { return 0; }
             }

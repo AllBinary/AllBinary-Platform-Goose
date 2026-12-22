@@ -19,8 +19,15 @@
 // jfield ItemView itemInterface vector
 var ItemView__sinit: i64 = 0;
 recursive fn ItemView__clinit() -> i64 {
-    if jexc != 0 || ItemView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ItemView__sinit == 2 { return jr_noClassDef("ItemView"); }
+    if ItemView__sinit != 0 { return 0; }
     ItemView__sinit = 1;
+    ItemView__clinitBody();
+    if jexc != 0 { ItemView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ItemView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -82,7 +89,7 @@ recursive fn ItemView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
             if jexc != 0 { break; }
             jasg(l_value, jm_getNonNull_1__hS(l_stringUtil, l_value));
             if jexc != 0 { break; }
-            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+            jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
             if jexc != 0 { break; }
             }
         }

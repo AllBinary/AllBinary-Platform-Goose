@@ -19,8 +19,15 @@
 // jfield PaymentGatewayTag logUtil
 var PaymentGatewayTag__sinit: i64 = 0;
 recursive fn PaymentGatewayTag__clinit() -> i64 {
-    if jexc != 0 || PaymentGatewayTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGatewayTag__sinit == 2 { return jr_noClassDef("PaymentGatewayTag"); }
+    if PaymentGatewayTag__sinit != 0 { return 0; }
     PaymentGatewayTag__sinit = 1;
+    PaymentGatewayTag__clinitBody();
+    if jexc != 0 { PaymentGatewayTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGatewayTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -93,7 +100,7 @@ recursive fn PaymentGatewayTag__m_doStartTag_0(this: i64) -> i64 {
             let jcond_N70862: i64 = jm_isEnabled_0(this);
             if jexc != 0 { break; }
             if jt(jcond_N70862) {
-                let jcond_N70884: i64 = jb((jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDERANDEVALBODY()) == 0))) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0)));
+                let jcond_N70884: i64 = jb((jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDERANDEVALBODY()) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0)));
                 if jexc != 0 { break; }
                 if jt(jcond_N70884) {
                     var l_output: i64 = jm_process_0(this);
@@ -102,9 +109,9 @@ recursive fn PaymentGatewayTag__m_doStartTag_0(this: i64) -> i64 {
                         jm_print_1__hS(jm_getOut_0(PaymentGatewayTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")));
                         if jexc != 0 { break; }
                     }
-                    let jcond_N71219: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0);
+                    let jcond_N71222: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71219) {
+                    if jt(jcond_N71222) {
                         return /* junknown CONVERT */ PaymentGatewayTag__uget_SKIP_BODY(this);
                     } else {
                         return /* junknown CONVERT */ PaymentGatewayTag__uget_EVAL_BODY_INCLUDE(this);

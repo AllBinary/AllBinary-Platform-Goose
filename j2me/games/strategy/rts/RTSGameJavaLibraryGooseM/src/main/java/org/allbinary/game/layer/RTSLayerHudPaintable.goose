@@ -22,8 +22,15 @@ var RTSLayerHudPaintable__sv_instance: i64 = 0;
 recursive fn RTSLayerHudPaintable__sget_instance() -> i64 { RTSLayerHudPaintable__clinit(); return RTSLayerHudPaintable__sv_instance; }
 recursive fn RTSLayerHudPaintable__sset_instance(v: i64) -> i64 { RTSLayerHudPaintable__clinit(); if jexc != 0 { return 0; } RTSLayerHudPaintable__sv_instance = v; return v; }
 recursive fn RTSLayerHudPaintable__clinit() -> i64 {
-    if jexc != 0 || RTSLayerHudPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RTSLayerHudPaintable__sinit == 2 { return jr_noClassDef("RTSLayerHudPaintable"); }
+    if RTSLayerHudPaintable__sinit != 0 { return 0; }
     RTSLayerHudPaintable__sinit = 1;
+    RTSLayerHudPaintable__clinitBody();
+    if jexc != 0 { RTSLayerHudPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RTSLayerHudPaintable__clinitBody() -> i64 {
     SelectionHudPaintable__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = RTSLayerHudPaintable__new_0(); if jexc != 0 { return 0; } RTSLayerHudPaintable__sv_instance = jv; }

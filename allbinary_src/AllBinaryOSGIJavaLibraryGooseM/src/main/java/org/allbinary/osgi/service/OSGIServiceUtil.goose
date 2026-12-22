@@ -22,8 +22,15 @@ var OSGIServiceUtil__sv_instance: i64 = 0;
 recursive fn OSGIServiceUtil__sget_instance() -> i64 { OSGIServiceUtil__clinit(); return OSGIServiceUtil__sv_instance; }
 recursive fn OSGIServiceUtil__sset_instance(v: i64) -> i64 { OSGIServiceUtil__clinit(); if jexc != 0 { return 0; } OSGIServiceUtil__sv_instance = v; return v; }
 recursive fn OSGIServiceUtil__clinit() -> i64 {
-    if jexc != 0 || OSGIServiceUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OSGIServiceUtil__sinit == 2 { return jr_noClassDef("OSGIServiceUtil"); }
+    if OSGIServiceUtil__sinit != 0 { return 0; }
     OSGIServiceUtil__sinit = 1;
+    OSGIServiceUtil__clinitBody();
+    if jexc != 0 { OSGIServiceUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OSGIServiceUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = OSGIServiceUtil__new_0(); if jexc != 0 { return 0; } OSGIServiceUtil__sv_instance = jv; }
@@ -69,12 +76,12 @@ recursive fn OSGIServiceUtil__m_getServicesObjectVector_2__pOA(this: i64, p_bund
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N68853 = true;
+                var jfirst_N68875 = true;
                 loop {
-                    if !jfirst_N68853 {
+                    if !jfirst_N68875 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68853 = false;
+                    jfirst_N68875 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_serviceReference: i64 = jr_aget(l_serviceReferences, l_index);
                 if jexc != 0 { break; }

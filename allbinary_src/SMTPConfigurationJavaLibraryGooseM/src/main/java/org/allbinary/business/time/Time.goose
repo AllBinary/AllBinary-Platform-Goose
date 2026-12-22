@@ -19,8 +19,15 @@
 // jfield Time timeLong
 var Time__sinit: i64 = 0;
 recursive fn Time__clinit() -> i64 {
-    if jexc != 0 || Time__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Time__sinit == 2 { return jr_noClassDef("Time"); }
+    if Time__sinit != 0 { return 0; }
     Time__sinit = 1;
+    Time__clinitBody();
+    if jexc != 0 { Time__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Time__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

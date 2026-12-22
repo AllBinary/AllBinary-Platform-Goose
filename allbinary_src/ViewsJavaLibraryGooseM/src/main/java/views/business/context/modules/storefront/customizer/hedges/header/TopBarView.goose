@@ -19,8 +19,15 @@
 // jfield TopBarView logUtil heading
 var TopBarView__sinit: i64 = 0;
 recursive fn TopBarView__clinit() -> i64 {
-    if jexc != 0 || TopBarView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TopBarView__sinit == 2 { return jr_noClassDef("TopBarView"); }
+    if TopBarView__sinit != 0 { return 0; }
     TopBarView__sinit = 1;
+    TopBarView__clinitBody();
+    if jexc != 0 { TopBarView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TopBarView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

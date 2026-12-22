@@ -22,8 +22,15 @@ var LayerPlacementTypeFactory__sv_instance: i64 = 0;
 recursive fn LayerPlacementTypeFactory__sget_instance() -> i64 { LayerPlacementTypeFactory__clinit(); return LayerPlacementTypeFactory__sv_instance; }
 recursive fn LayerPlacementTypeFactory__sset_instance(v: i64) -> i64 { LayerPlacementTypeFactory__clinit(); if jexc != 0 { return 0; } LayerPlacementTypeFactory__sv_instance = v; return v; }
 recursive fn LayerPlacementTypeFactory__clinit() -> i64 {
-    if jexc != 0 || LayerPlacementTypeFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerPlacementTypeFactory__sinit == 2 { return jr_noClassDef("LayerPlacementTypeFactory"); }
+    if LayerPlacementTypeFactory__sinit != 0 { return 0; }
     LayerPlacementTypeFactory__sinit = 1;
+    LayerPlacementTypeFactory__clinitBody();
+    if jexc != 0 { LayerPlacementTypeFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerPlacementTypeFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = LayerPlacementTypeFactory__new_0(); if jexc != 0 { return 0; } LayerPlacementTypeFactory__sv_instance = jv; }

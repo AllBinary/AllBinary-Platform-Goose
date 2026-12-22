@@ -18,8 +18,15 @@
 // jclass RectangleLayerBounds extends LayerBounds
 var RectangleLayerBounds__sinit: i64 = 0;
 recursive fn RectangleLayerBounds__clinit() -> i64 {
-    if jexc != 0 || RectangleLayerBounds__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RectangleLayerBounds__sinit == 2 { return jr_noClassDef("RectangleLayerBounds"); }
+    if RectangleLayerBounds__sinit != 0 { return 0; }
     RectangleLayerBounds__sinit = 1;
+    RectangleLayerBounds__clinitBody();
+    if jexc != 0 { RectangleLayerBounds__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RectangleLayerBounds__clinitBody() -> i64 {
     LayerBounds__clinit();
     if jexc != 0 { return 0; }
     return 0;

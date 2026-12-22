@@ -19,8 +19,15 @@
 // jfield StoreFrontsRequestHelperFactory logUtil
 var StoreFrontsRequestHelperFactory__sinit: i64 = 0;
 recursive fn StoreFrontsRequestHelperFactory__clinit() -> i64 {
-    if jexc != 0 || StoreFrontsRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontsRequestHelperFactory__sinit == 2 { return jr_noClassDef("StoreFrontsRequestHelperFactory"); }
+    if StoreFrontsRequestHelperFactory__sinit != 0 { return 0; }
     StoreFrontsRequestHelperFactory__sinit = 1;
+    StoreFrontsRequestHelperFactory__clinitBody();
+    if jexc != 0 { StoreFrontsRequestHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontsRequestHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

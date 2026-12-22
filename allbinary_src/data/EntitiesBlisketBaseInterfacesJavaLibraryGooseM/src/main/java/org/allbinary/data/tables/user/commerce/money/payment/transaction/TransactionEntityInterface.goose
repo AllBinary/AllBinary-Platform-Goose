@@ -20,8 +20,15 @@
 // jabstract TransactionEntityInterface add_3
 var TransactionEntityInterface__sinit: i64 = 0;
 recursive fn TransactionEntityInterface__clinit() -> i64 {
-    if jexc != 0 || TransactionEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransactionEntityInterface__sinit == 2 { return jr_noClassDef("TransactionEntityInterface"); }
+    if TransactionEntityInterface__sinit != 0 { return 0; }
     TransactionEntityInterface__sinit = 1;
+    TransactionEntityInterface__clinitBody();
+    if jexc != 0 { TransactionEntityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransactionEntityInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jabstract VectorAnimationInterface getPoints_1
 var VectorAnimationInterface__sinit: i64 = 0;
 recursive fn VectorAnimationInterface__clinit() -> i64 {
-    if jexc != 0 || VectorAnimationInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VectorAnimationInterface__sinit == 2 { return jr_noClassDef("VectorAnimationInterface"); }
+    if VectorAnimationInterface__sinit != 0 { return 0; }
     VectorAnimationInterface__sinit = 1;
+    VectorAnimationInterface__clinitBody();
+    if jexc != 0 { VectorAnimationInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VectorAnimationInterface__clinitBody() -> i64 {
     return 0;
 }
 

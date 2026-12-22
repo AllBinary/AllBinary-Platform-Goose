@@ -18,8 +18,15 @@
 // jclass BasicProfileActionScriptOutput extends BasicProfileActionScriptProcessor implements ProfileActionScriptOutputInterface
 var BasicProfileActionScriptOutput__sinit: i64 = 0;
 recursive fn BasicProfileActionScriptOutput__clinit() -> i64 {
-    if jexc != 0 || BasicProfileActionScriptOutput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicProfileActionScriptOutput__sinit == 2 { return jr_noClassDef("BasicProfileActionScriptOutput"); }
+    if BasicProfileActionScriptOutput__sinit != 0 { return 0; }
     BasicProfileActionScriptOutput__sinit = 1;
+    BasicProfileActionScriptOutput__clinitBody();
+    if jexc != 0 { BasicProfileActionScriptOutput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicProfileActionScriptOutput__clinitBody() -> i64 {
     BasicProfileActionScriptProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

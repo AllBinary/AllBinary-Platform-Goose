@@ -28,8 +28,15 @@ var InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND: i64 = 0;
 recursive fn InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND() -> i64 { InputMappingHelpPaintable__clinit(); return InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND; }
 recursive fn InputMappingHelpPaintable__sset_MORE_THAN_TWO_IN_LIST_AND(v: i64) -> i64 { InputMappingHelpPaintable__clinit(); if jexc != 0 { return 0; } InputMappingHelpPaintable__sv_MORE_THAN_TWO_IN_LIST_AND = v; return v; }
 recursive fn InputMappingHelpPaintable__clinit() -> i64 {
-    if jexc != 0 || InputMappingHelpPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputMappingHelpPaintable__sinit == 2 { return jr_noClassDef("InputMappingHelpPaintable"); }
+    if InputMappingHelpPaintable__sinit != 0 { return 0; }
     InputMappingHelpPaintable__sinit = 1;
+    InputMappingHelpPaintable__clinitBody();
+    if jexc != 0 { InputMappingHelpPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputMappingHelpPaintable__clinitBody() -> i64 {
     HelpPaintable__clinit();
     if jexc != 0 { return 0; }
     InputMappingHelpPaintable__sv_AND = jr_str(" and ");

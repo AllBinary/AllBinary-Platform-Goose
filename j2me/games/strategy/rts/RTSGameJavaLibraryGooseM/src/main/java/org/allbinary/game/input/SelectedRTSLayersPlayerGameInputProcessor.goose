@@ -19,8 +19,15 @@
 // jfield SelectedRTSLayersPlayerGameInputProcessor selectedRTSLayersPlayerGameInput
 var SelectedRTSLayersPlayerGameInputProcessor__sinit: i64 = 0;
 recursive fn SelectedRTSLayersPlayerGameInputProcessor__clinit() -> i64 {
-    if jexc != 0 || SelectedRTSLayersPlayerGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SelectedRTSLayersPlayerGameInputProcessor__sinit == 2 { return jr_noClassDef("SelectedRTSLayersPlayerGameInputProcessor"); }
+    if SelectedRTSLayersPlayerGameInputProcessor__sinit != 0 { return 0; }
     SelectedRTSLayersPlayerGameInputProcessor__sinit = 1;
+    SelectedRTSLayersPlayerGameInputProcessor__clinitBody();
+    if jexc != 0 { SelectedRTSLayersPlayerGameInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SelectedRTSLayersPlayerGameInputProcessor__clinitBody() -> i64 {
     GameInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

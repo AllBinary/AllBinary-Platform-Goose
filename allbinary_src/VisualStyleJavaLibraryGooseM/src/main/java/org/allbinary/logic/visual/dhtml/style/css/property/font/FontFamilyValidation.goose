@@ -19,8 +19,15 @@
 // jfield FontFamilyValidation logUtil
 var FontFamilyValidation__sinit: i64 = 0;
 recursive fn FontFamilyValidation__clinit() -> i64 {
-    if jexc != 0 || FontFamilyValidation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FontFamilyValidation__sinit == 2 { return jr_noClassDef("FontFamilyValidation"); }
+    if FontFamilyValidation__sinit != 0 { return 0; }
     FontFamilyValidation__sinit = 1;
+    FontFamilyValidation__clinitBody();
+    if jexc != 0 { FontFamilyValidation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FontFamilyValidation__clinitBody() -> i64 {
     FontFamilyView__clinit();
     if jexc != 0 { return 0; }
     return 0;

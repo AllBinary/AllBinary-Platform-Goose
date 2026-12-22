@@ -19,8 +19,15 @@
 // jfield OpenGLImageCache imageCache preResourceImageUtil gl lock list renderer
 var OpenGLImageCache__sinit: i64 = 0;
 recursive fn OpenGLImageCache__clinit() -> i64 {
-    if jexc != 0 || OpenGLImageCache__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLImageCache__sinit == 2 { return jr_noClassDef("OpenGLImageCache"); }
+    if OpenGLImageCache__sinit != 0 { return 0; }
     OpenGLImageCache__sinit = 1;
+    OpenGLImageCache__clinitBody();
+    if jexc != 0 { OpenGLImageCache__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLImageCache__clinitBody() -> i64 {
     ImageCache__clinit();
     if jexc != 0 { return 0; }
     return 0;

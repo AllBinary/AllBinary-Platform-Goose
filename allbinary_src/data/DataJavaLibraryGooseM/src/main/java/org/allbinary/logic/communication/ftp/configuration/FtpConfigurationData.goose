@@ -33,8 +33,15 @@ var FtpConfigurationData__sv_PASSWORD: i64 = 0;
 recursive fn FtpConfigurationData__sget_PASSWORD() -> i64 { FtpConfigurationData__clinit(); return FtpConfigurationData__sv_PASSWORD; }
 recursive fn FtpConfigurationData__sset_PASSWORD(v: i64) -> i64 { FtpConfigurationData__clinit(); if jexc != 0 { return 0; } FtpConfigurationData__sv_PASSWORD = v; return v; }
 recursive fn FtpConfigurationData__clinit() -> i64 {
-    if jexc != 0 || FtpConfigurationData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FtpConfigurationData__sinit == 2 { return jr_noClassDef("FtpConfigurationData"); }
+    if FtpConfigurationData__sinit != 0 { return 0; }
     FtpConfigurationData__sinit = 1;
+    FtpConfigurationData__clinitBody();
+    if jexc != 0 { FtpConfigurationData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FtpConfigurationData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     FtpConfigurationData__sv_NAME = jr_str("FTP_NAME");

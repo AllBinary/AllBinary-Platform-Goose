@@ -24,8 +24,15 @@ var ShippingHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn ShippingHelperFactory__sget_FACTORYNAME() -> i64 { ShippingHelperFactory__clinit(); return ShippingHelperFactory__sv_FACTORYNAME; }
 recursive fn ShippingHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { ShippingHelperFactory__clinit(); if jexc != 0 { return 0; } ShippingHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn ShippingHelperFactory__clinit() -> i64 {
-    if jexc != 0 || ShippingHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingHelperFactory__sinit == 2 { return jr_noClassDef("ShippingHelperFactory"); }
+    if ShippingHelperFactory__sinit != 0 { return 0; }
     ShippingHelperFactory__sinit = 1;
+    ShippingHelperFactory__clinitBody();
+    if jexc != 0 { ShippingHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ShippingHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.ShippingHelper");

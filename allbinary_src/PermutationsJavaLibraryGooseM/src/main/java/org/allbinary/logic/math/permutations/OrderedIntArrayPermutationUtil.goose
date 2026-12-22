@@ -22,8 +22,15 @@ var OrderedIntArrayPermutationUtil__sv_instance: i64 = 0;
 recursive fn OrderedIntArrayPermutationUtil__sget_instance() -> i64 { OrderedIntArrayPermutationUtil__clinit(); return OrderedIntArrayPermutationUtil__sv_instance; }
 recursive fn OrderedIntArrayPermutationUtil__sset_instance(v: i64) -> i64 { OrderedIntArrayPermutationUtil__clinit(); if jexc != 0 { return 0; } OrderedIntArrayPermutationUtil__sv_instance = v; return v; }
 recursive fn OrderedIntArrayPermutationUtil__clinit() -> i64 {
-    if jexc != 0 || OrderedIntArrayPermutationUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderedIntArrayPermutationUtil__sinit == 2 { return jr_noClassDef("OrderedIntArrayPermutationUtil"); }
+    if OrderedIntArrayPermutationUtil__sinit != 0 { return 0; }
     OrderedIntArrayPermutationUtil__sinit = 1;
+    OrderedIntArrayPermutationUtil__clinitBody();
+    if jexc != 0 { OrderedIntArrayPermutationUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderedIntArrayPermutationUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = OrderedIntArrayPermutationUtil__new_0(); if jexc != 0 { return 0; } OrderedIntArrayPermutationUtil__sv_instance = jv; }
@@ -132,12 +139,12 @@ recursive fn OrderedIntArrayPermutationUtil__m_generate_2__pAO(this: i64, p_data
         if jexc != 0 { return 0; }
         if true {
             var l_count: i64 = 0;
-            var jfirst_N68142 = true;
+            var jfirst_N68144 = true;
             loop {
-                if !jfirst_N68142 {
+                if !jfirst_N68144 {
                     l_count = jladd(l_count, 1);
                 }
-                jfirst_N68142 = false;
+                jfirst_N68144 = false;
                 if !jt(jb(l_count < jlsub(l_iterations, 1))) { break; }
             jm_getNext_1__hA(this, l_data);
             if jexc != 0 { break; }
@@ -159,12 +166,12 @@ recursive fn OrderedIntArrayPermutationUtil__s_main_1__pA(p_args: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N68511 = true;
+            var jfirst_N68514 = true;
             loop {
-                if !jfirst_N68511 {
+                if !jfirst_N68514 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N68511 = false;
+                jfirst_N68514 = false;
                 if !jt(jb(l_i < l_TOTAL)) { break; }
             jr_aset(l_data, l_i, l_i);
             if jexc != 0 { break; }

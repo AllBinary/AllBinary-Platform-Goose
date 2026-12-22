@@ -19,8 +19,15 @@
 // jfield BasicTextEmailTag logUtil subject body
 var BasicTextEmailTag__sinit: i64 = 0;
 recursive fn BasicTextEmailTag__clinit() -> i64 {
-    if jexc != 0 || BasicTextEmailTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicTextEmailTag__sinit == 2 { return jr_noClassDef("BasicTextEmailTag"); }
+    if BasicTextEmailTag__sinit != 0 { return 0; }
     BasicTextEmailTag__sinit = 1;
+    BasicTextEmailTag__clinitBody();
+    if jexc != 0 { BasicTextEmailTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicTextEmailTag__clinitBody() -> i64 {
     CustomTagSupport__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -80,9 +87,9 @@ recursive fn BasicTextEmailTag__m_send_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to Send Email.");
-            let jcond_N70655: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70677: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70655) {
+            if jt(jcond_N70677) {
                 jm_put_4__hSOSO(BasicTextEmailTag__uget_logUtil(this), jgetf_EXCEPTION(BasicTextEmailTag__uget_commonStrings(this)), this, jr_str("send()"), l_e);
                 if jexc != 0 { return 0; }
             }

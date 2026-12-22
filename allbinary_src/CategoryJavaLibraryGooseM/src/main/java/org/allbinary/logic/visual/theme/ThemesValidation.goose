@@ -19,8 +19,15 @@
 // jfield ThemesValidation themeVector
 var ThemesValidation__sinit: i64 = 0;
 recursive fn ThemesValidation__clinit() -> i64 {
-    if jexc != 0 || ThemesValidation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ThemesValidation__sinit == 2 { return jr_noClassDef("ThemesValidation"); }
+    if ThemesValidation__sinit != 0 { return 0; }
     ThemesValidation__sinit = 1;
+    ThemesValidation__clinitBody();
+    if jexc != 0 { ThemesValidation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ThemesValidation__clinitBody() -> i64 {
     Validation__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -110,12 +117,12 @@ recursive fn ThemesValidation__m_toXmlNode_1__pO(this: i64, p_document: i64) -> 
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N70251 = true;
+            var jfirst_N70273 = true;
             loop {
-                if !jfirst_N70251 {
+                if !jfirst_N70273 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N70251 = false;
+                jfirst_N70273 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_themeDomNodeInterface: i64 = jm_get_1__hI(ThemesValidation__uget_themeVector(this), l_i);
             if jexc != 0 { break; }

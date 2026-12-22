@@ -18,8 +18,15 @@
 // jclass AbFileInputStream extends FileInputStream
 var AbFileInputStream__sinit: i64 = 0;
 recursive fn AbFileInputStream__clinit() -> i64 {
-    if jexc != 0 || AbFileInputStream__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbFileInputStream__sinit == 2 { return jr_noClassDef("AbFileInputStream"); }
+    if AbFileInputStream__sinit != 0 { return 0; }
     AbFileInputStream__sinit = 1;
+    AbFileInputStream__clinitBody();
+    if jexc != 0 { AbFileInputStream__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbFileInputStream__clinitBody() -> i64 {
     FileInputStream__clinit();
     if jexc != 0 { return 0; }
     return 0;

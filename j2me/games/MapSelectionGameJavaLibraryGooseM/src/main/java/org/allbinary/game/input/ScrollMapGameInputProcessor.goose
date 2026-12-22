@@ -19,8 +19,15 @@
 // jfield ScrollMapGameInputProcessor scrollMapPlayerGameInput
 var ScrollMapGameInputProcessor__sinit: i64 = 0;
 recursive fn ScrollMapGameInputProcessor__clinit() -> i64 {
-    if jexc != 0 || ScrollMapGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScrollMapGameInputProcessor__sinit == 2 { return jr_noClassDef("ScrollMapGameInputProcessor"); }
+    if ScrollMapGameInputProcessor__sinit != 0 { return 0; }
     ScrollMapGameInputProcessor__sinit = 1;
+    ScrollMapGameInputProcessor__clinitBody();
+    if jexc != 0 { ScrollMapGameInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScrollMapGameInputProcessor__clinitBody() -> i64 {
     GameInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

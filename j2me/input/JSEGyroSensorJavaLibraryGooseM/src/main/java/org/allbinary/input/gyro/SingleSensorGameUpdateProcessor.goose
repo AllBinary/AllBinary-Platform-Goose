@@ -19,8 +19,15 @@
 // jfield SingleSensorGameUpdateProcessor accelerometerSensorUpdateProcessor gyroSensorUpdateProcessor
 var SingleSensorGameUpdateProcessor__sinit: i64 = 0;
 recursive fn SingleSensorGameUpdateProcessor__clinit() -> i64 {
-    if jexc != 0 || SingleSensorGameUpdateProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SingleSensorGameUpdateProcessor__sinit == 2 { return jr_noClassDef("SingleSensorGameUpdateProcessor"); }
+    if SingleSensorGameUpdateProcessor__sinit != 0 { return 0; }
     SingleSensorGameUpdateProcessor__sinit = 1;
+    SingleSensorGameUpdateProcessor__clinitBody();
+    if jexc != 0 { SingleSensorGameUpdateProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SingleSensorGameUpdateProcessor__clinitBody() -> i64 {
     SensorGameUpdateProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

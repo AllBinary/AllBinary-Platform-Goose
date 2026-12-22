@@ -21,8 +21,15 @@ var J2SEMath__sv_instance: i64 = 0;
 recursive fn J2SEMath__sget_instance() -> i64 { J2SEMath__clinit(); return J2SEMath__sv_instance; }
 recursive fn J2SEMath__sset_instance(v: i64) -> i64 { J2SEMath__clinit(); if jexc != 0 { return 0; } J2SEMath__sv_instance = v; return v; }
 recursive fn J2SEMath__clinit() -> i64 {
-    if jexc != 0 || J2SEMath__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if J2SEMath__sinit == 2 { return jr_noClassDef("J2SEMath"); }
+    if J2SEMath__sinit != 0 { return 0; }
     J2SEMath__sinit = 1;
+    J2SEMath__clinitBody();
+    if jexc != 0 { J2SEMath__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn J2SEMath__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = J2SEMath__new_0(); if jexc != 0 { return 0; } J2SEMath__sv_instance = jv; }

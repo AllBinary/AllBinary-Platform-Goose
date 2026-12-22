@@ -22,8 +22,15 @@ var FileListFetcher__sv_instance: i64 = 0;
 recursive fn FileListFetcher__sget_instance() -> i64 { FileListFetcher__clinit(); return FileListFetcher__sv_instance; }
 recursive fn FileListFetcher__sset_instance(v: i64) -> i64 { FileListFetcher__clinit(); if jexc != 0 { return 0; } FileListFetcher__sv_instance = v; return v; }
 recursive fn FileListFetcher__clinit() -> i64 {
-    if jexc != 0 || FileListFetcher__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FileListFetcher__sinit == 2 { return jr_noClassDef("FileListFetcher"); }
+    if FileListFetcher__sinit != 0 { return 0; }
     FileListFetcher__sinit = 1;
+    FileListFetcher__clinitBody();
+    if jexc != 0 { FileListFetcher__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FileListFetcher__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = FileListFetcher__new_0(); if jexc != 0 { return 0; } FileListFetcher__sv_instance = jv; }
@@ -86,12 +93,12 @@ recursive fn FileListFetcher__m_getFiles_2__pSA(this: i64, p_path: i64, p_includ
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N69381 = true;
+                var jfirst_N69382 = true;
                 loop {
-                    if !jfirst_N69381 {
+                    if !jfirst_N69382 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N69381 = false;
+                    jfirst_N69382 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jm_add_1__hS(l_includeExtensionBasicArrayList, jr_aget(l_includeExtensions, l_index));
                 if jexc != 0 { break; }
@@ -100,7 +107,7 @@ recursive fn FileListFetcher__m_getFiles_2__pSA(this: i64, p_path: i64, p_includ
             if jexc != 0 { break; }
             var l_visitorFileFilter: i64 = VisitorFileFilter__new_1(DirectoryOrIncludeFileExtensionBooleanFileVisitor__new_1(l_includeExtensionBasicArrayList));
             if jexc != 0 { break; }
-            var l_files: i64 = jm_search_2__hOO(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
+            var l_files: i64 = jm_search_2__hOO__xFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
             if jexc != 0 { break; }
             return l_files;
             break;
@@ -128,7 +135,7 @@ recursive fn FileListFetcher__m_getFiles_2__pSS(this: i64, p_path: i64, p_includ
             if jexc != 0 { break; }
             var l_visitorFileFilter: i64 = VisitorFileFilter__new_1(DirectoryOrIncludeFileExtensionBooleanFileVisitor__new_1(l_includeExtensionBasicArrayList));
             if jexc != 0 { break; }
-            var l_files: i64 = jm_search_2__hOO(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
+            var l_files: i64 = jm_search_2__hOO__xFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
             if jexc != 0 { break; }
             return l_files;
             break;
@@ -157,7 +164,7 @@ recursive fn FileListFetcher__m_getFiles_3__pSSS(this: i64, p_path: i64, p_pathI
             if jexc != 0 { break; }
             var l_visitorFileFilter: i64 = VisitorFileFilter__new_1(DirectoryOrIncludeFileExtensionBooleanFileVisitor__new_2(l_includeExtensionBasicArrayList, l_pathIncludes));
             if jexc != 0 { break; }
-            var l_files: i64 = jm_search_2__hOO(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
+            var l_files: i64 = jm_search_2__hOO__xFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
             if jexc != 0 { break; }
             return l_files;
             break;
@@ -185,12 +192,12 @@ recursive fn FileListFetcher__m_getTrackedFiles_2__pSA(this: i64, p_path: i64, p
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N71176 = true;
+                var jfirst_N71183 = true;
                 loop {
-                    if !jfirst_N71176 {
+                    if !jfirst_N71183 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71176 = false;
+                    jfirst_N71183 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jm_add_1__hS(l_includeExtensionBasicArrayList, jr_aget(l_includeExtensions, l_index));
                 if jexc != 0 { break; }
@@ -199,7 +206,7 @@ recursive fn FileListFetcher__m_getTrackedFiles_2__pSA(this: i64, p_path: i64, p
             if jexc != 0 { break; }
             var l_visitorFileFilter: i64 = VisitorFileFilter__new_1(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_includeExtensionBasicArrayList));
             if jexc != 0 { break; }
-            var l_files: i64 = jm_search_2__hOO(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
+            var l_files: i64 = jm_search_2__hOO__xFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
             if jexc != 0 { break; }
             return l_files;
             break;
@@ -227,7 +234,7 @@ recursive fn FileListFetcher__m_getTrackedFiles_2__pSS(this: i64, p_path: i64, p
             if jexc != 0 { break; }
             var l_visitorFileFilter: i64 = VisitorFileFilter__new_1(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_includeExtensionBasicArrayList));
             if jexc != 0 { break; }
-            var l_files: i64 = jm_search_2__hOO(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
+            var l_files: i64 = jm_search_2__hOO__xFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
             if jexc != 0 { break; }
             return l_files;
             break;
@@ -250,7 +257,7 @@ recursive fn FileListFetcher__m_getDirectories_1__pS(this: i64, p_path: i64) -> 
         loop {
             var l_visitorFileFilter: i64 = VisitorFileFilter__new_1(DirectoryBooleanFileVisitor__new_0());
             if jexc != 0 { break; }
-            var l_files: i64 = jm_search_2__hOO(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
+            var l_files: i64 = jm_search_2__hOO__xFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
             if jexc != 0 { break; }
             return l_files;
             break;

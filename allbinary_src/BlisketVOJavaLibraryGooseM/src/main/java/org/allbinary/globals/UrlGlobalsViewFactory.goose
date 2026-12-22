@@ -18,8 +18,15 @@
 // jclass UrlGlobalsViewFactory extends Object
 var UrlGlobalsViewFactory__sinit: i64 = 0;
 recursive fn UrlGlobalsViewFactory__clinit() -> i64 {
-    if jexc != 0 || UrlGlobalsViewFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UrlGlobalsViewFactory__sinit == 2 { return jr_noClassDef("UrlGlobalsViewFactory"); }
+    if UrlGlobalsViewFactory__sinit != 0 { return 0; }
     UrlGlobalsViewFactory__sinit = 1;
+    UrlGlobalsViewFactory__clinitBody();
+    if jexc != 0 { UrlGlobalsViewFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UrlGlobalsViewFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass ImageAnimationFactory extends BaseImageAnimationFactory
 var ImageAnimationFactory__sinit: i64 = 0;
 recursive fn ImageAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || ImageAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageAnimationFactory__sinit == 2 { return jr_noClassDef("ImageAnimationFactory"); }
+    if ImageAnimationFactory__sinit != 0 { return 0; }
     ImageAnimationFactory__sinit = 1;
+    ImageAnimationFactory__clinitBody();
+    if jexc != 0 { ImageAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageAnimationFactory__clinitBody() -> i64 {
     BaseImageAnimationFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

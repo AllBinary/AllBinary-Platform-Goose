@@ -22,8 +22,15 @@
 // jabstract IntermissionInterface setListener_1
 var IntermissionInterface__sinit: i64 = 0;
 recursive fn IntermissionInterface__clinit() -> i64 {
-    if jexc != 0 || IntermissionInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if IntermissionInterface__sinit == 2 { return jr_noClassDef("IntermissionInterface"); }
+    if IntermissionInterface__sinit != 0 { return 0; }
     IntermissionInterface__sinit = 1;
+    IntermissionInterface__clinitBody();
+    if jexc != 0 { IntermissionInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn IntermissionInterface__clinitBody() -> i64 {
     return 0;
 }
 

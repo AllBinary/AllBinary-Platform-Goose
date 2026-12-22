@@ -21,8 +21,15 @@ var JavaHelpSetNotifier__sv_vector: i64 = 0;
 recursive fn JavaHelpSetNotifier__sget_vector() -> i64 { JavaHelpSetNotifier__clinit(); return JavaHelpSetNotifier__sv_vector; }
 recursive fn JavaHelpSetNotifier__sset_vector(v: i64) -> i64 { JavaHelpSetNotifier__clinit(); if jexc != 0 { return 0; } JavaHelpSetNotifier__sv_vector = v; return v; }
 recursive fn JavaHelpSetNotifier__clinit() -> i64 {
-    if jexc != 0 || JavaHelpSetNotifier__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if JavaHelpSetNotifier__sinit == 2 { return jr_noClassDef("JavaHelpSetNotifier"); }
+    if JavaHelpSetNotifier__sinit != 0 { return 0; }
     JavaHelpSetNotifier__sinit = 1;
+    JavaHelpSetNotifier__clinitBody();
+    if jexc != 0 { JavaHelpSetNotifier__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn JavaHelpSetNotifier__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } JavaHelpSetNotifier__sv_vector = jv; }
@@ -75,7 +82,7 @@ recursive fn JavaHelpSetNotifier__s_isNotified_1__pO(p_helpSet: i64) -> i64 {
                 if !jt(jb(l_i < l_size)) { break; }
             var l_nextURL: i64 = jr_aget(l_urlArray, l_i);
             if jexc != 0 { break; }
-            let jcond_N67296: i64 = jb(jm_compareTo_1__hS(jm_toString_0(l_url), jm_toString_0(l_nextURL)) == 0);
+            let jcond_N67296: i64 = jb(jm_compareTo_1__hS__xString(jm_toString_0(l_url), jm_toString_0(l_nextURL)) == 0);
             if jexc != 0 { break; }
             if jt(jcond_N67296) {
                 l_isNotified = 1;

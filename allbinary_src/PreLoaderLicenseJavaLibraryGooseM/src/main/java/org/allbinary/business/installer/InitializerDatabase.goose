@@ -31,8 +31,15 @@ var InitializerDatabase__sv_MINPASSWORD: i64 = 0;
 recursive fn InitializerDatabase__sget_MINPASSWORD() -> i64 { InitializerDatabase__clinit(); return InitializerDatabase__sv_MINPASSWORD; }
 recursive fn InitializerDatabase__sset_MINPASSWORD(v: i64) -> i64 { InitializerDatabase__clinit(); if jexc != 0 { return 0; } InitializerDatabase__sv_MINPASSWORD = v; return v; }
 recursive fn InitializerDatabase__clinit() -> i64 {
-    if jexc != 0 || InitializerDatabase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InitializerDatabase__sinit == 2 { return jr_noClassDef("InitializerDatabase"); }
+    if InitializerDatabase__sinit != 0 { return 0; }
     InitializerDatabase__sinit = 1;
+    InitializerDatabase__clinitBody();
+    if jexc != 0 { InitializerDatabase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InitializerDatabase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     InitializerDatabase__sv_MAXDB = 30;
@@ -66,12 +73,12 @@ recursive fn InitializerDatabase__init_2(this: i64, p_abeClientInformation: i64,
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71942 = true;
+            var jfirst_N71964 = true;
             loop {
-                if !jfirst_N71942 {
+                if !jfirst_N71964 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71942 = false;
+                jfirst_N71964 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_key: i64 = jr_aget(l_keyArray, l_index);
             if jexc != 0 { break; }
@@ -188,9 +195,9 @@ recursive fn InitializerDatabase__m_isJdbcDriverValid_1__pS(this: i64, p_jdbcDri
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73959: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73981: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73959) {
+            if jt(jcond_N73981) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_put_4__hSOSO(InitializerDatabase__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_IS_VALID(l_commonStrings), l_e);
@@ -204,21 +211,21 @@ recursive fn InitializerDatabase__m_isJdbcDriverValid_1__pS(this: i64, p_jdbcDri
 recursive fn InitializerDatabase__m_isValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_isValid: i64 = 1;
-        let jcond_N74274: i64 = jnot(jm_isJdbcDriverValid_1__hS(this, InitializerDatabase__uget_adminJdbcDriver(this)));
+        let jcond_N74296: i64 = jnot(jm_isJdbcDriverValid_1__hS(this, InitializerDatabase__uget_adminJdbcDriver(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74274) {
+        if jt(jcond_N74296) {
             l_isValid = 0;
         }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N74395: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbUserName(this), InitializerDatabase__sget_MIN(), InitializerDatabase__sget_MAX()));
+        let jcond_N74417: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbUserName(this), InitializerDatabase__sget_MIN(), InitializerDatabase__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74395) {
+        if jt(jcond_N74417) {
             l_isValid = 0;
         }
-        let jcond_N74506: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbPassword(this), InitializerDatabase__sget_MINPASSWORD(), InitializerDatabase__sget_MAX()));
+        let jcond_N74528: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbPassword(this), InitializerDatabase__sget_MINPASSWORD(), InitializerDatabase__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74506) {
+        if jt(jcond_N74528) {
             l_isValid = 0;
         }
         return l_isValid;
@@ -244,24 +251,24 @@ recursive fn InitializerDatabase__m_getInvalidInfo_0(this: i64) -> i64 {
         var l_isJdbcDriversValid: i64 = 1;
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
-        let jcond_N74974: i64 = jnot(jm_isJdbcDriverValid_1__hS(this, InitializerDatabase__uget_adminJdbcDriver(this)));
+        let jcond_N74996: i64 = jnot(jm_isJdbcDriverValid_1__hS(this, InitializerDatabase__uget_adminJdbcDriver(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74974) {
+        if jt(jcond_N74996) {
             l_isJdbcDriversValid = 0;
             jm_append_1__hS(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, jm_getAdminJdbcDriver_0(this)));
             if jexc != 0 { return 0; }
         }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N75154: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbUserName(this), InitializerDatabase__sget_MIN(), InitializerDatabase__sget_MAX()));
+        let jcond_N75176: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbUserName(this), InitializerDatabase__sget_MIN(), InitializerDatabase__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75154) {
+        if jt(jcond_N75176) {
             jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Admin username should be < "), jr_strOfLong(InitializerDatabase__sget_MAX())), jr_str(" and > ")), jr_strOfLong(InitializerDatabase__sget_MIN())), jr_str(" characters in length.<br />")));
             if jexc != 0 { return 0; }
         }
-        let jcond_N75340: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbPassword(this), InitializerDatabase__sget_MINPASSWORD(), InitializerDatabase__sget_MAX()));
+        let jcond_N75362: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, InitializerDatabase__uget_adminDbPassword(this), InitializerDatabase__sget_MINPASSWORD(), InitializerDatabase__sget_MAX()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75340) {
+        if jt(jcond_N75362) {
             jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Admin password should be < "), jr_strOfLong(InitializerDatabase__sget_MAX())), jr_str(" and > ")), jr_strOfLong(InitializerDatabase__sget_MINPASSWORD())), jr_str(" characters in length.<br />")));
             if jexc != 0 { return 0; }
         }

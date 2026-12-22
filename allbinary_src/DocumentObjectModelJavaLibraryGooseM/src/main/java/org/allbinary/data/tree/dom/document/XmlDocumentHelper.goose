@@ -22,8 +22,15 @@ var XmlDocumentHelper__sv_instance: i64 = 0;
 recursive fn XmlDocumentHelper__sget_instance() -> i64 { XmlDocumentHelper__clinit(); return XmlDocumentHelper__sv_instance; }
 recursive fn XmlDocumentHelper__sset_instance(v: i64) -> i64 { XmlDocumentHelper__clinit(); if jexc != 0 { return 0; } XmlDocumentHelper__sv_instance = v; return v; }
 recursive fn XmlDocumentHelper__clinit() -> i64 {
-    if jexc != 0 || XmlDocumentHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if XmlDocumentHelper__sinit == 2 { return jr_noClassDef("XmlDocumentHelper"); }
+    if XmlDocumentHelper__sinit != 0 { return 0; }
     XmlDocumentHelper__sinit = 1;
+    XmlDocumentHelper__clinitBody();
+    if jexc != 0 { XmlDocumentHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn XmlDocumentHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = XmlDocumentHelper__new_0(); if jexc != 0 { return 0; } XmlDocumentHelper__sv_instance = jv; }
@@ -119,7 +126,7 @@ recursive fn XmlDocumentHelper__m_formatWithTransformer_2__pSO(this: i64, p_xmlS
     var l_transformer: i64 = p_transformer;
         var l_src: i64 = InputSource__new_1(StringReader__new_1(l_xmlString));
         if jexc != 0 { return 0; }
-        var l_document: i64 = jm_parse_1__hO(jm_newDocumentBuilder_0(DocumentBuilderFactory__s_newInstance_0()), l_src);
+        var l_document: i64 = jm_parse_1__hO__xInputSource(jm_newDocumentBuilder_0(DocumentBuilderFactory__s_newInstance_0()), l_src);
         if jexc != 0 { return 0; }
         var l_out: i64 = StringWriter__new_0();
         if jexc != 0 { return 0; }

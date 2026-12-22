@@ -36,8 +36,15 @@ var AbSqlData__sv_MAXBLOB: i64 = 0;
 recursive fn AbSqlData__sget_MAXBLOB() -> i64 { AbSqlData__clinit(); return AbSqlData__sv_MAXBLOB; }
 recursive fn AbSqlData__sset_MAXBLOB(v: i64) -> i64 { AbSqlData__clinit(); if jexc != 0 { return 0; } AbSqlData__sv_MAXBLOB = v; return v; }
 recursive fn AbSqlData__clinit() -> i64 {
-    if jexc != 0 || AbSqlData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbSqlData__sinit == 2 { return jr_noClassDef("AbSqlData"); }
+    if AbSqlData__sinit != 0 { return 0; }
     AbSqlData__sinit = 1;
+    AbSqlData__clinitBody();
+    if jexc != 0 { AbSqlData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbSqlData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AbSqlData__sv_ANYSINGLECHARACTERMATCH = jr_str("_");

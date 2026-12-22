@@ -22,8 +22,15 @@ var StoreFront__sv_RESOURCES: i64 = 0;
 recursive fn StoreFront__sget_RESOURCES() -> i64 { StoreFront__clinit(); return StoreFront__sv_RESOURCES; }
 recursive fn StoreFront__sset_RESOURCES(v: i64) -> i64 { StoreFront__clinit(); if jexc != 0 { return 0; } StoreFront__sv_RESOURCES = v; return v; }
 recursive fn StoreFront__clinit() -> i64 {
-    if jexc != 0 || StoreFront__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFront__sinit == 2 { return jr_noClassDef("StoreFront"); }
+    if StoreFront__sinit != 0 { return 0; }
     StoreFront__sinit = 1;
+    StoreFront__clinitBody();
+    if jexc != 0 { StoreFront__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFront__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jr_concat(jr_str(" Resources"), jgetf_SEPARATOR(AbPathData__s_getInstance_0())); if jexc != 0 { return 0; } StoreFront__sv_RESOURCES = jv; }
@@ -130,13 +137,13 @@ recursive fn StoreFront__init_1(this: i64, p_request: i64) -> i64 {
     if jexc != 0 { return 0; }
         jm_getFormData_1__hO(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
         if jexc != 0 { return 0; }
-        let jcond_N78521: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N78543: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N78521) {
+        if jt(jcond_N78543) {
             jm_putF_3__hSOS(StoreFront__uget_logUtil(this), jr_str("TWB- needs update for adding and updating context configuration - currently defaults to admin context config"), this, jr_str("StoreFront"));
             if jexc != 0 { return 0; }
         }
-        jm_setContextConfigurationInterface_1__hO(this, jm_getInstance_1__hS(ContextConfigurationInterfaceFactory__s_getInstance_0(), jr_str("Admin")));
+        jm_setContextConfigurationInterface_1__hO(this, jm_getInstance_1__hS__xString(ContextConfigurationInterfaceFactory__s_getInstance_0(), jr_str("Admin")));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -160,9 +167,9 @@ recursive fn StoreFront__init_b_1(this: i64, p_hashMap: i64) -> i64 {
         var l_domDocumentString: i64 = jm_get_1__hS(l_hashMap, jgetf_CONFIGURATION(StoreFrontData__s_getInstance_0()));
         if jexc != 0 { return 0; }
         if jt(jb(l_domDocumentString == 0)) {
-            var l_document: i64 = DomDocumentHelper__s_create_1__hS(l_domDocumentString);
+            var l_document: i64 = DomDocumentHelper__s_create_1__hS__xString(l_domDocumentString);
             if jexc != 0 { return 0; }
-            jm_setContextConfigurationInterface_1__hO(this, jm_getInstance_1__hO(ContextConfigurationInterfaceFactory__s_getInstance_0(), l_document));
+            jm_setContextConfigurationInterface_1__hO(this, jm_getInstance_1__hO__xDocument(ContextConfigurationInterfaceFactory__s_getInstance_0(), l_document));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -178,9 +185,9 @@ recursive fn StoreFront__new_b_1(p_hashMap: i64) -> i64 {
 recursive fn StoreFront__m_isColumn_1__pS(this: i64, p_columnName: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_columnName: i64 = p_columnName;
-        let jcond_N79111: i64 = jb(jt(jb(jm_compareTo_1__hS(l_columnName, jgetf_NAME(StoreFrontData__s_getInstance_0())) == 0)) || jt(jb(jm_compareTo_1__hS(l_columnName, UserData__sget_MAINEMAIL()) == 0)));
+        let jcond_N79136: i64 = jb(jt(jb(jm_compareTo_1__hS__xString(l_columnName, jgetf_NAME(StoreFrontData__s_getInstance_0())) == 0)) || jt(jb(jm_compareTo_1__hS__xString(l_columnName, UserData__sget_MAINEMAIL()) == 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N79111) {
+        if jt(jcond_N79136) {
             return 1;
         } else {
             return 0;
@@ -216,14 +223,14 @@ recursive fn StoreFront__m_create_3__pSSO(this: i64, p_append: i64, p_key: i64, 
     var l_hashMap: i64 = p_hashMap;
         var l_path: i64 = jm_get_1__hS(l_hashMap, l_key);
         if jexc != 0 { return 0; }
-        let jcond_N79882: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_path);
+        let jcond_N79909: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_path);
         if jexc != 0 { return 0; }
-        if jt(jcond_N79882) {
+        if jt(jcond_N79909) {
             return StoreFront__uget_EMPTY_STRING(this);
         } else {
-            let jcond_N79930: i64 = jm_isColumn_1__hS(this, l_path);
+            let jcond_N79957: i64 = jm_isColumn_1__hS(this, l_path);
             if jexc != 0 { return 0; }
-            if jt(jcond_N79930) {
+            if jt(jcond_N79957) {
                 return jr_concat(jm_get_1__hS(l_hashMap, l_path), l_append);
             } else {
                 return l_path;
@@ -294,25 +301,25 @@ recursive fn StoreFront__m_getFormData_1__pO(this: i64, p_storeHashMap: i64) -> 
 }
 recursive fn StoreFront__m_isNameValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N82436: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), StoreFront__uget_name(this), StoreFront__uget_MINSTORENAMELENGTH(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N82463: i64 = jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), StoreFront__uget_name(this), StoreFront__uget_MINSTORENAMELENGTH(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N82436) {
+        if jt(jcond_N82463) {
             return Boolean__s_valueOf_1(0);
         } else {
             var l_isEscapedCharactersContained: i64 = 0;
             var l_storeNameEscaped: i64 = StringEscapeUtils__s_escapeHtml3_1__hS(StoreFront__uget_name(this));
             if jexc != 0 { return 0; }
-            let jcond_N82626: i64 = jb(jm_compareTo_1__hS(StoreFront__uget_name(this), l_storeNameEscaped) != 0);
+            let jcond_N82653: i64 = jb(jm_compareTo_1__hS__xString(StoreFront__uget_name(this), l_storeNameEscaped) != 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N82626) {
+            if jt(jcond_N82653) {
                 l_isEscapedCharactersContained = 1;
             }
             var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
             if jexc != 0 { return 0; }
             var l_isSpacesContained: i64 = 0;
-            let jcond_N82793: i64 = jm_containsSpaces_1__hS(l_stringValidationUtil, StoreFront__uget_name(this));
+            let jcond_N82821: i64 = jm_containsSpaces_1__hS(l_stringValidationUtil, StoreFront__uget_name(this));
             if jexc != 0 { return 0; }
-            if jt(jcond_N82793) {
+            if jt(jcond_N82821) {
                 l_isSpacesContained = 1;
             }
             if jt(jb(jt(l_isSpacesContained) || jt(l_isEscapedCharactersContained))) {
@@ -334,129 +341,129 @@ recursive fn StoreFront__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N83354: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_basketName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N83382: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_basketName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83354) {
+        if jt(jcond_N83382) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N83471: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_homeHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N83499: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_homeHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83471) {
+        if jt(jcond_N83499) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N83588: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_homeHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N83616: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_homeHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83588) {
+        if jt(jcond_N83616) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N83716: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_hostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N83744: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_hostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83716) {
+        if jt(jcond_N83744) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N83833: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_hostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N83861: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_hostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83833) {
+        if jt(jcond_N83861) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N83961: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testHomeHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N83989: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testHomeHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N83961) {
+        if jt(jcond_N83989) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N84078: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testHomeHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N84106: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testHomeHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N84078) {
+        if jt(jcond_N84106) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N84206: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N84234: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N84206) {
+        if jt(jcond_N84234) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N84323: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N84351: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N84323) {
+        if jt(jcond_N84351) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N84451: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_imagePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N84479: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_imagePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N84451) {
+        if jt(jcond_N84479) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N84579: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_staticPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N84607: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_staticPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N84579) {
+        if jt(jcond_N84607) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N84707: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_categoryPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N84735: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_categoryPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N84707) {
+        if jt(jcond_N84735) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N84835: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_inventoryControl(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N84863: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_inventoryControl(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N84835) {
+        if jt(jcond_N84863) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N84952: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_subStores(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N84980: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_subStores(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N84952) {
+        if jt(jcond_N84980) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N85073: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_tagLocation(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N85101: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_tagLocation(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N85073) {
+        if jt(jcond_N85101) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N85190: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_packageLocation(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N85218: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_packageLocation(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N85190) {
+        if jt(jcond_N85218) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N85307: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftp(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N85335: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftp(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N85307) {
+        if jt(jcond_N85335) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N85424: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_ftpPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N85452: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_ftpPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N85424) {
+        if jt(jcond_N85452) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N85552: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftpUserName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N85580: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftpUserName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N85552) {
+        if jt(jcond_N85580) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N85669: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftpPassword(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N85697: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftpPassword(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N85669) {
+        if jt(jcond_N85697) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N85786: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtp(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N85814: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtp(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N85786) {
+        if jt(jcond_N85814) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N85903: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testFtpPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N85931: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testFtpPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N85903) {
+        if jt(jcond_N85931) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N86031: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtpUserName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N86059: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtpUserName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N86031) {
+        if jt(jcond_N86059) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N86148: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtpPassword(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N86176: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtpPassword(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N86148) {
+        if jt(jcond_N86176) {
             l_valid = Boolean__s_valueOf_1(0);
         }
-        let jcond_N86265: i64 = jb(jm_booleanValue_0(l_valid) == 1);
+        let jcond_N86293: i64 = jb(jm_booleanValue_0(l_valid) == 1);
         if jexc != 0 { return 0; }
-        if jt(jcond_N86265) {
+        if jt(jcond_N86293) {
             return Boolean__s_valueOf_1(1);
         } else {
             return Boolean__s_valueOf_1(0);
@@ -467,9 +474,9 @@ recursive fn StoreFront__m_nameValidationInfo_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N86450: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_name(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+        let jcond_N86478: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_name(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N86450) {
+        if jt(jcond_N86478) {
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("Name is invalid. Must be < "));
@@ -492,9 +499,9 @@ recursive fn StoreFront__m_validationInfo_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuffer, jm_nameValidationInfo_0(this));
             if jexc != 0 { break; }
-            let jcond_N86909: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_basketName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N86937: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_basketName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N86909) {
+            if jt(jcond_N86937) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Basket name is invalid. Must be < "));
                 if jexc != 0 { break; }
                 jm_appendint_1__hI(l_stringBuffer, StoreFront__uget_MAXCHAR(this));
@@ -502,9 +509,9 @@ recursive fn StoreFront__m_validationInfo_0(this: i64) -> i64 {
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters.<br>"));
                 if jexc != 0 { break; }
             }
-            let jcond_N87089: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_homeHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N87117: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_homeHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N87089) {
+            if jt(jcond_N87117) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Home host name is invalid. Must be < "));
                 if jexc != 0 { break; }
                 jm_appendint_1__hI(l_stringBuffer, StoreFront__uget_MAXCHAR(this));
@@ -512,9 +519,9 @@ recursive fn StoreFront__m_validationInfo_0(this: i64) -> i64 {
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters.<br>"));
                 if jexc != 0 { break; }
             }
-            let jcond_N87269: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_homeHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N87297: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_homeHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N87269) {
+            if jt(jcond_N87297) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Home host name path is invalid. Must be < "));
                 if jexc != 0 { break; }
                 jm_appendint_1__hI(l_stringBuffer, StoreFront__uget_MAXCHAR(this));
@@ -522,9 +529,9 @@ recursive fn StoreFront__m_validationInfo_0(this: i64) -> i64 {
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters.<br>"));
                 if jexc != 0 { break; }
             }
-            let jcond_N87460: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_hostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N87488: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_hostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N87460) {
+            if jt(jcond_N87488) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Host name is invalid. Must be < "));
                 if jexc != 0 { break; }
                 jm_appendint_1__hI(l_stringBuffer, StoreFront__uget_MAXCHAR(this));
@@ -532,9 +539,9 @@ recursive fn StoreFront__m_validationInfo_0(this: i64) -> i64 {
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters.<br>"));
                 if jexc != 0 { break; }
             }
-            let jcond_N87640: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_hostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N87668: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_hostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N87640) {
+            if jt(jcond_N87668) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Host name path is invalid. Must be < "));
                 if jexc != 0 { break; }
                 jm_appendint_1__hI(l_stringBuffer, StoreFront__uget_MAXCHAR(this));
@@ -542,117 +549,117 @@ recursive fn StoreFront__m_validationInfo_0(this: i64) -> i64 {
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters.<br>"));
                 if jexc != 0 { break; }
             }
-            let jcond_N87831: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testHomeHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N87859: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testHomeHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N87831) {
+            if jt(jcond_N87859) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test home host name is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N87971: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testHomeHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N87999: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testHomeHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N87971) {
+            if jt(jcond_N87999) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test home host name path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N88122: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N88150: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N88122) {
+            if jt(jcond_N88150) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test host name is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N88262: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N88290: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N88262) {
+            if jt(jcond_N88290) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test host name path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N88413: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_imagePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N88441: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_imagePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N88413) {
+            if jt(jcond_N88441) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Image path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N88564: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_staticPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N88592: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_staticPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N88564) {
+            if jt(jcond_N88592) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Static path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N88715: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_categoryPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N88743: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_categoryPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N88715) {
+            if jt(jcond_N88743) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Category path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N88866: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_inventoryControl(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N88894: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_inventoryControl(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N88866) {
+            if jt(jcond_N88894) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Inventory control is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N89006: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_subStores(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N89034: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_subStores(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N89006) {
+            if jt(jcond_N89034) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Sub stores is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N89150: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_tagLocation(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N89178: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_tagLocation(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N89150) {
+            if jt(jcond_N89178) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Tag location is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N89290: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_packageLocation(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N89318: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_packageLocation(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N89290) {
+            if jt(jcond_N89318) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Package location is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N89430: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftp(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N89458: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftp(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N89430) {
+            if jt(jcond_N89458) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Ftp is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N89570: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_ftpPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N89598: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_ftpPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N89570) {
+            if jt(jcond_N89598) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Ftp path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N89721: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftpUserName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N89749: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftpUserName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N89721) {
+            if jt(jcond_N89749) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Ftp username is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N89861: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftpPassword(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N89889: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftpPassword(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N89861) {
+            if jt(jcond_N89889) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Ftp password is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N90001: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtp(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N90029: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtp(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N90001) {
+            if jt(jcond_N90029) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test ftp is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N90141: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testFtpPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N90169: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testFtpPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N90141) {
+            if jt(jcond_N90169) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test ftp Path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N90292: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtpUserName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N90320: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtpUserName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N90292) {
+            if jt(jcond_N90320) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test ftp username is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
-            let jcond_N90432: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtpPassword(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
+            let jcond_N90460: i64 = jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtpPassword(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N90432) {
+            if jt(jcond_N90460) {
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test ftp password is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")));
                 if jexc != 0 { break; }
             }
@@ -662,9 +669,9 @@ recursive fn StoreFront__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N90607: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N90635: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N90607) {
+            if jt(jcond_N90635) {
                 jm_put_4__hSOSO(StoreFront__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -681,9 +688,9 @@ recursive fn StoreFront__m_getTestHtmlPath_0(this: i64) -> i64 {
 recursive fn StoreFront__m_getCurrentHostName_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_location: i64 = StoreFront__uget_EMPTY_STRING(this);
-        let jcond_N90914: i64 = URLGLOBALS__s_isTestingMode_0();
+        let jcond_N90942: i64 = URLGLOBALS__s_isTestingMode_0();
         if jexc != 0 { return 0; }
-        if jt(jcond_N90914) {
+        if jt(jcond_N90942) {
             jasg(l_location, jm_getTestHostName_0(this));
             if jexc != 0 { return 0; }
         } else {
@@ -696,9 +703,9 @@ recursive fn StoreFront__m_getCurrentHostName_0(this: i64) -> i64 {
 recursive fn StoreFront__m_getCurrentHostNamePath_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_location: i64 = StoreFront__uget_EMPTY_STRING(this);
-        let jcond_N91106: i64 = URLGLOBALS__s_isTestingMode_0();
+        let jcond_N91134: i64 = URLGLOBALS__s_isTestingMode_0();
         if jexc != 0 { return 0; }
-        if jt(jcond_N91106) {
+        if jt(jcond_N91134) {
             jasg(l_location, jm_getTestHostNamePath_0(this));
             if jexc != 0 { return 0; }
         } else {
@@ -711,9 +718,9 @@ recursive fn StoreFront__m_getCurrentHostNamePath_0(this: i64) -> i64 {
 recursive fn StoreFront__m_getCurrentHomeHostName_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_location: i64 = StoreFront__uget_EMPTY_STRING(this);
-        let jcond_N91302: i64 = URLGLOBALS__s_isTestingMode_0();
+        let jcond_N91330: i64 = URLGLOBALS__s_isTestingMode_0();
         if jexc != 0 { return 0; }
-        if jt(jcond_N91302) {
+        if jt(jcond_N91330) {
             jasg(l_location, jm_getTestHomeHostName_0(this));
             if jexc != 0 { return 0; }
         } else {
@@ -726,9 +733,9 @@ recursive fn StoreFront__m_getCurrentHomeHostName_0(this: i64) -> i64 {
 recursive fn StoreFront__m_getCurrentHomeHostNamePath_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_location: i64 = StoreFront__uget_EMPTY_STRING(this);
-        let jcond_N91498: i64 = URLGLOBALS__s_isTestingMode_0();
+        let jcond_N91526: i64 = URLGLOBALS__s_isTestingMode_0();
         if jexc != 0 { return 0; }
-        if jt(jcond_N91498) {
+        if jt(jcond_N91526) {
             jasg(l_location, jm_getTestHomeHostNamePath_0(this));
             if jexc != 0 { return 0; }
         } else {
@@ -1063,19 +1070,19 @@ recursive fn StoreFront__m_createDirectories_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_storeAbPath: i64 = AbPath__new_2(jr_concat(URLGLOBALS__s_getWebappPath_0(), jm_getCurrentHomeHostNamePath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        let jcond_N96001: i64 = jnot(jm_create_1__hO(StoreFront__uget_directory(this), l_storeAbPath));
+        let jcond_N96029: i64 = jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), l_storeAbPath));
         if jexc != 0 { return 0; }
-        if jt(jcond_N96001) {
+        if jt(jcond_N96029) {
             return 0;
         }
-        let jcond_N96063: i64 = jnot(jm_create_1__hO(StoreFront__uget_directory(this), AbPath__new_2(jr_concat(jr_strOf(l_storeAbPath), jm_getCategoryPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))));
+        let jcond_N96092: i64 = jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), AbPath__new_2(jr_concat(jr_strOf(l_storeAbPath), jm_getCategoryPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N96063) {
+        if jt(jcond_N96092) {
             return 0;
         }
-        let jcond_N96194: i64 = jnot(jm_create_1__hO(StoreFront__uget_directory(this), AbPath__new_2(jr_concat(jr_strOf(l_storeAbPath), jm_getStaticPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))));
+        let jcond_N96224: i64 = jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), AbPath__new_2(jr_concat(jr_strOf(l_storeAbPath), jm_getStaticPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N96194) {
+        if jt(jcond_N96224) {
             return 0;
         }
         return 1;
@@ -1086,9 +1093,9 @@ recursive fn StoreFront__m_install_2__pII(this: i64, p_current: i64, p_total: i6
     var l_current: i64 = p_current;
     var l_total: i64 = p_total;
         loop {
-            let jcond_N96383: i64 = jnot(jm_createDirectories_0(this));
+            let jcond_N96414: i64 = jnot(jm_createDirectories_0(this));
             if jexc != 0 { break; }
-            if jt(jcond_N96383) {
+            if jt(jcond_N96414) {
                 jthrow(Exception__new_1(jr_str("Unable to create store directories")));
                 if jexc != 0 { break; }
             }
@@ -1131,9 +1138,9 @@ recursive fn StoreFront__m_install_2__pII(this: i64, p_current: i64, p_total: i6
             var l_toDirectoryAbPath: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
             if jexc != 0 { break; }
             if jt(jb(l_current == 0)) {
-                let jcond_N97537: i64 = jnot(jm_create_1__hO(StoreFront__uget_directory(this), l_toDirectoryAbPath));
+                let jcond_N97568: i64 = jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), l_toDirectoryAbPath));
                 if jexc != 0 { break; }
-                if jt(jcond_N97537) {
+                if jt(jcond_N97568) {
                     jthrow(Exception__new_1(jr_concat(jr_str("Unable to create store view directory: "), jm_toString_0(l_toDirectoryAbPath))));
                     if jexc != 0 { break; }
                 }
@@ -1145,9 +1152,9 @@ recursive fn StoreFront__m_install_2__pII(this: i64, p_current: i64, p_total: i6
             if jt(jb(l_current < l_viewTotal)) {
                 var l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_fromSpecialDirectoryAbPath);
                 if jexc != 0 { break; }
-                let jcond_N98086: i64 = jm_isDirectory_0(l_file);
+                let jcond_N98118: i64 = jm_isDirectory_0(l_file);
                 if jexc != 0 { break; }
-                if jt(jcond_N98086) {
+                if jt(jcond_N98118) {
                     var l_halfViewTotal: i64 = jidiv(l_viewTotal, 2);
                     if jexc != 0 { break; }
                     if jt(jb(l_current < l_halfViewTotal)) {
@@ -1173,9 +1180,9 @@ recursive fn StoreFront__m_install_2__pII(this: i64, p_current: i64, p_total: i6
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N98457: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N98489: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N98457) {
+            if jt(jcond_N98489) {
                 jm_put_4__hSOSO(StoreFront__uget_logUtil(this), jgetf_EXCEPTION(StoreFront__uget_commonStrings(this)), this, jr_str("install()"), l_e);
                 if jexc != 0 { return 0; }
             }

@@ -19,8 +19,15 @@
 // jfield InputMapping logUtil commonStrings hashtable mappedList
 var InputMapping__sinit: i64 = 0;
 recursive fn InputMapping__clinit() -> i64 {
-    if jexc != 0 || InputMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputMapping__sinit == 2 { return jr_noClassDef("InputMapping"); }
+    if InputMapping__sinit != 0 { return 0; }
     InputMapping__sinit = 1;
+    InputMapping__clinitBody();
+    if jexc != 0 { InputMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputMapping__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -95,9 +102,9 @@ recursive fn InputMapping__m_remove_2__pOO(this: i64, p_input: i64, p_mappedToIn
         if jexc != 0 { return 0; }
         var l_list: i64 = jm_getMappedInput_1__hO(this, l_input);
         if jexc != 0 { return 0; }
-        let jcond_N70690: i64 = jm_contains_1__hO(l_list, l_mappedToInput);
+        let jcond_N70712: i64 = jm_contains_1__hO(l_list, l_mappedToInput);
         if jexc != 0 { return 0; }
-        if jt(jcond_N70690) {
+        if jt(jcond_N70712) {
             jm_remove_1__hO(l_list, l_mappedToInput);
             if jexc != 0 { return 0; }
             jm_remove_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);
@@ -143,9 +150,9 @@ recursive fn InputMapping__m_add_2__pOO(this: i64, p_input: i64, p_mappedToInput
     var l_mappedToInput: i64 = p_mappedToInput;
         var l_list: i64 = jm_getMappedInput_1__hO(this, l_input);
         if jexc != 0 { return 0; }
-        let jcond_N71634: i64 = jnot(jm_contains_1__hO(l_list, l_mappedToInput));
+        let jcond_N71656: i64 = jnot(jm_contains_1__hO(l_list, l_mappedToInput));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71634) {
+        if jt(jcond_N71656) {
             jm_add_1__hO(l_list, l_mappedToInput);
             if jexc != 0 { return 0; }
             jm_add_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);

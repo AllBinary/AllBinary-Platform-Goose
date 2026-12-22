@@ -19,8 +19,15 @@
 // jfield AnimationFactoryInitializationVisitor width height dx dy originalDx originalDy
 var AnimationFactoryInitializationVisitor__sinit: i64 = 0;
 recursive fn AnimationFactoryInitializationVisitor__clinit() -> i64 {
-    if jexc != 0 || AnimationFactoryInitializationVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AnimationFactoryInitializationVisitor__sinit == 2 { return jr_noClassDef("AnimationFactoryInitializationVisitor"); }
+    if AnimationFactoryInitializationVisitor__sinit != 0 { return 0; }
     AnimationFactoryInitializationVisitor__sinit = 1;
+    AnimationFactoryInitializationVisitor__clinitBody();
+    if jexc != 0 { AnimationFactoryInitializationVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AnimationFactoryInitializationVisitor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

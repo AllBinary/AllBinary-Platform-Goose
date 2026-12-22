@@ -19,8 +19,15 @@
 // jfield StoreCategoryFactory logUtil transformInfoInterface
 var StoreCategoryFactory__sinit: i64 = 0;
 recursive fn StoreCategoryFactory__clinit() -> i64 {
-    if jexc != 0 || StoreCategoryFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreCategoryFactory__sinit == 2 { return jr_noClassDef("StoreCategoryFactory"); }
+    if StoreCategoryFactory__sinit != 0 { return 0; }
     StoreCategoryFactory__sinit = 1;
+    StoreCategoryFactory__clinitBody();
+    if jexc != 0 { StoreCategoryFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreCategoryFactory__clinitBody() -> i64 {
     CategoryAbstractFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

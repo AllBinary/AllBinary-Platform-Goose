@@ -20,8 +20,15 @@
 // jabstract LayerPlacementInterfaceBasicArrayListFactoryInterface getOnDemandResources_0
 var LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit: i64 = 0;
 recursive fn LayerPlacementInterfaceBasicArrayListFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit == 2 { return jr_noClassDef("LayerPlacementInterfaceBasicArrayListFactoryInterface"); }
+    if LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit != 0 { return 0; }
     LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit = 1;
+    LayerPlacementInterfaceBasicArrayListFactoryInterface__clinitBody();
+    if jexc != 0 { LayerPlacementInterfaceBasicArrayListFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerPlacementInterfaceBasicArrayListFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jfield AutoCompoundRotationAnimation animationInterfaceArray
 var AutoCompoundRotationAnimation__sinit: i64 = 0;
 recursive fn AutoCompoundRotationAnimation__clinit() -> i64 {
-    if jexc != 0 || AutoCompoundRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AutoCompoundRotationAnimation__sinit == 2 { return jr_noClassDef("AutoCompoundRotationAnimation"); }
+    if AutoCompoundRotationAnimation__sinit != 0 { return 0; }
     AutoCompoundRotationAnimation__sinit = 1;
+    AutoCompoundRotationAnimation__clinitBody();
+    if jexc != 0 { AutoCompoundRotationAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AutoCompoundRotationAnimation__clinitBody() -> i64 {
     RotationAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

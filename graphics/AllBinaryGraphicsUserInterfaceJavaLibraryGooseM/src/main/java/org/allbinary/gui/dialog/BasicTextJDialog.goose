@@ -19,8 +19,15 @@
 // jfield BasicTextJDialog closeListenerInterface jButton1 textJLabel
 var BasicTextJDialog__sinit: i64 = 0;
 recursive fn BasicTextJDialog__clinit() -> i64 {
-    if jexc != 0 || BasicTextJDialog__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicTextJDialog__sinit == 2 { return jr_noClassDef("BasicTextJDialog"); }
+    if BasicTextJDialog__sinit != 0 { return 0; }
     BasicTextJDialog__sinit = 1;
+    BasicTextJDialog__clinitBody();
+    if jexc != 0 { BasicTextJDialog__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicTextJDialog__clinitBody() -> i64 {
     JDialog__clinit();
     if jexc != 0 { return 0; }
     return 0;

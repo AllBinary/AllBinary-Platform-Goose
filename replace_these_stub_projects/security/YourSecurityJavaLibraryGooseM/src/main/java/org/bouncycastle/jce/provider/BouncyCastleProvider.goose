@@ -10,8 +10,15 @@ var BouncyCastleProvider__sv_PROVIDER_NAME: i64 = 0;
 recursive fn BouncyCastleProvider__sget_PROVIDER_NAME() -> i64 { BouncyCastleProvider__clinit(); return BouncyCastleProvider__sv_PROVIDER_NAME; }
 recursive fn BouncyCastleProvider__sset_PROVIDER_NAME(v: i64) -> i64 { BouncyCastleProvider__clinit(); if jexc != 0 { return 0; } BouncyCastleProvider__sv_PROVIDER_NAME = v; return v; }
 recursive fn BouncyCastleProvider__clinit() -> i64 {
-    if jexc != 0 || BouncyCastleProvider__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BouncyCastleProvider__sinit == 2 { return jr_noClassDef("BouncyCastleProvider"); }
+    if BouncyCastleProvider__sinit != 0 { return 0; }
     BouncyCastleProvider__sinit = 1;
+    BouncyCastleProvider__clinitBody();
+    if jexc != 0 { BouncyCastleProvider__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BouncyCastleProvider__clinitBody() -> i64 {
     Provider__clinit();
     if jexc != 0 { return 0; }
     BouncyCastleProvider__sv_info = jr_str("BouncyCastle Security Provider v1.41");

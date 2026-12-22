@@ -19,8 +19,15 @@
 // jfield GeographicMapCellPathHistoryInfo previousGeographicMapCellPosition previousOnPathGeographicMapCellPosition nextUnvisitedOnPathGeographicMapCellPosition nextOnPathGeographicMapCellPosition nextChosenOnPathGeographicMapCellPosition
 var GeographicMapCellPathHistoryInfo__sinit: i64 = 0;
 recursive fn GeographicMapCellPathHistoryInfo__clinit() -> i64 {
-    if jexc != 0 || GeographicMapCellPathHistoryInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeographicMapCellPathHistoryInfo__sinit == 2 { return jr_noClassDef("GeographicMapCellPathHistoryInfo"); }
+    if GeographicMapCellPathHistoryInfo__sinit != 0 { return 0; }
     GeographicMapCellPathHistoryInfo__sinit = 1;
+    GeographicMapCellPathHistoryInfo__clinitBody();
+    if jexc != 0 { GeographicMapCellPathHistoryInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeographicMapCellPathHistoryInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

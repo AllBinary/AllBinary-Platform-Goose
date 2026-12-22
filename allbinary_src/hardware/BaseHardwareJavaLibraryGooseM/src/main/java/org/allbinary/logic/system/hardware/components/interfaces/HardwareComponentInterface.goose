@@ -20,8 +20,15 @@
 // jabstract HardwareComponentInterface toString_0
 var HardwareComponentInterface__sinit: i64 = 0;
 recursive fn HardwareComponentInterface__clinit() -> i64 {
-    if jexc != 0 || HardwareComponentInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HardwareComponentInterface__sinit == 2 { return jr_noClassDef("HardwareComponentInterface"); }
+    if HardwareComponentInterface__sinit != 0 { return 0; }
     HardwareComponentInterface__sinit = 1;
+    HardwareComponentInterface__clinitBody();
+    if jexc != 0 { HardwareComponentInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HardwareComponentInterface__clinitBody() -> i64 {
     return 0;
 }
 

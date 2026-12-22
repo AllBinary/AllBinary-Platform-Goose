@@ -22,8 +22,15 @@ var PreLogUtil__sv_LOG_SUCCESS: i64 = 0;
 recursive fn PreLogUtil__sget_LOG_SUCCESS() -> i64 { PreLogUtil__clinit(); return PreLogUtil__sv_LOG_SUCCESS; }
 recursive fn PreLogUtil__sset_LOG_SUCCESS(v: i64) -> i64 { PreLogUtil__clinit(); if jexc != 0 { return 0; } PreLogUtil__sv_LOG_SUCCESS = v; return v; }
 recursive fn PreLogUtil__clinit() -> i64 {
-    if jexc != 0 || PreLogUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PreLogUtil__sinit == 2 { return jr_noClassDef("PreLogUtil"); }
+    if PreLogUtil__sinit != 0 { return 0; }
     PreLogUtil__sinit = 1;
+    PreLogUtil__clinitBody();
+    if jexc != 0 { PreLogUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PreLogUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     PreLogUtil__sv_LOG_SUCCESS = jr_str("org.allbinary: ");

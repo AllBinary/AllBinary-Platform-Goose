@@ -19,8 +19,15 @@
 // jfield GameProcessor gameCanvas
 var GameProcessor__sinit: i64 = 0;
 recursive fn GameProcessor__clinit() -> i64 {
-    if jexc != 0 || GameProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameProcessor__sinit == 2 { return jr_noClassDef("GameProcessor"); }
+    if GameProcessor__sinit != 0 { return 0; }
     GameProcessor__sinit = 1;
+    GameProcessor__clinitBody();
+    if jexc != 0 { GameProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameProcessor__clinitBody() -> i64 {
     Processor__clinit();
     if jexc != 0 { return 0; }
     return 0;

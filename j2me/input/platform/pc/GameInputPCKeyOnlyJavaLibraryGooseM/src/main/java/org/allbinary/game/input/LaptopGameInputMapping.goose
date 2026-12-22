@@ -18,8 +18,15 @@
 // jclass LaptopGameInputMapping extends PCGameInputMapping
 var LaptopGameInputMapping__sinit: i64 = 0;
 recursive fn LaptopGameInputMapping__clinit() -> i64 {
-    if jexc != 0 || LaptopGameInputMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LaptopGameInputMapping__sinit == 2 { return jr_noClassDef("LaptopGameInputMapping"); }
+    if LaptopGameInputMapping__sinit != 0 { return 0; }
     LaptopGameInputMapping__sinit = 1;
+    LaptopGameInputMapping__clinitBody();
+    if jexc != 0 { LaptopGameInputMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LaptopGameInputMapping__clinitBody() -> i64 {
     PCGameInputMapping__clinit();
     if jexc != 0 { return 0; }
     return 0;

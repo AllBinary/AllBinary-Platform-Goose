@@ -27,8 +27,15 @@ var InGameOptionsForm__sv_DEFAULT: i64 = 0;
 recursive fn InGameOptionsForm__sget_DEFAULT() -> i64 { InGameOptionsForm__clinit(); return InGameOptionsForm__sv_DEFAULT; }
 recursive fn InGameOptionsForm__sset_DEFAULT(v: i64) -> i64 { InGameOptionsForm__clinit(); if jexc != 0 { return 0; } InGameOptionsForm__sv_DEFAULT = v; return v; }
 recursive fn InGameOptionsForm__clinit() -> i64 {
-    if jexc != 0 || InGameOptionsForm__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InGameOptionsForm__sinit == 2 { return jr_noClassDef("InGameOptionsForm"); }
+    if InGameOptionsForm__sinit != 0 { return 0; }
     InGameOptionsForm__sinit = 1;
+    InGameOptionsForm__clinitBody();
+    if jexc != 0 { InGameOptionsForm__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InGameOptionsForm__clinitBody() -> i64 {
     CommandForm__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = Command__new_4(jr_str("Options In Game"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1); if jexc != 0 { return 0; } InGameOptionsForm__sv_DISPLAY = jv; }

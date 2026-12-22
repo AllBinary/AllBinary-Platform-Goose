@@ -19,8 +19,15 @@
 // jfield RemoteHighScoresSubmissionProcessor logUtil commonStrings noCrypt
 var RemoteHighScoresSubmissionProcessor__sinit: i64 = 0;
 recursive fn RemoteHighScoresSubmissionProcessor__clinit() -> i64 {
-    if jexc != 0 || RemoteHighScoresSubmissionProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RemoteHighScoresSubmissionProcessor__sinit == 2 { return jr_noClassDef("RemoteHighScoresSubmissionProcessor"); }
+    if RemoteHighScoresSubmissionProcessor__sinit != 0 { return 0; }
     RemoteHighScoresSubmissionProcessor__sinit = 1;
+    RemoteHighScoresSubmissionProcessor__clinitBody();
+    if jexc != 0 { RemoteHighScoresSubmissionProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RemoteHighScoresSubmissionProcessor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

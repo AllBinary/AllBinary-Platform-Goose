@@ -19,8 +19,15 @@
 // jfield AbstractArrayListPool commonStrings buffers cacheableInterfaceFactoryInterface
 var AbstractArrayListPool__sinit: i64 = 0;
 recursive fn AbstractArrayListPool__clinit() -> i64 {
-    if jexc != 0 || AbstractArrayListPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbstractArrayListPool__sinit == 2 { return jr_noClassDef("AbstractArrayListPool"); }
+    if AbstractArrayListPool__sinit != 0 { return 0; }
     AbstractArrayListPool__sinit = 1;
+    AbstractArrayListPool__clinitBody();
+    if jexc != 0 { AbstractArrayListPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbstractArrayListPool__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

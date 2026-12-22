@@ -33,8 +33,15 @@ var ImageActionScriptOutputData__sv_TYPES: i64 = 0;
 recursive fn ImageActionScriptOutputData__sget_TYPES() -> i64 { ImageActionScriptOutputData__clinit(); return ImageActionScriptOutputData__sv_TYPES; }
 recursive fn ImageActionScriptOutputData__sset_TYPES(v: i64) -> i64 { ImageActionScriptOutputData__clinit(); if jexc != 0 { return 0; } ImageActionScriptOutputData__sv_TYPES = v; return v; }
 recursive fn ImageActionScriptOutputData__clinit() -> i64 {
-    if jexc != 0 || ImageActionScriptOutputData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageActionScriptOutputData__sinit == 2 { return jr_noClassDef("ImageActionScriptOutputData"); }
+    if ImageActionScriptOutputData__sinit != 0 { return 0; }
     ImageActionScriptOutputData__sinit = 1;
+    ImageActionScriptOutputData__clinitBody();
+    if jexc != 0 { ImageActionScriptOutputData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageActionScriptOutputData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ImageActionScriptOutputData__sv_NAME = jr_str("IMAGE_ACTION_OUTPUT_NAME");

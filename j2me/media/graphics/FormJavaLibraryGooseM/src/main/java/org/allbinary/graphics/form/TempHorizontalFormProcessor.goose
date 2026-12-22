@@ -19,8 +19,15 @@
 // jfield TempHorizontalFormProcessor scrollCurrentSelectionForm
 var TempHorizontalFormProcessor__sinit: i64 = 0;
 recursive fn TempHorizontalFormProcessor__clinit() -> i64 {
-    if jexc != 0 || TempHorizontalFormProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TempHorizontalFormProcessor__sinit == 2 { return jr_noClassDef("TempHorizontalFormProcessor"); }
+    if TempHorizontalFormProcessor__sinit != 0 { return 0; }
     TempHorizontalFormProcessor__sinit = 1;
+    TempHorizontalFormProcessor__clinitBody();
+    if jexc != 0 { TempHorizontalFormProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TempHorizontalFormProcessor__clinitBody() -> i64 {
     Processor__clinit();
     if jexc != 0 { return 0; }
     return 0;

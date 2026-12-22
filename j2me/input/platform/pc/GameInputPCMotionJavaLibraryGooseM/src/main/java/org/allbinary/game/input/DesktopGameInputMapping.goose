@@ -18,8 +18,15 @@
 // jclass DesktopGameInputMapping extends PCGameInputMapping
 var DesktopGameInputMapping__sinit: i64 = 0;
 recursive fn DesktopGameInputMapping__clinit() -> i64 {
-    if jexc != 0 || DesktopGameInputMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DesktopGameInputMapping__sinit == 2 { return jr_noClassDef("DesktopGameInputMapping"); }
+    if DesktopGameInputMapping__sinit != 0 { return 0; }
     DesktopGameInputMapping__sinit = 1;
+    DesktopGameInputMapping__clinitBody();
+    if jexc != 0 { DesktopGameInputMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DesktopGameInputMapping__clinitBody() -> i64 {
     PCGameInputMapping__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield TimeLastModifiedView timeLastModified
 var TimeLastModifiedView__sinit: i64 = 0;
 recursive fn TimeLastModifiedView__clinit() -> i64 {
-    if jexc != 0 || TimeLastModifiedView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimeLastModifiedView__sinit == 2 { return jr_noClassDef("TimeLastModifiedView"); }
+    if TimeLastModifiedView__sinit != 0 { return 0; }
     TimeLastModifiedView__sinit = 1;
+    TimeLastModifiedView__clinitBody();
+    if jexc != 0 { TimeLastModifiedView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimeLastModifiedView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

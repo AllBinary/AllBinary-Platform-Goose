@@ -18,8 +18,15 @@
 // jclass ColorCacheableFactory extends Object implements CacheableInterfaceFactoryInterface
 var ColorCacheableFactory__sinit: i64 = 0;
 recursive fn ColorCacheableFactory__clinit() -> i64 {
-    if jexc != 0 || ColorCacheableFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ColorCacheableFactory__sinit == 2 { return jr_noClassDef("ColorCacheableFactory"); }
+    if ColorCacheableFactory__sinit != 0 { return 0; }
     ColorCacheableFactory__sinit = 1;
+    ColorCacheableFactory__clinitBody();
+    if jexc != 0 { ColorCacheableFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ColorCacheableFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

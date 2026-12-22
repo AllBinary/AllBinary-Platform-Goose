@@ -22,8 +22,15 @@ var DomHelper__sv_instance: i64 = 0;
 recursive fn DomHelper__sget_instance() -> i64 { DomHelper__clinit(); return DomHelper__sv_instance; }
 recursive fn DomHelper__sset_instance(v: i64) -> i64 { DomHelper__clinit(); if jexc != 0 { return 0; } DomHelper__sv_instance = v; return v; }
 recursive fn DomHelper__clinit() -> i64 {
-    if jexc != 0 || DomHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DomHelper__sinit == 2 { return jr_noClassDef("DomHelper"); }
+    if DomHelper__sinit != 0 { return 0; }
     DomHelper__sinit = 1;
+    DomHelper__clinitBody();
+    if jexc != 0 { DomHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DomHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = DomHelper__new_0(); if jexc != 0 { return 0; } DomHelper__sv_instance = jv; }
@@ -84,7 +91,7 @@ recursive fn DomHelper__m_createDocument_1__pO(this: i64, p_xmlFile: i64) -> i64
             if jexc != 0 { break; }
             var l_builder: i64 = jm_newDocumentBuilder_0(l_factory);
             if jexc != 0 { break; }
-            var l_document: i64 = jm_parse_1__hO(l_builder, l_xmlFile);
+            var l_document: i64 = jm_parse_1__hO__xFile(l_builder, l_xmlFile);
             if jexc != 0 { break; }
             return l_document;
             break;
@@ -162,18 +169,18 @@ recursive fn DomHelper__m_getChildNodeList_2__pSO(this: i64, p_nodeName: i64, p_
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71654 = true;
+            var jfirst_N71655 = true;
             loop {
-                if !jfirst_N71654 {
+                if !jfirst_N71655 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71654 = false;
+                jfirst_N71655 = false;
                 if !jt(jb(l_index < l_numberOfNodes)) { break; }
             var l_node: i64 = jm_item_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
-            let jcond_N71724: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0);
+            let jcond_N71725: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_node), l_nodeName) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N71724) {
+            if jt(jcond_N71725) {
                 return jm_getChildNodes_0(l_node);
             }
             }
@@ -195,18 +202,18 @@ recursive fn DomHelper__m_getChildrenWithoutTextNodes_2__pSO(this: i64, p_nodeNa
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72160 = true;
+            var jfirst_N72162 = true;
             loop {
-                if !jfirst_N72160 {
+                if !jfirst_N72162 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72160 = false;
+                jfirst_N72162 = false;
                 if !jt(jb(l_index < l_numberOfChildren)) { break; }
             var l_node: i64 = jm_item_1__hI(l_childNodeList, l_index);
             if jexc != 0 { break; }
-            let jcond_N72230: i64 = jb(jm_getNodeType_0(l_node) != Node__sget_TEXT_NODE());
+            let jcond_N72232: i64 = jb(jm_getNodeType_0(l_node) != Node__sget_TEXT_NODE());
             if jexc != 0 { break; }
-            if jt(jcond_N72230) {
+            if jt(jcond_N72232) {
                 jm_add_1__hO(l_list, l_node);
                 if jexc != 0 { break; }
             }
@@ -225,18 +232,18 @@ recursive fn DomHelper__m_getWithoutTextNodes_1__pO(this: i64, p_nodeList: i64) 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72574 = true;
+            var jfirst_N72576 = true;
             loop {
-                if !jfirst_N72574 {
+                if !jfirst_N72576 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72574 = false;
+                jfirst_N72576 = false;
                 if !jt(jb(l_index < l_numberOfChildren)) { break; }
             var l_node: i64 = jm_item_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
-            let jcond_N72644: i64 = jb(jm_getNodeType_0(l_node) != Node__sget_TEXT_NODE());
+            let jcond_N72646: i64 = jb(jm_getNodeType_0(l_node) != Node__sget_TEXT_NODE());
             if jexc != 0 { break; }
-            if jt(jcond_N72644) {
+            if jt(jcond_N72646) {
                 jm_add_1__hO(l_list, l_node);
                 if jexc != 0 { break; }
             }
@@ -254,20 +261,20 @@ recursive fn DomHelper__m_searchNodeList_2__pSO__xString_NodeList(this: i64, p_n
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72926 = true;
+            var jfirst_N72928 = true;
             loop {
-                if !jfirst_N72926 {
+                if !jfirst_N72928 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72926 = false;
+                jfirst_N72928 = false;
                 if !jt(jb(l_index < l_numberOfNodes)) { break; }
             var l_node: i64 = jm_item_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
             jm_putF_3__hSOS(DomHelper__uget_logUtil(this), jr_concat(jr_str("NodeName: "), jm_getNodeName_0(l_node)), this, jr_str("searchNodeList"));
             if jexc != 0 { break; }
-            let jcond_N73067: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0);
+            let jcond_N73069: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_node), l_nodeName) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N73067) {
+            if jt(jcond_N73069) {
                 return l_node;
             }
             }
@@ -285,20 +292,20 @@ recursive fn DomHelper__m_searchNodeList_2__pSO__xString_BasicArrayList(this: i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73382 = true;
+            var jfirst_N73385 = true;
             loop {
-                if !jfirst_N73382 {
+                if !jfirst_N73385 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73382 = false;
+                jfirst_N73385 = false;
                 if !jt(jb(l_index < l_numberOfNodes)) { break; }
             var l_node: i64 = jm_get_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
             jm_putF_3__hSOS(DomHelper__uget_logUtil(this), jr_concat(jr_str("NodeName: "), jm_getNodeName_0(l_node)), this, jr_str("searchNodeList"));
             if jexc != 0 { break; }
-            let jcond_N73537: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0);
+            let jcond_N73540: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_node), l_nodeName) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N73537) {
+            if jt(jcond_N73540) {
                 return l_node;
             }
             }

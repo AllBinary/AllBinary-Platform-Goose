@@ -19,8 +19,15 @@
 // jfield LockableFeature name
 var LockableFeature__sinit: i64 = 0;
 recursive fn LockableFeature__clinit() -> i64 {
-    if jexc != 0 || LockableFeature__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LockableFeature__sinit == 2 { return jr_noClassDef("LockableFeature"); }
+    if LockableFeature__sinit != 0 { return 0; }
     LockableFeature__sinit = 1;
+    LockableFeature__clinitBody();
+    if jexc != 0 { LockableFeature__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LockableFeature__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

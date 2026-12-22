@@ -22,8 +22,15 @@ var ConstrainedMotionRectangles__sv_NAME: i64 = 0;
 recursive fn ConstrainedMotionRectangles__sget_NAME() -> i64 { ConstrainedMotionRectangles__clinit(); return ConstrainedMotionRectangles__sv_NAME; }
 recursive fn ConstrainedMotionRectangles__sset_NAME(v: i64) -> i64 { ConstrainedMotionRectangles__clinit(); if jexc != 0 { return 0; } ConstrainedMotionRectangles__sv_NAME = v; return v; }
 recursive fn ConstrainedMotionRectangles__clinit() -> i64 {
-    if jexc != 0 || ConstrainedMotionRectangles__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ConstrainedMotionRectangles__sinit == 2 { return jr_noClassDef("ConstrainedMotionRectangles"); }
+    if ConstrainedMotionRectangles__sinit != 0 { return 0; }
     ConstrainedMotionRectangles__sinit = 1;
+    ConstrainedMotionRectangles__clinitBody();
+    if jexc != 0 { ConstrainedMotionRectangles__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ConstrainedMotionRectangles__clinitBody() -> i64 {
     MotionRectangles__clinit();
     if jexc != 0 { return 0; }
     ConstrainedMotionRectangles__sv_NAME = jr_str("constrainedMotionRectangles_");
@@ -71,12 +78,12 @@ recursive fn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__p
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69673 = true;
+            var jfirst_N69695 = true;
             loop {
-                if !jfirst_N69673 {
+                if !jfirst_N69695 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69673 = false;
+                jfirst_N69695 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_motionRectangle: i64 = jm_get_1__hI(l_vector2, l_index);
             if jexc != 0 { break; }

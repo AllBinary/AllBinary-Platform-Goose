@@ -21,8 +21,15 @@ var PrimaryThreadPool__sv_THREAD_POOL: i64 = 0;
 recursive fn PrimaryThreadPool__sget_THREAD_POOL() -> i64 { PrimaryThreadPool__clinit(); return PrimaryThreadPool__sv_THREAD_POOL; }
 recursive fn PrimaryThreadPool__sset_THREAD_POOL(v: i64) -> i64 { PrimaryThreadPool__clinit(); if jexc != 0 { return 0; } PrimaryThreadPool__sv_THREAD_POOL = v; return v; }
 recursive fn PrimaryThreadPool__clinit() -> i64 {
-    if jexc != 0 || PrimaryThreadPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PrimaryThreadPool__sinit == 2 { return jr_noClassDef("PrimaryThreadPool"); }
+    if PrimaryThreadPool__sinit != 0 { return 0; }
     PrimaryThreadPool__sinit = 1;
+    PrimaryThreadPool__clinitBody();
+    if jexc != 0 { PrimaryThreadPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PrimaryThreadPool__clinitBody() -> i64 {
     ThreadPool__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ThreadPool__new_3(jr_str("Primary"), 1, ThreadPool__sget_NORMAL_PRIORITY()); if jexc != 0 { return 0; } PrimaryThreadPool__sv_THREAD_POOL = jv; }

@@ -18,8 +18,15 @@
 // jclass WizardWebStoreAdminUserFactory extends Object implements UserFactoryInterface
 var WizardWebStoreAdminUserFactory__sinit: i64 = 0;
 recursive fn WizardWebStoreAdminUserFactory__clinit() -> i64 {
-    if jexc != 0 || WizardWebStoreAdminUserFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WizardWebStoreAdminUserFactory__sinit == 2 { return jr_noClassDef("WizardWebStoreAdminUserFactory"); }
+    if WizardWebStoreAdminUserFactory__sinit != 0 { return 0; }
     WizardWebStoreAdminUserFactory__sinit = 1;
+    WizardWebStoreAdminUserFactory__clinitBody();
+    if jexc != 0 { WizardWebStoreAdminUserFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WizardWebStoreAdminUserFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

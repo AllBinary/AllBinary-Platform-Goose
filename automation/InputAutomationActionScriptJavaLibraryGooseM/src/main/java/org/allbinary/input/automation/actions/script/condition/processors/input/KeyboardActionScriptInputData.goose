@@ -33,8 +33,15 @@ var KeyboardActionScriptInputData__sv_RELEASE: i64 = 0;
 recursive fn KeyboardActionScriptInputData__sget_RELEASE() -> i64 { KeyboardActionScriptInputData__clinit(); return KeyboardActionScriptInputData__sv_RELEASE; }
 recursive fn KeyboardActionScriptInputData__sset_RELEASE(v: i64) -> i64 { KeyboardActionScriptInputData__clinit(); if jexc != 0 { return 0; } KeyboardActionScriptInputData__sv_RELEASE = v; return v; }
 recursive fn KeyboardActionScriptInputData__clinit() -> i64 {
-    if jexc != 0 || KeyboardActionScriptInputData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeyboardActionScriptInputData__sinit == 2 { return jr_noClassDef("KeyboardActionScriptInputData"); }
+    if KeyboardActionScriptInputData__sinit != 0 { return 0; }
     KeyboardActionScriptInputData__sinit = 1;
+    KeyboardActionScriptInputData__clinitBody();
+    if jexc != 0 { KeyboardActionScriptInputData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeyboardActionScriptInputData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     KeyboardActionScriptInputData__sv_NAME = jr_str("KEY_ACTION_INPUT_NAME");

@@ -18,8 +18,15 @@
 // jclass PaymentTag extends StoreValidationTransformTag
 var PaymentTag__sinit: i64 = 0;
 recursive fn PaymentTag__clinit() -> i64 {
-    if jexc != 0 || PaymentTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentTag__sinit == 2 { return jr_noClassDef("PaymentTag"); }
+    if PaymentTag__sinit != 0 { return 0; }
     PaymentTag__sinit = 1;
+    PaymentTag__clinitBody();
+    if jexc != 0 { PaymentTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentTag__clinitBody() -> i64 {
     StoreValidationTransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -53,22 +60,22 @@ recursive fn PaymentTag__m_doStartTag_0(this: i64) -> i64 {
             let jcond_N67589: i64 = jb(jm_getCommand_0(this) != 0);
             if jexc != 0 { break; }
             if jt(jcond_N67589) {
-                let jcond_N67622: i64 = jb((jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_VIEW()) == 0)) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_CHANGE()) == 0))) || jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_ADDNEW()) == 0)));
+                let jcond_N67622: i64 = jb((jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), PaymentData__sget_VIEW()) == 0)) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), PaymentData__sget_CHANGE()) == 0))) || jt(jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), PaymentData__sget_ADDNEW()) == 0)));
                 if jexc != 0 { break; }
                 if jt(jcond_N67622) {
                 } else {
-                let jcond_N67807: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(PaymentTag__uget_commonStrings(this))) == 0);
+                let jcond_N67810: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT(PaymentTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67807) {
+                if jt(jcond_N67810) {
                 } else {
-                let jcond_N67873: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(PaymentTag__uget_commonStrings(this))) == 0);
+                let jcond_N67877: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DELETE(PaymentTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67873) {
+                if jt(jcond_N67877) {
                     return /* junknown CONVERT */ PaymentTag__uget_EVAL_BODY_INCLUDE(this);
                 } else {
-                let jcond_N67939: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_SELECT()) == 0);
+                let jcond_N67944: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), PaymentData__sget_SELECT()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67939) {
+                if jt(jcond_N67944) {
                     return /* junknown CONVERT */ PaymentTag__uget_EVAL_BODY_INCLUDE(this);
                 } else {
                     jthrow(Exception__new_1(jr_concat(jr_str("No Such View Command: "), jm_getCommand_0(this))));

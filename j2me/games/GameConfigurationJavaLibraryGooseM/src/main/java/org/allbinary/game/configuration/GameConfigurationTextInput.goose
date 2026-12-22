@@ -28,8 +28,15 @@ var GameConfigurationTextInput__sv_SIMULATOR_PORT: i64 = 0;
 recursive fn GameConfigurationTextInput__sget_SIMULATOR_PORT() -> i64 { GameConfigurationTextInput__clinit(); return GameConfigurationTextInput__sv_SIMULATOR_PORT; }
 recursive fn GameConfigurationTextInput__sset_SIMULATOR_PORT(v: i64) -> i64 { GameConfigurationTextInput__clinit(); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_SIMULATOR_PORT = v; return v; }
 recursive fn GameConfigurationTextInput__clinit() -> i64 {
-    if jexc != 0 || GameConfigurationTextInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameConfigurationTextInput__sinit == 2 { return jr_noClassDef("GameConfigurationTextInput"); }
+    if GameConfigurationTextInput__sinit != 0 { return 0; }
     GameConfigurationTextInput__sinit = 1;
+    GameConfigurationTextInput__clinitBody();
+    if jexc != 0 { GameConfigurationTextInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameConfigurationTextInput__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameConfigurationTextInput__sv_hashtable = jv; }

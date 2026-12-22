@@ -19,8 +19,15 @@
 // jfield AllBinaryAdjustedSpriteRotationAnimation dx dy
 var AllBinaryAdjustedSpriteRotationAnimation__sinit: i64 = 0;
 recursive fn AllBinaryAdjustedSpriteRotationAnimation__clinit() -> i64 {
-    if jexc != 0 || AllBinaryAdjustedSpriteRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryAdjustedSpriteRotationAnimation__sinit == 2 { return jr_noClassDef("AllBinaryAdjustedSpriteRotationAnimation"); }
+    if AllBinaryAdjustedSpriteRotationAnimation__sinit != 0 { return 0; }
     AllBinaryAdjustedSpriteRotationAnimation__sinit = 1;
+    AllBinaryAdjustedSpriteRotationAnimation__clinitBody();
+    if jexc != 0 { AllBinaryAdjustedSpriteRotationAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryAdjustedSpriteRotationAnimation__clinitBody() -> i64 {
     AllBinarySpriteRotationAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

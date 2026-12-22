@@ -18,8 +18,15 @@
 // jclass SourceCollisionHelper extends CollisionHelper
 var SourceCollisionHelper__sinit: i64 = 0;
 recursive fn SourceCollisionHelper__clinit() -> i64 {
-    if jexc != 0 || SourceCollisionHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SourceCollisionHelper__sinit == 2 { return jr_noClassDef("SourceCollisionHelper"); }
+    if SourceCollisionHelper__sinit != 0 { return 0; }
     SourceCollisionHelper__sinit = 1;
+    SourceCollisionHelper__clinitBody();
+    if jexc != 0 { SourceCollisionHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SourceCollisionHelper__clinitBody() -> i64 {
     CollisionHelper__clinit();
     if jexc != 0 { return 0; }
     return 0;

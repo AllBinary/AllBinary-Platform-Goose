@@ -18,8 +18,15 @@
 // jclass SelectRTSLayerVisitor extends Visitor
 var SelectRTSLayerVisitor__sinit: i64 = 0;
 recursive fn SelectRTSLayerVisitor__clinit() -> i64 {
-    if jexc != 0 || SelectRTSLayerVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SelectRTSLayerVisitor__sinit == 2 { return jr_noClassDef("SelectRTSLayerVisitor"); }
+    if SelectRTSLayerVisitor__sinit != 0 { return 0; }
     SelectRTSLayerVisitor__sinit = 1;
+    SelectRTSLayerVisitor__clinitBody();
+    if jexc != 0 { SelectRTSLayerVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SelectRTSLayerVisitor__clinitBody() -> i64 {
     Visitor__clinit();
     if jexc != 0 { return 0; }
     return 0;

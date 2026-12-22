@@ -19,8 +19,15 @@
 // jfield CreateIconImagesJPanel logUtil commonStrings imageProcessorInput aboveJButton
 var CreateIconImagesJPanel__sinit: i64 = 0;
 recursive fn CreateIconImagesJPanel__clinit() -> i64 {
-    if jexc != 0 || CreateIconImagesJPanel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CreateIconImagesJPanel__sinit == 2 { return jr_noClassDef("CreateIconImagesJPanel"); }
+    if CreateIconImagesJPanel__sinit != 0 { return 0; }
     CreateIconImagesJPanel__sinit = 1;
+    CreateIconImagesJPanel__clinitBody();
+    if jexc != 0 { CreateIconImagesJPanel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CreateIconImagesJPanel__clinitBody() -> i64 {
     JPanel__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -168,30 +175,30 @@ recursive fn CreateIconImagesJPanel_1__m_run_0(this: i64) -> i64 {
                     var l_height: i64 = 0;
                     if true {
                         var l_index2: i64 = 0;
-                        var jfirst_N74111 = true;
+                        var jfirst_N74113 = true;
                         loop {
-                            if !jfirst_N74111 {
+                            if !jfirst_N74113 {
                                 l_index2 = ji(l_index2 + 1);
                             }
-                            jfirst_N74111 = false;
+                            jfirst_N74113 = false;
                             if !jt(jb(l_index2 < l_size)) { break; }
                         jasg(l_width, jm_intValue_0((jm_get_1__hI(l_iconWidthList, l_index2))));
                         if jexc != 0 { break; }
                         jasg(l_height, jm_intValue_0((jm_get_1__hI(l_iconHeightList, l_index2))));
                         if jexc != 0 { break; }
-                        var l_generatedBufferedImageArray: i64 = jm_createBufferedImage3_4__hAIIZ(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_width, l_height, 1);
+                        var l_generatedBufferedImageArray: i64 = jm_createBufferedImage3_4__hAIIZ__xBufferedImageA_int_int_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_width, l_height, 1);
                         if jexc != 0 { break; }
                         var l_imagePersistanceUtil: i64 = ImagePersistanceUtil__s_getInstance_0();
                         if jexc != 0 { break; }
                         if true {
                             var l_index: i64 = 0;
-                            var jfirst_N74440 = true;
+                            var jfirst_N74443 = true;
                             loop {
-                                if !jfirst_N74440 {
+                                if !jfirst_N74443 {
                                     l_index = ji(l_index + 1);
                                 }
-                                jfirst_N74440 = false;
-                                let jcond_N75266: i64 = jb(l_index < jr_alen(l_generatedBufferedImageArray)); if jexc != 0 || !jt(jcond_N75266) { break; }
+                                jfirst_N74443 = false;
+                                let jcond_N75270: i64 = jb(l_index < jr_alen(l_generatedBufferedImageArray)); if jexc != 0 || !jt(jcond_N75270) { break; }
                             var l_filePath: i64 = jm_getAbsolutePath_0(jr_aget(l_files, l_index));
                             if jexc != 0 { break; }
                             var l_endIndex: i64 = String__m_lastIndexOfChar_1(l_filePath, 92);

@@ -19,8 +19,15 @@
 // jfield XmlRpcAbeLicenseRetrievalClient logUtil
 var XmlRpcAbeLicenseRetrievalClient__sinit: i64 = 0;
 recursive fn XmlRpcAbeLicenseRetrievalClient__clinit() -> i64 {
-    if jexc != 0 || XmlRpcAbeLicenseRetrievalClient__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if XmlRpcAbeLicenseRetrievalClient__sinit == 2 { return jr_noClassDef("XmlRpcAbeLicenseRetrievalClient"); }
+    if XmlRpcAbeLicenseRetrievalClient__sinit != 0 { return 0; }
     XmlRpcAbeLicenseRetrievalClient__sinit = 1;
+    XmlRpcAbeLicenseRetrievalClient__clinitBody();
+    if jexc != 0 { XmlRpcAbeLicenseRetrievalClient__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn XmlRpcAbeLicenseRetrievalClient__clinitBody() -> i64 {
     XmlRpcAbeClient__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -85,9 +92,9 @@ recursive fn XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(this: i64, p_anyType:
             jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_concat(XmlRpcAbeLicenseRetrievalClient__uget_RESULT(this), jm_toString_0(l_result)), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
             if jexc != 0 { break; }
             var l_resultHashtable: i64 = l_result;
-            let jcond_N72005: i64 = jnot(AbeClientLicense__s_hasRequiredKeys_1__hO(l_resultHashtable));
+            let jcond_N72027: i64 = jnot(AbeClientLicense__s_hasRequiredKeys_1__hO(l_resultHashtable));
             if jexc != 0 { break; }
-            if jt(jcond_N72005) {
+            if jt(jcond_N72027) {
                 jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), XmlRpcAbeLicenseRetrievalClient__uget_INVALID(this), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
                 if jexc != 0 { break; }
                 if true { let jrv: i64 = jm_tryAnother_1__hO(this, l_anyType); if jexc != 0 { break; } return jrv; }
@@ -108,9 +115,9 @@ recursive fn XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(this: i64, p_anyType:
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), jr_concat(XmlRpcAbeLicenseRetrievalClient__uget_TRYING_OTHER_SERVERS(this), jm_getStackTrace_1__hO(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
-            let jcond_N72586: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED(this)));
+            let jcond_N72608: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED(this)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72586) {
+            if jt(jcond_N72608) {
                 return jm_tryAnother_1__hO(this, l_anyType);
             } else {
                 XmlRpcAbeLicenseRetrievalClient__uset_isOnline(this, 0);

@@ -24,8 +24,15 @@ var NullImage__sv_NULL_IMAGE: i64 = 0;
 recursive fn NullImage__sget_NULL_IMAGE() -> i64 { NullImage__clinit(); return NullImage__sv_NULL_IMAGE; }
 recursive fn NullImage__sset_NULL_IMAGE(v: i64) -> i64 { NullImage__clinit(); if jexc != 0 { return 0; } NullImage__sv_NULL_IMAGE = v; return v; }
 recursive fn NullImage__clinit() -> i64 {
-    if jexc != 0 || NullImage__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullImage__sinit == 2 { return jr_noClassDef("NullImage"); }
+    if NullImage__sinit != 0 { return 0; }
     NullImage__sinit = 1;
+    NullImage__clinitBody();
+    if jexc != 0 { NullImage__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullImage__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jr_newArray(0); if jexc != 0 { return 0; } NullImage__sv_NULL_IMAGE_ARRAY = jv; }

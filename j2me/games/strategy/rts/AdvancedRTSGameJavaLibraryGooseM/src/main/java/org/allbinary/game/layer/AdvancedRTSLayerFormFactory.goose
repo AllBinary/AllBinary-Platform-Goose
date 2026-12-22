@@ -19,8 +19,15 @@
 // jfield AdvancedRTSLayerFormFactory logUtil scrollSelectionForm
 var AdvancedRTSLayerFormFactory__sinit: i64 = 0;
 recursive fn AdvancedRTSLayerFormFactory__clinit() -> i64 {
-    if jexc != 0 || AdvancedRTSLayerFormFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvancedRTSLayerFormFactory__sinit == 2 { return jr_noClassDef("AdvancedRTSLayerFormFactory"); }
+    if AdvancedRTSLayerFormFactory__sinit != 0 { return 0; }
     AdvancedRTSLayerFormFactory__sinit = 1;
+    AdvancedRTSLayerFormFactory__clinitBody();
+    if jexc != 0 { AdvancedRTSLayerFormFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvancedRTSLayerFormFactory__clinitBody() -> i64 {
     RTSLayerFormFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

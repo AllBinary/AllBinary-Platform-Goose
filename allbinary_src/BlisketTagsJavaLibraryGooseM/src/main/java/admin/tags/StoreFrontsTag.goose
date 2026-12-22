@@ -19,8 +19,15 @@
 // jfield StoreFrontsTag logUtil
 var StoreFrontsTag__sinit: i64 = 0;
 recursive fn StoreFrontsTag__clinit() -> i64 {
-    if jexc != 0 || StoreFrontsTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontsTag__sinit == 2 { return jr_noClassDef("StoreFrontsTag"); }
+    if StoreFrontsTag__sinit != 0 { return 0; }
     StoreFrontsTag__sinit = 1;
+    StoreFrontsTag__clinitBody();
+    if jexc != 0 { StoreFrontsTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontsTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -160,30 +167,30 @@ recursive fn StoreFrontsTag__m_doStartTag_0(this: i64) -> i64 {
                 if jt(jcond_N71547) {
                     var l_storeFrontData: i64 = StoreFrontData__s_getInstance_0();
                     if jexc != 0 { break; }
-                    let jcond_N71629: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_SELECT(l_storeFrontData)) == 0);
+                    let jcond_N71629: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_SELECT(l_storeFrontData)) == 0);
                     if jexc != 0 { break; }
                     if jt(jcond_N71629) {
                         jm_print_1__hS(jm_getOut_0(StoreFrontsTag__uget_pageContext(this)), jm_generateSelect_0(this));
                         if jexc != 0 { break; }
                     } else {
-                    let jcond_N71691: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSTALL(l_storeFrontData)) == 0);
+                    let jcond_N71692: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSTALL(l_storeFrontData)) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71691) {
+                    if jt(jcond_N71692) {
                         jm_put_2__hSO(jm_getPropertiesHashMap_0(this), jr_str("current"), jm_getCurrent_0(this));
                         if jexc != 0 { break; }
                         jm_put_2__hSO(jm_getPropertiesHashMap_0(this), jr_str("total"), jm_getTotal_0(this));
                         if jexc != 0 { break; }
-                        let jcond_N71973: i64 = jb(jm_intValue_0(jm_getCurrent_0(this)) == jm_intValue_0(jm_getTotal_0(this)));
+                        let jcond_N71976: i64 = jb(jm_intValue_0(jm_getCurrent_0(this)) == jm_intValue_0(jm_getTotal_0(this)));
                         if jexc != 0 { break; }
-                        if jt(jcond_N71973) {
+                        if jt(jcond_N71976) {
                             return /* junknown CONVERT */ TagSupport__sget_EVAL_BODY_INCLUDE();
                         }
                         jm_install_0(this);
                         if jexc != 0 { break; }
                     } else {
-                    let jcond_N71753: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSTALL_COMPLETE(l_storeFrontData)) == 0);
+                    let jcond_N71755: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSTALL_COMPLETE(l_storeFrontData)) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71753) {
+                    if jt(jcond_N71755) {
                         jm_sendStoreCreatedEmails_0(this);
                         if jexc != 0 { break; }
                     } else {

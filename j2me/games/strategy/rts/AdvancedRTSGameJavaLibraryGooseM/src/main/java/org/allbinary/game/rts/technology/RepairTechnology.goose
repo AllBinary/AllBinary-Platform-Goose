@@ -19,8 +19,15 @@
 // jfield RepairTechnology level maxLevel
 var RepairTechnology__sinit: i64 = 0;
 recursive fn RepairTechnology__clinit() -> i64 {
-    if jexc != 0 || RepairTechnology__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RepairTechnology__sinit == 2 { return jr_noClassDef("RepairTechnology"); }
+    if RepairTechnology__sinit != 0 { return 0; }
     RepairTechnology__sinit = 1;
+    RepairTechnology__clinitBody();
+    if jexc != 0 { RepairTechnology__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RepairTechnology__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

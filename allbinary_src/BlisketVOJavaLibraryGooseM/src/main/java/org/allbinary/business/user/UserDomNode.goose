@@ -19,8 +19,15 @@
 // jfield UserDomNode dataMappingInterface
 var UserDomNode__sinit: i64 = 0;
 recursive fn UserDomNode__clinit() -> i64 {
-    if jexc != 0 || UserDomNode__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserDomNode__sinit == 2 { return jr_noClassDef("UserDomNode"); }
+    if UserDomNode__sinit != 0 { return 0; }
     UserDomNode__sinit = 1;
+    UserDomNode__clinitBody();
+    if jexc != 0 { UserDomNode__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserDomNode__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -59,7 +66,7 @@ recursive fn UserDomNode__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, UserData__sget_PASSWORD(), l_EMPTY_STRING);
         if jexc != 0 { return 0; }
-        return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserData__sget_NAME(), l_hashMap);
+        return ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, UserData__sget_NAME(), l_hashMap);
     return 0;
 }
 recursive fn UserDomNode__m_toXmlDoc_0(this: i64) -> i64 {

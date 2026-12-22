@@ -22,8 +22,15 @@ var InputAutomationServiceFactory__sv_inputAutomationServiceFactory: i64 = 0;
 recursive fn InputAutomationServiceFactory__sget_inputAutomationServiceFactory() -> i64 { InputAutomationServiceFactory__clinit(); return InputAutomationServiceFactory__sv_inputAutomationServiceFactory; }
 recursive fn InputAutomationServiceFactory__sset_inputAutomationServiceFactory(v: i64) -> i64 { InputAutomationServiceFactory__clinit(); if jexc != 0 { return 0; } InputAutomationServiceFactory__sv_inputAutomationServiceFactory = v; return v; }
 recursive fn InputAutomationServiceFactory__clinit() -> i64 {
-    if jexc != 0 || InputAutomationServiceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationServiceFactory__sinit == 2 { return jr_noClassDef("InputAutomationServiceFactory"); }
+    if InputAutomationServiceFactory__sinit != 0 { return 0; }
     InputAutomationServiceFactory__sinit = 1;
+    InputAutomationServiceFactory__clinitBody();
+    if jexc != 0 { InputAutomationServiceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationServiceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = InputAutomationServiceFactory__new_0(); if jexc != 0 { return 0; } InputAutomationServiceFactory__sv_inputAutomationServiceFactory = jv; }

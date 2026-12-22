@@ -18,8 +18,15 @@
 // jclass TransformStoreDocumentFactory extends Object
 var TransformStoreDocumentFactory__sinit: i64 = 0;
 recursive fn TransformStoreDocumentFactory__clinit() -> i64 {
-    if jexc != 0 || TransformStoreDocumentFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformStoreDocumentFactory__sinit == 2 { return jr_noClassDef("TransformStoreDocumentFactory"); }
+    if TransformStoreDocumentFactory__sinit != 0 { return 0; }
     TransformStoreDocumentFactory__sinit = 1;
+    TransformStoreDocumentFactory__clinitBody();
+    if jexc != 0 { TransformStoreDocumentFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformStoreDocumentFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

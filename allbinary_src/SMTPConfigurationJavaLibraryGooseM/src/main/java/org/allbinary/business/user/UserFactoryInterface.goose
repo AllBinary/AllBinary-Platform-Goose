@@ -19,8 +19,15 @@
 // jabstract UserFactoryInterface getInstance_1
 var UserFactoryInterface__sinit: i64 = 0;
 recursive fn UserFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || UserFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserFactoryInterface__sinit == 2 { return jr_noClassDef("UserFactoryInterface"); }
+    if UserFactoryInterface__sinit != 0 { return 0; }
     UserFactoryInterface__sinit = 1;
+    UserFactoryInterface__clinitBody();
+    if jexc != 0 { UserFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

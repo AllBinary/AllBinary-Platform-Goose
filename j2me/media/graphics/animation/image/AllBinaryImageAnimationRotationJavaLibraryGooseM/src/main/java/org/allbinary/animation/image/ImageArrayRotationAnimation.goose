@@ -19,8 +19,15 @@
 // jfield ImageArrayRotationAnimation expectedTotalFrames
 var ImageArrayRotationAnimation__sinit: i64 = 0;
 recursive fn ImageArrayRotationAnimation__clinit() -> i64 {
-    if jexc != 0 || ImageArrayRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageArrayRotationAnimation__sinit == 2 { return jr_noClassDef("ImageArrayRotationAnimation"); }
+    if ImageArrayRotationAnimation__sinit != 0 { return 0; }
     ImageArrayRotationAnimation__sinit = 1;
+    ImageArrayRotationAnimation__clinitBody();
+    if jexc != 0 { ImageArrayRotationAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageArrayRotationAnimation__clinitBody() -> i64 {
     ImageArrayBaseRotationAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -68,9 +75,9 @@ recursive fn ImageArrayRotationAnimation__m_initImageArray_3__pAOI(this: i64, p_
         if jexc != 0 { return 0; }
         jm_adjustAngle_1__hI(ImageArrayRotationAnimation__uget_angleInfo(this), 0);
         if jexc != 0 { return 0; }
-        let jcond_N72740: i64 = jb(ImageArrayRotationAnimation__uget_expectedTotalFrames(this) != jm_getSize_0(this));
+        let jcond_N72734: i64 = jb(ImageArrayRotationAnimation__uget_expectedTotalFrames(this) != jm_getSize_0(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72740) {
+        if jt(jcond_N72734) {
             jthrow(Exception__new_1(jr_str("Wrong Number of Frames")));
             if jexc != 0 { return 0; }
         }

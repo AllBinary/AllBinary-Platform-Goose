@@ -19,8 +19,15 @@
 // jfield AboutPaintable displayInfoSingleton ABOUT info developers paintableArray myFontProcessor charHeight aboutBeginWidth infoBeginWidth developersBeginWidth anchor
 var AboutPaintable__sinit: i64 = 0;
 recursive fn AboutPaintable__clinit() -> i64 {
-    if jexc != 0 || AboutPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AboutPaintable__sinit == 2 { return jr_noClassDef("AboutPaintable"); }
+    if AboutPaintable__sinit != 0 { return 0; }
     AboutPaintable__sinit = 1;
+    AboutPaintable__clinitBody();
+    if jexc != 0 { AboutPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AboutPaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

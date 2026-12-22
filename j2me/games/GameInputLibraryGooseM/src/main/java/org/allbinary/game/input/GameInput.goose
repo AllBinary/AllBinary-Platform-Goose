@@ -19,8 +19,15 @@
 // jfield GameInput logUtil commonStrings gameKeyEventList removalGameKeyEventList isRemoveDuplicateKeyPresses
 var GameInput__sinit: i64 = 0;
 recursive fn GameInput__clinit() -> i64 {
-    if jexc != 0 || GameInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInput__sinit == 2 { return jr_noClassDef("GameInput"); }
+    if GameInput__sinit != 0 { return 0; }
     GameInput__sinit = 1;
+    GameInput__clinitBody();
+    if jexc != 0 { GameInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInput__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

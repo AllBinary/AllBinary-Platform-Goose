@@ -18,8 +18,15 @@
 // jclass NullJ2SEControl extends SoundControl
 var NullJ2SEControl__sinit: i64 = 0;
 recursive fn NullJ2SEControl__clinit() -> i64 {
-    if jexc != 0 || NullJ2SEControl__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullJ2SEControl__sinit == 2 { return jr_noClassDef("NullJ2SEControl"); }
+    if NullJ2SEControl__sinit != 0 { return 0; }
     NullJ2SEControl__sinit = 1;
+    NullJ2SEControl__clinitBody();
+    if jexc != 0 { NullJ2SEControl__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullJ2SEControl__clinitBody() -> i64 {
     SoundControl__clinit();
     if jexc != 0 { return 0; }
     return 0;

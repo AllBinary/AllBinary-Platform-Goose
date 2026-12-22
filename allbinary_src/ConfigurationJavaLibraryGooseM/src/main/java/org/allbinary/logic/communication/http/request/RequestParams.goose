@@ -19,8 +19,15 @@
 // jfield RequestParams logUtil commonStrings map KEY VALUE
 var RequestParams__sinit: i64 = 0;
 recursive fn RequestParams__clinit() -> i64 {
-    if jexc != 0 || RequestParams__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RequestParams__sinit == 2 { return jr_noClassDef("RequestParams"); }
+    if RequestParams__sinit != 0 { return 0; }
     RequestParams__sinit = 1;
+    RequestParams__clinitBody();
+    if jexc != 0 { RequestParams__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RequestParams__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -121,12 +128,12 @@ recursive fn RequestParams__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
             if jexc != 0 { break; }
             if true {
                 var l_i: i64 = 0;
-                var jfirst_N71793 = true;
+                var jfirst_N71815 = true;
                 loop {
-                    if !jfirst_N71793 {
+                    if !jfirst_N71815 {
                         l_i = ji(l_i + 1);
                     }
-                    jfirst_N71793 = false;
+                    jfirst_N71815 = false;
                     if !jt(jb(l_i < l_size)) { break; }
                 var l_key: i64 = jr_aget(l_keyArray, l_i);
                 if jexc != 0 { break; }
@@ -144,7 +151,7 @@ recursive fn RequestParams__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64
                 if jexc != 0 { break; }
                 jm_putF_3__hSOS(RequestParams__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("toXmlNode(document)"));
                 if jexc != 0 { break; }
-                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))));
+                jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))));
                 if jexc != 0 { break; }
                 }
             }
@@ -176,12 +183,12 @@ recursive fn RequestParams__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N72888 = true;
+            var jfirst_N72911 = true;
             loop {
-                if !jfirst_N72888 {
+                if !jfirst_N72911 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N72888 = false;
+                jfirst_N72911 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_key: i64 = jr_aget(l_keyArray, l_i);
             if jexc != 0 { break; }

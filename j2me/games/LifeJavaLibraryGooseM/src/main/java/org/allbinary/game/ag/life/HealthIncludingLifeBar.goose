@@ -19,8 +19,15 @@
 // jfield HealthIncludingLifeBar animationInterface life healthInterface allbinaryLayer
 var HealthIncludingLifeBar__sinit: i64 = 0;
 recursive fn HealthIncludingLifeBar__clinit() -> i64 {
-    if jexc != 0 || HealthIncludingLifeBar__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HealthIncludingLifeBar__sinit == 2 { return jr_noClassDef("HealthIncludingLifeBar"); }
+    if HealthIncludingLifeBar__sinit != 0 { return 0; }
     HealthIncludingLifeBar__sinit = 1;
+    HealthIncludingLifeBar__clinitBody();
+    if jexc != 0 { HealthIncludingLifeBar__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HealthIncludingLifeBar__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

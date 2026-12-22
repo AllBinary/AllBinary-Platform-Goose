@@ -19,8 +19,15 @@
 // jfield NewView logUtil abeClientInformation
 var NewView__sinit: i64 = 0;
 recursive fn NewView__clinit() -> i64 {
-    if jexc != 0 || NewView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NewView__sinit == 2 { return jr_noClassDef("NewView"); }
+    if NewView__sinit != 0 { return 0; }
     NewView__sinit = 1;
+    NewView__clinitBody();
+    if jexc != 0 { NewView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NewView__clinitBody() -> i64 {
     WorkFlowView__clinit();
     if jexc != 0 { return 0; }
     return 0;

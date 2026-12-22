@@ -18,8 +18,15 @@
 // jclass NoLicense extends Object
 var NoLicense__sinit: i64 = 0;
 recursive fn NoLicense__clinit() -> i64 {
-    if jexc != 0 || NoLicense__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoLicense__sinit == 2 { return jr_noClassDef("NoLicense"); }
+    if NoLicense__sinit != 0 { return 0; }
     NoLicense__sinit = 1;
+    NoLicense__clinitBody();
+    if jexc != 0 { NoLicense__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoLicense__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

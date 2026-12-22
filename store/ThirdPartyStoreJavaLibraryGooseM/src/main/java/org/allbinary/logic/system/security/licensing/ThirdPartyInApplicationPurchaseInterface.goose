@@ -30,8 +30,15 @@
 // jabstract ThirdPartyInApplicationPurchaseInterface isEnabled_0
 var ThirdPartyInApplicationPurchaseInterface__sinit: i64 = 0;
 recursive fn ThirdPartyInApplicationPurchaseInterface__clinit() -> i64 {
-    if jexc != 0 || ThirdPartyInApplicationPurchaseInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ThirdPartyInApplicationPurchaseInterface__sinit == 2 { return jr_noClassDef("ThirdPartyInApplicationPurchaseInterface"); }
+    if ThirdPartyInApplicationPurchaseInterface__sinit != 0 { return 0; }
     ThirdPartyInApplicationPurchaseInterface__sinit = 1;
+    ThirdPartyInApplicationPurchaseInterface__clinitBody();
+    if jexc != 0 { ThirdPartyInApplicationPurchaseInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ThirdPartyInApplicationPurchaseInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -415,8 +415,15 @@ var GL11__sv_GL_WRITE_ONLY: i64 = 0;
 recursive fn GL11__sget_GL_WRITE_ONLY() -> i64 { GL11__clinit(); return GL11__sv_GL_WRITE_ONLY; }
 recursive fn GL11__sset_GL_WRITE_ONLY(v: i64) -> i64 { GL11__clinit(); if jexc != 0 { return 0; } GL11__sv_GL_WRITE_ONLY = v; return v; }
 recursive fn GL11__clinit() -> i64 {
-    if jexc != 0 || GL11__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GL11__sinit == 2 { return jr_noClassDef("GL11"); }
+    if GL11__sinit != 0 { return 0; }
     GL11__sinit = 1;
+    GL11__clinitBody();
+    if jexc != 0 { GL11__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GL11__clinitBody() -> i64 {
     GL11__sv_GL_ACTIVE_TEXTURE = 34016;
     GL11__sv_GL_ADD_SIGNED = 34164;
     GL11__sv_GL_ALPHA_SCALE = 3356;

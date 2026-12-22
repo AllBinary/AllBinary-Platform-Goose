@@ -19,8 +19,15 @@
 // jfield TimeIntervalActionScriptConditionJPanel logUtil commonStrings timeIntervalActionScriptConditionInterface jLabel1 jLabel2 okJButton timeIntervalActionJButton timeIntervalActionJDialog timeIntervalJTextField titleJLabel
 var TimeIntervalActionScriptConditionJPanel__sinit: i64 = 0;
 recursive fn TimeIntervalActionScriptConditionJPanel__clinit() -> i64 {
-    if jexc != 0 || TimeIntervalActionScriptConditionJPanel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimeIntervalActionScriptConditionJPanel__sinit == 2 { return jr_noClassDef("TimeIntervalActionScriptConditionJPanel"); }
+    if TimeIntervalActionScriptConditionJPanel__sinit != 0 { return 0; }
     TimeIntervalActionScriptConditionJPanel__sinit = 1;
+    TimeIntervalActionScriptConditionJPanel__clinitBody();
+    if jexc != 0 { TimeIntervalActionScriptConditionJPanel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimeIntervalActionScriptConditionJPanel__clinitBody() -> i64 {
     JPanel__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -140,7 +147,7 @@ recursive fn TimeIntervalActionScriptConditionJPanel__m_initComponents_0(this: i
         if jexc != 0 { return 0; }
         jm_setLayout_1__hO(this, l_layout);
         if jexc != 0 { return 0; }
-        jm_setHorizontalGroup_1__hO(l_layout, jm_addGroup_1__hO(jm_createParallelGroup_1__hO(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addPreferredGap_3__hOII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), TimeIntervalActionScriptConditionJPanel__uget_jLabel1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionJButton(this))));
+        jm_setHorizontalGroup_1__hO(l_layout, jm_addGroup_1__hO(jm_createParallelGroup_1__hO(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addPreferredGap_3__hOII__xComponentPlacement_int_int(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), TimeIntervalActionScriptConditionJPanel__uget_jLabel1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionJButton(this))));
         if jexc != 0 { return 0; }
         jm_setVerticalGroup_1__hO(l_layout, jm_addGroup_1__hO(jm_createParallelGroup_1__hO(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hO(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), TimeIntervalActionScriptConditionJPanel__uget_jLabel1(this)), TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionJButton(this))));
         if jexc != 0 { return 0; }

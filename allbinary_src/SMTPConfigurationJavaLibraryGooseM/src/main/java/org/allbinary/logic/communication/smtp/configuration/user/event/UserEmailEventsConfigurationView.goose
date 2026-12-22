@@ -19,8 +19,15 @@
 // jfield UserEmailEventsConfigurationView logUtil commonStrings userEmailEventsConfigurationInterface
 var UserEmailEventsConfigurationView__sinit: i64 = 0;
 recursive fn UserEmailEventsConfigurationView__clinit() -> i64 {
-    if jexc != 0 || UserEmailEventsConfigurationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserEmailEventsConfigurationView__sinit == 2 { return jr_noClassDef("UserEmailEventsConfigurationView"); }
+    if UserEmailEventsConfigurationView__sinit != 0 { return 0; }
     UserEmailEventsConfigurationView__sinit = 1;
+    UserEmailEventsConfigurationView__clinitBody();
+    if jexc != 0 { UserEmailEventsConfigurationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserEmailEventsConfigurationView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

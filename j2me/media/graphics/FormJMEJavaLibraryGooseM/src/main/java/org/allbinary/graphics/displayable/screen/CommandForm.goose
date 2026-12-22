@@ -22,8 +22,15 @@ var CommandForm__sv_NULL_COMMAND_FORM: i64 = 0;
 recursive fn CommandForm__sget_NULL_COMMAND_FORM() -> i64 { CommandForm__clinit(); return CommandForm__sv_NULL_COMMAND_FORM; }
 recursive fn CommandForm__sset_NULL_COMMAND_FORM(v: i64) -> i64 { CommandForm__clinit(); if jexc != 0 { return 0; } CommandForm__sv_NULL_COMMAND_FORM = v; return v; }
 recursive fn CommandForm__clinit() -> i64 {
-    if jexc != 0 || CommandForm__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CommandForm__sinit == 2 { return jr_noClassDef("CommandForm"); }
+    if CommandForm__sinit != 0 { return 0; }
     CommandForm__sinit = 1;
+    CommandForm__clinitBody();
+    if jexc != 0 { CommandForm__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CommandForm__clinitBody() -> i64 {
     Form__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } CommandForm__sv_NULL_COMMAND_FORM = jv; }
@@ -41,9 +48,9 @@ recursive fn CommandForm__initFields(this: i64) -> i64 {
 recursive fn CommandForm__s_getNullCommandForm_0() -> i64 {
     CommandForm__clinit();
     if jexc != 0 { return 0; }
-        let jcond_N77405: i64 = jb(CommandForm__sget_NULL_COMMAND_FORM() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+        let jcond_N77433: i64 = jb(CommandForm__sget_NULL_COMMAND_FORM() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N77405) {
+        if jt(jcond_N77433) {
             CommandForm__sset_NULL_COMMAND_FORM(CommandForm__new_4(NullCommandListener__sget_NULL_COMMAND_LISTENER(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
             if jexc != 0 { return 0; }
         }
@@ -127,12 +134,12 @@ recursive fn CommandForm__m_removeAllCommands_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78795 = true;
+            var jfirst_N78823 = true;
             loop {
-                if !jfirst_N78795 {
+                if !jfirst_N78823 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78795 = false;
+                jfirst_N78823 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this)));
             if jexc != 0 { break; }

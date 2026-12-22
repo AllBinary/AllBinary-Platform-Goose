@@ -19,8 +19,15 @@
 // jfield TouchJ2ME logUtil DEVICE_ID motionRecognizer
 var TouchJ2ME__sinit: i64 = 0;
 recursive fn TouchJ2ME__clinit() -> i64 {
-    if jexc != 0 || TouchJ2ME__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchJ2ME__sinit == 2 { return jr_noClassDef("TouchJ2ME"); }
+    if TouchJ2ME__sinit != 0 { return 0; }
     TouchJ2ME__sinit = 1;
+    TouchJ2ME__clinitBody();
+    if jexc != 0 { TouchJ2ME__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchJ2ME__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

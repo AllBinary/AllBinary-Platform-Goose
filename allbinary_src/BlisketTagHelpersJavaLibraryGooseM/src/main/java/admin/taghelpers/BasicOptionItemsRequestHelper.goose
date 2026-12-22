@@ -19,8 +19,15 @@
 // jfield BasicOptionItemsRequestHelper logUtil basicItemData request id optionOneTitle defaultOptionItem defaultOptionValue optionItem optionValue timeEntered lastModified
 var BasicOptionItemsRequestHelper__sinit: i64 = 0;
 recursive fn BasicOptionItemsRequestHelper__clinit() -> i64 {
-    if jexc != 0 || BasicOptionItemsRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicOptionItemsRequestHelper__sinit == 2 { return jr_noClassDef("BasicOptionItemsRequestHelper"); }
+    if BasicOptionItemsRequestHelper__sinit != 0 { return 0; }
     BasicOptionItemsRequestHelper__sinit = 1;
+    BasicOptionItemsRequestHelper__clinitBody();
+    if jexc != 0 { BasicOptionItemsRequestHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicOptionItemsRequestHelper__clinitBody() -> i64 {
     ModifyTable__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -176,12 +183,12 @@ recursive fn BasicOptionItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N75726 = true;
+                var jfirst_N75748 = true;
                 loop {
-                    if !jfirst_N75726 {
+                    if !jfirst_N75748 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N75726 = false;
+                    jfirst_N75748 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jm_add_1__hO(l_values, jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), l_index));
                 if jexc != 0 { break; }
@@ -197,9 +204,9 @@ recursive fn BasicOptionItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             jm_insert_1__hO(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values);
             if jexc != 0 { break; }
             var l_success: i64 = jr_concat(jr_concat(jr_str("Successfully inserted "), BasicOptionItemsRequestHelper__uget_id(this)), jr_str(" into items table"));
-            let jcond_N76125: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76147: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N76125) {
+            if jt(jcond_N76147) {
                 jm_putF_3__hSOS(BasicOptionItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"));
                 if jexc != 0 { break; }
             }
@@ -210,9 +217,9 @@ recursive fn BasicOptionItemsRequestHelper__m_insert_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_concat(jr_concat(jr_str("Failed to insert "), BasicOptionItemsRequestHelper__uget_id(this)), jr_str(" into items table"));
-            let jcond_N76332: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76354: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76332) {
+            if jt(jcond_N76354) {
                 jm_put_4__hSOSO(BasicOptionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("inserts()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -227,9 +234,9 @@ recursive fn BasicOptionItemsRequestHelper__m_delete_0(this: i64) -> i64 {
             jm_delete_1__hS(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), BasicOptionItemsRequestHelper__uget_id(this));
             if jexc != 0 { break; }
             var l_success: i64 = jr_str("Successfully deleted");
-            let jcond_N76639: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76661: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N76639) {
+            if jt(jcond_N76661) {
                 jm_putF_3__hSOS(BasicOptionItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"));
                 if jexc != 0 { break; }
             }
@@ -240,9 +247,9 @@ recursive fn BasicOptionItemsRequestHelper__m_delete_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to delete");
-            let jcond_N76816: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76838: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76816) {
+            if jt(jcond_N76838) {
                 jm_put_4__hSOSO(BasicOptionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("delete()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -259,9 +266,9 @@ recursive fn BasicOptionItemsRequestHelper__m_update_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_update_1__hO(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values);
             if jexc != 0 { break; }
-            let jcond_N77164: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77186: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N77164) {
+            if jt(jcond_N77186) {
                 jm_putF_3__hSOS(BasicOptionItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BasicOptionItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str("update()"));
                 if jexc != 0 { break; }
             }
@@ -272,9 +279,9 @@ recursive fn BasicOptionItemsRequestHelper__m_update_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_concat(jr_str("Failed to update: "), BasicOptionItemsRequestHelper__uget_id(this));
-            let jcond_N77466: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77488: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77466) {
+            if jt(jcond_N77488) {
                 jm_put_4__hSOSO(BasicOptionItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsRequestHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
                 if jexc != 0 { return 0; }
             }

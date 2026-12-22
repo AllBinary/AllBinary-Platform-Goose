@@ -22,8 +22,15 @@ var KeyboardActionScriptInput__sv_NAME: i64 = 0;
 recursive fn KeyboardActionScriptInput__sget_NAME() -> i64 { KeyboardActionScriptInput__clinit(); return KeyboardActionScriptInput__sv_NAME; }
 recursive fn KeyboardActionScriptInput__sset_NAME(v: i64) -> i64 { KeyboardActionScriptInput__clinit(); if jexc != 0 { return 0; } KeyboardActionScriptInput__sv_NAME = v; return v; }
 recursive fn KeyboardActionScriptInput__clinit() -> i64 {
-    if jexc != 0 || KeyboardActionScriptInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeyboardActionScriptInput__sinit == 2 { return jr_noClassDef("KeyboardActionScriptInput"); }
+    if KeyboardActionScriptInput__sinit != 0 { return 0; }
     KeyboardActionScriptInput__sinit = 1;
+    KeyboardActionScriptInput__clinitBody();
+    if jexc != 0 { KeyboardActionScriptInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeyboardActionScriptInput__clinitBody() -> i64 {
     BasicProfileActionScriptInput__clinit();
     if jexc != 0 { return 0; }
     KeyboardActionScriptInput__sv_NAME = jr_str("Keyboard");
@@ -54,45 +61,45 @@ recursive fn KeyboardActionScriptInput__init_1(this: i64, p_node: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N72838 = true;
+                var jfirst_N72860 = true;
                 loop {
-                    if !jfirst_N72838 {
+                    if !jfirst_N72860 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72838 = false;
-                    let jcond_N73696: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N73696) { break; }
+                    jfirst_N72860 = false;
+                    let jcond_N73725: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N73725) { break; }
                 var l_childNode: i64 = jm_item_1__hI(l_nodeList, l_index);
                 if jexc != 0 { break; }
-                let jcond_N72908: i64 = jm_startsWith_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_KEY());
+                let jcond_N72930: i64 = jm_startsWith_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_KEY());
                 if jexc != 0 { break; }
-                if jt(jcond_N72908) {
+                if jt(jcond_N72930) {
                     var l_keyString: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
                     if jexc != 0 { break; }
                     jm_add_1__hO(l_vector, Integer__s_valueOfString_1(l_keyString));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N72962: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS()) == 0);
+                let jcond_N72984: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72962) {
+                if jt(jcond_N72984) {
                     var l_time: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
                     if jexc != 0 { break; }
                     jm_setDelayBetweenKeys_1__hI(this, jm_intValue_0(Integer__s_valueOfString_1(l_time)));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N73028: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_PRESS()) == 0);
+                let jcond_N73051: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_PRESS()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N73028) {
+                if jt(jcond_N73051) {
                     var l_value: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
                     if jexc != 0 { break; }
-                    jm_setPress_1__hZ(this, jm_booleanValue_0(Boolean__s_valueOf_1__hS(l_value)));
+                    jm_setPress_1__hZ(this, jm_booleanValue_0(Boolean__s_valueOf_1__hS__xString(l_value)));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N73094: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_RELEASE()) == 0);
+                let jcond_N73118: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_RELEASE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N73094) {
+                if jt(jcond_N73118) {
                     var l_value: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
                     if jexc != 0 { break; }
-                    jm_setRelease_1__hZ(this, jm_booleanValue_0(Boolean__s_valueOf_1__hS(l_value)));
+                    jm_setRelease_1__hZ(this, jm_booleanValue_0(Boolean__s_valueOf_1__hS__xString(l_value)));
                     if jexc != 0 { break; }
                 } else {
                     jthrow(Exception__new_1(jr_str("Action Script Input Unknown Node")));
@@ -112,9 +119,9 @@ recursive fn KeyboardActionScriptInput__init_1(this: i64, p_node: i64) -> i64 {
         }
         jm_setAllowsChildren_1__hZ(this, 0);
         if jexc != 0 { return 0; }
-        let jcond_N73916: i64 = jb(jt(jnot(jm_isPress_0(this))) && jt(jnot(jm_isRelease_0(this))));
+        let jcond_N73945: i64 = jb(jt(jnot(jm_isPress_0(this))) && jt(jnot(jm_isRelease_0(this))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73916) {
+        if jt(jcond_N73945) {
             jm_setNormal_0(this);
             if jexc != 0 { return 0; }
         }
@@ -136,9 +143,9 @@ recursive fn KeyboardActionScriptInput__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         KeyboardActionScriptInput__initFields(this);
         if jexc != 0 { return 0; }
-        let jcond_N74109: i64 = jb(jt(jnot(jm_isPress_0(this))) && jt(jnot(jm_isRelease_0(this))));
+        let jcond_N74138: i64 = jb(jt(jnot(jm_isPress_0(this))) && jt(jnot(jm_isRelease_0(this))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74109) {
+        if jt(jcond_N74138) {
             jm_setNormal_0(this);
             if jexc != 0 { return 0; }
         }
@@ -249,12 +256,12 @@ recursive fn KeyboardActionScriptInput__s_getText_1__pA(p_integerArray: i64) -> 
         var l_stringBuffer: i64 = StringMaker__new_0();
         if jexc != 0 { return 0; }
         loop {
-            let jcond_N75755: i64 = jb(l_index < jr_alen(l_integerArray)); if jexc != 0 || !jt(jcond_N75755) { break; }
+            let jcond_N75784: i64 = jb(l_index < jr_alen(l_integerArray)); if jexc != 0 || !jt(jcond_N75784) { break; }
             var l_nextInteger: i64 = jr_aget(l_integerArray, l_index);
             if jexc != 0 { break; }
-            let jcond_N75562: i64 = KeyUtil__s_isNormallyDisplayed_1__hI(jm_intValue_0(l_nextInteger));
+            let jcond_N75591: i64 = KeyUtil__s_isNormallyDisplayed_1__hI(jm_intValue_0(l_nextInteger));
             if jexc != 0 { break; }
-            if jt(jcond_N75562) {
+            if jt(jcond_N75591) {
                 jm_append_1__hS(l_stringBuffer, AwtKeyEvent__s_getKeyText_1__hI(jm_intValue_0(l_nextInteger)));
                 if jexc != 0 { break; }
             } else {
@@ -276,13 +283,13 @@ recursive fn KeyboardActionScriptInput__m_integerArrayValue_1__pS(this: i64, p_t
         if jexc != 0 { return 0; }
         var l_index: i64 = 0;
         loop {
-            let jcond_N76763: i64 = jb(l_index < jm_length_0(l_text)); if jexc != 0 || !jt(jcond_N76763) { break; }
+            let jcond_N76795: i64 = jb(l_index < jm_length_0(l_text)); if jexc != 0 || !jt(jcond_N76795) { break; }
             var l_aChar: i64 = jm_charAt_1__hI(l_text, l_index);
             if jexc != 0 { break; }
             if jt(jb(l_aChar == 38)) {
-                let jcond_N76126: i64 = jb(jm_charAt_1__hI(l_text, ji(l_index + 1)) == 35);
+                let jcond_N76155: i64 = jb(jm_charAt_1__hI(l_text, ji(l_index + 1)) == 35);
                 if jexc != 0 { break; }
-                if jt(jcond_N76126) {
+                if jt(jcond_N76155) {
                     var l_endIndex: i64 = String__m_indexOfChar_2(l_text, 59, ji(l_index + 1));
                     if jexc != 0 { break; }
                     if jt(jb(l_endIndex != (-1))) {
@@ -314,13 +321,13 @@ recursive fn KeyboardActionScriptInput__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N77050 = true;
+            var jfirst_N77082 = true;
             loop {
-                if !jfirst_N77050 {
+                if !jfirst_N77082 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77050 = false;
-                let jcond_N77174: i64 = jb(l_index < jr_alen(jm_getKeyArray_0(this))); if jexc != 0 || !jt(jcond_N77174) { break; }
+                jfirst_N77082 = false;
+                let jcond_N77206: i64 = jb(l_index < jr_alen(jm_getKeyArray_0(this))); if jexc != 0 || !jt(jcond_N77206) { break; }
             jm_put_2__hSS(l_hashMap, jr_concat(KeyboardActionScriptInputData__sget_KEY(), jr_strOfLong(l_index)), jr_strOfLong(jm_intValue_0(jr_aget(jm_getKeyArray_0(this), l_index))));
             if jexc != 0 { break; }
             }
@@ -342,7 +349,7 @@ recursive fn KeyboardActionScriptInput__m_toXmlNode_1__pO(this: i64, p_document:
     var l_document: i64 = p_document;
         var l_node: i64 = BasicProfileActionScriptInput__m_toXmlNode_1__hO(this, l_document);
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hO(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, KeyboardActionScriptInputData__sget_NAME(), jm_toHashMap_0(this)));
+        jm_appendChild_1__hO(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, KeyboardActionScriptInputData__sget_NAME(), jm_toHashMap_0(this)));
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

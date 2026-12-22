@@ -18,8 +18,15 @@
 // jclass BasketTag extends StoreValidationTransformTag
 var BasketTag__sinit: i64 = 0;
 recursive fn BasketTag__clinit() -> i64 {
-    if jexc != 0 || BasketTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasketTag__sinit == 2 { return jr_noClassDef("BasketTag"); }
+    if BasketTag__sinit != 0 { return 0; }
     BasketTag__sinit = 1;
+    BasketTag__clinitBody();
+    if jexc != 0 { BasketTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasketTag__clinitBody() -> i64 {
     StoreValidationTransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -53,7 +60,7 @@ recursive fn BasketTag__m_doStartTag_0(this: i64) -> i64 {
             let jcond_N67437: i64 = jb(jm_getCommand_0(this) != 0);
             if jexc != 0 { break; }
             if jt(jcond_N67437) {
-                let jcond_N67470: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
+                let jcond_N67470: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N67470) {
                 } else {

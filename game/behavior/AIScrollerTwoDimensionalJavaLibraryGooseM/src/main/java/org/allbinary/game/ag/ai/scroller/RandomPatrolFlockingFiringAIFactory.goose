@@ -18,8 +18,15 @@
 // jclass RandomPatrolFlockingFiringAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var RandomPatrolFlockingFiringAIFactory__sinit: i64 = 0;
 recursive fn RandomPatrolFlockingFiringAIFactory__clinit() -> i64 {
-    if jexc != 0 || RandomPatrolFlockingFiringAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RandomPatrolFlockingFiringAIFactory__sinit == 2 { return jr_noClassDef("RandomPatrolFlockingFiringAIFactory"); }
+    if RandomPatrolFlockingFiringAIFactory__sinit != 0 { return 0; }
     RandomPatrolFlockingFiringAIFactory__sinit = 1;
+    RandomPatrolFlockingFiringAIFactory__clinitBody();
+    if jexc != 0 { RandomPatrolFlockingFiringAIFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RandomPatrolFlockingFiringAIFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield ExitRunnable logUtil commonStrings midlet processor isProgress
 var ExitRunnable__sinit: i64 = 0;
 recursive fn ExitRunnable__clinit() -> i64 {
-    if jexc != 0 || ExitRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ExitRunnable__sinit == 2 { return jr_noClassDef("ExitRunnable"); }
+    if ExitRunnable__sinit != 0 { return 0; }
     ExitRunnable__sinit = 1;
+    ExitRunnable__clinitBody();
+    if jexc != 0 { ExitRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ExitRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

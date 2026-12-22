@@ -28,8 +28,15 @@ var GenericProfiles__sv_DEFAULT_FILE: i64 = 0;
 recursive fn GenericProfiles__sget_DEFAULT_FILE() -> i64 { GenericProfiles__clinit(); return GenericProfiles__sv_DEFAULT_FILE; }
 recursive fn GenericProfiles__sset_DEFAULT_FILE(v: i64) -> i64 { GenericProfiles__clinit(); if jexc != 0 { return 0; } GenericProfiles__sv_DEFAULT_FILE = v; return v; }
 recursive fn GenericProfiles__clinit() -> i64 {
-    if jexc != 0 || GenericProfiles__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericProfiles__sinit == 2 { return jr_noClassDef("GenericProfiles"); }
+    if GenericProfiles__sinit != 0 { return 0; }
     GenericProfiles__sinit = 1;
+    GenericProfiles__clinitBody();
+    if jexc != 0 { GenericProfiles__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericProfiles__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     GenericProfiles__sv_DEFAULT_PROFILES_PATH = jr_str("./modules/configs/profiles/");
@@ -54,9 +61,9 @@ recursive fn GenericProfiles__init_1(this: i64, p_fileName: i64) -> i64 {
         if jexc != 0 { return 0; }
         GenericProfiles__uset_hashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        let jcond_N72233: i64 = jm_isFile_0(File__new_1(l_fileName));
+        let jcond_N72255: i64 = jm_isFile_0(File__new_1(l_fileName));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72233) {
+        if jt(jcond_N72255) {
             var l_bytes: i64 = jr_newArray(100000);
             if jexc != 0 { return 0; }
             var l_idFile: i64 = FileInputStream__new_1(l_fileName);
@@ -67,7 +74,7 @@ recursive fn GenericProfiles__init_1(this: i64, p_fileName: i64) -> i64 {
             if jexc != 0 { return 0; }
             var l_endIndex: i64 = String__m_lastIndexOfChar_1(l_data, 62);
             if jexc != 0 { return 0; }
-            var l_document: i64 = DomDocumentHelper__s_create_1__hS(jm_substring_2__hII(l_data, 0, ji(l_endIndex + 1)));
+            var l_document: i64 = DomDocumentHelper__s_create_1__hS__xString(jm_substring_2__hII(l_data, 0, ji(l_endIndex + 1)));
             if jexc != 0 { return 0; }
             var l_nodeList: i64 = jm_getElementsByTagName_1__hS(l_document, GenericProfilesData__sget_NAME());
             if jexc != 0 { return 0; }
@@ -105,18 +112,18 @@ recursive fn GenericProfiles__m_initProfiles_1__pO(this: i64, p_node: i64) -> i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73228 = true;
+            var jfirst_N73252 = true;
             loop {
-                if !jfirst_N73228 {
+                if !jfirst_N73252 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73228 = false;
-                let jcond_N73541: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N73541) { break; }
+                jfirst_N73252 = false;
+                let jcond_N73566: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N73566) { break; }
             var l_profileNameNode: i64 = jm_item_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
-            let jcond_N73298: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_profileNameNode), GenericProfileData__sget_NAME()) == 0);
+            let jcond_N73322: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_profileNameNode), GenericProfileData__sget_NAME()) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N73298) {
+            if jt(jcond_N73322) {
                 var l_genericProfile: i64 = GenericProfile__new_1(l_profileNameNode);
                 if jexc != 0 { break; }
                 jm_put_2__hSO(GenericProfiles__uget_hashMap(this), jm_getName_0(l_genericProfile), l_genericProfile);
@@ -187,12 +194,12 @@ recursive fn GenericProfiles__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74704 = true;
+            var jfirst_N74729 = true;
             loop {
-                if !jfirst_N74704 {
+                if !jfirst_N74729 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74704 = false;
+                jfirst_N74729 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_genericProfile: i64 = jm_get_1__hS(GenericProfiles__uget_hashMap(this), jr_aget(l_nameArray, l_index));
             if jexc != 0 { break; }

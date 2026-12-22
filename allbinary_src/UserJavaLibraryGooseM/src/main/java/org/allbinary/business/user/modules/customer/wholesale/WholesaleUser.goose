@@ -18,8 +18,15 @@
 // jclass WholesaleUser extends User
 var WholesaleUser__sinit: i64 = 0;
 recursive fn WholesaleUser__clinit() -> i64 {
-    if jexc != 0 || WholesaleUser__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WholesaleUser__sinit == 2 { return jr_noClassDef("WholesaleUser"); }
+    if WholesaleUser__sinit != 0 { return 0; }
     WholesaleUser__sinit = 1;
+    WholesaleUser__clinitBody();
+    if jexc != 0 { WholesaleUser__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WholesaleUser__clinitBody() -> i64 {
     User__clinit();
     if jexc != 0 { return 0; }
     return 0;

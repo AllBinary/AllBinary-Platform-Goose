@@ -19,8 +19,15 @@
 // jfield CssElementValidation logUtil
 var CssElementValidation__sinit: i64 = 0;
 recursive fn CssElementValidation__clinit() -> i64 {
-    if jexc != 0 || CssElementValidation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CssElementValidation__sinit == 2 { return jr_noClassDef("CssElementValidation"); }
+    if CssElementValidation__sinit != 0 { return 0; }
     CssElementValidation__sinit = 1;
+    CssElementValidation__clinitBody();
+    if jexc != 0 { CssElementValidation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CssElementValidation__clinitBody() -> i64 {
     CssElementView__clinit();
     if jexc != 0 { return 0; }
     return 0;

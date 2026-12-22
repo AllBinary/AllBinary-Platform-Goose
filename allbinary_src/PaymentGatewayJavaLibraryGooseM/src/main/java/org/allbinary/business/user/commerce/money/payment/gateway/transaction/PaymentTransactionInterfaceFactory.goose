@@ -22,8 +22,15 @@ var PaymentTransactionInterfaceFactory__sv_instance: i64 = 0;
 recursive fn PaymentTransactionInterfaceFactory__sget_instance() -> i64 { PaymentTransactionInterfaceFactory__clinit(); return PaymentTransactionInterfaceFactory__sv_instance; }
 recursive fn PaymentTransactionInterfaceFactory__sset_instance(v: i64) -> i64 { PaymentTransactionInterfaceFactory__clinit(); if jexc != 0 { return 0; } PaymentTransactionInterfaceFactory__sv_instance = v; return v; }
 recursive fn PaymentTransactionInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || PaymentTransactionInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentTransactionInterfaceFactory__sinit == 2 { return jr_noClassDef("PaymentTransactionInterfaceFactory"); }
+    if PaymentTransactionInterfaceFactory__sinit != 0 { return 0; }
     PaymentTransactionInterfaceFactory__sinit = 1;
+    PaymentTransactionInterfaceFactory__clinitBody();
+    if jexc != 0 { PaymentTransactionInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentTransactionInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PaymentTransactionInterfaceFactory__new_0(); if jexc != 0 { return 0; } PaymentTransactionInterfaceFactory__sv_instance = jv; }

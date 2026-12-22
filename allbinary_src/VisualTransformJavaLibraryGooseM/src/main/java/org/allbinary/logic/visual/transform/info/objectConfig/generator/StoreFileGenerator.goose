@@ -19,8 +19,15 @@
 // jfield StoreFileGenerator logUtil commonStrings output fileAbPath file
 var StoreFileGenerator__sinit: i64 = 0;
 recursive fn StoreFileGenerator__clinit() -> i64 {
-    if jexc != 0 || StoreFileGenerator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFileGenerator__sinit == 2 { return jr_noClassDef("StoreFileGenerator"); }
+    if StoreFileGenerator__sinit != 0 { return 0; }
     StoreFileGenerator__sinit = 1;
+    StoreFileGenerator__clinitBody();
+    if jexc != 0 { StoreFileGenerator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFileGenerator__clinitBody() -> i64 {
     TransformInfoObjectConfigGenerator__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -56,9 +63,9 @@ recursive fn StoreFileGenerator__init_1(this: i64, p_transformInfoInterface: i64
         if jexc != 0 { return 0; }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N74931: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, l_fileName);
+        let jcond_N74953: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, l_fileName);
         if jexc != 0 { return 0; }
-        if jt(jcond_N74931) {
+        if jt(jcond_N74953) {
             var l_transformInfoHttpStoreInterface: i64 = l_transformInfoInterface;
             jasg(l_fileName, jm_substring_1__hI(jm_getName_0(l_transformInfoInterface), ji(jm_length_0(jm_getStoreName_0(l_transformInfoHttpStoreInterface)) + 1)));
             if jexc != 0 { return 0; }
@@ -75,24 +82,24 @@ recursive fn StoreFileGenerator__init_1(this: i64, p_transformInfoInterface: i64
             jasg(l_fileName, jm_all_1__hS(l_replace, l_fileName));
             if jexc != 0 { return 0; }
         }
-        let jcond_N75499: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, l_fileName);
+        let jcond_N75521: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, l_fileName);
         if jexc != 0 { return 0; }
-        if jt(jcond_N75499) {
+        if jt(jcond_N75521) {
             jthrow(Exception__new_1(jr_str("TransformInfoObjectConfigGenerator FileName Not Specified")));
             if jexc != 0 { return 0; }
         }
         var l_tempOutput: i64 = jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_NAME(InputOutputTypeData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        let jcond_N75677: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, l_tempOutput);
+        let jcond_N75699: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, l_tempOutput);
         if jexc != 0 { return 0; }
-        if jt(jcond_N75677) {
+        if jt(jcond_N75699) {
             jasg(l_tempOutput, jgetf_DEFAULT(InputOutputTypeData__s_getInstance_0()));
             if jexc != 0 { return 0; }
         }
         StoreFileGenerator__uset_output(this, l_tempOutput);
-        let jcond_N75799: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, StoreFileGenerator__uget_output(this));
+        let jcond_N75821: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, StoreFileGenerator__uget_output(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75799) {
+        if jt(jcond_N75821) {
             jthrow(Exception__new_1(jr_str("TransformInfoObjectConfigGenerator Output=extension Not Specified")));
             if jexc != 0 { return 0; }
         }
@@ -109,9 +116,9 @@ recursive fn StoreFileGenerator__init_1(this: i64, p_transformInfoInterface: i64
         StoreFileGenerator__uset_fileAbPath(this, l_abPath);
         StoreFileGenerator__uset_file(this, AbFile__s_createAbFileFromAbPath_1__hO(StoreFileGenerator__uget_fileAbPath(this)));
         if jexc != 0 { return 0; }
-        let jcond_N76200: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N76222: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76200) {
+        if jt(jcond_N76222) {
             jm_putF_3__hSOS(StoreFileGenerator__uget_logUtil(this), jr_concat(jr_str("File: "), jm_toString_0(StoreFileGenerator__uget_fileAbPath(this))), this, jgetf_CONSTRUCTOR(StoreFileGenerator__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
@@ -128,32 +135,32 @@ recursive fn StoreFileGenerator__new_1(p_transformInfoInterface: i64) -> i64 {
 recursive fn StoreFileGenerator__m_process_1__pS(this: i64, p_input: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_input: i64 = p_input;
-        let jcond_N76417: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N76439: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76417) {
+        if jt(jcond_N76439) {
             jm_putF_3__hSOS(StoreFileGenerator__uget_logUtil(this), jr_str("Processing"), this, jgetf_PROCESS(StoreFileGenerator__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
-        let jcond_N76551: i64 = jnot(jm_exists_0(StoreFileGenerator__uget_file(this)));
+        let jcond_N76573: i64 = jnot(jm_exists_0(StoreFileGenerator__uget_file(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76551) {
+        if jt(jcond_N76573) {
             jm_createNewFile_0(StoreFileGenerator__uget_file(this));
             if jexc != 0 { return 0; }
         }
-        let jcond_N76619: i64 = jm_exists_0(StoreFileGenerator__uget_file(this));
+        let jcond_N76641: i64 = jm_exists_0(StoreFileGenerator__uget_file(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76619) {
+        if jt(jcond_N76641) {
             var l_inputStream: i64 = ByteArrayInputStream__new_1(jm_getBytes_0(l_input));
             if jexc != 0 { return 0; }
-            jm_write_2__hOO(FileUtil__s_getInstance_0(), l_inputStream, StoreFileGenerator__uget_file(this));
+            jm_write_2__hOO__xInputStream_AbFile(FileUtil__s_getInstance_0(), l_inputStream, StoreFileGenerator__uget_file(this));
             if jexc != 0 { return 0; }
         } else {
             jthrow(Exception__new_1(jr_concat(jr_str("Could Not Create: "), jm_toString_0(StoreFileGenerator__uget_fileAbPath(this)))));
             if jexc != 0 { return 0; }
         }
-        let jcond_N76843: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N76866: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N76843) {
+        if jt(jcond_N76866) {
             jm_putF_3__hSOS(StoreFileGenerator__uget_logUtil(this), jr_str("Processed"), this, jgetf_PROCESS(StoreFileGenerator__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }

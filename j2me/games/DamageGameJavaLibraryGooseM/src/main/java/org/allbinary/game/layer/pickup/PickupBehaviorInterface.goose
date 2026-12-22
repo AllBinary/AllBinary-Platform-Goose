@@ -20,8 +20,15 @@
 // jabstract PickupBehaviorInterface doPickupLayer_1
 var PickupBehaviorInterface__sinit: i64 = 0;
 recursive fn PickupBehaviorInterface__clinit() -> i64 {
-    if jexc != 0 || PickupBehaviorInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PickupBehaviorInterface__sinit == 2 { return jr_noClassDef("PickupBehaviorInterface"); }
+    if PickupBehaviorInterface__sinit != 0 { return 0; }
     PickupBehaviorInterface__sinit = 1;
+    PickupBehaviorInterface__clinitBody();
+    if jexc != 0 { PickupBehaviorInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PickupBehaviorInterface__clinitBody() -> i64 {
     return 0;
 }
 

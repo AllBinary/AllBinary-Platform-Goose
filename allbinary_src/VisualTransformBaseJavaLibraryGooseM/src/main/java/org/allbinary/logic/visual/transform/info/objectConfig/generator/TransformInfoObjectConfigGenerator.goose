@@ -19,8 +19,15 @@
 // jfield TransformInfoObjectConfigGenerator commonStrings
 var TransformInfoObjectConfigGenerator__sinit: i64 = 0;
 recursive fn TransformInfoObjectConfigGenerator__clinit() -> i64 {
-    if jexc != 0 || TransformInfoObjectConfigGenerator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoObjectConfigGenerator__sinit == 2 { return jr_noClassDef("TransformInfoObjectConfigGenerator"); }
+    if TransformInfoObjectConfigGenerator__sinit != 0 { return 0; }
     TransformInfoObjectConfigGenerator__sinit = 1;
+    TransformInfoObjectConfigGenerator__clinitBody();
+    if jexc != 0 { TransformInfoObjectConfigGenerator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoObjectConfigGenerator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

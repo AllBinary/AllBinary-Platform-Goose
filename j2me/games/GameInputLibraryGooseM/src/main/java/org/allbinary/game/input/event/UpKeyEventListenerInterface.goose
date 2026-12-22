@@ -19,8 +19,15 @@
 // jabstract UpKeyEventListenerInterface onUpKeyEvent_1
 var UpKeyEventListenerInterface__sinit: i64 = 0;
 recursive fn UpKeyEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || UpKeyEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UpKeyEventListenerInterface__sinit == 2 { return jr_noClassDef("UpKeyEventListenerInterface"); }
+    if UpKeyEventListenerInterface__sinit != 0 { return 0; }
     UpKeyEventListenerInterface__sinit = 1;
+    UpKeyEventListenerInterface__clinitBody();
+    if jexc != 0 { UpKeyEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UpKeyEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

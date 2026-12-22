@@ -21,8 +21,15 @@ var RendererInitializedStupidTimerFactory__sv_instance: i64 = 0;
 recursive fn RendererInitializedStupidTimerFactory__sget_instance() -> i64 { RendererInitializedStupidTimerFactory__clinit(); return RendererInitializedStupidTimerFactory__sv_instance; }
 recursive fn RendererInitializedStupidTimerFactory__sset_instance(v: i64) -> i64 { RendererInitializedStupidTimerFactory__clinit(); if jexc != 0 { return 0; } RendererInitializedStupidTimerFactory__sv_instance = v; return v; }
 recursive fn RendererInitializedStupidTimerFactory__clinit() -> i64 {
-    if jexc != 0 || RendererInitializedStupidTimerFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RendererInitializedStupidTimerFactory__sinit == 2 { return jr_noClassDef("RendererInitializedStupidTimerFactory"); }
+    if RendererInitializedStupidTimerFactory__sinit != 0 { return 0; }
     RendererInitializedStupidTimerFactory__sinit = 1;
+    RendererInitializedStupidTimerFactory__clinitBody();
+    if jexc != 0 { RendererInitializedStupidTimerFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RendererInitializedStupidTimerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = StupidTimer__new_0(); if jexc != 0 { return 0; } RendererInitializedStupidTimerFactory__sv_instance = jv; }

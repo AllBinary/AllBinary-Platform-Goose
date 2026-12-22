@@ -19,8 +19,15 @@
 // jfield TouchButtonsMappingPaintable logUtil foregroundColor paintableTable touchButtonLocationHelper
 var TouchButtonsMappingPaintable__sinit: i64 = 0;
 recursive fn TouchButtonsMappingPaintable__clinit() -> i64 {
-    if jexc != 0 || TouchButtonsMappingPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButtonsMappingPaintable__sinit == 2 { return jr_noClassDef("TouchButtonsMappingPaintable"); }
+    if TouchButtonsMappingPaintable__sinit != 0 { return 0; }
     TouchButtonsMappingPaintable__sinit = 1;
+    TouchButtonsMappingPaintable__clinitBody();
+    if jexc != 0 { TouchButtonsMappingPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButtonsMappingPaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

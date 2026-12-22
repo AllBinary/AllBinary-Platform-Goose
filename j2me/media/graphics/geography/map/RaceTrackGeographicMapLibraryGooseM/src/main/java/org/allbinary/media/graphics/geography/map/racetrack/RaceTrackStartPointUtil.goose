@@ -18,8 +18,15 @@
 // jclass RaceTrackStartPointUtil extends Object
 var RaceTrackStartPointUtil__sinit: i64 = 0;
 recursive fn RaceTrackStartPointUtil__clinit() -> i64 {
-    if jexc != 0 || RaceTrackStartPointUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RaceTrackStartPointUtil__sinit == 2 { return jr_noClassDef("RaceTrackStartPointUtil"); }
+    if RaceTrackStartPointUtil__sinit != 0 { return 0; }
     RaceTrackStartPointUtil__sinit = 1;
+    RaceTrackStartPointUtil__clinitBody();
+    if jexc != 0 { RaceTrackStartPointUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RaceTrackStartPointUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

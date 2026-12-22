@@ -19,8 +19,15 @@
 // jfield RaceTrackGeographicMapCellType name travelCost
 var RaceTrackGeographicMapCellType__sinit: i64 = 0;
 recursive fn RaceTrackGeographicMapCellType__clinit() -> i64 {
-    if jexc != 0 || RaceTrackGeographicMapCellType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RaceTrackGeographicMapCellType__sinit == 2 { return jr_noClassDef("RaceTrackGeographicMapCellType"); }
+    if RaceTrackGeographicMapCellType__sinit != 0 { return 0; }
     RaceTrackGeographicMapCellType__sinit = 1;
+    RaceTrackGeographicMapCellType__clinitBody();
+    if jexc != 0 { RaceTrackGeographicMapCellType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RaceTrackGeographicMapCellType__clinitBody() -> i64 {
     GeographicMapCellType__clinit();
     if jexc != 0 { return 0; }
     return 0;

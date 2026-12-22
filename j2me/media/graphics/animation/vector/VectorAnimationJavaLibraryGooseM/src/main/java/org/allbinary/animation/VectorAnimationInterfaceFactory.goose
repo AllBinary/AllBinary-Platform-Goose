@@ -19,8 +19,15 @@
 // jfield VectorAnimationInterfaceFactory currentPoints basicColor animationBehaviorFactory
 var VectorAnimationInterfaceFactory__sinit: i64 = 0;
 recursive fn VectorAnimationInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || VectorAnimationInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VectorAnimationInterfaceFactory__sinit == 2 { return jr_noClassDef("VectorAnimationInterfaceFactory"); }
+    if VectorAnimationInterfaceFactory__sinit != 0 { return 0; }
     VectorAnimationInterfaceFactory__sinit = 1;
+    VectorAnimationInterfaceFactory__clinitBody();
+    if jexc != 0 { VectorAnimationInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VectorAnimationInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass PlatformBitmapBase extends Object
 var PlatformBitmapBase__sinit: i64 = 0;
 recursive fn PlatformBitmapBase__clinit() -> i64 {
-    if jexc != 0 || PlatformBitmapBase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PlatformBitmapBase__sinit == 2 { return jr_noClassDef("PlatformBitmapBase"); }
+    if PlatformBitmapBase__sinit != 0 { return 0; }
     PlatformBitmapBase__sinit = 1;
+    PlatformBitmapBase__clinitBody();
+    if jexc != 0 { PlatformBitmapBase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PlatformBitmapBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

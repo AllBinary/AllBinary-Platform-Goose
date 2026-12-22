@@ -19,8 +19,15 @@
 // jfield GameInputMapping name gameKey
 var GameInputMapping__sinit: i64 = 0;
 recursive fn GameInputMapping__clinit() -> i64 {
-    if jexc != 0 || GameInputMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInputMapping__sinit == 2 { return jr_noClassDef("GameInputMapping"); }
+    if GameInputMapping__sinit != 0 { return 0; }
     GameInputMapping__sinit = 1;
+    GameInputMapping__clinitBody();
+    if jexc != 0 { GameInputMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInputMapping__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

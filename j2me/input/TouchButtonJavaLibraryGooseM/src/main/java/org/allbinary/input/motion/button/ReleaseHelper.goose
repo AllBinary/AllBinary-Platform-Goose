@@ -19,8 +19,15 @@
 // jfield ReleaseHelper touchButtonRecognizer
 var ReleaseHelper__sinit: i64 = 0;
 recursive fn ReleaseHelper__clinit() -> i64 {
-    if jexc != 0 || ReleaseHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ReleaseHelper__sinit == 2 { return jr_noClassDef("ReleaseHelper"); }
+    if ReleaseHelper__sinit != 0 { return 0; }
     ReleaseHelper__sinit = 1;
+    ReleaseHelper__clinitBody();
+    if jexc != 0 { ReleaseHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ReleaseHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

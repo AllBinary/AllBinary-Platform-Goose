@@ -25,8 +25,15 @@ var GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple: i64 = 0;
 recursive fn GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple() -> i64 { GameFeatureChoiceGroups__clinit(); return GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple; }
 recursive fn GameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMultiple(v: i64) -> i64 { GameFeatureChoiceGroups__clinit(); if jexc != 0 { return 0; } GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = v; return v; }
 recursive fn GameFeatureChoiceGroups__clinit() -> i64 {
-    if jexc != 0 || GameFeatureChoiceGroups__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameFeatureChoiceGroups__sinit == 2 { return jr_noClassDef("GameFeatureChoiceGroups"); }
+    if GameFeatureChoiceGroups__sinit != 0 { return 0; }
     GameFeatureChoiceGroups__sinit = 1;
+    GameFeatureChoiceGroups__clinitBody();
+    if jexc != 0 { GameFeatureChoiceGroups__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameFeatureChoiceGroups__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GameFeatureChoiceGroups__new_0(); if jexc != 0 { return 0; } GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = jv; }

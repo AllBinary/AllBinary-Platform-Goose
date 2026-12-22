@@ -21,8 +21,15 @@ var AppletUtil__sv_applet: i64 = 0;
 recursive fn AppletUtil__sget_applet() -> i64 { AppletUtil__clinit(); return AppletUtil__sv_applet; }
 recursive fn AppletUtil__sset_applet(v: i64) -> i64 { AppletUtil__clinit(); if jexc != 0 { return 0; } AppletUtil__sv_applet = v; return v; }
 recursive fn AppletUtil__clinit() -> i64 {
-    if jexc != 0 || AppletUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AppletUtil__sinit == 2 { return jr_noClassDef("AppletUtil"); }
+    if AppletUtil__sinit != 0 { return 0; }
     AppletUtil__sinit = 1;
+    AppletUtil__clinitBody();
+    if jexc != 0 { AppletUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AppletUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AppletUtil__sv_applet = 0;

@@ -42,8 +42,15 @@ var AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB: i64 = 0;
 recursive fn AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_DOB() -> i64 { AuthorizeNetAimData__clinit(); return AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB; }
 recursive fn AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_DOB(v: i64) -> i64 { AuthorizeNetAimData__clinit(); if jexc != 0 { return 0; } AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB = v; return v; }
 recursive fn AuthorizeNetAimData__clinit() -> i64 {
-    if jexc != 0 || AuthorizeNetAimData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AuthorizeNetAimData__sinit == 2 { return jr_noClassDef("AuthorizeNetAimData"); }
+    if AuthorizeNetAimData__sinit != 0 { return 0; }
     AuthorizeNetAimData__sinit = 1;
+    AuthorizeNetAimData__clinitBody();
+    if jexc != 0 { AuthorizeNetAimData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AuthorizeNetAimData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AuthorizeNetAimData__sv_X_DELIM_DATA = jr_str("x_delim_data");

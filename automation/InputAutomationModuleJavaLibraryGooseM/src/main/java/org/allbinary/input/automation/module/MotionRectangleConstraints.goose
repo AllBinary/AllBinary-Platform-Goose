@@ -19,8 +19,15 @@
 // jfield MotionRectangleConstraints minDimension maxDimension maxMotionRectangles minArea
 var MotionRectangleConstraints__sinit: i64 = 0;
 recursive fn MotionRectangleConstraints__clinit() -> i64 {
-    if jexc != 0 || MotionRectangleConstraints__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionRectangleConstraints__sinit == 2 { return jr_noClassDef("MotionRectangleConstraints"); }
+    if MotionRectangleConstraints__sinit != 0 { return 0; }
     MotionRectangleConstraints__sinit = 1;
+    MotionRectangleConstraints__clinitBody();
+    if jexc != 0 { MotionRectangleConstraints__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionRectangleConstraints__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

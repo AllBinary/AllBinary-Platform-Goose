@@ -19,8 +19,15 @@
 // jfield ImageComparisonWorker logUtil commonStrings bufferedImageVector imageComparatorConstraintsInterface imageComparator running index2
 var ImageComparisonWorker__sinit: i64 = 0;
 recursive fn ImageComparisonWorker__clinit() -> i64 {
-    if jexc != 0 || ImageComparisonWorker__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageComparisonWorker__sinit == 2 { return jr_noClassDef("ImageComparisonWorker"); }
+    if ImageComparisonWorker__sinit != 0 { return 0; }
     ImageComparisonWorker__sinit = 1;
+    ImageComparisonWorker__clinitBody();
+    if jexc != 0 { ImageComparisonWorker__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageComparisonWorker__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -70,9 +77,9 @@ recursive fn ImageComparisonWorker__m_onCaptureEvent_1__pO(this: i64, p_captured
     var l_capturedImageWorkerResultsEvent: i64 = p_capturedImageWorkerResultsEvent;
         jm_add_1__hO(ImageComparisonWorker__uget_bufferedImageVector(this), l_capturedImageWorkerResultsEvent);
         if jexc != 0 { return 0; }
-        let jcond_N70329: i64 = jb(jm_size_0(ImageComparisonWorker__uget_bufferedImageVector(this)) > 1);
+        let jcond_N70351: i64 = jb(jm_size_0(ImageComparisonWorker__uget_bufferedImageVector(this)) > 1);
         if jexc != 0 { return 0; }
-        if jt(jcond_N70329) {
+        if jt(jcond_N70351) {
             jm_run_0(this);
             if jexc != 0 { return 0; }
         }
@@ -96,18 +103,18 @@ recursive fn ImageComparisonWorker__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_setStartTimeTNT_0(l_timeHelper);
             if jexc != 0 { break; }
-            let jcond_N70739: i64 = jm_isFrameAllowed_1__hI(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), ImageComparisonWorker__uget_index2(this));
+            let jcond_N70761: i64 = jm_isFrameAllowed_1__hI(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), ImageComparisonWorker__uget_index2(this));
             if jexc != 0 { break; }
-            if jt(jcond_N70739) {
+            if jt(jcond_N70761) {
                 var l_capturedImageWorkerResultsEvent: i64 = jr_newArray(2);
                 if jexc != 0 { break; }
                 jr_aset(l_capturedImageWorkerResultsEvent, 0, jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 0));
                 if jexc != 0 { break; }
                 jr_aset(l_capturedImageWorkerResultsEvent, 1, jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 1));
                 if jexc != 0 { break; }
-                let jcond_N71010: i64 = jb(jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)))) && jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)))));
+                let jcond_N71032: i64 = jb(jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)))) && jt(jm_isImageValid_1__hO(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)))));
                 if jexc != 0 { break; }
-                if jt(jcond_N71010) {
+                if jt(jcond_N71032) {
                     var l_imageComparisonResult: i64 = jm_compare_5__hOOOOI(ImageComparisonWorker__uget_imageComparator(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), 0);
                     if jexc != 0 { break; }
                     var l_frame: i64 = jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1));

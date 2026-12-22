@@ -19,8 +19,15 @@
 // jfield StraightMultiProjectileWeaponPart weaponLayerCircularStaticPool total noDecimalTrigTable
 var StraightMultiProjectileWeaponPart__sinit: i64 = 0;
 recursive fn StraightMultiProjectileWeaponPart__clinit() -> i64 {
-    if jexc != 0 || StraightMultiProjectileWeaponPart__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StraightMultiProjectileWeaponPart__sinit == 2 { return jr_noClassDef("StraightMultiProjectileWeaponPart"); }
+    if StraightMultiProjectileWeaponPart__sinit != 0 { return 0; }
     StraightMultiProjectileWeaponPart__sinit = 1;
+    StraightMultiProjectileWeaponPart__clinitBody();
+    if jexc != 0 { StraightMultiProjectileWeaponPart__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StraightMultiProjectileWeaponPart__clinitBody() -> i64 {
     BasicWeaponPart__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@ var SWTJOGLProcessor__sv_instance: i64 = 0;
 recursive fn SWTJOGLProcessor__sget_instance() -> i64 { SWTJOGLProcessor__clinit(); return SWTJOGLProcessor__sv_instance; }
 recursive fn SWTJOGLProcessor__sset_instance(v: i64) -> i64 { SWTJOGLProcessor__clinit(); if jexc != 0 { return 0; } SWTJOGLProcessor__sv_instance = v; return v; }
 recursive fn SWTJOGLProcessor__clinit() -> i64 {
-    if jexc != 0 || SWTJOGLProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SWTJOGLProcessor__sinit == 2 { return jr_noClassDef("SWTJOGLProcessor"); }
+    if SWTJOGLProcessor__sinit != 0 { return 0; }
     SWTJOGLProcessor__sinit = 1;
+    SWTJOGLProcessor__clinitBody();
+    if jexc != 0 { SWTJOGLProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SWTJOGLProcessor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = SWTJOGLProcessor__new_0(); if jexc != 0 { return 0; } SWTJOGLProcessor__sv_instance = jv; }

@@ -21,8 +21,15 @@ var HttpFilePermissionsUtil__sv_instance: i64 = 0;
 recursive fn HttpFilePermissionsUtil__sget_instance() -> i64 { HttpFilePermissionsUtil__clinit(); return HttpFilePermissionsUtil__sv_instance; }
 recursive fn HttpFilePermissionsUtil__sset_instance(v: i64) -> i64 { HttpFilePermissionsUtil__clinit(); if jexc != 0 { return 0; } HttpFilePermissionsUtil__sv_instance = v; return v; }
 recursive fn HttpFilePermissionsUtil__clinit() -> i64 {
-    if jexc != 0 || HttpFilePermissionsUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HttpFilePermissionsUtil__sinit == 2 { return jr_noClassDef("HttpFilePermissionsUtil"); }
+    if HttpFilePermissionsUtil__sinit != 0 { return 0; }
     HttpFilePermissionsUtil__sinit = 1;
+    HttpFilePermissionsUtil__clinitBody();
+    if jexc != 0 { HttpFilePermissionsUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HttpFilePermissionsUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = HttpFilePermissionsUtil__new_0(); if jexc != 0 { return 0; } HttpFilePermissionsUtil__sv_instance = jv; }

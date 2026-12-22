@@ -18,8 +18,15 @@
 // jclass ReviewOrderStoreAdminUser extends User
 var ReviewOrderStoreAdminUser__sinit: i64 = 0;
 recursive fn ReviewOrderStoreAdminUser__clinit() -> i64 {
-    if jexc != 0 || ReviewOrderStoreAdminUser__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ReviewOrderStoreAdminUser__sinit == 2 { return jr_noClassDef("ReviewOrderStoreAdminUser"); }
+    if ReviewOrderStoreAdminUser__sinit != 0 { return 0; }
     ReviewOrderStoreAdminUser__sinit = 1;
+    ReviewOrderStoreAdminUser__clinitBody();
+    if jexc != 0 { ReviewOrderStoreAdminUser__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ReviewOrderStoreAdminUser__clinitBody() -> i64 {
     User__clinit();
     if jexc != 0 { return 0; }
     return 0;

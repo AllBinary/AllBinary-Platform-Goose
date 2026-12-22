@@ -20,8 +20,15 @@
 // jabstract PickupCompositeInterface setPickupBehavior_1
 var PickupCompositeInterface__sinit: i64 = 0;
 recursive fn PickupCompositeInterface__clinit() -> i64 {
-    if jexc != 0 || PickupCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PickupCompositeInterface__sinit == 2 { return jr_noClassDef("PickupCompositeInterface"); }
+    if PickupCompositeInterface__sinit != 0 { return 0; }
     PickupCompositeInterface__sinit = 1;
+    PickupCompositeInterface__clinitBody();
+    if jexc != 0 { PickupCompositeInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PickupCompositeInterface__clinitBody() -> i64 {
     return 0;
 }
 

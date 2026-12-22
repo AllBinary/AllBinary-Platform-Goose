@@ -22,8 +22,15 @@ var AbeLicenseInterfaceFactory__sv_SINGLETON: i64 = 0;
 recursive fn AbeLicenseInterfaceFactory__sget_SINGLETON() -> i64 { AbeLicenseInterfaceFactory__clinit(); return AbeLicenseInterfaceFactory__sv_SINGLETON; }
 recursive fn AbeLicenseInterfaceFactory__sset_SINGLETON(v: i64) -> i64 { AbeLicenseInterfaceFactory__clinit(); if jexc != 0 { return 0; } AbeLicenseInterfaceFactory__sv_SINGLETON = v; return v; }
 recursive fn AbeLicenseInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || AbeLicenseInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbeLicenseInterfaceFactory__sinit == 2 { return jr_noClassDef("AbeLicenseInterfaceFactory"); }
+    if AbeLicenseInterfaceFactory__sinit != 0 { return 0; }
     AbeLicenseInterfaceFactory__sinit = 1;
+    AbeLicenseInterfaceFactory__clinitBody();
+    if jexc != 0 { AbeLicenseInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbeLicenseInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AbeLicenseInterfaceFactory__new_0(); if jexc != 0 { return 0; } AbeLicenseInterfaceFactory__sv_SINGLETON = jv; }

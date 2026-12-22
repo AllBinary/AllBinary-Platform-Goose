@@ -7,8 +7,15 @@ var NullCanvas__sv_NULL_CANVAS: i64 = 0;
 recursive fn NullCanvas__sget_NULL_CANVAS() -> i64 { NullCanvas__clinit(); return NullCanvas__sv_NULL_CANVAS; }
 recursive fn NullCanvas__sset_NULL_CANVAS(v: i64) -> i64 { NullCanvas__clinit(); if jexc != 0 { return 0; } NullCanvas__sv_NULL_CANVAS = v; return v; }
 recursive fn NullCanvas__clinit() -> i64 {
-    if jexc != 0 || NullCanvas__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullCanvas__sinit == 2 { return jr_noClassDef("NullCanvas"); }
+    if NullCanvas__sinit != 0 { return 0; }
     NullCanvas__sinit = 1;
+    NullCanvas__clinitBody();
+    if jexc != 0 { NullCanvas__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullCanvas__clinitBody() -> i64 {
     Canvas__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullCanvas__new_0(); if jexc != 0 { return 0; } NullCanvas__sv_NULL_CANVAS = jv; }

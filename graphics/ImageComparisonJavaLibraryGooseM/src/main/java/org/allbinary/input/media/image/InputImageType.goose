@@ -34,8 +34,15 @@ var InputImageType__sv_MOTION: i64 = 0;
 recursive fn InputImageType__sget_MOTION() -> i64 { InputImageType__clinit(); return InputImageType__sv_MOTION; }
 recursive fn InputImageType__sset_MOTION(v: i64) -> i64 { InputImageType__clinit(); if jexc != 0 { return 0; } InputImageType__sv_MOTION = v; return v; }
 recursive fn InputImageType__clinit() -> i64 {
-    if jexc != 0 || InputImageType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputImageType__sinit == 2 { return jr_noClassDef("InputImageType"); }
+    if InputImageType__sinit != 0 { return 0; }
     InputImageType__sinit = 1;
+    InputImageType__clinitBody();
+    if jexc != 0 { InputImageType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputImageType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } InputImageType__sv_hashMap = jv; }

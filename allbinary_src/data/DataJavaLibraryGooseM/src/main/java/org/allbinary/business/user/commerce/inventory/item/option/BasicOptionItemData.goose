@@ -81,8 +81,15 @@ var BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE: i64 = 0;
 recursive fn BasicOptionItemData__sget_OPTION_ONE_NINE_VALUE() -> i64 { BasicOptionItemData__clinit(); return BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE; }
 recursive fn BasicOptionItemData__sset_OPTION_ONE_NINE_VALUE(v: i64) -> i64 { BasicOptionItemData__clinit(); if jexc != 0 { return 0; } BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE = v; return v; }
 recursive fn BasicOptionItemData__clinit() -> i64 {
-    if jexc != 0 || BasicOptionItemData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicOptionItemData__sinit == 2 { return jr_noClassDef("BasicOptionItemData"); }
+    if BasicOptionItemData__sinit != 0 { return 0; }
     BasicOptionItemData__sinit = 1;
+    BasicOptionItemData__clinitBody();
+    if jexc != 0 { BasicOptionItemData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicOptionItemData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     BasicOptionItemData__sv_OPTION_ONE_TITLE = jr_str("BASICOPTIONITEM_OPTION_ONE_TITLE");

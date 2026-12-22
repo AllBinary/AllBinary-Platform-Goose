@@ -18,8 +18,15 @@
 // jclass UniformTextureOpenGLProcessor extends OpenGLObject3dProcessor
 var UniformTextureOpenGLProcessor__sinit: i64 = 0;
 recursive fn UniformTextureOpenGLProcessor__clinit() -> i64 {
-    if jexc != 0 || UniformTextureOpenGLProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UniformTextureOpenGLProcessor__sinit == 2 { return jr_noClassDef("UniformTextureOpenGLProcessor"); }
+    if UniformTextureOpenGLProcessor__sinit != 0 { return 0; }
     UniformTextureOpenGLProcessor__sinit = 1;
+    UniformTextureOpenGLProcessor__clinitBody();
+    if jexc != 0 { UniformTextureOpenGLProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UniformTextureOpenGLProcessor__clinitBody() -> i64 {
     OpenGLObject3dProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

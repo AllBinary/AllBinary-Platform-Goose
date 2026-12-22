@@ -19,8 +19,15 @@
 // jfield NumberStringHud primitiveLongUtil prependString PREPEND_STRING value max offset valueString valueTotalDigits
 var NumberStringHud__sinit: i64 = 0;
 recursive fn NumberStringHud__clinit() -> i64 {
-    if jexc != 0 || NumberStringHud__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NumberStringHud__sinit == 2 { return jr_noClassDef("NumberStringHud"); }
+    if NumberStringHud__sinit != 0 { return 0; }
     NumberStringHud__sinit = 1;
+    NumberStringHud__clinitBody();
+    if jexc != 0 { NumberStringHud__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NumberStringHud__clinitBody() -> i64 {
     BasicHud__clinit();
     if jexc != 0 { return 0; }
     return 0;

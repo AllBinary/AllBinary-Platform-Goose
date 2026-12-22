@@ -19,8 +19,15 @@
 // jfield LeftToRightImageAnimation currentWidth anchor
 var LeftToRightImageAnimation__sinit: i64 = 0;
 recursive fn LeftToRightImageAnimation__clinit() -> i64 {
-    if jexc != 0 || LeftToRightImageAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LeftToRightImageAnimation__sinit == 2 { return jr_noClassDef("LeftToRightImageAnimation"); }
+    if LeftToRightImageAnimation__sinit != 0 { return 0; }
     LeftToRightImageAnimation__sinit = 1;
+    LeftToRightImageAnimation__clinitBody();
+    if jexc != 0 { LeftToRightImageAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LeftToRightImageAnimation__clinitBody() -> i64 {
     ImageSegmentAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

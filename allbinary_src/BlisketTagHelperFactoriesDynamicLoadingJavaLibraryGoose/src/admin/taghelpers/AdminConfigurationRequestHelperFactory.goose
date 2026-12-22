@@ -24,8 +24,15 @@ var AdminConfigurationRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn AdminConfigurationRequestHelperFactory__sget_FACTORYNAME() -> i64 { AdminConfigurationRequestHelperFactory__clinit(); return AdminConfigurationRequestHelperFactory__sv_FACTORYNAME; }
 recursive fn AdminConfigurationRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { AdminConfigurationRequestHelperFactory__clinit(); if jexc != 0 { return 0; } AdminConfigurationRequestHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn AdminConfigurationRequestHelperFactory__clinit() -> i64 {
-    if jexc != 0 || AdminConfigurationRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdminConfigurationRequestHelperFactory__sinit == 2 { return jr_noClassDef("AdminConfigurationRequestHelperFactory"); }
+    if AdminConfigurationRequestHelperFactory__sinit != 0 { return 0; }
     AdminConfigurationRequestHelperFactory__sinit = 1;
+    AdminConfigurationRequestHelperFactory__clinitBody();
+    if jexc != 0 { AdminConfigurationRequestHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdminConfigurationRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AdminConfigurationRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.AdminConfigurationRequestHelper");

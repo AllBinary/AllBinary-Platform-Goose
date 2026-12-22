@@ -19,8 +19,15 @@
 // jfield AbCrypt tsUtil secretComposite algorithm
 var AbCrypt__sinit: i64 = 0;
 recursive fn AbCrypt__clinit() -> i64 {
-    if jexc != 0 || AbCrypt__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbCrypt__sinit == 2 { return jr_noClassDef("AbCrypt"); }
+    if AbCrypt__sinit != 0 { return 0; }
     AbCrypt__sinit = 1;
+    AbCrypt__clinitBody();
+    if jexc != 0 { AbCrypt__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbCrypt__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

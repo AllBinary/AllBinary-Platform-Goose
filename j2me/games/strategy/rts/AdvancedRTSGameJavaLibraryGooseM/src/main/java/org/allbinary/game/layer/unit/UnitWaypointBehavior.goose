@@ -19,8 +19,15 @@
 // jfield UnitWaypointBehavior commonSeps unitWaypointStrings longWeaponRange sensorAction completeTimeDelayHelper currentGeographicMapCellHistoryP lastPathGeographicMapCellPosition currentPathGeographicMapCellPosition FAKE_WAYPOINT_LAYER targetList possibleTargetList associatedAdvancedRTSGameLayer moving movingFromStopped waypointPathsListP currentTargetDistance currentTargetLayerInterfaceP trackingWaypoint repeatedToLong
 var UnitWaypointBehavior__sinit: i64 = 0;
 recursive fn UnitWaypointBehavior__clinit() -> i64 {
-    if jexc != 0 || UnitWaypointBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UnitWaypointBehavior__sinit == 2 { return jr_noClassDef("UnitWaypointBehavior"); }
+    if UnitWaypointBehavior__sinit != 0 { return 0; }
     UnitWaypointBehavior__sinit = 1;
+    UnitWaypointBehavior__clinitBody();
+    if jexc != 0 { UnitWaypointBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UnitWaypointBehavior__clinitBody() -> i64 {
     WaypointBehaviorBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

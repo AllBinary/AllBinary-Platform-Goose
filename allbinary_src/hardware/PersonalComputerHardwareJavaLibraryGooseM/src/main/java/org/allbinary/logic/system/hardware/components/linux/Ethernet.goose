@@ -19,8 +19,15 @@
 // jfield Ethernet data
 var Ethernet__sinit: i64 = 0;
 recursive fn Ethernet__clinit() -> i64 {
-    if jexc != 0 || Ethernet__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Ethernet__sinit == 2 { return jr_noClassDef("Ethernet"); }
+    if Ethernet__sinit != 0 { return 0; }
     Ethernet__sinit = 1;
+    Ethernet__clinitBody();
+    if jexc != 0 { Ethernet__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Ethernet__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

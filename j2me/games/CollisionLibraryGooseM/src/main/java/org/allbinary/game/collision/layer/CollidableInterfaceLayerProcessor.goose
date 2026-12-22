@@ -18,8 +18,15 @@
 // jclass CollidableInterfaceLayerProcessor extends LayerProcessor
 var CollidableInterfaceLayerProcessor__sinit: i64 = 0;
 recursive fn CollidableInterfaceLayerProcessor__clinit() -> i64 {
-    if jexc != 0 || CollidableInterfaceLayerProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableInterfaceLayerProcessor__sinit == 2 { return jr_noClassDef("CollidableInterfaceLayerProcessor"); }
+    if CollidableInterfaceLayerProcessor__sinit != 0 { return 0; }
     CollidableInterfaceLayerProcessor__sinit = 1;
+    CollidableInterfaceLayerProcessor__clinitBody();
+    if jexc != 0 { CollidableInterfaceLayerProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableInterfaceLayerProcessor__clinitBody() -> i64 {
     LayerProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

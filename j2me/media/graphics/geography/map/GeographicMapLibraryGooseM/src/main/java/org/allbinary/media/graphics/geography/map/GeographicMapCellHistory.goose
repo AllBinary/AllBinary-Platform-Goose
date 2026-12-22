@@ -22,8 +22,15 @@ var GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY: i64 = 0;
 recursive fn GeographicMapCellHistory__sget_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY() -> i64 { GeographicMapCellHistory__clinit(); return GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY; }
 recursive fn GeographicMapCellHistory__sset_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY(v: i64) -> i64 { GeographicMapCellHistory__clinit(); if jexc != 0 { return 0; } GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = v; return v; }
 recursive fn GeographicMapCellHistory__clinit() -> i64 {
-    if jexc != 0 || GeographicMapCellHistory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeographicMapCellHistory__sinit == 2 { return jr_noClassDef("GeographicMapCellHistory"); }
+    if GeographicMapCellHistory__sinit != 0 { return 0; }
     GeographicMapCellHistory__sinit = 1;
+    GeographicMapCellHistory__clinitBody();
+    if jexc != 0 { GeographicMapCellHistory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeographicMapCellHistory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jr_newArray(0); if jexc != 0 { return 0; } GeographicMapCellHistory__sv_NULL_GEOGRPAHIC_MAP_HISTORY_ARRAY = jv; }

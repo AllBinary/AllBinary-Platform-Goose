@@ -19,8 +19,15 @@
 // jfield SpecialGameInputProcessor collidableDestroyableDamageableLayer
 var SpecialGameInputProcessor__sinit: i64 = 0;
 recursive fn SpecialGameInputProcessor__clinit() -> i64 {
-    if jexc != 0 || SpecialGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialGameInputProcessor__sinit == 2 { return jr_noClassDef("SpecialGameInputProcessor"); }
+    if SpecialGameInputProcessor__sinit != 0 { return 0; }
     SpecialGameInputProcessor__sinit = 1;
+    SpecialGameInputProcessor__clinitBody();
+    if jexc != 0 { SpecialGameInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialGameInputProcessor__clinitBody() -> i64 {
     GameInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

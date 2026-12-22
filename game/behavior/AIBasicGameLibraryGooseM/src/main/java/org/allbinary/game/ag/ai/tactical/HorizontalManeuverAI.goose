@@ -19,8 +19,15 @@
 // jfield HorizontalManeuverAI currentRelativeAngle currentSpeed
 var HorizontalManeuverAI__sinit: i64 = 0;
 recursive fn HorizontalManeuverAI__clinit() -> i64 {
-    if jexc != 0 || HorizontalManeuverAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HorizontalManeuverAI__sinit == 2 { return jr_noClassDef("HorizontalManeuverAI"); }
+    if HorizontalManeuverAI__sinit != 0 { return 0; }
     HorizontalManeuverAI__sinit = 1;
+    HorizontalManeuverAI__clinitBody();
+    if jexc != 0 { HorizontalManeuverAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HorizontalManeuverAI__clinitBody() -> i64 {
     BasicAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -22,8 +22,15 @@ var AngleIncrementInfo__sv_INCREMENT: i64 = 0;
 recursive fn AngleIncrementInfo__sget_INCREMENT() -> i64 { AngleIncrementInfo__clinit(); return AngleIncrementInfo__sv_INCREMENT; }
 recursive fn AngleIncrementInfo__sset_INCREMENT(v: i64) -> i64 { AngleIncrementInfo__clinit(); if jexc != 0 { return 0; } AngleIncrementInfo__sv_INCREMENT = v; return v; }
 recursive fn AngleIncrementInfo__clinit() -> i64 {
-    if jexc != 0 || AngleIncrementInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AngleIncrementInfo__sinit == 2 { return jr_noClassDef("AngleIncrementInfo"); }
+    if AngleIncrementInfo__sinit != 0 { return 0; }
     AngleIncrementInfo__sinit = 1;
+    AngleIncrementInfo__clinitBody();
+    if jexc != 0 { AngleIncrementInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AngleIncrementInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AngleIncrementInfo__sv_INCREMENT = jr_str("Inc: ");

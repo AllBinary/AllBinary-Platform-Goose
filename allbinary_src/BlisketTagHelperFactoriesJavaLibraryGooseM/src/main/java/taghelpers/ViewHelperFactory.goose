@@ -19,8 +19,15 @@
 // jfield ViewHelperFactory logUtil
 var ViewHelperFactory__sinit: i64 = 0;
 recursive fn ViewHelperFactory__clinit() -> i64 {
-    if jexc != 0 || ViewHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ViewHelperFactory__sinit == 2 { return jr_noClassDef("ViewHelperFactory"); }
+    if ViewHelperFactory__sinit != 0 { return 0; }
     ViewHelperFactory__sinit = 1;
+    ViewHelperFactory__clinitBody();
+    if jexc != 0 { ViewHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ViewHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

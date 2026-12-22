@@ -22,8 +22,15 @@ var OperatingSystemFactory__sv_instance: i64 = 0;
 recursive fn OperatingSystemFactory__sget_instance() -> i64 { OperatingSystemFactory__clinit(); return OperatingSystemFactory__sv_instance; }
 recursive fn OperatingSystemFactory__sset_instance(v: i64) -> i64 { OperatingSystemFactory__clinit(); if jexc != 0 { return 0; } OperatingSystemFactory__sv_instance = v; return v; }
 recursive fn OperatingSystemFactory__clinit() -> i64 {
-    if jexc != 0 || OperatingSystemFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OperatingSystemFactory__sinit == 2 { return jr_noClassDef("OperatingSystemFactory"); }
+    if OperatingSystemFactory__sinit != 0 { return 0; }
     OperatingSystemFactory__sinit = 1;
+    OperatingSystemFactory__clinitBody();
+    if jexc != 0 { OperatingSystemFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OperatingSystemFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = OperatingSystemFactory__new_0(); if jexc != 0 { return 0; } OperatingSystemFactory__sv_instance = jv; }
@@ -70,9 +77,9 @@ recursive fn OperatingSystemFactory__m_getOperatingSystemInstance_0(this: i64) -
             if jexc != 0 { break; }
             if jt(jnot(OperatingSystemFactory__uget_hasDetected(this))) {
                 OperatingSystemFactory__uset_hasDetected(this, 1);
-                let jcond_N68594: i64 = jb(jm_indexOf_1__hS(l_osName, jgetf_ANDROID(OperatingSystems__s_getInstance_0())) >= 0);
+                let jcond_N68641: i64 = jb(jm_indexOf_1__hS__xString(l_osName, jgetf_ANDROID(OperatingSystems__s_getInstance_0())) >= 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N68594) {
+                if jt(jcond_N68641) {
                     jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_str("Found a Android OS"), this, jgetf_GET_INSTANCE(l_commonStrings));
                     if jexc != 0 { break; }
                     OperatingSystemFactory__uset_genericOperatingSystem(this, jm_getOperatingSystemInstance_0(AndroidOperatingSystemFactory__s_getInstance_0()));
@@ -80,9 +87,9 @@ recursive fn OperatingSystemFactory__m_getOperatingSystemInstance_0(this: i64) -
                     jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Operating System Info: ")), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this)))), this, jgetf_GET_INSTANCE(l_commonStrings));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N68660: i64 = jb(jm_indexOf_1__hS(l_osName, jgetf_HARMONY(OperatingSystems__s_getInstance_0())) >= 0);
+                let jcond_N68708: i64 = jb(jm_indexOf_1__hS__xString(l_osName, jgetf_HARMONY(OperatingSystems__s_getInstance_0())) >= 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N68660) {
+                if jt(jcond_N68708) {
                     jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_str("Found a Harmony OS"), this, jgetf_GET_INSTANCE(l_commonStrings));
                     if jexc != 0 { break; }
                     OperatingSystemFactory__uset_genericOperatingSystem(this, jm_getOperatingSystemInstance_0(AndroidOperatingSystemFactory__s_getInstance_0()));

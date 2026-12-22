@@ -21,8 +21,15 @@ var GenericTrackingLayerCircularStaticPool__sv_SINGLETON: i64 = 0;
 recursive fn GenericTrackingLayerCircularStaticPool__sget_SINGLETON() -> i64 { GenericTrackingLayerCircularStaticPool__clinit(); return GenericTrackingLayerCircularStaticPool__sv_SINGLETON; }
 recursive fn GenericTrackingLayerCircularStaticPool__sset_SINGLETON(v: i64) -> i64 { GenericTrackingLayerCircularStaticPool__clinit(); if jexc != 0 { return 0; } GenericTrackingLayerCircularStaticPool__sv_SINGLETON = v; return v; }
 recursive fn GenericTrackingLayerCircularStaticPool__clinit() -> i64 {
-    if jexc != 0 || GenericTrackingLayerCircularStaticPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericTrackingLayerCircularStaticPool__sinit == 2 { return jr_noClassDef("GenericTrackingLayerCircularStaticPool"); }
+    if GenericTrackingLayerCircularStaticPool__sinit != 0 { return 0; }
     GenericTrackingLayerCircularStaticPool__sinit = 1;
+    GenericTrackingLayerCircularStaticPool__clinitBody();
+    if jexc != 0 { GenericTrackingLayerCircularStaticPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericTrackingLayerCircularStaticPool__clinitBody() -> i64 {
     AllBinaryLayerCircularPool__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GenericTrackingLayerCircularStaticPool__new_0(); if jexc != 0 { return 0; } GenericTrackingLayerCircularStaticPool__sv_SINGLETON = jv; }

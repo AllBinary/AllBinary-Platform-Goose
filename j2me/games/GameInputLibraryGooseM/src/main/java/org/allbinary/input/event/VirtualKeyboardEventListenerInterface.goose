@@ -19,8 +19,15 @@
 // jabstract VirtualKeyboardEventListenerInterface onVirtualKeyboardEvent_1
 var VirtualKeyboardEventListenerInterface__sinit: i64 = 0;
 recursive fn VirtualKeyboardEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || VirtualKeyboardEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VirtualKeyboardEventListenerInterface__sinit == 2 { return jr_noClassDef("VirtualKeyboardEventListenerInterface"); }
+    if VirtualKeyboardEventListenerInterface__sinit != 0 { return 0; }
     VirtualKeyboardEventListenerInterface__sinit = 1;
+    VirtualKeyboardEventListenerInterface__clinitBody();
+    if jexc != 0 { VirtualKeyboardEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VirtualKeyboardEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

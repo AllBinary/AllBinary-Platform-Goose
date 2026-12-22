@@ -26,8 +26,15 @@
 // jabstract EmailServerConfigurationInterface toString_0
 var EmailServerConfigurationInterface__sinit: i64 = 0;
 recursive fn EmailServerConfigurationInterface__clinit() -> i64 {
-    if jexc != 0 || EmailServerConfigurationInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EmailServerConfigurationInterface__sinit == 2 { return jr_noClassDef("EmailServerConfigurationInterface"); }
+    if EmailServerConfigurationInterface__sinit != 0 { return 0; }
     EmailServerConfigurationInterface__sinit = 1;
+    EmailServerConfigurationInterface__clinitBody();
+    if jexc != 0 { EmailServerConfigurationInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EmailServerConfigurationInterface__clinitBody() -> i64 {
     return 0;
 }
 

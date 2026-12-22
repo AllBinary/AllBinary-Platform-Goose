@@ -18,8 +18,15 @@
 // jclass GameInputProcessorUtil extends Object
 var GameInputProcessorUtil__sinit: i64 = 0;
 recursive fn GameInputProcessorUtil__clinit() -> i64 {
-    if jexc != 0 || GameInputProcessorUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInputProcessorUtil__sinit == 2 { return jr_noClassDef("GameInputProcessorUtil"); }
+    if GameInputProcessorUtil__sinit != 0 { return 0; }
     GameInputProcessorUtil__sinit = 1;
+    GameInputProcessorUtil__clinitBody();
+    if jexc != 0 { GameInputProcessorUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInputProcessorUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

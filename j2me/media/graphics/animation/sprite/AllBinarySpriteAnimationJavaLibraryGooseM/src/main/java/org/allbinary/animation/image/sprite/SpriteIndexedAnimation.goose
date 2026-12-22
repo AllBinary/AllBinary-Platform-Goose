@@ -19,8 +19,15 @@
 // jfield SpriteIndexedAnimation sprite image basicColorArray
 var SpriteIndexedAnimation__sinit: i64 = 0;
 recursive fn SpriteIndexedAnimation__clinit() -> i64 {
-    if jexc != 0 || SpriteIndexedAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpriteIndexedAnimation__sinit == 2 { return jr_noClassDef("SpriteIndexedAnimation"); }
+    if SpriteIndexedAnimation__sinit != 0 { return 0; }
     SpriteIndexedAnimation__sinit = 1;
+    SpriteIndexedAnimation__clinitBody();
+    if jexc != 0 { SpriteIndexedAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpriteIndexedAnimation__clinitBody() -> i64 {
     IndexedAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

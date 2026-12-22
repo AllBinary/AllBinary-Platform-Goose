@@ -19,8 +19,15 @@
 // jfield BillingAddressTag logUtil value
 var BillingAddressTag__sinit: i64 = 0;
 recursive fn BillingAddressTag__clinit() -> i64 {
-    if jexc != 0 || BillingAddressTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BillingAddressTag__sinit == 2 { return jr_noClassDef("BillingAddressTag"); }
+    if BillingAddressTag__sinit != 0 { return 0; }
     BillingAddressTag__sinit = 1;
+    BillingAddressTag__clinitBody();
+    if jexc != 0 { BillingAddressTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BillingAddressTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -135,16 +142,16 @@ recursive fn BillingAddressTag__m_doStartTag_0(this: i64) -> i64 {
                 let jcond_N71305: i64 = jb(jm_getCommand_0(this) != 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N71305) {
-                    let jcond_N71338: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), BillingAddressData__sget_SELECT()) == 0);
+                    let jcond_N71338: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), BillingAddressData__sget_SELECT()) == 0);
                     if jexc != 0 { break; }
                     if jt(jcond_N71338) {
                         jm_set_0(this);
                         if jexc != 0 { break; }
                         return /* junknown CONVERT */ BillingAddressTag__uget_EVAL_BODY_INCLUDE(this);
                     } else {
-                    let jcond_N71397: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), BillingAddressData__sget_SETTOSHIPPINGADDRESS()) == 0);
+                    let jcond_N71398: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), BillingAddressData__sget_SETTOSHIPPINGADDRESS()) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71397) {
+                    if jt(jcond_N71398) {
                         jm_setToShippingAddress_0(this);
                         if jexc != 0 { break; }
                     } else {

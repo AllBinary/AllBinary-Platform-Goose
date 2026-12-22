@@ -19,8 +19,15 @@
 // jfield XmlOptionItemsEntity logUtil basicItemData tableName
 var XmlOptionItemsEntity__sinit: i64 = 0;
 recursive fn XmlOptionItemsEntity__clinit() -> i64 {
-    if jexc != 0 || XmlOptionItemsEntity__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if XmlOptionItemsEntity__sinit == 2 { return jr_noClassDef("XmlOptionItemsEntity"); }
+    if XmlOptionItemsEntity__sinit != 0 { return 0; }
     XmlOptionItemsEntity__sinit = 1;
+    XmlOptionItemsEntity__clinitBody();
+    if jexc != 0 { XmlOptionItemsEntity__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn XmlOptionItemsEntity__clinitBody() -> i64 {
     AbSqlBean__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass HtmlPasswordInput extends HtmlLengthInput
 var HtmlPasswordInput__sinit: i64 = 0;
 recursive fn HtmlPasswordInput__clinit() -> i64 {
-    if jexc != 0 || HtmlPasswordInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlPasswordInput__sinit == 2 { return jr_noClassDef("HtmlPasswordInput"); }
+    if HtmlPasswordInput__sinit != 0 { return 0; }
     HtmlPasswordInput__sinit = 1;
+    HtmlPasswordInput__clinitBody();
+    if jexc != 0 { HtmlPasswordInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlPasswordInput__clinitBody() -> i64 {
     HtmlLengthInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@ var PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY: i64 = 0;
 recursive fn PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY() -> i64 { PlatformBitmapBaseFactory__clinit(); return PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY; }
 recursive fn PlatformBitmapBaseFactory__sset_NULL_PLATFORM_BITMAP_BASE_FACTORY(v: i64) -> i64 { PlatformBitmapBaseFactory__clinit(); if jexc != 0 { return 0; } PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY = v; return v; }
 recursive fn PlatformBitmapBaseFactory__clinit() -> i64 {
-    if jexc != 0 || PlatformBitmapBaseFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PlatformBitmapBaseFactory__sinit == 2 { return jr_noClassDef("PlatformBitmapBaseFactory"); }
+    if PlatformBitmapBaseFactory__sinit != 0 { return 0; }
     PlatformBitmapBaseFactory__sinit = 1;
+    PlatformBitmapBaseFactory__clinitBody();
+    if jexc != 0 { PlatformBitmapBaseFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PlatformBitmapBaseFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PlatformBitmapBaseFactory__new_0(); if jexc != 0 { return 0; } PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY = jv; }

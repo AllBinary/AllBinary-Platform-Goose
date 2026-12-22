@@ -21,8 +21,15 @@ var Waypoint2LogHelper__sv_instance: i64 = 0;
 recursive fn Waypoint2LogHelper__sget_instance() -> i64 { Waypoint2LogHelper__clinit(); return Waypoint2LogHelper__sv_instance; }
 recursive fn Waypoint2LogHelper__sset_instance(v: i64) -> i64 { Waypoint2LogHelper__clinit(); if jexc != 0 { return 0; } Waypoint2LogHelper__sv_instance = v; return v; }
 recursive fn Waypoint2LogHelper__clinit() -> i64 {
-    if jexc != 0 || Waypoint2LogHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Waypoint2LogHelper__sinit == 2 { return jr_noClassDef("Waypoint2LogHelper"); }
+    if Waypoint2LogHelper__sinit != 0 { return 0; }
     Waypoint2LogHelper__sinit = 1;
+    Waypoint2LogHelper__clinitBody();
+    if jexc != 0 { Waypoint2LogHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Waypoint2LogHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = Waypoint2LogHelper__new_0(); if jexc != 0 { return 0; } Waypoint2LogHelper__sv_instance = jv; }

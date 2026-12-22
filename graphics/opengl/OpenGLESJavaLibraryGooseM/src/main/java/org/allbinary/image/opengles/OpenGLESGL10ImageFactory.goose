@@ -18,8 +18,15 @@
 // jclass OpenGLESGL10ImageFactory extends OpenGLImageFactory
 var OpenGLESGL10ImageFactory__sinit: i64 = 0;
 recursive fn OpenGLESGL10ImageFactory__clinit() -> i64 {
-    if jexc != 0 || OpenGLESGL10ImageFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLESGL10ImageFactory__sinit == 2 { return jr_noClassDef("OpenGLESGL10ImageFactory"); }
+    if OpenGLESGL10ImageFactory__sinit != 0 { return 0; }
     OpenGLESGL10ImageFactory__sinit = 1;
+    OpenGLESGL10ImageFactory__clinitBody();
+    if jexc != 0 { OpenGLESGL10ImageFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLESGL10ImageFactory__clinitBody() -> i64 {
     OpenGLImageFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

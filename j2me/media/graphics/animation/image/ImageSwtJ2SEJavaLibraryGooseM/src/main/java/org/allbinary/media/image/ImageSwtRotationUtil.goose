@@ -22,8 +22,15 @@ var ImageSwtRotationUtil__sv_instance: i64 = 0;
 recursive fn ImageSwtRotationUtil__sget_instance() -> i64 { ImageSwtRotationUtil__clinit(); return ImageSwtRotationUtil__sv_instance; }
 recursive fn ImageSwtRotationUtil__sset_instance(v: i64) -> i64 { ImageSwtRotationUtil__clinit(); if jexc != 0 { return 0; } ImageSwtRotationUtil__sv_instance = v; return v; }
 recursive fn ImageSwtRotationUtil__clinit() -> i64 {
-    if jexc != 0 || ImageSwtRotationUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageSwtRotationUtil__sinit == 2 { return jr_noClassDef("ImageSwtRotationUtil"); }
+    if ImageSwtRotationUtil__sinit != 0 { return 0; }
     ImageSwtRotationUtil__sinit = 1;
+    ImageSwtRotationUtil__clinitBody();
+    if jexc != 0 { ImageSwtRotationUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageSwtRotationUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ImageSwtRotationUtil__new_0(); if jexc != 0 { return 0; } ImageSwtRotationUtil__sv_instance = jv; }

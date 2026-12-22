@@ -19,8 +19,15 @@
 // jfield DownloadItemsHelperFactory logUtil
 var DownloadItemsHelperFactory__sinit: i64 = 0;
 recursive fn DownloadItemsHelperFactory__clinit() -> i64 {
-    if jexc != 0 || DownloadItemsHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DownloadItemsHelperFactory__sinit == 2 { return jr_noClassDef("DownloadItemsHelperFactory"); }
+    if DownloadItemsHelperFactory__sinit != 0 { return 0; }
     DownloadItemsHelperFactory__sinit = 1;
+    DownloadItemsHelperFactory__clinitBody();
+    if jexc != 0 { DownloadItemsHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DownloadItemsHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

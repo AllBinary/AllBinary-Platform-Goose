@@ -25,8 +25,15 @@
 // jabstract MyCanvasEventListener center_1
 var MyCanvasEventListener__sinit: i64 = 0;
 recursive fn MyCanvasEventListener__clinit() -> i64 {
-    if jexc != 0 || MyCanvasEventListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MyCanvasEventListener__sinit == 2 { return jr_noClassDef("MyCanvasEventListener"); }
+    if MyCanvasEventListener__sinit != 0 { return 0; }
     MyCanvasEventListener__sinit = 1;
+    MyCanvasEventListener__clinitBody();
+    if jexc != 0 { MyCanvasEventListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MyCanvasEventListener__clinitBody() -> i64 {
     return 0;
 }
 

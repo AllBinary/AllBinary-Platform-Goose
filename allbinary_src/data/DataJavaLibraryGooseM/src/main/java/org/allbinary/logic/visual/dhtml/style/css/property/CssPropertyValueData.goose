@@ -22,8 +22,15 @@ var CssPropertyValueData__sv_instance: i64 = 0;
 recursive fn CssPropertyValueData__sget_instance() -> i64 { CssPropertyValueData__clinit(); return CssPropertyValueData__sv_instance; }
 recursive fn CssPropertyValueData__sset_instance(v: i64) -> i64 { CssPropertyValueData__clinit(); if jexc != 0 { return 0; } CssPropertyValueData__sv_instance = v; return v; }
 recursive fn CssPropertyValueData__clinit() -> i64 {
-    if jexc != 0 || CssPropertyValueData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CssPropertyValueData__sinit == 2 { return jr_noClassDef("CssPropertyValueData"); }
+    if CssPropertyValueData__sinit != 0 { return 0; }
     CssPropertyValueData__sinit = 1;
+    CssPropertyValueData__clinitBody();
+    if jexc != 0 { CssPropertyValueData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CssPropertyValueData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CssPropertyValueData__new_0(); if jexc != 0 { return 0; } CssPropertyValueData__sv_instance = jv; }

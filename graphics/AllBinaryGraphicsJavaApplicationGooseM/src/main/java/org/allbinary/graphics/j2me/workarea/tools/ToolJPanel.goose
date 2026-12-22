@@ -19,8 +19,15 @@
 // jfield ToolJPanel arcJButton charJButton colorJList colorJPanel dottedArcJButton dottedFillArcJButton dottedFillRectJButton dottedFillRountRectJButton dottedLineJButton dottedRectButton fillArcJButton fillRectJButton fillRoundRectJButton imageJButton lineJButton rectJButton roundRectJButton stringJButton
 var ToolJPanel__sinit: i64 = 0;
 recursive fn ToolJPanel__clinit() -> i64 {
-    if jexc != 0 || ToolJPanel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ToolJPanel__sinit == 2 { return jr_noClassDef("ToolJPanel"); }
+    if ToolJPanel__sinit != 0 { return 0; }
     ToolJPanel__sinit = 1;
+    ToolJPanel__clinitBody();
+    if jexc != 0 { ToolJPanel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ToolJPanel__clinitBody() -> i64 {
     JPanel__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -92,7 +99,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_lineJButton(this), ToolJPanel_1__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_lineJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_lineJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_rectJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -100,7 +107,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_rectJButton(this), ToolJPanel_2__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_rectJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_rectJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_arcJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -108,7 +115,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_arcJButton(this), ToolJPanel_3__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_arcJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_arcJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_stringJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -116,7 +123,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_stringJButton(this), ToolJPanel_4__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_stringJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_stringJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_charJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -124,7 +131,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_charJButton(this), ToolJPanel_5__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_charJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_charJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_roundRectJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -132,7 +139,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_roundRectJButton(this), ToolJPanel_6__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_roundRectJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_roundRectJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_imageJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -140,7 +147,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_imageJButton(this), ToolJPanel_7__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_imageJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_imageJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_fillArcJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -148,7 +155,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_fillArcJButton(this), ToolJPanel_8__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_fillArcJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_fillArcJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_fillRectJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -156,7 +163,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_fillRectJButton(this), ToolJPanel_9__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_fillRectJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_fillRectJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_fillRoundRectJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -164,7 +171,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_fillRoundRectJButton(this), ToolJPanel_10__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_fillRoundRectJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_fillRoundRectJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_dottedLineJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -172,7 +179,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_dottedLineJButton(this), ToolJPanel_11__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_dottedLineJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_dottedLineJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_dottedRectButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -180,7 +187,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_dottedRectButton(this), ToolJPanel_12__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_dottedRectButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_dottedRectButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_dottedArcJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -188,7 +195,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_dottedArcJButton(this), ToolJPanel_13__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_dottedArcJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_dottedArcJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_dottedFillRectJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -196,7 +203,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_dottedFillRectJButton(this), ToolJPanel_14__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_dottedFillRectJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_dottedFillRectJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_dottedFillArcJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -204,7 +211,7 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_dottedFillArcJButton(this), ToolJPanel_15__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_dottedFillArcJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_dottedFillArcJButton(this));
         if jexc != 0 { return 0; }
         jm_setFont_1__hO(ToolJPanel__uget_dottedFillRountRectJButton(this), Font__new_3(jr_str("Dialog"), 0, 10));
         if jexc != 0 { return 0; }
@@ -212,13 +219,13 @@ recursive fn ToolJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(ToolJPanel__uget_dottedFillRountRectJButton(this), ToolJPanel_16__new_1(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_dottedFillRountRectJButton(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_dottedFillRountRectJButton(this));
         if jexc != 0 { return 0; }
         jm_setLayout_1__hO(ToolJPanel__uget_colorJPanel(this), GridLayout__new_2(1, 1));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(ToolJPanel__uget_colorJPanel(this), ToolJPanel__uget_colorJList(this));
+        jm_add_1__hO__xComponent(ToolJPanel__uget_colorJPanel(this), ToolJPanel__uget_colorJList(this));
         if jexc != 0 { return 0; }
-        ToolJPanel__u_add_1__hO(this, ToolJPanel__uget_colorJPanel(this));
+        ToolJPanel__u_add_1__hO__xComponent(this, ToolJPanel__uget_colorJPanel(this));
         if jexc != 0 { return 0; }
     return 0;
 }

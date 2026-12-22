@@ -19,8 +19,15 @@
 // jfield TestInputAutomationActionWorker logUtil sleep
 var TestInputAutomationActionWorker__sinit: i64 = 0;
 recursive fn TestInputAutomationActionWorker__clinit() -> i64 {
-    if jexc != 0 || TestInputAutomationActionWorker__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TestInputAutomationActionWorker__sinit == 2 { return jr_noClassDef("TestInputAutomationActionWorker"); }
+    if TestInputAutomationActionWorker__sinit != 0 { return 0; }
     TestInputAutomationActionWorker__sinit = 1;
+    TestInputAutomationActionWorker__clinitBody();
+    if jexc != 0 { TestInputAutomationActionWorker__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TestInputAutomationActionWorker__clinitBody() -> i64 {
     AbstractInputAutomationWorker__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -55,7 +62,7 @@ recursive fn TestInputAutomationActionWorker__new_4(p_sleep: i64, p_inputAutomat
 }
 recursive fn TestInputAutomationActionWorker__m_processBetweenWorkers_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        Thread__s_sleep_1__hI(2000);
+        Thread__s_sleep_1__hI__xlong(2000);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -73,19 +80,19 @@ recursive fn TestInputAutomationActionWorker__m_process_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71660 = true;
+            var jfirst_N71661 = true;
             loop {
-                if !jfirst_N71660 {
+                if !jfirst_N71661 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71660 = false;
+                jfirst_N71661 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_inputTypeNameString: i64 = jr_aget(l_inputTypeNameArray, l_index);
             if jexc != 0 { break; }
             var l_robot: i64 = jm_get_1__hS(l_hashtable, l_inputTypeNameString);
             if jexc != 0 { break; }
             if jt(jb(TestInputAutomationActionWorker__uget_sleep(this) > 0)) {
-                Thread__s_sleep_1__hI(TestInputAutomationActionWorker__uget_sleep(this));
+                Thread__s_sleep_1__hI__xlong(TestInputAutomationActionWorker__uget_sleep(this));
                 if jexc != 0 { break; }
             }
             }

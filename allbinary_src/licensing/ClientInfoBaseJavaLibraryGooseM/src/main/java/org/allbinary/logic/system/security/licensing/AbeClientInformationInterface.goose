@@ -32,8 +32,15 @@
 // jabstract AbeClientInformationInterface toShortString_0
 var AbeClientInformationInterface__sinit: i64 = 0;
 recursive fn AbeClientInformationInterface__clinit() -> i64 {
-    if jexc != 0 || AbeClientInformationInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbeClientInformationInterface__sinit == 2 { return jr_noClassDef("AbeClientInformationInterface"); }
+    if AbeClientInformationInterface__sinit != 0 { return 0; }
     AbeClientInformationInterface__sinit = 1;
+    AbeClientInformationInterface__clinitBody();
+    if jexc != 0 { AbeClientInformationInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbeClientInformationInterface__clinitBody() -> i64 {
     return 0;
 }
 

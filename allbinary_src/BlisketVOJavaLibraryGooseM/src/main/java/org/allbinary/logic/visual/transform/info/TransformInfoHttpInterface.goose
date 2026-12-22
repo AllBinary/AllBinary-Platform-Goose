@@ -21,8 +21,15 @@
 // jabstract TransformInfoHttpInterface getPropertiesHashMap_0
 var TransformInfoHttpInterface__sinit: i64 = 0;
 recursive fn TransformInfoHttpInterface__clinit() -> i64 {
-    if jexc != 0 || TransformInfoHttpInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoHttpInterface__sinit == 2 { return jr_noClassDef("TransformInfoHttpInterface"); }
+    if TransformInfoHttpInterface__sinit != 0 { return 0; }
     TransformInfoHttpInterface__sinit = 1;
+    TransformInfoHttpInterface__clinitBody();
+    if jexc != 0 { TransformInfoHttpInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoHttpInterface__clinitBody() -> i64 {
     return 0;
 }
 

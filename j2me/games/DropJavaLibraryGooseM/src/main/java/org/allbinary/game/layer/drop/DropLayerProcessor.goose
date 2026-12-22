@@ -21,8 +21,15 @@ var DropLayerProcessor__sv_LAYER_PROCESSOR: i64 = 0;
 recursive fn DropLayerProcessor__sget_LAYER_PROCESSOR() -> i64 { DropLayerProcessor__clinit(); return DropLayerProcessor__sv_LAYER_PROCESSOR; }
 recursive fn DropLayerProcessor__sset_LAYER_PROCESSOR(v: i64) -> i64 { DropLayerProcessor__clinit(); if jexc != 0 { return 0; } DropLayerProcessor__sv_LAYER_PROCESSOR = v; return v; }
 recursive fn DropLayerProcessor__clinit() -> i64 {
-    if jexc != 0 || DropLayerProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DropLayerProcessor__sinit == 2 { return jr_noClassDef("DropLayerProcessor"); }
+    if DropLayerProcessor__sinit != 0 { return 0; }
     DropLayerProcessor__sinit = 1;
+    DropLayerProcessor__clinitBody();
+    if jexc != 0 { DropLayerProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DropLayerProcessor__clinitBody() -> i64 {
     BasicLayerProcessor__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = DropLayerProcessor__new_0(); if jexc != 0 { return 0; } DropLayerProcessor__sv_LAYER_PROCESSOR = jv; }

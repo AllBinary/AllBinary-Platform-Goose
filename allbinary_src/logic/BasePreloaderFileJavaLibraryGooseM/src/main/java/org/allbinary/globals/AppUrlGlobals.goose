@@ -22,8 +22,15 @@ var AppUrlGlobals__sv_NULL_APP_URL_GLOBALS: i64 = 0;
 recursive fn AppUrlGlobals__sget_NULL_APP_URL_GLOBALS() -> i64 { AppUrlGlobals__clinit(); return AppUrlGlobals__sv_NULL_APP_URL_GLOBALS; }
 recursive fn AppUrlGlobals__sset_NULL_APP_URL_GLOBALS(v: i64) -> i64 { AppUrlGlobals__clinit(); if jexc != 0 { return 0; } AppUrlGlobals__sv_NULL_APP_URL_GLOBALS = v; return v; }
 recursive fn AppUrlGlobals__clinit() -> i64 {
-    if jexc != 0 || AppUrlGlobals__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AppUrlGlobals__sinit == 2 { return jr_noClassDef("AppUrlGlobals"); }
+    if AppUrlGlobals__sinit != 0 { return 0; }
     AppUrlGlobals__sinit = 1;
+    AppUrlGlobals__clinitBody();
+    if jexc != 0 { AppUrlGlobals__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AppUrlGlobals__clinitBody() -> i64 {
     UrlGlobalsInterface__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AppUrlGlobals__new_0(); if jexc != 0 { return 0; } AppUrlGlobals__sv_NULL_APP_URL_GLOBALS = jv; }

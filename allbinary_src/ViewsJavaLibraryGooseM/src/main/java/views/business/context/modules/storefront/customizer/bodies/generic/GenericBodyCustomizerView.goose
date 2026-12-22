@@ -22,8 +22,15 @@ var GenericBodyCustomizerView__sv_NAME: i64 = 0;
 recursive fn GenericBodyCustomizerView__sget_NAME() -> i64 { GenericBodyCustomizerView__clinit(); return GenericBodyCustomizerView__sv_NAME; }
 recursive fn GenericBodyCustomizerView__sset_NAME(v: i64) -> i64 { GenericBodyCustomizerView__clinit(); if jexc != 0 { return 0; } GenericBodyCustomizerView__sv_NAME = v; return v; }
 recursive fn GenericBodyCustomizerView__clinit() -> i64 {
-    if jexc != 0 || GenericBodyCustomizerView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericBodyCustomizerView__sinit == 2 { return jr_noClassDef("GenericBodyCustomizerView"); }
+    if GenericBodyCustomizerView__sinit != 0 { return 0; }
     GenericBodyCustomizerView__sinit = 1;
+    GenericBodyCustomizerView__clinitBody();
+    if jexc != 0 { GenericBodyCustomizerView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericBodyCustomizerView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     GenericBodyCustomizerView__sv_NAME = jr_str("None");
@@ -69,7 +76,7 @@ recursive fn GenericBodyCustomizerView__m_toXmlNode_1__pO(this: i64, p_document:
         if jt(jcond_N73009) {
             l_pageName = GenericBodyCustomizerView__sget_NAME();
         }
-        return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName);
+        return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName);
     return 0;
 }
 recursive fn GenericBodyCustomizerView__m_view_0(this: i64) -> i64 {
@@ -87,9 +94,9 @@ recursive fn GenericBodyCustomizerView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73466: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73467: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73466) {
+            if jt(jcond_N73467) {
                 jm_put_4__hSOSO(GenericBodyCustomizerView__uget_logUtil(this), jgetf_EXCEPTION(GenericBodyCustomizerView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

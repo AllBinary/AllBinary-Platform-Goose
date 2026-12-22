@@ -19,8 +19,15 @@
 // jfield HttpContextView logUtil commonStrings
 var HttpContextView__sinit: i64 = 0;
 recursive fn HttpContextView__clinit() -> i64 {
-    if jexc != 0 || HttpContextView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HttpContextView__sinit == 2 { return jr_noClassDef("HttpContextView"); }
+    if HttpContextView__sinit != 0 { return 0; }
     HttpContextView__sinit = 1;
+    HttpContextView__clinitBody();
+    if jexc != 0 { HttpContextView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HttpContextView__clinitBody() -> i64 {
     HttpComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

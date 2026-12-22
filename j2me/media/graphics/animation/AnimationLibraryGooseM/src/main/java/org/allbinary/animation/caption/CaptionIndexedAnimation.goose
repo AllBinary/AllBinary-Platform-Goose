@@ -19,8 +19,15 @@
 // jfield CaptionIndexedAnimation animationInterface movieIndexedAnimationInterface captionDx captionDy dx dy time END_EVENT timeDelayHelper player
 var CaptionIndexedAnimation__sinit: i64 = 0;
 recursive fn CaptionIndexedAnimation__clinit() -> i64 {
-    if jexc != 0 || CaptionIndexedAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CaptionIndexedAnimation__sinit == 2 { return jr_noClassDef("CaptionIndexedAnimation"); }
+    if CaptionIndexedAnimation__sinit != 0 { return 0; }
     CaptionIndexedAnimation__sinit = 1;
+    CaptionIndexedAnimation__clinitBody();
+    if jexc != 0 { CaptionIndexedAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CaptionIndexedAnimation__clinitBody() -> i64 {
     IndexedAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

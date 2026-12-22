@@ -24,8 +24,15 @@ var CustomLoaderHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn CustomLoaderHelperFactory__sget_FACTORYNAME() -> i64 { CustomLoaderHelperFactory__clinit(); return CustomLoaderHelperFactory__sv_FACTORYNAME; }
 recursive fn CustomLoaderHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { CustomLoaderHelperFactory__clinit(); if jexc != 0 { return 0; } CustomLoaderHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn CustomLoaderHelperFactory__clinit() -> i64 {
-    if jexc != 0 || CustomLoaderHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomLoaderHelperFactory__sinit == 2 { return jr_noClassDef("CustomLoaderHelperFactory"); }
+    if CustomLoaderHelperFactory__sinit != 0 { return 0; }
     CustomLoaderHelperFactory__sinit = 1;
+    CustomLoaderHelperFactory__clinitBody();
+    if jexc != 0 { CustomLoaderHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomLoaderHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     CustomLoaderHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.CustomLoaderHelper");
@@ -57,7 +64,7 @@ recursive fn CustomLoaderHelperFactory__m_getInstance_2__pOO(this: i64, p_hashMa
     var l_pageContext: i64 = p_pageContext;
         var l_abeClientInformation: i64 = ServiceClientInformationInterfaceFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        return HelperFactory__s_getInstance_5__hOSSOO(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this), CustomLoaderHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+        return HelperFactory__s_getInstance_5__hOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this), CustomLoaderHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
     return 0;
 }
 recursive fn CustomLoaderHelperFactory__m_getInstance_1__pO(this: i64, p_abeClientInformation: i64) -> i64 {

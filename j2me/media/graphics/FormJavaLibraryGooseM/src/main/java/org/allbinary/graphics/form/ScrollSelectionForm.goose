@@ -34,8 +34,15 @@ var ScrollSelectionForm__sv_GET_SELECTED_INDEX: i64 = 0;
 recursive fn ScrollSelectionForm__sget_GET_SELECTED_INDEX() -> i64 { ScrollSelectionForm__clinit(); return ScrollSelectionForm__sv_GET_SELECTED_INDEX; }
 recursive fn ScrollSelectionForm__sset_GET_SELECTED_INDEX(v: i64) -> i64 { ScrollSelectionForm__clinit(); if jexc != 0 { return 0; } ScrollSelectionForm__sv_GET_SELECTED_INDEX = v; return v; }
 recursive fn ScrollSelectionForm__clinit() -> i64 {
-    if jexc != 0 || ScrollSelectionForm__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScrollSelectionForm__sinit == 2 { return jr_noClassDef("ScrollSelectionForm"); }
+    if ScrollSelectionForm__sinit != 0 { return 0; }
     ScrollSelectionForm__sinit = 1;
+    ScrollSelectionForm__clinitBody();
+    if jexc != 0 { ScrollSelectionForm__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScrollSelectionForm__clinitBody() -> i64 {
     PaintableForm__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } ScrollSelectionForm__sv_NULL_SCROLL_SELECTION_FORM = jv; }

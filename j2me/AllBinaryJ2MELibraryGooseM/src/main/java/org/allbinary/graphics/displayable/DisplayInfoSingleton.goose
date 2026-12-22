@@ -22,8 +22,15 @@ var DisplayInfoSingleton__sv_SINGLETON: i64 = 0;
 recursive fn DisplayInfoSingleton__sget_SINGLETON() -> i64 { DisplayInfoSingleton__clinit(); return DisplayInfoSingleton__sv_SINGLETON; }
 recursive fn DisplayInfoSingleton__sset_SINGLETON(v: i64) -> i64 { DisplayInfoSingleton__clinit(); if jexc != 0 { return 0; } DisplayInfoSingleton__sv_SINGLETON = v; return v; }
 recursive fn DisplayInfoSingleton__clinit() -> i64 {
-    if jexc != 0 || DisplayInfoSingleton__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DisplayInfoSingleton__sinit == 2 { return jr_noClassDef("DisplayInfoSingleton"); }
+    if DisplayInfoSingleton__sinit != 0 { return 0; }
     DisplayInfoSingleton__sinit = 1;
+    DisplayInfoSingleton__clinitBody();
+    if jexc != 0 { DisplayInfoSingleton__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DisplayInfoSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = DisplayInfoSingleton__new_0(); if jexc != 0 { return 0; } DisplayInfoSingleton__sv_SINGLETON = jv; }

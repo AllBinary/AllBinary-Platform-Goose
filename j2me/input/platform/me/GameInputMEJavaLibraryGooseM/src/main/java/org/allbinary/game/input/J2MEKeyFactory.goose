@@ -22,8 +22,15 @@ var J2MEKeyFactory__sv_instance: i64 = 0;
 recursive fn J2MEKeyFactory__sget_instance() -> i64 { J2MEKeyFactory__clinit(); return J2MEKeyFactory__sv_instance; }
 recursive fn J2MEKeyFactory__sset_instance(v: i64) -> i64 { J2MEKeyFactory__clinit(); if jexc != 0 { return 0; } J2MEKeyFactory__sv_instance = v; return v; }
 recursive fn J2MEKeyFactory__clinit() -> i64 {
-    if jexc != 0 || J2MEKeyFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if J2MEKeyFactory__sinit == 2 { return jr_noClassDef("J2MEKeyFactory"); }
+    if J2MEKeyFactory__sinit != 0 { return 0; }
     J2MEKeyFactory__sinit = 1;
+    J2MEKeyFactory__clinitBody();
+    if jexc != 0 { J2MEKeyFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn J2MEKeyFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = J2MEKeyFactory__new_0(); if jexc != 0 { return 0; } J2MEKeyFactory__sv_instance = jv; }

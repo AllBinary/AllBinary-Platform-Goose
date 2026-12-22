@@ -26,8 +26,15 @@
 // jabstract PathFindingLayerInterface setTarget_1
 var PathFindingLayerInterface__sinit: i64 = 0;
 recursive fn PathFindingLayerInterface__clinit() -> i64 {
-    if jexc != 0 || PathFindingLayerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PathFindingLayerInterface__sinit == 2 { return jr_noClassDef("PathFindingLayerInterface"); }
+    if PathFindingLayerInterface__sinit != 0 { return 0; }
     PathFindingLayerInterface__sinit = 1;
+    PathFindingLayerInterface__clinitBody();
+    if jexc != 0 { PathFindingLayerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PathFindingLayerInterface__clinitBody() -> i64 {
     return 0;
 }
 

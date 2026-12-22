@@ -19,8 +19,15 @@
 // jfield MagicGameObject MP_LABEL
 var MagicGameObject__sinit: i64 = 0;
 recursive fn MagicGameObject__clinit() -> i64 {
-    if jexc != 0 || MagicGameObject__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MagicGameObject__sinit == 2 { return jr_noClassDef("MagicGameObject"); }
+    if MagicGameObject__sinit != 0 { return 0; }
     MagicGameObject__sinit = 1;
+    MagicGameObject__clinitBody();
+    if jexc != 0 { MagicGameObject__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MagicGameObject__clinitBody() -> i64 {
     MeteredGameObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

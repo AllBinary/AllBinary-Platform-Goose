@@ -19,8 +19,15 @@
 // jfield OrderHistoryRequestHelperFactory logUtil
 var OrderHistoryRequestHelperFactory__sinit: i64 = 0;
 recursive fn OrderHistoryRequestHelperFactory__clinit() -> i64 {
-    if jexc != 0 || OrderHistoryRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderHistoryRequestHelperFactory__sinit == 2 { return jr_noClassDef("OrderHistoryRequestHelperFactory"); }
+    if OrderHistoryRequestHelperFactory__sinit != 0 { return 0; }
     OrderHistoryRequestHelperFactory__sinit = 1;
+    OrderHistoryRequestHelperFactory__clinitBody();
+    if jexc != 0 { OrderHistoryRequestHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderHistoryRequestHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

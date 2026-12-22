@@ -22,8 +22,15 @@ var GameLimitedCommandTextItemArrayFactory__sv_instance: i64 = 0;
 recursive fn GameLimitedCommandTextItemArrayFactory__sget_instance() -> i64 { GameLimitedCommandTextItemArrayFactory__clinit(); return GameLimitedCommandTextItemArrayFactory__sv_instance; }
 recursive fn GameLimitedCommandTextItemArrayFactory__sset_instance(v: i64) -> i64 { GameLimitedCommandTextItemArrayFactory__clinit(); if jexc != 0 { return 0; } GameLimitedCommandTextItemArrayFactory__sv_instance = v; return v; }
 recursive fn GameLimitedCommandTextItemArrayFactory__clinit() -> i64 {
-    if jexc != 0 || GameLimitedCommandTextItemArrayFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameLimitedCommandTextItemArrayFactory__sinit == 2 { return jr_noClassDef("GameLimitedCommandTextItemArrayFactory"); }
+    if GameLimitedCommandTextItemArrayFactory__sinit != 0 { return 0; }
     GameLimitedCommandTextItemArrayFactory__sinit = 1;
+    GameLimitedCommandTextItemArrayFactory__clinitBody();
+    if jexc != 0 { GameLimitedCommandTextItemArrayFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameLimitedCommandTextItemArrayFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GameLimitedCommandTextItemArrayFactory__new_0(); if jexc != 0 { return 0; } GameLimitedCommandTextItemArrayFactory__sv_instance = jv; }

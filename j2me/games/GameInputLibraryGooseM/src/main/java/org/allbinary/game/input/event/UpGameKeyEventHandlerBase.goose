@@ -25,8 +25,15 @@ var UpGameKeyEventHandlerBase__sv_LISTENER_LABEL: i64 = 0;
 recursive fn UpGameKeyEventHandlerBase__sget_LISTENER_LABEL() -> i64 { UpGameKeyEventHandlerBase__clinit(); return UpGameKeyEventHandlerBase__sv_LISTENER_LABEL; }
 recursive fn UpGameKeyEventHandlerBase__sset_LISTENER_LABEL(v: i64) -> i64 { UpGameKeyEventHandlerBase__clinit(); if jexc != 0 { return 0; } UpGameKeyEventHandlerBase__sv_LISTENER_LABEL = v; return v; }
 recursive fn UpGameKeyEventHandlerBase__clinit() -> i64 {
-    if jexc != 0 || UpGameKeyEventHandlerBase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UpGameKeyEventHandlerBase__sinit == 2 { return jr_noClassDef("UpGameKeyEventHandlerBase"); }
+    if UpGameKeyEventHandlerBase__sinit != 0 { return 0; }
     UpGameKeyEventHandlerBase__sinit = 1;
+    UpGameKeyEventHandlerBase__clinitBody();
+    if jexc != 0 { UpGameKeyEventHandlerBase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UpGameKeyEventHandlerBase__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     UpGameKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_str(" Total PlayerGameInput Listeners: ");

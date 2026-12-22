@@ -19,8 +19,15 @@
 // jfield BasicStoreFrontsEntity logUtil tableName
 var BasicStoreFrontsEntity__sinit: i64 = 0;
 recursive fn BasicStoreFrontsEntity__clinit() -> i64 {
-    if jexc != 0 || BasicStoreFrontsEntity__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicStoreFrontsEntity__sinit == 2 { return jr_noClassDef("BasicStoreFrontsEntity"); }
+    if BasicStoreFrontsEntity__sinit != 0 { return 0; }
     BasicStoreFrontsEntity__sinit = 1;
+    BasicStoreFrontsEntity__clinitBody();
+    if jexc != 0 { BasicStoreFrontsEntity__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicStoreFrontsEntity__clinitBody() -> i64 {
     InitSql__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -62,9 +69,9 @@ recursive fn BasicStoreFrontsEntity__m_getStoreFrontInterface_1__pS(this: i64, p
             jthrow(Exception__new_1(jr_concat(jr_str("No Such Store: "), l_name)));
         if jexc != 0 { return 0; }
         }
-        let jcond_N72837: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N72859: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72837) {
+        if jt(jcond_N72859) {
             jm_putF_3__hSOS(BasicStoreFrontsEntity__uget_logUtil(this), jr_concat(jr_str("StoreFront: "), jm_toString_0(l_storeHashMap)), this, jr_str("getStore()"));
             if jexc != 0 { return 0; }
         }

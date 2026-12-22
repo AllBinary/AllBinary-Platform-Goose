@@ -19,8 +19,15 @@
 // jfield PathFinder logUtil basicArrayListUtil mathUtil openPriorityQueue closedSet geographicMapInterface costArray
 var PathFinder__sinit: i64 = 0;
 recursive fn PathFinder__clinit() -> i64 {
-    if jexc != 0 || PathFinder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PathFinder__sinit == 2 { return jr_noClassDef("PathFinder"); }
+    if PathFinder__sinit != 0 { return 0; }
     PathFinder__sinit = 1;
+    PathFinder__clinitBody();
+    if jexc != 0 { PathFinder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PathFinder__clinitBody() -> i64 {
     GeographicPathFinderBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -5,8 +5,15 @@
 // jfield MusicManager commonStrings commonSeps basicArrayListUtil gameTickTimeDelayHelper playerStateUtil timeDelayHelper playerListener PLAY SONG NEXT_SONG STOPPING ENDING WAITING_FOR_MEDIA_TO_END ALREADY_PLAYING ALREADY_ENDED songList currentSongSound nextSongSound reset noDuration stopped
 var MusicManager__sinit: i64 = 0;
 recursive fn MusicManager__clinit() -> i64 {
-    if jexc != 0 || MusicManager__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MusicManager__sinit == 2 { return jr_noClassDef("MusicManager"); }
+    if MusicManager__sinit != 0 { return 0; }
     MusicManager__sinit = 1;
+    MusicManager__clinitBody();
+    if jexc != 0 { MusicManager__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MusicManager__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -204,10 +211,10 @@ recursive fn MusicManager__m_waitForStateChange_2__pOO(this: i64, p_endingCurren
     var l_endingCurrentSongSound: i64 = p_endingCurrentSongSound;
     var l_startingCurrentSongSound: i64 = p_startingCurrentSongSound;
         loop {
-            let jcond_N78622: i64 = jb(jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED()); if jexc != 0 || !jt(jcond_N78622) { break; }
+            let jcond_N78623: i64 = jb(jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED()); if jexc != 0 || !jt(jcond_N78623) { break; }
             PreLogUtil__s_put_3__hSOS(MusicManager__uget_WAITING_FOR_MEDIA_TO_END(this), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
             if jexc != 0 { break; }
-            Thread__s_sleep_1__hI(100);
+            Thread__s_sleep_1__hI__xlong(100);
             if jexc != 0 { break; }
         }
         if jexc != 0 { return 0; }
@@ -221,9 +228,9 @@ recursive fn MusicManager__m_stop_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
             var l_currentSongSound: i64 = MusicManager__uget_currentSongSound(this);
-            let jcond_N79099: i64 = jb(l_currentSongSound != NoSound__s_getInstance_0());
+            let jcond_N79100: i64 = jb(l_currentSongSound != NoSound__s_getInstance_0());
             if jexc != 0 { break; }
-            if jt(jcond_N79099) {
+            if jt(jcond_N79100) {
                 MusicManager__uset_stopped(this, 1);
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_ENDING(this)), jm_getResource_0(l_currentSongSound))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)));
                 if jexc != 0 { break; }
@@ -241,9 +248,9 @@ recursive fn MusicManager__m_stop_0(this: i64) -> i64 {
             jexc = 0;
             var l_resource: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
             if jexc != 0 { return 0; }
-            let jcond_N79619: i64 = jb(MusicManager__uget_currentSongSound(this) != NoSound__s_getInstance_0());
+            let jcond_N79620: i64 = jb(MusicManager__uget_currentSongSound(this) != NoSound__s_getInstance_0());
             if jexc != 0 { return 0; }
-            if jt(jcond_N79619) {
+            if jt(jcond_N79620) {
                 jasg(l_resource, jm_getResource_0(MusicManager__uget_currentSongSound(this)));
                 if jexc != 0 { return 0; }
             }
@@ -259,8 +266,15 @@ recursive fn MusicManager__m_stop_0(this: i64) -> i64 {
 // jouter MusicManagerPlayerListener MusicManager
 var MusicManagerPlayerListener__sinit: i64 = 0;
 recursive fn MusicManagerPlayerListener__clinit() -> i64 {
-    if jexc != 0 || MusicManagerPlayerListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MusicManagerPlayerListener__sinit == 2 { return jr_noClassDef("MusicManagerPlayerListener"); }
+    if MusicManagerPlayerListener__sinit != 0 { return 0; }
     MusicManagerPlayerListener__sinit = 1;
+    MusicManagerPlayerListener__clinitBody();
+    if jexc != 0 { MusicManagerPlayerListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MusicManagerPlayerListener__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield WorkflowsValidationView logUtil
 var WorkflowsValidationView__sinit: i64 = 0;
 recursive fn WorkflowsValidationView__clinit() -> i64 {
-    if jexc != 0 || WorkflowsValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkflowsValidationView__sinit == 2 { return jr_noClassDef("WorkflowsValidationView"); }
+    if WorkflowsValidationView__sinit != 0 { return 0; }
     WorkflowsValidationView__sinit = 1;
+    WorkflowsValidationView__clinitBody();
+    if jexc != 0 { WorkflowsValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkflowsValidationView__clinitBody() -> i64 {
     WorkFlowsView__clinit();
     if jexc != 0 { return 0; }
     return 0;

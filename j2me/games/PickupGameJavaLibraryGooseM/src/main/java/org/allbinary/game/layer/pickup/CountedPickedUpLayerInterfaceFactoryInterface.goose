@@ -20,8 +20,15 @@
 // jabstract CountedPickedUpLayerInterfaceFactoryInterface getTotal_0
 var CountedPickedUpLayerInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn CountedPickedUpLayerInterfaceFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || CountedPickedUpLayerInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CountedPickedUpLayerInterfaceFactoryInterface__sinit == 2 { return jr_noClassDef("CountedPickedUpLayerInterfaceFactoryInterface"); }
+    if CountedPickedUpLayerInterfaceFactoryInterface__sinit != 0 { return 0; }
     CountedPickedUpLayerInterfaceFactoryInterface__sinit = 1;
+    CountedPickedUpLayerInterfaceFactoryInterface__clinitBody();
+    if jexc != 0 { CountedPickedUpLayerInterfaceFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CountedPickedUpLayerInterfaceFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

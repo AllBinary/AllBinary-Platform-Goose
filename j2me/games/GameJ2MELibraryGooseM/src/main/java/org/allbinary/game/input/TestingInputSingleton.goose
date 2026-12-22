@@ -22,8 +22,15 @@ var TestingInputSingleton__sv_instance: i64 = 0;
 recursive fn TestingInputSingleton__sget_instance() -> i64 { TestingInputSingleton__clinit(); return TestingInputSingleton__sv_instance; }
 recursive fn TestingInputSingleton__sset_instance(v: i64) -> i64 { TestingInputSingleton__clinit(); if jexc != 0 { return 0; } TestingInputSingleton__sv_instance = v; return v; }
 recursive fn TestingInputSingleton__clinit() -> i64 {
-    if jexc != 0 || TestingInputSingleton__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TestingInputSingleton__sinit == 2 { return jr_noClassDef("TestingInputSingleton"); }
+    if TestingInputSingleton__sinit != 0 { return 0; }
     TestingInputSingleton__sinit = 1;
+    TestingInputSingleton__clinitBody();
+    if jexc != 0 { TestingInputSingleton__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TestingInputSingleton__clinitBody() -> i64 {
     AllBinaryGameLayer__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TestingInputSingleton__new_0(); if jexc != 0 { return 0; } TestingInputSingleton__sv_instance = jv; }

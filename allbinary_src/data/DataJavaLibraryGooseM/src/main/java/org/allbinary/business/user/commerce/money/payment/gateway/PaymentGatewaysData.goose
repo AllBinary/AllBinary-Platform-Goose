@@ -21,8 +21,15 @@ var PaymentGatewaysData__sv_NAME: i64 = 0;
 recursive fn PaymentGatewaysData__sget_NAME() -> i64 { PaymentGatewaysData__clinit(); return PaymentGatewaysData__sv_NAME; }
 recursive fn PaymentGatewaysData__sset_NAME(v: i64) -> i64 { PaymentGatewaysData__clinit(); if jexc != 0 { return 0; } PaymentGatewaysData__sv_NAME = v; return v; }
 recursive fn PaymentGatewaysData__clinit() -> i64 {
-    if jexc != 0 || PaymentGatewaysData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGatewaysData__sinit == 2 { return jr_noClassDef("PaymentGatewaysData"); }
+    if PaymentGatewaysData__sinit != 0 { return 0; }
     PaymentGatewaysData__sinit = 1;
+    PaymentGatewaysData__clinitBody();
+    if jexc != 0 { PaymentGatewaysData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGatewaysData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     PaymentGatewaysData__sv_NAME = jr_str("PAYMENTGATEWAYS_NAME");

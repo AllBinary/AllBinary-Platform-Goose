@@ -19,8 +19,15 @@
 // jfield SaveMotionRectanglesResultsWorker logUtil commonStrings running motionRectanglesVector
 var SaveMotionRectanglesResultsWorker__sinit: i64 = 0;
 recursive fn SaveMotionRectanglesResultsWorker__clinit() -> i64 {
-    if jexc != 0 || SaveMotionRectanglesResultsWorker__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SaveMotionRectanglesResultsWorker__sinit == 2 { return jr_noClassDef("SaveMotionRectanglesResultsWorker"); }
+    if SaveMotionRectanglesResultsWorker__sinit != 0 { return 0; }
     SaveMotionRectanglesResultsWorker__sinit = 1;
+    SaveMotionRectanglesResultsWorker__clinitBody();
+    if jexc != 0 { SaveMotionRectanglesResultsWorker__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SaveMotionRectanglesResultsWorker__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

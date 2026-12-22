@@ -18,8 +18,15 @@
 // jclass NoCacheableFactory extends Object implements CacheableInterfaceFactoryInterface
 var NoCacheableFactory__sinit: i64 = 0;
 recursive fn NoCacheableFactory__clinit() -> i64 {
-    if jexc != 0 || NoCacheableFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoCacheableFactory__sinit == 2 { return jr_noClassDef("NoCacheableFactory"); }
+    if NoCacheableFactory__sinit != 0 { return 0; }
     NoCacheableFactory__sinit = 1;
+    NoCacheableFactory__clinitBody();
+    if jexc != 0 { NoCacheableFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoCacheableFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

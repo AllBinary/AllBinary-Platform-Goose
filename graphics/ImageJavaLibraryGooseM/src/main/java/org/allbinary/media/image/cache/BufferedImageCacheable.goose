@@ -19,8 +19,15 @@
 // jfield BufferedImageCacheable key bufferedImage
 var BufferedImageCacheable__sinit: i64 = 0;
 recursive fn BufferedImageCacheable__clinit() -> i64 {
-    if jexc != 0 || BufferedImageCacheable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BufferedImageCacheable__sinit == 2 { return jr_noClassDef("BufferedImageCacheable"); }
+    if BufferedImageCacheable__sinit != 0 { return 0; }
     BufferedImageCacheable__sinit = 1;
+    BufferedImageCacheable__clinitBody();
+    if jexc != 0 { BufferedImageCacheable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BufferedImageCacheable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

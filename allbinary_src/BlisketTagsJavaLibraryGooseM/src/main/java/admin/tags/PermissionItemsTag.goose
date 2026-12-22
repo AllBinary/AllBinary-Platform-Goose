@@ -18,8 +18,15 @@
 // jclass PermissionItemsTag extends TableTag
 var PermissionItemsTag__sinit: i64 = 0;
 recursive fn PermissionItemsTag__clinit() -> i64 {
-    if jexc != 0 || PermissionItemsTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PermissionItemsTag__sinit == 2 { return jr_noClassDef("PermissionItemsTag"); }
+    if PermissionItemsTag__sinit != 0 { return 0; }
     PermissionItemsTag__sinit = 1;
+    PermissionItemsTag__clinitBody();
+    if jexc != 0 { PermissionItemsTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PermissionItemsTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

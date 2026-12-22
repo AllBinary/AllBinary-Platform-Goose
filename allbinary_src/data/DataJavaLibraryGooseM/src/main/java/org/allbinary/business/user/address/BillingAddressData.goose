@@ -69,8 +69,15 @@ var BillingAddressData__sv_COUNTRY: i64 = 0;
 recursive fn BillingAddressData__sget_COUNTRY() -> i64 { BillingAddressData__clinit(); return BillingAddressData__sv_COUNTRY; }
 recursive fn BillingAddressData__sset_COUNTRY(v: i64) -> i64 { BillingAddressData__clinit(); if jexc != 0 { return 0; } BillingAddressData__sv_COUNTRY = v; return v; }
 recursive fn BillingAddressData__clinit() -> i64 {
-    if jexc != 0 || BillingAddressData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BillingAddressData__sinit == 2 { return jr_noClassDef("BillingAddressData"); }
+    if BillingAddressData__sinit != 0 { return 0; }
     BillingAddressData__sinit = 1;
+    BillingAddressData__clinitBody();
+    if jexc != 0 { BillingAddressData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BillingAddressData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     BillingAddressData__sv_MAX = 255;

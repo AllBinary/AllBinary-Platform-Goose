@@ -22,8 +22,15 @@ var SetLicenseInitInfo__sv_stdinput: i64 = 0;
 recursive fn SetLicenseInitInfo__sget_stdinput() -> i64 { SetLicenseInitInfo__clinit(); return SetLicenseInitInfo__sv_stdinput; }
 recursive fn SetLicenseInitInfo__sset_stdinput(v: i64) -> i64 { SetLicenseInitInfo__clinit(); if jexc != 0 { return 0; } SetLicenseInitInfo__sv_stdinput = v; return v; }
 recursive fn SetLicenseInitInfo__clinit() -> i64 {
-    if jexc != 0 || SetLicenseInitInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SetLicenseInitInfo__sinit == 2 { return jr_noClassDef("SetLicenseInitInfo"); }
+    if SetLicenseInitInfo__sinit != 0 { return 0; }
     SetLicenseInitInfo__sinit = 1;
+    SetLicenseInitInfo__clinitBody();
+    if jexc != 0 { SetLicenseInitInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SetLicenseInitInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BufferedReader__new_1(InputStreamReader__new_1(System__sget_in())); if jexc != 0 { return 0; } SetLicenseInitInfo__sv_stdinput = jv; }
@@ -101,7 +108,7 @@ recursive fn SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO(this: i64, p_l
             var l_lineNumberReader: i64 = LineNumberReader__new_1(l_reader);
             if jexc != 0 { break; }
             loop {
-                let jcond_N71291: i64 = jm_ready_0(l_lineNumberReader); if jexc != 0 || !jt(jcond_N71291) { break; }
+                let jcond_N71292: i64 = jm_ready_0(l_lineNumberReader); if jexc != 0 || !jt(jcond_N71292) { break; }
                 jm_addServer_1__hS(l_licenseInitInfo, jm_readLine_0(l_lineNumberReader));
                 if jexc != 0 { break; }
             }

@@ -18,8 +18,15 @@
 // jclass GraphicsFeature extends Feature
 var GraphicsFeature__sinit: i64 = 0;
 recursive fn GraphicsFeature__clinit() -> i64 {
-    if jexc != 0 || GraphicsFeature__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GraphicsFeature__sinit == 2 { return jr_noClassDef("GraphicsFeature"); }
+    if GraphicsFeature__sinit != 0 { return 0; }
     GraphicsFeature__sinit = 1;
+    GraphicsFeature__clinitBody();
+    if jexc != 0 { GraphicsFeature__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GraphicsFeature__clinitBody() -> i64 {
     Feature__clinit();
     if jexc != 0 { return 0; }
     return 0;

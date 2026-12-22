@@ -21,8 +21,15 @@ var HistoryDbInitInfo__sv_INITFILE: i64 = 0;
 recursive fn HistoryDbInitInfo__sget_INITFILE() -> i64 { HistoryDbInitInfo__clinit(); return HistoryDbInitInfo__sv_INITFILE; }
 recursive fn HistoryDbInitInfo__sset_INITFILE(v: i64) -> i64 { HistoryDbInitInfo__clinit(); if jexc != 0 { return 0; } HistoryDbInitInfo__sv_INITFILE = v; return v; }
 recursive fn HistoryDbInitInfo__clinit() -> i64 {
-    if jexc != 0 || HistoryDbInitInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HistoryDbInitInfo__sinit == 2 { return jr_noClassDef("HistoryDbInitInfo"); }
+    if HistoryDbInitInfo__sinit != 0 { return 0; }
     HistoryDbInitInfo__sinit = 1;
+    HistoryDbInitInfo__clinitBody();
+    if jexc != 0 { HistoryDbInitInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HistoryDbInitInfo__clinitBody() -> i64 {
     DbInitInfo__clinit();
     if jexc != 0 { return 0; }
     HistoryDbInitInfo__sv_INITFILE = jr_str("historydbinitdata.dat");

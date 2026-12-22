@@ -22,8 +22,15 @@ var BackgroundColorData__sv_instance: i64 = 0;
 recursive fn BackgroundColorData__sget_instance() -> i64 { BackgroundColorData__clinit(); return BackgroundColorData__sv_instance; }
 recursive fn BackgroundColorData__sset_instance(v: i64) -> i64 { BackgroundColorData__clinit(); if jexc != 0 { return 0; } BackgroundColorData__sv_instance = v; return v; }
 recursive fn BackgroundColorData__clinit() -> i64 {
-    if jexc != 0 || BackgroundColorData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BackgroundColorData__sinit == 2 { return jr_noClassDef("BackgroundColorData"); }
+    if BackgroundColorData__sinit != 0 { return 0; }
     BackgroundColorData__sinit = 1;
+    BackgroundColorData__clinitBody();
+    if jexc != 0 { BackgroundColorData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BackgroundColorData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BackgroundColorData__new_0(); if jexc != 0 { return 0; } BackgroundColorData__sv_instance = jv; }

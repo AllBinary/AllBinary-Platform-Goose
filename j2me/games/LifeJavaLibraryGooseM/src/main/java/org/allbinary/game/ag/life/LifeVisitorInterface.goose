@@ -19,8 +19,15 @@
 // jabstract LifeVisitorInterface visit_1
 var LifeVisitorInterface__sinit: i64 = 0;
 recursive fn LifeVisitorInterface__clinit() -> i64 {
-    if jexc != 0 || LifeVisitorInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LifeVisitorInterface__sinit == 2 { return jr_noClassDef("LifeVisitorInterface"); }
+    if LifeVisitorInterface__sinit != 0 { return 0; }
     LifeVisitorInterface__sinit = 1;
+    LifeVisitorInterface__clinitBody();
+    if jexc != 0 { LifeVisitorInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LifeVisitorInterface__clinitBody() -> i64 {
     return 0;
 }
 

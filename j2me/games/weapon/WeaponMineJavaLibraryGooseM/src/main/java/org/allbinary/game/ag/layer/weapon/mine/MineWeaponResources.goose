@@ -22,8 +22,15 @@ var MineWeaponResources__sv_instance: i64 = 0;
 recursive fn MineWeaponResources__sget_instance() -> i64 { MineWeaponResources__clinit(); return MineWeaponResources__sv_instance; }
 recursive fn MineWeaponResources__sset_instance(v: i64) -> i64 { MineWeaponResources__clinit(); if jexc != 0 { return 0; } MineWeaponResources__sv_instance = v; return v; }
 recursive fn MineWeaponResources__clinit() -> i64 {
-    if jexc != 0 || MineWeaponResources__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MineWeaponResources__sinit == 2 { return jr_noClassDef("MineWeaponResources"); }
+    if MineWeaponResources__sinit != 0 { return 0; }
     MineWeaponResources__sinit = 1;
+    MineWeaponResources__clinitBody();
+    if jexc != 0 { MineWeaponResources__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MineWeaponResources__clinitBody() -> i64 {
     BasicGameResources__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } MineWeaponResources__sv_instance = jv; }

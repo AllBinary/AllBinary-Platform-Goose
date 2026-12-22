@@ -18,8 +18,15 @@
 // jclass GenericInputAutomationAction extends Object implements InputAutomationActionInterface
 var GenericInputAutomationAction__sinit: i64 = 0;
 recursive fn GenericInputAutomationAction__clinit() -> i64 {
-    if jexc != 0 || GenericInputAutomationAction__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericInputAutomationAction__sinit == 2 { return jr_noClassDef("GenericInputAutomationAction"); }
+    if GenericInputAutomationAction__sinit != 0 { return 0; }
     GenericInputAutomationAction__sinit = 1;
+    GenericInputAutomationAction__clinitBody();
+    if jexc != 0 { GenericInputAutomationAction__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericInputAutomationAction__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

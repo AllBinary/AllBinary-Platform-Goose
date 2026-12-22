@@ -19,8 +19,15 @@
 // jfield WorkFlowRequestHelper logUtil abeClientInformation workFlowInterface
 var WorkFlowRequestHelper__sinit: i64 = 0;
 recursive fn WorkFlowRequestHelper__clinit() -> i64 {
-    if jexc != 0 || WorkFlowRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkFlowRequestHelper__sinit == 2 { return jr_noClassDef("WorkFlowRequestHelper"); }
+    if WorkFlowRequestHelper__sinit != 0 { return 0; }
     WorkFlowRequestHelper__sinit = 1;
+    WorkFlowRequestHelper__clinitBody();
+    if jexc != 0 { WorkFlowRequestHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkFlowRequestHelper__clinitBody() -> i64 {
     ModifyTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

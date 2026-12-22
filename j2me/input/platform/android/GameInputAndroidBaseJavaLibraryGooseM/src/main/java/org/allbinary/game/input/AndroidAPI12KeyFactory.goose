@@ -7,8 +7,15 @@ var AndroidAPI12KeyFactory__sv_instance12: i64 = 0;
 recursive fn AndroidAPI12KeyFactory__sget_instance12() -> i64 { AndroidAPI12KeyFactory__clinit(); return AndroidAPI12KeyFactory__sv_instance12; }
 recursive fn AndroidAPI12KeyFactory__sset_instance12(v: i64) -> i64 { AndroidAPI12KeyFactory__clinit(); if jexc != 0 { return 0; } AndroidAPI12KeyFactory__sv_instance12 = v; return v; }
 recursive fn AndroidAPI12KeyFactory__clinit() -> i64 {
-    if jexc != 0 || AndroidAPI12KeyFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidAPI12KeyFactory__sinit == 2 { return jr_noClassDef("AndroidAPI12KeyFactory"); }
+    if AndroidAPI12KeyFactory__sinit != 0 { return 0; }
     AndroidAPI12KeyFactory__sinit = 1;
+    AndroidAPI12KeyFactory__clinitBody();
+    if jexc != 0 { AndroidAPI12KeyFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidAPI12KeyFactory__clinitBody() -> i64 {
     AndroidAPI9KeyFactory__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } AndroidAPI12KeyFactory__sv_instance12 = jv; }

@@ -19,8 +19,15 @@
 // jabstract AutomaticCacheInterface get_1
 var AutomaticCacheInterface__sinit: i64 = 0;
 recursive fn AutomaticCacheInterface__clinit() -> i64 {
-    if jexc != 0 || AutomaticCacheInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AutomaticCacheInterface__sinit == 2 { return jr_noClassDef("AutomaticCacheInterface"); }
+    if AutomaticCacheInterface__sinit != 0 { return 0; }
     AutomaticCacheInterface__sinit = 1;
+    AutomaticCacheInterface__clinitBody();
+    if jexc != 0 { AutomaticCacheInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AutomaticCacheInterface__clinitBody() -> i64 {
     return 0;
 }
 

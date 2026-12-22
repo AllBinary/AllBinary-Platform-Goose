@@ -4,8 +4,15 @@
 // jclass Deprecated extends Object
 var Deprecated__sinit: i64 = 0;
 recursive fn Deprecated__clinit() -> i64 {
-    if jexc != 0 || Deprecated__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Deprecated__sinit == 2 { return jr_noClassDef("Deprecated"); }
+    if Deprecated__sinit != 0 { return 0; }
     Deprecated__sinit = 1;
+    Deprecated__clinitBody();
+    if jexc != 0 { Deprecated__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Deprecated__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield CloudImageServlet logUtil commonStrings
 var CloudImageServlet__sinit: i64 = 0;
 recursive fn CloudImageServlet__clinit() -> i64 {
-    if jexc != 0 || CloudImageServlet__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CloudImageServlet__sinit == 2 { return jr_noClassDef("CloudImageServlet"); }
+    if CloudImageServlet__sinit != 0 { return 0; }
     CloudImageServlet__sinit = 1;
+    CloudImageServlet__clinitBody();
+    if jexc != 0 { CloudImageServlet__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CloudImageServlet__clinitBody() -> i64 {
     HttpServlet__clinit();
     if jexc != 0 { return 0; }
     return 0;

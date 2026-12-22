@@ -18,8 +18,15 @@
 // jclass FallingPickupLayerFactory extends Object implements AllBinaryLayerFactoryInterface
 var FallingPickupLayerFactory__sinit: i64 = 0;
 recursive fn FallingPickupLayerFactory__clinit() -> i64 {
-    if jexc != 0 || FallingPickupLayerFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FallingPickupLayerFactory__sinit == 2 { return jr_noClassDef("FallingPickupLayerFactory"); }
+    if FallingPickupLayerFactory__sinit != 0 { return 0; }
     FallingPickupLayerFactory__sinit = 1;
+    FallingPickupLayerFactory__clinitBody();
+    if jexc != 0 { FallingPickupLayerFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FallingPickupLayerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

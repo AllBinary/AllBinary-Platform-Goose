@@ -19,8 +19,15 @@
 // jfield UpsShippingModule name description
 var UpsShippingModule__sinit: i64 = 0;
 recursive fn UpsShippingModule__clinit() -> i64 {
-    if jexc != 0 || UpsShippingModule__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UpsShippingModule__sinit == 2 { return jr_noClassDef("UpsShippingModule"); }
+    if UpsShippingModule__sinit != 0 { return 0; }
     UpsShippingModule__sinit = 1;
+    UpsShippingModule__clinitBody();
+    if jexc != 0 { UpsShippingModule__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UpsShippingModule__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

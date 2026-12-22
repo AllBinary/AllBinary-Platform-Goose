@@ -22,8 +22,15 @@ var OpenGLConfiguration__sv_instance: i64 = 0;
 recursive fn OpenGLConfiguration__sget_instance() -> i64 { OpenGLConfiguration__clinit(); return OpenGLConfiguration__sv_instance; }
 recursive fn OpenGLConfiguration__sset_instance(v: i64) -> i64 { OpenGLConfiguration__clinit(); if jexc != 0 { return 0; } OpenGLConfiguration__sv_instance = v; return v; }
 recursive fn OpenGLConfiguration__clinit() -> i64 {
-    if jexc != 0 || OpenGLConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLConfiguration__sinit == 2 { return jr_noClassDef("OpenGLConfiguration"); }
+    if OpenGLConfiguration__sinit != 0 { return 0; }
     OpenGLConfiguration__sinit = 1;
+    OpenGLConfiguration__clinitBody();
+    if jexc != 0 { OpenGLConfiguration__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } OpenGLConfiguration__sv_instance = jv; }

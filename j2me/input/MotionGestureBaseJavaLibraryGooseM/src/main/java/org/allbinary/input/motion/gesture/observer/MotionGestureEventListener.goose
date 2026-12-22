@@ -28,8 +28,15 @@
 // jabstract MotionGestureEventListener released_1
 var MotionGestureEventListener__sinit: i64 = 0;
 recursive fn MotionGestureEventListener__clinit() -> i64 {
-    if jexc != 0 || MotionGestureEventListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionGestureEventListener__sinit == 2 { return jr_noClassDef("MotionGestureEventListener"); }
+    if MotionGestureEventListener__sinit != 0 { return 0; }
     MotionGestureEventListener__sinit = 1;
+    MotionGestureEventListener__clinitBody();
+    if jexc != 0 { MotionGestureEventListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionGestureEventListener__clinitBody() -> i64 {
     return 0;
 }
 

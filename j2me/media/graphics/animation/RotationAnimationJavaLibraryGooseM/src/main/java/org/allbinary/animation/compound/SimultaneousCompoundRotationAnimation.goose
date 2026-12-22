@@ -19,8 +19,15 @@
 // jfield SimultaneousCompoundRotationAnimation animationInterfaceArray
 var SimultaneousCompoundRotationAnimation__sinit: i64 = 0;
 recursive fn SimultaneousCompoundRotationAnimation__clinit() -> i64 {
-    if jexc != 0 || SimultaneousCompoundRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SimultaneousCompoundRotationAnimation__sinit == 2 { return jr_noClassDef("SimultaneousCompoundRotationAnimation"); }
+    if SimultaneousCompoundRotationAnimation__sinit != 0 { return 0; }
     SimultaneousCompoundRotationAnimation__sinit = 1;
+    SimultaneousCompoundRotationAnimation__clinitBody();
+    if jexc != 0 { SimultaneousCompoundRotationAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SimultaneousCompoundRotationAnimation__clinitBody() -> i64 {
     RotationAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

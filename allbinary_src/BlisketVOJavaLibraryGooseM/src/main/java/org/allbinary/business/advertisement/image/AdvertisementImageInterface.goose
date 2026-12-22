@@ -21,8 +21,15 @@
 // jabstract AdvertisementImageInterface getTwoDimensionalConstraint_0
 var AdvertisementImageInterface__sinit: i64 = 0;
 recursive fn AdvertisementImageInterface__clinit() -> i64 {
-    if jexc != 0 || AdvertisementImageInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementImageInterface__sinit == 2 { return jr_noClassDef("AdvertisementImageInterface"); }
+    if AdvertisementImageInterface__sinit != 0 { return 0; }
     AdvertisementImageInterface__sinit = 1;
+    AdvertisementImageInterface__clinitBody();
+    if jexc != 0 { AdvertisementImageInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementImageInterface__clinitBody() -> i64 {
     return 0;
 }
 

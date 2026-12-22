@@ -18,8 +18,15 @@
 // jclass ImageArraySingletonAnimationInterfaceFactory extends SingletonAnimationInterfaceFactory
 var ImageArraySingletonAnimationInterfaceFactory__sinit: i64 = 0;
 recursive fn ImageArraySingletonAnimationInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || ImageArraySingletonAnimationInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageArraySingletonAnimationInterfaceFactory__sinit == 2 { return jr_noClassDef("ImageArraySingletonAnimationInterfaceFactory"); }
+    if ImageArraySingletonAnimationInterfaceFactory__sinit != 0 { return 0; }
     ImageArraySingletonAnimationInterfaceFactory__sinit = 1;
+    ImageArraySingletonAnimationInterfaceFactory__clinitBody();
+    if jexc != 0 { ImageArraySingletonAnimationInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageArraySingletonAnimationInterfaceFactory__clinitBody() -> i64 {
     SingletonAnimationInterfaceFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

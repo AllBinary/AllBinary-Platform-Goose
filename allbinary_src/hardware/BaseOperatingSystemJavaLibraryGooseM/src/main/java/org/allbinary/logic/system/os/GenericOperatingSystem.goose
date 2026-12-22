@@ -19,8 +19,15 @@
 // jfield GenericOperatingSystem osName osArch osVersion characterSet scalable
 var GenericOperatingSystem__sinit: i64 = 0;
 recursive fn GenericOperatingSystem__clinit() -> i64 {
-    if jexc != 0 || GenericOperatingSystem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericOperatingSystem__sinit == 2 { return jr_noClassDef("GenericOperatingSystem"); }
+    if GenericOperatingSystem__sinit != 0 { return 0; }
     GenericOperatingSystem__sinit = 1;
+    GenericOperatingSystem__clinitBody();
+    if jexc != 0 { GenericOperatingSystem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericOperatingSystem__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -43,25 +50,25 @@ recursive fn GenericOperatingSystem__init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_EMPTY_STRING: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        let jcond_N67434: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, jm_getName_0(l_systemProperties));
+        let jcond_N67760: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, jm_getName_0(l_systemProperties));
         if jexc != 0 { return 0; }
-        if jt(jcond_N67434) {
+        if jt(jcond_N67760) {
             GenericOperatingSystem__uset_osName(this, l_EMPTY_STRING);
         } else {
             GenericOperatingSystem__uset_osName(this, jm_getName_0(l_systemProperties));
             if jexc != 0 { return 0; }
         }
-        let jcond_N67569: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, jm_getArch_0(l_systemProperties));
+        let jcond_N67895: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, jm_getArch_0(l_systemProperties));
         if jexc != 0 { return 0; }
-        if jt(jcond_N67569) {
+        if jt(jcond_N67895) {
             GenericOperatingSystem__uset_osArch(this, l_EMPTY_STRING);
         } else {
             GenericOperatingSystem__uset_osArch(this, jm_getArch_0(l_systemProperties));
             if jexc != 0 { return 0; }
         }
-        let jcond_N67704: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, jm_getVersion_0(l_systemProperties));
+        let jcond_N68030: i64 = jm_isEmpty_1__hS(l_stringValidationUtil, jm_getVersion_0(l_systemProperties));
         if jexc != 0 { return 0; }
-        if jt(jcond_N67704) {
+        if jt(jcond_N68030) {
             GenericOperatingSystem__uset_osVersion(this, l_EMPTY_STRING);
         } else {
             GenericOperatingSystem__uset_osVersion(this, jm_getVersion_0(l_systemProperties));

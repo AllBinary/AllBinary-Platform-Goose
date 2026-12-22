@@ -5,8 +5,15 @@
 // jfield StupidTimer logUtil commonStrings nullUtil threadObjectUtil
 var StupidTimer__sinit: i64 = 0;
 recursive fn StupidTimer__clinit() -> i64 {
-    if jexc != 0 || StupidTimer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StupidTimer__sinit == 2 { return jr_noClassDef("StupidTimer"); }
+    if StupidTimer__sinit != 0 { return 0; }
     StupidTimer__sinit = 1;
+    StupidTimer__clinitBody();
+    if jexc != 0 { StupidTimer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StupidTimer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

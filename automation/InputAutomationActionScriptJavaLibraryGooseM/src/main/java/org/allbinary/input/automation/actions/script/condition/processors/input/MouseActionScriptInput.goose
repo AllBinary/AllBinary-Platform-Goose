@@ -22,8 +22,15 @@ var MouseActionScriptInput__sv_NAME: i64 = 0;
 recursive fn MouseActionScriptInput__sget_NAME() -> i64 { MouseActionScriptInput__clinit(); return MouseActionScriptInput__sv_NAME; }
 recursive fn MouseActionScriptInput__sset_NAME(v: i64) -> i64 { MouseActionScriptInput__clinit(); if jexc != 0 { return 0; } MouseActionScriptInput__sv_NAME = v; return v; }
 recursive fn MouseActionScriptInput__clinit() -> i64 {
-    if jexc != 0 || MouseActionScriptInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MouseActionScriptInput__sinit == 2 { return jr_noClassDef("MouseActionScriptInput"); }
+    if MouseActionScriptInput__sinit != 0 { return 0; }
     MouseActionScriptInput__sinit = 1;
+    MouseActionScriptInput__clinitBody();
+    if jexc != 0 { MouseActionScriptInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MouseActionScriptInput__clinitBody() -> i64 {
     BasicProfileActionScriptInput__clinit();
     if jexc != 0 { return 0; }
     MouseActionScriptInput__sv_NAME = jr_str("Mouse");
@@ -52,26 +59,26 @@ recursive fn MouseActionScriptInput__init_1(this: i64, p_node: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N72273 = true;
+                var jfirst_N72295 = true;
                 loop {
-                    if !jfirst_N72273 {
+                    if !jfirst_N72295 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72273 = false;
-                    let jcond_N73190: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N73190) { break; }
+                    jfirst_N72295 = false;
+                    let jcond_N73217: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N73217) { break; }
                 var l_childNode: i64 = jm_item_1__hI(l_nodeList, l_index);
                 if jexc != 0 { break; }
-                let jcond_N72343: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_BUTTONS()) == 0);
+                let jcond_N72365: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_BUTTONS()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72343) {
+                if jt(jcond_N72365) {
                     var l_buttons: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
                     if jexc != 0 { break; }
                     jm_setButtonClicks_1__hI(this, jm_intValue_0(Integer__s_valueOfString_1(l_buttons)));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N72409: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_MOVE()) == 0);
+                let jcond_N72432: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_MOVE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72409) {
+                if jt(jcond_N72432) {
                     var l_mouseXNode: i64 = DomSearchHelper__s_getNode_2__hSO(MouseActionScriptInputData__sget_MOVE_X(), jm_getChildNodes_0(l_childNode));
                     if jexc != 0 { break; }
                     var l_mouseXString: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_mouseXNode);
@@ -180,7 +187,7 @@ recursive fn MouseActionScriptInput__m_toXmlNode_1__pO(this: i64, p_document: i6
     var l_document: i64 = p_document;
         var l_node: i64 = BasicProfileActionScriptInput__m_toXmlNode_1__hO(this, l_document);
         if jexc != 0 { return 0; }
-        var l_mouseNode: i64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, MouseActionScriptInputData__sget_NAME(), jm_toHashMap_0(this));
+        var l_mouseNode: i64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, MouseActionScriptInputData__sget_NAME(), jm_toHashMap_0(this));
         if jexc != 0 { return 0; }
         jm_appendChild_1__hO(l_node, l_mouseNode);
         if jexc != 0 { return 0; }
@@ -190,7 +197,7 @@ recursive fn MouseActionScriptInput__m_toXmlNode_1__pO(this: i64, p_document: i6
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, MouseActionScriptInputData__sget_MOVE_Y(), jr_strOfLong(jgetf_y(jm_getPoint_0(this))));
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hO(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap));
+        jm_appendChild_1__hO(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap));
         if jexc != 0 { return 0; }
         return l_node;
     return 0;
@@ -210,9 +217,9 @@ recursive fn MouseActionScriptInput__m_log_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_booleanFactory: i64 = BooleanFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N74929: i64 = jb(((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON1_MASK())) != 0);
+        let jcond_N74958: i64 = jb(((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON1_MASK())) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N74929) {
+        if jt(jcond_N74958) {
             jm_append_1__hS(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory));
             if jexc != 0 { return 0; }
         } else {
@@ -221,9 +228,9 @@ recursive fn MouseActionScriptInput__m_log_0(this: i64) -> i64 {
         }
         jm_append_1__hS(l_buttonStringBuffer, jr_str(" 2: "));
         if jexc != 0 { return 0; }
-        let jcond_N75126: i64 = jb(((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON2_MASK())) != 0);
+        let jcond_N75155: i64 = jb(((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON2_MASK())) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N75126) {
+        if jt(jcond_N75155) {
             jm_append_1__hS(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory));
             if jexc != 0 { return 0; }
         } else {
@@ -232,9 +239,9 @@ recursive fn MouseActionScriptInput__m_log_0(this: i64) -> i64 {
         }
         jm_append_1__hS(l_buttonStringBuffer, jr_str(" 3: "));
         if jexc != 0 { return 0; }
-        let jcond_N75323: i64 = jb(((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON3_MASK())) != 0);
+        let jcond_N75352: i64 = jb(((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON3_MASK())) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N75323) {
+        if jt(jcond_N75352) {
             jm_append_1__hS(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory));
             if jexc != 0 { return 0; }
         } else {

@@ -18,8 +18,15 @@
 // jclass AllBinaryVibrationME extends Object
 var AllBinaryVibrationME__sinit: i64 = 0;
 recursive fn AllBinaryVibrationME__clinit() -> i64 {
-    if jexc != 0 || AllBinaryVibrationME__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryVibrationME__sinit == 2 { return jr_noClassDef("AllBinaryVibrationME"); }
+    if AllBinaryVibrationME__sinit != 0 { return 0; }
     AllBinaryVibrationME__sinit = 1;
+    AllBinaryVibrationME__clinitBody();
+    if jexc != 0 { AllBinaryVibrationME__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryVibrationME__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

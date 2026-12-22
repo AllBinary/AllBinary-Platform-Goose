@@ -19,8 +19,15 @@
 // jfield AndroidTitleProgressBar showTitleProgressBarRunnable dismissTitleProgressBarRunnable progressDialogPortionSetProgressRunnable progressDialogSetProgressRunnable progressActivity portion
 var AndroidTitleProgressBar__sinit: i64 = 0;
 recursive fn AndroidTitleProgressBar__clinit() -> i64 {
-    if jexc != 0 || AndroidTitleProgressBar__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidTitleProgressBar__sinit == 2 { return jr_noClassDef("AndroidTitleProgressBar"); }
+    if AndroidTitleProgressBar__sinit != 0 { return 0; }
     AndroidTitleProgressBar__sinit = 1;
+    AndroidTitleProgressBar__clinitBody();
+    if jexc != 0 { AndroidTitleProgressBar__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidTitleProgressBar__clinitBody() -> i64 {
     ProgressCanvas__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -66,9 +73,9 @@ recursive fn AndroidTitleProgressBar__m_init_1__pO(this: i64, p_activity: i64) -
 }
 recursive fn AndroidTitleProgressBar__m_isInitialized_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N82510: i64 = jb(AndroidTitleProgressBar__uget_progressActivity(this) != NullProgressActivity__sget_NULL_PROGRESS_ACTIVITY());
+        let jcond_N82532: i64 = jb(AndroidTitleProgressBar__uget_progressActivity(this) != NullProgressActivity__sget_NULL_PROGRESS_ACTIVITY());
         if jexc != 0 { return 0; }
-        if jt(jcond_N82510) {
+        if jt(jcond_N82532) {
             return 1;
         } else {
             return 0;
@@ -192,8 +199,15 @@ recursive fn AndroidTitleProgressBar__m_paint_1__pO(this: i64, p_graphics: i64) 
 // jouter AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
 var AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit: i64 = 0;
 recursive fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit() -> i64 {
-    if jexc != 0 || AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit == 2 { return jr_noClassDef("AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable"); }
+    if AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit != 0 { return 0; }
     AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit = 1;
+    AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinitBody();
+    if jexc != 0 { AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -248,8 +262,15 @@ recursive fn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__m_run_
 // jouter AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
 var AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit: i64 = 0;
 recursive fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit() -> i64 {
-    if jexc != 0 || AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit == 2 { return jr_noClassDef("AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable"); }
+    if AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit != 0 { return 0; }
     AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit = 1;
+    AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinitBody();
+    if jexc != 0 { AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -304,8 +325,15 @@ recursive fn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable_
 // jouter AndroidTitleProgressBar_ShowTitleProgressBarRunnable AndroidTitleProgressBar
 var AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit: i64 = 0;
 recursive fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit() -> i64 {
-    if jexc != 0 || AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit == 2 { return jr_noClassDef("AndroidTitleProgressBar_ShowTitleProgressBarRunnable"); }
+    if AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit != 0 { return 0; }
     AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit = 1;
+    AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinitBody();
+    if jexc != 0 { AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -360,8 +388,15 @@ recursive fn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__m_run_0(this:
 // jouter AndroidTitleProgressBar_DismissTitleProgressBarRunnable AndroidTitleProgressBar
 var AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit: i64 = 0;
 recursive fn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit() -> i64 {
-    if jexc != 0 || AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit == 2 { return jr_noClassDef("AndroidTitleProgressBar_DismissTitleProgressBarRunnable"); }
+    if AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit != 0 { return 0; }
     AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit = 1;
+    AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinitBody();
+    if jexc != 0 { AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

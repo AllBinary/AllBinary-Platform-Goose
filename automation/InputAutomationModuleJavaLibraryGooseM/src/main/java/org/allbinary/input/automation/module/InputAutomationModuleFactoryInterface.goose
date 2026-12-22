@@ -18,8 +18,15 @@
 // jclass InputAutomationModuleFactoryInterface extends Object
 var InputAutomationModuleFactoryInterface__sinit: i64 = 0;
 recursive fn InputAutomationModuleFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || InputAutomationModuleFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationModuleFactoryInterface__sinit == 2 { return jr_noClassDef("InputAutomationModuleFactoryInterface"); }
+    if InputAutomationModuleFactoryInterface__sinit != 0 { return 0; }
     InputAutomationModuleFactoryInterface__sinit = 1;
+    InputAutomationModuleFactoryInterface__clinitBody();
+    if jexc != 0 { InputAutomationModuleFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationModuleFactoryInterface__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

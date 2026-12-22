@@ -22,8 +22,15 @@ var ScaleFactorFactory__sv_instance: i64 = 0;
 recursive fn ScaleFactorFactory__sget_instance() -> i64 { ScaleFactorFactory__clinit(); return ScaleFactorFactory__sv_instance; }
 recursive fn ScaleFactorFactory__sset_instance(v: i64) -> i64 { ScaleFactorFactory__clinit(); if jexc != 0 { return 0; } ScaleFactorFactory__sv_instance = v; return v; }
 recursive fn ScaleFactorFactory__clinit() -> i64 {
-    if jexc != 0 || ScaleFactorFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScaleFactorFactory__sinit == 2 { return jr_noClassDef("ScaleFactorFactory"); }
+    if ScaleFactorFactory__sinit != 0 { return 0; }
     ScaleFactorFactory__sinit = 1;
+    ScaleFactorFactory__clinitBody();
+    if jexc != 0 { ScaleFactorFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScaleFactorFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ScaleFactorFactory__new_0(); if jexc != 0 { return 0; } ScaleFactorFactory__sv_instance = jv; }

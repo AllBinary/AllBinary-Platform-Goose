@@ -21,8 +21,15 @@ var NoDragVelocityBehavior__sv_instance: i64 = 0;
 recursive fn NoDragVelocityBehavior__sget_instance() -> i64 { NoDragVelocityBehavior__clinit(); return NoDragVelocityBehavior__sv_instance; }
 recursive fn NoDragVelocityBehavior__sset_instance(v: i64) -> i64 { NoDragVelocityBehavior__clinit(); if jexc != 0 { return 0; } NoDragVelocityBehavior__sv_instance = v; return v; }
 recursive fn NoDragVelocityBehavior__clinit() -> i64 {
-    if jexc != 0 || NoDragVelocityBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoDragVelocityBehavior__sinit == 2 { return jr_noClassDef("NoDragVelocityBehavior"); }
+    if NoDragVelocityBehavior__sinit != 0 { return 0; }
     NoDragVelocityBehavior__sinit = 1;
+    NoDragVelocityBehavior__clinitBody();
+    if jexc != 0 { NoDragVelocityBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoDragVelocityBehavior__clinitBody() -> i64 {
     VelocityBehaviorBase__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NoDragVelocityBehavior__new_0(); if jexc != 0 { return 0; } NoDragVelocityBehavior__sv_instance = jv; }

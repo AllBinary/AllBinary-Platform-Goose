@@ -19,8 +19,15 @@
 // jfield GameFrameRunnable logUtil gameTickDisplayInfoSingleton allBinaryGameCanvas gameTickTimeDelayHelper
 var GameFrameRunnable__sinit: i64 = 0;
 recursive fn GameFrameRunnable__clinit() -> i64 {
-    if jexc != 0 || GameFrameRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameFrameRunnable__sinit == 2 { return jr_noClassDef("GameFrameRunnable"); }
+    if GameFrameRunnable__sinit != 0 { return 0; }
     GameFrameRunnable__sinit = 1;
+    GameFrameRunnable__clinitBody();
+    if jexc != 0 { GameFrameRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameFrameRunnable__clinitBody() -> i64 {
     GameRunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -62,9 +69,9 @@ recursive fn GameFrameRunnable__m_run_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_processGame_0(l_allBinaryGameCanvas);
             if jexc != 0 { break; }
-            let jcond_N81961: i64 = jb(jt(jnot(jm_isRunning_0(l_allBinaryGameCanvas))) || jt(jm_isPaused_0(l_allBinaryGameCanvas)));
+            let jcond_N81983: i64 = jb(jt(jnot(jm_isRunning_0(l_allBinaryGameCanvas))) || jt(jm_isPaused_0(l_allBinaryGameCanvas)));
             if jexc != 0 { break; }
-            if jt(jcond_N81961) {
+            if jt(jcond_N81983) {
                 jm_notifyDonePainting_0(l_allBinaryGameCanvas);
                 if jexc != 0 { break; }
             }

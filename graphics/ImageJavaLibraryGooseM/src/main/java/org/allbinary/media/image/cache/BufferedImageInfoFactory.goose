@@ -21,8 +21,15 @@ var BufferedImageInfoFactory__sv_hashMap: i64 = 0;
 recursive fn BufferedImageInfoFactory__sget_hashMap() -> i64 { BufferedImageInfoFactory__clinit(); return BufferedImageInfoFactory__sv_hashMap; }
 recursive fn BufferedImageInfoFactory__sset_hashMap(v: i64) -> i64 { BufferedImageInfoFactory__clinit(); if jexc != 0 { return 0; } BufferedImageInfoFactory__sv_hashMap = v; return v; }
 recursive fn BufferedImageInfoFactory__clinit() -> i64 {
-    if jexc != 0 || BufferedImageInfoFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BufferedImageInfoFactory__sinit == 2 { return jr_noClassDef("BufferedImageInfoFactory"); }
+    if BufferedImageInfoFactory__sinit != 0 { return 0; }
     BufferedImageInfoFactory__sinit = 1;
+    BufferedImageInfoFactory__clinitBody();
+    if jexc != 0 { BufferedImageInfoFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BufferedImageInfoFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } BufferedImageInfoFactory__sv_hashMap = jv; }

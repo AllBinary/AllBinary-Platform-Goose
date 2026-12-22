@@ -18,8 +18,15 @@
 // jclass GameInputMotionEventProcessorFactory extends Object
 var GameInputMotionEventProcessorFactory__sinit: i64 = 0;
 recursive fn GameInputMotionEventProcessorFactory__clinit() -> i64 {
-    if jexc != 0 || GameInputMotionEventProcessorFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInputMotionEventProcessorFactory__sinit == 2 { return jr_noClassDef("GameInputMotionEventProcessorFactory"); }
+    if GameInputMotionEventProcessorFactory__sinit != 0 { return 0; }
     GameInputMotionEventProcessorFactory__sinit = 1;
+    GameInputMotionEventProcessorFactory__clinitBody();
+    if jexc != 0 { GameInputMotionEventProcessorFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInputMotionEventProcessorFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@
 // jabstract AdminConfigurationInterface setContextConfigurationInterface_1
 var AdminConfigurationInterface__sinit: i64 = 0;
 recursive fn AdminConfigurationInterface__clinit() -> i64 {
-    if jexc != 0 || AdminConfigurationInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdminConfigurationInterface__sinit == 2 { return jr_noClassDef("AdminConfigurationInterface"); }
+    if AdminConfigurationInterface__sinit != 0 { return 0; }
     AdminConfigurationInterface__sinit = 1;
+    AdminConfigurationInterface__clinitBody();
+    if jexc != 0 { AdminConfigurationInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdminConfigurationInterface__clinitBody() -> i64 {
     return 0;
 }
 

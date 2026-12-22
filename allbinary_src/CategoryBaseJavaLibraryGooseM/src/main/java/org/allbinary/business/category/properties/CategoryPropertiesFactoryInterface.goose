@@ -19,8 +19,15 @@
 // jabstract CategoryPropertiesFactoryInterface getInstance_0
 var CategoryPropertiesFactoryInterface__sinit: i64 = 0;
 recursive fn CategoryPropertiesFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || CategoryPropertiesFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoryPropertiesFactoryInterface__sinit == 2 { return jr_noClassDef("CategoryPropertiesFactoryInterface"); }
+    if CategoryPropertiesFactoryInterface__sinit != 0 { return 0; }
     CategoryPropertiesFactoryInterface__sinit = 1;
+    CategoryPropertiesFactoryInterface__clinitBody();
+    if jexc != 0 { CategoryPropertiesFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoryPropertiesFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

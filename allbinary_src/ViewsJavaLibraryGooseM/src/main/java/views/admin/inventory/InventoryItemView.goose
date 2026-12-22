@@ -22,8 +22,15 @@ var InventoryItemView__sv_TYPE_ID: i64 = 0;
 recursive fn InventoryItemView__sget_TYPE_ID() -> i64 { InventoryItemView__clinit(); return InventoryItemView__sv_TYPE_ID; }
 recursive fn InventoryItemView__sset_TYPE_ID(v: i64) -> i64 { InventoryItemView__clinit(); if jexc != 0 { return 0; } InventoryItemView__sv_TYPE_ID = v; return v; }
 recursive fn InventoryItemView__clinit() -> i64 {
-    if jexc != 0 || InventoryItemView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InventoryItemView__sinit == 2 { return jr_noClassDef("InventoryItemView"); }
+    if InventoryItemView__sinit != 0 { return 0; }
     InventoryItemView__sinit = 1;
+    InventoryItemView__clinitBody();
+    if jexc != 0 { InventoryItemView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InventoryItemView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     InventoryItemView__sv_TYPE_ID = 10;
@@ -88,13 +95,13 @@ recursive fn InventoryItemView__m_getFormData_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_imageFileItemObject: i64 = jm_get_1__hS(jm_getRequestHashMap_0(this), jgetf_IMAGE(InventoryItemView__uget_basicItemData(this)));
         if jexc != 0 { return 0; }
-        let jcond_N75759: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject);
+        let jcond_N75781: i64 = jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject);
         if jexc != 0 { return 0; }
-        if jt(jcond_N75759) {
+        if jt(jcond_N75781) {
             var l_fileItem: i64 = l_imageFileItemObject;
-            let jcond_N75857: i64 = jb(jt(jb(l_fileItem != 0)) && jt(/* junknown GREATER */ jb(jm_getSize_0(l_fileItem) > 1)));
+            let jcond_N75879: i64 = jb(jt(jb(l_fileItem != 0)) && jt(/* junknown GREATER */ jb(jm_getSize_0(l_fileItem) > 1)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75857) {
+            if jt(jcond_N75879) {
                 InventoryItemView__uset_imageFileName(this, jm_generateFileName_1__hU(HttpRequestUtil__s_getInstance_0(), jm_getName_0(l_fileItem)));
                 if jexc != 0 { return 0; }
                 var l_pathData: i64 = AbPathData__s_getInstance_0();
@@ -105,9 +112,9 @@ recursive fn InventoryItemView__m_getFormData_0(this: i64) -> i64 {
                 if jexc != 0 { return 0; }
                 InventoryItemView__uset_imageFileName(this, jm_getWithoutExtension_1__hS(l_pathUtil, InventoryItemView__uget_imageFileName(this)));
                 if jexc != 0 { return 0; }
-                let jcond_N76250: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N76272: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N76250) {
+                if jt(jcond_N76272) {
                     var l_stringBuffer: i64 = StringMaker__new_0();
                     if jexc != 0 { return 0; }
                     jm_append_1__hS(l_stringBuffer, jr_str("Uploaded File Data: "));
@@ -136,12 +143,12 @@ recursive fn InventoryItemView__m_addDomNodeInterfaces_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N76818 = true;
+            var jfirst_N76840 = true;
             loop {
-                if !jfirst_N76818 {
+                if !jfirst_N76840 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N76818 = false;
+                jfirst_N76840 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_downloadableItem, jm_get_1__hI(InventoryItemView__uget_downloadableItemVector(this), l_index));
             if jexc != 0 { break; }
@@ -170,9 +177,9 @@ recursive fn InventoryItemView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N77210: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77232: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77210) {
+            if jt(jcond_N77232) {
                 jm_put_4__hSOSO(InventoryItemView__uget_logUtil(this), jgetf_EXCEPTION(InventoryItemView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -192,18 +199,18 @@ recursive fn InventoryItemView__m_processImageFiles_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N77605 = true;
+            var jfirst_N77627 = true;
             loop {
-                if !jfirst_N77605 {
+                if !jfirst_N77627 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77605 = false;
+                jfirst_N77627 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_fieldName: i64 = jr_aget(l_fieldNameArray, l_index);
             if jexc != 0 { break; }
-            let jcond_N77683: i64 = jb(jm_compareTo_1__hS(l_fieldName, jgetf_IMAGE(InventoryItemView__uget_basicItemData(this))) == 0);
+            let jcond_N77705: i64 = jb(jm_compareTo_1__hS__xString(l_fieldName, jgetf_IMAGE(InventoryItemView__uget_basicItemData(this))) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N77683) {
+            if jt(jcond_N77705) {
                 var l_storeFrontInterface: i64 = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)));
                 if jexc != 0 { break; }
                 var l_inventoryUploadMediaUtil: i64 = InventoryUploadMediaUtil__new_2(l_storeFrontInterface, InventoryItemView__uget_itemInterface(this));

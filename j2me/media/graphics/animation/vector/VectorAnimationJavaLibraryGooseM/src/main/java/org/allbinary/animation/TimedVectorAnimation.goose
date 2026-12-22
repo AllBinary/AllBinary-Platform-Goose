@@ -19,8 +19,15 @@
 // jfield TimedVectorAnimation timeElapsedHelper
 var TimedVectorAnimation__sinit: i64 = 0;
 recursive fn TimedVectorAnimation__clinit() -> i64 {
-    if jexc != 0 || TimedVectorAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimedVectorAnimation__sinit == 2 { return jr_noClassDef("TimedVectorAnimation"); }
+    if TimedVectorAnimation__sinit != 0 { return 0; }
     TimedVectorAnimation__sinit = 1;
+    TimedVectorAnimation__clinitBody();
+    if jexc != 0 { TimedVectorAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimedVectorAnimation__clinitBody() -> i64 {
     VectorAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

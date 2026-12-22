@@ -19,8 +19,15 @@
 // jfield ImageAnalysisResults imageColorRangeResults imageColorResults averageAmbientLevel
 var ImageAnalysisResults__sinit: i64 = 0;
 recursive fn ImageAnalysisResults__clinit() -> i64 {
-    if jexc != 0 || ImageAnalysisResults__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageAnalysisResults__sinit == 2 { return jr_noClassDef("ImageAnalysisResults"); }
+    if ImageAnalysisResults__sinit != 0 { return 0; }
     ImageAnalysisResults__sinit = 1;
+    ImageAnalysisResults__clinitBody();
+    if jexc != 0 { ImageAnalysisResults__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageAnalysisResults__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

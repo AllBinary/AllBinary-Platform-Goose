@@ -18,8 +18,15 @@
 // jclass ResourceWaypointLayer extends WaypointLayer
 var ResourceWaypointLayer__sinit: i64 = 0;
 recursive fn ResourceWaypointLayer__clinit() -> i64 {
-    if jexc != 0 || ResourceWaypointLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ResourceWaypointLayer__sinit == 2 { return jr_noClassDef("ResourceWaypointLayer"); }
+    if ResourceWaypointLayer__sinit != 0 { return 0; }
     ResourceWaypointLayer__sinit = 1;
+    ResourceWaypointLayer__clinitBody();
+    if jexc != 0 { ResourceWaypointLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ResourceWaypointLayer__clinitBody() -> i64 {
     WaypointLayer__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -40,8 +40,15 @@
 // jabstract WaypointLayerInterface getWaypointRunnableLogHelper_0
 var WaypointLayerInterface__sinit: i64 = 0;
 recursive fn WaypointLayerInterface__clinit() -> i64 {
-    if jexc != 0 || WaypointLayerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WaypointLayerInterface__sinit == 2 { return jr_noClassDef("WaypointLayerInterface"); }
+    if WaypointLayerInterface__sinit != 0 { return 0; }
     WaypointLayerInterface__sinit = 1;
+    WaypointLayerInterface__clinitBody();
+    if jexc != 0 { WaypointLayerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WaypointLayerInterface__clinitBody() -> i64 {
     return 0;
 }
 

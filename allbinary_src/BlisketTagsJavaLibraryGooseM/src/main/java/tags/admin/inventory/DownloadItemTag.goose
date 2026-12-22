@@ -18,8 +18,15 @@
 // jclass DownloadItemTag extends StoreValidationTransformTag
 var DownloadItemTag__sinit: i64 = 0;
 recursive fn DownloadItemTag__clinit() -> i64 {
-    if jexc != 0 || DownloadItemTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DownloadItemTag__sinit == 2 { return jr_noClassDef("DownloadItemTag"); }
+    if DownloadItemTag__sinit != 0 { return 0; }
     DownloadItemTag__sinit = 1;
+    DownloadItemTag__clinitBody();
+    if jexc != 0 { DownloadItemTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DownloadItemTag__clinitBody() -> i64 {
     StoreValidationTransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -49,47 +56,47 @@ recursive fn DownloadItemTag__m_doStartTag_0(this: i64) -> i64 {
             let jcond_N67444: i64 = jb(jm_getCommand_0(this) != 0);
             if jexc != 0 { break; }
             if jt(jcond_N67444) {
-                let jcond_N67477: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
+                let jcond_N67477: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N67477) {
                     jthrow(Exception__new_1(jr_concat(jr_str("No Such View Command: "), jm_getCommand_0(this))));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67536: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(DownloadItemTag__uget_commonStrings(this))) == 0);
+                let jcond_N67537: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT(DownloadItemTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67536) {
+                if jt(jcond_N67537) {
                     jm_setName_1__hS(this, jr_str("Add Inventory Item Validation View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.inventory.download.AddFileValidationView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67602: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(DownloadItemTag__uget_commonStrings(this))) == 0);
+                let jcond_N67604: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DELETE(DownloadItemTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67602) {
+                if jt(jcond_N67604) {
                     jm_setName_1__hS(this, jr_str("Delete Inventory Item Validation View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.inventory.download.DeleteFileValidationView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67668: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0);
+                let jcond_N67671: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67668) {
+                if jt(jcond_N67671) {
                     jm_setName_1__hS(this, jr_str("Edit Inventory Item Validation View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.inventory.download.EditValidationView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67727: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0);
+                let jcond_N67731: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67727) {
+                if jt(jcond_N67731) {
                     jm_setName_1__hS(this, jr_str("New Inventory Item Validation View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.inventory.download.NewValidationView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67786: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(DownloadItemTag__uget_commonStrings(this))) == 0);
+                let jcond_N67791: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(DownloadItemTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67786) {
+                if jt(jcond_N67791) {
                     jm_setName_1__hS(this, jr_str("Update Inventory Item Validation View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.inventory.download.UpdateFileValidationView"));

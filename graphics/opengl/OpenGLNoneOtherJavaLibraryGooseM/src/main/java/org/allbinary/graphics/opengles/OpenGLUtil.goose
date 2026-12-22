@@ -7,8 +7,15 @@ var OpenGLUtil__sv_instance: i64 = 0;
 recursive fn OpenGLUtil__sget_instance() -> i64 { OpenGLUtil__clinit(); return OpenGLUtil__sv_instance; }
 recursive fn OpenGLUtil__sset_instance(v: i64) -> i64 { OpenGLUtil__clinit(); if jexc != 0 { return 0; } OpenGLUtil__sv_instance = v; return v; }
 recursive fn OpenGLUtil__clinit() -> i64 {
-    if jexc != 0 || OpenGLUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLUtil__sinit == 2 { return jr_noClassDef("OpenGLUtil"); }
+    if OpenGLUtil__sinit != 0 { return 0; }
     OpenGLUtil__sinit = 1;
+    OpenGLUtil__clinitBody();
+    if jexc != 0 { OpenGLUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = OpenGLUtil__new_0(); if jexc != 0 { return 0; } OpenGLUtil__sv_instance = jv; }

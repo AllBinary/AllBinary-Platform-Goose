@@ -18,8 +18,15 @@
 // jclass SingleLayerLayerProcessor extends LayerProcessor
 var SingleLayerLayerProcessor__sinit: i64 = 0;
 recursive fn SingleLayerLayerProcessor__clinit() -> i64 {
-    if jexc != 0 || SingleLayerLayerProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SingleLayerLayerProcessor__sinit == 2 { return jr_noClassDef("SingleLayerLayerProcessor"); }
+    if SingleLayerLayerProcessor__sinit != 0 { return 0; }
     SingleLayerLayerProcessor__sinit = 1;
+    SingleLayerLayerProcessor__clinitBody();
+    if jexc != 0 { SingleLayerLayerProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SingleLayerLayerProcessor__clinitBody() -> i64 {
     LayerProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

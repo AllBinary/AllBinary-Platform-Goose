@@ -19,8 +19,15 @@
 // jfield JOGL10 RED GREEN BLUE ALPHA PNAME _PNAME PARAM PARAMS LIGHT FACE TARGET gl10 glu GL_LINE GL_QUAD_STRIP
 var JOGL10__sinit: i64 = 0;
 recursive fn JOGL10__clinit() -> i64 {
-    if jexc != 0 || JOGL10__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if JOGL10__sinit == 2 { return jr_noClassDef("JOGL10"); }
+    if JOGL10__sinit != 0 { return 0; }
     JOGL10__sinit = 1;
+    JOGL10__clinitBody();
+    if jexc != 0 { JOGL10__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn JOGL10__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

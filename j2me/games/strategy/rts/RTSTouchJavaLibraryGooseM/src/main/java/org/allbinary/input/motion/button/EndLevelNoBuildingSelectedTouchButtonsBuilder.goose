@@ -19,8 +19,15 @@
 // jfield EndLevelNoBuildingSelectedTouchButtonsBuilder logUtil
 var EndLevelNoBuildingSelectedTouchButtonsBuilder__sinit: i64 = 0;
 recursive fn EndLevelNoBuildingSelectedTouchButtonsBuilder__clinit() -> i64 {
-    if jexc != 0 || EndLevelNoBuildingSelectedTouchButtonsBuilder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EndLevelNoBuildingSelectedTouchButtonsBuilder__sinit == 2 { return jr_noClassDef("EndLevelNoBuildingSelectedTouchButtonsBuilder"); }
+    if EndLevelNoBuildingSelectedTouchButtonsBuilder__sinit != 0 { return 0; }
     EndLevelNoBuildingSelectedTouchButtonsBuilder__sinit = 1;
+    EndLevelNoBuildingSelectedTouchButtonsBuilder__clinitBody();
+    if jexc != 0 { EndLevelNoBuildingSelectedTouchButtonsBuilder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EndLevelNoBuildingSelectedTouchButtonsBuilder__clinitBody() -> i64 {
     TouchButtonsListBuilder__clinit();
     if jexc != 0 { return 0; }
     return 0;

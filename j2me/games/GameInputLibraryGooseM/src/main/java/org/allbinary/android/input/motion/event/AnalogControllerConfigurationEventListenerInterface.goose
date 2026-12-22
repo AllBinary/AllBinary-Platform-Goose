@@ -19,8 +19,15 @@
 // jabstract AnalogControllerConfigurationEventListenerInterface onAnalogControllerConfigurationEvent_1
 var AnalogControllerConfigurationEventListenerInterface__sinit: i64 = 0;
 recursive fn AnalogControllerConfigurationEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || AnalogControllerConfigurationEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AnalogControllerConfigurationEventListenerInterface__sinit == 2 { return jr_noClassDef("AnalogControllerConfigurationEventListenerInterface"); }
+    if AnalogControllerConfigurationEventListenerInterface__sinit != 0 { return 0; }
     AnalogControllerConfigurationEventListenerInterface__sinit = 1;
+    AnalogControllerConfigurationEventListenerInterface__clinitBody();
+    if jexc != 0 { AnalogControllerConfigurationEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AnalogControllerConfigurationEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

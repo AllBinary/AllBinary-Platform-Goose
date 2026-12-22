@@ -22,8 +22,15 @@ var AndroidMediaPlayerWrapper__sv_NULL_ANDROID_MEDIA_PLAYER_WRAPPER: i64 = 0;
 recursive fn AndroidMediaPlayerWrapper__sget_NULL_ANDROID_MEDIA_PLAYER_WRAPPER() -> i64 { AndroidMediaPlayerWrapper__clinit(); return AndroidMediaPlayerWrapper__sv_NULL_ANDROID_MEDIA_PLAYER_WRAPPER; }
 recursive fn AndroidMediaPlayerWrapper__sset_NULL_ANDROID_MEDIA_PLAYER_WRAPPER(v: i64) -> i64 { AndroidMediaPlayerWrapper__clinit(); if jexc != 0 { return 0; } AndroidMediaPlayerWrapper__sv_NULL_ANDROID_MEDIA_PLAYER_WRAPPER = v; return v; }
 recursive fn AndroidMediaPlayerWrapper__clinit() -> i64 {
-    if jexc != 0 || AndroidMediaPlayerWrapper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidMediaPlayerWrapper__sinit == 2 { return jr_noClassDef("AndroidMediaPlayerWrapper"); }
+    if AndroidMediaPlayerWrapper__sinit != 0 { return 0; }
     AndroidMediaPlayerWrapper__sinit = 1;
+    AndroidMediaPlayerWrapper__clinitBody();
+    if jexc != 0 { AndroidMediaPlayerWrapper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidMediaPlayerWrapper__clinitBody() -> i64 {
     BasicPlayer__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AndroidMediaPlayerWrapper__s_createPlayerWrapper_0(); if jexc != 0 { return 0; } AndroidMediaPlayerWrapper__sv_NULL_ANDROID_MEDIA_PLAYER_WRAPPER = jv; }

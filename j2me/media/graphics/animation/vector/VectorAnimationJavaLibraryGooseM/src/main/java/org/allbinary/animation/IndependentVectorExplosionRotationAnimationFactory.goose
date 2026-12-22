@@ -19,8 +19,15 @@
 // jfield IndependentVectorExplosionRotationAnimationFactory framePoints vectorInfo basicColor vectorAnimationFactoryInterface vectorExplosionGenerator
 var IndependentVectorExplosionRotationAnimationFactory__sinit: i64 = 0;
 recursive fn IndependentVectorExplosionRotationAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || IndependentVectorExplosionRotationAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if IndependentVectorExplosionRotationAnimationFactory__sinit == 2 { return jr_noClassDef("IndependentVectorExplosionRotationAnimationFactory"); }
+    if IndependentVectorExplosionRotationAnimationFactory__sinit != 0 { return 0; }
     IndependentVectorExplosionRotationAnimationFactory__sinit = 1;
+    IndependentVectorExplosionRotationAnimationFactory__clinitBody();
+    if jexc != 0 { IndependentVectorExplosionRotationAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn IndependentVectorExplosionRotationAnimationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield BasicTouchButtonCellPositionFactory logUtil commonStrings TOP_RIGHT TOP_LEFT SECOND_FROM_TOP_LEFT SECOND_FROM_TOP_RIGHT TOP_SECOND_FROM_LEFT TOP_SECOND_FROM_RIGHT BOTTOM_RIGHT BOTTOM_SECOND_FROM_RIGHT SECOND_FROM_BOTTOM_RIGHT THIRD_FROM_BOTTOM_RIGHT FOURTH_FROM_BOTTOM_RIGHT SECOND_FROM_BOTTOM_SECOND_FROM_RIGHT SECOND_FROM_BOTTOM_THIRD_FROM_RIGHT SECOND_FROM_BOTTOM_FOURTH_FROM_RIGHT BOTTOM_THIRD_FROM_RIGHT BOTTOM_FOURTH_FROM_RIGHT BOTTOM_SECOND_FROM_LEFT SECOND_FROM_BOTTOM_LEFT THIRD_FROM_BOTTOM_LEFT BOTTOM_LEFT SECOND_FROM_BOTTOM_SECOND_FROM_LEFT
 var BasicTouchButtonCellPositionFactory__sinit: i64 = 0;
 recursive fn BasicTouchButtonCellPositionFactory__clinit() -> i64 {
-    if jexc != 0 || BasicTouchButtonCellPositionFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicTouchButtonCellPositionFactory__sinit == 2 { return jr_noClassDef("BasicTouchButtonCellPositionFactory"); }
+    if BasicTouchButtonCellPositionFactory__sinit != 0 { return 0; }
     BasicTouchButtonCellPositionFactory__sinit = 1;
+    BasicTouchButtonCellPositionFactory__clinitBody();
+    if jexc != 0 { BasicTouchButtonCellPositionFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicTouchButtonCellPositionFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

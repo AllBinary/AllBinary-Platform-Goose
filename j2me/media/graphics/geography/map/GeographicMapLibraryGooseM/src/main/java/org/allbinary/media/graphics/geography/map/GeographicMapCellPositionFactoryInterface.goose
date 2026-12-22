@@ -19,8 +19,15 @@
 // jabstract GeographicMapCellPositionFactoryInterface getInstance_7
 var GeographicMapCellPositionFactoryInterface__sinit: i64 = 0;
 recursive fn GeographicMapCellPositionFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || GeographicMapCellPositionFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeographicMapCellPositionFactoryInterface__sinit == 2 { return jr_noClassDef("GeographicMapCellPositionFactoryInterface"); }
+    if GeographicMapCellPositionFactoryInterface__sinit != 0 { return 0; }
     GeographicMapCellPositionFactoryInterface__sinit = 1;
+    GeographicMapCellPositionFactoryInterface__clinitBody();
+    if jexc != 0 { GeographicMapCellPositionFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeographicMapCellPositionFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

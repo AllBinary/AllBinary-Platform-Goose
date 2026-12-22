@@ -21,8 +21,15 @@
 // jabstract HighScoresFactoryInterface createHighScoresHelper_0
 var HighScoresFactoryInterface__sinit: i64 = 0;
 recursive fn HighScoresFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || HighScoresFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScoresFactoryInterface__sinit == 2 { return jr_noClassDef("HighScoresFactoryInterface"); }
+    if HighScoresFactoryInterface__sinit != 0 { return 0; }
     HighScoresFactoryInterface__sinit = 1;
+    HighScoresFactoryInterface__clinitBody();
+    if jexc != 0 { HighScoresFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScoresFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

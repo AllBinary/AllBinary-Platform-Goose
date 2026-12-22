@@ -18,8 +18,15 @@
 // jinterface MediaInterface
 var MediaInterface__sinit: i64 = 0;
 recursive fn MediaInterface__clinit() -> i64 {
-    if jexc != 0 || MediaInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MediaInterface__sinit == 2 { return jr_noClassDef("MediaInterface"); }
+    if MediaInterface__sinit != 0 { return 0; }
     MediaInterface__sinit = 1;
+    MediaInterface__clinitBody();
+    if jexc != 0 { MediaInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MediaInterface__clinitBody() -> i64 {
     return 0;
 }
 

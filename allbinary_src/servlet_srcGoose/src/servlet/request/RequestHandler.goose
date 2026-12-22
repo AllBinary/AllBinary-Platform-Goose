@@ -19,8 +19,15 @@
 // jfield RequestHandler logUtil
 var RequestHandler__sinit: i64 = 0;
 recursive fn RequestHandler__clinit() -> i64 {
-    if jexc != 0 || RequestHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RequestHandler__sinit == 2 { return jr_noClassDef("RequestHandler"); }
+    if RequestHandler__sinit != 0 { return 0; }
     RequestHandler__sinit = 1;
+    RequestHandler__clinitBody();
+    if jexc != 0 { RequestHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RequestHandler__clinitBody() -> i64 {
     HttpServlet__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -79,25 +86,25 @@ recursive fn RequestHandler__m_processRequest_2__pOO(this: i64, p_request: i64, 
         if jexc != 0 && (jr_catch(jcid_LicensingException)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N68788: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N68809: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N68788) {
+            if jt(jcond_N68809) {
                 jm_put_4__hSOSO(RequestHandler__uget_logUtil(this), jr_str("Servlet LicensingException"), this, jr_str("processRequest()"), l_e);
                 if jexc != 0 { return 0; }
             }
-            jm_sendRedirect_1__hU(l_response, jgetf_LICENSEERRORPAGE(jgetf_URLGLOBALS(jgetf_globals(RequestHandler__uget_abcs(this)))));
+            jm_sendRedirect_1__hU(l_response, URLGLOBALS__sget_LICENSEERRORPAGE());
             if jexc != 0 { return 0; }
         }
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N68999: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N69004: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N68999) {
+            if jt(jcond_N69004) {
                 jm_put_4__hSOSO(RequestHandler__uget_logUtil(this), jr_str("Servlet Exception"), this, jr_str("processRequest()"), l_e);
                 if jexc != 0 { return 0; }
             }
-            jm_sendRedirect_1__hU(l_response, jgetf_ERRORPAGE(jgetf_URLGLOBALS(jgetf_globals(RequestHandler__uget_abcs(this)))));
+            jm_sendRedirect_1__hU(l_response, URLGLOBALS__sget_ERRORPAGE());
             if jexc != 0 { return 0; }
         }
         if jexc != 0 { return 0; }

@@ -18,8 +18,15 @@
 // jclass CacheInterfaceFactory extends Object
 var CacheInterfaceFactory__sinit: i64 = 0;
 recursive fn CacheInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || CacheInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CacheInterfaceFactory__sinit == 2 { return jr_noClassDef("CacheInterfaceFactory"); }
+    if CacheInterfaceFactory__sinit != 0 { return 0; }
     CacheInterfaceFactory__sinit = 1;
+    CacheInterfaceFactory__clinitBody();
+    if jexc != 0 { CacheInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CacheInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

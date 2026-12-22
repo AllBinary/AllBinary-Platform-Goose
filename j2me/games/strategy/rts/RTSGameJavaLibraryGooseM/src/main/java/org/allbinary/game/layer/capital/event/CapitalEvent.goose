@@ -18,8 +18,15 @@
 // jfield CapitalEvent value
 var CapitalEvent__sinit: i64 = 0;
 recursive fn CapitalEvent__clinit() -> i64 {
-    if jexc != 0 || CapitalEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CapitalEvent__sinit == 2 { return jr_noClassDef("CapitalEvent"); }
+    if CapitalEvent__sinit != 0 { return 0; }
     CapitalEvent__sinit = 1;
+    CapitalEvent__clinitBody();
+    if jexc != 0 { CapitalEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CapitalEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

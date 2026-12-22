@@ -19,8 +19,15 @@
 // jfield NoCacheWaypoint ownerLayer
 var NoCacheWaypoint__sinit: i64 = 0;
 recursive fn NoCacheWaypoint__clinit() -> i64 {
-    if jexc != 0 || NoCacheWaypoint__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoCacheWaypoint__sinit == 2 { return jr_noClassDef("NoCacheWaypoint"); }
+    if NoCacheWaypoint__sinit != 0 { return 0; }
     NoCacheWaypoint__sinit = 1;
+    NoCacheWaypoint__clinitBody();
+    if jexc != 0 { NoCacheWaypoint__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoCacheWaypoint__clinitBody() -> i64 {
     WaypointBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

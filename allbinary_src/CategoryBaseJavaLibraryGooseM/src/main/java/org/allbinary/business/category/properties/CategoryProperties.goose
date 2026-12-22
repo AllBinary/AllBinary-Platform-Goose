@@ -22,8 +22,15 @@ var CategoryProperties__sv_MAXDEPTH: i64 = 0;
 recursive fn CategoryProperties__sget_MAXDEPTH() -> i64 { CategoryProperties__clinit(); return CategoryProperties__sv_MAXDEPTH; }
 recursive fn CategoryProperties__sset_MAXDEPTH(v: i64) -> i64 { CategoryProperties__clinit(); if jexc != 0 { return 0; } CategoryProperties__sv_MAXDEPTH = v; return v; }
 recursive fn CategoryProperties__clinit() -> i64 {
-    if jexc != 0 || CategoryProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoryProperties__sinit == 2 { return jr_noClassDef("CategoryProperties"); }
+    if CategoryProperties__sinit != 0 { return 0; }
     CategoryProperties__sinit = 1;
+    CategoryProperties__clinitBody();
+    if jexc != 0 { CategoryProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoryProperties__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     CategoryProperties__sv_MAXDEPTH = 100;
@@ -121,19 +128,19 @@ recursive fn CategoryProperties__m_getPath_1__pO(this: i64, p_categoryHierarchyI
         if jexc != 0 { return 0; }
         var l_nextParentCategoryInterface: i64 = jm_getParent_0(l_categoryHierarchyInterface);
         if jexc != 0 { return 0; }
-        let jcond_N73112: i64 = jb(this != jm_getProperties_0(l_nextParentCategoryInterface));
+        let jcond_N73134: i64 = jb(this != jm_getProperties_0(l_nextParentCategoryInterface));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73112) {
+        if jt(jcond_N73134) {
             var l_depthIndex: i64 = 0;
             while jt(jb(l_nextParentCategoryInterface != 0)) {
-                let jcond_N73187: i64 = jm_isRealRoot_0(jm_getProperties_0(l_nextParentCategoryInterface));
+                let jcond_N73209: i64 = jm_isRealRoot_0(jm_getProperties_0(l_nextParentCategoryInterface));
                 if jexc != 0 { break; }
-                if jt(jcond_N73187) {
+                if jt(jcond_N73209) {
                     break;
                 }
-                let jcond_N73234: i64 = jm_isRoot_0(jm_getProperties_0(l_nextParentCategoryInterface));
+                let jcond_N73256: i64 = jm_isRoot_0(jm_getProperties_0(l_nextParentCategoryInterface));
                 if jexc != 0 { break; }
-                if jt(jcond_N73234) {
+                if jt(jcond_N73256) {
                     jm_addAt_2__hIS(l_list, 0, jm_toString_0(jm_getPath_0(l_nextParentCategoryInterface)));
                     if jexc != 0 { break; }
                 } else {
@@ -142,9 +149,9 @@ recursive fn CategoryProperties__m_getPath_1__pO(this: i64, p_categoryHierarchyI
                     jm_addAt_2__hIS(l_list, 0, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData)), jm_getValue_0(jm_getProperties_0(l_nextParentCategoryInterface)))));
                     if jexc != 0 { break; }
                 }
-                let jcond_N73524: i64 = jb(l_nextParentCategoryInterface == jm_getParent_0(jm_getHierarchy_0(l_nextParentCategoryInterface)));
+                let jcond_N73546: i64 = jb(l_nextParentCategoryInterface == jm_getParent_0(jm_getHierarchy_0(l_nextParentCategoryInterface)));
                 if jexc != 0 { break; }
-                if jt(jcond_N73524) {
+                if jt(jcond_N73546) {
                     break;
                 }
                 jasg(l_nextParentCategoryInterface, jm_getParent_0(jm_getHierarchy_0(l_nextParentCategoryInterface)));
@@ -165,12 +172,12 @@ recursive fn CategoryProperties__m_getPath_1__pO(this: i64, p_categoryHierarchyI
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73935 = true;
+            var jfirst_N73957 = true;
             loop {
-                if !jfirst_N73935 {
+                if !jfirst_N73957 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73935 = false;
+                jfirst_N73957 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_append_1__hS(l_pathStringBuffer, jm_get_1__hI(l_list, l_index));
             if jexc != 0 { break; }
@@ -179,9 +186,9 @@ recursive fn CategoryProperties__m_getPath_1__pO(this: i64, p_categoryHierarchyI
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData));
         if jexc != 0 { return 0; }
-        let jcond_N74134: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N74156: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74134) {
+        if jt(jcond_N74156) {
             jm_putF_3__hSOS(CategoryProperties__uget_logUtil(this), jr_concat(jr_str("path = "), jm_toString_0(l_pathStringBuffer)), this, jr_str("getPath"));
             if jexc != 0 { return 0; }
         }
@@ -208,9 +215,9 @@ recursive fn CategoryProperties__m_setValue_1__pS(this: i64, p_value: i64) -> i6
 recursive fn CategoryProperties__m_isValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_returnBoolean: i64 = Boolean__s_valueOf_1(0);
-        let jcond_N74719: i64 = jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), CategoryProperties__uget_category(this), 1, AbSqlData__sget_MAXSTRING());
+        let jcond_N74741: i64 = jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), CategoryProperties__uget_category(this), 1, AbSqlData__sget_MAXSTRING());
         if jexc != 0 { return 0; }
-        if jt(jcond_N74719) {
+        if jt(jcond_N74741) {
             l_returnBoolean = Boolean__s_valueOf_1(1);
         }
         return l_returnBoolean;

@@ -19,8 +19,15 @@
 // jfield WorkAreaJTreeJPanel logUtil commonStrings rootTreeNode workAreaJTree highlightedBasicArrayList copyJMenuItem deleteJMenuItem itemJPopupMenu itemJScrollPane1 rotateJMenuItem workAreaPropertiesJPanel
 var WorkAreaJTreeJPanel__sinit: i64 = 0;
 recursive fn WorkAreaJTreeJPanel__clinit() -> i64 {
-    if jexc != 0 || WorkAreaJTreeJPanel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkAreaJTreeJPanel__sinit == 2 { return jr_noClassDef("WorkAreaJTreeJPanel"); }
+    if WorkAreaJTreeJPanel__sinit != 0 { return 0; }
     WorkAreaJTreeJPanel__sinit = 1;
+    WorkAreaJTreeJPanel__clinitBody();
+    if jexc != 0 { WorkAreaJTreeJPanel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkAreaJTreeJPanel__clinitBody() -> i64 {
     JPanel__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -74,7 +81,7 @@ recursive fn WorkAreaJTreeJPanel__m_updateTree_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_removeAll_0(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this), WorkAreaJTreeJPanel__uget_workAreaJTree(this));
+        jm_add_1__hO__xComponent(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this), WorkAreaJTreeJPanel__uget_workAreaJTree(this));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -86,14 +93,14 @@ recursive fn WorkAreaJTreeJPanel__m_getNode_1__pA(this: i64, p_treePathArray: i6
         if jt(jb(l_treePathArray != 0)) {
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N73847 = true;
+                var jfirst_N73848 = true;
                 loop {
-                    if !jfirst_N73847 {
+                    if !jfirst_N73848 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N73847 = false;
-                    let jcond_N73927: i64 = jb(l_index < jr_alen(l_treePathArray)); if jexc != 0 || !jt(jcond_N73927) { break; }
-                jm_add_1__hO(l_basicArrayList, jm_getNode_1__hO(this, jr_aget(l_treePathArray, l_index)));
+                    jfirst_N73848 = false;
+                    let jcond_N73929: i64 = jb(l_index < jr_alen(l_treePathArray)); if jexc != 0 || !jt(jcond_N73929) { break; }
+                jm_add_1__hO(l_basicArrayList, jm_getNode_1__hO__xTreePath(this, jr_aget(l_treePathArray, l_index)));
                 if jexc != 0 { break; }
                 }
             }
@@ -125,12 +132,12 @@ recursive fn WorkAreaJTreeJPanel__m_deselectAll_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74471 = true;
+            var jfirst_N74473 = true;
             loop {
-                if !jfirst_N74471 {
+                if !jfirst_N74473 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74471 = false;
+                jfirst_N74473 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_node: i64 = jm_get_1__hI(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this), l_index);
             if jexc != 0 { break; }
@@ -169,12 +176,12 @@ recursive fn WorkAreaJTreeJPanel__m_removeCanvas_1__pO(this: i64, p_node: i64) -
 recursive fn WorkAreaJTreeJPanel__m_remove_1__pO(this: i64, p_treePath: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_treePath: i64 = p_treePath;
-        var l_node: i64 = jm_getNode_1__hO(this, l_treePath);
+        var l_node: i64 = jm_getNode_1__hO__xTreePath(this, l_treePath);
         if jexc != 0 { return 0; }
         if jt(jb(l_node != 0)) {
-            let jcond_N75398: i64 = jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel));
+            let jcond_N75401: i64 = jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75398) {
+            if jt(jcond_N75401) {
                 jm_removeCanvas_1__hO(this, l_node);
                 if jexc != 0 { return 0; }
             } else {
@@ -184,7 +191,7 @@ recursive fn WorkAreaJTreeJPanel__m_remove_1__pO(this: i64, p_treePath: i64) -> 
         }
         var l_parent: i64 = jm_getParent_0(l_node);
         if jexc != 0 { return 0; }
-        jm_remove_1__hO(l_parent, l_node);
+        jm_remove_1__hO__xMutableTreeNode(l_parent, l_node);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -205,12 +212,12 @@ recursive fn WorkAreaJTreeJPanel__m_copy_0(this: i64) -> i64 {
 recursive fn WorkAreaJTreeJPanel__m_copy_1__pO(this: i64, p_treePath: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_treePath: i64 = p_treePath;
-        var l_node: i64 = jm_getNode_1__hO(this, l_treePath);
+        var l_node: i64 = jm_getNode_1__hO__xTreePath(this, l_treePath);
         if jexc != 0 { return 0; }
         if jt(jb(l_node != 0)) {
-            let jcond_N75925: i64 = jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel));
+            let jcond_N75930: i64 = jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75925) {
+            if jt(jcond_N75930) {
                 MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_DUPLICATE(), l_node)));
                 if jexc != 0 { return 0; }
             } else {
@@ -224,12 +231,12 @@ recursive fn WorkAreaJTreeJPanel__m_rotate_2__pOD(this: i64, p_treePath: i64, p_
     if jexc != 0 { return 0; }
     var l_treePath: i64 = p_treePath;
     var l_angle: i64 = p_angle;
-        var l_node: i64 = jm_getNode_1__hO(this, l_treePath);
+        var l_node: i64 = jm_getNode_1__hO__xTreePath(this, l_treePath);
         if jexc != 0 { return 0; }
         if jt(jb(l_node != 0)) {
-            let jcond_N76325: i64 = jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel));
+            let jcond_N76331: i64 = jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76325) {
+            if jt(jcond_N76331) {
                 MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_3(MyCanvasEventService__sget_ROTATE(), l_angle, l_node)));
                 if jexc != 0 { return 0; }
             } else {
@@ -279,19 +286,19 @@ recursive fn WorkAreaJTreeJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(WorkAreaJTreeJPanel__uget_deleteJMenuItem(this), WorkAreaJTreeJPanel_3__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), WorkAreaJTreeJPanel__uget_deleteJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), WorkAreaJTreeJPanel__uget_deleteJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(WorkAreaJTreeJPanel__uget_copyJMenuItem(this), jr_str("Copy"));
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(WorkAreaJTreeJPanel__uget_copyJMenuItem(this), WorkAreaJTreeJPanel_4__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), WorkAreaJTreeJPanel__uget_copyJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), WorkAreaJTreeJPanel__uget_copyJMenuItem(this));
         if jexc != 0 { return 0; }
         jm_setText_1__hS(WorkAreaJTreeJPanel__uget_rotateJMenuItem(this), jr_str("Rotate 45*"));
         if jexc != 0 { return 0; }
         jm_addMouseListener_1__hO(WorkAreaJTreeJPanel__uget_rotateJMenuItem(this), WorkAreaJTreeJPanel_5__new_1(this));
         if jexc != 0 { return 0; }
-        jm_add_1__hO(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), WorkAreaJTreeJPanel__uget_rotateJMenuItem(this));
+        jm_add_1__hO__xJMenuItem(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), WorkAreaJTreeJPanel__uget_rotateJMenuItem(this));
         if jexc != 0 { return 0; }
         WorkAreaJTreeJPanel__u_setLayout_1__hO(this, GridLayout__new_2(1, 1));
         if jexc != 0 { return 0; }
@@ -301,7 +308,7 @@ recursive fn WorkAreaJTreeJPanel__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setViewportView_1__hO(WorkAreaJTreeJPanel__uget_itemJScrollPane1(this), WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this));
         if jexc != 0 { return 0; }
-        WorkAreaJTreeJPanel__u_add_1__hO(this, WorkAreaJTreeJPanel__uget_itemJScrollPane1(this));
+        WorkAreaJTreeJPanel__u_add_1__hO__xComponent(this, WorkAreaJTreeJPanel__uget_itemJScrollPane1(this));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -336,28 +343,28 @@ recursive fn WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO(this: i64, p
         loop {
             var l_selectedTreePathArray: i64 = jm_getSelectionPaths_0(WorkAreaJTreeJPanel__uget_workAreaJTree(this));
             if jexc != 0 { break; }
-            var l_list: i64 = jm_getNode_1__hA(this, l_selectedTreePathArray);
+            var l_list: i64 = jm_getNode_1__hA__xTreePathA(this, l_selectedTreePathArray);
             if jexc != 0 { break; }
-            let jcond_N78715: i64 = jb(jm_size_0(l_list) > 0);
+            let jcond_N78726: i64 = jb(jm_size_0(l_list) > 0);
             if jexc != 0 { break; }
-            if jt(jcond_N78715) {
-                let jcond_N78754: i64 = jb(((jm_getModifiers_0(l_evt) & jgetf_BUTTON3_MASK(l_evt))) == jgetf_BUTTON3_MASK(l_evt));
+            if jt(jcond_N78726) {
+                let jcond_N78765: i64 = jb(((jm_getModifiers_0(l_evt) & jgetf_BUTTON3_MASK(l_evt))) == jgetf_BUTTON3_MASK(l_evt));
                 if jexc != 0 { break; }
-                if jt(jcond_N78754) {
+                if jt(jcond_N78765) {
                     if true {
                         var l_index: i64 = 0;
-                        var jfirst_N78839 = true;
+                        var jfirst_N78850 = true;
                         loop {
-                            if !jfirst_N78839 {
+                            if !jfirst_N78850 {
                                 l_index = ji(l_index + 1);
                             }
-                            jfirst_N78839 = false;
-                            let jcond_N79122: i64 = jb(l_index < jr_alen(l_selectedTreePathArray)); if jexc != 0 || !jt(jcond_N79122) { break; }
+                            jfirst_N78850 = false;
+                            let jcond_N79133: i64 = jb(l_index < jr_alen(l_selectedTreePathArray)); if jexc != 0 || !jt(jcond_N79133) { break; }
                         var l_defaultMutableTreeNode: i64 = jm_get_1__hI(l_list, l_index);
                         if jexc != 0 { break; }
-                        let jcond_N78923: i64 = jb(jisa(jclass(jm_getUserObject_0(l_defaultMutableTreeNode)), jcid_CanvasTreeLabel));
+                        let jcond_N78934: i64 = jb(jisa(jclass(jm_getUserObject_0(l_defaultMutableTreeNode)), jcid_CanvasTreeLabel));
                         if jexc != 0 { break; }
-                        if jt(jcond_N78923) {
+                        if jt(jcond_N78934) {
                             jm_show_3__hOII(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), this, jm_getX_0(l_evt), jm_getY_0(l_evt));
                             if jexc != 0 { break; }
                         } else {
@@ -368,25 +375,25 @@ recursive fn WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO(this: i64, p
                     }
                     if jexc != 0 { break; }
                 }
-                let jcond_N79208: i64 = jb(((jm_getModifiers_0(l_evt) & jgetf_BUTTON1_MASK(l_evt))) == jgetf_BUTTON1_MASK(l_evt));
+                let jcond_N79219: i64 = jb(((jm_getModifiers_0(l_evt) & jgetf_BUTTON1_MASK(l_evt))) == jgetf_BUTTON1_MASK(l_evt));
                 if jexc != 0 { break; }
-                if jt(jcond_N79208) {
+                if jt(jcond_N79219) {
                     jm_deselectAll_0(this);
                     if jexc != 0 { break; }
                     if true {
                         var l_index: i64 = 0;
-                        var jfirst_N79311 = true;
+                        var jfirst_N79322 = true;
                         loop {
-                            if !jfirst_N79311 {
+                            if !jfirst_N79322 {
                                 l_index = ji(l_index + 1);
                             }
-                            jfirst_N79311 = false;
-                            let jcond_N79581: i64 = jb(l_index < jr_alen(l_selectedTreePathArray)); if jexc != 0 || !jt(jcond_N79581) { break; }
+                            jfirst_N79322 = false;
+                            let jcond_N79592: i64 = jb(l_index < jr_alen(l_selectedTreePathArray)); if jexc != 0 || !jt(jcond_N79592) { break; }
                         var l_defaultMutableTreeNode: i64 = jm_get_1__hI(l_list, l_index);
                         if jexc != 0 { break; }
-                        let jcond_N79395: i64 = jb(jisa(jclass(jm_getUserObject_0(l_defaultMutableTreeNode)), jcid_CanvasTreeLabel));
+                        let jcond_N79406: i64 = jb(jisa(jclass(jm_getUserObject_0(l_defaultMutableTreeNode)), jcid_CanvasTreeLabel));
                         if jexc != 0 { break; }
-                        if jt(jcond_N79395) {
+                        if jt(jcond_N79406) {
                             MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_SELECT(), l_defaultMutableTreeNode)));
                             if jexc != 0 { break; }
                         } else {
@@ -444,16 +451,16 @@ recursive fn WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO(this: i64,
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N80228 = true;
+                var jfirst_N80239 = true;
                 loop {
-                    if !jfirst_N80228 {
+                    if !jfirst_N80239 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N80228 = false;
-                    let jcond_N80378: i64 = jb(l_index < jr_alen(l_selectedTreePathArray)); if jexc != 0 || !jt(jcond_N80378) { break; }
+                    jfirst_N80239 = false;
+                    let jcond_N80390: i64 = jb(l_index < jr_alen(l_selectedTreePathArray)); if jexc != 0 || !jt(jcond_N80390) { break; }
                 var l_treePath: i64 = jr_aget(l_selectedTreePathArray, l_index);
                 if jexc != 0 { break; }
-                jm_remove_1__hO(this, l_treePath);
+                jm_remove_1__hO__xTreePath(this, l_treePath);
                 if jexc != 0 { break; }
                 jm_updateTree_0(this);
                 if jexc != 0 { break; }

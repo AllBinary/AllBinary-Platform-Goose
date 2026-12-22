@@ -19,8 +19,15 @@
 // jfield TerrainPatrolAI terrainEventListener DOWN CLIFF
 var TerrainPatrolAI__sinit: i64 = 0;
 recursive fn TerrainPatrolAI__clinit() -> i64 {
-    if jexc != 0 || TerrainPatrolAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TerrainPatrolAI__sinit == 2 { return jr_noClassDef("TerrainPatrolAI"); }
+    if TerrainPatrolAI__sinit != 0 { return 0; }
     TerrainPatrolAI__sinit = 1;
+    TerrainPatrolAI__clinitBody();
+    if jexc != 0 { TerrainPatrolAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TerrainPatrolAI__clinitBody() -> i64 {
     PacePatrolAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

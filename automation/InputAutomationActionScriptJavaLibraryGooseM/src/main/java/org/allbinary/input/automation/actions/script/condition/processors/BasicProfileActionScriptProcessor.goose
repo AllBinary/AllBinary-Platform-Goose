@@ -18,8 +18,15 @@
 // jclass BasicProfileActionScriptProcessor extends ProfileActionScriptItem implements ProfileActionScriptProcessorInterface
 var BasicProfileActionScriptProcessor__sinit: i64 = 0;
 recursive fn BasicProfileActionScriptProcessor__clinit() -> i64 {
-    if jexc != 0 || BasicProfileActionScriptProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicProfileActionScriptProcessor__sinit == 2 { return jr_noClassDef("BasicProfileActionScriptProcessor"); }
+    if BasicProfileActionScriptProcessor__sinit != 0 { return 0; }
     BasicProfileActionScriptProcessor__sinit = 1;
+    BasicProfileActionScriptProcessor__clinitBody();
+    if jexc != 0 { BasicProfileActionScriptProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicProfileActionScriptProcessor__clinitBody() -> i64 {
     ProfileActionScriptItem__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -67,12 +74,12 @@ recursive fn BasicProfileActionScriptProcessor__m_actionPerformed_1__pO(this: i6
     var l_actionEvent: i64 = p_actionEvent;
         ProfileActionScriptItem__m_actionPerformed_1__hO(this, l_actionEvent);
         if jexc != 0 { return 0; }
-        let jcond_N68938: i64 = jb(jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptProcessor__uget_DELETE(this)) == 0);
+        let jcond_N68938: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptProcessor__uget_DELETE(this)) == 0);
         if jexc != 0 { return 0; }
         if jt(jcond_N68938) {
-            let jcond_N68999: i64 = jb(jisa(jclass(jm_getParent_0(this)), jcid_ProfileActionScriptConditionInterface));
+            let jcond_N69000: i64 = jb(jisa(jclass(jm_getParent_0(this)), jcid_ProfileActionScriptConditionInterface));
             if jexc != 0 { return 0; }
-            if jt(jcond_N68999) {
+            if jt(jcond_N69000) {
                 var l_profileActionScriptConditionInterface: i64 = jm_getParent_0(this);
                 if jexc != 0 { return 0; }
                 jm_removeProcessor_1__hO(l_profileActionScriptConditionInterface, this);

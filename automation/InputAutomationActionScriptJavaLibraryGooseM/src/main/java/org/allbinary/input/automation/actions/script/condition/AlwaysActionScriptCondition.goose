@@ -22,8 +22,15 @@ var AlwaysActionScriptCondition__sv_NAME: i64 = 0;
 recursive fn AlwaysActionScriptCondition__sget_NAME() -> i64 { AlwaysActionScriptCondition__clinit(); return AlwaysActionScriptCondition__sv_NAME; }
 recursive fn AlwaysActionScriptCondition__sset_NAME(v: i64) -> i64 { AlwaysActionScriptCondition__clinit(); if jexc != 0 { return 0; } AlwaysActionScriptCondition__sv_NAME = v; return v; }
 recursive fn AlwaysActionScriptCondition__clinit() -> i64 {
-    if jexc != 0 || AlwaysActionScriptCondition__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AlwaysActionScriptCondition__sinit == 2 { return jr_noClassDef("AlwaysActionScriptCondition"); }
+    if AlwaysActionScriptCondition__sinit != 0 { return 0; }
     AlwaysActionScriptCondition__sinit = 1;
+    AlwaysActionScriptCondition__clinitBody();
+    if jexc != 0 { AlwaysActionScriptCondition__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AlwaysActionScriptCondition__clinitBody() -> i64 {
     BasicProfileActionScriptCondition__clinit();
     if jexc != 0 { return 0; }
     AlwaysActionScriptCondition__sv_NAME = jr_str("Always On/Off");
@@ -48,18 +55,18 @@ recursive fn AlwaysActionScriptCondition__init_1(this: i64, p_node: i64) -> i64 
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N71558 = true;
+                var jfirst_N71580 = true;
                 loop {
-                    if !jfirst_N71558 {
+                    if !jfirst_N71580 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71558 = false;
-                    let jcond_N71856: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N71856) { break; }
+                    jfirst_N71580 = false;
+                    let jcond_N71879: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N71879) { break; }
                 var l_childNode: i64 = jm_item_1__hI(l_nodeList, l_index);
                 if jexc != 0 { break; }
-                let jcond_N71628: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), AlwaysActionScriptConditionData__sget_IS_ON()) == 0);
+                let jcond_N71650: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_childNode), AlwaysActionScriptConditionData__sget_IS_ON()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N71628) {
+                if jt(jcond_N71650) {
                     var l_booleanString: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
                     if jexc != 0 { break; }
                     jm_setIsOn_1__hZ(this, jm_booleanValue_0(Boolean__new_1(l_booleanString)));
@@ -144,7 +151,7 @@ recursive fn AlwaysActionScriptCondition__m_toXmlNode_1__pO(this: i64, p_documen
     var l_document: i64 = p_document;
         var l_node: i64 = BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this, l_document);
         if jexc != 0 { return 0; }
-        jm_appendChild_1__hO(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, AlwaysActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)));
+        jm_appendChild_1__hO(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, AlwaysActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)));
         if jexc != 0 { return 0; }
         return l_node;
     return 0;
@@ -152,9 +159,9 @@ recursive fn AlwaysActionScriptCondition__m_toXmlNode_1__pO(this: i64, p_documen
 recursive fn AlwaysActionScriptCondition__m_shouldProcess_1__pO(this: i64, p_frame: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_frame: i64 = p_frame;
-        let jcond_N72808: i64 = jm_isIsOn_0(this);
+        let jcond_N72832: i64 = jm_isIsOn_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N72808) {
+        if jt(jcond_N72832) {
             return BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this, l_frame);
         }
         return 0;

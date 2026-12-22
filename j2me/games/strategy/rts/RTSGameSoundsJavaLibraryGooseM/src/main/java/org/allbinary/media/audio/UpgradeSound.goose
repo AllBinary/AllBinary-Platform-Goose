@@ -20,8 +20,15 @@ var UpgradeSound__sv_soundInterface: i64 = 0;
 recursive fn UpgradeSound__sget_soundInterface() -> i64 { UpgradeSound__clinit(); return UpgradeSound__sv_soundInterface; }
 recursive fn UpgradeSound__sset_soundInterface(v: i64) -> i64 { UpgradeSound__clinit(); if jexc != 0 { return 0; } UpgradeSound__sv_soundInterface = v; return v; }
 recursive fn UpgradeSound__clinit() -> i64 {
-    if jexc != 0 || UpgradeSound__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UpgradeSound__sinit == 2 { return jr_noClassDef("UpgradeSound"); }
+    if UpgradeSound__sinit != 0 { return 0; }
     UpgradeSound__sinit = 1;
+    UpgradeSound__clinitBody();
+    if jexc != 0 { UpgradeSound__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UpgradeSound__clinitBody() -> i64 {
     CompositeSound__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = UpgradeSound__new_0(); if jexc != 0 { return 0; } UpgradeSound__sv_soundInterface = jv; }

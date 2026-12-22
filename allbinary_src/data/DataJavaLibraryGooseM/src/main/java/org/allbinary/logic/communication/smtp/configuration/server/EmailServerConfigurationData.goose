@@ -30,8 +30,15 @@ var EmailServerConfigurationData__sv_PASSWORD: i64 = 0;
 recursive fn EmailServerConfigurationData__sget_PASSWORD() -> i64 { EmailServerConfigurationData__clinit(); return EmailServerConfigurationData__sv_PASSWORD; }
 recursive fn EmailServerConfigurationData__sset_PASSWORD(v: i64) -> i64 { EmailServerConfigurationData__clinit(); if jexc != 0 { return 0; } EmailServerConfigurationData__sv_PASSWORD = v; return v; }
 recursive fn EmailServerConfigurationData__clinit() -> i64 {
-    if jexc != 0 || EmailServerConfigurationData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EmailServerConfigurationData__sinit == 2 { return jr_noClassDef("EmailServerConfigurationData"); }
+    if EmailServerConfigurationData__sinit != 0 { return 0; }
     EmailServerConfigurationData__sinit = 1;
+    EmailServerConfigurationData__clinitBody();
+    if jexc != 0 { EmailServerConfigurationData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EmailServerConfigurationData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     EmailServerConfigurationData__sv_NAME = jr_str("EMAIL_SERVER_CONFIGURATION_NAME");

@@ -19,8 +19,15 @@
 // jabstract LayerPositionFinderInterface getLayerInterface_1
 var LayerPositionFinderInterface__sinit: i64 = 0;
 recursive fn LayerPositionFinderInterface__clinit() -> i64 {
-    if jexc != 0 || LayerPositionFinderInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerPositionFinderInterface__sinit == 2 { return jr_noClassDef("LayerPositionFinderInterface"); }
+    if LayerPositionFinderInterface__sinit != 0 { return 0; }
     LayerPositionFinderInterface__sinit = 1;
+    LayerPositionFinderInterface__clinitBody();
+    if jexc != 0 { LayerPositionFinderInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerPositionFinderInterface__clinitBody() -> i64 {
     return 0;
 }
 

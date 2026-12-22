@@ -5,8 +5,15 @@
 // jfield ABCustomImageItem yOffset
 var ABCustomImageItem__sinit: i64 = 0;
 recursive fn ABCustomImageItem__clinit() -> i64 {
-    if jexc != 0 || ABCustomImageItem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ABCustomImageItem__sinit == 2 { return jr_noClassDef("ABCustomImageItem"); }
+    if ABCustomImageItem__sinit != 0 { return 0; }
     ABCustomImageItem__sinit = 1;
+    ABCustomImageItem__clinitBody();
+    if jexc != 0 { ABCustomImageItem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ABCustomImageItem__clinitBody() -> i64 {
     ABCustomItem__clinit();
     if jexc != 0 { return 0; }
     return 0;

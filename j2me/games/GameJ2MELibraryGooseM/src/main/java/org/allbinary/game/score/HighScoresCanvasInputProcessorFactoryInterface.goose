@@ -19,8 +19,15 @@
 // jabstract HighScoresCanvasInputProcessorFactoryInterface getInstance_1
 var HighScoresCanvasInputProcessorFactoryInterface__sinit: i64 = 0;
 recursive fn HighScoresCanvasInputProcessorFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || HighScoresCanvasInputProcessorFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScoresCanvasInputProcessorFactoryInterface__sinit == 2 { return jr_noClassDef("HighScoresCanvasInputProcessorFactoryInterface"); }
+    if HighScoresCanvasInputProcessorFactoryInterface__sinit != 0 { return 0; }
     HighScoresCanvasInputProcessorFactoryInterface__sinit = 1;
+    HighScoresCanvasInputProcessorFactoryInterface__clinitBody();
+    if jexc != 0 { HighScoresCanvasInputProcessorFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScoresCanvasInputProcessorFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

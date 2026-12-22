@@ -19,8 +19,15 @@
 // jfield ContextConfigurationView contextConfigurationInterface
 var ContextConfigurationView__sinit: i64 = 0;
 recursive fn ContextConfigurationView__clinit() -> i64 {
-    if jexc != 0 || ContextConfigurationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ContextConfigurationView__sinit == 2 { return jr_noClassDef("ContextConfigurationView"); }
+    if ContextConfigurationView__sinit != 0 { return 0; }
     ContextConfigurationView__sinit = 1;
+    ContextConfigurationView__clinitBody();
+    if jexc != 0 { ContextConfigurationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ContextConfigurationView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

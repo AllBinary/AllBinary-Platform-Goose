@@ -21,8 +21,15 @@ var AllBinaryMediaManager__sv_THIS: i64 = 0;
 recursive fn AllBinaryMediaManager__sget_THIS() -> i64 { AllBinaryMediaManager__clinit(); return AllBinaryMediaManager__sv_THIS; }
 recursive fn AllBinaryMediaManager__sset_THIS(v: i64) -> i64 { AllBinaryMediaManager__clinit(); if jexc != 0 { return 0; } AllBinaryMediaManager__sv_THIS = v; return v; }
 recursive fn AllBinaryMediaManager__clinit() -> i64 {
-    if jexc != 0 || AllBinaryMediaManager__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryMediaManager__sinit == 2 { return jr_noClassDef("AllBinaryMediaManager"); }
+    if AllBinaryMediaManager__sinit != 0 { return 0; }
     AllBinaryMediaManager__sinit = 1;
+    AllBinaryMediaManager__clinitBody();
+    if jexc != 0 { AllBinaryMediaManager__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryMediaManager__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AllBinaryMediaManager__sv_THIS = jr_str("AllBinaryMediaManagerHTML5");

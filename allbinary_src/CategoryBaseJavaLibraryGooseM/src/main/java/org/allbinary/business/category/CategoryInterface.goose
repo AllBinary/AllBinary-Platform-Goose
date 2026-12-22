@@ -32,8 +32,15 @@
 // jabstract CategoryInterface log_0
 var CategoryInterface__sinit: i64 = 0;
 recursive fn CategoryInterface__clinit() -> i64 {
-    if jexc != 0 || CategoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoryInterface__sinit == 2 { return jr_noClassDef("CategoryInterface"); }
+    if CategoryInterface__sinit != 0 { return 0; }
     CategoryInterface__sinit = 1;
+    CategoryInterface__clinitBody();
+    if jexc != 0 { CategoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

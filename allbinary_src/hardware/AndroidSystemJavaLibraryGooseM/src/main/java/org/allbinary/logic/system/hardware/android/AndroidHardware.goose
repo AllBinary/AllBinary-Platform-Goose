@@ -19,8 +19,15 @@
 // jfield AndroidHardware logUtil commonStrings componentInterfaceVector PROC_BUS_INPUT_DIRECTORY DEVICES MINHARDWARE
 var AndroidHardware__sinit: i64 = 0;
 recursive fn AndroidHardware__clinit() -> i64 {
-    if jexc != 0 || AndroidHardware__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidHardware__sinit == 2 { return jr_noClassDef("AndroidHardware"); }
+    if AndroidHardware__sinit != 0 { return 0; }
     AndroidHardware__sinit = 1;
+    AndroidHardware__clinitBody();
+    if jexc != 0 { AndroidHardware__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidHardware__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -83,13 +90,13 @@ recursive fn AndroidHardware__m_init_1__pS(this: i64, p_filePath: i64) -> i64 {
         break;
         }
         if true {
-            let jsave_N70026 = jexc;
+            let jsave_N70048 = jexc;
             jexc = 0;
             if jt(jb(l_lineNumberReader != 0)) {
                 jm_close_0(l_lineNumberReader);
                 if jexc != 0 { return 0; }
             }
-            if jexc == 0 { jexc = jsave_N70026; }
+            if jexc == 0 { jexc = jsave_N70048; }
         }
         if jexc != 0 { return 0; }
     return 0;
@@ -110,8 +117,10 @@ recursive fn AndroidHardware__m_get_1__pS(this: i64, p_filePath: i64) -> i64 {
         while jt(jb(l_nextLine != 0)) {
             jasg(l_nextLine, jm_readLine_0(l_lineNumberReader));
             if jexc != 0 { break; }
-            jm_add_1__hO(AndroidHardware__uget_componentInterfaceVector(this), UnknownHardware__new_1(l_nextLine));
-            if jexc != 0 { break; }
+            if jt(jb(l_nextLine != 0)) {
+                jm_add_1__hO(AndroidHardware__uget_componentInterfaceVector(this), UnknownHardware__new_1(l_nextLine));
+                if jexc != 0 { break; }
+            }
         }
         if jexc != 0 { return 0; }
         return l_lineNumberReader;
@@ -131,12 +140,12 @@ recursive fn AndroidHardware__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71068 = true;
+            var jfirst_N71120 = true;
             loop {
-                if !jfirst_N71068 {
+                if !jfirst_N71120 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71068 = false;
+                jfirst_N71120 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_componentInterface: i64 = jm_get_1__hI(AndroidHardware__uget_componentInterfaceVector(this), l_index);
             if jexc != 0 { break; }

@@ -22,8 +22,15 @@
 // jabstract ThemeInterface getPreviewImagePath_0
 var ThemeInterface__sinit: i64 = 0;
 recursive fn ThemeInterface__clinit() -> i64 {
-    if jexc != 0 || ThemeInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ThemeInterface__sinit == 2 { return jr_noClassDef("ThemeInterface"); }
+    if ThemeInterface__sinit != 0 { return 0; }
     ThemeInterface__sinit = 1;
+    ThemeInterface__clinitBody();
+    if jexc != 0 { ThemeInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ThemeInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jfield DateRangeOrderHistoryTag logUtil status
 var DateRangeOrderHistoryTag__sinit: i64 = 0;
 recursive fn DateRangeOrderHistoryTag__clinit() -> i64 {
-    if jexc != 0 || DateRangeOrderHistoryTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DateRangeOrderHistoryTag__sinit == 2 { return jr_noClassDef("DateRangeOrderHistoryTag"); }
+    if DateRangeOrderHistoryTag__sinit != 0 { return 0; }
     DateRangeOrderHistoryTag__sinit = 1;
+    DateRangeOrderHistoryTag__clinitBody();
+    if jexc != 0 { DateRangeOrderHistoryTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DateRangeOrderHistoryTag__clinitBody() -> i64 {
     StoreValidationTransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -68,7 +75,7 @@ recursive fn DateRangeOrderHistoryTag__m_doStartTag_0(this: i64) -> i64 {
             let jcond_N69488: i64 = jb(jm_getCommand_0(this) != 0);
             if jexc != 0 { break; }
             if jt(jcond_N69488) {
-                let jcond_N69521: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
+                let jcond_N69521: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N69521) {
                 } else {

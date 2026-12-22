@@ -19,8 +19,15 @@
 // jfield BottomToTopImageAnimation startHeight currentHeight anchor
 var BottomToTopImageAnimation__sinit: i64 = 0;
 recursive fn BottomToTopImageAnimation__clinit() -> i64 {
-    if jexc != 0 || BottomToTopImageAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BottomToTopImageAnimation__sinit == 2 { return jr_noClassDef("BottomToTopImageAnimation"); }
+    if BottomToTopImageAnimation__sinit != 0 { return 0; }
     BottomToTopImageAnimation__sinit = 1;
+    BottomToTopImageAnimation__clinitBody();
+    if jexc != 0 { BottomToTopImageAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BottomToTopImageAnimation__clinitBody() -> i64 {
     ImageSegmentAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

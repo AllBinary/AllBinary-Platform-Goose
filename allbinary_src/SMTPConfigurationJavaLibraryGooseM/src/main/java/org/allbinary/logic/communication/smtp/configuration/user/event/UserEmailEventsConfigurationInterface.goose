@@ -21,8 +21,15 @@
 // jabstract UserEmailEventsConfigurationInterface getEventListener_3
 var UserEmailEventsConfigurationInterface__sinit: i64 = 0;
 recursive fn UserEmailEventsConfigurationInterface__clinit() -> i64 {
-    if jexc != 0 || UserEmailEventsConfigurationInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserEmailEventsConfigurationInterface__sinit == 2 { return jr_noClassDef("UserEmailEventsConfigurationInterface"); }
+    if UserEmailEventsConfigurationInterface__sinit != 0 { return 0; }
     UserEmailEventsConfigurationInterface__sinit = 1;
+    UserEmailEventsConfigurationInterface__clinitBody();
+    if jexc != 0 { UserEmailEventsConfigurationInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserEmailEventsConfigurationInterface__clinitBody() -> i64 {
     return 0;
 }
 

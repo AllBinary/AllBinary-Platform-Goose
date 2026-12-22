@@ -22,8 +22,15 @@ var OrderedObjectArrayPermutationUtil__sv_instance: i64 = 0;
 recursive fn OrderedObjectArrayPermutationUtil__sget_instance() -> i64 { OrderedObjectArrayPermutationUtil__clinit(); return OrderedObjectArrayPermutationUtil__sv_instance; }
 recursive fn OrderedObjectArrayPermutationUtil__sset_instance(v: i64) -> i64 { OrderedObjectArrayPermutationUtil__clinit(); if jexc != 0 { return 0; } OrderedObjectArrayPermutationUtil__sv_instance = v; return v; }
 recursive fn OrderedObjectArrayPermutationUtil__clinit() -> i64 {
-    if jexc != 0 || OrderedObjectArrayPermutationUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderedObjectArrayPermutationUtil__sinit == 2 { return jr_noClassDef("OrderedObjectArrayPermutationUtil"); }
+    if OrderedObjectArrayPermutationUtil__sinit != 0 { return 0; }
     OrderedObjectArrayPermutationUtil__sinit = 1;
+    OrderedObjectArrayPermutationUtil__clinitBody();
+    if jexc != 0 { OrderedObjectArrayPermutationUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderedObjectArrayPermutationUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = OrderedObjectArrayPermutationUtil__new_0(); if jexc != 0 { return 0; } OrderedObjectArrayPermutationUtil__sv_instance = jv; }
@@ -134,12 +141,12 @@ recursive fn OrderedObjectArrayPermutationUtil__m_generate_2__pAO(this: i64, p_d
         if jexc != 0 { return 0; }
         if true {
             var l_count: i64 = 0;
-            var jfirst_N68502 = true;
+            var jfirst_N68504 = true;
             loop {
-                if !jfirst_N68502 {
+                if !jfirst_N68504 {
                     l_count = jladd(l_count, 1);
                 }
-                jfirst_N68502 = false;
+                jfirst_N68504 = false;
                 if !jt(jb(l_count < jlsub(l_iterations, 1))) { break; }
             jm_getNext_1__hA(this, l_data);
             if jexc != 0 { break; }
@@ -161,12 +168,12 @@ recursive fn OrderedObjectArrayPermutationUtil__s_main_1__pA(p_args: i64) -> i64
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N68887 = true;
+            var jfirst_N68890 = true;
             loop {
-                if !jfirst_N68887 {
+                if !jfirst_N68890 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N68887 = false;
+                jfirst_N68890 = false;
                 if !jt(jb(l_i < l_TOTAL)) { break; }
             jr_aset(l_data, l_i, ComparableObject__new_0());
             if jexc != 0 { break; }

@@ -19,8 +19,15 @@
 // jfield InputAutomationServiceConsumer logUtil commonStrings osgiServiceUtil registryName bundleContext osgiServiceVisitorInterface
 var InputAutomationServiceConsumer__sinit: i64 = 0;
 recursive fn InputAutomationServiceConsumer__clinit() -> i64 {
-    if jexc != 0 || InputAutomationServiceConsumer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationServiceConsumer__sinit == 2 { return jr_noClassDef("InputAutomationServiceConsumer"); }
+    if InputAutomationServiceConsumer__sinit != 0 { return 0; }
     InputAutomationServiceConsumer__sinit = 1;
+    InputAutomationServiceConsumer__clinitBody();
+    if jexc != 0 { InputAutomationServiceConsumer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationServiceConsumer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -81,7 +88,7 @@ recursive fn InputAutomationServiceConsumer__m_process_0(this: i64) -> i64 {
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_osgiServiceInterface, jm_get_1__hI(l_vector, l_index));
             if jexc != 0 { break; }
-            let jcond_N68898: i64 = jnot(jm_booleanValue_0(jm_visit_1__hO(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this), l_osgiServiceInterface)));
+            let jcond_N68898: i64 = jnot(jm_booleanValue_0(jm_visit_1__hO__xOSGIServiceInterface(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this), l_osgiServiceInterface)));
             if jexc != 0 { break; }
             if jt(jcond_N68898) {
                 jthrow(Exception__new_1(jr_concat(jr_str("Unable to process service: "), jr_strOf(l_osgiServiceInterface))));

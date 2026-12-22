@@ -20,8 +20,15 @@
 // jabstract UserEmailConfigurationInterface setUserEmailEventsConfigurationInterface_1
 var UserEmailConfigurationInterface__sinit: i64 = 0;
 recursive fn UserEmailConfigurationInterface__clinit() -> i64 {
-    if jexc != 0 || UserEmailConfigurationInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserEmailConfigurationInterface__sinit == 2 { return jr_noClassDef("UserEmailConfigurationInterface"); }
+    if UserEmailConfigurationInterface__sinit != 0 { return 0; }
     UserEmailConfigurationInterface__sinit = 1;
+    UserEmailConfigurationInterface__clinitBody();
+    if jexc != 0 { UserEmailConfigurationInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserEmailConfigurationInterface__clinitBody() -> i64 {
     return 0;
 }
 

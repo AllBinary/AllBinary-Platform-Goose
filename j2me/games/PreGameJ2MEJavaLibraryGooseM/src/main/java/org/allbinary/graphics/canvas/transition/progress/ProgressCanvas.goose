@@ -19,8 +19,15 @@
 // jfield ProgressCanvas hasPainted backgroundBasicColor GAUGE_PAINTABLE maxValue gauge TEXT updateMyFontProcessor myFontProcessor allbinaryMidlet value text background paintable inProgress IN_GAME_PROCESSOR inGameProcessor progressEndListener backgroundLabel START_BACKGROUND ADD_PORTION ADD_EARLY_PORTION
 var ProgressCanvas__sinit: i64 = 0;
 recursive fn ProgressCanvas__clinit() -> i64 {
-    if jexc != 0 || ProgressCanvas__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ProgressCanvas__sinit == 2 { return jr_noClassDef("ProgressCanvas"); }
+    if ProgressCanvas__sinit != 0 { return 0; }
     ProgressCanvas__sinit = 1;
+    ProgressCanvas__clinitBody();
+    if jexc != 0 { ProgressCanvas__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ProgressCanvas__clinitBody() -> i64 {
     RunnableCanvas__clinit();
     if jexc != 0 { return 0; }
     return 0;

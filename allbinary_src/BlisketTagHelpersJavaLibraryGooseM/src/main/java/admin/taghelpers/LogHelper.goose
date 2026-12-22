@@ -19,8 +19,15 @@
 // jfield LogHelper logUtil portion
 var LogHelper__sinit: i64 = 0;
 recursive fn LogHelper__clinit() -> i64 {
-    if jexc != 0 || LogHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogHelper__sinit == 2 { return jr_noClassDef("LogHelper"); }
+    if LogHelper__sinit != 0 { return 0; }
     LogHelper__sinit = 1;
+    LogHelper__clinitBody();
+    if jexc != 0 { LogHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

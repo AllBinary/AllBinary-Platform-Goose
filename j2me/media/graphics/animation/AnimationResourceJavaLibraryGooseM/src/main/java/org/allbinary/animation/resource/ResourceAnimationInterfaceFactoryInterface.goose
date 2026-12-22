@@ -19,8 +19,15 @@
 // jabstract ResourceAnimationInterfaceFactoryInterface getBasicAnimationInterfaceFactoryInstance_1
 var ResourceAnimationInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn ResourceAnimationInterfaceFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || ResourceAnimationInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ResourceAnimationInterfaceFactoryInterface__sinit == 2 { return jr_noClassDef("ResourceAnimationInterfaceFactoryInterface"); }
+    if ResourceAnimationInterfaceFactoryInterface__sinit != 0 { return 0; }
     ResourceAnimationInterfaceFactoryInterface__sinit = 1;
+    ResourceAnimationInterfaceFactoryInterface__clinitBody();
+    if jexc != 0 { ResourceAnimationInterfaceFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ResourceAnimationInterfaceFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

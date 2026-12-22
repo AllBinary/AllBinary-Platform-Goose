@@ -19,8 +19,15 @@
 // jfield DownloadableItem id basicItemId enabled system platform specialName version changes licenseFile file size validTime retries
 var DownloadableItem__sinit: i64 = 0;
 recursive fn DownloadableItem__clinit() -> i64 {
-    if jexc != 0 || DownloadableItem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DownloadableItem__sinit == 2 { return jr_noClassDef("DownloadableItem"); }
+    if DownloadableItem__sinit != 0 { return 0; }
     DownloadableItem__sinit = 1;
+    DownloadableItem__clinitBody();
+    if jexc != 0 { DownloadableItem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DownloadableItem__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -49,9 +56,9 @@ recursive fn DownloadableItem__init_1(this: i64, p_id: i64) -> i64 {
         DownloadableItem__uset_changes(this, l_EMPTY_STRING);
         DownloadableItem__uset_licenseFile(this, l_EMPTY_STRING);
         DownloadableItem__uset_file(this, l_EMPTY_STRING);
-        DownloadableItem__uset_size(this, Long__s_valueOf_1__hI(0));
+        DownloadableItem__uset_size(this, Long__s_valueOf_1__hI__xlong(0));
         if jexc != 0 { return 0; }
-        DownloadableItem__uset_validTime(this, Long__s_valueOf_1__hI(0));
+        DownloadableItem__uset_validTime(this, Long__s_valueOf_1__hI__xlong(0));
         if jexc != 0 { return 0; }
         DownloadableItem__uset_retries(this, l_EMPTY_STRING);
     return 0;
@@ -93,10 +100,10 @@ recursive fn DownloadableItem__init_b_1(this: i64, p_hashMap: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_value: i64 = jm_get_1__hS(l_hashMap, DownloadItemData__sget_SIZE());
         if jexc != 0 { return 0; }
-        let jcond_N72328: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_value));
+        let jcond_N72352: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_value));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72328) {
-            DownloadableItem__uset_size(this, Long__s_valueOf_1__hS(l_value));
+        if jt(jcond_N72352) {
+            DownloadableItem__uset_size(this, Long__s_valueOf_1__hS__xString(l_value));
             if jexc != 0 { return 0; }
         } else {
             DownloadableItem__uset_size(this, Long__new_1(0));
@@ -104,10 +111,10 @@ recursive fn DownloadableItem__init_b_1(this: i64, p_hashMap: i64) -> i64 {
         }
         var l_validTime: i64 = jm_get_1__hS(l_hashMap, DownloadItemData__sget_VALID_TIME());
         if jexc != 0 { return 0; }
-        let jcond_N72577: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_validTime));
+        let jcond_N72602: i64 = jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_validTime));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72577) {
-            DownloadableItem__uset_validTime(this, Long__s_valueOf_1__hS(l_validTime));
+        if jt(jcond_N72602) {
+            DownloadableItem__uset_validTime(this, Long__s_valueOf_1__hS__xString(l_validTime));
             if jexc != 0 { return 0; }
         } else {
             var l_totalYears: i64 = jm_get_1__hS(l_hashMap, DownloadItemData__sget_VALID_TIME_YEARS());

@@ -19,8 +19,15 @@
 // jfield HttpComponentView logUtil abeClientInformation domNodeInterfaceVector transformDocumentInterface NO_TYPE
 var HttpComponentView__sinit: i64 = 0;
 recursive fn HttpComponentView__clinit() -> i64 {
-    if jexc != 0 || HttpComponentView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HttpComponentView__sinit == 2 { return jr_noClassDef("HttpComponentView"); }
+    if HttpComponentView__sinit != 0 { return 0; }
     HttpComponentView__sinit = 1;
+    HttpComponentView__clinitBody();
+    if jexc != 0 { HttpComponentView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HttpComponentView__clinitBody() -> i64 {
     TransformInfoHttpComposite__clinit();
     if jexc != 0 { return 0; }
     return 0;

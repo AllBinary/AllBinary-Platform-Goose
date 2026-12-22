@@ -20,8 +20,15 @@
 // jabstract LogTableEntityInterface insert_1
 var LogTableEntityInterface__sinit: i64 = 0;
 recursive fn LogTableEntityInterface__clinit() -> i64 {
-    if jexc != 0 || LogTableEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogTableEntityInterface__sinit == 2 { return jr_noClassDef("LogTableEntityInterface"); }
+    if LogTableEntityInterface__sinit != 0 { return 0; }
     LogTableEntityInterface__sinit = 1;
+    LogTableEntityInterface__clinitBody();
+    if jexc != 0 { LogTableEntityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogTableEntityInterface__clinitBody() -> i64 {
     return 0;
 }
 

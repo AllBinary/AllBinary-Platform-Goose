@@ -8,8 +8,15 @@ var PaintableForm__sv_NULL_PAINTABLE_FORM: i64 = 0;
 recursive fn PaintableForm__sget_NULL_PAINTABLE_FORM() -> i64 { PaintableForm__clinit(); return PaintableForm__sv_NULL_PAINTABLE_FORM; }
 recursive fn PaintableForm__sset_NULL_PAINTABLE_FORM(v: i64) -> i64 { PaintableForm__clinit(); if jexc != 0 { return 0; } PaintableForm__sv_NULL_PAINTABLE_FORM = v; return v; }
 recursive fn PaintableForm__clinit() -> i64 {
-    if jexc != 0 || PaintableForm__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaintableForm__sinit == 2 { return jr_noClassDef("PaintableForm"); }
+    if PaintableForm__sinit != 0 { return 0; }
     PaintableForm__sinit = 1;
+    PaintableForm__clinitBody();
+    if jexc != 0 { PaintableForm__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaintableForm__clinitBody() -> i64 {
     ABCustomForm__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } PaintableForm__sv_NULL_PAINTABLE_FORM = jv; }

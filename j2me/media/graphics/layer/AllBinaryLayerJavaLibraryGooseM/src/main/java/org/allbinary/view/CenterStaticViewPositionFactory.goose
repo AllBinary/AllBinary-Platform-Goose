@@ -18,8 +18,15 @@
 // jclass CenterStaticViewPositionFactory extends Object
 var CenterStaticViewPositionFactory__sinit: i64 = 0;
 recursive fn CenterStaticViewPositionFactory__clinit() -> i64 {
-    if jexc != 0 || CenterStaticViewPositionFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CenterStaticViewPositionFactory__sinit == 2 { return jr_noClassDef("CenterStaticViewPositionFactory"); }
+    if CenterStaticViewPositionFactory__sinit != 0 { return 0; }
     CenterStaticViewPositionFactory__sinit = 1;
+    CenterStaticViewPositionFactory__clinitBody();
+    if jexc != 0 { CenterStaticViewPositionFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CenterStaticViewPositionFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

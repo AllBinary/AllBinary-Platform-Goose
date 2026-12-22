@@ -18,8 +18,15 @@
 // jclass BasicProbabilityAIDataFactory extends Object
 var BasicProbabilityAIDataFactory__sinit: i64 = 0;
 recursive fn BasicProbabilityAIDataFactory__clinit() -> i64 {
-    if jexc != 0 || BasicProbabilityAIDataFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicProbabilityAIDataFactory__sinit == 2 { return jr_noClassDef("BasicProbabilityAIDataFactory"); }
+    if BasicProbabilityAIDataFactory__sinit != 0 { return 0; }
     BasicProbabilityAIDataFactory__sinit = 1;
+    BasicProbabilityAIDataFactory__clinitBody();
+    if jexc != 0 { BasicProbabilityAIDataFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicProbabilityAIDataFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

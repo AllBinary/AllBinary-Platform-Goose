@@ -25,8 +25,15 @@ var DownGameKeyEventHandler__sv_instanceArray: i64 = 0;
 recursive fn DownGameKeyEventHandler__sget_instanceArray() -> i64 { DownGameKeyEventHandler__clinit(); return DownGameKeyEventHandler__sv_instanceArray; }
 recursive fn DownGameKeyEventHandler__sset_instanceArray(v: i64) -> i64 { DownGameKeyEventHandler__clinit(); if jexc != 0 { return 0; } DownGameKeyEventHandler__sv_instanceArray = v; return v; }
 recursive fn DownGameKeyEventHandler__clinit() -> i64 {
-    if jexc != 0 || DownGameKeyEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DownGameKeyEventHandler__sinit == 2 { return jr_noClassDef("DownGameKeyEventHandler"); }
+    if DownGameKeyEventHandler__sinit != 0 { return 0; }
     DownGameKeyEventHandler__sinit = 1;
+    DownGameKeyEventHandler__clinitBody();
+    if jexc != 0 { DownGameKeyEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DownGameKeyEventHandler__clinitBody() -> i64 {
     DownGameKeyEventHandlerBase__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = DownGameKeyEventHandler__new_0(); if jexc != 0 { return 0; } DownGameKeyEventHandler__sv_instance = jv; }

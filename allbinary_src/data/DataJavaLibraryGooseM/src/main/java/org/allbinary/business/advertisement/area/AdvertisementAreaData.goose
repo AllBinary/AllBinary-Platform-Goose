@@ -22,8 +22,15 @@ var AdvertisementAreaData__sv_instance: i64 = 0;
 recursive fn AdvertisementAreaData__sget_instance() -> i64 { AdvertisementAreaData__clinit(); return AdvertisementAreaData__sv_instance; }
 recursive fn AdvertisementAreaData__sset_instance(v: i64) -> i64 { AdvertisementAreaData__clinit(); if jexc != 0 { return 0; } AdvertisementAreaData__sv_instance = v; return v; }
 recursive fn AdvertisementAreaData__clinit() -> i64 {
-    if jexc != 0 || AdvertisementAreaData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementAreaData__sinit == 2 { return jr_noClassDef("AdvertisementAreaData"); }
+    if AdvertisementAreaData__sinit != 0 { return 0; }
     AdvertisementAreaData__sinit = 1;
+    AdvertisementAreaData__clinitBody();
+    if jexc != 0 { AdvertisementAreaData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementAreaData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AdvertisementAreaData__new_0(); if jexc != 0 { return 0; } AdvertisementAreaData__sv_instance = jv; }

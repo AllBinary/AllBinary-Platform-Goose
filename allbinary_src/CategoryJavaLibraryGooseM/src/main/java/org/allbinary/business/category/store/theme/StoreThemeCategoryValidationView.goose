@@ -18,8 +18,15 @@
 // jclass StoreThemeCategoryValidationView extends StoreThemeCategoryView implements ValidationInterface
 var StoreThemeCategoryValidationView__sinit: i64 = 0;
 recursive fn StoreThemeCategoryValidationView__clinit() -> i64 {
-    if jexc != 0 || StoreThemeCategoryValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreThemeCategoryValidationView__sinit == 2 { return jr_noClassDef("StoreThemeCategoryValidationView"); }
+    if StoreThemeCategoryValidationView__sinit != 0 { return 0; }
     StoreThemeCategoryValidationView__sinit = 1;
+    StoreThemeCategoryValidationView__clinitBody();
+    if jexc != 0 { StoreThemeCategoryValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreThemeCategoryValidationView__clinitBody() -> i64 {
     StoreThemeCategoryView__clinit();
     if jexc != 0 { return 0; }
     return 0;

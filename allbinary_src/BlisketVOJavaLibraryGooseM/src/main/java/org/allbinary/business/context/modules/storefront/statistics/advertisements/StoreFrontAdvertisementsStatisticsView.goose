@@ -19,8 +19,15 @@
 // jfield StoreFrontAdvertisementsStatisticsView storeFrontAdvertisementsStatisticsInterface
 var StoreFrontAdvertisementsStatisticsView__sinit: i64 = 0;
 recursive fn StoreFrontAdvertisementsStatisticsView__clinit() -> i64 {
-    if jexc != 0 || StoreFrontAdvertisementsStatisticsView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontAdvertisementsStatisticsView__sinit == 2 { return jr_noClassDef("StoreFrontAdvertisementsStatisticsView"); }
+    if StoreFrontAdvertisementsStatisticsView__sinit != 0 { return 0; }
     StoreFrontAdvertisementsStatisticsView__sinit = 1;
+    StoreFrontAdvertisementsStatisticsView__clinitBody();
+    if jexc != 0 { StoreFrontAdvertisementsStatisticsView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontAdvertisementsStatisticsView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -51,7 +58,7 @@ recursive fn StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO(this: i64
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMap_0(StoreFrontAdvertisementsStatisticsView__uget_storeFrontAdvertisementsStatisticsInterface(this));
         if jexc != 0 { return 0; }
-        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(StoreFrontAdvertisementsStatisticsData__s_getInstance_0()), l_hashMap);
+        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(StoreFrontAdvertisementsStatisticsData__s_getInstance_0()), l_hashMap);
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

@@ -19,8 +19,15 @@
 // jfield AuthorizationType name
 var AuthorizationType__sinit: i64 = 0;
 recursive fn AuthorizationType__clinit() -> i64 {
-    if jexc != 0 || AuthorizationType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AuthorizationType__sinit == 2 { return jr_noClassDef("AuthorizationType"); }
+    if AuthorizationType__sinit != 0 { return 0; }
     AuthorizationType__sinit = 1;
+    AuthorizationType__clinitBody();
+    if jexc != 0 { AuthorizationType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AuthorizationType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

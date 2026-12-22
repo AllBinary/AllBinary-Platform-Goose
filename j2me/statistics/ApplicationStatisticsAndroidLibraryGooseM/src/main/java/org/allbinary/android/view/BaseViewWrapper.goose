@@ -21,8 +21,15 @@ var BaseViewWrapper__sv_NULL_VIEW_WRAPPER: i64 = 0;
 recursive fn BaseViewWrapper__sget_NULL_VIEW_WRAPPER() -> i64 { BaseViewWrapper__clinit(); return BaseViewWrapper__sv_NULL_VIEW_WRAPPER; }
 recursive fn BaseViewWrapper__sset_NULL_VIEW_WRAPPER(v: i64) -> i64 { BaseViewWrapper__clinit(); if jexc != 0 { return 0; } BaseViewWrapper__sv_NULL_VIEW_WRAPPER = v; return v; }
 recursive fn BaseViewWrapper__clinit() -> i64 {
-    if jexc != 0 || BaseViewWrapper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseViewWrapper__sinit == 2 { return jr_noClassDef("BaseViewWrapper"); }
+    if BaseViewWrapper__sinit != 0 { return 0; }
     BaseViewWrapper__sinit = 1;
+    BaseViewWrapper__clinitBody();
+    if jexc != 0 { BaseViewWrapper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseViewWrapper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BaseViewWrapper__new_0(); if jexc != 0 { return 0; } BaseViewWrapper__sv_NULL_VIEW_WRAPPER = jv; }

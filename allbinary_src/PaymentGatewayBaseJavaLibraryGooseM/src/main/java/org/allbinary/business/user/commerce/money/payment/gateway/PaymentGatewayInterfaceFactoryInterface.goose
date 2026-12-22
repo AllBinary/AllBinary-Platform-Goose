@@ -19,8 +19,15 @@
 // jabstract PaymentGatewayInterfaceFactoryInterface getInstance_1
 var PaymentGatewayInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn PaymentGatewayInterfaceFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || PaymentGatewayInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGatewayInterfaceFactoryInterface__sinit == 2 { return jr_noClassDef("PaymentGatewayInterfaceFactoryInterface"); }
+    if PaymentGatewayInterfaceFactoryInterface__sinit != 0 { return 0; }
     PaymentGatewayInterfaceFactoryInterface__sinit = 1;
+    PaymentGatewayInterfaceFactoryInterface__clinitBody();
+    if jexc != 0 { PaymentGatewayInterfaceFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGatewayInterfaceFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

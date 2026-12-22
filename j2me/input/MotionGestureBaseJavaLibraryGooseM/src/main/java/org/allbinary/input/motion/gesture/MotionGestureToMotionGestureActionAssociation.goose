@@ -19,8 +19,15 @@
 // jfield MotionGestureToMotionGestureActionAssociation list motionGestureAction
 var MotionGestureToMotionGestureActionAssociation__sinit: i64 = 0;
 recursive fn MotionGestureToMotionGestureActionAssociation__clinit() -> i64 {
-    if jexc != 0 || MotionGestureToMotionGestureActionAssociation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionGestureToMotionGestureActionAssociation__sinit == 2 { return jr_noClassDef("MotionGestureToMotionGestureActionAssociation"); }
+    if MotionGestureToMotionGestureActionAssociation__sinit != 0 { return 0; }
     MotionGestureToMotionGestureActionAssociation__sinit = 1;
+    MotionGestureToMotionGestureActionAssociation__clinitBody();
+    if jexc != 0 { MotionGestureToMotionGestureActionAssociation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionGestureToMotionGestureActionAssociation__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

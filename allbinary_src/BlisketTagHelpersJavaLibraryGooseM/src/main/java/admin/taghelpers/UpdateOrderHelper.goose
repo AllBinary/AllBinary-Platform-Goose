@@ -19,8 +19,15 @@
 // jfield UpdateOrderHelper logUtil request entryId orderId userName storeName shipDate orderDate transDate cancelDate status paymentMethod name type expiration number encryption billingName billingStreet billingCity billingState billingCode billingCountry shippingName shippingStreet shippingCity shippingState shippingCode shippingCountry shippingMethodName subTotal shippingCost tax total special userComment userCancelComment storeComment storeCancelComment
 var UpdateOrderHelper__sinit: i64 = 0;
 recursive fn UpdateOrderHelper__clinit() -> i64 {
-    if jexc != 0 || UpdateOrderHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UpdateOrderHelper__sinit == 2 { return jr_noClassDef("UpdateOrderHelper"); }
+    if UpdateOrderHelper__sinit != 0 { return 0; }
     UpdateOrderHelper__sinit = 1;
+    UpdateOrderHelper__clinitBody();
+    if jexc != 0 { UpdateOrderHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UpdateOrderHelper__clinitBody() -> i64 {
     TagHelper__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -212,9 +219,9 @@ recursive fn UpdateOrderHelper__m_update_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_update_2__hOO(OrderHistoryEntityFactory__s_getInstance_0(), l_whereHashMap, l_orderHashMap);
             if jexc != 0 { break; }
-            let jcond_N77408: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77430: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N77408) {
+            if jt(jcond_N77430) {
                 jm_putF_3__hSOS(UpdateOrderHelper__uget_logUtil(this), l_success, this, jr_str("update()"));
                 if jexc != 0 { break; }
             }
@@ -225,9 +232,9 @@ recursive fn UpdateOrderHelper__m_update_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to update order table");
-            let jcond_N77585: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N77607: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N77585) {
+            if jt(jcond_N77607) {
                 jm_put_4__hSOSO(UpdateOrderHelper__uget_logUtil(this), jgetf_EXCEPTION(UpdateOrderHelper__uget_commonStrings(this)), this, jr_str("update()"), l_e);
                 if jexc != 0 { return 0; }
             }

@@ -19,8 +19,15 @@
 // jfield StoreThemeCategory transformInfoInterface themeVector
 var StoreThemeCategory__sinit: i64 = 0;
 recursive fn StoreThemeCategory__clinit() -> i64 {
-    if jexc != 0 || StoreThemeCategory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreThemeCategory__sinit == 2 { return jr_noClassDef("StoreThemeCategory"); }
+    if StoreThemeCategory__sinit != 0 { return 0; }
     StoreThemeCategory__sinit = 1;
+    StoreThemeCategory__clinitBody();
+    if jexc != 0 { StoreThemeCategory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreThemeCategory__clinitBody() -> i64 {
     Category__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -138,18 +145,18 @@ recursive fn StoreThemeCategory__m_addThemes_1__pO(this: i64, p_node: i64) -> i6
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72657 = true;
+            var jfirst_N72679 = true;
             loop {
-                if !jfirst_N72657 {
+                if !jfirst_N72679 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72657 = false;
-                let jcond_N72874: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N72874) { break; }
+                jfirst_N72679 = false;
+                let jcond_N72897: i64 = jb(l_index < jm_getLength_0(l_nodeList)); if jexc != 0 || !jt(jcond_N72897) { break; }
             var l_themeNode: i64 = jm_item_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
-            let jcond_N72727: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_themeNode), jgetf_NAME(ThemeData__s_getInstance_0())) == 0);
+            let jcond_N72749: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_themeNode), jgetf_NAME(ThemeData__s_getInstance_0())) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N72727) {
+            if jt(jcond_N72749) {
                 jm_add_1__hO(StoreThemeCategory__uget_themeVector(this), ThemeValidation__new_b_2(this, l_themeNode));
                 if jexc != 0 { break; }
             }
@@ -172,9 +179,9 @@ recursive fn StoreThemeCategory__m_getThemes_0(this: i64) -> i64 {
 }
 recursive fn StoreThemeCategory__m_isValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N73151: i64 = jnot(jm_booleanValue_0(Category__m_isValid_0(this)));
+        let jcond_N73174: i64 = jnot(jm_booleanValue_0(Category__m_isValid_0(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73151) {
+        if jt(jcond_N73174) {
             return Boolean__s_valueOf_1(0);
         }
         return Boolean__s_valueOf_1(1);

@@ -4,8 +4,15 @@
 // jclass TextFieldItemHelper extends Object
 var TextFieldItemHelper__sinit: i64 = 0;
 recursive fn TextFieldItemHelper__clinit() -> i64 {
-    if jexc != 0 || TextFieldItemHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TextFieldItemHelper__sinit == 2 { return jr_noClassDef("TextFieldItemHelper"); }
+    if TextFieldItemHelper__sinit != 0 { return 0; }
     TextFieldItemHelper__sinit = 1;
+    TextFieldItemHelper__clinitBody();
+    if jexc != 0 { TextFieldItemHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TextFieldItemHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass SolarisOS extends GenericOperatingSystem
 var SolarisOS__sinit: i64 = 0;
 recursive fn SolarisOS__clinit() -> i64 {
-    if jexc != 0 || SolarisOS__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SolarisOS__sinit == 2 { return jr_noClassDef("SolarisOS"); }
+    if SolarisOS__sinit != 0 { return 0; }
     SolarisOS__sinit = 1;
+    SolarisOS__clinitBody();
+    if jexc != 0 { SolarisOS__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SolarisOS__clinitBody() -> i64 {
     GenericOperatingSystem__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jabstract TerrainEventListenerInterface onTerrainEvent_1
 var TerrainEventListenerInterface__sinit: i64 = 0;
 recursive fn TerrainEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || TerrainEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TerrainEventListenerInterface__sinit == 2 { return jr_noClassDef("TerrainEventListenerInterface"); }
+    if TerrainEventListenerInterface__sinit != 0 { return 0; }
     TerrainEventListenerInterface__sinit = 1;
+    TerrainEventListenerInterface__clinitBody();
+    if jexc != 0 { TerrainEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TerrainEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

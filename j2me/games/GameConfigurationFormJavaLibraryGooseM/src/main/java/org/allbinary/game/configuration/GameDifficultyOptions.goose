@@ -19,8 +19,15 @@
 // jfield GameDifficultyOptions meUtil list
 var GameDifficultyOptions__sinit: i64 = 0;
 recursive fn GameDifficultyOptions__clinit() -> i64 {
-    if jexc != 0 || GameDifficultyOptions__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameDifficultyOptions__sinit == 2 { return jr_noClassDef("GameDifficultyOptions"); }
+    if GameDifficultyOptions__sinit != 0 { return 0; }
     GameDifficultyOptions__sinit = 1;
+    GameDifficultyOptions__clinitBody();
+    if jexc != 0 { GameDifficultyOptions__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameDifficultyOptions__clinitBody() -> i64 {
     CommandForm__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -114,13 +121,13 @@ recursive fn GameDifficultyOptions__m_add_3__pOSI(this: i64, p_list: i64, p_name
     var l_option: i64 = p_option;
         var l_choiceGroup: i64 = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option);
         if jexc != 0 { return 0; }
-        let jcond_N79835: i64 = jb(jm_size_0(l_list) > 0);
+        let jcond_N79869: i64 = jb(jm_size_0(l_list) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N79835) {
+        if jt(jcond_N79869) {
             jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1);
             if jexc != 0 { return 0; }
         }
-        jm_appendItem_2__hOO(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup);
+        jm_appendItem_2__hOO__xCommandForm_Item(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -138,12 +145,12 @@ recursive fn GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this: i64, p_list: 
         var l_anyType: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N80335 = true;
+            var jfirst_N80370 = true;
             loop {
-                if !jfirst_N80335 {
+                if !jfirst_N80370 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N80335 = false;
+                jfirst_N80370 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_anyType, jr_aget(jgetf_objectArray(l_list), l_index));
             if jexc != 0 { break; }

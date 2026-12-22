@@ -21,8 +21,15 @@ var RootTransformInfoData__sv_NAME: i64 = 0;
 recursive fn RootTransformInfoData__sget_NAME() -> i64 { RootTransformInfoData__clinit(); return RootTransformInfoData__sv_NAME; }
 recursive fn RootTransformInfoData__sset_NAME(v: i64) -> i64 { RootTransformInfoData__clinit(); if jexc != 0 { return 0; } RootTransformInfoData__sv_NAME = v; return v; }
 recursive fn RootTransformInfoData__clinit() -> i64 {
-    if jexc != 0 || RootTransformInfoData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RootTransformInfoData__sinit == 2 { return jr_noClassDef("RootTransformInfoData"); }
+    if RootTransformInfoData__sinit != 0 { return 0; }
     RootTransformInfoData__sinit = 1;
+    RootTransformInfoData__clinitBody();
+    if jexc != 0 { RootTransformInfoData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RootTransformInfoData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     RootTransformInfoData__sv_NAME = jr_str("ROOT_TRANSFORM_INFO_NAME");

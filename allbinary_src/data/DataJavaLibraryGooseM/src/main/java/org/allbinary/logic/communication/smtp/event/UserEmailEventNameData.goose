@@ -97,8 +97,15 @@ var UserEmailEventNameData__sv_NEWPASSWORD: i64 = 0;
 recursive fn UserEmailEventNameData__sget_NEWPASSWORD() -> i64 { UserEmailEventNameData__clinit(); return UserEmailEventNameData__sv_NEWPASSWORD; }
 recursive fn UserEmailEventNameData__sset_NEWPASSWORD(v: i64) -> i64 { UserEmailEventNameData__clinit(); if jexc != 0 { return 0; } UserEmailEventNameData__sv_NEWPASSWORD = v; return v; }
 recursive fn UserEmailEventNameData__clinit() -> i64 {
-    if jexc != 0 || UserEmailEventNameData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserEmailEventNameData__sinit == 2 { return jr_noClassDef("UserEmailEventNameData"); }
+    if UserEmailEventNameData__sinit != 0 { return 0; }
     UserEmailEventNameData__sinit = 1;
+    UserEmailEventNameData__clinitBody();
+    if jexc != 0 { UserEmailEventNameData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserEmailEventNameData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } UserEmailEventNameData__sv_userNameEvenNameHashMap = jv; }

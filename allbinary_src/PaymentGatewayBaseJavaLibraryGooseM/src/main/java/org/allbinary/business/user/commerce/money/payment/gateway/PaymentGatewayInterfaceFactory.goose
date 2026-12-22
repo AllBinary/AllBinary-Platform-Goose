@@ -19,8 +19,15 @@
 // jfield PaymentGatewayInterfaceFactory logUtil
 var PaymentGatewayInterfaceFactory__sinit: i64 = 0;
 recursive fn PaymentGatewayInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || PaymentGatewayInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGatewayInterfaceFactory__sinit == 2 { return jr_noClassDef("PaymentGatewayInterfaceFactory"); }
+    if PaymentGatewayInterfaceFactory__sinit != 0 { return 0; }
     PaymentGatewayInterfaceFactory__sinit = 1;
+    PaymentGatewayInterfaceFactory__clinitBody();
+    if jexc != 0 { PaymentGatewayInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGatewayInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -52,21 +59,21 @@ recursive fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHttpServletRe
         var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
         if jexc != 0 { return 0; }
         loop {
-            let jcond_N70695: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70717: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N70695) {
+            if jt(jcond_N70717) {
                 jm_putF_3__hSOS(PaymentGatewayInterfaceFactory__uget_logUtil(this), jr_str("Getting"), this, jgetf_GET_INSTANCE(l_commonStrings));
                 if jexc != 0 { break; }
             }
-            if true { let jrv: i64 = jm_getInstance_1__hO(this, jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest))); if jexc != 0 { break; } return jrv; }
+            if true { let jrv: i64 = jm_getInstance_1__hO__xHashMap(this, jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest))); if jexc != 0 { break; } return jrv; }
             break;
         }
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N70895: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70918: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70895) {
+            if jt(jcond_N70918) {
                 jm_put_4__hSOSO(PaymentGatewayInterfaceFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("getInstance(HttpServletRequest)"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -83,7 +90,7 @@ recursive fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xBasicPaymentT
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_NAME()), jm_getName_0(l_paymentType));
         if jexc != 0 { return 0; }
-        return jm_getInstance_1__hO(this, l_hashMap);
+        return jm_getInstance_1__hO__xHashMap(this, l_hashMap);
     return 0;
 }
 recursive fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap(this: i64, p_hashMap: i64) -> i64 {
@@ -96,9 +103,9 @@ recursive fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap(this:
             if jexc != 0 { break; }
             var l_paymentType: i64 = jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), l_gatewayName);
             if jexc != 0 { break; }
-            let jcond_N71585: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71609: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N71585) {
+            if jt(jcond_N71609) {
                 jm_putF_3__hSOS(PaymentGatewayInterfaceFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("Getting PaymentGatewayInterface for PaymentType: "), jm_getName_0(l_paymentType)), jr_str(" with: ")), jr_strOf(l_hashMap)), this, jgetf_GET_INSTANCE(l_commonStrings));
                 if jexc != 0 { break; }
             }
@@ -110,9 +117,9 @@ recursive fn PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap(this:
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71867: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71891: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71867) {
+            if jt(jcond_N71891) {
                 jm_put_4__hSOSO(PaymentGatewayInterfaceFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
                 if jexc != 0 { return 0; }
             }

@@ -22,8 +22,15 @@ var AbSqlTableUtil__sv_instance: i64 = 0;
 recursive fn AbSqlTableUtil__sget_instance() -> i64 { AbSqlTableUtil__clinit(); return AbSqlTableUtil__sv_instance; }
 recursive fn AbSqlTableUtil__sset_instance(v: i64) -> i64 { AbSqlTableUtil__clinit(); if jexc != 0 { return 0; } AbSqlTableUtil__sv_instance = v; return v; }
 recursive fn AbSqlTableUtil__clinit() -> i64 {
-    if jexc != 0 || AbSqlTableUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbSqlTableUtil__sinit == 2 { return jr_noClassDef("AbSqlTableUtil"); }
+    if AbSqlTableUtil__sinit != 0 { return 0; }
     AbSqlTableUtil__sinit = 1;
+    AbSqlTableUtil__clinitBody();
+    if jexc != 0 { AbSqlTableUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbSqlTableUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AbSqlTableUtil__new_0(); if jexc != 0 { return 0; } AbSqlTableUtil__sv_instance = jv; }
@@ -167,13 +174,13 @@ recursive fn AbSqlTableUtil__m_backupFile_3__pOSS(this: i64, p_path: i64, p_back
                 jm_putF_3__hSOS(AbSqlTableUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, AbSqlTableUtil__uget_METHOD_BACKUP_FILE(this));
                 if jexc != 0 { break; }
             }
-            Directory__s_create_1__hO(l_backupAbPath);
+            Directory__s_create_1__hO__xAbPath(l_backupAbPath);
             if jexc != 0 { break; }
             var l_backupFileBak: i64 = AbFile__s_createAbFile_1__hS(jm_toFileSystemString_0(l_backupAbPath));
             if jexc != 0 { break; }
             jm_createNewFile_0(l_backupFileBak);
             if jexc != 0 { break; }
-            jm_copy_2__hOO(FileUtil__s_getInstance_0(), l_path, l_backupAbPath);
+            jm_copy_2__hOO__xAbPath_AbPath(FileUtil__s_getInstance_0(), l_path, l_backupAbPath);
             if jexc != 0 { break; }
             return 1;
             break;
@@ -181,9 +188,9 @@ recursive fn AbSqlTableUtil__m_backupFile_3__pOSS(this: i64, p_path: i64, p_back
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N76960: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N76962: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N76960) {
+            if jt(jcond_N76962) {
                 jm_put_4__hSOSO(AbSqlTableUtil__uget_logUtil(this), jgetf_EXCEPTION(AbSqlTableUtil__uget_commonStrings(this)), this, AbSqlTableUtil__uget_METHOD_BACKUP_FILE(this), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -200,7 +207,7 @@ recursive fn AbSqlTableUtil__m_convertNewLines_1__pS(this: i64, p_value: i64) ->
         var l_index: i64 = 0;
         var l_lastIndex: i64 = 0;
         loop {
-            let jcond_N77658: i64 = jb(l_index < jm_length_0(l_value)); if jexc != 0 || !jt(jcond_N77658) { break; }
+            let jcond_N77661: i64 = jb(l_index < jm_length_0(l_value)); if jexc != 0 || !jt(jcond_N77661) { break; }
             jasg(l_index, String__m_indexOfChar_2(l_value, jr_aget(AbSqlTableUtil__uget_specialCharArray(this), 0), l_lastIndex));
             if jexc != 0 { break; }
             if jt(jb(l_index != (-1))) {
@@ -216,9 +223,9 @@ recursive fn AbSqlTableUtil__m_convertNewLines_1__pS(this: i64, p_value: i64) ->
             }
         }
         if jexc != 0 { return 0; }
-        let jcond_N77694: i64 = jb(l_lastIndex < jm_length_0(l_value));
+        let jcond_N77697: i64 = jb(l_lastIndex < jm_length_0(l_value));
         if jexc != 0 { return 0; }
-        if jt(jcond_N77694) {
+        if jt(jcond_N77697) {
             jm_append_1__hS(l_stringBuffer, jm_substring_2__hII(l_value, l_lastIndex, jm_length_0(l_value)));
             if jexc != 0 { return 0; }
         }
@@ -236,12 +243,12 @@ recursive fn AbSqlTableUtil__m_backupTable_1__pO(this: i64, p_abSqlTable: i64) -
             if jexc != 0 { break; }
             var l_path: i64 = jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0()));
             if jexc != 0 { break; }
-            let jcond_N78143: i64 = jnot(Directory__s_create_1__hO(AbPath__new_1(l_path)));
+            let jcond_N78146: i64 = jnot(Directory__s_create_1__hO__xAbPath(AbPath__new_1(l_path)));
             if jexc != 0 { break; }
-            if jt(jcond_N78143) {
-                let jcond_N78206: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            if jt(jcond_N78146) {
+                let jcond_N78210: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N78206) {
+                if jt(jcond_N78210) {
                     jm_putF_3__hSOS(AbSqlTableUtil__uget_logUtil(this), jr_concat(AbSqlTableUtil__uget_ERROR_CREATING(this), l_path), this, AbSqlTableUtil__uget_METHOD_BACKUP_TABLE(this));
                     if jexc != 0 { break; }
                 }
@@ -252,28 +259,28 @@ recursive fn AbSqlTableUtil__m_backupTable_1__pO(this: i64, p_abSqlTable: i64) -
             if jexc != 0 { break; }
             var l_colNum: i64 = jm_getColumnCount_0(l_rsmd);
             if jexc != 0 { break; }
-            var l_QUERY_START: i64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringBuilder__new_0(), jgetf_INSERT_INTO(AbSqlTableUtil__uget_sqlStrings(this))), l_tableName), jgetf_VALUES(AbSqlTableUtil__uget_sqlStrings(this))));
+            var l_QUERY_START: i64 = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringBuilder__new_0(), jgetf_INSERT_INTO(AbSqlTableUtil__uget_sqlStrings(this))), l_tableName), jgetf_VALUES(AbSqlTableUtil__uget_sqlStrings(this))));
             if jexc != 0 { break; }
             var l_stringBuffer: i64 = StringMaker__new_0();
             if jexc != 0 { break; }
             var l_outputStream: i64 = jm_getOutputStream_2__hSS(this, l_path, l_tableName);
             if jexc != 0 { break; }
             loop {
-                let jcond_N79468: i64 = jm_next_0(l_rset); if jexc != 0 || !jt(jcond_N79468) { break; }
+                let jcond_N79478: i64 = jm_next_0(l_rset); if jexc != 0 || !jt(jcond_N79478) { break; }
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, l_QUERY_START);
                 if jexc != 0 { break; }
                 if true {
                     var l_i: i64 = 1;
-                    var jfirst_N78876 = true;
+                    var jfirst_N78883 = true;
                     loop {
-                        if !jfirst_N78876 {
+                        if !jfirst_N78883 {
                             l_i = ji(l_i + 1);
                         }
-                        jfirst_N78876 = false;
+                        jfirst_N78883 = false;
                         if !jt(jb(l_i < l_colNum)) { break; }
-                    var l_value: i64 = jm_getString_1__hI(l_rset, l_i);
+                    var l_value: i64 = jm_getString_1__hI__xint(l_rset, l_i);
                     if jexc != 0 { break; }
                     jm_append_1__hS(l_stringBuffer, jm_convertNewLines_1__hS(this, l_value));
                     if jexc != 0 { break; }
@@ -282,19 +289,19 @@ recursive fn AbSqlTableUtil__m_backupTable_1__pO(this: i64, p_abSqlTable: i64) -
                     }
                 }
                 if jexc != 0 { break; }
-                jm_append_1__hS(l_stringBuffer, jm_getString_1__hI(l_rset, l_colNum));
+                jm_append_1__hS(l_stringBuffer, jm_getString_1__hI__xint(l_rset, l_colNum));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, AbSqlTableUtil__uget_END(this));
                 if jexc != 0 { break; }
                 var l_sqlStatementLine: i64 = jm_toString_0(l_stringBuffer);
                 if jexc != 0 { break; }
-                let jcond_N79273: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N79282: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N79273) {
+                if jt(jcond_N79282) {
                     jm_putF_3__hSOS(AbSqlTableUtil__uget_logUtil(this), jr_concat(AbSqlTableUtil__uget_APPENDING(this), l_sqlStatementLine), this, AbSqlTableUtil__uget_METHOD_BACKUP_TABLE(this));
                     if jexc != 0 { break; }
                 }
-                jm_write_1__hA(l_outputStream, jm_getBytes_0(l_sqlStatementLine));
+                jm_write_1__hA__xbyteA(l_outputStream, jm_getBytes_0(l_sqlStatementLine));
                 if jexc != 0 { break; }
             }
             if jexc != 0 { break; }
@@ -306,9 +313,9 @@ recursive fn AbSqlTableUtil__m_backupTable_1__pO(this: i64, p_abSqlTable: i64) -
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N79595: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N79605: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N79595) {
+            if jt(jcond_N79605) {
                 jm_put_4__hSOSO(AbSqlTableUtil__uget_logUtil(this), jr_str("Backup Table Failed\nSQL Statement"), this, AbSqlTableUtil__uget_METHOD_BACKUP_TABLE(this), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -329,12 +336,12 @@ recursive fn AbSqlTableUtil__m_restoreTable_2__pOO(this: i64, p_abSqlTable: i64,
             var l_current: i64 = jm_intValue_0(jm_getCurrent_0(l_portion));
             if jexc != 0 { break; }
             if jt(jb(l_current == 0)) {
-                let jcond_N80083: i64 = Directory__s_create_1__hO(AbPath__new_1(l_path));
+                let jcond_N80093: i64 = Directory__s_create_1__hO__xAbPath(AbPath__new_1(l_path));
                 if jexc != 0 { break; }
-                if jt(jcond_N80083) {
-                    let jcond_N80139: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+                if jt(jcond_N80093) {
+                    let jcond_N80150: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { break; }
-                    if jt(jcond_N80139) {
+                    if jt(jcond_N80150) {
                         jm_putF_3__hSOS(AbSqlTableUtil__uget_logUtil(this), jr_concat(AbSqlTableUtil__uget_ERROR_CREATING(this), l_path), this, AbSqlTableUtil__uget_METHOD_RESTORE_TABLE(this));
                         if jexc != 0 { break; }
                     }
@@ -367,9 +374,9 @@ recursive fn AbSqlTableUtil__m_restoreTable_2__pOO(this: i64, p_abSqlTable: i64,
             if jexc != 0 { break; }
             jm_append_1(l_stringBuffer, jr_strOfLong(/* junknown BOX */ l_end));
             if jexc != 0 { break; }
-            let jcond_N81007: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N81018: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N81007) {
+            if jt(jcond_N81018) {
                 jm_putF_3__hSOS(AbSqlTableUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, AbSqlTableUtil__uget_METHOD_RESTORE_TABLE(this));
                 if jexc != 0 { break; }
             }
@@ -378,12 +385,12 @@ recursive fn AbSqlTableUtil__m_restoreTable_2__pOO(this: i64, p_abSqlTable: i64,
             var l_line: i64 = jgetf_EMPTY_STRING(AbSqlTableUtil__uget_stringUtil(this));
             if jexc != 0 { break; }
             loop {
-                let jcond_N81364: i64 = jb(jt(jb(jm_getCurrent_0(l_bufferedLineReader) < l_end)) && jt(jm_ready_0(l_bufferedLineReader))); if jexc != 0 || !jt(jcond_N81364) { break; }
+                let jcond_N81375: i64 = jb(jt(jb(jm_getCurrent_0(l_bufferedLineReader) < l_end)) && jt(jm_ready_0(l_bufferedLineReader))); if jexc != 0 || !jt(jcond_N81375) { break; }
                 jasg(l_line, jm_readLine_0(l_bufferedLineReader));
                 if jexc != 0 { break; }
-                let jcond_N81285: i64 = jb(jm_length_0(l_line) > 1);
+                let jcond_N81296: i64 = jb(jm_length_0(l_line) > 1);
                 if jexc != 0 { break; }
-                if jt(jcond_N81285) {
+                if jt(jcond_N81296) {
                     jm_executeSQLStatement_1__hS(l_abSqlTable, l_line);
                     if jexc != 0 { break; }
                 }
@@ -403,9 +410,9 @@ recursive fn AbSqlTableUtil__m_restoreTable_2__pOO(this: i64, p_abSqlTable: i64,
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N81628: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N81639: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N81628) {
+            if jt(jcond_N81639) {
                 jm_put_4__hSOSO(AbSqlTableUtil__uget_logUtil(this), jr_str("Restore Table Failed\nSQL Statement"), this, AbSqlTableUtil__uget_METHOD_RESTORE_TABLE(this), l_e);
                 if jexc != 0 { return 0; }
             }

@@ -24,8 +24,15 @@ var InitHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn InitHelperFactory__sget_FACTORYNAME() -> i64 { InitHelperFactory__clinit(); return InitHelperFactory__sv_FACTORYNAME; }
 recursive fn InitHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { InitHelperFactory__clinit(); if jexc != 0 { return 0; } InitHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn InitHelperFactory__clinit() -> i64 {
-    if jexc != 0 || InitHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InitHelperFactory__sinit == 2 { return jr_noClassDef("InitHelperFactory"); }
+    if InitHelperFactory__sinit != 0 { return 0; }
     InitHelperFactory__sinit = 1;
+    InitHelperFactory__clinitBody();
+    if jexc != 0 { InitHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InitHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     InitHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.InitHelper");

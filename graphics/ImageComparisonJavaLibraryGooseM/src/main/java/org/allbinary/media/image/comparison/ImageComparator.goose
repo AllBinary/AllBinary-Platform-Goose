@@ -19,8 +19,15 @@
 // jfield ImageComparator imageComparatorConstraintsInterface
 var ImageComparator__sinit: i64 = 0;
 recursive fn ImageComparator__clinit() -> i64 {
-    if jexc != 0 || ImageComparator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageComparator__sinit == 2 { return jr_noClassDef("ImageComparator"); }
+    if ImageComparator__sinit != 0 { return 0; }
     ImageComparator__sinit = 1;
+    ImageComparator__clinitBody();
+    if jexc != 0 { ImageComparator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageComparator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -50,7 +57,7 @@ recursive fn ImageComparator__m_process_2__pOO(this: i64, p_imageComparisonInfo:
     if jexc != 0 { return 0; }
     var l_imageComparisonInfo: i64 = p_imageComparisonInfo;
     var l_point: i64 = p_point;
-        var l_isCollsionWithAvoidRectangles: i64 = jm_isCollisionWithAvoidRectangles_1__hO(ImageComparator__uget_imageComparatorConstraintsInterface(this), l_point);
+        var l_isCollsionWithAvoidRectangles: i64 = jm_isCollisionWithAvoidRectangles_1__hO__xGPoint(ImageComparator__uget_imageComparatorConstraintsInterface(this), l_point);
         if jexc != 0 { return 0; }
         if jt(jnot(l_isCollsionWithAvoidRectangles)) {
             var l_rgb1: i64 = jm_getRGB_2__hII(jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 0), jm_getX_0(l_point), jm_getY_0(l_point));
@@ -59,24 +66,24 @@ recursive fn ImageComparator__m_process_2__pOO(this: i64, p_imageComparisonInfo:
             if jexc != 0 { return 0; }
             var l_automaticCacheInterface: i64 = ColorCacheFactory__s_getInstance_0();
             if jexc != 0 { return 0; }
-            var l_colorInteger: i64 = Integer__s_valueOf_1__hI(l_rgb1);
+            var l_colorInteger: i64 = Integer__s_valueOf_1__hI__xint(l_rgb1);
             if jexc != 0 { return 0; }
             var l_colorCacheable: i64 = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger);
             if jexc != 0 { return 0; }
             var l_color: i64 = jm_getColor_0(l_colorCacheable);
             if jexc != 0 { return 0; }
-            var l_colorInteger2: i64 = Integer__s_valueOf_1__hI(l_rgb2);
+            var l_colorInteger2: i64 = Integer__s_valueOf_1__hI__xint(l_rgb2);
             if jexc != 0 { return 0; }
             var l_colorCacheable2: i64 = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger);
             if jexc != 0 { return 0; }
             var l_color2: i64 = jm_getColor_0(l_colorCacheable);
             if jexc != 0 { return 0; }
-            let jcond_N69526: i64 = jb(jt(jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 0, l_point, l_color)) || jt(jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 1, l_point, l_color2)));
+            let jcond_N69529: i64 = jb(jt(jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 0, l_point, l_color)) || jt(jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 1, l_point, l_color2)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N69526) {
-                let jcond_N69639: i64 = jb(jr_iabs(ji(l_rgb1 - l_rgb2)) <= jm_getTolerance_0(l_imageComparisonInfo));
+            if jt(jcond_N69529) {
+                let jcond_N69642: i64 = jb(jr_iabs(ji(l_rgb1 - l_rgb2)) <= jm_getTolerance_0(l_imageComparisonInfo));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N69639) {
+                if jt(jcond_N69642) {
                     jsetf_pixelsThatMatch(l_imageComparisonInfo, ji(jgetf_pixelsThatMatch(l_imageComparisonInfo) + 1));
                     if jexc != 0 { return 0; }
                 } else {
@@ -116,27 +123,27 @@ recursive fn ImageComparator__m_compare_6__pOOOOIS(this: i64, p_bufferedImage1: 
         if jexc != 0 { return 0; }
         if true {
             var l_indexY: i64 = 0;
-            var jfirst_N70409 = true;
+            var jfirst_N70413 = true;
             loop {
-                if !jfirst_N70409 {
+                if !jfirst_N70413 {
                     l_indexY = ji(l_indexY + 1);
                 }
-                jfirst_N70409 = false;
-                let jcond_N70664: i64 = jb(l_indexY < jgetf_imageHeight(l_imageComparisonInfo)); if jexc != 0 || !jt(jcond_N70664) { break; }
+                jfirst_N70413 = false;
+                let jcond_N70668: i64 = jb(l_indexY < jgetf_imageHeight(l_imageComparisonInfo)); if jexc != 0 || !jt(jcond_N70668) { break; }
             if true {
                 var l_indexX: i64 = 0;
-                var jfirst_N70417 = true;
+                var jfirst_N70421 = true;
                 loop {
-                    if !jfirst_N70417 {
+                    if !jfirst_N70421 {
                         l_indexX = ji(l_indexX + 1);
                     }
-                    jfirst_N70417 = false;
-                    let jcond_N70580: i64 = jb(l_indexX < jgetf_imageWidth(l_imageComparisonInfo)); if jexc != 0 || !jt(jcond_N70580) { break; }
+                    jfirst_N70421 = false;
+                    let jcond_N70584: i64 = jb(l_indexX < jgetf_imageWidth(l_imageComparisonInfo)); if jexc != 0 || !jt(jcond_N70584) { break; }
                 jm_process_2__hOO(this, l_imageComparisonInfo, jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_indexX, l_indexY));
                 if jexc != 0 { break; }
-                let jcond_N70505: i64 = jb(jm_size_0(jm_getNonMatchingPixelVector_0(l_imageComparisonInfo)) > jm_getMaxNonMatchingPixelDeltas_0(ImageComparator__uget_imageComparatorConstraintsInterface(this)));
+                let jcond_N70509: i64 = jb(jm_size_0(jm_getNonMatchingPixelVector_0(l_imageComparisonInfo)) > jm_getMaxNonMatchingPixelDeltas_0(ImageComparator__uget_imageComparatorConstraintsInterface(this)));
                 if jexc != 0 { break; }
-                if jt(jcond_N70505) {
+                if jt(jcond_N70509) {
                     break;
                 }
                 }

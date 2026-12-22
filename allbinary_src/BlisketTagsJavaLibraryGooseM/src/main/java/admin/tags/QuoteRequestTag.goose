@@ -19,8 +19,15 @@
 // jfield QuoteRequestTag logUtil storeName
 var QuoteRequestTag__sinit: i64 = 0;
 recursive fn QuoteRequestTag__clinit() -> i64 {
-    if jexc != 0 || QuoteRequestTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if QuoteRequestTag__sinit == 2 { return jr_noClassDef("QuoteRequestTag"); }
+    if QuoteRequestTag__sinit != 0 { return 0; }
     QuoteRequestTag__sinit = 1;
+    QuoteRequestTag__clinitBody();
+    if jexc != 0 { QuoteRequestTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn QuoteRequestTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -99,7 +106,7 @@ recursive fn QuoteRequestTag__m_doStartTag_0(this: i64) -> i64 {
             if jt(jcond_N70819) {
                 jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), QuoteRequestTag__uget_storeName(this));
                 if jexc != 0 { break; }
-                let jcond_N70925: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jr_str("EMAIL")) == 0);
+                let jcond_N70925: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jr_str("EMAIL")) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N70925) {
                     jm_email_0(this);

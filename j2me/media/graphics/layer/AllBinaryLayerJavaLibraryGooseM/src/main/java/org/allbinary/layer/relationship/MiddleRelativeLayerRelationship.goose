@@ -18,8 +18,15 @@
 // jclass MiddleRelativeLayerRelationship extends RelativeLayerRelationship
 var MiddleRelativeLayerRelationship__sinit: i64 = 0;
 recursive fn MiddleRelativeLayerRelationship__clinit() -> i64 {
-    if jexc != 0 || MiddleRelativeLayerRelationship__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MiddleRelativeLayerRelationship__sinit == 2 { return jr_noClassDef("MiddleRelativeLayerRelationship"); }
+    if MiddleRelativeLayerRelationship__sinit != 0 { return 0; }
     MiddleRelativeLayerRelationship__sinit = 1;
+    MiddleRelativeLayerRelationship__clinitBody();
+    if jexc != 0 { MiddleRelativeLayerRelationship__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MiddleRelativeLayerRelationship__clinitBody() -> i64 {
     RelativeLayerRelationship__clinit();
     if jexc != 0 { return 0; }
     return 0;

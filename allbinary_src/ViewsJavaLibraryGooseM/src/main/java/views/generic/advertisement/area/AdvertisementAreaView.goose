@@ -19,8 +19,15 @@
 // jfield AdvertisementAreaView logUtil advertisementAreaName
 var AdvertisementAreaView__sinit: i64 = 0;
 recursive fn AdvertisementAreaView__clinit() -> i64 {
-    if jexc != 0 || AdvertisementAreaView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementAreaView__sinit == 2 { return jr_noClassDef("AdvertisementAreaView"); }
+    if AdvertisementAreaView__sinit != 0 { return 0; }
     AdvertisementAreaView__sinit = 1;
+    AdvertisementAreaView__clinitBody();
+    if jexc != 0 { AdvertisementAreaView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementAreaView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

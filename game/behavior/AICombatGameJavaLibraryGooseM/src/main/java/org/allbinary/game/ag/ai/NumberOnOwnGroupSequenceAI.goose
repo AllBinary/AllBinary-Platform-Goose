@@ -19,8 +19,15 @@
 // jfield NumberOnOwnGroupSequenceAI numberOnSameTeam
 var NumberOnOwnGroupSequenceAI__sinit: i64 = 0;
 recursive fn NumberOnOwnGroupSequenceAI__clinit() -> i64 {
-    if jexc != 0 || NumberOnOwnGroupSequenceAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NumberOnOwnGroupSequenceAI__sinit == 2 { return jr_noClassDef("NumberOnOwnGroupSequenceAI"); }
+    if NumberOnOwnGroupSequenceAI__sinit != 0 { return 0; }
     NumberOnOwnGroupSequenceAI__sinit = 1;
+    NumberOnOwnGroupSequenceAI__clinitBody();
+    if jexc != 0 { NumberOnOwnGroupSequenceAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NumberOnOwnGroupSequenceAI__clinitBody() -> i64 {
     SequenceAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -4,8 +4,15 @@
 // jclass NullRotationAnimation extends RotationAnimation
 var NullRotationAnimation__sinit: i64 = 0;
 recursive fn NullRotationAnimation__clinit() -> i64 {
-    if jexc != 0 || NullRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullRotationAnimation__sinit == 2 { return jr_noClassDef("NullRotationAnimation"); }
+    if NullRotationAnimation__sinit != 0 { return 0; }
     NullRotationAnimation__sinit = 1;
+    NullRotationAnimation__clinitBody();
+    if jexc != 0 { NullRotationAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullRotationAnimation__clinitBody() -> i64 {
     RotationAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield FlockingAI allowedDistance
 var FlockingAI__sinit: i64 = 0;
 recursive fn FlockingAI__clinit() -> i64 {
-    if jexc != 0 || FlockingAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FlockingAI__sinit == 2 { return jr_noClassDef("FlockingAI"); }
+    if FlockingAI__sinit != 0 { return 0; }
     FlockingAI__sinit = 1;
+    FlockingAI__clinitBody();
+    if jexc != 0 { FlockingAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FlockingAI__clinitBody() -> i64 {
     BasicAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

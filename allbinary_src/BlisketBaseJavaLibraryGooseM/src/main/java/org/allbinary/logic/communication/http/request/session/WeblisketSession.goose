@@ -19,8 +19,15 @@
 // jfield WeblisketSession session
 var WeblisketSession__sinit: i64 = 0;
 recursive fn WeblisketSession__clinit() -> i64 {
-    if jexc != 0 || WeblisketSession__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WeblisketSession__sinit == 2 { return jr_noClassDef("WeblisketSession"); }
+    if WeblisketSession__sinit != 0 { return 0; }
     WeblisketSession__sinit = 1;
+    WeblisketSession__clinitBody();
+    if jexc != 0 { WeblisketSession__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WeblisketSession__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

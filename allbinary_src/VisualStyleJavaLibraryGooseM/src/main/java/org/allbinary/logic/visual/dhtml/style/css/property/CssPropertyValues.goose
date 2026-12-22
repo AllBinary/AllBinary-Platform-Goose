@@ -19,8 +19,15 @@
 // jfield CssPropertyValues logUtil propertyValueVector
 var CssPropertyValues__sinit: i64 = 0;
 recursive fn CssPropertyValues__clinit() -> i64 {
-    if jexc != 0 || CssPropertyValues__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CssPropertyValues__sinit == 2 { return jr_noClassDef("CssPropertyValues"); }
+    if CssPropertyValues__sinit != 0 { return 0; }
     CssPropertyValues__sinit = 1;
+    CssPropertyValues__clinitBody();
+    if jexc != 0 { CssPropertyValues__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CssPropertyValues__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -61,9 +68,9 @@ recursive fn CssPropertyValues__init_1(this: i64, p_node: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_cssPropertyNodeVector: i64 = DomSearchHelper__s_getAllNodes_2__hSO(jgetf_NAME(CssPropertyValueData__s_getInstance_0()), jm_getChildNodes_0(l_node));
         if jexc != 0 { return 0; }
-        let jcond_N71799: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N71821: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71799) {
+        if jt(jcond_N71821) {
             jm_putF_3__hSOS(CssPropertyValues__uget_logUtil(this), jr_concat(jr_str("Number Of Properties: "), jr_strOfLong(jm_size_0(l_cssPropertyNodeVector))), this, jr_str("CssProperties()"));
             if jexc != 0 { return 0; }
         }
@@ -71,12 +78,12 @@ recursive fn CssPropertyValues__init_1(this: i64, p_node: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N71994 = true;
+            var jfirst_N72016 = true;
             loop {
-                if !jfirst_N71994 {
+                if !jfirst_N72016 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71994 = false;
+                jfirst_N72016 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_cssPropertyValueNode: i64 = jm_get_1__hI(l_cssPropertyNodeVector, l_index);
             if jexc != 0 { break; }
@@ -84,9 +91,9 @@ recursive fn CssPropertyValues__init_1(this: i64, p_node: i64) -> i64 {
             if jexc != 0 { break; }
             var l_propertyValue: i64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode);
             if jexc != 0 { break; }
-            let jcond_N72228: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72250: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N72228) {
+            if jt(jcond_N72250) {
                 jm_putF_3__hSOS(CssPropertyValues__uget_logUtil(this), jr_concat(jr_str("Property Value: "), l_propertyValue), this, jr_str("CssProperties()"));
                 if jexc != 0 { break; }
             }
@@ -103,12 +110,12 @@ recursive fn CssPropertyValues__init_1(this: i64, p_node: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N72688 = true;
+            var jfirst_N72710 = true;
             loop {
-                if !jfirst_N72688 {
+                if !jfirst_N72710 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N72688 = false;
+                jfirst_N72710 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             var l_indexInt: i64 = Integer__new_1(l_index);
             if jexc != 0 { break; }
@@ -143,12 +150,12 @@ recursive fn CssPropertyValues__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73292 = true;
+            var jfirst_N73314 = true;
             loop {
-                if !jfirst_N73292 {
+                if !jfirst_N73314 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73292 = false;
+                jfirst_N73314 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_value: i64 = jm_get_1__hI(CssPropertyValues__uget_propertyValueVector(this), l_index);
             if jexc != 0 { break; }
@@ -174,15 +181,15 @@ recursive fn CssPropertyValues__m_toHashMap_0(this: i64) -> i64 {
 recursive fn CssPropertyValues__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        let jcond_N73798: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N73820: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73798) {
+        if jt(jcond_N73820) {
             var l_hashMap: i64 = jm_toHashMap_0(this);
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(CssPropertyValues__uget_logUtil(this), jr_concat(jr_str("CssPropertyValues HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("toXmlNode()"));
             if jexc != 0 { return 0; }
         }
-        return ModDomHelper__s_createNameValueIndexNodes_4__hOSSO(l_document, jgetf_VALUES(CssPropertyData__s_getInstance_0()), jgetf_NAME(CssPropertyValueData__s_getInstance_0()), CssPropertyValues__uget_propertyValueVector(this));
+        return ModDomHelper__s_createNameValueIndexNodes_4__hOSSO__xDocument_String_String_BasicArrayList(l_document, jgetf_VALUES(CssPropertyData__s_getInstance_0()), jgetf_NAME(CssPropertyValueData__s_getInstance_0()), CssPropertyValues__uget_propertyValueVector(this));
     return 0;
 }
 

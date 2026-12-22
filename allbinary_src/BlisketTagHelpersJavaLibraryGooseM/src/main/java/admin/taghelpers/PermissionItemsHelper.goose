@@ -19,8 +19,15 @@
 // jfield PermissionItemsHelper logUtil portion
 var PermissionItemsHelper__sinit: i64 = 0;
 recursive fn PermissionItemsHelper__clinit() -> i64 {
-    if jexc != 0 || PermissionItemsHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PermissionItemsHelper__sinit == 2 { return jr_noClassDef("PermissionItemsHelper"); }
+    if PermissionItemsHelper__sinit != 0 { return 0; }
     PermissionItemsHelper__sinit = 1;
+    PermissionItemsHelper__clinitBody();
+    if jexc != 0 { PermissionItemsHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PermissionItemsHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -22,8 +22,15 @@ var ImageTypeUtil__sv_SINGLETON: i64 = 0;
 recursive fn ImageTypeUtil__sget_SINGLETON() -> i64 { ImageTypeUtil__clinit(); return ImageTypeUtil__sv_SINGLETON; }
 recursive fn ImageTypeUtil__sset_SINGLETON(v: i64) -> i64 { ImageTypeUtil__clinit(); if jexc != 0 { return 0; } ImageTypeUtil__sv_SINGLETON = v; return v; }
 recursive fn ImageTypeUtil__clinit() -> i64 {
-    if jexc != 0 || ImageTypeUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageTypeUtil__sinit == 2 { return jr_noClassDef("ImageTypeUtil"); }
+    if ImageTypeUtil__sinit != 0 { return 0; }
     ImageTypeUtil__sinit = 1;
+    ImageTypeUtil__clinitBody();
+    if jexc != 0 { ImageTypeUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageTypeUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ImageTypeUtil__new_0(); if jexc != 0 { return 0; } ImageTypeUtil__sv_SINGLETON = jv; }
@@ -76,7 +83,7 @@ recursive fn ImageTypeUtil__m_isSupported_1__pS(this: i64, p_mediaFileType: i64)
                 if !jt(jb(l_index >= 0)) { break; }
             var l_name: i64 = jm_get_1__hI(ImageTypeUtil__uget_list(this), l_index);
             if jexc != 0 { break; }
-            let jcond_N66792: i64 = jb(jm_compareTo_1__hS(l_mediaFileType, l_name) == 0);
+            let jcond_N66792: i64 = jb(jm_compareTo_1__hS__xString(l_mediaFileType, l_name) == 0);
             if jexc != 0 { break; }
             if jt(jcond_N66792) {
                 return 1;

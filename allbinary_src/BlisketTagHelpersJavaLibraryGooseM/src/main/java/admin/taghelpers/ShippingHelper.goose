@@ -19,8 +19,15 @@
 // jfield ShippingHelper logUtil weblisketSession storeFrontInterface propertiesHashMap pageContext request shippingType
 var ShippingHelper__sinit: i64 = 0;
 recursive fn ShippingHelper__clinit() -> i64 {
-    if jexc != 0 || ShippingHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingHelper__sinit == 2 { return jr_noClassDef("ShippingHelper"); }
+    if ShippingHelper__sinit != 0 { return 0; }
     ShippingHelper__sinit = 1;
+    ShippingHelper__clinitBody();
+    if jexc != 0 { ShippingHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingHelper__clinitBody() -> i64 {
     TagHelper__clinit();
     if jexc != 0 { return 0; }
     return 0;

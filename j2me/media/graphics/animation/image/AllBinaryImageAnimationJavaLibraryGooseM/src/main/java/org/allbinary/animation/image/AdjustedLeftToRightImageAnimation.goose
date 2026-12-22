@@ -19,8 +19,15 @@
 // jfield AdjustedLeftToRightImageAnimation dx dy
 var AdjustedLeftToRightImageAnimation__sinit: i64 = 0;
 recursive fn AdjustedLeftToRightImageAnimation__clinit() -> i64 {
-    if jexc != 0 || AdjustedLeftToRightImageAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdjustedLeftToRightImageAnimation__sinit == 2 { return jr_noClassDef("AdjustedLeftToRightImageAnimation"); }
+    if AdjustedLeftToRightImageAnimation__sinit != 0 { return 0; }
     AdjustedLeftToRightImageAnimation__sinit = 1;
+    AdjustedLeftToRightImageAnimation__clinitBody();
+    if jexc != 0 { AdjustedLeftToRightImageAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdjustedLeftToRightImageAnimation__clinitBody() -> i64 {
     LeftToRightImageAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

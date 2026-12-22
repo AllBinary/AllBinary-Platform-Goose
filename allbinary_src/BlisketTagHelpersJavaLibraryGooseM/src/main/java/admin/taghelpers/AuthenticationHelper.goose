@@ -19,8 +19,15 @@
 // jfield AuthenticationHelper logUtil weblisketSession authenticated sessionUserName role timeout attemptsInteger
 var AuthenticationHelper__sinit: i64 = 0;
 recursive fn AuthenticationHelper__clinit() -> i64 {
-    if jexc != 0 || AuthenticationHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AuthenticationHelper__sinit == 2 { return jr_noClassDef("AuthenticationHelper"); }
+    if AuthenticationHelper__sinit != 0 { return 0; }
     AuthenticationHelper__sinit = 1;
+    AuthenticationHelper__clinitBody();
+    if jexc != 0 { AuthenticationHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AuthenticationHelper__clinitBody() -> i64 {
     TagHelper__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -363,7 +370,7 @@ recursive fn AuthenticationHelper__m_processIfNewLogin_2__pSS(this: i64, p_userN
                 jm_putF_3__hSOS(AuthenticationHelper__uget_logUtil(this), jr_concat(jr_str("Starting: "), l_userName), this, jr_str("processIfNewLogin()"));
                 if jexc != 0 { break; }
             }
-            let jcond_N77905: i64 = jb(((jt(jb(l_userName != 0)) && jt(jb(jm_compareTo_1__hS(l_userName, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0))) && jt(jb(l_password != 0))) && jt(jb(jm_compareTo_1__hS(l_password, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0)));
+            let jcond_N77905: i64 = jb(((jt(jb(l_userName != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_userName, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0))) && jt(jb(l_password != 0))) && jt(jb(jm_compareTo_1__hS__xString(l_password, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) != 0)));
             if jexc != 0 { break; }
             if jt(jcond_N77905) {
                 var l_login: i64 = 0;
@@ -371,14 +378,14 @@ recursive fn AuthenticationHelper__m_processIfNewLogin_2__pSS(this: i64, p_userN
                 if jexc != 0 { break; }
                 jasg(l_login, jm_login_2__hSS(l_userEntityInterface, l_userName, l_password));
                 if jexc != 0 { break; }
-                let jcond_N78239: i64 = jb(jm_compareTo_1__hS(l_login, GLOBALS2__sget_LOGINSUCCESS()) == 0);
+                let jcond_N78241: i64 = jb(jm_compareTo_1__hS__xString(l_login, GLOBALS2__sget_LOGINSUCCESS()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N78239) {
+                if jt(jcond_N78241) {
                     var l_userInterface: i64 = jm_getUser_1__hS(l_userEntityInterface, l_userName);
                     if jexc != 0 { break; }
-                    let jcond_N78360: i64 = jm_booleanValue_0(jm_isSessionValid_0(l_userInterface));
+                    let jcond_N78363: i64 = jm_booleanValue_0(jm_isSessionValid_0(l_userInterface));
                     if jexc != 0 { break; }
-                    if jt(jcond_N78360) {
+                    if jt(jcond_N78363) {
                         jm_setAttempts_1__hO(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(0));
                         if jexc != 0 { break; }
                         return Boolean__s_valueOf_1(1);
@@ -396,9 +403,9 @@ recursive fn AuthenticationHelper__m_processIfNewLogin_2__pSS(this: i64, p_userN
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N78580: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78583: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78580) {
+            if jt(jcond_N78583) {
                 jm_put_4__hSOSO(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str("processIfNewLogin()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -410,9 +417,9 @@ recursive fn AuthenticationHelper__m_processIfNewLogin_2__pSS(this: i64, p_userN
 recursive fn AuthenticationHelper__m_processInvalidation_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N78843: i64 = jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), AuthenticationHelper__uget_timeout(this));
+            let jcond_N78846: i64 = jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), AuthenticationHelper__uget_timeout(this));
             if jexc != 0 { break; }
-            if jt(jcond_N78843) {
+            if jt(jcond_N78846) {
                 jm_invalidateSession_0(this);
                 if jexc != 0 { break; }
                 return Boolean__s_valueOf_1(1);
@@ -427,9 +434,9 @@ recursive fn AuthenticationHelper__m_processInvalidation_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N79040: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N79043: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N79040) {
+            if jt(jcond_N79043) {
                 jm_put_4__hSOSO(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str("processInvalidation()"), l_e);
                 if jexc != 0 { return 0; }
             }

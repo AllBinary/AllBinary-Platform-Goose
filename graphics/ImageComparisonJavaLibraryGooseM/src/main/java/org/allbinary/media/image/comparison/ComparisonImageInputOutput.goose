@@ -22,8 +22,15 @@ var ComparisonImageInputOutput__sv_ROOT_NAME: i64 = 0;
 recursive fn ComparisonImageInputOutput__sget_ROOT_NAME() -> i64 { ComparisonImageInputOutput__clinit(); return ComparisonImageInputOutput__sv_ROOT_NAME; }
 recursive fn ComparisonImageInputOutput__sset_ROOT_NAME(v: i64) -> i64 { ComparisonImageInputOutput__clinit(); if jexc != 0 { return 0; } ComparisonImageInputOutput__sv_ROOT_NAME = v; return v; }
 recursive fn ComparisonImageInputOutput__clinit() -> i64 {
-    if jexc != 0 || ComparisonImageInputOutput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ComparisonImageInputOutput__sinit == 2 { return jr_noClassDef("ComparisonImageInputOutput"); }
+    if ComparisonImageInputOutput__sinit != 0 { return 0; }
     ComparisonImageInputOutput__sinit = 1;
+    ComparisonImageInputOutput__clinitBody();
+    if jexc != 0 { ComparisonImageInputOutput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ComparisonImageInputOutput__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ComparisonImageInputOutput__sv_ROOT_NAME = jr_str("_Changed_");
@@ -123,9 +130,9 @@ recursive fn ComparisonImageInputOutput__m_save_2__pOO(this: i64, p_imageCompari
         if jexc != 0 { return 0; }
         var l_imagePersistanceUtil: i64 = ImagePersistanceUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, l_filePath1, jr_aget(l_bufferedImageArray, 0));
+        jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, l_filePath1, jr_aget(l_bufferedImageArray, 0));
         if jexc != 0 { return 0; }
-        jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, l_filePath2, jr_aget(l_bufferedImageArray, 1));
+        jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, l_filePath2, jr_aget(l_bufferedImageArray, 1));
         if jexc != 0 { return 0; }
     return 0;
 }

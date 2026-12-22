@@ -19,8 +19,15 @@
 // jfield VectorInfo width height points totalFrames
 var VectorInfo__sinit: i64 = 0;
 recursive fn VectorInfo__clinit() -> i64 {
-    if jexc != 0 || VectorInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VectorInfo__sinit == 2 { return jr_noClassDef("VectorInfo"); }
+    if VectorInfo__sinit != 0 { return 0; }
     VectorInfo__sinit = 1;
+    VectorInfo__clinitBody();
+    if jexc != 0 { VectorInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VectorInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

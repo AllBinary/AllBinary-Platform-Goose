@@ -19,8 +19,15 @@
 // jfield StoreAppClientInformation longArrayIdentifier
 var StoreAppClientInformation__sinit: i64 = 0;
 recursive fn StoreAppClientInformation__clinit() -> i64 {
-    if jexc != 0 || StoreAppClientInformation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreAppClientInformation__sinit == 2 { return jr_noClassDef("StoreAppClientInformation"); }
+    if StoreAppClientInformation__sinit != 0 { return 0; }
     StoreAppClientInformation__sinit = 1;
+    StoreAppClientInformation__clinitBody();
+    if jexc != 0 { StoreAppClientInformation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreAppClientInformation__clinitBody() -> i64 {
     AbeClientInformation__clinit();
     if jexc != 0 { return 0; }
     return 0;

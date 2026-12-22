@@ -21,8 +21,15 @@
 // jabstract PickedUpLayerInterfaceFactoryInterface getAnimationInterface_0
 var PickedUpLayerInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn PickedUpLayerInterfaceFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || PickedUpLayerInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PickedUpLayerInterfaceFactoryInterface__sinit == 2 { return jr_noClassDef("PickedUpLayerInterfaceFactoryInterface"); }
+    if PickedUpLayerInterfaceFactoryInterface__sinit != 0 { return 0; }
     PickedUpLayerInterfaceFactoryInterface__sinit = 1;
+    PickedUpLayerInterfaceFactoryInterface__clinitBody();
+    if jexc != 0 { PickedUpLayerInterfaceFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PickedUpLayerInterfaceFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

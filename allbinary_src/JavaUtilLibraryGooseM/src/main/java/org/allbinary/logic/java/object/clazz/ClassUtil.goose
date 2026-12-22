@@ -18,8 +18,15 @@
 // jclass ClassUtil extends Object
 var ClassUtil__sinit: i64 = 0;
 recursive fn ClassUtil__clinit() -> i64 {
-    if jexc != 0 || ClassUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ClassUtil__sinit == 2 { return jr_noClassDef("ClassUtil"); }
+    if ClassUtil__sinit != 0 { return 0; }
     ClassUtil__sinit = 1;
+    ClassUtil__clinitBody();
+    if jexc != 0 { ClassUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ClassUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -49,7 +56,7 @@ recursive fn ClassUtil__s_viewAll_2__pOS__xAny_String(p_anyType: i64, p_lineBrea
     var l_anyType: i64 = p_anyType;
     var l_lineBreak: i64 = p_lineBreak;
         if jt(jb(l_anyType != 0)) {
-            return ClassUtil__s_viewAll_2__hOS(jr_classNameOf(l_anyType), l_lineBreak);
+            return ClassUtil__s_viewAll_2__hOS__xClass_String(jr_classNameOf(l_anyType), l_lineBreak);
         } else {
             return jr_str("Object Null");
         }
@@ -87,13 +94,13 @@ recursive fn ClassUtil__s_viewAll_2__pOS__xClass_String(p_myClass: i64, p_lineBr
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N67338 = true;
+                var jfirst_N67339 = true;
                 loop {
-                    if !jfirst_N67338 {
+                    if !jfirst_N67339 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N67338 = false;
-                    let jcond_N67476: i64 = jb(l_index < jr_alen(l_classes)); if jexc != 0 || !jt(jcond_N67476) { break; }
+                    jfirst_N67339 = false;
+                    let jcond_N67477: i64 = jb(l_index < jr_alen(l_classes)); if jexc != 0 || !jt(jcond_N67477) { break; }
                 jm_append_1__hS(l_stringBuffer, jr_str("Class: "));
                 if jexc != 0 { break; }
                 jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_classes, l_index)));

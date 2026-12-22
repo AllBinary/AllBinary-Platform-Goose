@@ -19,8 +19,15 @@
 // jfield KeyValuePersistance tsUtil
 var KeyValuePersistance__sinit: i64 = 0;
 recursive fn KeyValuePersistance__clinit() -> i64 {
-    if jexc != 0 || KeyValuePersistance__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeyValuePersistance__sinit == 2 { return jr_noClassDef("KeyValuePersistance"); }
+    if KeyValuePersistance__sinit != 0 { return 0; }
     KeyValuePersistance__sinit = 1;
+    KeyValuePersistance__clinitBody();
+    if jexc != 0 { KeyValuePersistance__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeyValuePersistance__clinitBody() -> i64 {
     BasicPersitance__clinit();
     if jexc != 0 { return 0; }
     return 0;

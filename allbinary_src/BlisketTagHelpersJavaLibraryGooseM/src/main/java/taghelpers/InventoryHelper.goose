@@ -19,8 +19,15 @@
 // jfield InventoryHelper logUtil basicItemData weblisketSession response request streetAddress id searchRequest
 var InventoryHelper__sinit: i64 = 0;
 recursive fn InventoryHelper__clinit() -> i64 {
-    if jexc != 0 || InventoryHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InventoryHelper__sinit == 2 { return jr_noClassDef("InventoryHelper"); }
+    if InventoryHelper__sinit != 0 { return 0; }
     InventoryHelper__sinit = 1;
+    InventoryHelper__clinitBody();
+    if jexc != 0 { InventoryHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InventoryHelper__clinitBody() -> i64 {
     TagHelper__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -114,7 +121,7 @@ recursive fn InventoryHelper__m_search_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_keywords: i64 = jm_get_1__hS(jm_get_0(jm_getParams_0(InventoryHelper__uget_searchRequest(this))), jgetf_KEYWORDS(InventoryHelper__uget_basicItemData(this)));
             if jexc != 0 { break; }
-            let jcond_N74020: i64 = jb(jt(jb(l_keywords == 0)) || jt(jb(jm_compareTo_1__hS(l_keywords, jgetf_EMPTY_STRING(l_stringUtil)) == 0)));
+            let jcond_N74020: i64 = jb(jt(jb(l_keywords == 0)) || jt(jb(jm_compareTo_1__hS__xString(l_keywords, jgetf_EMPTY_STRING(l_stringUtil)) == 0)));
             if jexc != 0 { break; }
             if jt(jcond_N74020) {
                 return jr_str("Please enter a keyword in the search field above the Search button.");
@@ -123,9 +130,9 @@ recursive fn InventoryHelper__m_search_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_result: i64 = jm_searchSingleDynamicPage_0(l_inventoryViewSearchInterface);
             if jexc != 0 { break; }
-            let jcond_N74239: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74240: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N74239) {
+            if jt(jcond_N74240) {
                 jm_putF_3__hSOS(InventoryHelper__uget_logUtil(this), jr_str("Successful Inventory Dynamic Search"), this, jr_str("searchSingleDynamicPage()"));
                 if jexc != 0 { break; }
             }
@@ -136,9 +143,9 @@ recursive fn InventoryHelper__m_search_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to search Inventory by keyword");
-            let jcond_N74412: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74413: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74412) {
+            if jt(jcond_N74413) {
                 jm_put_4__hSOSO(InventoryHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryHelper__uget_commonStrings(this)), this, jr_str("searchSingleDynamicPage()"), l_e);
                 if jexc != 0 { return 0; }
             }

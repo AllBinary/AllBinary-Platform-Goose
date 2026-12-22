@@ -22,8 +22,15 @@ var ColorDeltaFactory__sv_cacheInterface: i64 = 0;
 recursive fn ColorDeltaFactory__sget_cacheInterface() -> i64 { ColorDeltaFactory__clinit(); return ColorDeltaFactory__sv_cacheInterface; }
 recursive fn ColorDeltaFactory__sset_cacheInterface(v: i64) -> i64 { ColorDeltaFactory__clinit(); if jexc != 0 { return 0; } ColorDeltaFactory__sv_cacheInterface = v; return v; }
 recursive fn ColorDeltaFactory__clinit() -> i64 {
-    if jexc != 0 || ColorDeltaFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ColorDeltaFactory__sinit == 2 { return jr_noClassDef("ColorDeltaFactory"); }
+    if ColorDeltaFactory__sinit != 0 { return 0; }
     ColorDeltaFactory__sinit = 1;
+    ColorDeltaFactory__clinitBody();
+    if jexc != 0 { ColorDeltaFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ColorDeltaFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ColorDeltaFactory__sv_cacheInterface = 0;

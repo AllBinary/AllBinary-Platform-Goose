@@ -24,8 +24,15 @@ var TimeUtil__sv_calendar: i64 = 0;
 recursive fn TimeUtil__sget_calendar() -> i64 { TimeUtil__clinit(); return TimeUtil__sv_calendar; }
 recursive fn TimeUtil__sset_calendar(v: i64) -> i64 { TimeUtil__clinit(); if jexc != 0 { return 0; } TimeUtil__sv_calendar = v; return v; }
 recursive fn TimeUtil__clinit() -> i64 {
-    if jexc != 0 || TimeUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimeUtil__sinit == 2 { return jr_noClassDef("TimeUtil"); }
+    if TimeUtil__sinit != 0 { return 0; }
     TimeUtil__sinit = 1;
+    TimeUtil__clinitBody();
+    if jexc != 0 { TimeUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimeUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TimeUtil__new_0(); if jexc != 0 { return 0; } TimeUtil__sv_instance = jv; }

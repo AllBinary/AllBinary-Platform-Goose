@@ -22,8 +22,15 @@ var ScaleProcessor__sv_instanceC: i64 = 0;
 recursive fn ScaleProcessor__sget_instanceC() -> i64 { ScaleProcessor__clinit(); return ScaleProcessor__sv_instanceC; }
 recursive fn ScaleProcessor__sset_instanceC(v: i64) -> i64 { ScaleProcessor__clinit(); if jexc != 0 { return 0; } ScaleProcessor__sv_instanceC = v; return v; }
 recursive fn ScaleProcessor__clinit() -> i64 {
-    if jexc != 0 || ScaleProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScaleProcessor__sinit == 2 { return jr_noClassDef("ScaleProcessor"); }
+    if ScaleProcessor__sinit != 0 { return 0; }
     ScaleProcessor__sinit = 1;
+    ScaleProcessor__clinitBody();
+    if jexc != 0 { ScaleProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScaleProcessor__clinitBody() -> i64 {
     ScaleBaseProcessor__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ScaleProcessor__new_0(); if jexc != 0 { return 0; } ScaleProcessor__sv_instanceC = jv; }

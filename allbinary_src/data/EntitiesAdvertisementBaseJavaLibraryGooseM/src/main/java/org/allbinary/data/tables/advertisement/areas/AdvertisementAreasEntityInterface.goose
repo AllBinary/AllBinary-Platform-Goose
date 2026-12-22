@@ -23,8 +23,15 @@
 // jabstract AdvertisementAreasEntityInterface update_1
 var AdvertisementAreasEntityInterface__sinit: i64 = 0;
 recursive fn AdvertisementAreasEntityInterface__clinit() -> i64 {
-    if jexc != 0 || AdvertisementAreasEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementAreasEntityInterface__sinit == 2 { return jr_noClassDef("AdvertisementAreasEntityInterface"); }
+    if AdvertisementAreasEntityInterface__sinit != 0 { return 0; }
     AdvertisementAreasEntityInterface__sinit = 1;
+    AdvertisementAreasEntityInterface__clinitBody();
+    if jexc != 0 { AdvertisementAreasEntityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementAreasEntityInterface__clinitBody() -> i64 {
     return 0;
 }
 

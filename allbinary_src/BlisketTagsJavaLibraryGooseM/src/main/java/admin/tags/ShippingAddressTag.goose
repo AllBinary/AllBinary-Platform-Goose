@@ -19,8 +19,15 @@
 // jfield ShippingAddressTag logUtil value
 var ShippingAddressTag__sinit: i64 = 0;
 recursive fn ShippingAddressTag__clinit() -> i64 {
-    if jexc != 0 || ShippingAddressTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingAddressTag__sinit == 2 { return jr_noClassDef("ShippingAddressTag"); }
+    if ShippingAddressTag__sinit != 0 { return 0; }
     ShippingAddressTag__sinit = 1;
+    ShippingAddressTag__clinitBody();
+    if jexc != 0 { ShippingAddressTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingAddressTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -135,16 +142,16 @@ recursive fn ShippingAddressTag__m_doStartTag_0(this: i64) -> i64 {
                 let jcond_N71295: i64 = jb(jm_getCommand_0(this) != 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N71295) {
-                    let jcond_N71328: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), ShippingAddressData__sget_SELECT()) == 0);
+                    let jcond_N71328: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), ShippingAddressData__sget_SELECT()) == 0);
                     if jexc != 0 { break; }
                     if jt(jcond_N71328) {
                         jm_set_0(this);
                         if jexc != 0 { break; }
                         return /* junknown CONVERT */ ShippingAddressTag__uget_EVAL_BODY_INCLUDE(this);
                     } else {
-                    let jcond_N71387: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), ShippingAddressData__sget_SETTOBILLINGADDRESS()) == 0);
+                    let jcond_N71388: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), ShippingAddressData__sget_SETTOBILLINGADDRESS()) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N71387) {
+                    if jt(jcond_N71388) {
                         jm_setToBillingAddress_0(this);
                         if jexc != 0 { break; }
                     } else {

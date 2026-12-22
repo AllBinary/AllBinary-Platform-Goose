@@ -19,8 +19,15 @@
 // jfield UpDownVectorAI velocityInterface index
 var UpDownVectorAI__sinit: i64 = 0;
 recursive fn UpDownVectorAI__clinit() -> i64 {
-    if jexc != 0 || UpDownVectorAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UpDownVectorAI__sinit == 2 { return jr_noClassDef("UpDownVectorAI"); }
+    if UpDownVectorAI__sinit != 0 { return 0; }
     UpDownVectorAI__sinit = 1;
+    UpDownVectorAI__clinitBody();
+    if jexc != 0 { UpDownVectorAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UpDownVectorAI__clinitBody() -> i64 {
     BasicAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

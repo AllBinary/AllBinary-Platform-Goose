@@ -18,8 +18,15 @@
 // jclass KeyUtil extends Object
 var KeyUtil__sinit: i64 = 0;
 recursive fn KeyUtil__clinit() -> i64 {
-    if jexc != 0 || KeyUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeyUtil__sinit == 2 { return jr_noClassDef("KeyUtil"); }
+    if KeyUtil__sinit != 0 { return 0; }
     KeyUtil__sinit = 1;
+    KeyUtil__clinitBody();
+    if jexc != 0 { KeyUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeyUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

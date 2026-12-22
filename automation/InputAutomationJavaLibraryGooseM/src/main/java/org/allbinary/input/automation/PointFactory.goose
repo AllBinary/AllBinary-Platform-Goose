@@ -21,8 +21,15 @@ var PointFactory__sv_pointArray: i64 = 0;
 recursive fn PointFactory__sget_pointArray() -> i64 { PointFactory__clinit(); return PointFactory__sv_pointArray; }
 recursive fn PointFactory__sset_pointArray(v: i64) -> i64 { PointFactory__clinit(); if jexc != 0 { return 0; } PointFactory__sv_pointArray = v; return v; }
 recursive fn PointFactory__clinit() -> i64 {
-    if jexc != 0 || PointFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PointFactory__sinit == 2 { return jr_noClassDef("PointFactory"); }
+    if PointFactory__sinit != 0 { return 0; }
     PointFactory__sinit = 1;
+    PointFactory__clinitBody();
+    if jexc != 0 { PointFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PointFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jr_newArray2(3000, 3000); if jexc != 0 { return 0; } PointFactory__sv_pointArray = jv; }

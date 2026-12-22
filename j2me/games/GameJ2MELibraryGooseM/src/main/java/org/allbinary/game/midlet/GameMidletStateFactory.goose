@@ -8,8 +8,15 @@ var GameMidletStateFactory__sv_INSTANCE: i64 = 0;
 recursive fn GameMidletStateFactory__sget_INSTANCE() -> i64 { GameMidletStateFactory__clinit(); return GameMidletStateFactory__sv_INSTANCE; }
 recursive fn GameMidletStateFactory__sset_INSTANCE(v: i64) -> i64 { GameMidletStateFactory__clinit(); if jexc != 0 { return 0; } GameMidletStateFactory__sv_INSTANCE = v; return v; }
 recursive fn GameMidletStateFactory__clinit() -> i64 {
-    if jexc != 0 || GameMidletStateFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameMidletStateFactory__sinit == 2 { return jr_noClassDef("GameMidletStateFactory"); }
+    if GameMidletStateFactory__sinit != 0 { return 0; }
     GameMidletStateFactory__sinit = 1;
+    GameMidletStateFactory__clinitBody();
+    if jexc != 0 { GameMidletStateFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameMidletStateFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GameMidletStateFactory__new_0(); if jexc != 0 { return 0; } GameMidletStateFactory__sv_INSTANCE = jv; }

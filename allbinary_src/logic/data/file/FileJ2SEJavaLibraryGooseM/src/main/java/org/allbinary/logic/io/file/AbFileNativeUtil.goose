@@ -18,8 +18,15 @@
 // jclass AbFileNativeUtil extends Object
 var AbFileNativeUtil__sinit: i64 = 0;
 recursive fn AbFileNativeUtil__clinit() -> i64 {
-    if jexc != 0 || AbFileNativeUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbFileNativeUtil__sinit == 2 { return jr_noClassDef("AbFileNativeUtil"); }
+    if AbFileNativeUtil__sinit != 0 { return 0; }
     AbFileNativeUtil__sinit = 1;
+    AbFileNativeUtil__clinitBody();
+    if jexc != 0 { AbFileNativeUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbFileNativeUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

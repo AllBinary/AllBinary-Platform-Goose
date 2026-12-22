@@ -19,8 +19,15 @@
 // jfield CustomGravityConstantVelocityMovement customGravity gravityUtil
 var CustomGravityConstantVelocityMovement__sinit: i64 = 0;
 recursive fn CustomGravityConstantVelocityMovement__clinit() -> i64 {
-    if jexc != 0 || CustomGravityConstantVelocityMovement__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomGravityConstantVelocityMovement__sinit == 2 { return jr_noClassDef("CustomGravityConstantVelocityMovement"); }
+    if CustomGravityConstantVelocityMovement__sinit != 0 { return 0; }
     CustomGravityConstantVelocityMovement__sinit = 1;
+    CustomGravityConstantVelocityMovement__clinitBody();
+    if jexc != 0 { CustomGravityConstantVelocityMovement__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomGravityConstantVelocityMovement__clinitBody() -> i64 {
     BasicConstantVelocityMovement__clinit();
     if jexc != 0 { return 0; }
     return 0;

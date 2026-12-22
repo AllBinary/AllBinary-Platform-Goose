@@ -25,8 +25,15 @@ var ThreadPool__sv_NORMAL_PRIORITY: i64 = 0;
 recursive fn ThreadPool__sget_NORMAL_PRIORITY() -> i64 { ThreadPool__clinit(); return ThreadPool__sv_NORMAL_PRIORITY; }
 recursive fn ThreadPool__sset_NORMAL_PRIORITY(v: i64) -> i64 { ThreadPool__clinit(); if jexc != 0 { return 0; } ThreadPool__sv_NORMAL_PRIORITY = v; return v; }
 recursive fn ThreadPool__clinit() -> i64 {
-    if jexc != 0 || ThreadPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ThreadPool__sinit == 2 { return jr_noClassDef("ThreadPool"); }
+    if ThreadPool__sinit != 0 { return 0; }
     ThreadPool__sinit = 1;
+    ThreadPool__clinitBody();
+    if jexc != 0 { ThreadPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ThreadPool__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ThreadPool__sv_ROOT_NAME = jr_str("-PooledThread-");

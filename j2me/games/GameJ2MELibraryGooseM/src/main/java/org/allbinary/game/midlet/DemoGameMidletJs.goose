@@ -19,8 +19,15 @@
 // jabstract DemoGameMidletJs createDemoGameCanvasRunnableInterface_0
 var DemoGameMidletJs__sinit: i64 = 0;
 recursive fn DemoGameMidletJs__clinit() -> i64 {
-    if jexc != 0 || DemoGameMidletJs__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DemoGameMidletJs__sinit == 2 { return jr_noClassDef("DemoGameMidletJs"); }
+    if DemoGameMidletJs__sinit != 0 { return 0; }
     DemoGameMidletJs__sinit = 1;
+    DemoGameMidletJs__clinitBody();
+    if jexc != 0 { DemoGameMidletJs__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DemoGameMidletJs__clinitBody() -> i64 {
     return 0;
 }
 

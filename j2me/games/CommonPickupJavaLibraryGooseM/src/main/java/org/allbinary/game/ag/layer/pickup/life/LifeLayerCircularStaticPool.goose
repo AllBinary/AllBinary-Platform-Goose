@@ -18,8 +18,15 @@
 // jclass LifeLayerCircularStaticPool extends AllBinaryLayerCircularPool
 var LifeLayerCircularStaticPool__sinit: i64 = 0;
 recursive fn LifeLayerCircularStaticPool__clinit() -> i64 {
-    if jexc != 0 || LifeLayerCircularStaticPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LifeLayerCircularStaticPool__sinit == 2 { return jr_noClassDef("LifeLayerCircularStaticPool"); }
+    if LifeLayerCircularStaticPool__sinit != 0 { return 0; }
     LifeLayerCircularStaticPool__sinit = 1;
+    LifeLayerCircularStaticPool__clinitBody();
+    if jexc != 0 { LifeLayerCircularStaticPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LifeLayerCircularStaticPool__clinitBody() -> i64 {
     AllBinaryLayerCircularPool__clinit();
     if jexc != 0 { return 0; }
     return 0;

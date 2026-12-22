@@ -22,8 +22,15 @@ var TitleBodyCustomizerView__sv_NAME: i64 = 0;
 recursive fn TitleBodyCustomizerView__sget_NAME() -> i64 { TitleBodyCustomizerView__clinit(); return TitleBodyCustomizerView__sv_NAME; }
 recursive fn TitleBodyCustomizerView__sset_NAME(v: i64) -> i64 { TitleBodyCustomizerView__clinit(); if jexc != 0 { return 0; } TitleBodyCustomizerView__sv_NAME = v; return v; }
 recursive fn TitleBodyCustomizerView__clinit() -> i64 {
-    if jexc != 0 || TitleBodyCustomizerView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TitleBodyCustomizerView__sinit == 2 { return jr_noClassDef("TitleBodyCustomizerView"); }
+    if TitleBodyCustomizerView__sinit != 0 { return 0; }
     TitleBodyCustomizerView__sinit = 1;
+    TitleBodyCustomizerView__clinitBody();
+    if jexc != 0 { TitleBodyCustomizerView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TitleBodyCustomizerView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     TitleBodyCustomizerView__sv_NAME = jr_str("None");
@@ -69,7 +76,7 @@ recursive fn TitleBodyCustomizerView__m_toXmlNode_1__pO(this: i64, p_document: i
         if jt(jcond_N73131) {
             l_pageName = TitleBodyCustomizerView__sget_NAME();
         }
-        return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName);
+        return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName);
     return 0;
 }
 recursive fn TitleBodyCustomizerView__m_view_0(this: i64) -> i64 {
@@ -85,9 +92,9 @@ recursive fn TitleBodyCustomizerView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73570: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73571: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73570) {
+            if jt(jcond_N73571) {
                 jm_put_4__hSOSO(TitleBodyCustomizerView__uget_logUtil(this), jgetf_EXCEPTION(TitleBodyCustomizerView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

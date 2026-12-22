@@ -21,8 +21,15 @@ var GenericProfileDataWorkerData__sv_NAME: i64 = 0;
 recursive fn GenericProfileDataWorkerData__sget_NAME() -> i64 { GenericProfileDataWorkerData__clinit(); return GenericProfileDataWorkerData__sv_NAME; }
 recursive fn GenericProfileDataWorkerData__sset_NAME(v: i64) -> i64 { GenericProfileDataWorkerData__clinit(); if jexc != 0 { return 0; } GenericProfileDataWorkerData__sv_NAME = v; return v; }
 recursive fn GenericProfileDataWorkerData__clinit() -> i64 {
-    if jexc != 0 || GenericProfileDataWorkerData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericProfileDataWorkerData__sinit == 2 { return jr_noClassDef("GenericProfileDataWorkerData"); }
+    if GenericProfileDataWorkerData__sinit != 0 { return 0; }
     GenericProfileDataWorkerData__sinit = 1;
+    GenericProfileDataWorkerData__clinitBody();
+    if jexc != 0 { GenericProfileDataWorkerData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericProfileDataWorkerData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     GenericProfileDataWorkerData__sv_NAME = jr_str("GENERIC_PROFILE_DATA_WORKER_NAME");

@@ -21,8 +21,15 @@ var MidletIcon__sv_RESOURCE: i64 = 0;
 recursive fn MidletIcon__sget_RESOURCE() -> i64 { MidletIcon__clinit(); return MidletIcon__sv_RESOURCE; }
 recursive fn MidletIcon__sset_RESOURCE(v: i64) -> i64 { MidletIcon__clinit(); if jexc != 0 { return 0; } MidletIcon__sv_RESOURCE = v; return v; }
 recursive fn MidletIcon__clinit() -> i64 {
-    if jexc != 0 || MidletIcon__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MidletIcon__sinit == 2 { return jr_noClassDef("MidletIcon"); }
+    if MidletIcon__sinit != 0 { return 0; }
     MidletIcon__sinit = 1;
+    MidletIcon__clinitBody();
+    if jexc != 0 { MidletIcon__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MidletIcon__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     MidletIcon__sv_RESOURCE = jr_str("icon");

@@ -21,8 +21,15 @@ var MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL: i64 = 0;
 recursive fn MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL() -> i64 { MineLayerCircularStaticPool__clinit(); return MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL; }
 recursive fn MineLayerCircularStaticPool__sset_WEAPON_LAYER_CIRCULAR_STATIC_POOL(v: i64) -> i64 { MineLayerCircularStaticPool__clinit(); if jexc != 0 { return 0; } MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = v; return v; }
 recursive fn MineLayerCircularStaticPool__clinit() -> i64 {
-    if jexc != 0 || MineLayerCircularStaticPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MineLayerCircularStaticPool__sinit == 2 { return jr_noClassDef("MineLayerCircularStaticPool"); }
+    if MineLayerCircularStaticPool__sinit != 0 { return 0; }
     MineLayerCircularStaticPool__sinit = 1;
+    MineLayerCircularStaticPool__clinitBody();
+    if jexc != 0 { MineLayerCircularStaticPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MineLayerCircularStaticPool__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = WeaponLayerCircularPool__new_0(); if jexc != 0 { return 0; } MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = jv; }

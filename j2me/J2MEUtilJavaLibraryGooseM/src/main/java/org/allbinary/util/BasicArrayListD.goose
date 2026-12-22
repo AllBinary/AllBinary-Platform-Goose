@@ -18,8 +18,15 @@
 // jclass BasicArrayListD extends BasicArrayListS
 var BasicArrayListD__sinit: i64 = 0;
 recursive fn BasicArrayListD__clinit() -> i64 {
-    if jexc != 0 || BasicArrayListD__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicArrayListD__sinit == 2 { return jr_noClassDef("BasicArrayListD"); }
+    if BasicArrayListD__sinit != 0 { return 0; }
     BasicArrayListD__sinit = 1;
+    BasicArrayListD__clinitBody();
+    if jexc != 0 { BasicArrayListD__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicArrayListD__clinitBody() -> i64 {
     BasicArrayListS__clinit();
     if jexc != 0 { return 0; }
     return 0;

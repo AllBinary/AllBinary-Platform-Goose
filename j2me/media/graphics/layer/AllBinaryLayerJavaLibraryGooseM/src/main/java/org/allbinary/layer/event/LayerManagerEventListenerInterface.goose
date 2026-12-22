@@ -20,8 +20,15 @@
 // jabstract LayerManagerEventListenerInterface onDeleteLayerManagerEvent_1
 var LayerManagerEventListenerInterface__sinit: i64 = 0;
 recursive fn LayerManagerEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || LayerManagerEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerManagerEventListenerInterface__sinit == 2 { return jr_noClassDef("LayerManagerEventListenerInterface"); }
+    if LayerManagerEventListenerInterface__sinit != 0 { return 0; }
     LayerManagerEventListenerInterface__sinit = 1;
+    LayerManagerEventListenerInterface__clinitBody();
+    if jexc != 0 { LayerManagerEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerManagerEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -20,8 +20,15 @@
 // jabstract MenuListener close_0
 var MenuListener__sinit: i64 = 0;
 recursive fn MenuListener__clinit() -> i64 {
-    if jexc != 0 || MenuListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MenuListener__sinit == 2 { return jr_noClassDef("MenuListener"); }
+    if MenuListener__sinit != 0 { return 0; }
     MenuListener__sinit = 1;
+    MenuListener__clinitBody();
+    if jexc != 0 { MenuListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MenuListener__clinitBody() -> i64 {
     return 0;
 }
 

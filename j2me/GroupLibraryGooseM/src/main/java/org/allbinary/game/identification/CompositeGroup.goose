@@ -19,8 +19,15 @@
 // jfield CompositeGroup logUtil groupInterface list
 var CompositeGroup__sinit: i64 = 0;
 recursive fn CompositeGroup__clinit() -> i64 {
-    if jexc != 0 || CompositeGroup__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CompositeGroup__sinit == 2 { return jr_noClassDef("CompositeGroup"); }
+    if CompositeGroup__sinit != 0 { return 0; }
     CompositeGroup__sinit = 1;
+    CompositeGroup__clinitBody();
+    if jexc != 0 { CompositeGroup__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CompositeGroup__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

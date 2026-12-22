@@ -24,8 +24,15 @@ var AlwaysActionScriptConditionData__sv_IS_ON: i64 = 0;
 recursive fn AlwaysActionScriptConditionData__sget_IS_ON() -> i64 { AlwaysActionScriptConditionData__clinit(); return AlwaysActionScriptConditionData__sv_IS_ON; }
 recursive fn AlwaysActionScriptConditionData__sset_IS_ON(v: i64) -> i64 { AlwaysActionScriptConditionData__clinit(); if jexc != 0 { return 0; } AlwaysActionScriptConditionData__sv_IS_ON = v; return v; }
 recursive fn AlwaysActionScriptConditionData__clinit() -> i64 {
-    if jexc != 0 || AlwaysActionScriptConditionData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AlwaysActionScriptConditionData__sinit == 2 { return jr_noClassDef("AlwaysActionScriptConditionData"); }
+    if AlwaysActionScriptConditionData__sinit != 0 { return 0; }
     AlwaysActionScriptConditionData__sinit = 1;
+    AlwaysActionScriptConditionData__clinitBody();
+    if jexc != 0 { AlwaysActionScriptConditionData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AlwaysActionScriptConditionData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AlwaysActionScriptConditionData__sv_NAME = jr_str("ALWAYS_ACTION_CONDITION_NAME");

@@ -22,8 +22,15 @@ var CustomizerUtil__sv_instance: i64 = 0;
 recursive fn CustomizerUtil__sget_instance() -> i64 { CustomizerUtil__clinit(); return CustomizerUtil__sv_instance; }
 recursive fn CustomizerUtil__sset_instance(v: i64) -> i64 { CustomizerUtil__clinit(); if jexc != 0 { return 0; } CustomizerUtil__sv_instance = v; return v; }
 recursive fn CustomizerUtil__clinit() -> i64 {
-    if jexc != 0 || CustomizerUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomizerUtil__sinit == 2 { return jr_noClassDef("CustomizerUtil"); }
+    if CustomizerUtil__sinit != 0 { return 0; }
     CustomizerUtil__sinit = 1;
+    CustomizerUtil__clinitBody();
+    if jexc != 0 { CustomizerUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomizerUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CustomizerUtil__new_0(); if jexc != 0 { return 0; } CustomizerUtil__sv_instance = jv; }

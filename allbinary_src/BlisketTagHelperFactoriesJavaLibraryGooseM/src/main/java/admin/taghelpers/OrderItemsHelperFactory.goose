@@ -19,8 +19,15 @@
 // jfield OrderItemsHelperFactory logUtil
 var OrderItemsHelperFactory__sinit: i64 = 0;
 recursive fn OrderItemsHelperFactory__clinit() -> i64 {
-    if jexc != 0 || OrderItemsHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderItemsHelperFactory__sinit == 2 { return jr_noClassDef("OrderItemsHelperFactory"); }
+    if OrderItemsHelperFactory__sinit != 0 { return 0; }
     OrderItemsHelperFactory__sinit = 1;
+    OrderItemsHelperFactory__clinitBody();
+    if jexc != 0 { OrderItemsHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderItemsHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

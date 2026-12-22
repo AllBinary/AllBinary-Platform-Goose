@@ -18,8 +18,15 @@
 // jclass CustomTransformInfo extends TransformInfo implements TransformInfoInterface
 var CustomTransformInfo__sinit: i64 = 0;
 recursive fn CustomTransformInfo__clinit() -> i64 {
-    if jexc != 0 || CustomTransformInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomTransformInfo__sinit == 2 { return jr_noClassDef("CustomTransformInfo"); }
+    if CustomTransformInfo__sinit != 0 { return 0; }
     CustomTransformInfo__sinit = 1;
+    CustomTransformInfo__clinitBody();
+    if jexc != 0 { CustomTransformInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomTransformInfo__clinitBody() -> i64 {
     TransformInfo__clinit();
     if jexc != 0 { return 0; }
     return 0;

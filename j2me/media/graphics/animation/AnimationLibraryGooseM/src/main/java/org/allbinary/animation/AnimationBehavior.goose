@@ -21,8 +21,15 @@ var AnimationBehavior__sv_instance: i64 = 0;
 recursive fn AnimationBehavior__sget_instance() -> i64 { AnimationBehavior__clinit(); return AnimationBehavior__sv_instance; }
 recursive fn AnimationBehavior__sset_instance(v: i64) -> i64 { AnimationBehavior__clinit(); if jexc != 0 { return 0; } AnimationBehavior__sv_instance = v; return v; }
 recursive fn AnimationBehavior__clinit() -> i64 {
-    if jexc != 0 || AnimationBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AnimationBehavior__sinit == 2 { return jr_noClassDef("AnimationBehavior"); }
+    if AnimationBehavior__sinit != 0 { return 0; }
     AnimationBehavior__sinit = 1;
+    AnimationBehavior__clinitBody();
+    if jexc != 0 { AnimationBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AnimationBehavior__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AnimationBehavior__new_0(); if jexc != 0 { return 0; } AnimationBehavior__sv_instance = jv; }

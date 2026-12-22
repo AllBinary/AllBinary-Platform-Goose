@@ -19,8 +19,15 @@
 // jfield TouchButtonsPaintableComposite logUtil commonStrings inputMappingInterface touchButtonsPaintable timeHelper released METHOD_NAME RELEASE FAST_REPEAT IGNORE
 var TouchButtonsPaintableComposite__sinit: i64 = 0;
 recursive fn TouchButtonsPaintableComposite__clinit() -> i64 {
-    if jexc != 0 || TouchButtonsPaintableComposite__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButtonsPaintableComposite__sinit == 2 { return jr_noClassDef("TouchButtonsPaintableComposite"); }
+    if TouchButtonsPaintableComposite__sinit != 0 { return 0; }
     TouchButtonsPaintableComposite__sinit = 1;
+    TouchButtonsPaintableComposite__clinitBody();
+    if jexc != 0 { TouchButtonsPaintableComposite__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButtonsPaintableComposite__clinitBody() -> i64 {
     ProcessPaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

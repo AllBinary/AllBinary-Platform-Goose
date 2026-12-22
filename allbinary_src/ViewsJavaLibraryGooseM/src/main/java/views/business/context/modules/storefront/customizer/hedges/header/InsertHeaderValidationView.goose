@@ -19,8 +19,15 @@
 // jfield InsertHeaderValidationView logUtil LOGOPATH
 var InsertHeaderValidationView__sinit: i64 = 0;
 recursive fn InsertHeaderValidationView__clinit() -> i64 {
-    if jexc != 0 || InsertHeaderValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InsertHeaderValidationView__sinit == 2 { return jr_noClassDef("InsertHeaderValidationView"); }
+    if InsertHeaderValidationView__sinit != 0 { return 0; }
     InsertHeaderValidationView__sinit = 1;
+    InsertHeaderValidationView__clinitBody();
+    if jexc != 0 { InsertHeaderValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InsertHeaderValidationView__clinitBody() -> i64 {
     TopBarView__clinit();
     if jexc != 0 { return 0; }
     return 0;

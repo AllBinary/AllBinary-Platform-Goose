@@ -36,8 +36,15 @@
 // jabstract LayerInterface getType_0
 var LayerInterface__sinit: i64 = 0;
 recursive fn LayerInterface__clinit() -> i64 {
-    if jexc != 0 || LayerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerInterface__sinit == 2 { return jr_noClassDef("LayerInterface"); }
+    if LayerInterface__sinit != 0 { return 0; }
     LayerInterface__sinit = 1;
+    LayerInterface__clinitBody();
+    if jexc != 0 { LayerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -25,8 +25,15 @@ var NullInputRobot__sv_NAME: i64 = 0;
 recursive fn NullInputRobot__sget_NAME() -> i64 { NullInputRobot__clinit(); return NullInputRobot__sv_NAME; }
 recursive fn NullInputRobot__sset_NAME(v: i64) -> i64 { NullInputRobot__clinit(); if jexc != 0 { return 0; } NullInputRobot__sv_NAME = v; return v; }
 recursive fn NullInputRobot__clinit() -> i64 {
-    if jexc != 0 || NullInputRobot__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullInputRobot__sinit == 2 { return jr_noClassDef("NullInputRobot"); }
+    if NullInputRobot__sinit != 0 { return 0; }
     NullInputRobot__sinit = 1;
+    NullInputRobot__clinitBody();
+    if jexc != 0 { NullInputRobot__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullInputRobot__clinitBody() -> i64 {
     AbstractInputRobot__clinit();
     if jexc != 0 { return 0; }
     NullInputRobot__sv_LIBRARY_NAME = jr_str("null");

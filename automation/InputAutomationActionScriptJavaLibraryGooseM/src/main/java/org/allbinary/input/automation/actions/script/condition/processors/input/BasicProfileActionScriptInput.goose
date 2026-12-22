@@ -19,8 +19,15 @@
 // jfield BasicProfileActionScriptInput logUtil inputRobotInterface time
 var BasicProfileActionScriptInput__sinit: i64 = 0;
 recursive fn BasicProfileActionScriptInput__clinit() -> i64 {
-    if jexc != 0 || BasicProfileActionScriptInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicProfileActionScriptInput__sinit == 2 { return jr_noClassDef("BasicProfileActionScriptInput"); }
+    if BasicProfileActionScriptInput__sinit != 0 { return 0; }
     BasicProfileActionScriptInput__sinit = 1;
+    BasicProfileActionScriptInput__clinitBody();
+    if jexc != 0 { BasicProfileActionScriptInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicProfileActionScriptInput__clinitBody() -> i64 {
     BasicProfileActionScriptProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -125,7 +132,7 @@ recursive fn BasicProfileActionScriptInput__m_BasicProfileActionScriptInput_toHa
 recursive fn BasicProfileActionScriptInput__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        var l_node: i64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, GenericProfileActionScriptInputData__sget_NAME(), jm_BasicProfileActionScriptInput_toHashMap_0(this));
+        var l_node: i64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, GenericProfileActionScriptInputData__sget_NAME(), jm_BasicProfileActionScriptInput_toHashMap_0(this));
         if jexc != 0 { return 0; }
         return l_node;
     return 0;
@@ -149,9 +156,9 @@ recursive fn BasicProfileActionScriptInput__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str(" Input Type: "));
         if jexc != 0 { return 0; }
-        let jcond_N74399: i64 = jb(jm_getInputRobotInterface_0(this) != 0);
+        let jcond_N74423: i64 = jb(jm_getInputRobotInterface_0(this) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N74399) {
+        if jt(jcond_N74423) {
             jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getInputRobotInterface_0(this)));
             if jexc != 0 { return 0; }
         } else {

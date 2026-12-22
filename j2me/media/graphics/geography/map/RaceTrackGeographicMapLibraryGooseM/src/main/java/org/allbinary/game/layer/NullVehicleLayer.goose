@@ -21,8 +21,15 @@ var NullVehicleLayer__sv_NULL_VEHICLE_LAYER: i64 = 0;
 recursive fn NullVehicleLayer__sget_NULL_VEHICLE_LAYER() -> i64 { NullVehicleLayer__clinit(); return NullVehicleLayer__sv_NULL_VEHICLE_LAYER; }
 recursive fn NullVehicleLayer__sset_NULL_VEHICLE_LAYER(v: i64) -> i64 { NullVehicleLayer__clinit(); if jexc != 0 { return 0; } NullVehicleLayer__sv_NULL_VEHICLE_LAYER = v; return v; }
 recursive fn NullVehicleLayer__clinit() -> i64 {
-    if jexc != 0 || NullVehicleLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullVehicleLayer__sinit == 2 { return jr_noClassDef("NullVehicleLayer"); }
+    if NullVehicleLayer__sinit != 0 { return 0; }
     NullVehicleLayer__sinit = 1;
+    NullVehicleLayer__clinitBody();
+    if jexc != 0 { NullVehicleLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullVehicleLayer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullVehicleLayer__new_0(); if jexc != 0 { return 0; } NullVehicleLayer__sv_NULL_VEHICLE_LAYER = jv; }

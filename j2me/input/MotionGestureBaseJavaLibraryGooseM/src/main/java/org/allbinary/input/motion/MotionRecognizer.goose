@@ -18,8 +18,15 @@
 // jclass MotionRecognizer extends Object
 var MotionRecognizer__sinit: i64 = 0;
 recursive fn MotionRecognizer__clinit() -> i64 {
-    if jexc != 0 || MotionRecognizer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionRecognizer__sinit == 2 { return jr_noClassDef("MotionRecognizer"); }
+    if MotionRecognizer__sinit != 0 { return 0; }
     MotionRecognizer__sinit = 1;
+    MotionRecognizer__clinitBody();
+    if jexc != 0 { MotionRecognizer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionRecognizer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

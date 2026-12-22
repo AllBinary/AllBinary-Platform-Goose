@@ -19,8 +19,15 @@
 // jfield CompoundAnimationInterfaceFactory basicAnimationInterfaceFactoryInterfaceArrayP animationBehaviorFactory
 var CompoundAnimationInterfaceFactory__sinit: i64 = 0;
 recursive fn CompoundAnimationInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || CompoundAnimationInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CompoundAnimationInterfaceFactory__sinit == 2 { return jr_noClassDef("CompoundAnimationInterfaceFactory"); }
+    if CompoundAnimationInterfaceFactory__sinit != 0 { return 0; }
     CompoundAnimationInterfaceFactory__sinit = 1;
+    CompoundAnimationInterfaceFactory__clinitBody();
+    if jexc != 0 { CompoundAnimationInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CompoundAnimationInterfaceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

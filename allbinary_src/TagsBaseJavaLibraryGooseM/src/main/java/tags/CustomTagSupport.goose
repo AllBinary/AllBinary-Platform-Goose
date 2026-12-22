@@ -19,8 +19,15 @@
 // jfield CustomTagSupport commonStrings tagStrings
 var CustomTagSupport__sinit: i64 = 0;
 recursive fn CustomTagSupport__clinit() -> i64 {
-    if jexc != 0 || CustomTagSupport__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomTagSupport__sinit == 2 { return jr_noClassDef("CustomTagSupport"); }
+    if CustomTagSupport__sinit != 0 { return 0; }
     CustomTagSupport__sinit = 1;
+    CustomTagSupport__clinitBody();
+    if jexc != 0 { CustomTagSupport__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomTagSupport__clinitBody() -> i64 {
     TagSupport__clinit();
     if jexc != 0 { return 0; }
     return 0;

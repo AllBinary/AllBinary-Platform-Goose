@@ -19,8 +19,15 @@
 // jfield User logUtil userName prefixName firstName lastName middleName suffixName company positionAtCompany mainEmail secondaryEmail homePhone cellPhone workPhone otherContact electronicDevice fax role encryption secret password enable permissions userConfigurationInterface
 var User__sinit: i64 = 0;
 recursive fn User__clinit() -> i64 {
-    if jexc != 0 || User__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if User__sinit == 2 { return jr_noClassDef("User"); }
+    if User__sinit != 0 { return 0; }
     User__sinit = 1;
+    User__clinitBody();
+    if jexc != 0 { User__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn User__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -59,7 +66,7 @@ recursive fn User__init_1(this: i64, p_request: i64) -> i64 {
     if jexc != 0 { return 0; }
         jm_getFormData_1__hO(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
         if jexc != 0 { return 0; }
-        User__uset_userConfigurationInterface(this, UserConfigurationInterfaceFactory__s_getInstance_1__hO(jm_getRole_0(this)));
+        User__uset_userConfigurationInterface(this, UserConfigurationInterfaceFactory__s_getInstance_1__hO__xUserRole(jm_getRole_0(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -80,7 +87,7 @@ recursive fn User__init_b_1(this: i64, p_userHashMap: i64) -> i64 {
     if jexc != 0 { return 0; }
         jm_getFormData_1__hO(this, l_userHashMap);
         if jexc != 0 { return 0; }
-        User__uset_userConfigurationInterface(this, UserConfigurationInterfaceFactory__s_getInstance_1__hO(jm_getRole_0(this)));
+        User__uset_userConfigurationInterface(this, UserConfigurationInterfaceFactory__s_getInstance_1__hO__xUserRole(jm_getRole_0(this)));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -103,9 +110,9 @@ recursive fn User__m_getFormData_1__pO(this: i64, p_userHashMap: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N77292: i64 = jb(jt(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_userName(this))) && jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_passwordString)));
+        let jcond_N77316: i64 = jb(jt(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_userName(this))) && jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_passwordString)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N77292) {
+        if jt(jcond_N77316) {
             User__uset_userName(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEUSERNAME())));
             if jexc != 0 { return 0; }
             jasg(l_passwordString, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEPASSWORD())));
@@ -151,9 +158,9 @@ recursive fn User__m_getFormData_1__pO(this: i64, p_userHashMap: i64) -> i64 {
         if jexc != 0 { return 0; }
         User__uset_permissions(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PERMISSIONS())));
         if jexc != 0 { return 0; }
-        let jcond_N79558: i64 = jb(jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_permissions(this)))) && jt(jb(jm_compareTo_1__hS(User__uget_permissions(this), jgetf_NAME(StoreFrontData__s_getInstance_0())) == 0)));
+        let jcond_N79582: i64 = jb(jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_permissions(this)))) && jt(jb(jm_compareTo_1__hS__xString(User__uget_permissions(this), jgetf_NAME(StoreFrontData__s_getInstance_0())) == 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N79558) {
+        if jt(jcond_N79582) {
             User__uset_permissions(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))));
         if jexc != 0 { return 0; }
         } else if jt(jb(User__uget_permissions(this) == 0)) {
@@ -167,31 +174,31 @@ recursive fn User__m_isValid_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
             var l_valid: i64 = Boolean__s_valueOf_1(1);
-            let jcond_N80086: i64 = jnot(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), User__uget_userName(this))));
+            let jcond_N80111: i64 = jnot(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), User__uget_userName(this))));
             if jexc != 0 { break; }
-            if jt(jcond_N80086) {
+            if jt(jcond_N80111) {
                 l_valid = Boolean__s_valueOf_1(0);
             }
-            let jcond_N80196: i64 = jnot(jm_booleanValue_0(jm_isValid_0(User__uget_password(this))));
+            let jcond_N80221: i64 = jnot(jm_booleanValue_0(jm_isValid_0(User__uget_password(this))));
             if jexc != 0 { break; }
-            if jt(jcond_N80196) {
+            if jt(jcond_N80221) {
                 l_valid = Boolean__s_valueOf_1(0);
             }
             var l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
             if jexc != 0 { break; }
-            let jcond_N80341: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()));
+            let jcond_N80366: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()));
             if jexc != 0 { break; }
-            if jt(jcond_N80341) {
+            if jt(jcond_N80366) {
                 l_valid = Boolean__s_valueOf_1(0);
             }
-            let jcond_N80456: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()));
+            let jcond_N80481: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()));
             if jexc != 0 { break; }
-            if jt(jcond_N80456) {
+            if jt(jcond_N80481) {
                 l_valid = Boolean__s_valueOf_1(0);
             }
-            let jcond_N80571: i64 = jb(jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) || jt(jb(jm_indexOf_1__hS(User__uget_mainEmail(this), jr_str("@")) == (-1))));
+            let jcond_N80596: i64 = jb(jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) || jt(jb(jm_indexOf_1__hS__xString(User__uget_mainEmail(this), jr_str("@")) == (-1))));
             if jexc != 0 { break; }
-            if jt(jcond_N80571) {
+            if jt(jcond_N80596) {
                 l_valid = Boolean__s_valueOf_1(0);
             }
             return l_valid;
@@ -200,9 +207,9 @@ recursive fn User__m_isValid_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N80767: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATIONERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N80793: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATIONERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N80767) {
+            if jt(jcond_N80793) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_put_4__hSOSO(User__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(l_commonStrings), l_e);
@@ -224,21 +231,21 @@ recursive fn User__m_validationInfo_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_append_1__hS(l_stringBuffer, jm_getValidationInfo_0(User__uget_password(this)));
             if jexc != 0 { break; }
-            let jcond_N81264: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()));
+            let jcond_N81290: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()));
             if jexc != 0 { break; }
-            if jt(jcond_N81264) {
+            if jt(jcond_N81290) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid First Name.<br />"));
                 if jexc != 0 { break; }
             }
-            let jcond_N81372: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()));
+            let jcond_N81398: i64 = jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()));
             if jexc != 0 { break; }
-            if jt(jcond_N81372) {
+            if jt(jcond_N81398) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid Last Name.<br />"));
                 if jexc != 0 { break; }
             }
-            let jcond_N81480: i64 = jb(jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) || jt(jb(jm_indexOf_1__hS(User__uget_mainEmail(this), jr_str("@")) == (-1))));
+            let jcond_N81506: i64 = jb(jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) || jt(jb(jm_indexOf_1__hS__xString(User__uget_mainEmail(this), jr_str("@")) == (-1))));
             if jexc != 0 { break; }
-            if jt(jcond_N81480) {
+            if jt(jcond_N81506) {
                 jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid email address.<br />"));
                 if jexc != 0 { break; }
             }
@@ -248,9 +255,9 @@ recursive fn User__m_validationInfo_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N81679: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N81706: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N81679) {
+            if jt(jcond_N81706) {
                 jm_put_4__hSOSO(User__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -604,9 +611,9 @@ recursive fn User__m_toHashMap_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_values, UserData__sget_FAX(), User__uget_fax(this));
         if jexc != 0 { return 0; }
-        let jcond_N86797: i64 = jb(jm_getRole_0(this) != 0);
+        let jcond_N86824: i64 = jb(jm_getRole_0(this) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N86797) {
+        if jt(jcond_N86824) {
             jm_put_2__hSS(l_values, jm_toString_0(UserRoleData__sget_NAME()), jm_toString_0(jm_getRole_0(this)));
             if jexc != 0 { return 0; }
         }

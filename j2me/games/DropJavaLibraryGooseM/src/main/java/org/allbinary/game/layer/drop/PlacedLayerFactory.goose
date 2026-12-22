@@ -8,8 +8,15 @@ var PlacedLayerFactory__sv_instance: i64 = 0;
 recursive fn PlacedLayerFactory__sget_instance() -> i64 { PlacedLayerFactory__clinit(); return PlacedLayerFactory__sv_instance; }
 recursive fn PlacedLayerFactory__sset_instance(v: i64) -> i64 { PlacedLayerFactory__clinit(); if jexc != 0 { return 0; } PlacedLayerFactory__sv_instance = v; return v; }
 recursive fn PlacedLayerFactory__clinit() -> i64 {
-    if jexc != 0 || PlacedLayerFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PlacedLayerFactory__sinit == 2 { return jr_noClassDef("PlacedLayerFactory"); }
+    if PlacedLayerFactory__sinit != 0 { return 0; }
     PlacedLayerFactory__sinit = 1;
+    PlacedLayerFactory__clinitBody();
+    if jexc != 0 { PlacedLayerFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PlacedLayerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PlacedLayerFactory__new_0(); if jexc != 0 { return 0; } PlacedLayerFactory__sv_instance = jv; }

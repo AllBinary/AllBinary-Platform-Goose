@@ -19,8 +19,15 @@
 // jfield BasketTag logUtil command storeName propertiesHashMap
 var BasketTag__sinit: i64 = 0;
 recursive fn BasketTag__clinit() -> i64 {
-    if jexc != 0 || BasketTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasketTag__sinit == 2 { return jr_noClassDef("BasketTag"); }
+    if BasketTag__sinit != 0 { return 0; }
     BasketTag__sinit = 1;
+    BasketTag__clinitBody();
+    if jexc != 0 { BasketTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasketTag__clinitBody() -> i64 {
     CustomTagSupport__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -79,9 +86,9 @@ recursive fn BasketTag__m_isBasketEmpty_0(this: i64) -> i64 {
         else if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N71124: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71146: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71124) {
+            if jt(jcond_N71146) {
                 jm_put_4__hSOSO(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str("isBasketEmpty()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -112,9 +119,9 @@ recursive fn BasketTag__m_addItemToBasket_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to add item from Basket");
-            let jcond_N71688: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71710: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71688) {
+            if jt(jcond_N71710) {
                 jm_put_4__hSOSO(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str("addItemToBasket()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -145,9 +152,9 @@ recursive fn BasketTag__m_removeItemFromBasket_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to remove item from Basket");
-            let jcond_N72252: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72274: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72252) {
+            if jt(jcond_N72274) {
                 jm_put_4__hSOSO(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str("removeItemFromBasket()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -178,9 +185,9 @@ recursive fn BasketTag__m_adjustBasket_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to Adjust Basket");
-            let jcond_N72816: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N72838: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N72816) {
+            if jt(jcond_N72838) {
                 jm_put_4__hSOSO(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str("adjustBasket()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -197,34 +204,34 @@ recursive fn BasketTag__m_doStartTag_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 jm_put_2__hSS(BasketTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), BasketTag__uget_storeName(this));
                 if jexc != 0 { break; }
-                let jcond_N73190: i64 = jb(jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_INSERT()) == 0);
+                let jcond_N73212: i64 = jb(jm_compareTo_1__hS__xString(BasketTag__uget_command(this), BasketData__sget_INSERT()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N73190) {
-                    let jcond_N73537: i64 = jnot(jm_addItemToBasket_0(this));
+                if jt(jcond_N73212) {
+                    let jcond_N73563: i64 = jnot(jm_addItemToBasket_0(this));
                     if jexc != 0 { break; }
-                    if jt(jcond_N73537) {
+                    if jt(jcond_N73563) {
                         jm_println_1__hS(jm_getOut_0(BasketTag__uget_pageContext(this)), jr_str("Item is not currently being sold.<p/>"));
                         if jexc != 0 { break; }
                     }
                 } else {
-                let jcond_N73248: i64 = jb(jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_DELETE()) == 0);
+                let jcond_N73271: i64 = jb(jm_compareTo_1__hS__xString(BasketTag__uget_command(this), BasketData__sget_DELETE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N73248) {
+                if jt(jcond_N73271) {
                     jm_removeItemFromBasket_0(this);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N73306: i64 = jb(jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_ADJUST()) == 0);
+                let jcond_N73330: i64 = jb(jm_compareTo_1__hS__xString(BasketTag__uget_command(this), BasketData__sget_ADJUST()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N73306) {
+                if jt(jcond_N73330) {
                     jm_adjustBasket_0(this);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N73364: i64 = jb(jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_ISEMPTY()) == 0);
+                let jcond_N73389: i64 = jb(jm_compareTo_1__hS__xString(BasketTag__uget_command(this), BasketData__sget_ISEMPTY()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N73364) {
-                    let jcond_N73427: i64 = jm_isBasketEmpty_0(this);
+                if jt(jcond_N73389) {
+                    let jcond_N73453: i64 = jm_isBasketEmpty_0(this);
                     if jexc != 0 { break; }
-                    if jt(jcond_N73427) {
+                    if jt(jcond_N73453) {
                         return /* junknown CONVERT */ BasketTag__uget_EVAL_BODY_INCLUDE(this);
                     } else {
                         return /* junknown CONVERT */ BasketTag__uget_SKIP_BODY(this);

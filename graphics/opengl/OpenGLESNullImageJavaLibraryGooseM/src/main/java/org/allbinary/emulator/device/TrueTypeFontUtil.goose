@@ -22,8 +22,15 @@ var TrueTypeFontUtil__sv_instance: i64 = 0;
 recursive fn TrueTypeFontUtil__sget_instance() -> i64 { TrueTypeFontUtil__clinit(); return TrueTypeFontUtil__sv_instance; }
 recursive fn TrueTypeFontUtil__sset_instance(v: i64) -> i64 { TrueTypeFontUtil__clinit(); if jexc != 0 { return 0; } TrueTypeFontUtil__sv_instance = v; return v; }
 recursive fn TrueTypeFontUtil__clinit() -> i64 {
-    if jexc != 0 || TrueTypeFontUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TrueTypeFontUtil__sinit == 2 { return jr_noClassDef("TrueTypeFontUtil"); }
+    if TrueTypeFontUtil__sinit != 0 { return 0; }
     TrueTypeFontUtil__sinit = 1;
+    TrueTypeFontUtil__clinitBody();
+    if jexc != 0 { TrueTypeFontUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TrueTypeFontUtil__clinitBody() -> i64 {
     TrueTypeFontUtilBase__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TrueTypeFontUtil__new_0(); if jexc != 0 { return 0; } TrueTypeFontUtil__sv_instance = jv; }

@@ -19,8 +19,15 @@
 // jabstract LongArrayIdentifierInterface getLongArrayIdentifier_0
 var LongArrayIdentifierInterface__sinit: i64 = 0;
 recursive fn LongArrayIdentifierInterface__clinit() -> i64 {
-    if jexc != 0 || LongArrayIdentifierInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LongArrayIdentifierInterface__sinit == 2 { return jr_noClassDef("LongArrayIdentifierInterface"); }
+    if LongArrayIdentifierInterface__sinit != 0 { return 0; }
     LongArrayIdentifierInterface__sinit = 1;
+    LongArrayIdentifierInterface__clinitBody();
+    if jexc != 0 { LongArrayIdentifierInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LongArrayIdentifierInterface__clinitBody() -> i64 {
     return 0;
 }
 

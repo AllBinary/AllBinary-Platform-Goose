@@ -18,8 +18,15 @@
 // jclass OrderItemsEntityFactory extends Object
 var OrderItemsEntityFactory__sinit: i64 = 0;
 recursive fn OrderItemsEntityFactory__clinit() -> i64 {
-    if jexc != 0 || OrderItemsEntityFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderItemsEntityFactory__sinit == 2 { return jr_noClassDef("OrderItemsEntityFactory"); }
+    if OrderItemsEntityFactory__sinit != 0 { return 0; }
     OrderItemsEntityFactory__sinit = 1;
+    OrderItemsEntityFactory__clinitBody();
+    if jexc != 0 { OrderItemsEntityFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderItemsEntityFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

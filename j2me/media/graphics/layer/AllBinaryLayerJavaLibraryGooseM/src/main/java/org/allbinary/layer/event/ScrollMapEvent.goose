@@ -19,8 +19,15 @@
 // jfield ScrollMapEvent dx dy
 var ScrollMapEvent__sinit: i64 = 0;
 recursive fn ScrollMapEvent__clinit() -> i64 {
-    if jexc != 0 || ScrollMapEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScrollMapEvent__sinit == 2 { return jr_noClassDef("ScrollMapEvent"); }
+    if ScrollMapEvent__sinit != 0 { return 0; }
     ScrollMapEvent__sinit = 1;
+    ScrollMapEvent__clinitBody();
+    if jexc != 0 { ScrollMapEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScrollMapEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

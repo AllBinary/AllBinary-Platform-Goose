@@ -19,8 +19,15 @@
 // jfield MotionRectangles name rectangleVector imageComparisonResult MAX_PIXEL_DISTANCE_THRESHOLD
 var MotionRectangles__sinit: i64 = 0;
 recursive fn MotionRectangles__clinit() -> i64 {
-    if jexc != 0 || MotionRectangles__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionRectangles__sinit == 2 { return jr_noClassDef("MotionRectangles"); }
+    if MotionRectangles__sinit != 0 { return 0; }
     MotionRectangles__sinit = 1;
+    MotionRectangles__clinitBody();
+    if jexc != 0 { MotionRectangles__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionRectangles__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

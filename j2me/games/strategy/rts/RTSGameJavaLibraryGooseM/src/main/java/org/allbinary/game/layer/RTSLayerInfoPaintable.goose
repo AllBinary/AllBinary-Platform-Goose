@@ -19,8 +19,15 @@
 // jfield RTSLayerInfoPaintable initUpdatePaintable
 var RTSLayerInfoPaintable__sinit: i64 = 0;
 recursive fn RTSLayerInfoPaintable__clinit() -> i64 {
-    if jexc != 0 || RTSLayerInfoPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RTSLayerInfoPaintable__sinit == 2 { return jr_noClassDef("RTSLayerInfoPaintable"); }
+    if RTSLayerInfoPaintable__sinit != 0 { return 0; }
     RTSLayerInfoPaintable__sinit = 1;
+    RTSLayerInfoPaintable__clinitBody();
+    if jexc != 0 { RTSLayerInfoPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RTSLayerInfoPaintable__clinitBody() -> i64 {
     InitUpdatePaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

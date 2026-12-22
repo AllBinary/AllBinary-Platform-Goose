@@ -19,8 +19,15 @@
 // jfield SearchRequest xslFile pageName contentType searchParams storeFront
 var SearchRequest__sinit: i64 = 0;
 recursive fn SearchRequest__clinit() -> i64 {
-    if jexc != 0 || SearchRequest__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SearchRequest__sinit == 2 { return jr_noClassDef("SearchRequest"); }
+    if SearchRequest__sinit != 0 { return 0; }
     SearchRequest__sinit = 1;
+    SearchRequest__clinitBody();
+    if jexc != 0 { SearchRequest__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SearchRequest__clinitBody() -> i64 {
     AbContext__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -113,7 +120,7 @@ recursive fn SearchRequest__m_getContentType_0(this: i64) -> i64 {
 recursive fn SearchRequest__m_getFileBaseNameNode_1__pO(this: i64, p_document: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_document: i64 = p_document;
-        return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this));
+        return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this));
     return 0;
 }
 

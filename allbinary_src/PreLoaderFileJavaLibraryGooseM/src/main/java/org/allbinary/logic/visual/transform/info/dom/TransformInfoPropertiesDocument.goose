@@ -19,8 +19,15 @@
 // jfield TransformInfoPropertiesDocument logUtil document
 var TransformInfoPropertiesDocument__sinit: i64 = 0;
 recursive fn TransformInfoPropertiesDocument__clinit() -> i64 {
-    if jexc != 0 || TransformInfoPropertiesDocument__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoPropertiesDocument__sinit == 2 { return jr_noClassDef("TransformInfoPropertiesDocument"); }
+    if TransformInfoPropertiesDocument__sinit != 0 { return 0; }
     TransformInfoPropertiesDocument__sinit = 1;
+    TransformInfoPropertiesDocument__clinitBody();
+    if jexc != 0 { TransformInfoPropertiesDocument__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoPropertiesDocument__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -62,9 +69,9 @@ recursive fn TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap
             if jexc != 0 { break; }
             var l_transformInfoNodeVector: i64 = DomSearchHelper__s_getAllNodes_2__hSO(jgetf_NAME(TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList);
             if jexc != 0 { break; }
-            let jcond_N72984: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73006: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { break; }
-            if jt(jcond_N72984) {
+            if jt(jcond_N73006) {
                 jm_putF_3__hSOS(TransformInfoPropertiesDocument__uget_logUtil(this), jr_concat(jr_str("Size: "), jr_strOfLong(jm_size_0(l_transformInfoNodeVector))), this, jr_str("toTransformInfoPropertiesHashMap()"));
                 if jexc != 0 { break; }
             }
@@ -74,12 +81,12 @@ recursive fn TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap
             var l_transformInfoProperties: i64 = 0;
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N73235 = true;
+                var jfirst_N73257 = true;
                 loop {
-                    if !jfirst_N73235 {
+                    if !jfirst_N73257 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N73235 = false;
+                    jfirst_N73257 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jasg(l_node, jm_get_1__hI(l_transformInfoNodeVector, l_index));
                 if jexc != 0 { break; }
@@ -96,9 +103,9 @@ recursive fn TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73525: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73547: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73525) {
+            if jt(jcond_N73547) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_put_4__hSOSO(TransformInfoPropertiesDocument__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("toTransformInfoPropertiesHashMap()"), l_e);

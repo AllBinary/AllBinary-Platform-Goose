@@ -22,8 +22,15 @@ var SmallLongFactory__sv_instance: i64 = 0;
 recursive fn SmallLongFactory__sget_instance() -> i64 { SmallLongFactory__clinit(); return SmallLongFactory__sv_instance; }
 recursive fn SmallLongFactory__sset_instance(v: i64) -> i64 { SmallLongFactory__clinit(); if jexc != 0 { return 0; } SmallLongFactory__sv_instance = v; return v; }
 recursive fn SmallLongFactory__clinit() -> i64 {
-    if jexc != 0 || SmallLongFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SmallLongFactory__sinit == 2 { return jr_noClassDef("SmallLongFactory"); }
+    if SmallLongFactory__sinit != 0 { return 0; }
     SmallLongFactory__sinit = 1;
+    SmallLongFactory__clinitBody();
+    if jexc != 0 { SmallLongFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SmallLongFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = SmallLongFactory__new_0(); if jexc != 0 { return 0; } SmallLongFactory__sv_instance = jv; }

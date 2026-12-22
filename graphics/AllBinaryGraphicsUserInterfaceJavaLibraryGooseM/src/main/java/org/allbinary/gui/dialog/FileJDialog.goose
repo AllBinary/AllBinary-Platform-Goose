@@ -19,8 +19,15 @@
 // jfield FileJDialog logUtil finishedListenerInterface jFileChooser1
 var FileJDialog__sinit: i64 = 0;
 recursive fn FileJDialog__clinit() -> i64 {
-    if jexc != 0 || FileJDialog__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FileJDialog__sinit == 2 { return jr_noClassDef("FileJDialog"); }
+    if FileJDialog__sinit != 0 { return 0; }
     FileJDialog__sinit = 1;
+    FileJDialog__clinitBody();
+    if jexc != 0 { FileJDialog__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FileJDialog__clinitBody() -> i64 {
     JDialog__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -90,9 +97,9 @@ recursive fn FileJDialog__m_initComponents_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_setLayout_1__hO(FileJDialog__u_getContentPane_0(this), l_layout);
         if jexc != 0 { return 0; }
-        jm_setHorizontalGroup_1__hU(l_layout, jm_add_2__hUU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addContainerGap_0(jm_add_4__hOUUU(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_layout), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()), FileJDialog__uget_jFileChooser1(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))));
+        jm_setHorizontalGroup_1__hU(l_layout, jm_add_2__hUU(jm_createParallelGroup_1__hU(l_layout, GroupLayout__sget_LEADING()), GroupLayout__sget_TRAILING(), jm_addContainerGap_0(jm_add_4__hOUUU(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_layout), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), FileJDialog__uget_jFileChooser1(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()))));
         if jexc != 0 { return 0; }
-        jm_setVerticalGroup_1__hU(l_layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_4__hOUIU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), FileJDialog__uget_jFileChooser1(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 357, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())));
+        jm_setVerticalGroup_1__hU(l_layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_layout, GroupLayout__sget_LEADING()), jm_addContainerGap_2__hUI(jm_add_4__hOUIU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), FileJDialog__uget_jFileChooser1(this), GroupLayout__sget_PREFERRED_SIZE(), 357, GroupLayout__sget_PREFERRED_SIZE()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())));
         if jexc != 0 { return 0; }
         FileJDialog__u_pack_0(this);
         if jexc != 0 { return 0; }
@@ -105,18 +112,18 @@ recursive fn FileJDialog__m_jFileChooser1ActionPerformed_1__pO(this: i64, p_evt:
         if jexc != 0 { return 0; }
         var l_files: i64 = jm_getSelectedFiles_0(jm_getJFileChooser1_0(this));
         if jexc != 0 { return 0; }
-        let jcond_N73238: i64 = jb(jm_getActionCommand_0(l_evt) == jgetf_CANCEL_SELECTION(jm_getJFileChooser1_0(this)));
+        let jcond_N72975: i64 = jb(jm_getActionCommand_0(l_evt) == jgetf_CANCEL_SELECTION(jm_getJFileChooser1_0(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73238) {
+        if jt(jcond_N72975) {
             jm_setVisible_1__hZ(this, 0);
             if jexc != 0 { return 0; }
         }
-        let jcond_N73325: i64 = jb(jm_getActionCommand_0(l_evt) == jgetf_APPROVE_SELECTION(jm_getJFileChooser1_0(this)));
+        let jcond_N73062: i64 = jb(jm_getActionCommand_0(l_evt) == jgetf_APPROVE_SELECTION(jm_getJFileChooser1_0(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73325) {
-            let jcond_N73383: i64 = jb(jt(jb(l_files != 0)) && jt(jb(jr_alen(l_files) > 0)));
+        if jt(jcond_N73062) {
+            let jcond_N73120: i64 = jb(jt(jb(l_files != 0)) && jt(jb(jr_alen(l_files) > 0)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73383) {
+            if jt(jcond_N73120) {
                 jm_onFiles_1__hA(FileJDialog__uget_finishedListenerInterface(this), l_files);
                 if jexc != 0 { return 0; }
             }

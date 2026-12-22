@@ -19,8 +19,15 @@
 // jabstract SpriteFactoryInterface createSprite_3
 var SpriteFactoryInterface__sinit: i64 = 0;
 recursive fn SpriteFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || SpriteFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpriteFactoryInterface__sinit == 2 { return jr_noClassDef("SpriteFactoryInterface"); }
+    if SpriteFactoryInterface__sinit != 0 { return 0; }
     SpriteFactoryInterface__sinit = 1;
+    SpriteFactoryInterface__clinitBody();
+    if jexc != 0 { SpriteFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpriteFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

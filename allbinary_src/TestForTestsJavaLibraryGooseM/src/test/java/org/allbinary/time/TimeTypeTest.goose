@@ -4,8 +4,15 @@
 // jclass TimeTypeTest extends Object
 var TimeTypeTest__sinit: i64 = 0;
 recursive fn TimeTypeTest__clinit() -> i64 {
-    if jexc != 0 || TimeTypeTest__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimeTypeTest__sinit == 2 { return jr_noClassDef("TimeTypeTest"); }
+    if TimeTypeTest__sinit != 0 { return 0; }
     TimeTypeTest__sinit = 1;
+    TimeTypeTest__clinitBody();
+    if jexc != 0 { TimeTypeTest__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimeTypeTest__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -47,11 +54,11 @@ recursive fn TimeTypeTest__s_millisForHourLocal_1__pI(p_hour: i64) -> i64 {
 recursive fn TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         if true {
-            let jiterable_N67085 = jr_arrayOf([0, 1, 2, 3, 4, 5]);
-            var jindex_N67085: i64 = 0;
-            while jindex_N67085 < jr_alen(jiterable_N67085) {
-                var l_h: i64 = jr_aget(jiterable_N67085, jindex_N67085);
-                jindex_N67085++;
+            let jiterable_N67091 = jr_arrayOf([0, 1, 2, 3, 4, 5]);
+            var jindex_N67091: i64 = 0;
+            while jindex_N67091 < jr_alen(jiterable_N67091) {
+                var l_h: i64 = jr_aget(jiterable_N67091, jindex_N67091);
+                jindex_N67091++;
             var l_util: i64 = TestableTimeTypeUtil__new_1(l_h);
             if jexc != 0 { break; }
             Assertions__s_assertTrue_2__hZS(jm_isNight_0(l_util), jr_concat(jr_str("Expected night for hour="), jr_strOfLong(l_h)));
@@ -64,11 +71,11 @@ recursive fn TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(this: i
 recursive fn TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         if true {
-            let jiterable_N67334 = jr_arrayOf([19, 20, 21, 22, 23]);
-            var jindex_N67334: i64 = 0;
-            while jindex_N67334 < jr_alen(jiterable_N67334) {
-                var l_h: i64 = jr_aget(jiterable_N67334, jindex_N67334);
-                jindex_N67334++;
+            let jiterable_N67340 = jr_arrayOf([19, 20, 21, 22, 23]);
+            var jindex_N67340: i64 = 0;
+            while jindex_N67340 < jr_alen(jiterable_N67340) {
+                var l_h: i64 = jr_aget(jiterable_N67340, jindex_N67340);
+                jindex_N67340++;
             var l_util: i64 = TestableTimeTypeUtil__new_1(l_h);
             if jexc != 0 { break; }
             Assertions__s_assertTrue_2__hZS(jm_isNight_0(l_util), jr_concat(jr_str("Expected night for hour="), jr_strOfLong(l_h)));
@@ -81,11 +88,11 @@ recursive fn TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(thi
 recursive fn TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         if true {
-            let jiterable_N67578 = jr_arrayOf([6, 18]);
-            var jindex_N67578: i64 = 0;
-            while jindex_N67578 < jr_alen(jiterable_N67578) {
-                var l_h: i64 = jr_aget(jiterable_N67578, jindex_N67578);
-                jindex_N67578++;
+            let jiterable_N67584 = jr_arrayOf([6, 18]);
+            var jindex_N67584: i64 = 0;
+            while jindex_N67584 < jr_alen(jiterable_N67584) {
+                var l_h: i64 = jr_aget(jiterable_N67584, jindex_N67584);
+                jindex_N67584++;
             var l_util: i64 = TestableTimeTypeUtil__new_1(l_h);
             if jexc != 0 { break; }
             Assertions__s_assertFalse_2__hZS(jm_isNight_0(l_util), jr_concat(jr_str("Expected day for boundary hour="), jr_strOfLong(l_h)));
@@ -112,11 +119,11 @@ recursive fn TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0(th
         var l_util: i64 = TimeTypeUtil__new_0();
         if jexc != 0 { return 0; }
         if true {
-            let jiterable_N68127 = jr_arrayOf([0, 6, 12, 18, 23]);
-            var jindex_N68127: i64 = 0;
-            while jindex_N68127 < jr_alen(jiterable_N68127) {
-                var l_h: i64 = jr_aget(jiterable_N68127, jindex_N68127);
-                jindex_N68127++;
+            let jiterable_N68133 = jr_arrayOf([0, 6, 12, 18, 23]);
+            var jindex_N68133: i64 = 0;
+            while jindex_N68133 < jr_alen(jiterable_N68133) {
+                var l_h: i64 = jr_aget(jiterable_N68133, jindex_N68133);
+                jindex_N68133++;
             var l_millis: i64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if jexc != 0 { break; }
             Assertions__s_assertEquals_3__hIIS(l_h, jm_getHourOfDay_1__hL(l_util, l_millis), jr_concat(jr_str("Hour mismatch for h="), jr_strOfLong(l_h)));
@@ -131,11 +138,11 @@ recursive fn TimeTypeTest__m_isNight_long_expected_ranges_0(this: i64) -> i64 {
         var l_util: i64 = TimeTypeUtil__new_0();
         if jexc != 0 { return 0; }
         if true {
-            let jiterable_N68437 = jr_arrayOf([0, 1, 2, 3, 4, 5, 19, 20, 21, 22, 23]);
-            var jindex_N68437: i64 = 0;
-            while jindex_N68437 < jr_alen(jiterable_N68437) {
-                var l_h: i64 = jr_aget(jiterable_N68437, jindex_N68437);
-                jindex_N68437++;
+            let jiterable_N68443 = jr_arrayOf([0, 1, 2, 3, 4, 5, 19, 20, 21, 22, 23]);
+            var jindex_N68443: i64 = 0;
+            while jindex_N68443 < jr_alen(jiterable_N68443) {
+                var l_h: i64 = jr_aget(jiterable_N68443, jindex_N68443);
+                jindex_N68443++;
             var l_millis: i64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if jexc != 0 { break; }
             Assertions__s_assertTrue_2__hZS(jm_isNight_1__hL(l_util, l_millis), jr_concat(jr_str("Expected night for hour="), jr_strOfLong(l_h)));
@@ -144,11 +151,11 @@ recursive fn TimeTypeTest__m_isNight_long_expected_ranges_0(this: i64) -> i64 {
         }
         if jexc != 0 { return 0; }
         if true {
-            let jiterable_N68686 = jr_arrayOf([6, 7, 12, 18]);
-            var jindex_N68686: i64 = 0;
-            while jindex_N68686 < jr_alen(jiterable_N68686) {
-                var l_h: i64 = jr_aget(jiterable_N68686, jindex_N68686);
-                jindex_N68686++;
+            let jiterable_N68692 = jr_arrayOf([6, 7, 12, 18]);
+            var jindex_N68692: i64 = 0;
+            while jindex_N68692 < jr_alen(jiterable_N68692) {
+                var l_h: i64 = jr_aget(jiterable_N68692, jindex_N68692);
+                jindex_N68692++;
             var l_millis: i64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if jexc != 0 { break; }
             Assertions__s_assertFalse_2__hZS(jm_isNight_1__hL(l_util, l_millis), jr_concat(jr_str("Expected day for hour="), jr_strOfLong(l_h)));
@@ -177,11 +184,11 @@ recursive fn TimeTypeTest__m_boundaries_day_for_long_based_api_0(this: i64) -> i
         var l_util: i64 = TimeTypeUtil__new_0();
         if jexc != 0 { return 0; }
         if true {
-            let jiterable_N69330 = jr_arrayOf([6, 18]);
-            var jindex_N69330: i64 = 0;
-            while jindex_N69330 < jr_alen(jiterable_N69330) {
-                var l_h: i64 = jr_aget(jiterable_N69330, jindex_N69330);
-                jindex_N69330++;
+            let jiterable_N69336 = jr_arrayOf([6, 18]);
+            var jindex_N69336: i64 = 0;
+            while jindex_N69336 < jr_alen(jiterable_N69336) {
+                var l_h: i64 = jr_aget(jiterable_N69336, jindex_N69336);
+                jindex_N69336++;
             var l_millis: i64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if jexc != 0 { break; }
             Assertions__s_assertFalse_1__hZ(jm_isNight_1__hL(l_util, l_millis));
@@ -219,8 +226,15 @@ recursive fn TimeTypeTest__m_getInstance_returns_same_singleton_0(this: i64) -> 
 // jouter TestableTimeTypeUtil TimeTypeTest
 var TestableTimeTypeUtil__sinit: i64 = 0;
 recursive fn TestableTimeTypeUtil__clinit() -> i64 {
-    if jexc != 0 || TestableTimeTypeUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TestableTimeTypeUtil__sinit == 2 { return jr_noClassDef("TestableTimeTypeUtil"); }
+    if TestableTimeTypeUtil__sinit != 0 { return 0; }
     TestableTimeTypeUtil__sinit = 1;
+    TestableTimeTypeUtil__clinitBody();
+    if jexc != 0 { TestableTimeTypeUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TestableTimeTypeUtil__clinitBody() -> i64 {
     TimeTypeUtil__clinit();
     if jexc != 0 { return 0; }
     return 0;

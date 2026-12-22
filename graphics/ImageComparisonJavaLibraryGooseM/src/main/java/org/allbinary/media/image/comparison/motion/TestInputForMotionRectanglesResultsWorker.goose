@@ -19,8 +19,15 @@
 // jfield TestInputForMotionRectanglesResultsWorker logUtil commonStrings index running motionRectanglesVector
 var TestInputForMotionRectanglesResultsWorker__sinit: i64 = 0;
 recursive fn TestInputForMotionRectanglesResultsWorker__clinit() -> i64 {
-    if jexc != 0 || TestInputForMotionRectanglesResultsWorker__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TestInputForMotionRectanglesResultsWorker__sinit == 2 { return jr_noClassDef("TestInputForMotionRectanglesResultsWorker"); }
+    if TestInputForMotionRectanglesResultsWorker__sinit != 0 { return 0; }
     TestInputForMotionRectanglesResultsWorker__sinit = 1;
+    TestInputForMotionRectanglesResultsWorker__clinitBody();
+    if jexc != 0 { TestInputForMotionRectanglesResultsWorker__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TestInputForMotionRectanglesResultsWorker__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -123,54 +130,54 @@ recursive fn TestInputForMotionRectanglesResultsWorker__m_run_0(this: i64) -> i6
                     if jexc != 0 { break; }
                     jm_mouseMoveToTarget_1__hO(l_inputRobotInterface, l_rectangle);
                     if jexc != 0 { break; }
-                    let jcond_N73176: i64 = jb(jm_compareTo_1__hS(jm_getName_0(l_inputRobotInterface), TempInputRobotNames__sget_DX_NAME()) == 0);
+                    let jcond_N73176: i64 = jb(jm_compareTo_1__hS__xString(jm_getName_0(l_inputRobotInterface), TempInputRobotNames__sget_DX_NAME()) == 0);
                     if jexc != 0 { break; }
                     if jt(jcond_N73176) {
                         jm_mousePress_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(InputEvent__sget_BUTTON1_MASK()));
                         if jexc != 0 { break; }
-                        Thread__s_sleep_1__hI(300);
+                        Thread__s_sleep_1__hI__xlong(300);
                         if jexc != 0 { break; }
                         jm_mouseRelease_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(InputEvent__sget_BUTTON1_MASK()));
                         if jexc != 0 { break; }
                         jm_mousePress_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(InputEvent__sget_BUTTON2_MASK()));
                         if jexc != 0 { break; }
-                        Thread__s_sleep_1__hI(300);
+                        Thread__s_sleep_1__hI__xlong(300);
                         if jexc != 0 { break; }
                         jm_mouseRelease_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(InputEvent__sget_BUTTON2_MASK()));
                         if jexc != 0 { break; }
                         jm_mousePress_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(InputEvent__sget_BUTTON3_MASK()));
                         if jexc != 0 { break; }
-                        Thread__s_sleep_1__hI(300);
+                        Thread__s_sleep_1__hI__xlong(300);
                         if jexc != 0 { break; }
                         jm_mouseRelease_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(InputEvent__sget_BUTTON3_MASK()));
                         if jexc != 0 { break; }
                         jm_keyPress_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(AwtKeyEvent__sget_VK_1()));
                         if jexc != 0 { break; }
-                        Thread__s_sleep_1__hI(300);
+                        Thread__s_sleep_1__hI__xlong(300);
                         if jexc != 0 { break; }
                         jm_keyRelease_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(AwtKeyEvent__sget_VK_1()));
                         if jexc != 0 { break; }
                         jm_keyPress_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(AwtKeyEvent__sget_VK_2()));
                         if jexc != 0 { break; }
-                        Thread__s_sleep_1__hI(300);
+                        Thread__s_sleep_1__hI__xlong(300);
                         if jexc != 0 { break; }
                         jm_keyRelease_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(AwtKeyEvent__sget_VK_2()));
                         if jexc != 0 { break; }
                         jm_keyPress_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(AwtKeyEvent__sget_VK_3()));
                         if jexc != 0 { break; }
-                        Thread__s_sleep_1__hI(300);
+                        Thread__s_sleep_1__hI__xlong(300);
                         if jexc != 0 { break; }
                         jm_keyRelease_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(AwtKeyEvent__sget_VK_3()));
                         if jexc != 0 { break; }
                         jm_keyPress_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(AwtKeyEvent__sget_VK_4()));
                         if jexc != 0 { break; }
-                        Thread__s_sleep_1__hI(300);
+                        Thread__s_sleep_1__hI__xlong(300);
                         if jexc != 0 { break; }
                         jm_keyRelease_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(AwtKeyEvent__sget_VK_4()));
                         if jexc != 0 { break; }
                         jm_keyPress_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(AwtKeyEvent__sget_VK_F1()));
                         if jexc != 0 { break; }
-                        Thread__s_sleep_1__hI(300);
+                        Thread__s_sleep_1__hI__xlong(300);
                         if jexc != 0 { break; }
                         jm_keyRelease_1__hO(l_inputRobotInterface, Integer__s_valueOf_1(AwtKeyEvent__sget_VK_F1()));
                         if jexc != 0 { break; }

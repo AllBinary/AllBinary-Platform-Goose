@@ -19,8 +19,15 @@
 // jfield Payment name expiration encryption number id type tenderType transactionType aba account accountType authorizationCode checkNumber checkType driversLicense magneticInkCheckReader isDefault
 var Payment__sinit: i64 = 0;
 recursive fn Payment__clinit() -> i64 {
-    if jexc != 0 || Payment__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Payment__sinit == 2 { return jr_noClassDef("Payment"); }
+    if Payment__sinit != 0 { return 0; }
     Payment__sinit = 1;
+    Payment__clinitBody();
+    if jexc != 0 { Payment__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Payment__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -50,9 +57,9 @@ recursive fn Payment__init_1(this: i64, p_payment: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_def: i64 = jm_get_1__hS(l_payment, jgetf_DEFAULT(EntryData__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        let jcond_N71567: i64 = jb(jt(jb(l_def != 0)) && jt(jb(jm_compareTo_1__hS(l_def, jgetf_DEFAULT(EntryData__s_getInstance_0())) == 0)));
+        let jcond_N71589: i64 = jb(jt(jb(l_def != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_def, jgetf_DEFAULT(EntryData__s_getInstance_0())) == 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71567) {
+        if jt(jcond_N71589) {
             Payment__uset_isDefault(this, 1);
         } else {
             Payment__uset_isDefault(this, 0);
@@ -153,29 +160,29 @@ recursive fn Payment__m_isValid_0(this: i64) -> i64 {
         var l_stringUtil: i64 = StringUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_aFalse: i64 = Boolean__s_valueOf_1(0);
-        let jcond_N73587: i64 = jb(jt(jb(Payment__uget_name(this) == 0)) || jt(jb(jm_compareTo_1__hS(Payment__uget_name(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)));
+        let jcond_N73610: i64 = jb(jt(jb(Payment__uget_name(this) == 0)) || jt(jb(jm_compareTo_1__hS__xString(Payment__uget_name(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73587) {
+        if jt(jcond_N73610) {
             return l_aFalse;
         }
-        let jcond_N73699: i64 = jb(jt(jb(Payment__uget_type(this) == 0)) || jt(jb(jm_compareTo_1__hS(Payment__uget_type(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)));
+        let jcond_N73723: i64 = jb(jt(jb(Payment__uget_type(this) == 0)) || jt(jb(jm_compareTo_1__hS__xString(Payment__uget_type(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73699) {
+        if jt(jcond_N73723) {
             return l_aFalse;
         }
-        let jcond_N73811: i64 = jb(jt(jb(Payment__uget_expiration(this) == 0)) || jt(jb(jm_compareTo_1__hS(Payment__uget_expiration(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)));
+        let jcond_N73836: i64 = jb(jt(jb(Payment__uget_expiration(this) == 0)) || jt(jb(jm_compareTo_1__hS__xString(Payment__uget_expiration(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73811) {
+        if jt(jcond_N73836) {
             return l_aFalse;
         }
-        let jcond_N73923: i64 = jb(jt(jb(Payment__uget_number(this) == 0)) || jt(jb(jm_compareTo_1__hS(Payment__uget_number(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)));
+        let jcond_N73949: i64 = jb(jt(jb(Payment__uget_number(this) == 0)) || jt(jb(jm_compareTo_1__hS__xString(Payment__uget_number(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73923) {
+        if jt(jcond_N73949) {
             return l_aFalse;
         }
-        let jcond_N74035: i64 = jb(jm_length_0(Payment__uget_number(this)) > CreditCardType__sget_MAXLEN());
+        let jcond_N74062: i64 = jb(jm_length_0(Payment__uget_number(this)) > CreditCardType__sget_MAXLEN());
         if jexc != 0 { return 0; }
-        if jt(jcond_N74035) {
+        if jt(jcond_N74062) {
             return l_aFalse;
         }
         return Boolean__s_valueOf_1(1);
@@ -341,9 +348,9 @@ recursive fn Payment__m_getMagneticInkCheckReader_0(this: i64) -> i64 {
 }
 recursive fn Payment__m_getLastFour_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N75920: i64 = jb(jt(jb(jm_length_0(Payment__uget_number(this)) > PaymentData__sget_MIN())) && jt(jb(jm_length_0(Payment__uget_number(this)) <= PaymentData__sget_MAX())));
+        let jcond_N75947: i64 = jb(jt(jb(jm_length_0(Payment__uget_number(this)) > PaymentData__sget_MIN())) && jt(jb(jm_length_0(Payment__uget_number(this)) <= PaymentData__sget_MAX())));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75920) {
+        if jt(jcond_N75947) {
             return jm_substring_1__hI(Payment__uget_number(this), ji(jm_length_0(Payment__uget_number(this)) - 4));
         } else {
             return jr_str("Invalid #");
@@ -400,7 +407,7 @@ recursive fn Payment__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMap_0(this);
         if jexc != 0 { return 0; }
-        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, PaymentData__sget_PAYMENT(), l_hashMap);
+        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, PaymentData__sget_PAYMENT(), l_hashMap);
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

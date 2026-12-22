@@ -18,8 +18,15 @@
 // jclass AdminConfigurationTag extends TableTag
 var AdminConfigurationTag__sinit: i64 = 0;
 recursive fn AdminConfigurationTag__clinit() -> i64 {
-    if jexc != 0 || AdminConfigurationTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdminConfigurationTag__sinit == 2 { return jr_noClassDef("AdminConfigurationTag"); }
+    if AdminConfigurationTag__sinit != 0 { return 0; }
     AdminConfigurationTag__sinit = 1;
+    AdminConfigurationTag__clinitBody();
+    if jexc != 0 { AdminConfigurationTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdminConfigurationTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

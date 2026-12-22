@@ -18,8 +18,15 @@
 // jclass XAxisMathVector extends MathVector
 var XAxisMathVector__sinit: i64 = 0;
 recursive fn XAxisMathVector__clinit() -> i64 {
-    if jexc != 0 || XAxisMathVector__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if XAxisMathVector__sinit == 2 { return jr_noClassDef("XAxisMathVector"); }
+    if XAxisMathVector__sinit != 0 { return 0; }
     XAxisMathVector__sinit = 1;
+    XAxisMathVector__clinitBody();
+    if jexc != 0 { XAxisMathVector__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn XAxisMathVector__clinitBody() -> i64 {
     MathVector__clinit();
     if jexc != 0 { return 0; }
     return 0;

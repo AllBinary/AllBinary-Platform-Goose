@@ -19,8 +19,15 @@
 // jfield BasicDirectionAIHelper name angleInfo
 var BasicDirectionAIHelper__sinit: i64 = 0;
 recursive fn BasicDirectionAIHelper__clinit() -> i64 {
-    if jexc != 0 || BasicDirectionAIHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicDirectionAIHelper__sinit == 2 { return jr_noClassDef("BasicDirectionAIHelper"); }
+    if BasicDirectionAIHelper__sinit != 0 { return 0; }
     BasicDirectionAIHelper__sinit = 1;
+    BasicDirectionAIHelper__clinitBody();
+    if jexc != 0 { BasicDirectionAIHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicDirectionAIHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -79,9 +86,9 @@ recursive fn BasicDirectionAIHelper__m_getAIKeyPressed_1__pO(this: i64, p_frame:
     var l_frame: i64 = p_frame;
         var l_angle: i64 = jr_i16(jm_getFrameAngle_1__hI(jm_getAngleIncrementInfo_0(BasicDirectionAIHelper__uget_angleInfo(this)), jm_intValue_0(l_frame)));
         if jexc != 0 { return 0; }
-        let jcond_N74132: i64 = jb(jm_getAngle_0(BasicDirectionAIHelper__uget_angleInfo(this)) != l_angle);
+        let jcond_N74133: i64 = jb(jm_getAngle_0(BasicDirectionAIHelper__uget_angleInfo(this)) != l_angle);
         if jexc != 0 { return 0; }
-        if jt(jcond_N74132) {
+        if jt(jcond_N74133) {
             return jm_turnAI_1__hI(this, jm_intValue_0(l_frame));
         } else {
             return Canvas__sget_UP();
@@ -96,27 +103,27 @@ recursive fn BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO(this: 
         if jexc != 0 { return 0; }
         var l_directionFactory: i64 = DirectionFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N74468: i64 = jb(l_geographicMapDirectionData == jgetf_DOWN(l_directionFactory));
+        let jcond_N74469: i64 = jb(l_geographicMapDirectionData == jgetf_DOWN(l_directionFactory));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74468) {
+        if jt(jcond_N74469) {
             jasg(l_keyDirection, jm_getAIKeyPressed_1__hO(this, jgetf_DOWN_FRAME(l_angleIncrementInfo)));
             if jexc != 0 { return 0; }
         } else {
-        let jcond_N74506: i64 = jb(l_geographicMapDirectionData == jgetf_UP(l_directionFactory));
+        let jcond_N74507: i64 = jb(l_geographicMapDirectionData == jgetf_UP(l_directionFactory));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74506) {
+        if jt(jcond_N74507) {
             jasg(l_keyDirection, jm_getAIKeyPressed_1__hO(this, jgetf_UP_FRAME(l_angleIncrementInfo)));
             if jexc != 0 { return 0; }
         } else {
-        let jcond_N74544: i64 = jb(l_geographicMapDirectionData == jgetf_LEFT(l_directionFactory));
+        let jcond_N74545: i64 = jb(l_geographicMapDirectionData == jgetf_LEFT(l_directionFactory));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74544) {
+        if jt(jcond_N74545) {
             jasg(l_keyDirection, jm_getAIKeyPressed_1__hO(this, jgetf_LEFT_FRAME(l_angleIncrementInfo)));
             if jexc != 0 { return 0; }
         } else {
-        let jcond_N74582: i64 = jb(l_geographicMapDirectionData == jgetf_RIGHT(l_directionFactory));
+        let jcond_N74583: i64 = jb(l_geographicMapDirectionData == jgetf_RIGHT(l_directionFactory));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74582) {
+        if jt(jcond_N74583) {
             jasg(l_keyDirection, jm_getAIKeyPressed_1__hO(this, jgetf_RIGHT_FRAME(l_angleIncrementInfo)));
             if jexc != 0 { return 0; }
         }

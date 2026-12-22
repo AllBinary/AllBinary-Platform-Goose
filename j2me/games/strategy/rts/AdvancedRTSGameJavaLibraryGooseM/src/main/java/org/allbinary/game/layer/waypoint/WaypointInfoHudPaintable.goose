@@ -19,8 +19,15 @@
 // jfield WaypointInfoHudPaintable keyvalueDrawString rtsLayerP textLine2Y
 var WaypointInfoHudPaintable__sinit: i64 = 0;
 recursive fn WaypointInfoHudPaintable__clinit() -> i64 {
-    if jexc != 0 || WaypointInfoHudPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WaypointInfoHudPaintable__sinit == 2 { return jr_noClassDef("WaypointInfoHudPaintable"); }
+    if WaypointInfoHudPaintable__sinit != 0 { return 0; }
     WaypointInfoHudPaintable__sinit = 1;
+    WaypointInfoHudPaintable__clinitBody();
+    if jexc != 0 { WaypointInfoHudPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WaypointInfoHudPaintable__clinitBody() -> i64 {
     SelectionHudPaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

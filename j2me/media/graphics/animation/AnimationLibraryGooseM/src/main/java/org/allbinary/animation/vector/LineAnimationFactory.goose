@@ -19,8 +19,15 @@
 // jfield LineAnimationFactory basicColor
 var LineAnimationFactory__sinit: i64 = 0;
 recursive fn LineAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || LineAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LineAnimationFactory__sinit == 2 { return jr_noClassDef("LineAnimationFactory"); }
+    if LineAnimationFactory__sinit != 0 { return 0; }
     LineAnimationFactory__sinit = 1;
+    LineAnimationFactory__clinitBody();
+    if jexc != 0 { LineAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LineAnimationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

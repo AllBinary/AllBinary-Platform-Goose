@@ -18,8 +18,15 @@
 // jclass AutoSearchValidationInventoryView extends InventorySearch
 var AutoSearchValidationInventoryView__sinit: i64 = 0;
 recursive fn AutoSearchValidationInventoryView__clinit() -> i64 {
-    if jexc != 0 || AutoSearchValidationInventoryView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AutoSearchValidationInventoryView__sinit == 2 { return jr_noClassDef("AutoSearchValidationInventoryView"); }
+    if AutoSearchValidationInventoryView__sinit != 0 { return 0; }
     AutoSearchValidationInventoryView__sinit = 1;
+    AutoSearchValidationInventoryView__clinitBody();
+    if jexc != 0 { AutoSearchValidationInventoryView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AutoSearchValidationInventoryView__clinitBody() -> i64 {
     InventorySearch__clinit();
     if jexc != 0 { return 0; }
     return 0;

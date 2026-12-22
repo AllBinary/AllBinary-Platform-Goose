@@ -18,8 +18,15 @@
 // jclass GeographicMapTopViewLayerBehavior extends TopViewGameLayerBehavior
 var GeographicMapTopViewLayerBehavior__sinit: i64 = 0;
 recursive fn GeographicMapTopViewLayerBehavior__clinit() -> i64 {
-    if jexc != 0 || GeographicMapTopViewLayerBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeographicMapTopViewLayerBehavior__sinit == 2 { return jr_noClassDef("GeographicMapTopViewLayerBehavior"); }
+    if GeographicMapTopViewLayerBehavior__sinit != 0 { return 0; }
     GeographicMapTopViewLayerBehavior__sinit = 1;
+    GeographicMapTopViewLayerBehavior__clinitBody();
+    if jexc != 0 { GeographicMapTopViewLayerBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeographicMapTopViewLayerBehavior__clinitBody() -> i64 {
     TopViewGameLayerBehavior__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass ShakeEvent extends Object
 var ShakeEvent__sinit: i64 = 0;
 recursive fn ShakeEvent__clinit() -> i64 {
-    if jexc != 0 || ShakeEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShakeEvent__sinit == 2 { return jr_noClassDef("ShakeEvent"); }
+    if ShakeEvent__sinit != 0 { return 0; }
     ShakeEvent__sinit = 1;
+    ShakeEvent__clinitBody();
+    if jexc != 0 { ShakeEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShakeEvent__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

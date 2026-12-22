@@ -19,8 +19,15 @@
 // jfield LayerPlacer enumerationUtil layerInterfaceVisitor dimension
 var LayerPlacer__sinit: i64 = 0;
 recursive fn LayerPlacer__clinit() -> i64 {
-    if jexc != 0 || LayerPlacer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerPlacer__sinit == 2 { return jr_noClassDef("LayerPlacer"); }
+    if LayerPlacer__sinit != 0 { return 0; }
     LayerPlacer__sinit = 1;
+    LayerPlacer__clinitBody();
+    if jexc != 0 { LayerPlacer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerPlacer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

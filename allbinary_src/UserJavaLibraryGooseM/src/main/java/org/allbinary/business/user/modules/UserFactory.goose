@@ -18,8 +18,15 @@
 // jclass UserFactory extends Object implements UserFactoryInterface
 var UserFactory__sinit: i64 = 0;
 recursive fn UserFactory__clinit() -> i64 {
-    if jexc != 0 || UserFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserFactory__sinit == 2 { return jr_noClassDef("UserFactory"); }
+    if UserFactory__sinit != 0 { return 0; }
     UserFactory__sinit = 1;
+    UserFactory__clinitBody();
+    if jexc != 0 { UserFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

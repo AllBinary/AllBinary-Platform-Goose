@@ -22,8 +22,15 @@ var PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY: i64 = 0;
 recursive fn PathFindingNodeCost__sget_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY() -> i64 { PathFindingNodeCost__clinit(); return PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY; }
 recursive fn PathFindingNodeCost__sset_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY(v: i64) -> i64 { PathFindingNodeCost__clinit(); if jexc != 0 { return 0; } PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY = v; return v; }
 recursive fn PathFindingNodeCost__clinit() -> i64 {
-    if jexc != 0 || PathFindingNodeCost__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PathFindingNodeCost__sinit == 2 { return jr_noClassDef("PathFindingNodeCost"); }
+    if PathFindingNodeCost__sinit != 0 { return 0; }
     PathFindingNodeCost__sinit = 1;
+    PathFindingNodeCost__clinitBody();
+    if jexc != 0 { PathFindingNodeCost__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PathFindingNodeCost__clinitBody() -> i64 {
     PathFindingNode__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jr_newArray2(0, 0); if jexc != 0 { return 0; } PathFindingNodeCost__sv_NULL_PATH_FINDING_NODE_COST_ARRAY_ARRAY = jv; }
@@ -78,7 +85,7 @@ recursive fn PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO(this: i64, 
 recursive fn PathFindingNodeCost__m_compareTo_1__pO(this: i64, p_pathFindingNodeCost: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_pathFindingNodeCost: i64 = p_pathFindingNodeCost;
-        return jm_compareTo_1__hO(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost));
+        return jm_compareTo_1__hO__xPathFindingNodeCostInfo(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost));
     return 0;
 }
 recursive fn PathFindingNodeCost__m_toString_0(this: i64) -> i64 {

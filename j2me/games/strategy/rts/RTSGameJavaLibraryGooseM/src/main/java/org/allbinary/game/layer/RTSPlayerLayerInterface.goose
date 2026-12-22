@@ -23,8 +23,15 @@
 // jabstract RTSPlayerLayerInterface implmentsArtificialIntelligenceCompositeInterface_0
 var RTSPlayerLayerInterface__sinit: i64 = 0;
 recursive fn RTSPlayerLayerInterface__clinit() -> i64 {
-    if jexc != 0 || RTSPlayerLayerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RTSPlayerLayerInterface__sinit == 2 { return jr_noClassDef("RTSPlayerLayerInterface"); }
+    if RTSPlayerLayerInterface__sinit != 0 { return 0; }
     RTSPlayerLayerInterface__sinit = 1;
+    RTSPlayerLayerInterface__clinitBody();
+    if jexc != 0 { RTSPlayerLayerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RTSPlayerLayerInterface__clinitBody() -> i64 {
     return 0;
 }
 

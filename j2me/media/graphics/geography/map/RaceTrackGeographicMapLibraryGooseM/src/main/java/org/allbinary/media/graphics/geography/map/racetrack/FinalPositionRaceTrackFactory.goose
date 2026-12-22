@@ -24,8 +24,15 @@ var FinalPositionRaceTrackFactory__sv_index: i64 = 0;
 recursive fn FinalPositionRaceTrackFactory__sget_index() -> i64 { FinalPositionRaceTrackFactory__clinit(); return FinalPositionRaceTrackFactory__sv_index; }
 recursive fn FinalPositionRaceTrackFactory__sset_index(v: i64) -> i64 { FinalPositionRaceTrackFactory__clinit(); if jexc != 0 { return 0; } FinalPositionRaceTrackFactory__sv_index = v; return v; }
 recursive fn FinalPositionRaceTrackFactory__clinit() -> i64 {
-    if jexc != 0 || FinalPositionRaceTrackFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FinalPositionRaceTrackFactory__sinit == 2 { return jr_noClassDef("FinalPositionRaceTrackFactory"); }
+    if FinalPositionRaceTrackFactory__sinit != 0 { return 0; }
     FinalPositionRaceTrackFactory__sinit = 1;
+    FinalPositionRaceTrackFactory__clinitBody();
+    if jexc != 0 { FinalPositionRaceTrackFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FinalPositionRaceTrackFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     FinalPositionRaceTrackFactory__sv_FIRST_POSITION = 1;

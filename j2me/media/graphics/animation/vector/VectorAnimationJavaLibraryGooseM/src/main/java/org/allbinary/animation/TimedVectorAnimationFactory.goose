@@ -18,8 +18,15 @@
 // jclass TimedVectorAnimationFactory extends Object implements VectorAnimationFactoryInterface
 var TimedVectorAnimationFactory__sinit: i64 = 0;
 recursive fn TimedVectorAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || TimedVectorAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TimedVectorAnimationFactory__sinit == 2 { return jr_noClassDef("TimedVectorAnimationFactory"); }
+    if TimedVectorAnimationFactory__sinit != 0 { return 0; }
     TimedVectorAnimationFactory__sinit = 1;
+    TimedVectorAnimationFactory__clinitBody();
+    if jexc != 0 { TimedVectorAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TimedVectorAnimationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

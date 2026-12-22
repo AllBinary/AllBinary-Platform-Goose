@@ -21,8 +21,15 @@ var PrintLicenseInitInfo__sv_PATH: i64 = 0;
 recursive fn PrintLicenseInitInfo__sget_PATH() -> i64 { PrintLicenseInitInfo__clinit(); return PrintLicenseInitInfo__sv_PATH; }
 recursive fn PrintLicenseInitInfo__sset_PATH(v: i64) -> i64 { PrintLicenseInitInfo__clinit(); if jexc != 0 { return 0; } PrintLicenseInitInfo__sv_PATH = v; return v; }
 recursive fn PrintLicenseInitInfo__clinit() -> i64 {
-    if jexc != 0 || PrintLicenseInitInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PrintLicenseInitInfo__sinit == 2 { return jr_noClassDef("PrintLicenseInitInfo"); }
+    if PrintLicenseInitInfo__sinit != 0 { return 0; }
     PrintLicenseInitInfo__sinit = 1;
+    PrintLicenseInitInfo__clinitBody();
+    if jexc != 0 { PrintLicenseInitInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PrintLicenseInitInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     PrintLicenseInitInfo__sv_PATH = jr_str("G:\\mnt\\bc\\mydev\\work\\allbinary_src\\licensing\\data\\");
@@ -78,12 +85,12 @@ recursive fn PrintLicenseInitInfo__m_printInitInfo_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N68690 = true;
+                var jfirst_N68692 = true;
                 loop {
-                    if !jfirst_N68690 {
+                    if !jfirst_N68692 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68690 = false;
+                    jfirst_N68692 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jr_println(jr_concat(jr_str("Lic Serv: "), jr_strOf(jm_get_1__hI(l_list, l_index))));
                 if jexc != 0 { break; }

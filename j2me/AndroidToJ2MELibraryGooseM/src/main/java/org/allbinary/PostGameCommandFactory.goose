@@ -21,8 +21,15 @@ var PostGameCommandFactory__sv_instance: i64 = 0;
 recursive fn PostGameCommandFactory__sget_instance() -> i64 { PostGameCommandFactory__clinit(); return PostGameCommandFactory__sv_instance; }
 recursive fn PostGameCommandFactory__sset_instance(v: i64) -> i64 { PostGameCommandFactory__clinit(); if jexc != 0 { return 0; } PostGameCommandFactory__sv_instance = v; return v; }
 recursive fn PostGameCommandFactory__clinit() -> i64 {
-    if jexc != 0 || PostGameCommandFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PostGameCommandFactory__sinit == 2 { return jr_noClassDef("PostGameCommandFactory"); }
+    if PostGameCommandFactory__sinit != 0 { return 0; }
     PostGameCommandFactory__sinit = 1;
+    PostGameCommandFactory__clinitBody();
+    if jexc != 0 { PostGameCommandFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PostGameCommandFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PostGameCommandFactory__new_0(); if jexc != 0 { return 0; } PostGameCommandFactory__sv_instance = jv; }
@@ -58,13 +65,13 @@ recursive fn PostGameCommandFactory__m_addCommands_1__pO(this: i64, p_canvas: i6
         if jexc != 0 { return 0; }
         var l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N75120: i64 = jnot(jm_isOverScan_0(l_operatingSystemInterface));
+        let jcond_N75142: i64 = jnot(jm_isOverScan_0(l_operatingSystemInterface));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75120) {
+        if jt(jcond_N75142) {
             jm_addCommand_1__hO(l_canvas, jgetf_TOGGLE_KEYBOARD(l_gameCommandsFactory));
             if jexc != 0 { return 0; }
         }
-        jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
+        jm_addCommands_1__hO__xCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
         if jexc != 0 { return 0; }
     return 0;
 }

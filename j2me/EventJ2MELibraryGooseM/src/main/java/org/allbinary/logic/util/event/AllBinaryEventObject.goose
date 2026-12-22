@@ -22,8 +22,15 @@ var AllBinaryEventObject__sv_NULL_EVENT: i64 = 0;
 recursive fn AllBinaryEventObject__sget_NULL_EVENT() -> i64 { AllBinaryEventObject__clinit(); return AllBinaryEventObject__sv_NULL_EVENT; }
 recursive fn AllBinaryEventObject__sset_NULL_EVENT(v: i64) -> i64 { AllBinaryEventObject__clinit(); if jexc != 0 { return 0; } AllBinaryEventObject__sv_NULL_EVENT = v; return v; }
 recursive fn AllBinaryEventObject__clinit() -> i64 {
-    if jexc != 0 || AllBinaryEventObject__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryEventObject__sinit == 2 { return jr_noClassDef("AllBinaryEventObject"); }
+    if AllBinaryEventObject__sinit != 0 { return 0; }
     AllBinaryEventObject__sinit = 1;
+    AllBinaryEventObject__clinitBody();
+    if jexc != 0 { AllBinaryEventObject__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryEventObject__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AllBinaryEventObject__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())); if jexc != 0 { return 0; } AllBinaryEventObject__sv_NULL_EVENT = jv; }

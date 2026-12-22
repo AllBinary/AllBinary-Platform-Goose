@@ -19,8 +19,15 @@
 // jfield LineAnimation newLine tempLine line
 var LineAnimation__sinit: i64 = 0;
 recursive fn LineAnimation__clinit() -> i64 {
-    if jexc != 0 || LineAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LineAnimation__sinit == 2 { return jr_noClassDef("LineAnimation"); }
+    if LineAnimation__sinit != 0 { return 0; }
     LineAnimation__sinit = 1;
+    LineAnimation__clinitBody();
+    if jexc != 0 { LineAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LineAnimation__clinitBody() -> i64 {
     Animation__clinit();
     if jexc != 0 { return 0; }
     return 0;

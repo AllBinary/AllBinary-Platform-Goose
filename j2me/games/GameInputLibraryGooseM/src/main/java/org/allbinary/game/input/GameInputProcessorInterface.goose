@@ -19,8 +19,15 @@
 // jabstract GameInputProcessorInterface onInput_1
 var GameInputProcessorInterface__sinit: i64 = 0;
 recursive fn GameInputProcessorInterface__clinit() -> i64 {
-    if jexc != 0 || GameInputProcessorInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInputProcessorInterface__sinit == 2 { return jr_noClassDef("GameInputProcessorInterface"); }
+    if GameInputProcessorInterface__sinit != 0 { return 0; }
     GameInputProcessorInterface__sinit = 1;
+    GameInputProcessorInterface__clinitBody();
+    if jexc != 0 { GameInputProcessorInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInputProcessorInterface__clinitBody() -> i64 {
     return 0;
 }
 

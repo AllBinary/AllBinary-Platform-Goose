@@ -19,8 +19,15 @@
 // jfield StoreFrontHelperFactory logUtil
 var StoreFrontHelperFactory__sinit: i64 = 0;
 recursive fn StoreFrontHelperFactory__clinit() -> i64 {
-    if jexc != 0 || StoreFrontHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontHelperFactory__sinit == 2 { return jr_noClassDef("StoreFrontHelperFactory"); }
+    if StoreFrontHelperFactory__sinit != 0 { return 0; }
     StoreFrontHelperFactory__sinit = 1;
+    StoreFrontHelperFactory__clinitBody();
+    if jexc != 0 { StoreFrontHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

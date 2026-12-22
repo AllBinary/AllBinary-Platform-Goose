@@ -18,8 +18,15 @@
 // jclass PlatformShaderComposite extends ShaderComposite
 var PlatformShaderComposite__sinit: i64 = 0;
 recursive fn PlatformShaderComposite__clinit() -> i64 {
-    if jexc != 0 || PlatformShaderComposite__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PlatformShaderComposite__sinit == 2 { return jr_noClassDef("PlatformShaderComposite"); }
+    if PlatformShaderComposite__sinit != 0 { return 0; }
     PlatformShaderComposite__sinit = 1;
+    PlatformShaderComposite__clinitBody();
+    if jexc != 0 { PlatformShaderComposite__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PlatformShaderComposite__clinitBody() -> i64 {
     ShaderComposite__clinit();
     if jexc != 0 { return 0; }
     return 0;

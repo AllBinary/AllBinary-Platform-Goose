@@ -18,8 +18,15 @@
 // jclass AccelerometerSensorUpdateProcessor extends Processor
 var AccelerometerSensorUpdateProcessor__sinit: i64 = 0;
 recursive fn AccelerometerSensorUpdateProcessor__clinit() -> i64 {
-    if jexc != 0 || AccelerometerSensorUpdateProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AccelerometerSensorUpdateProcessor__sinit == 2 { return jr_noClassDef("AccelerometerSensorUpdateProcessor"); }
+    if AccelerometerSensorUpdateProcessor__sinit != 0 { return 0; }
     AccelerometerSensorUpdateProcessor__sinit = 1;
+    AccelerometerSensorUpdateProcessor__clinitBody();
+    if jexc != 0 { AccelerometerSensorUpdateProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AccelerometerSensorUpdateProcessor__clinitBody() -> i64 {
     Processor__clinit();
     if jexc != 0 { return 0; }
     return 0;

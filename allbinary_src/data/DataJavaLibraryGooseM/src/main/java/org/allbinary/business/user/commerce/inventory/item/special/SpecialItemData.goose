@@ -24,8 +24,15 @@ var SpecialItemData__sv_END_TIME: i64 = 0;
 recursive fn SpecialItemData__sget_END_TIME() -> i64 { SpecialItemData__clinit(); return SpecialItemData__sv_END_TIME; }
 recursive fn SpecialItemData__sset_END_TIME(v: i64) -> i64 { SpecialItemData__clinit(); if jexc != 0 { return 0; } SpecialItemData__sv_END_TIME = v; return v; }
 recursive fn SpecialItemData__clinit() -> i64 {
-    if jexc != 0 || SpecialItemData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialItemData__sinit == 2 { return jr_noClassDef("SpecialItemData"); }
+    if SpecialItemData__sinit != 0 { return 0; }
     SpecialItemData__sinit = 1;
+    SpecialItemData__clinitBody();
+    if jexc != 0 { SpecialItemData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialItemData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     SpecialItemData__sv_START_TIME = jr_str("SPECIALITEM_START_TIME");

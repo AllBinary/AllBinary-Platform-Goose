@@ -22,8 +22,15 @@ var CurrentDisplayableFactory__sv_instance: i64 = 0;
 recursive fn CurrentDisplayableFactory__sget_instance() -> i64 { CurrentDisplayableFactory__clinit(); return CurrentDisplayableFactory__sv_instance; }
 recursive fn CurrentDisplayableFactory__sset_instance(v: i64) -> i64 { CurrentDisplayableFactory__clinit(); if jexc != 0 { return 0; } CurrentDisplayableFactory__sv_instance = v; return v; }
 recursive fn CurrentDisplayableFactory__clinit() -> i64 {
-    if jexc != 0 || CurrentDisplayableFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CurrentDisplayableFactory__sinit == 2 { return jr_noClassDef("CurrentDisplayableFactory"); }
+    if CurrentDisplayableFactory__sinit != 0 { return 0; }
     CurrentDisplayableFactory__sinit = 1;
+    CurrentDisplayableFactory__clinitBody();
+    if jexc != 0 { CurrentDisplayableFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CurrentDisplayableFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CurrentDisplayableFactory__new_0(); if jexc != 0 { return 0; } CurrentDisplayableFactory__sv_instance = jv; }
@@ -90,9 +97,9 @@ recursive fn CurrentDisplayableFactory__m_setMyCanvas_1__pO(this: i64, p_display
     if jexc != 0 { return 0; }
     var l_displayable: i64 = p_displayable;
         if jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_displayable(this)), jcid_MyCanvas))) {
-            let jcond_N89989: i64 = jm_hasChild_1__hO(l_displayable, CurrentDisplayableFactory__uget_displayable(this));
+            let jcond_N89987: i64 = jm_hasChild_1__hO(l_displayable, CurrentDisplayableFactory__uget_displayable(this));
             if jexc != 0 { return 0; }
-            if jt(jcond_N89989) {
+            if jt(jcond_N89987) {
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Child Displayable is already set for: ")), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_displayable))), this, CurrentDisplayableFactory__uget_SET_DISPLAYABLE(this));
                 if jexc != 0 { return 0; }
                 return 0;
@@ -157,25 +164,25 @@ recursive fn CurrentDisplayableFactory__m_update_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringMaker, jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_openGlReadydisplayable(this)));
             if jexc != 0 { return 0; }
-            let jcond_N91436: i64 = jb(jt(SWTUtil__sget_isSWT()) && jt(jnot(jm_isDefault_1__hO(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))));
+            let jcond_N91434: i64 = jb(jt(SWTUtil__sget_isSWT()) && jt(jnot(jm_isDefault_1__hO(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))));
             if jexc != 0 { return 0; }
-            if jt(jcond_N91436) {
+            if jt(jcond_N91434) {
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_SPACE(l_commonSeps)), SWTUtil__sget_SWT()), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
                 jm_setUsedRunnable_1__hO(this, NullWaitGameRunnable__s_getInstance_0());
                 if jexc != 0 { return 0; }
             } else {
-            let jcond_N91522: i64 = J2MEUtil__s_isHTML_0();
+            let jcond_N91520: i64 = J2MEUtil__s_isHTML_0();
             if jexc != 0 { return 0; }
-            if jt(jcond_N91522) {
+            if jt(jcond_N91520) {
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_SPACE(l_commonSeps)), jgetf_HTML(GraphicsStrings__s_getInstance_0())), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this)))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
                 jm_setUsedRunnable_1__hO(this, CurrentDisplayableFactory__uget_runnable(this));
                 if jexc != 0 { return 0; }
             } else {
-            let jcond_N91543: i64 = jb((jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_openGlReadydisplayable(this)), jcid_DemoCanvas))) || jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_openGlReadydisplayable(this)), jcid_AllBinaryGameCanvas)))) || jt(jm_isDefault_1__hO(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))));
+            let jcond_N91541: i64 = jb((jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_openGlReadydisplayable(this)), jcid_DemoCanvas))) || jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_openGlReadydisplayable(this)), jcid_AllBinaryGameCanvas)))) || jt(jm_isDefault_1__hO(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))));
             if jexc != 0 { return 0; }
-            if jt(jcond_N91543) {
+            if jt(jcond_N91541) {
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_SPACE(l_commonSeps)), jm_toString_0(jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this)))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
                 if jexc != 0 { return 0; }
                 jm_setUsedRunnable_1__hO(this, CurrentDisplayableFactory__uget_runnable(this));

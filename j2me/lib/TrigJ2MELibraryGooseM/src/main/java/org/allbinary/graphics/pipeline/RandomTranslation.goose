@@ -18,8 +18,15 @@
 // jclass RandomTranslation extends Object
 var RandomTranslation__sinit: i64 = 0;
 recursive fn RandomTranslation__clinit() -> i64 {
-    if jexc != 0 || RandomTranslation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RandomTranslation__sinit == 2 { return jr_noClassDef("RandomTranslation"); }
+    if RandomTranslation__sinit != 0 { return 0; }
     RandomTranslation__sinit = 1;
+    RandomTranslation__clinitBody();
+    if jexc != 0 { RandomTranslation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RandomTranslation__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

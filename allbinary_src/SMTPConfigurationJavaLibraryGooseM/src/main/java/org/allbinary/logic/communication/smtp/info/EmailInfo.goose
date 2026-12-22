@@ -19,8 +19,15 @@
 // jfield EmailInfo logUtil basicEmailInfo htmlAttachment contentBase
 var EmailInfo__sinit: i64 = 0;
 recursive fn EmailInfo__clinit() -> i64 {
-    if jexc != 0 || EmailInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EmailInfo__sinit == 2 { return jr_noClassDef("EmailInfo"); }
+    if EmailInfo__sinit != 0 { return 0; }
     EmailInfo__sinit = 1;
+    EmailInfo__clinitBody();
+    if jexc != 0 { EmailInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EmailInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

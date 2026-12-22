@@ -19,8 +19,15 @@
 // jfield CompoundTransform logUtil abeClientInformation
 var CompoundTransform__sinit: i64 = 0;
 recursive fn CompoundTransform__clinit() -> i64 {
-    if jexc != 0 || CompoundTransform__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CompoundTransform__sinit == 2 { return jr_noClassDef("CompoundTransform"); }
+    if CompoundTransform__sinit != 0 { return 0; }
     CompoundTransform__sinit = 1;
+    CompoundTransform__clinitBody();
+    if jexc != 0 { CompoundTransform__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CompoundTransform__clinitBody() -> i64 {
     AbTransformer__clinit();
     if jexc != 0 { return 0; }
     return 0;

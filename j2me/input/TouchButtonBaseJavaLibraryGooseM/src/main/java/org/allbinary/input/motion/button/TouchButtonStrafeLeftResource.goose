@@ -21,8 +21,15 @@ var TouchButtonStrafeLeftResource__sv_instance: i64 = 0;
 recursive fn TouchButtonStrafeLeftResource__sget_instance() -> i64 { TouchButtonStrafeLeftResource__clinit(); return TouchButtonStrafeLeftResource__sv_instance; }
 recursive fn TouchButtonStrafeLeftResource__sset_instance(v: i64) -> i64 { TouchButtonStrafeLeftResource__clinit(); if jexc != 0 { return 0; } TouchButtonStrafeLeftResource__sv_instance = v; return v; }
 recursive fn TouchButtonStrafeLeftResource__clinit() -> i64 {
-    if jexc != 0 || TouchButtonStrafeLeftResource__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButtonStrafeLeftResource__sinit == 2 { return jr_noClassDef("TouchButtonStrafeLeftResource"); }
+    if TouchButtonStrafeLeftResource__sinit != 0 { return 0; }
     TouchButtonStrafeLeftResource__sinit = 1;
+    TouchButtonStrafeLeftResource__clinitBody();
+    if jexc != 0 { TouchButtonStrafeLeftResource__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButtonStrafeLeftResource__clinitBody() -> i64 {
     TouchButtonResource__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TouchButtonStrafeLeftResource__new_0(); if jexc != 0 { return 0; } TouchButtonStrafeLeftResource__sv_instance = jv; }

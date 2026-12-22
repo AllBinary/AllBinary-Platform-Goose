@@ -22,8 +22,15 @@ var GameKeyCompleteMotionGestureInputEventFactory__sv_SINGLETON: i64 = 0;
 recursive fn GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON() -> i64 { GameKeyCompleteMotionGestureInputEventFactory__clinit(); return GameKeyCompleteMotionGestureInputEventFactory__sv_SINGLETON; }
 recursive fn GameKeyCompleteMotionGestureInputEventFactory__sset_SINGLETON(v: i64) -> i64 { GameKeyCompleteMotionGestureInputEventFactory__clinit(); if jexc != 0 { return 0; } GameKeyCompleteMotionGestureInputEventFactory__sv_SINGLETON = v; return v; }
 recursive fn GameKeyCompleteMotionGestureInputEventFactory__clinit() -> i64 {
-    if jexc != 0 || GameKeyCompleteMotionGestureInputEventFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameKeyCompleteMotionGestureInputEventFactory__sinit == 2 { return jr_noClassDef("GameKeyCompleteMotionGestureInputEventFactory"); }
+    if GameKeyCompleteMotionGestureInputEventFactory__sinit != 0 { return 0; }
     GameKeyCompleteMotionGestureInputEventFactory__sinit = 1;
+    GameKeyCompleteMotionGestureInputEventFactory__clinitBody();
+    if jexc != 0 { GameKeyCompleteMotionGestureInputEventFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameKeyCompleteMotionGestureInputEventFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GameKeyCompleteMotionGestureInputEventFactory__new_0(); if jexc != 0 { return 0; } GameKeyCompleteMotionGestureInputEventFactory__sv_SINGLETON = jv; }

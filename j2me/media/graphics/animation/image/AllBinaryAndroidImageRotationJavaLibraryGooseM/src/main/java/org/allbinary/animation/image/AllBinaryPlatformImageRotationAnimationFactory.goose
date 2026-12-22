@@ -18,8 +18,15 @@
 // jclass AllBinaryPlatformImageRotationAnimationFactory extends AllBinaryAndroidImageRotationAnimationFactory
 var AllBinaryPlatformImageRotationAnimationFactory__sinit: i64 = 0;
 recursive fn AllBinaryPlatformImageRotationAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || AllBinaryPlatformImageRotationAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryPlatformImageRotationAnimationFactory__sinit == 2 { return jr_noClassDef("AllBinaryPlatformImageRotationAnimationFactory"); }
+    if AllBinaryPlatformImageRotationAnimationFactory__sinit != 0 { return 0; }
     AllBinaryPlatformImageRotationAnimationFactory__sinit = 1;
+    AllBinaryPlatformImageRotationAnimationFactory__clinitBody();
+    if jexc != 0 { AllBinaryPlatformImageRotationAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryPlatformImageRotationAnimationFactory__clinitBody() -> i64 {
     AllBinaryAndroidImageRotationAnimationFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

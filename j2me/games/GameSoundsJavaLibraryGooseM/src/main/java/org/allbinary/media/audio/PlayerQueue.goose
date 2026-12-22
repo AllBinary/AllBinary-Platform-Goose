@@ -22,8 +22,15 @@ var PlayerQueue__sv_TOTAL: i64 = 0;
 recursive fn PlayerQueue__sget_TOTAL() -> i64 { PlayerQueue__clinit(); return PlayerQueue__sv_TOTAL; }
 recursive fn PlayerQueue__sset_TOTAL(v: i64) -> i64 { PlayerQueue__clinit(); if jexc != 0 { return 0; } PlayerQueue__sv_TOTAL = v; return v; }
 recursive fn PlayerQueue__clinit() -> i64 {
-    if jexc != 0 || PlayerQueue__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PlayerQueue__sinit == 2 { return jr_noClassDef("PlayerQueue"); }
+    if PlayerQueue__sinit != 0 { return 0; }
     PlayerQueue__sinit = 1;
+    PlayerQueue__clinitBody();
+    if jexc != 0 { PlayerQueue__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PlayerQueue__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     PlayerQueue__sv_TOTAL = jr_str("Sounds In Queue: ");

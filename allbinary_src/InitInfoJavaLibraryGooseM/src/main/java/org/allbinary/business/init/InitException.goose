@@ -18,8 +18,15 @@
 // jclass InitException extends Exception
 var InitException__sinit: i64 = 0;
 recursive fn InitException__clinit() -> i64 {
-    if jexc != 0 || InitException__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InitException__sinit == 2 { return jr_noClassDef("InitException"); }
+    if InitException__sinit != 0 { return 0; }
     InitException__sinit = 1;
+    InitException__clinitBody();
+    if jexc != 0 { InitException__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InitException__clinitBody() -> i64 {
     Exception__clinit();
     if jexc != 0 { return 0; }
     return 0;

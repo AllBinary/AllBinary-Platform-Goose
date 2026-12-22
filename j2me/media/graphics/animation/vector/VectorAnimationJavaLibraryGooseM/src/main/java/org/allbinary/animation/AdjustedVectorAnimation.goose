@@ -19,8 +19,15 @@
 // jfield AdjustedVectorAnimation dx dy
 var AdjustedVectorAnimation__sinit: i64 = 0;
 recursive fn AdjustedVectorAnimation__clinit() -> i64 {
-    if jexc != 0 || AdjustedVectorAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdjustedVectorAnimation__sinit == 2 { return jr_noClassDef("AdjustedVectorAnimation"); }
+    if AdjustedVectorAnimation__sinit != 0 { return 0; }
     AdjustedVectorAnimation__sinit = 1;
+    AdjustedVectorAnimation__clinitBody();
+    if jexc != 0 { AdjustedVectorAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdjustedVectorAnimation__clinitBody() -> i64 {
     VectorAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

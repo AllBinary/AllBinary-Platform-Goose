@@ -18,8 +18,15 @@
 // jclass NumberLayersSequenceAIFactory extends Object
 var NumberLayersSequenceAIFactory__sinit: i64 = 0;
 recursive fn NumberLayersSequenceAIFactory__clinit() -> i64 {
-    if jexc != 0 || NumberLayersSequenceAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NumberLayersSequenceAIFactory__sinit == 2 { return jr_noClassDef("NumberLayersSequenceAIFactory"); }
+    if NumberLayersSequenceAIFactory__sinit != 0 { return 0; }
     NumberLayersSequenceAIFactory__sinit = 1;
+    NumberLayersSequenceAIFactory__clinitBody();
+    if jexc != 0 { NumberLayersSequenceAIFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NumberLayersSequenceAIFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

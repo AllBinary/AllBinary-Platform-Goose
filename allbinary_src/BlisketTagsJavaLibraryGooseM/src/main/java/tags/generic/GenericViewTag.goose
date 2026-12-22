@@ -19,8 +19,15 @@
 // jfield GenericViewTag logUtil output file
 var GenericViewTag__sinit: i64 = 0;
 recursive fn GenericViewTag__clinit() -> i64 {
-    if jexc != 0 || GenericViewTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericViewTag__sinit == 2 { return jr_noClassDef("GenericViewTag"); }
+    if GenericViewTag__sinit != 0 { return 0; }
     GenericViewTag__sinit = 1;
+    GenericViewTag__clinitBody();
+    if jexc != 0 { GenericViewTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericViewTag__clinitBody() -> i64 {
     TransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

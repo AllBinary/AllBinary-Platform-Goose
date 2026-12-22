@@ -18,8 +18,15 @@
 // jclass TrackingEventFactory extends Object implements AllBinaryEventObjectFactoryInterface
 var TrackingEventFactory__sinit: i64 = 0;
 recursive fn TrackingEventFactory__clinit() -> i64 {
-    if jexc != 0 || TrackingEventFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TrackingEventFactory__sinit == 2 { return jr_noClassDef("TrackingEventFactory"); }
+    if TrackingEventFactory__sinit != 0 { return 0; }
     TrackingEventFactory__sinit = 1;
+    TrackingEventFactory__clinitBody();
+    if jexc != 0 { TrackingEventFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TrackingEventFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

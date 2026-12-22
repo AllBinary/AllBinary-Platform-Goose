@@ -22,8 +22,15 @@ var TitleView__sv_NAME: i64 = 0;
 recursive fn TitleView__sget_NAME() -> i64 { TitleView__clinit(); return TitleView__sv_NAME; }
 recursive fn TitleView__sset_NAME(v: i64) -> i64 { TitleView__clinit(); if jexc != 0 { return 0; } TitleView__sv_NAME = v; return v; }
 recursive fn TitleView__clinit() -> i64 {
-    if jexc != 0 || TitleView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TitleView__sinit == 2 { return jr_noClassDef("TitleView"); }
+    if TitleView__sinit != 0 { return 0; }
     TitleView__sinit = 1;
+    TitleView__clinitBody();
+    if jexc != 0 { TitleView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TitleView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     TitleView__sv_NAME = jr_str("None");
@@ -66,14 +73,14 @@ recursive fn TitleView__init_1(this: i64, p_node: i64) -> i64 {
         if jexc != 0 { return 0; }
         TitleView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode));
         if jexc != 0 { return 0; }
-        let jcond_N72188: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), TitleView__uget_title(this));
+        let jcond_N72210: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), TitleView__uget_title(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72188) {
+        if jt(jcond_N72210) {
             TitleView__uset_title(this, TitleView__sget_NAME());
         }
-        let jcond_N72283: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N72305: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72283) {
+        if jt(jcond_N72305) {
             jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_str("Title: "), jm_getTitle_0(this)), this, jr_str("Consructor()"));
             if jexc != 0 { return 0; }
         }
@@ -94,9 +101,9 @@ recursive fn TitleView__init_b_1(this: i64, p_hashMap: i64) -> i64 {
     if jexc != 0 { return 0; }
     TitleView__initFields(this);
     if jexc != 0 { return 0; }
-        let jcond_N72473: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N72495: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72473) {
+        if jt(jcond_N72495) {
             jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_str("HashMap: "), jm_toString_0(l_hashMap)), this, jgetf_CONSTRUCTOR(TitleView__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
@@ -122,9 +129,9 @@ recursive fn TitleView__m_getFormData_1__pO(this: i64, p_hashMap: i64) -> i64 {
     var l_hashMap: i64 = p_hashMap;
         TitleView__uset_title(this, jm_get_1__hS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0())));
         if jexc != 0 { return 0; }
-        let jcond_N72841: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), TitleView__uget_title(this));
+        let jcond_N72863: i64 = jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), TitleView__uget_title(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N72841) {
+        if jt(jcond_N72863) {
             TitleView__uset_title(this, TitleView__sget_NAME());
         }
     return 0;
@@ -143,13 +150,13 @@ recursive fn TitleView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMap_0(this);
         if jexc != 0 { return 0; }
-        let jcond_N73197: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N73219: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N73197) {
+        if jt(jcond_N73219) {
             jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_str("TitleView HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("toXmlNode()"));
             if jexc != 0 { return 0; }
         }
-        return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(TitleData__s_getInstance_0()), l_hashMap);
+        return ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(TitleData__s_getInstance_0()), l_hashMap);
     return 0;
 }
 

@@ -22,8 +22,15 @@ var CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC: i64 = 0;
 recursive fn CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC() -> i64 { CurrentlyPressedTouchButtonSingletonDebug__clinit(); return CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC; }
 recursive fn CurrentlyPressedTouchButtonSingletonDebug__sset_instanceC(v: i64) -> i64 { CurrentlyPressedTouchButtonSingletonDebug__clinit(); if jexc != 0 { return 0; } CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC = v; return v; }
 recursive fn CurrentlyPressedTouchButtonSingletonDebug__clinit() -> i64 {
-    if jexc != 0 || CurrentlyPressedTouchButtonSingletonDebug__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CurrentlyPressedTouchButtonSingletonDebug__sinit == 2 { return jr_noClassDef("CurrentlyPressedTouchButtonSingletonDebug"); }
+    if CurrentlyPressedTouchButtonSingletonDebug__sinit != 0 { return 0; }
     CurrentlyPressedTouchButtonSingletonDebug__sinit = 1;
+    CurrentlyPressedTouchButtonSingletonDebug__clinitBody();
+    if jexc != 0 { CurrentlyPressedTouchButtonSingletonDebug__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CurrentlyPressedTouchButtonSingletonDebug__clinitBody() -> i64 {
     CurrentlyPressedTouchButtonSingleton__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CurrentlyPressedTouchButtonSingletonDebug__new_0(); if jexc != 0 { return 0; } CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC = jv; }

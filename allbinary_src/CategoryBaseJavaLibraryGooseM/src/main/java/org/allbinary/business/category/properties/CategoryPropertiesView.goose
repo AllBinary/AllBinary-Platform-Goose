@@ -19,8 +19,15 @@
 // jfield CategoryPropertiesView categoryPropertiesInterface
 var CategoryPropertiesView__sinit: i64 = 0;
 recursive fn CategoryPropertiesView__clinit() -> i64 {
-    if jexc != 0 || CategoryPropertiesView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoryPropertiesView__sinit == 2 { return jr_noClassDef("CategoryPropertiesView"); }
+    if CategoryPropertiesView__sinit != 0 { return 0; }
     CategoryPropertiesView__sinit = 1;
+    CategoryPropertiesView__clinitBody();
+    if jexc != 0 { CategoryPropertiesView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoryPropertiesView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

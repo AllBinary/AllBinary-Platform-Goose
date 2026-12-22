@@ -19,8 +19,15 @@
 // jfield FeaturedResourceFactory logUtil list commonStrings ANIMATION_FEATURES IMAGE_LABEL IMAGE_GRAPHICS_ARRAY IMAGE_GRAPHICS_ROTATION SPRITE_QUARTER SPRITE_FULL IS_LOADING_LEVEL_LABEL IS_FEATURE GAME_FEATURE_CONTROLLED
 var FeaturedResourceFactory__sinit: i64 = 0;
 recursive fn FeaturedResourceFactory__clinit() -> i64 {
-    if jexc != 0 || FeaturedResourceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FeaturedResourceFactory__sinit == 2 { return jr_noClassDef("FeaturedResourceFactory"); }
+    if FeaturedResourceFactory__sinit != 0 { return 0; }
     FeaturedResourceFactory__sinit = 1;
+    FeaturedResourceFactory__clinitBody();
+    if jexc != 0 { FeaturedResourceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FeaturedResourceFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

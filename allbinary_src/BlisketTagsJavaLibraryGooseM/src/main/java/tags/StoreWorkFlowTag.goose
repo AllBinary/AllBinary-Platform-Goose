@@ -19,8 +19,15 @@
 // jfield StoreWorkFlowTag logUtil viewName viewFile
 var StoreWorkFlowTag__sinit: i64 = 0;
 recursive fn StoreWorkFlowTag__clinit() -> i64 {
-    if jexc != 0 || StoreWorkFlowTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreWorkFlowTag__sinit == 2 { return jr_noClassDef("StoreWorkFlowTag"); }
+    if StoreWorkFlowTag__sinit != 0 { return 0; }
     StoreWorkFlowTag__sinit = 1;
+    StoreWorkFlowTag__clinitBody();
+    if jexc != 0 { StoreWorkFlowTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreWorkFlowTag__clinitBody() -> i64 {
     HelperTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -22,8 +22,15 @@ var HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND: i64 = 0;
 recursive fn HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND() -> i64 { HighScoreUtil__clinit(); return HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND; }
 recursive fn HighScoreUtil__sset_SUBMIT_TEXTBOX_COMMAND(v: i64) -> i64 { HighScoreUtil__clinit(); if jexc != 0 { return 0; } HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND = v; return v; }
 recursive fn HighScoreUtil__clinit() -> i64 {
-    if jexc != 0 || HighScoreUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScoreUtil__sinit == 2 { return jr_noClassDef("HighScoreUtil"); }
+    if HighScoreUtil__sinit != 0 { return 0; }
     HighScoreUtil__sinit = 1;
+    HighScoreUtil__clinitBody();
+    if jexc != 0 { HighScoreUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScoreUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = Command__new_4(jr_str("Submit"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1); if jexc != 0 { return 0; } HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND = jv; }
@@ -102,12 +109,12 @@ recursive fn HighScoreUtil__m_saveHighScore_0(this: i64) -> i64 {
         var l_highScoresAsString: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N80305 = true;
+            var jfirst_N80327 = true;
             loop {
-                if !jfirst_N80305 {
+                if !jfirst_N80327 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N80305 = false;
+                jfirst_N80327 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_highScores, jr_aget(HighScoreUtil__uget_highScoresArray(this), l_index));
             if jexc != 0 { break; }

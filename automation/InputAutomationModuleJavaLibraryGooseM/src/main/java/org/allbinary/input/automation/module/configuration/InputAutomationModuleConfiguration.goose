@@ -19,8 +19,15 @@
 // jfield InputAutomationModuleConfiguration logUtil commonStrings className name inputAutomationModuleInterface
 var InputAutomationModuleConfiguration__sinit: i64 = 0;
 recursive fn InputAutomationModuleConfiguration__clinit() -> i64 {
-    if jexc != 0 || InputAutomationModuleConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationModuleConfiguration__sinit == 2 { return jr_noClassDef("InputAutomationModuleConfiguration"); }
+    if InputAutomationModuleConfiguration__sinit != 0 { return 0; }
     InputAutomationModuleConfiguration__sinit = 1;
+    InputAutomationModuleConfiguration__clinitBody();
+    if jexc != 0 { InputAutomationModuleConfiguration__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationModuleConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

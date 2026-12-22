@@ -19,8 +19,15 @@
 // jabstract TrackListenerInterface finished_1
 var TrackListenerInterface__sinit: i64 = 0;
 recursive fn TrackListenerInterface__clinit() -> i64 {
-    if jexc != 0 || TrackListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TrackListenerInterface__sinit == 2 { return jr_noClassDef("TrackListenerInterface"); }
+    if TrackListenerInterface__sinit != 0 { return 0; }
     TrackListenerInterface__sinit = 1;
+    TrackListenerInterface__clinitBody();
+    if jexc != 0 { TrackListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TrackListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

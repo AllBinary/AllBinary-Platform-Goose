@@ -19,8 +19,15 @@
 // jfield CssPropertyView commonStrings cssProperty
 var CssPropertyView__sinit: i64 = 0;
 recursive fn CssPropertyView__clinit() -> i64 {
-    if jexc != 0 || CssPropertyView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CssPropertyView__sinit == 2 { return jr_noClassDef("CssPropertyView"); }
+    if CssPropertyView__sinit != 0 { return 0; }
     CssPropertyView__sinit = 1;
+    CssPropertyView__clinitBody();
+    if jexc != 0 { CssPropertyView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CssPropertyView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield CustomUriResolver logUtil uriResolverStrings path basicURIResolver
 var CustomUriResolver__sinit: i64 = 0;
 recursive fn CustomUriResolver__clinit() -> i64 {
-    if jexc != 0 || CustomUriResolver__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomUriResolver__sinit == 2 { return jr_noClassDef("CustomUriResolver"); }
+    if CustomUriResolver__sinit != 0 { return 0; }
     CustomUriResolver__sinit = 1;
+    CustomUriResolver__clinitBody();
+    if jexc != 0 { CustomUriResolver__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomUriResolver__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

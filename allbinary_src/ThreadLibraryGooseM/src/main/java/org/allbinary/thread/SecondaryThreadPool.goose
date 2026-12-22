@@ -21,8 +21,15 @@ var SecondaryThreadPool__sv_instance: i64 = 0;
 recursive fn SecondaryThreadPool__sget_instance() -> i64 { SecondaryThreadPool__clinit(); return SecondaryThreadPool__sv_instance; }
 recursive fn SecondaryThreadPool__sset_instance(v: i64) -> i64 { SecondaryThreadPool__clinit(); if jexc != 0 { return 0; } SecondaryThreadPool__sv_instance = v; return v; }
 recursive fn SecondaryThreadPool__clinit() -> i64 {
-    if jexc != 0 || SecondaryThreadPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SecondaryThreadPool__sinit == 2 { return jr_noClassDef("SecondaryThreadPool"); }
+    if SecondaryThreadPool__sinit != 0 { return 0; }
     SecondaryThreadPool__sinit = 1;
+    SecondaryThreadPool__clinitBody();
+    if jexc != 0 { SecondaryThreadPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SecondaryThreadPool__clinitBody() -> i64 {
     ThreadPool__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = SecondaryThreadPool__new_3(jr_str("Secondary"), 1, ThreadPool__sget_NORMAL_PRIORITY()); if jexc != 0 { return 0; } SecondaryThreadPool__sv_instance = jv; }

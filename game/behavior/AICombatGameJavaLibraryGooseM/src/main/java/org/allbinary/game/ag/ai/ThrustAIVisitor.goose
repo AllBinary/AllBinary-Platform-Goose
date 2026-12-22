@@ -19,8 +19,15 @@
 // jfield ThrustAIVisitor logUtil TRUE
 var ThrustAIVisitor__sinit: i64 = 0;
 recursive fn ThrustAIVisitor__clinit() -> i64 {
-    if jexc != 0 || ThrustAIVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ThrustAIVisitor__sinit == 2 { return jr_noClassDef("ThrustAIVisitor"); }
+    if ThrustAIVisitor__sinit != 0 { return 0; }
     ThrustAIVisitor__sinit = 1;
+    ThrustAIVisitor__clinitBody();
+    if jexc != 0 { ThrustAIVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ThrustAIVisitor__clinitBody() -> i64 {
     Visitor__clinit();
     if jexc != 0 { return 0; }
     return 0;

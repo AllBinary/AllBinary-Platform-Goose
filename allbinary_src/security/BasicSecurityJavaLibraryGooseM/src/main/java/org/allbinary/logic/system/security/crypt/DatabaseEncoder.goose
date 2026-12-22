@@ -18,8 +18,15 @@
 // jclass DatabaseEncoder extends Object
 var DatabaseEncoder__sinit: i64 = 0;
 recursive fn DatabaseEncoder__clinit() -> i64 {
-    if jexc != 0 || DatabaseEncoder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DatabaseEncoder__sinit == 2 { return jr_noClassDef("DatabaseEncoder"); }
+    if DatabaseEncoder__sinit != 0 { return 0; }
     DatabaseEncoder__sinit = 1;
+    DatabaseEncoder__clinitBody();
+    if jexc != 0 { DatabaseEncoder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DatabaseEncoder__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

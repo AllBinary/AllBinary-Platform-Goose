@@ -18,8 +18,15 @@
 // jclass LifeLayer extends AllBinaryLayer implements LifeVisitorInterface
 var LifeLayer__sinit: i64 = 0;
 recursive fn LifeLayer__clinit() -> i64 {
-    if jexc != 0 || LifeLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LifeLayer__sinit == 2 { return jr_noClassDef("LifeLayer"); }
+    if LifeLayer__sinit != 0 { return 0; }
     LifeLayer__sinit = 1;
+    LifeLayer__clinitBody();
+    if jexc != 0 { LifeLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LifeLayer__clinitBody() -> i64 {
     AllBinaryLayer__clinit();
     if jexc != 0 { return 0; }
     return 0;

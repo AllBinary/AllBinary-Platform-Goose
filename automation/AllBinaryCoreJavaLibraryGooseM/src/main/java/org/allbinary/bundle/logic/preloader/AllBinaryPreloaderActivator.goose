@@ -25,8 +25,15 @@ var AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME: i64 = 0;
 recursive fn AllBinaryPreloaderActivator__sget_CRYPT_REGISTRY_NAME() -> i64 { AllBinaryPreloaderActivator__clinit(); return AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME; }
 recursive fn AllBinaryPreloaderActivator__sset_CRYPT_REGISTRY_NAME(v: i64) -> i64 { AllBinaryPreloaderActivator__clinit(); if jexc != 0 { return 0; } AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME = v; return v; }
 recursive fn AllBinaryPreloaderActivator__clinit() -> i64 {
-    if jexc != 0 || AllBinaryPreloaderActivator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryPreloaderActivator__sinit == 2 { return jr_noClassDef("AllBinaryPreloaderActivator"); }
+    if AllBinaryPreloaderActivator__sinit != 0 { return 0; }
     AllBinaryPreloaderActivator__sinit = 1;
+    AllBinaryPreloaderActivator__clinitBody();
+    if jexc != 0 { AllBinaryPreloaderActivator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryPreloaderActivator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AllBinaryPreloaderActivator__sv_CRYPT_REGISTRY_NAME = jr_str("bundle.abcs.logic.system.loader.CryptService");

@@ -21,8 +21,15 @@ var ImageCacheFactory__sv_IMAGE_CACHE: i64 = 0;
 recursive fn ImageCacheFactory__sget_IMAGE_CACHE() -> i64 { ImageCacheFactory__clinit(); return ImageCacheFactory__sv_IMAGE_CACHE; }
 recursive fn ImageCacheFactory__sset_IMAGE_CACHE(v: i64) -> i64 { ImageCacheFactory__clinit(); if jexc != 0 { return 0; } ImageCacheFactory__sv_IMAGE_CACHE = v; return v; }
 recursive fn ImageCacheFactory__clinit() -> i64 {
-    if jexc != 0 || ImageCacheFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageCacheFactory__sinit == 2 { return jr_noClassDef("ImageCacheFactory"); }
+    if ImageCacheFactory__sinit != 0 { return 0; }
     ImageCacheFactory__sinit = 1;
+    ImageCacheFactory__clinitBody();
+    if jexc != 0 { ImageCacheFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageCacheFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ImageCache__new_0(); if jexc != 0 { return 0; } ImageCacheFactory__sv_IMAGE_CACHE = jv; }

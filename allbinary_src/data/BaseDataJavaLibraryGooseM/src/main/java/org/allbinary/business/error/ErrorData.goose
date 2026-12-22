@@ -22,8 +22,15 @@ var ErrorData__sv_instance: i64 = 0;
 recursive fn ErrorData__sget_instance() -> i64 { ErrorData__clinit(); return ErrorData__sv_instance; }
 recursive fn ErrorData__sset_instance(v: i64) -> i64 { ErrorData__clinit(); if jexc != 0 { return 0; } ErrorData__sv_instance = v; return v; }
 recursive fn ErrorData__clinit() -> i64 {
-    if jexc != 0 || ErrorData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ErrorData__sinit == 2 { return jr_noClassDef("ErrorData"); }
+    if ErrorData__sinit != 0 { return 0; }
     ErrorData__sinit = 1;
+    ErrorData__clinitBody();
+    if jexc != 0 { ErrorData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ErrorData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ErrorData__new_0(); if jexc != 0 { return 0; } ErrorData__sv_instance = jv; }

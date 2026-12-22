@@ -18,8 +18,15 @@
 // jclass SpecialUpGameInputProcessor extends SpecialGameInputProcessor
 var SpecialUpGameInputProcessor__sinit: i64 = 0;
 recursive fn SpecialUpGameInputProcessor__clinit() -> i64 {
-    if jexc != 0 || SpecialUpGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialUpGameInputProcessor__sinit == 2 { return jr_noClassDef("SpecialUpGameInputProcessor"); }
+    if SpecialUpGameInputProcessor__sinit != 0 { return 0; }
     SpecialUpGameInputProcessor__sinit = 1;
+    SpecialUpGameInputProcessor__clinitBody();
+    if jexc != 0 { SpecialUpGameInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialUpGameInputProcessor__clinitBody() -> i64 {
     SpecialGameInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

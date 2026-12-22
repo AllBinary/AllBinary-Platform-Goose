@@ -19,8 +19,15 @@
 // jfield PlayerComposite logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
 var PlayerComposite__sinit: i64 = 0;
 recursive fn PlayerComposite__clinit() -> i64 {
-    if jexc != 0 || PlayerComposite__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PlayerComposite__sinit == 2 { return jr_noClassDef("PlayerComposite"); }
+    if PlayerComposite__sinit != 0 { return 0; }
     PlayerComposite__sinit = 1;
+    PlayerComposite__clinitBody();
+    if jexc != 0 { PlayerComposite__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PlayerComposite__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

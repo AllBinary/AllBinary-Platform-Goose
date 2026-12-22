@@ -19,8 +19,15 @@
 // jfield GenericProfileActionJPanel logUtil genericProfileAction genericProfileActionScriptJPanel blankProfileActionScriptJPanel genericProfileActionScriptJScrollPane ifJLabel newAlwaysJButton newColorAtJButton newTimeIntervalJButton
 var GenericProfileActionJPanel__sinit: i64 = 0;
 recursive fn GenericProfileActionJPanel__clinit() -> i64 {
-    if jexc != 0 || GenericProfileActionJPanel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericProfileActionJPanel__sinit == 2 { return jr_noClassDef("GenericProfileActionJPanel"); }
+    if GenericProfileActionJPanel__sinit != 0 { return 0; }
     GenericProfileActionJPanel__sinit = 1;
+    GenericProfileActionJPanel__clinitBody();
+    if jexc != 0 { GenericProfileActionJPanel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericProfileActionJPanel__clinitBody() -> i64 {
     JPanel__clinit();
     if jexc != 0 { return 0; }
     return 0;

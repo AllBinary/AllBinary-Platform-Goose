@@ -19,8 +19,15 @@
 // jfield BasketRequestHelper logUtil basicItemData weblisketSession storeFrontInterface propertiesHashMap pageContext request id num MAX
 var BasketRequestHelper__sinit: i64 = 0;
 recursive fn BasketRequestHelper__clinit() -> i64 {
-    if jexc != 0 || BasketRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasketRequestHelper__sinit == 2 { return jr_noClassDef("BasketRequestHelper"); }
+    if BasketRequestHelper__sinit != 0 { return 0; }
     BasketRequestHelper__sinit = 1;
+    BasketRequestHelper__clinitBody();
+    if jexc != 0 { BasketRequestHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasketRequestHelper__clinitBody() -> i64 {
     TagHelper__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield OverlayPaintable logUtil
 var OverlayPaintable__sinit: i64 = 0;
 recursive fn OverlayPaintable__clinit() -> i64 {
-    if jexc != 0 || OverlayPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OverlayPaintable__sinit == 2 { return jr_noClassDef("OverlayPaintable"); }
+    if OverlayPaintable__sinit != 0 { return 0; }
     OverlayPaintable__sinit = 1;
+    OverlayPaintable__clinitBody();
+    if jexc != 0 { OverlayPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OverlayPaintable__clinitBody() -> i64 {
     InitUpdatePaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

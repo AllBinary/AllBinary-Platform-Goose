@@ -19,8 +19,15 @@
 // jfield HtmlRow END START ENDTAG numberOfColumns before after htmlCellsVector
 var HtmlRow__sinit: i64 = 0;
 recursive fn HtmlRow__clinit() -> i64 {
-    if jexc != 0 || HtmlRow__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlRow__sinit == 2 { return jr_noClassDef("HtmlRow"); }
+    if HtmlRow__sinit != 0 { return 0; }
     HtmlRow__sinit = 1;
+    HtmlRow__clinitBody();
+    if jexc != 0 { HtmlRow__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlRow__clinitBody() -> i64 {
     HtmlTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -86,20 +93,20 @@ recursive fn HtmlRow__m_toString_0(this: i64) -> i64 {
         l_result = jr_concat(l_result, jr_str(" "));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N68586 = true;
+            var jfirst_N68608 = true;
             loop {
-                if !jfirst_N68586 {
+                if !jfirst_N68608 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N68586 = false;
+                jfirst_N68608 = false;
                 if !jt(jb(l_i < l_attributeSize)) { break; }
             var l_key: i64 = jr_aget(l_attributeKeys, l_i);
             if jexc != 0 { break; }
             var l_value: i64 = jm_get_1__hS(HtmlRow__uget_otherAttributes(this), l_key);
             if jexc != 0 { break; }
-            let jcond_N68740: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            let jcond_N68762: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N68740) {
+            if jt(jcond_N68762) {
                 l_result = jr_concat(l_result, l_key);
                 l_result = jr_concat(l_result, jr_str("=\""));
                 l_result = jr_concat(l_result, l_value);
@@ -111,12 +118,12 @@ recursive fn HtmlRow__m_toString_0(this: i64) -> i64 {
         l_result = jr_concat(l_result, HtmlRow__uget_END(this));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N69040 = true;
+            var jfirst_N69063 = true;
             loop {
-                if !jfirst_N69040 {
+                if !jfirst_N69063 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N69040 = false;
+                jfirst_N69063 = false;
                 if !jt(jb(l_i < l_cellSize)) { break; }
             jasg(l_result, jr_concat(l_result, jm_toString_0(jm_get_1__hI(HtmlRow__uget_htmlCellsVector(this), l_i))));
             if jexc != 0 { break; }

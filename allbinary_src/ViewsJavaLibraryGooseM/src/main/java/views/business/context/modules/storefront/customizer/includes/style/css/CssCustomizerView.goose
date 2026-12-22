@@ -19,8 +19,15 @@
 // jfield CssCustomizerView logUtil styleValidationInterface
 var CssCustomizerView__sinit: i64 = 0;
 recursive fn CssCustomizerView__clinit() -> i64 {
-    if jexc != 0 || CssCustomizerView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CssCustomizerView__sinit == 2 { return jr_noClassDef("CssCustomizerView"); }
+    if CssCustomizerView__sinit != 0 { return 0; }
     CssCustomizerView__sinit = 1;
+    CssCustomizerView__clinitBody();
+    if jexc != 0 { CssCustomizerView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CssCustomizerView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

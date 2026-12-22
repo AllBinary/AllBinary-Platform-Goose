@@ -18,8 +18,15 @@
 // jclass ABPriorityQueue extends PriorityQueue
 var ABPriorityQueue__sinit: i64 = 0;
 recursive fn ABPriorityQueue__clinit() -> i64 {
-    if jexc != 0 || ABPriorityQueue__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ABPriorityQueue__sinit == 2 { return jr_noClassDef("ABPriorityQueue"); }
+    if ABPriorityQueue__sinit != 0 { return 0; }
     ABPriorityQueue__sinit = 1;
+    ABPriorityQueue__clinitBody();
+    if jexc != 0 { ABPriorityQueue__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ABPriorityQueue__clinitBody() -> i64 {
     PriorityQueue__clinit();
     if jexc != 0 { return 0; }
     return 0;

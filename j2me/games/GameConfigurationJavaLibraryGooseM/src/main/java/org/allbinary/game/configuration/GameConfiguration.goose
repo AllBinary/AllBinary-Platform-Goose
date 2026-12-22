@@ -22,8 +22,15 @@ var GameConfiguration__sv_MIN_VALUE: i64 = 0;
 recursive fn GameConfiguration__sget_MIN_VALUE() -> i64 { GameConfiguration__clinit(); return GameConfiguration__sv_MIN_VALUE; }
 recursive fn GameConfiguration__sset_MIN_VALUE(v: i64) -> i64 { GameConfiguration__clinit(); if jexc != 0 { return 0; } GameConfiguration__sv_MIN_VALUE = v; return v; }
 recursive fn GameConfiguration__clinit() -> i64 {
-    if jexc != 0 || GameConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameConfiguration__sinit == 2 { return jr_noClassDef("GameConfiguration"); }
+    if GameConfiguration__sinit != 0 { return 0; }
     GameConfiguration__sinit = 1;
+    GameConfiguration__clinitBody();
+    if jexc != 0 { GameConfiguration__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = Integer__new_1(Integer__sget_MIN_VALUE()); if jexc != 0 { return 0; } GameConfiguration__sv_MIN_VALUE = jv; }

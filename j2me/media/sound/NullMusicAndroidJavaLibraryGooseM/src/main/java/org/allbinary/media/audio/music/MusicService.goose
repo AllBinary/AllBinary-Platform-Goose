@@ -18,8 +18,15 @@
 // jclass MusicService extends BaseMusicService
 var MusicService__sinit: i64 = 0;
 recursive fn MusicService__clinit() -> i64 {
-    if jexc != 0 || MusicService__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MusicService__sinit == 2 { return jr_noClassDef("MusicService"); }
+    if MusicService__sinit != 0 { return 0; }
     MusicService__sinit = 1;
+    MusicService__clinitBody();
+    if jexc != 0 { MusicService__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MusicService__clinitBody() -> i64 {
     BaseMusicService__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@
 // jabstract Renderer onDrawFrame_1
 var Renderer__sinit: i64 = 0;
 recursive fn Renderer__clinit() -> i64 {
-    if jexc != 0 || Renderer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Renderer__sinit == 2 { return jr_noClassDef("Renderer"); }
+    if Renderer__sinit != 0 { return 0; }
     Renderer__sinit = 1;
+    Renderer__clinitBody();
+    if jexc != 0 { Renderer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Renderer__clinitBody() -> i64 {
     return 0;
 }
 

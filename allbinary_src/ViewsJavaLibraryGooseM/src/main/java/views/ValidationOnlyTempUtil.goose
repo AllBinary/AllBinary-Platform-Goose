@@ -22,8 +22,15 @@ var ValidationOnlyTempUtil__sv_instance: i64 = 0;
 recursive fn ValidationOnlyTempUtil__sget_instance() -> i64 { ValidationOnlyTempUtil__clinit(); return ValidationOnlyTempUtil__sv_instance; }
 recursive fn ValidationOnlyTempUtil__sset_instance(v: i64) -> i64 { ValidationOnlyTempUtil__clinit(); if jexc != 0 { return 0; } ValidationOnlyTempUtil__sv_instance = v; return v; }
 recursive fn ValidationOnlyTempUtil__clinit() -> i64 {
-    if jexc != 0 || ValidationOnlyTempUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ValidationOnlyTempUtil__sinit == 2 { return jr_noClassDef("ValidationOnlyTempUtil"); }
+    if ValidationOnlyTempUtil__sinit != 0 { return 0; }
     ValidationOnlyTempUtil__sinit = 1;
+    ValidationOnlyTempUtil__clinitBody();
+    if jexc != 0 { ValidationOnlyTempUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ValidationOnlyTempUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ValidationOnlyTempUtil__new_0(); if jexc != 0 { return 0; } ValidationOnlyTempUtil__sv_instance = jv; }

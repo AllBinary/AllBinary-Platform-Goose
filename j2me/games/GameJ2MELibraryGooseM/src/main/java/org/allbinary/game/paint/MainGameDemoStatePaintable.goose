@@ -19,8 +19,15 @@
 // jfield MainGameDemoStatePaintable ownershipPaintableInterface menuPaintableInterface
 var MainGameDemoStatePaintable__sinit: i64 = 0;
 recursive fn MainGameDemoStatePaintable__clinit() -> i64 {
-    if jexc != 0 || MainGameDemoStatePaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MainGameDemoStatePaintable__sinit == 2 { return jr_noClassDef("MainGameDemoStatePaintable"); }
+    if MainGameDemoStatePaintable__sinit != 0 { return 0; }
     MainGameDemoStatePaintable__sinit = 1;
+    MainGameDemoStatePaintable__clinitBody();
+    if jexc != 0 { MainGameDemoStatePaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MainGameDemoStatePaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

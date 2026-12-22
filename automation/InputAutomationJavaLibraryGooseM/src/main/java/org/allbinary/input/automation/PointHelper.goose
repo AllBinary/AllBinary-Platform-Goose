@@ -21,8 +21,15 @@ var PointHelper__sv_two: i64 = 0;
 recursive fn PointHelper__sget_two() -> i64 { PointHelper__clinit(); return PointHelper__sv_two; }
 recursive fn PointHelper__sset_two(v: i64) -> i64 { PointHelper__clinit(); if jexc != 0 { return 0; } PointHelper__sv_two = v; return v; }
 recursive fn PointHelper__clinit() -> i64 {
-    if jexc != 0 || PointHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PointHelper__sinit == 2 { return jr_noClassDef("PointHelper"); }
+    if PointHelper__sinit != 0 { return 0; }
     PointHelper__sinit = 1;
+    PointHelper__clinitBody();
+    if jexc != 0 { PointHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PointHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     PointHelper__sv_two = jd(2.0);

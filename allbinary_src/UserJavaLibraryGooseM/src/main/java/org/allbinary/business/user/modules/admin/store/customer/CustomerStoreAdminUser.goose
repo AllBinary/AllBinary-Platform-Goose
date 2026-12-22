@@ -18,8 +18,15 @@
 // jclass CustomerStoreAdminUser extends User
 var CustomerStoreAdminUser__sinit: i64 = 0;
 recursive fn CustomerStoreAdminUser__clinit() -> i64 {
-    if jexc != 0 || CustomerStoreAdminUser__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomerStoreAdminUser__sinit == 2 { return jr_noClassDef("CustomerStoreAdminUser"); }
+    if CustomerStoreAdminUser__sinit != 0 { return 0; }
     CustomerStoreAdminUser__sinit = 1;
+    CustomerStoreAdminUser__clinitBody();
+    if jexc != 0 { CustomerStoreAdminUser__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomerStoreAdminUser__clinitBody() -> i64 {
     User__clinit();
     if jexc != 0 { return 0; }
     return 0;

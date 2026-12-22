@@ -18,8 +18,15 @@
 // jclass SpecialDemoGameMidlet extends DemoGameMidlet
 var SpecialDemoGameMidlet__sinit: i64 = 0;
 recursive fn SpecialDemoGameMidlet__clinit() -> i64 {
-    if jexc != 0 || SpecialDemoGameMidlet__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialDemoGameMidlet__sinit == 2 { return jr_noClassDef("SpecialDemoGameMidlet"); }
+    if SpecialDemoGameMidlet__sinit != 0 { return 0; }
     SpecialDemoGameMidlet__sinit = 1;
+    SpecialDemoGameMidlet__clinitBody();
+    if jexc != 0 { SpecialDemoGameMidlet__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialDemoGameMidlet__clinitBody() -> i64 {
     DemoGameMidlet__clinit();
     if jexc != 0 { return 0; }
     return 0;

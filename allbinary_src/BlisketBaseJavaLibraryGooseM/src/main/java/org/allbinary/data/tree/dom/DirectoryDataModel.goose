@@ -19,8 +19,15 @@
 // jfield DirectoryDataModel fileBasicArrayList transformDocumentInterface NO_TYPE
 var DirectoryDataModel__sinit: i64 = 0;
 recursive fn DirectoryDataModel__clinit() -> i64 {
-    if jexc != 0 || DirectoryDataModel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DirectoryDataModel__sinit == 2 { return jr_noClassDef("DirectoryDataModel"); }
+    if DirectoryDataModel__sinit != 0 { return 0; }
     DirectoryDataModel__sinit = 1;
+    DirectoryDataModel__clinitBody();
+    if jexc != 0 { DirectoryDataModel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DirectoryDataModel__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

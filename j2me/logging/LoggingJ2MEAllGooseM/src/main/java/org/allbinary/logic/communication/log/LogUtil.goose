@@ -22,8 +22,15 @@ var LogUtil__sv_instance: i64 = 0;
 recursive fn LogUtil__sget_instance() -> i64 { LogUtil__clinit(); return LogUtil__sv_instance; }
 recursive fn LogUtil__sset_instance(v: i64) -> i64 { LogUtil__clinit(); if jexc != 0 { return 0; } LogUtil__sv_instance = v; return v; }
 recursive fn LogUtil__clinit() -> i64 {
-    if jexc != 0 || LogUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogUtil__sinit == 2 { return jr_noClassDef("LogUtil"); }
+    if LogUtil__sinit != 0 { return 0; }
     LogUtil__sinit = 1;
+    LogUtil__clinitBody();
+    if jexc != 0 { LogUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = LogUtil__new_0(); if jexc != 0 { return 0; } LogUtil__sv_instance = jv; }
@@ -114,9 +121,9 @@ recursive fn LogUtil__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType
     var l_exception: i64 = p_exception;
         var l_className: i64 = jgetf_EMPTY(CommonStrings__s_getInstance_0());
         if jexc != 0 { return 0; }
-        let jcond_N69720: i64 = jb(jr_classNameOf(l_anyType) != 0);
+        let jcond_N69724: i64 = jb(jr_classNameOf(l_anyType) != 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N69720) {
+        if jt(jcond_N69724) {
             var l_hashCodeValue: i64 = jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType);
             if jexc != 0 { return 0; }
             var l_hexString: i64 = Integer__s_toHexString_1__hI(l_hashCodeValue);

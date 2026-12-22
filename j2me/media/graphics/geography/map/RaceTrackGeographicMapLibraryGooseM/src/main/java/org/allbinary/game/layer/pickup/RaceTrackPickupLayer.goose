@@ -22,8 +22,15 @@ var RaceTrackPickupLayer__sv_NAME: i64 = 0;
 recursive fn RaceTrackPickupLayer__sget_NAME() -> i64 { RaceTrackPickupLayer__clinit(); return RaceTrackPickupLayer__sv_NAME; }
 recursive fn RaceTrackPickupLayer__sset_NAME(v: i64) -> i64 { RaceTrackPickupLayer__clinit(); if jexc != 0 { return 0; } RaceTrackPickupLayer__sv_NAME = v; return v; }
 recursive fn RaceTrackPickupLayer__clinit() -> i64 {
-    if jexc != 0 || RaceTrackPickupLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RaceTrackPickupLayer__sinit == 2 { return jr_noClassDef("RaceTrackPickupLayer"); }
+    if RaceTrackPickupLayer__sinit != 0 { return 0; }
     RaceTrackPickupLayer__sinit = 1;
+    RaceTrackPickupLayer__clinitBody();
+    if jexc != 0 { RaceTrackPickupLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RaceTrackPickupLayer__clinitBody() -> i64 {
     PickupLayer__clinit();
     if jexc != 0 { return 0; }
     RaceTrackPickupLayer__sv_NAME = jr_str("RaceTrackPickupLayer");

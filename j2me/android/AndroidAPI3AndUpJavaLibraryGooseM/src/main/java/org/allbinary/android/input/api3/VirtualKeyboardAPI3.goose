@@ -25,8 +25,15 @@ var VirtualKeyboardAPI3__sv_MIN_API: i64 = 0;
 recursive fn VirtualKeyboardAPI3__sget_MIN_API() -> i64 { VirtualKeyboardAPI3__clinit(); return VirtualKeyboardAPI3__sv_MIN_API; }
 recursive fn VirtualKeyboardAPI3__sset_MIN_API(v: i64) -> i64 { VirtualKeyboardAPI3__clinit(); if jexc != 0 { return 0; } VirtualKeyboardAPI3__sv_MIN_API = v; return v; }
 recursive fn VirtualKeyboardAPI3__clinit() -> i64 {
-    if jexc != 0 || VirtualKeyboardAPI3__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VirtualKeyboardAPI3__sinit == 2 { return jr_noClassDef("VirtualKeyboardAPI3"); }
+    if VirtualKeyboardAPI3__sinit != 0 { return 0; }
     VirtualKeyboardAPI3__sinit = 1;
+    VirtualKeyboardAPI3__clinitBody();
+    if jexc != 0 { VirtualKeyboardAPI3__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VirtualKeyboardAPI3__clinitBody() -> i64 {
     VirtualKeyboard__clinit();
     if jexc != 0 { return 0; }
     VirtualKeyboardAPI3__sv_MAX_API = Integer__sget_MAX_VALUE();

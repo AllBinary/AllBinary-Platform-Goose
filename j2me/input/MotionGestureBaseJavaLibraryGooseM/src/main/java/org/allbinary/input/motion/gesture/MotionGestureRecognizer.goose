@@ -19,8 +19,15 @@
 // jfield MotionGestureRecognizer logUtil j2seMath origin previous intermediate line motionGesturesHandler movedMotionGesturesHandler scrolledMotionGesturesHandler motionEventCircularPool
 var MotionGestureRecognizer__sinit: i64 = 0;
 recursive fn MotionGestureRecognizer__clinit() -> i64 {
-    if jexc != 0 || MotionGestureRecognizer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionGestureRecognizer__sinit == 2 { return jr_noClassDef("MotionGestureRecognizer"); }
+    if MotionGestureRecognizer__sinit != 0 { return 0; }
     MotionGestureRecognizer__sinit = 1;
+    MotionGestureRecognizer__clinitBody();
+    if jexc != 0 { MotionGestureRecognizer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionGestureRecognizer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@ var Anchor__sv_TOP_LEFT: i64 = 0;
 recursive fn Anchor__sget_TOP_LEFT() -> i64 { Anchor__clinit(); return Anchor__sv_TOP_LEFT; }
 recursive fn Anchor__sset_TOP_LEFT(v: i64) -> i64 { Anchor__clinit(); if jexc != 0 { return 0; } Anchor__sv_TOP_LEFT = v; return v; }
 recursive fn Anchor__clinit() -> i64 {
-    if jexc != 0 || Anchor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Anchor__sinit == 2 { return jr_noClassDef("Anchor"); }
+    if Anchor__sinit != 0 { return 0; }
     Anchor__sinit = 1;
+    Anchor__clinitBody();
+    if jexc != 0 { Anchor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Anchor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     Anchor__sv_TOP_LEFT = (Graphics__sget_TOP() & Graphics__sget_LEFT());

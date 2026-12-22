@@ -22,8 +22,15 @@ var InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleS
 recursive fn InputAutomationGenericModuleServiceFactory__sget_inputAutomationGenericModuleServiceFactory() -> i64 { InputAutomationGenericModuleServiceFactory__clinit(); return InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory; }
 recursive fn InputAutomationGenericModuleServiceFactory__sset_inputAutomationGenericModuleServiceFactory(v: i64) -> i64 { InputAutomationGenericModuleServiceFactory__clinit(); if jexc != 0 { return 0; } InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = v; return v; }
 recursive fn InputAutomationGenericModuleServiceFactory__clinit() -> i64 {
-    if jexc != 0 || InputAutomationGenericModuleServiceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationGenericModuleServiceFactory__sinit == 2 { return jr_noClassDef("InputAutomationGenericModuleServiceFactory"); }
+    if InputAutomationGenericModuleServiceFactory__sinit != 0 { return 0; }
     InputAutomationGenericModuleServiceFactory__sinit = 1;
+    InputAutomationGenericModuleServiceFactory__clinitBody();
+    if jexc != 0 { InputAutomationGenericModuleServiceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationGenericModuleServiceFactory__clinitBody() -> i64 {
     InputAutomationModuleServiceFactory__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = InputAutomationGenericModuleServiceFactory__new_0(); if jexc != 0 { return 0; } InputAutomationGenericModuleServiceFactory__sv_inputAutomationGenericModuleServiceFactory = jv; }

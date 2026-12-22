@@ -25,8 +25,15 @@ var KeySingletonFactory__sv_keyArray: i64 = 0;
 recursive fn KeySingletonFactory__sget_keyArray() -> i64 { KeySingletonFactory__clinit(); return KeySingletonFactory__sv_keyArray; }
 recursive fn KeySingletonFactory__sset_keyArray(v: i64) -> i64 { KeySingletonFactory__clinit(); if jexc != 0 { return 0; } KeySingletonFactory__sv_keyArray = v; return v; }
 recursive fn KeySingletonFactory__clinit() -> i64 {
-    if jexc != 0 || KeySingletonFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeySingletonFactory__sinit == 2 { return jr_noClassDef("KeySingletonFactory"); }
+    if KeySingletonFactory__sinit != 0 { return 0; }
     KeySingletonFactory__sinit = 1;
+    KeySingletonFactory__clinitBody();
+    if jexc != 0 { KeySingletonFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeySingletonFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } KeySingletonFactory__sv_keyStringHashtable = jv; }
@@ -39,13 +46,13 @@ recursive fn KeySingletonFactory__clinit() -> i64 {
         loop {
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N72760 = true;
+                var jfirst_N72782 = true;
                 loop {
-                    if !jfirst_N72760 {
+                    if !jfirst_N72782 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72760 = false;
-                    let jcond_N72919: i64 = jb(l_index < jr_alen(KeySingletonFactory__uget_keyArray(0))); if jexc != 0 || !jt(jcond_N72919) { break; }
+                    jfirst_N72782 = false;
+                    let jcond_N72941: i64 = jb(l_index < jr_alen(KeySingletonFactory__uget_keyArray(0))); if jexc != 0 || !jt(jcond_N72941) { break; }
                 var l_keyAsString: i64 = AwtKeyEvent__s_getKeyText_1__hI(jm_intValue_0(jr_aget(KeySingletonFactory__uget_keyArray(0), l_index)));
                 if jexc != 0 { break; }
                 jm_put_2__hSO(KeySingletonFactory__sget_keyStringHashtable(), l_keyAsString, jr_aget(KeySingletonFactory__uget_keyArray(0), l_index));
@@ -95,7 +102,7 @@ recursive fn KeySingletonFactory__s_getInstance_1__pI(p_index: i64) -> i64 {
     KeySingletonFactory__clinit();
     if jexc != 0 { return 0; }
     var l_index: i64 = p_index;
-        return Integer__s_valueOf_1__hI(l_index);
+        return Integer__s_valueOf_1__hI__xint(l_index);
     return 0;
 }
 recursive fn KeySingletonFactory__s_getArray_0() -> i64 {

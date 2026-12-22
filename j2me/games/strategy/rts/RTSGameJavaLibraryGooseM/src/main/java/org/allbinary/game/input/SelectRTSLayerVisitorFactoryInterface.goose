@@ -19,8 +19,15 @@
 // jabstract SelectRTSLayerVisitorFactoryInterface create_1
 var SelectRTSLayerVisitorFactoryInterface__sinit: i64 = 0;
 recursive fn SelectRTSLayerVisitorFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || SelectRTSLayerVisitorFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SelectRTSLayerVisitorFactoryInterface__sinit == 2 { return jr_noClassDef("SelectRTSLayerVisitorFactoryInterface"); }
+    if SelectRTSLayerVisitorFactoryInterface__sinit != 0 { return 0; }
     SelectRTSLayerVisitorFactoryInterface__sinit = 1;
+    SelectRTSLayerVisitorFactoryInterface__clinitBody();
+    if jexc != 0 { SelectRTSLayerVisitorFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SelectRTSLayerVisitorFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

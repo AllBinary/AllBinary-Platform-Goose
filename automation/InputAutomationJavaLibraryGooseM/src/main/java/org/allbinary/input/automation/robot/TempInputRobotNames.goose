@@ -27,8 +27,15 @@ var TempInputRobotNames__sv_DX_NAME: i64 = 0;
 recursive fn TempInputRobotNames__sget_DX_NAME() -> i64 { TempInputRobotNames__clinit(); return TempInputRobotNames__sv_DX_NAME; }
 recursive fn TempInputRobotNames__sset_DX_NAME(v: i64) -> i64 { TempInputRobotNames__clinit(); if jexc != 0 { return 0; } TempInputRobotNames__sv_DX_NAME = v; return v; }
 recursive fn TempInputRobotNames__clinit() -> i64 {
-    if jexc != 0 || TempInputRobotNames__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TempInputRobotNames__sinit == 2 { return jr_noClassDef("TempInputRobotNames"); }
+    if TempInputRobotNames__sinit != 0 { return 0; }
     TempInputRobotNames__sinit = 1;
+    TempInputRobotNames__clinitBody();
+    if jexc != 0 { TempInputRobotNames__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TempInputRobotNames__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     TempInputRobotNames__sv_LOW_NAME = jr_str("Low Level");

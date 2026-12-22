@@ -19,8 +19,15 @@
 // jfield SmallDelete logUtil commonStrings fileName string
 var SmallDelete__sinit: i64 = 0;
 recursive fn SmallDelete__clinit() -> i64 {
-    if jexc != 0 || SmallDelete__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SmallDelete__sinit == 2 { return jr_noClassDef("SmallDelete"); }
+    if SmallDelete__sinit != 0 { return 0; }
     SmallDelete__sinit = 1;
+    SmallDelete__clinitBody();
+    if jexc != 0 { SmallDelete__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SmallDelete__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -59,9 +66,9 @@ recursive fn SmallDelete__m_deleteAtStart_2__pSS(this: i64, p_start: i64, p_end:
         loop {
             var l_beginIndex: i64 = 0;
             var l_endIndex: i64 = 0;
-            jasg(l_beginIndex, jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start));
+            jasg(l_beginIndex, jm_indexOf_1__hS__xString(SmallDelete__uget_string(this), l_start));
             if jexc != 0 { break; }
-            jasg(l_endIndex, jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end));
+            jasg(l_endIndex, jm_indexOf_1__hS__xString(SmallDelete__uget_string(this), l_end));
             if jexc != 0 { break; }
             if jt(jb((((jt(jb(l_endIndex > l_beginIndex)) && jt(jb(l_beginIndex >= 0))) && jt(jb(l_endIndex >= 0))) && jt(jb(l_beginIndex < 10))) && jt(jb(l_endIndex < 525)))) {
                 var l_text: i64 = jm_substring_2__hII(SmallDelete__uget_string(this), l_endIndex, jm_length_0(SmallDelete__uget_string(this)));
@@ -80,9 +87,9 @@ recursive fn SmallDelete__m_deleteAtStart_2__pSS(this: i64, p_start: i64, p_end:
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N69584: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N69586: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N69584) {
+            if jt(jcond_N69586) {
                 jm_put_4__hSOSO(SmallDelete__uget_logUtil(this), jgetf_EXCEPTION(SmallDelete__uget_commonStrings(this)), this, jr_str("deleteAtStart"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -99,9 +106,9 @@ recursive fn SmallDelete__m_deleteBetween_3__pSSS(this: i64, p_start: i64, p_end
         loop {
             var l_beginIndex: i64 = 0;
             var l_endIndex: i64 = 0;
-            jasg(l_beginIndex, jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start));
+            jasg(l_beginIndex, jm_indexOf_1__hS__xString(SmallDelete__uget_string(this), l_start));
             if jexc != 0 { break; }
-            jasg(l_endIndex, jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end));
+            jasg(l_endIndex, jm_indexOf_1__hS__xString(SmallDelete__uget_string(this), l_end));
             if jexc != 0 { break; }
             if jt(jb((((jt(jb(l_endIndex > l_beginIndex)) && jt(jb(l_beginIndex >= 0))) && jt(jb(l_endIndex >= 0))) && jt(jb(l_beginIndex < 50))) && jt(jb(l_endIndex < 425)))) {
                 var l_newStart: i64 = jm_substring_2__hII(SmallDelete__uget_string(this), 0, l_beginIndex);
@@ -122,9 +129,9 @@ recursive fn SmallDelete__m_deleteBetween_3__pSSS(this: i64, p_start: i64, p_end
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N70536: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N70540: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N70536) {
+            if jt(jcond_N70540) {
                 jm_put_4__hSOSO(SmallDelete__uget_logUtil(this), jgetf_EXCEPTION(SmallDelete__uget_commonStrings(this)), this, jr_str("deleteAtStart"), l_e);
                 if jexc != 0 { return 0; }
             }

@@ -19,8 +19,15 @@
 // jfield OrderItemsRequestHelper logUtil request id groupId status
 var OrderItemsRequestHelper__sinit: i64 = 0;
 recursive fn OrderItemsRequestHelper__clinit() -> i64 {
-    if jexc != 0 || OrderItemsRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderItemsRequestHelper__sinit == 2 { return jr_noClassDef("OrderItemsRequestHelper"); }
+    if OrderItemsRequestHelper__sinit != 0 { return 0; }
     OrderItemsRequestHelper__sinit = 1;
+    OrderItemsRequestHelper__clinitBody();
+    if jexc != 0 { OrderItemsRequestHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderItemsRequestHelper__clinitBody() -> i64 {
     TagHelper__clinit();
     if jexc != 0 { return 0; }
     return 0;

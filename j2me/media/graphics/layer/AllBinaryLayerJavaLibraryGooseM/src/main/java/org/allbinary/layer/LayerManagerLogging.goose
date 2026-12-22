@@ -25,8 +25,15 @@ var LayerManagerLogging__sv_removeFailed: i64 = 0;
 recursive fn LayerManagerLogging__sget_removeFailed() -> i64 { LayerManagerLogging__clinit(); return LayerManagerLogging__sv_removeFailed; }
 recursive fn LayerManagerLogging__sset_removeFailed(v: i64) -> i64 { LayerManagerLogging__clinit(); if jexc != 0 { return 0; } LayerManagerLogging__sv_removeFailed = v; return v; }
 recursive fn LayerManagerLogging__clinit() -> i64 {
-    if jexc != 0 || LayerManagerLogging__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerManagerLogging__sinit == 2 { return jr_noClassDef("LayerManagerLogging"); }
+    if LayerManagerLogging__sinit != 0 { return 0; }
     LayerManagerLogging__sinit = 1;
+    LayerManagerLogging__clinitBody();
+    if jexc != 0 { LayerManagerLogging__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerManagerLogging__clinitBody() -> i64 {
     LayerManagerLoggingBase__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = LayerManagerLogging__new_0(); if jexc != 0 { return 0; } LayerManagerLogging__sv_instance = jv; }

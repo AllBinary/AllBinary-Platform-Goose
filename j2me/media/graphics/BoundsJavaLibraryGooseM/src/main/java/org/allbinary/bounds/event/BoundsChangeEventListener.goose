@@ -19,8 +19,15 @@
 // jabstract BoundsChangeEventListener onBoundsChangeEvent_1
 var BoundsChangeEventListener__sinit: i64 = 0;
 recursive fn BoundsChangeEventListener__clinit() -> i64 {
-    if jexc != 0 || BoundsChangeEventListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BoundsChangeEventListener__sinit == 2 { return jr_noClassDef("BoundsChangeEventListener"); }
+    if BoundsChangeEventListener__sinit != 0 { return 0; }
     BoundsChangeEventListener__sinit = 1;
+    BoundsChangeEventListener__clinitBody();
+    if jexc != 0 { BoundsChangeEventListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BoundsChangeEventListener__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jfield AllBinaryNoFlickerAndroidImageRotationAnimation imageModifierUtil androidImageUtil matrix halfWidth halfHeight increment originalImage twoImages imageToShow bufferedImageIndex
 var AllBinaryNoFlickerAndroidImageRotationAnimation__sinit: i64 = 0;
 recursive fn AllBinaryNoFlickerAndroidImageRotationAnimation__clinit() -> i64 {
-    if jexc != 0 || AllBinaryNoFlickerAndroidImageRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryNoFlickerAndroidImageRotationAnimation__sinit == 2 { return jr_noClassDef("AllBinaryNoFlickerAndroidImageRotationAnimation"); }
+    if AllBinaryNoFlickerAndroidImageRotationAnimation__sinit != 0 { return 0; }
     AllBinaryNoFlickerAndroidImageRotationAnimation__sinit = 1;
+    AllBinaryNoFlickerAndroidImageRotationAnimation__clinitBody();
+    if jexc != 0 { AllBinaryNoFlickerAndroidImageRotationAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryNoFlickerAndroidImageRotationAnimation__clinitBody() -> i64 {
     ImageBaseRotationAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -73,9 +80,9 @@ recursive fn AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1
     if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         var l_changed: i64 = 0;
-        let jcond_N74597: i64 = jb(jt(jb(jm_getBasicColorP_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))));
+        let jcond_N74591: i64 = jb(jt(jb(jm_getBasicColorP_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74597) {
+        if jt(jcond_N74591) {
             jm_setColor_4__hOOIO(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_originalImage(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageToShow(this), 0, l_basicColor);
             if jexc != 0 { return 0; }
             l_changed = 1;

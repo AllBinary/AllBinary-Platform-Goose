@@ -21,8 +21,15 @@ var TouchScreenTypeFactory__sv_instance: i64 = 0;
 recursive fn TouchScreenTypeFactory__sget_instance() -> i64 { TouchScreenTypeFactory__clinit(); return TouchScreenTypeFactory__sv_instance; }
 recursive fn TouchScreenTypeFactory__sset_instance(v: i64) -> i64 { TouchScreenTypeFactory__clinit(); if jexc != 0 { return 0; } TouchScreenTypeFactory__sv_instance = v; return v; }
 recursive fn TouchScreenTypeFactory__clinit() -> i64 {
-    if jexc != 0 || TouchScreenTypeFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchScreenTypeFactory__sinit == 2 { return jr_noClassDef("TouchScreenTypeFactory"); }
+    if TouchScreenTypeFactory__sinit != 0 { return 0; }
     TouchScreenTypeFactory__sinit = 1;
+    TouchScreenTypeFactory__clinitBody();
+    if jexc != 0 { TouchScreenTypeFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchScreenTypeFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TouchScreenTypeFactory__new_0(); if jexc != 0 { return 0; } TouchScreenTypeFactory__sv_instance = jv; }

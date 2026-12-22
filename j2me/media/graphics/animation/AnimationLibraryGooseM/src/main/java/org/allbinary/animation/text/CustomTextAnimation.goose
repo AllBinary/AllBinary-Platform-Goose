@@ -19,8 +19,15 @@
 // jfield CustomTextAnimation fontDebugFactory fontSize font lastText hasChanged textWidth
 var CustomTextAnimation__sinit: i64 = 0;
 recursive fn CustomTextAnimation__clinit() -> i64 {
-    if jexc != 0 || CustomTextAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomTextAnimation__sinit == 2 { return jr_noClassDef("CustomTextAnimation"); }
+    if CustomTextAnimation__sinit != 0 { return 0; }
     CustomTextAnimation__sinit = 1;
+    CustomTextAnimation__clinitBody();
+    if jexc != 0 { CustomTextAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomTextAnimation__clinitBody() -> i64 {
     TextAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

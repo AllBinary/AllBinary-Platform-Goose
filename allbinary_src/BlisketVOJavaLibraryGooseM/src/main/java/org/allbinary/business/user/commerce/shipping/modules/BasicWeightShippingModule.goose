@@ -19,8 +19,15 @@
 // jfield BasicWeightShippingModule commonStrings name description
 var BasicWeightShippingModule__sinit: i64 = 0;
 recursive fn BasicWeightShippingModule__clinit() -> i64 {
-    if jexc != 0 || BasicWeightShippingModule__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicWeightShippingModule__sinit == 2 { return jr_noClassDef("BasicWeightShippingModule"); }
+    if BasicWeightShippingModule__sinit != 0 { return 0; }
     BasicWeightShippingModule__sinit = 1;
+    BasicWeightShippingModule__clinitBody();
+    if jexc != 0 { BasicWeightShippingModule__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicWeightShippingModule__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -55,11 +62,11 @@ recursive fn BasicWeightShippingModule__m_getCost_1__pO(this: i64, p_order: i64)
         if jexc != 0 { return 0; }
         var l_money: i64 = Money__new_0();
         if jexc != 0 { return 0; }
-        jm_add_1__hS(l_money, jm_getTotalWeight_0(l_basket));
+        jm_add_1__hS__xString(l_money, jm_getTotalWeight_0(l_basket));
         if jexc != 0 { return 0; }
-        jm_multiply_1__hI(l_money, 1);
+        jm_multiply_1__hI__xint(l_money, 1);
         if jexc != 0 { return 0; }
-        jm_add_1__hS(l_money, jr_str("3.50"));
+        jm_add_1__hS__xString(l_money, jr_str("3.50"));
         if jexc != 0 { return 0; }
         return l_money;
     return 0;

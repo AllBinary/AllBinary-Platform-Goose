@@ -21,8 +21,15 @@ var InventoryData__sv_INVENTORY: i64 = 0;
 recursive fn InventoryData__sget_INVENTORY() -> i64 { InventoryData__clinit(); return InventoryData__sv_INVENTORY; }
 recursive fn InventoryData__sset_INVENTORY(v: i64) -> i64 { InventoryData__clinit(); if jexc != 0 { return 0; } InventoryData__sv_INVENTORY = v; return v; }
 recursive fn InventoryData__clinit() -> i64 {
-    if jexc != 0 || InventoryData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InventoryData__sinit == 2 { return jr_noClassDef("InventoryData"); }
+    if InventoryData__sinit != 0 { return 0; }
     InventoryData__sinit = 1;
+    InventoryData__clinitBody();
+    if jexc != 0 { InventoryData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InventoryData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     InventoryData__sv_INVENTORY = jr_str("INVENTORY");

@@ -18,8 +18,15 @@
 // jinterface TableInterface extends BasicTableInterface ModifyTableInterface
 var TableInterface__sinit: i64 = 0;
 recursive fn TableInterface__clinit() -> i64 {
-    if jexc != 0 || TableInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TableInterface__sinit == 2 { return jr_noClassDef("TableInterface"); }
+    if TableInterface__sinit != 0 { return 0; }
     TableInterface__sinit = 1;
+    TableInterface__clinitBody();
+    if jexc != 0 { TableInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TableInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jabstract HealthInterfaceCompositeInterface getHealthInterface_0
 var HealthInterfaceCompositeInterface__sinit: i64 = 0;
 recursive fn HealthInterfaceCompositeInterface__clinit() -> i64 {
-    if jexc != 0 || HealthInterfaceCompositeInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HealthInterfaceCompositeInterface__sinit == 2 { return jr_noClassDef("HealthInterfaceCompositeInterface"); }
+    if HealthInterfaceCompositeInterface__sinit != 0 { return 0; }
     HealthInterfaceCompositeInterface__sinit = 1;
+    HealthInterfaceCompositeInterface__clinitBody();
+    if jexc != 0 { HealthInterfaceCompositeInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HealthInterfaceCompositeInterface__clinitBody() -> i64 {
     return 0;
 }
 

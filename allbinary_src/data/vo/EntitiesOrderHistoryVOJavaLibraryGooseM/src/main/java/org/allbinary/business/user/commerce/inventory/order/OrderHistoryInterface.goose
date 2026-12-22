@@ -45,8 +45,15 @@
 // jabstract OrderHistoryInterface getPaymentMethod_0
 var OrderHistoryInterface__sinit: i64 = 0;
 recursive fn OrderHistoryInterface__clinit() -> i64 {
-    if jexc != 0 || OrderHistoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderHistoryInterface__sinit == 2 { return jr_noClassDef("OrderHistoryInterface"); }
+    if OrderHistoryInterface__sinit != 0 { return 0; }
     OrderHistoryInterface__sinit = 1;
+    OrderHistoryInterface__clinitBody();
+    if jexc != 0 { OrderHistoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderHistoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jfield PropsTileMapPlacementVisitor logUtil randomFactory
 var PropsTileMapPlacementVisitor__sinit: i64 = 0;
 recursive fn PropsTileMapPlacementVisitor__clinit() -> i64 {
-    if jexc != 0 || PropsTileMapPlacementVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PropsTileMapPlacementVisitor__sinit == 2 { return jr_noClassDef("PropsTileMapPlacementVisitor"); }
+    if PropsTileMapPlacementVisitor__sinit != 0 { return 0; }
     PropsTileMapPlacementVisitor__sinit = 1;
+    PropsTileMapPlacementVisitor__clinitBody();
+    if jexc != 0 { PropsTileMapPlacementVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PropsTileMapPlacementVisitor__clinitBody() -> i64 {
     TileMapPlacementVisitor__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -31,8 +31,15 @@ var InputAutomationNewBundleRunnable__sv_MODULES_START_LEVEL: i64 = 0;
 recursive fn InputAutomationNewBundleRunnable__sget_MODULES_START_LEVEL() -> i64 { InputAutomationNewBundleRunnable__clinit(); return InputAutomationNewBundleRunnable__sv_MODULES_START_LEVEL; }
 recursive fn InputAutomationNewBundleRunnable__sset_MODULES_START_LEVEL(v: i64) -> i64 { InputAutomationNewBundleRunnable__clinit(); if jexc != 0 { return 0; } InputAutomationNewBundleRunnable__sv_MODULES_START_LEVEL = v; return v; }
 recursive fn InputAutomationNewBundleRunnable__clinit() -> i64 {
-    if jexc != 0 || InputAutomationNewBundleRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationNewBundleRunnable__sinit == 2 { return jr_noClassDef("InputAutomationNewBundleRunnable"); }
+    if InputAutomationNewBundleRunnable__sinit != 0 { return 0; }
     InputAutomationNewBundleRunnable__sinit = 1;
+    InputAutomationNewBundleRunnable__clinitBody();
+    if jexc != 0 { InputAutomationNewBundleRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationNewBundleRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     InputAutomationNewBundleRunnable__sv_FILE = jr_str("file:");
@@ -95,12 +102,12 @@ recursive fn InputAutomationNewBundleRunnable__m_updateModules_0(this: i64) -> i
         var l_bundle: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N73701 = true;
+            var jfirst_N73723 = true;
             loop {
-                if !jfirst_N73701 {
+                if !jfirst_N73723 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73701 = false;
+                jfirst_N73723 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_bundle, jm_install_1__hO(this, jm_get_1__hI(l_list, l_index)));
             if jexc != 0 { break; }
@@ -128,18 +135,18 @@ recursive fn InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0(
         var l_file: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74302 = true;
+            var jfirst_N74324 = true;
             loop {
-                if !jfirst_N74302 {
+                if !jfirst_N74324 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74302 = false;
+                jfirst_N74324 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_file, jm_get_1__hI(l_jarFileBasicArrayList, l_index));
             if jexc != 0 { break; }
-            let jcond_N74375: i64 = jnot(jm_isDirectory_0(l_file));
+            let jcond_N74397: i64 = jnot(jm_isDirectory_0(l_file));
             if jexc != 0 { break; }
-            if jt(jcond_N74375) {
+            if jt(jcond_N74397) {
                 var l_fileInputStream: i64 = FileInputStream__new_1(l_file);
                 if jexc != 0 { break; }
                 var l_jarInputStream: i64 = JarInputStream__new_1(l_fileInputStream);
@@ -148,7 +155,7 @@ recursive fn InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0(
                 if jexc != 0 { break; }
                 if jt(jb(l_manifest == 0)) {
                 } else {
-                    var l_symbolicName: i64 = jm_getValue_1__hS(jm_getMainAttributes_0(l_manifest), Constants__sget_BUNDLE_SYMBOLICNAME());
+                    var l_symbolicName: i64 = jm_getValue_1__hS__xString(jm_getMainAttributes_0(l_manifest), Constants__sget_BUNDLE_SYMBOLICNAME());
                     if jexc != 0 { break; }
                     if jt(jb(l_symbolicName != 0)) {
                         jm_put_2__hSO(l_hashMap, l_symbolicName, URL__new_1(jr_concat(InputAutomationNewBundleRunnable__sget_FILE(), jm_getAbsolutePath_0(l_file))));
@@ -168,9 +175,9 @@ recursive fn InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_
         if jexc != 0 { return 0; }
         var l_baseJarPath: i64 = System__s_getProperty_1__hS(InputAutomationNewBundleRunnable__uget_JAR_DIR_PROP(this));
         if jexc != 0 { return 0; }
-        let jcond_N75083: i64 = jm_startsWith_1__hS(l_baseJarPath, InputAutomationNewBundleRunnable__sget_FILE());
+        let jcond_N75106: i64 = jm_startsWith_1__hS(l_baseJarPath, InputAutomationNewBundleRunnable__sget_FILE());
         if jexc != 0 { return 0; }
-        if jt(jcond_N75083) {
+        if jt(jcond_N75106) {
             jasg(l_baseJarPath, jm_substring_1__hI(l_baseJarPath, jm_length_0(InputAutomationNewBundleRunnable__sget_FILE())));
             if jexc != 0 { return 0; }
         }
@@ -183,7 +190,7 @@ recursive fn InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_
         if jexc != 0 { return 0; }
         jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str("File: "), jm_getAbsolutePath_0(l_file)), jr_str(" isDirectory: ")), jr_strOfBool(jm_isDirectory_0(l_file))), this, jr_str("getJarModuleFileBasicArrayList"));
         if jexc != 0 { return 0; }
-        return jm_search_2__hOO(SubDirectory__s_getInstance_0(), l_jarFileFilter, FileWrapperUtil__s_wrapFile_1__hO(l_file));
+        return jm_search_2__hOO__xFileFilter_AbFile(SubDirectory__s_getInstance_0(), l_jarFileFilter, FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file));
     return 0;
 }
 recursive fn InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayList_0(this: i64) -> i64 {
@@ -201,13 +208,13 @@ recursive fn InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasi
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N75963 = true;
+                var jfirst_N75988 = true;
                 loop {
-                    if !jfirst_N75963 {
+                    if !jfirst_N75988 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N75963 = false;
-                    let jcond_N76075: i64 = jb(l_index < jr_alen(l_bundleArray)); if jexc != 0 || !jt(jcond_N76075) { break; }
+                    jfirst_N75988 = false;
+                    let jcond_N76100: i64 = jb(l_index < jr_alen(l_bundleArray)); if jexc != 0 || !jt(jcond_N76100) { break; }
                 var l_bundle: i64 = jr_aget(l_bundleArray, l_index);
                 if jexc != 0 { break; }
                 jm_add_1__hS(l_vector, jm_getSymbolicName_0(l_bundle));
@@ -231,18 +238,18 @@ recursive fn InputAutomationNewBundleRunnable__m_isInstalled_1__pS(this: i64, p_
         var l_nextSymbolicName: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N76432 = true;
+            var jfirst_N76457 = true;
             loop {
-                if !jfirst_N76432 {
+                if !jfirst_N76457 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N76432 = false;
+                jfirst_N76457 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_nextSymbolicName, jm_get_1__hI(l_list, l_index));
             if jexc != 0 { break; }
-            let jcond_N76505: i64 = jb(jm_compareTo_1__hS(l_nextSymbolicName, l_symbolicName) == 0);
+            let jcond_N76530: i64 = jb(jm_compareTo_1__hS__xString(l_nextSymbolicName, l_symbolicName) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N76505) {
+            if jt(jcond_N76530) {
                 return 1;
             }
             }
@@ -269,18 +276,18 @@ recursive fn InputAutomationNewBundleRunnable__m_findNewModules_0(this: i64) -> 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N77089 = true;
+            var jfirst_N77115 = true;
             loop {
-                if !jfirst_N77089 {
+                if !jfirst_N77115 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N77089 = false;
+                jfirst_N77115 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_symbolicName: i64 = jr_aget(l_symbolicNameArray, l_index);
             if jexc != 0 { break; }
-            let jcond_N77167: i64 = jnot(jm_isInstalled_1__hS(this, l_symbolicName));
+            let jcond_N77193: i64 = jnot(jm_isInstalled_1__hS(this, l_symbolicName));
             if jexc != 0 { break; }
-            if jt(jcond_N77167) {
+            if jt(jcond_N77193) {
                 jm_add_1__hO(l_vector, jm_get_1__hS(l_hashMap, l_symbolicName));
                 if jexc != 0 { break; }
             }
@@ -310,7 +317,7 @@ recursive fn InputAutomationNewBundleRunnable__m_run_0(this: i64) -> i64 {
             var l_timeHelper: i64 = TimeDelayHelper__new_1(1000);
             if jexc != 0 { break; }
             loop {
-                let jcond_N77976: i64 = jm_isRunning_0(this); if jexc != 0 || !jt(jcond_N77976) { break; }
+                let jcond_N78002: i64 = jm_isRunning_0(this); if jexc != 0 || !jt(jcond_N78002) { break; }
                 jm_setStartTimeTNT_0(l_timeHelper);
                 if jexc != 0 { break; }
                 jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(InputAutomationNewBundleRunnable__uget_commonStrings(this)));

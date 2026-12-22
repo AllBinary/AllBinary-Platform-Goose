@@ -19,8 +19,15 @@
 // jfield BasicPlatormGeographicMapCellTypeFactory enumerationUtil BLOCK_CELL_TYPE JUMP_THRU_CELL_TYPE LADDER_CELL_TYPE maxTileId
 var BasicPlatormGeographicMapCellTypeFactory__sinit: i64 = 0;
 recursive fn BasicPlatormGeographicMapCellTypeFactory__clinit() -> i64 {
-    if jexc != 0 || BasicPlatormGeographicMapCellTypeFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicPlatormGeographicMapCellTypeFactory__sinit == 2 { return jr_noClassDef("BasicPlatormGeographicMapCellTypeFactory"); }
+    if BasicPlatormGeographicMapCellTypeFactory__sinit != 0 { return 0; }
     BasicPlatormGeographicMapCellTypeFactory__sinit = 1;
+    BasicPlatormGeographicMapCellTypeFactory__clinitBody();
+    if jexc != 0 { BasicPlatormGeographicMapCellTypeFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicPlatormGeographicMapCellTypeFactory__clinitBody() -> i64 {
     GeographicMapCellTypeFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

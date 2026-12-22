@@ -18,8 +18,15 @@
 // jclass SpinnerAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
 var SpinnerAIFactory__sinit: i64 = 0;
 recursive fn SpinnerAIFactory__clinit() -> i64 {
-    if jexc != 0 || SpinnerAIFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpinnerAIFactory__sinit == 2 { return jr_noClassDef("SpinnerAIFactory"); }
+    if SpinnerAIFactory__sinit != 0 { return 0; }
     SpinnerAIFactory__sinit = 1;
+    SpinnerAIFactory__clinitBody();
+    if jexc != 0 { SpinnerAIFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpinnerAIFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

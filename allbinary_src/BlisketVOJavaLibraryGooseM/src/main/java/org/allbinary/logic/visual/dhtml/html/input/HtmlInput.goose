@@ -19,8 +19,15 @@
 // jfield HtmlInput END STARTINPUT ENDINPUT TYPE NAME before type name after
 var HtmlInput__sinit: i64 = 0;
 recursive fn HtmlInput__clinit() -> i64 {
-    if jexc != 0 || HtmlInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlInput__sinit == 2 { return jr_noClassDef("HtmlInput"); }
+    if HtmlInput__sinit != 0 { return 0; }
     HtmlInput__sinit = 1;
+    HtmlInput__clinitBody();
+    if jexc != 0 { HtmlInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlInput__clinitBody() -> i64 {
     HtmlTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -88,7 +95,7 @@ recursive fn HtmlInput__m_toString_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             var l_value: i64 = jm_get_1__hS(HtmlInput__uget_otherAttributes(this), l_key);
             if jexc != 0 { break; }
-            let jcond_N67415: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            let jcond_N67415: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
             if jexc != 0 { break; }
             if jt(jcond_N67415) {
                 l_result = jr_concat(l_result, l_key);

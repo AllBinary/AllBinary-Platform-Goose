@@ -19,8 +19,15 @@
 // jfield IndexedAnimationBehaviorFactory frameDelayTime loopTotal
 var IndexedAnimationBehaviorFactory__sinit: i64 = 0;
 recursive fn IndexedAnimationBehaviorFactory__clinit() -> i64 {
-    if jexc != 0 || IndexedAnimationBehaviorFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if IndexedAnimationBehaviorFactory__sinit == 2 { return jr_noClassDef("IndexedAnimationBehaviorFactory"); }
+    if IndexedAnimationBehaviorFactory__sinit != 0 { return 0; }
     IndexedAnimationBehaviorFactory__sinit = 1;
+    IndexedAnimationBehaviorFactory__clinitBody();
+    if jexc != 0 { IndexedAnimationBehaviorFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn IndexedAnimationBehaviorFactory__clinitBody() -> i64 {
     AnimationBehaviorFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

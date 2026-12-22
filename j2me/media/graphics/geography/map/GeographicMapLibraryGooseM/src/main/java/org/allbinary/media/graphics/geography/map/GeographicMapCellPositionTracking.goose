@@ -19,8 +19,15 @@
 // jfield GeographicMapCellPositionTracking currentGeographicMapCellPosition previousGeographicMapCellPosition newGeographicMapCellPosition currentCellType
 var GeographicMapCellPositionTracking__sinit: i64 = 0;
 recursive fn GeographicMapCellPositionTracking__clinit() -> i64 {
-    if jexc != 0 || GeographicMapCellPositionTracking__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeographicMapCellPositionTracking__sinit == 2 { return jr_noClassDef("GeographicMapCellPositionTracking"); }
+    if GeographicMapCellPositionTracking__sinit != 0 { return 0; }
     GeographicMapCellPositionTracking__sinit = 1;
+    GeographicMapCellPositionTracking__clinitBody();
+    if jexc != 0 { GeographicMapCellPositionTracking__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeographicMapCellPositionTracking__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

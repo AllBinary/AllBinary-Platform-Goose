@@ -22,8 +22,15 @@ var KeyValueFactory__sv_instance: i64 = 0;
 recursive fn KeyValueFactory__sget_instance() -> i64 { KeyValueFactory__clinit(); return KeyValueFactory__sv_instance; }
 recursive fn KeyValueFactory__sset_instance(v: i64) -> i64 { KeyValueFactory__clinit(); if jexc != 0 { return 0; } KeyValueFactory__sv_instance = v; return v; }
 recursive fn KeyValueFactory__clinit() -> i64 {
-    if jexc != 0 || KeyValueFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if KeyValueFactory__sinit == 2 { return jr_noClassDef("KeyValueFactory"); }
+    if KeyValueFactory__sinit != 0 { return 0; }
     KeyValueFactory__sinit = 1;
+    KeyValueFactory__clinitBody();
+    if jexc != 0 { KeyValueFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn KeyValueFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = KeyValueFactory__new_0(); if jexc != 0 { return 0; } KeyValueFactory__sv_instance = jv; }
@@ -57,9 +64,9 @@ recursive fn KeyValueFactory__s_getInstance_0() -> i64 {
 recursive fn KeyValueFactory__m_get_1__pS(this: i64, p_key: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_key: i64 = p_key;
-        let jcond_N67534: i64 = jnot(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key));
+        let jcond_N67556: i64 = jnot(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key));
         if jexc != 0 { return 0; }
-        if jt(jcond_N67534) {
+        if jt(jcond_N67556) {
             return l_key;
         }
         return jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key);

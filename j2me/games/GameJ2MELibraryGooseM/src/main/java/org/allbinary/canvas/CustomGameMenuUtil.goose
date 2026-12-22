@@ -18,8 +18,15 @@
 // jclass CustomGameMenuUtil extends Object
 var CustomGameMenuUtil__sinit: i64 = 0;
 recursive fn CustomGameMenuUtil__clinit() -> i64 {
-    if jexc != 0 || CustomGameMenuUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomGameMenuUtil__sinit == 2 { return jr_noClassDef("CustomGameMenuUtil"); }
+    if CustomGameMenuUtil__sinit != 0 { return 0; }
     CustomGameMenuUtil__sinit = 1;
+    CustomGameMenuUtil__clinitBody();
+    if jexc != 0 { CustomGameMenuUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomGameMenuUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -47,13 +54,13 @@ recursive fn CustomGameMenuUtil__s_add_1__pO(p_canvas: i64) -> i64 {
     var l_canvas: i64 = p_canvas;
         var l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N74509: i64 = AppletUtil__s_isAppletLoader_1__hO(l_canvas);
+        let jcond_N74531: i64 = AppletUtil__s_isAppletLoader_1__hO(l_canvas);
         if jexc != 0 { return 0; }
-        if jt(jcond_N74509) {
+        if jt(jcond_N74531) {
         } else {
-        let jcond_N74542: i64 = J2MEUtil__s_isHTML_0();
+        let jcond_N74564: i64 = J2MEUtil__s_isHTML_0();
         if jexc != 0 { return 0; }
-        if jt(jcond_N74542) {
+        if jt(jcond_N74564) {
         } else {
             jm_addCommand_1__hO(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory));
             if jexc != 0 { return 0; }

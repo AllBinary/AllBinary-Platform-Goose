@@ -18,8 +18,15 @@
 // jclass StoreThemeCategoryView extends CategoryView implements DomNodeInterface
 var StoreThemeCategoryView__sinit: i64 = 0;
 recursive fn StoreThemeCategoryView__clinit() -> i64 {
-    if jexc != 0 || StoreThemeCategoryView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreThemeCategoryView__sinit == 2 { return jr_noClassDef("StoreThemeCategoryView"); }
+    if StoreThemeCategoryView__sinit != 0 { return 0; }
     StoreThemeCategoryView__sinit = 1;
+    StoreThemeCategoryView__clinitBody();
+    if jexc != 0 { StoreThemeCategoryView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreThemeCategoryView__clinitBody() -> i64 {
     CategoryView__clinit();
     if jexc != 0 { return 0; }
     return 0;

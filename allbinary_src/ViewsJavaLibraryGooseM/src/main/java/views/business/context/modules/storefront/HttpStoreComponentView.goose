@@ -19,8 +19,15 @@
 // jfield HttpStoreComponentView logUtil commonStrings
 var HttpStoreComponentView__sinit: i64 = 0;
 recursive fn HttpStoreComponentView__clinit() -> i64 {
-    if jexc != 0 || HttpStoreComponentView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HttpStoreComponentView__sinit == 2 { return jr_noClassDef("HttpStoreComponentView"); }
+    if HttpStoreComponentView__sinit != 0 { return 0; }
     HttpStoreComponentView__sinit = 1;
+    HttpStoreComponentView__clinitBody();
+    if jexc != 0 { HttpStoreComponentView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HttpStoreComponentView__clinitBody() -> i64 {
     HttpComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

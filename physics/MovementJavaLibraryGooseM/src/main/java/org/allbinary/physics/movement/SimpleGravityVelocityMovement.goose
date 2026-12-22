@@ -19,8 +19,15 @@
 // jfield SimpleGravityVelocityMovement gravityUtil
 var SimpleGravityVelocityMovement__sinit: i64 = 0;
 recursive fn SimpleGravityVelocityMovement__clinit() -> i64 {
-    if jexc != 0 || SimpleGravityVelocityMovement__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SimpleGravityVelocityMovement__sinit == 2 { return jr_noClassDef("SimpleGravityVelocityMovement"); }
+    if SimpleGravityVelocityMovement__sinit != 0 { return 0; }
     SimpleGravityVelocityMovement__sinit = 1;
+    SimpleGravityVelocityMovement__clinitBody();
+    if jexc != 0 { SimpleGravityVelocityMovement__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SimpleGravityVelocityMovement__clinitBody() -> i64 {
     BasicConstantVelocityMovement__clinit();
     if jexc != 0 { return 0; }
     return 0;

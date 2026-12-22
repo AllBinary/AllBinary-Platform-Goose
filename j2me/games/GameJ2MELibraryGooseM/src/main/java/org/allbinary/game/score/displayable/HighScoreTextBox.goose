@@ -19,8 +19,15 @@
 // jfield HighScoreTextBox virtualKeyboardEventHandler highScoreUtil pleaseWait paintable submitted
 var HighScoreTextBox__sinit: i64 = 0;
 recursive fn HighScoreTextBox__clinit() -> i64 {
-    if jexc != 0 || HighScoreTextBox__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScoreTextBox__sinit == 2 { return jr_noClassDef("HighScoreTextBox"); }
+    if HighScoreTextBox__sinit != 0 { return 0; }
     HighScoreTextBox__sinit = 1;
+    HighScoreTextBox__clinitBody();
+    if jexc != 0 { HighScoreTextBox__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScoreTextBox__clinitBody() -> i64 {
     CustomTextBox__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -54,9 +61,9 @@ recursive fn HighScoreTextBox__init_9(this: i64, p_highScoresFactoryInterface: i
         if jexc != 0 { return 0; }
         var l_operatingSystemInterface: i64 = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());
         if jexc != 0 { return 0; }
-        let jcond_N85318: i64 = jm_isOverScan_0(l_operatingSystemInterface);
+        let jcond_N85340: i64 = jm_isOverScan_0(l_operatingSystemInterface);
         if jexc != 0 { return 0; }
-        if jt(jcond_N85318) {
+        if jt(jcond_N85340) {
             var l_username: i64 = jm_getUserName_0(InApplicationPurchaseFactory__s_getInstance_0());
             if jexc != 0 { return 0; }
             jm_setString_1__hS(jm_getTextFieldItem_0(this), l_username);
@@ -77,7 +84,7 @@ recursive fn HighScoreTextBox__m_initCommands_1__pO(this: i64, p_cmdListener: i6
     var l_cmdListener: i64 = p_cmdListener;
         jm_removeAllCommands_0(this);
         if jexc != 0 { return 0; }
-        jm_addCommands_1__hO(PostGameCommandFactory__s_getInstance_0(), this);
+        jm_addCommands_1__hO__xMyCanvas(PostGameCommandFactory__s_getInstance_0(), this);
         if jexc != 0 { return 0; }
         jm_addCommand_1__hO(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND());
         if jexc != 0 { return 0; }

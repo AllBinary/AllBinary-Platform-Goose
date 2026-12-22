@@ -21,8 +21,15 @@ var UnitRTSFormInput__sv_DECAL_ID: i64 = 0;
 recursive fn UnitRTSFormInput__sget_DECAL_ID() -> i64 { UnitRTSFormInput__clinit(); return UnitRTSFormInput__sv_DECAL_ID; }
 recursive fn UnitRTSFormInput__sset_DECAL_ID(v: i64) -> i64 { UnitRTSFormInput__clinit(); if jexc != 0 { return 0; } UnitRTSFormInput__sv_DECAL_ID = v; return v; }
 recursive fn UnitRTSFormInput__clinit() -> i64 {
-    if jexc != 0 || UnitRTSFormInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UnitRTSFormInput__sinit == 2 { return jr_noClassDef("UnitRTSFormInput"); }
+    if UnitRTSFormInput__sinit != 0 { return 0; }
     UnitRTSFormInput__sinit = 1;
+    UnitRTSFormInput__clinitBody();
+    if jexc != 0 { UnitRTSFormInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UnitRTSFormInput__clinitBody() -> i64 {
     RTSFormInput__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 23); if jexc != 0 { return 0; } UnitRTSFormInput__sv_DECAL_ID = jv; }

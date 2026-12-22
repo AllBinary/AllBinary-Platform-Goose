@@ -18,8 +18,15 @@
 // jclass TouchFeature extends Feature
 var TouchFeature__sinit: i64 = 0;
 recursive fn TouchFeature__clinit() -> i64 {
-    if jexc != 0 || TouchFeature__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchFeature__sinit == 2 { return jr_noClassDef("TouchFeature"); }
+    if TouchFeature__sinit != 0 { return 0; }
     TouchFeature__sinit = 1;
+    TouchFeature__clinitBody();
+    if jexc != 0 { TouchFeature__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchFeature__clinitBody() -> i64 {
     Feature__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jabstract EventListenerInterface onEvent_1
 var EventListenerInterface__sinit: i64 = 0;
 recursive fn EventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || EventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EventListenerInterface__sinit == 2 { return jr_noClassDef("EventListenerInterface"); }
+    if EventListenerInterface__sinit != 0 { return 0; }
     EventListenerInterface__sinit = 1;
+    EventListenerInterface__clinitBody();
+    if jexc != 0 { EventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

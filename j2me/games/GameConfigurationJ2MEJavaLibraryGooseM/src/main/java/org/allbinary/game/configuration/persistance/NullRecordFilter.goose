@@ -21,8 +21,15 @@ var NullRecordFilter__sv_NULL_RECORD_FILTER: i64 = 0;
 recursive fn NullRecordFilter__sget_NULL_RECORD_FILTER() -> i64 { NullRecordFilter__clinit(); return NullRecordFilter__sv_NULL_RECORD_FILTER; }
 recursive fn NullRecordFilter__sset_NULL_RECORD_FILTER(v: i64) -> i64 { NullRecordFilter__clinit(); if jexc != 0 { return 0; } NullRecordFilter__sv_NULL_RECORD_FILTER = v; return v; }
 recursive fn NullRecordFilter__clinit() -> i64 {
-    if jexc != 0 || NullRecordFilter__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullRecordFilter__sinit == 2 { return jr_noClassDef("NullRecordFilter"); }
+    if NullRecordFilter__sinit != 0 { return 0; }
     NullRecordFilter__sinit = 1;
+    NullRecordFilter__clinitBody();
+    if jexc != 0 { NullRecordFilter__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullRecordFilter__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullRecordFilter__new_0(); if jexc != 0 { return 0; } NullRecordFilter__sv_NULL_RECORD_FILTER = jv; }

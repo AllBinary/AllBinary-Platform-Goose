@@ -19,8 +19,15 @@
 // jfield CategoryPropertiesValidationView logUtil
 var CategoryPropertiesValidationView__sinit: i64 = 0;
 recursive fn CategoryPropertiesValidationView__clinit() -> i64 {
-    if jexc != 0 || CategoryPropertiesValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoryPropertiesValidationView__sinit == 2 { return jr_noClassDef("CategoryPropertiesValidationView"); }
+    if CategoryPropertiesValidationView__sinit != 0 { return 0; }
     CategoryPropertiesValidationView__sinit = 1;
+    CategoryPropertiesValidationView__clinitBody();
+    if jexc != 0 { CategoryPropertiesValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoryPropertiesValidationView__clinitBody() -> i64 {
     CategoryPropertiesView__clinit();
     if jexc != 0 { return 0; }
     return 0;

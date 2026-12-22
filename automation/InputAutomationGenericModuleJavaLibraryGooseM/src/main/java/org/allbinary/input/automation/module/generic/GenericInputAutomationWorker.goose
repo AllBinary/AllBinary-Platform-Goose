@@ -19,8 +19,15 @@
 // jfield GenericInputAutomationWorker logUtil PROCESS_DATA_WORKER_RESULTS lastFrame frame genericProfile
 var GenericInputAutomationWorker__sinit: i64 = 0;
 recursive fn GenericInputAutomationWorker__clinit() -> i64 {
-    if jexc != 0 || GenericInputAutomationWorker__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GenericInputAutomationWorker__sinit == 2 { return jr_noClassDef("GenericInputAutomationWorker"); }
+    if GenericInputAutomationWorker__sinit != 0 { return 0; }
     GenericInputAutomationWorker__sinit = 1;
+    GenericInputAutomationWorker__clinitBody();
+    if jexc != 0 { GenericInputAutomationWorker__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GenericInputAutomationWorker__clinitBody() -> i64 {
     AbstractInputAutomationWorker__clinit();
     if jexc != 0 { return 0; }
     return 0;

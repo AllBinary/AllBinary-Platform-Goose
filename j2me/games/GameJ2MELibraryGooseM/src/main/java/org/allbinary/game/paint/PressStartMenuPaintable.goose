@@ -19,8 +19,15 @@
 // jfield PressStartMenuPaintable displayInfo PRESS_START KEY_START MENU_START myFontProcessor startString timeDelayHelper flash anchor beginWidth line
 var PressStartMenuPaintable__sinit: i64 = 0;
 recursive fn PressStartMenuPaintable__clinit() -> i64 {
-    if jexc != 0 || PressStartMenuPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PressStartMenuPaintable__sinit == 2 { return jr_noClassDef("PressStartMenuPaintable"); }
+    if PressStartMenuPaintable__sinit != 0 { return 0; }
     PressStartMenuPaintable__sinit = 1;
+    PressStartMenuPaintable__clinitBody();
+    if jexc != 0 { PressStartMenuPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PressStartMenuPaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

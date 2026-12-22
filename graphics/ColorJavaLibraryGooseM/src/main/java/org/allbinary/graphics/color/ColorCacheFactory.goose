@@ -21,8 +21,15 @@ var ColorCacheFactory__sv_cacheInterface: i64 = 0;
 recursive fn ColorCacheFactory__sget_cacheInterface() -> i64 { ColorCacheFactory__clinit(); return ColorCacheFactory__sv_cacheInterface; }
 recursive fn ColorCacheFactory__sset_cacheInterface(v: i64) -> i64 { ColorCacheFactory__clinit(); if jexc != 0 { return 0; } ColorCacheFactory__sv_cacheInterface = v; return v; }
 recursive fn ColorCacheFactory__clinit() -> i64 {
-    if jexc != 0 || ColorCacheFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ColorCacheFactory__sinit == 2 { return jr_noClassDef("ColorCacheFactory"); }
+    if ColorCacheFactory__sinit != 0 { return 0; }
     ColorCacheFactory__sinit = 1;
+    ColorCacheFactory__clinitBody();
+    if jexc != 0 { ColorCacheFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ColorCacheFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ColorCacheFactory__sv_cacheInterface = 0;

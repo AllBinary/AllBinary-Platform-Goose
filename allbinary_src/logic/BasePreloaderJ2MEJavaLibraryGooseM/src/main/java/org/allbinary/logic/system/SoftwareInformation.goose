@@ -19,8 +19,15 @@
 // jfield SoftwareInformation name shortName version
 var SoftwareInformation__sinit: i64 = 0;
 recursive fn SoftwareInformation__clinit() -> i64 {
-    if jexc != 0 || SoftwareInformation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SoftwareInformation__sinit == 2 { return jr_noClassDef("SoftwareInformation"); }
+    if SoftwareInformation__sinit != 0 { return 0; }
     SoftwareInformation__sinit = 1;
+    SoftwareInformation__clinitBody();
+    if jexc != 0 { SoftwareInformation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SoftwareInformation__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

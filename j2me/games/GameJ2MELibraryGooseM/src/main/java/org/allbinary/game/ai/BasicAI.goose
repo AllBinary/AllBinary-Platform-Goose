@@ -25,8 +25,15 @@ var BasicAI__sv_ID: i64 = 0;
 recursive fn BasicAI__sget_ID() -> i64 { BasicAI__clinit(); return BasicAI__sv_ID; }
 recursive fn BasicAI__sset_ID(v: i64) -> i64 { BasicAI__clinit(); if jexc != 0 { return 0; } BasicAI__sv_ID = v; return v; }
 recursive fn BasicAI__clinit() -> i64 {
-    if jexc != 0 || BasicAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicAI__sinit == 2 { return jr_noClassDef("BasicAI"); }
+    if BasicAI__sinit != 0 { return 0; }
     BasicAI__sinit = 1;
+    BasicAI__clinitBody();
+    if jexc != 0 { BasicAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicAI__clinitBody() -> i64 {
     ArtificialIntelligence__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2); if jexc != 0 { return 0; } BasicAI__sv_AI_VISITOR = jv; }

@@ -141,8 +141,15 @@ var OrderHistoryData__sv_SETSTATUS: i64 = 0;
 recursive fn OrderHistoryData__sget_SETSTATUS() -> i64 { OrderHistoryData__clinit(); return OrderHistoryData__sv_SETSTATUS; }
 recursive fn OrderHistoryData__sset_SETSTATUS(v: i64) -> i64 { OrderHistoryData__clinit(); if jexc != 0 { return 0; } OrderHistoryData__sv_SETSTATUS = v; return v; }
 recursive fn OrderHistoryData__clinit() -> i64 {
-    if jexc != 0 || OrderHistoryData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderHistoryData__sinit == 2 { return jr_noClassDef("OrderHistoryData"); }
+    if OrderHistoryData__sinit != 0 { return 0; }
     OrderHistoryData__sinit = 1;
+    OrderHistoryData__clinitBody();
+    if jexc != 0 { OrderHistoryData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderHistoryData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     OrderHistoryData__sv_MAXIDLEN = 19;

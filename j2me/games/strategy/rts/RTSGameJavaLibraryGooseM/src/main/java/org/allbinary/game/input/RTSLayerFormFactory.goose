@@ -18,8 +18,15 @@
 // jclass RTSLayerFormFactory extends Object implements RTSLayerFormFactoryInterface
 var RTSLayerFormFactory__sinit: i64 = 0;
 recursive fn RTSLayerFormFactory__clinit() -> i64 {
-    if jexc != 0 || RTSLayerFormFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RTSLayerFormFactory__sinit == 2 { return jr_noClassDef("RTSLayerFormFactory"); }
+    if RTSLayerFormFactory__sinit != 0 { return 0; }
     RTSLayerFormFactory__sinit = 1;
+    RTSLayerFormFactory__clinitBody();
+    if jexc != 0 { RTSLayerFormFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RTSLayerFormFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

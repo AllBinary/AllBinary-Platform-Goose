@@ -24,8 +24,15 @@ var NullAndroidCanvas__sv_NULL_MEDIA_PLAYER: i64 = 0;
 recursive fn NullAndroidCanvas__sget_NULL_MEDIA_PLAYER() -> i64 { NullAndroidCanvas__clinit(); return NullAndroidCanvas__sv_NULL_MEDIA_PLAYER; }
 recursive fn NullAndroidCanvas__sset_NULL_MEDIA_PLAYER(v: i64) -> i64 { NullAndroidCanvas__clinit(); if jexc != 0 { return 0; } NullAndroidCanvas__sv_NULL_MEDIA_PLAYER = v; return v; }
 recursive fn NullAndroidCanvas__clinit() -> i64 {
-    if jexc != 0 || NullAndroidCanvas__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullAndroidCanvas__sinit == 2 { return jr_noClassDef("NullAndroidCanvas"); }
+    if NullAndroidCanvas__sinit != 0 { return 0; }
     NullAndroidCanvas__sinit = 1;
+    NullAndroidCanvas__clinitBody();
+    if jexc != 0 { NullAndroidCanvas__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullAndroidCanvas__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = Canvas__new_0(); if jexc != 0 { return 0; } NullAndroidCanvas__sv_NULL_CANVAS = jv; }

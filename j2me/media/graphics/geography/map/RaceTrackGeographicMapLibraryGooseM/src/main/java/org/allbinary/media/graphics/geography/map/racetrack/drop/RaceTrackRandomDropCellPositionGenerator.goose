@@ -22,8 +22,15 @@ var RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON: i64 = 0;
 recursive fn RaceTrackRandomDropCellPositionGenerator__sget_SINGLETON() -> i64 { RaceTrackRandomDropCellPositionGenerator__clinit(); return RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON; }
 recursive fn RaceTrackRandomDropCellPositionGenerator__sset_SINGLETON(v: i64) -> i64 { RaceTrackRandomDropCellPositionGenerator__clinit(); if jexc != 0 { return 0; } RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = v; return v; }
 recursive fn RaceTrackRandomDropCellPositionGenerator__clinit() -> i64 {
-    if jexc != 0 || RaceTrackRandomDropCellPositionGenerator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RaceTrackRandomDropCellPositionGenerator__sinit == 2 { return jr_noClassDef("RaceTrackRandomDropCellPositionGenerator"); }
+    if RaceTrackRandomDropCellPositionGenerator__sinit != 0 { return 0; }
     RaceTrackRandomDropCellPositionGenerator__sinit = 1;
+    RaceTrackRandomDropCellPositionGenerator__clinitBody();
+    if jexc != 0 { RaceTrackRandomDropCellPositionGenerator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RaceTrackRandomDropCellPositionGenerator__clinitBody() -> i64 {
     RaceTrackDropCellPositionGenerator__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = RaceTrackRandomDropCellPositionGenerator__new_0(); if jexc != 0 { return 0; } RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = jv; }

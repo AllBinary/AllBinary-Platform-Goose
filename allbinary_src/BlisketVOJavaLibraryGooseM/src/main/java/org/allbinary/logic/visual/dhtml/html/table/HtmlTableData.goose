@@ -22,8 +22,15 @@ var HtmlTableData__sv_instance: i64 = 0;
 recursive fn HtmlTableData__sget_instance() -> i64 { HtmlTableData__clinit(); return HtmlTableData__sv_instance; }
 recursive fn HtmlTableData__sset_instance(v: i64) -> i64 { HtmlTableData__clinit(); if jexc != 0 { return 0; } HtmlTableData__sv_instance = v; return v; }
 recursive fn HtmlTableData__clinit() -> i64 {
-    if jexc != 0 || HtmlTableData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlTableData__sinit == 2 { return jr_noClassDef("HtmlTableData"); }
+    if HtmlTableData__sinit != 0 { return 0; }
     HtmlTableData__sinit = 1;
+    HtmlTableData__clinitBody();
+    if jexc != 0 { HtmlTableData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlTableData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = HtmlTableData__new_0(); if jexc != 0 { return 0; } HtmlTableData__sv_instance = jv; }

@@ -18,8 +18,15 @@
 // jclass WindowsOS extends GenericOperatingSystem
 var WindowsOS__sinit: i64 = 0;
 recursive fn WindowsOS__clinit() -> i64 {
-    if jexc != 0 || WindowsOS__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WindowsOS__sinit == 2 { return jr_noClassDef("WindowsOS"); }
+    if WindowsOS__sinit != 0 { return 0; }
     WindowsOS__sinit = 1;
+    WindowsOS__clinitBody();
+    if jexc != 0 { WindowsOS__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WindowsOS__clinitBody() -> i64 {
     GenericOperatingSystem__clinit();
     if jexc != 0 { return 0; }
     return 0;

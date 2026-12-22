@@ -30,8 +30,15 @@ var RequestData__sv_VISITORS: i64 = 0;
 recursive fn RequestData__sget_VISITORS() -> i64 { RequestData__clinit(); return RequestData__sv_VISITORS; }
 recursive fn RequestData__sset_VISITORS(v: i64) -> i64 { RequestData__clinit(); if jexc != 0 { return 0; } RequestData__sv_VISITORS = v; return v; }
 recursive fn RequestData__clinit() -> i64 {
-    if jexc != 0 || RequestData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RequestData__sinit == 2 { return jr_noClassDef("RequestData"); }
+    if RequestData__sinit != 0 { return 0; }
     RequestData__sinit = 1;
+    RequestData__clinitBody();
+    if jexc != 0 { RequestData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RequestData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     RequestData__sv_REQUEST = jr_str("REQUESTDATA_REQUEST");

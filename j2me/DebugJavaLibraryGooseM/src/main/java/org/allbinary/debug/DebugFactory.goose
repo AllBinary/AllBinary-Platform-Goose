@@ -18,8 +18,15 @@
 // jclass DebugFactory extends Object
 var DebugFactory__sinit: i64 = 0;
 recursive fn DebugFactory__clinit() -> i64 {
-    if jexc != 0 || DebugFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DebugFactory__sinit == 2 { return jr_noClassDef("DebugFactory"); }
+    if DebugFactory__sinit != 0 { return 0; }
     DebugFactory__sinit = 1;
+    DebugFactory__clinitBody();
+    if jexc != 0 { DebugFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DebugFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

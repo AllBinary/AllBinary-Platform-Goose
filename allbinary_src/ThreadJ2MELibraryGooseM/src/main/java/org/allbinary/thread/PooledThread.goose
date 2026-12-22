@@ -19,8 +19,15 @@
 // jfield PooledThread logUtil commonStrings threadObjectUtil threadPool INTERRUPT_EXCEPTION
 var PooledThread__sinit: i64 = 0;
 recursive fn PooledThread__clinit() -> i64 {
-    if jexc != 0 || PooledThread__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PooledThread__sinit == 2 { return jr_noClassDef("PooledThread"); }
+    if PooledThread__sinit != 0 { return 0; }
     PooledThread__sinit = 1;
+    PooledThread__clinitBody();
+    if jexc != 0 { PooledThread__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PooledThread__clinitBody() -> i64 {
     Thread__clinit();
     if jexc != 0 { return 0; }
     return 0;

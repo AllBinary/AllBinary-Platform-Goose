@@ -19,8 +19,15 @@
 // jfield ConstantVelocityNotifyViewChangeMovement basicVelocityProperties speedBasicDecimal axisMathVectorUtil
 var ConstantVelocityNotifyViewChangeMovement__sinit: i64 = 0;
 recursive fn ConstantVelocityNotifyViewChangeMovement__clinit() -> i64 {
-    if jexc != 0 || ConstantVelocityNotifyViewChangeMovement__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ConstantVelocityNotifyViewChangeMovement__sinit == 2 { return jr_noClassDef("ConstantVelocityNotifyViewChangeMovement"); }
+    if ConstantVelocityNotifyViewChangeMovement__sinit != 0 { return 0; }
     ConstantVelocityNotifyViewChangeMovement__sinit = 1;
+    ConstantVelocityNotifyViewChangeMovement__clinitBody();
+    if jexc != 0 { ConstantVelocityNotifyViewChangeMovement__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ConstantVelocityNotifyViewChangeMovement__clinitBody() -> i64 {
     Movement__clinit();
     if jexc != 0 { return 0; }
     return 0;

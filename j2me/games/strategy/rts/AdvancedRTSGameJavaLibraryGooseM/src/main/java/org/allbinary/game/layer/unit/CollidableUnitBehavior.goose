@@ -19,8 +19,15 @@
 // jfield CollidableUnitBehavior layerPartialCellPositionsUtil simpleSteeringVisitor
 var CollidableUnitBehavior__sinit: i64 = 0;
 recursive fn CollidableUnitBehavior__clinit() -> i64 {
-    if jexc != 0 || CollidableUnitBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableUnitBehavior__sinit == 2 { return jr_noClassDef("CollidableUnitBehavior"); }
+    if CollidableUnitBehavior__sinit != 0 { return 0; }
     CollidableUnitBehavior__sinit = 1;
+    CollidableUnitBehavior__clinitBody();
+    if jexc != 0 { CollidableUnitBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableUnitBehavior__clinitBody() -> i64 {
     CollidableRTSBehavior__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -215,8 +222,15 @@ recursive fn CollidableUnitBehavior__m_collideUnit_2__pOO(this: i64, p_ownerLaye
 // jouter SimpleSteeringVisitor CollidableUnitBehavior
 var SimpleSteeringVisitor__sinit: i64 = 0;
 recursive fn SimpleSteeringVisitor__clinit() -> i64 {
-    if jexc != 0 || SimpleSteeringVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SimpleSteeringVisitor__sinit == 2 { return jr_noClassDef("SimpleSteeringVisitor"); }
+    if SimpleSteeringVisitor__sinit != 0 { return 0; }
     SimpleSteeringVisitor__sinit = 1;
+    SimpleSteeringVisitor__clinitBody();
+    if jexc != 0 { SimpleSteeringVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SimpleSteeringVisitor__clinitBody() -> i64 {
     SteeringVisitor__clinit();
     if jexc != 0 { return 0; }
     return 0;

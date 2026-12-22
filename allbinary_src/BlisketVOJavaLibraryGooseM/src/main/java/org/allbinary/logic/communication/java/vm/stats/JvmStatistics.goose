@@ -19,8 +19,15 @@
 // jfield JvmStatistics runtime
 var JvmStatistics__sinit: i64 = 0;
 recursive fn JvmStatistics__clinit() -> i64 {
-    if jexc != 0 || JvmStatistics__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if JvmStatistics__sinit == 2 { return jr_noClassDef("JvmStatistics"); }
+    if JvmStatistics__sinit != 0 { return 0; }
     JvmStatistics__sinit = 1;
+    JvmStatistics__clinitBody();
+    if jexc != 0 { JvmStatistics__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn JvmStatistics__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

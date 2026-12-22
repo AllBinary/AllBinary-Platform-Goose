@@ -18,8 +18,15 @@
 // jinterface FireWireInterface
 var FireWireInterface__sinit: i64 = 0;
 recursive fn FireWireInterface__clinit() -> i64 {
-    if jexc != 0 || FireWireInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FireWireInterface__sinit == 2 { return jr_noClassDef("FireWireInterface"); }
+    if FireWireInterface__sinit != 0 { return 0; }
     FireWireInterface__sinit = 1;
+    FireWireInterface__clinitBody();
+    if jexc != 0 { FireWireInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FireWireInterface__clinitBody() -> i64 {
     return 0;
 }
 

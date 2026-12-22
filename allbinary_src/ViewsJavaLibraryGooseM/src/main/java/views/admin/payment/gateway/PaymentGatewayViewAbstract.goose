@@ -19,8 +19,15 @@
 // jfield PaymentGatewayViewAbstract paymentGatewayPrimaryKey
 var PaymentGatewayViewAbstract__sinit: i64 = 0;
 recursive fn PaymentGatewayViewAbstract__clinit() -> i64 {
-    if jexc != 0 || PaymentGatewayViewAbstract__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGatewayViewAbstract__sinit == 2 { return jr_noClassDef("PaymentGatewayViewAbstract"); }
+    if PaymentGatewayViewAbstract__sinit != 0 { return 0; }
     PaymentGatewayViewAbstract__sinit = 1;
+    PaymentGatewayViewAbstract__clinitBody();
+    if jexc != 0 { PaymentGatewayViewAbstract__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGatewayViewAbstract__clinitBody() -> i64 {
     TransformInfoHttpComposite__clinit();
     if jexc != 0 { return 0; }
     return 0;

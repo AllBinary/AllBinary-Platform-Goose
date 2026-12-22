@@ -21,8 +21,15 @@ var OpenGLESImageTranslate__sv_instance: i64 = 0;
 recursive fn OpenGLESImageTranslate__sget_instance() -> i64 { OpenGLESImageTranslate__clinit(); return OpenGLESImageTranslate__sv_instance; }
 recursive fn OpenGLESImageTranslate__sset_instance(v: i64) -> i64 { OpenGLESImageTranslate__clinit(); if jexc != 0 { return 0; } OpenGLESImageTranslate__sv_instance = v; return v; }
 recursive fn OpenGLESImageTranslate__clinit() -> i64 {
-    if jexc != 0 || OpenGLESImageTranslate__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLESImageTranslate__sinit == 2 { return jr_noClassDef("OpenGLESImageTranslate"); }
+    if OpenGLESImageTranslate__sinit != 0 { return 0; }
     OpenGLESImageTranslate__sinit = 1;
+    OpenGLESImageTranslate__clinitBody();
+    if jexc != 0 { OpenGLESImageTranslate__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLESImageTranslate__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = OpenGLESImageTranslate__new_0(); if jexc != 0 { return 0; } OpenGLESImageTranslate__sv_instance = jv; }

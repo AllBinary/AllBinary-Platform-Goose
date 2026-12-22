@@ -18,8 +18,15 @@
 // jclass TouchButtonAndroidResources extends Init
 var TouchButtonAndroidResources__sinit: i64 = 0;
 recursive fn TouchButtonAndroidResources__clinit() -> i64 {
-    if jexc != 0 || TouchButtonAndroidResources__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButtonAndroidResources__sinit == 2 { return jr_noClassDef("TouchButtonAndroidResources"); }
+    if TouchButtonAndroidResources__sinit != 0 { return 0; }
     TouchButtonAndroidResources__sinit = 1;
+    TouchButtonAndroidResources__clinitBody();
+    if jexc != 0 { TouchButtonAndroidResources__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButtonAndroidResources__clinitBody() -> i64 {
     Init__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -75,7 +82,7 @@ recursive fn TouchButtonAndroidResources__m_init_0(this: i64) -> i64 {
             let jcond_N70583: i64 = jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
             if jt(jcond_N70583) {
-                jm_addResource_2__hSO(l_resourceUtil, jgetf_HINT(jr_aget(l_RESOURCE_STRING_ARRAY, 2)), Integer__s_valueOf_1__hI(jgetf_ouya_o(jgetf_raw(l_androidResources))));
+                jm_addResource_2__hSO(l_resourceUtil, jgetf_HINT(jr_aget(l_RESOURCE_STRING_ARRAY, 2)), Integer__s_valueOf_1__hI__xint(jgetf_ouya_o(jgetf_raw(l_androidResources))));
                 if jexc != 0 { return 0; }
             }
         } else {
@@ -100,14 +107,14 @@ recursive fn TouchButtonAndroidResources__m_init_0(this: i64) -> i64 {
         }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N70748 = true;
+            var jfirst_N70749 = true;
             loop {
-                if !jfirst_N70748 {
+                if !jfirst_N70749 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70748 = false;
-                let jcond_N70867: i64 = jb(l_index < jr_alen(l_RESOURCE_ARRAY)); if jexc != 0 || !jt(jcond_N70867) { break; }
-            jm_addResource_2__hSO(l_resourceUtil, jgetf_RESOURCE(jr_aget(l_RESOURCE_STRING_ARRAY, l_index)), Integer__s_valueOf_1__hI(jr_aget(l_RESOURCE_ARRAY, l_index)));
+                jfirst_N70749 = false;
+                let jcond_N70869: i64 = jb(l_index < jr_alen(l_RESOURCE_ARRAY)); if jexc != 0 || !jt(jcond_N70869) { break; }
+            jm_addResource_2__hSO(l_resourceUtil, jgetf_RESOURCE(jr_aget(l_RESOURCE_STRING_ARRAY, l_index)), Integer__s_valueOf_1__hI__xint(jr_aget(l_RESOURCE_ARRAY, l_index)));
             if jexc != 0 { break; }
             }
         }

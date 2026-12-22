@@ -19,8 +19,15 @@
 // jfield BufferedLineReader tmpIn
 var BufferedLineReader__sinit: i64 = 0;
 recursive fn BufferedLineReader__clinit() -> i64 {
-    if jexc != 0 || BufferedLineReader__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BufferedLineReader__sinit == 2 { return jr_noClassDef("BufferedLineReader"); }
+    if BufferedLineReader__sinit != 0 { return 0; }
     BufferedLineReader__sinit = 1;
+    BufferedLineReader__clinitBody();
+    if jexc != 0 { BufferedLineReader__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BufferedLineReader__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

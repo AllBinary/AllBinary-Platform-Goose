@@ -19,8 +19,15 @@
 // jfield InsertTemplateCustomizerTransformInfoObjectConfig logUtil
 var InsertTemplateCustomizerTransformInfoObjectConfig__sinit: i64 = 0;
 recursive fn InsertTemplateCustomizerTransformInfoObjectConfig__clinit() -> i64 {
-    if jexc != 0 || InsertTemplateCustomizerTransformInfoObjectConfig__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InsertTemplateCustomizerTransformInfoObjectConfig__sinit == 2 { return jr_noClassDef("InsertTemplateCustomizerTransformInfoObjectConfig"); }
+    if InsertTemplateCustomizerTransformInfoObjectConfig__sinit != 0 { return 0; }
     InsertTemplateCustomizerTransformInfoObjectConfig__sinit = 1;
+    InsertTemplateCustomizerTransformInfoObjectConfig__clinitBody();
+    if jexc != 0 { InsertTemplateCustomizerTransformInfoObjectConfig__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InsertTemplateCustomizerTransformInfoObjectConfig__clinitBody() -> i64 {
     NoTemplateTransformInfoObjectConfig__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield BasicGameDemoPaintable mainDemoStatePaintable ownershipPaintable helpPaintableInterface currentStatePaintable
 var BasicGameDemoPaintable__sinit: i64 = 0;
 recursive fn BasicGameDemoPaintable__clinit() -> i64 {
-    if jexc != 0 || BasicGameDemoPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicGameDemoPaintable__sinit == 2 { return jr_noClassDef("BasicGameDemoPaintable"); }
+    if BasicGameDemoPaintable__sinit != 0 { return 0; }
     BasicGameDemoPaintable__sinit = 1;
+    BasicGameDemoPaintable__clinitBody();
+    if jexc != 0 { BasicGameDemoPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicGameDemoPaintable__clinitBody() -> i64 {
     StatePaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

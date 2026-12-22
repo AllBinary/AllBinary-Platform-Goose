@@ -19,8 +19,15 @@
 // jfield BasicEmail email
 var BasicEmail__sinit: i64 = 0;
 recursive fn BasicEmail__clinit() -> i64 {
-    if jexc != 0 || BasicEmail__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicEmail__sinit == 2 { return jr_noClassDef("BasicEmail"); }
+    if BasicEmail__sinit != 0 { return 0; }
     BasicEmail__sinit = 1;
+    BasicEmail__clinitBody();
+    if jexc != 0 { BasicEmail__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicEmail__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield StoreEmailInfo logUtil storeFrontInterface
 var StoreEmailInfo__sinit: i64 = 0;
 recursive fn StoreEmailInfo__clinit() -> i64 {
-    if jexc != 0 || StoreEmailInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreEmailInfo__sinit == 2 { return jr_noClassDef("StoreEmailInfo"); }
+    if StoreEmailInfo__sinit != 0 { return 0; }
     StoreEmailInfo__sinit = 1;
+    StoreEmailInfo__clinitBody();
+    if jexc != 0 { StoreEmailInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreEmailInfo__clinitBody() -> i64 {
     BasicEmailInfo__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield BasketView logUtil request
 var BasketView__sinit: i64 = 0;
 recursive fn BasketView__clinit() -> i64 {
-    if jexc != 0 || BasketView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasketView__sinit == 2 { return jr_noClassDef("BasketView"); }
+    if BasketView__sinit != 0 { return 0; }
     BasketView__sinit = 1;
+    BasketView__clinitBody();
+    if jexc != 0 { BasketView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasketView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -88,15 +95,15 @@ recursive fn BasketView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
                     if jexc != 0 { break; }
                     var l_numberInBasket: i64 = jm_toString_0(jm_getNumberOf_1__hS(l_basketInterface, l_product));
                     if jexc != 0 { break; }
-                    jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket));
+                    jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket));
                     if jexc != 0 { break; }
                     var l_itemPrice: i64 = jm_getPrice_0(l_itemInterface);
                     if jexc != 0 { break; }
                     var l_itemTotal: i64 = Money__new_1(l_itemPrice);
                     if jexc != 0 { break; }
-                    jm_multiply_1__hI(l_itemTotal, jm_intValue_0(jm_getNumberOf_1__hS(l_basketInterface, l_product)));
+                    jm_multiply_1__hI__xint(l_itemTotal, jm_intValue_0(jm_getNumberOf_1__hS(l_basketInterface, l_product)));
                     if jexc != 0 { break; }
-                    jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0(l_itemTotal)));
+                    jm_appendChild_1__hO(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0(l_itemTotal)));
                     if jexc != 0 { break; }
                     jm_appendChild_1__hO(l_basketNode, l_node);
                     if jexc != 0 { break; }
@@ -138,9 +145,9 @@ recursive fn BasketView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N78159: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78162: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78159) {
+            if jt(jcond_N78162) {
                 jm_put_4__hSOSO(BasketView__uget_logUtil(this), jgetf_FAILURE(BasketView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -167,9 +174,9 @@ recursive fn BasketView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N78517: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N78520: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N78517) {
+            if jt(jcond_N78520) {
                 jm_put_4__hSOSO(BasketView__uget_logUtil(this), jgetf_EXCEPTION(BasketView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

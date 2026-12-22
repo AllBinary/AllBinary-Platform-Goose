@@ -22,8 +22,15 @@ var RTSLayerUtil__sv_instance: i64 = 0;
 recursive fn RTSLayerUtil__sget_instance() -> i64 { RTSLayerUtil__clinit(); return RTSLayerUtil__sv_instance; }
 recursive fn RTSLayerUtil__sset_instance(v: i64) -> i64 { RTSLayerUtil__clinit(); if jexc != 0 { return 0; } RTSLayerUtil__sv_instance = v; return v; }
 recursive fn RTSLayerUtil__clinit() -> i64 {
-    if jexc != 0 || RTSLayerUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RTSLayerUtil__sinit == 2 { return jr_noClassDef("RTSLayerUtil"); }
+    if RTSLayerUtil__sinit != 0 { return 0; }
     RTSLayerUtil__sinit = 1;
+    RTSLayerUtil__clinitBody();
+    if jexc != 0 { RTSLayerUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RTSLayerUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = RTSLayerUtil__new_0(); if jexc != 0 { return 0; } RTSLayerUtil__sv_instance = jv; }
@@ -87,9 +94,9 @@ recursive fn RTSLayerUtil__m_downgrade_1__pO(this: i64, p_rtsLayer: i64) -> i64 
         var l_partInterface: i64 = 0;
         if true {
             var l_index: i64 = l_size;
-            var jfirst_N80915 = true;
+            var jfirst_N80937 = true;
             loop {
-                jfirst_N80915 = false;
+                jfirst_N80937 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jasg(l_partInterface, jr_aget(l_partInterfaceArray, l_index));
             if jexc != 0 { break; }
@@ -114,9 +121,9 @@ recursive fn RTSLayerUtil__m_upgrade_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
         var l_partInterface: i64 = 0;
         if true {
             var l_index: i64 = l_size;
-            var jfirst_N81435 = true;
+            var jfirst_N81457 = true;
             loop {
-                jfirst_N81435 = false;
+                jfirst_N81457 = false;
                 if !jt(jb(jr_predec(l_index) >= 0)) { break; }
             jasg(l_partInterface, jr_aget(l_partInterfaceArray, l_index));
             if jexc != 0 { break; }
@@ -157,12 +164,12 @@ recursive fn RTSLayerUtil__m_getCost_1__pO(this: i64, p_rtsLayer: i64) -> i64 {
         var l_weaponProperties: i64 = 0;
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N82444 = true;
+            var jfirst_N82466 = true;
             loop {
-                if !jfirst_N82444 {
+                if !jfirst_N82466 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N82444 = false;
+                jfirst_N82466 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jasg(l_partInterface, jr_aget(l_partInterfaceArray, l_index));
             if jexc != 0 { break; }
@@ -190,12 +197,12 @@ recursive fn RTSLayerUtil__m_getDowngradeCost_1__pO(this: i64, p_rtsLayer: i64) 
         var l_currentWeaponCost: i64 = 0;
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N82989 = true;
+            var jfirst_N83011 = true;
             loop {
-                if !jfirst_N82989 {
+                if !jfirst_N83011 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N82989 = false;
+                jfirst_N83011 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jasg(l_partInterface, jr_aget(l_partInterfaceArray, l_index));
             if jexc != 0 { break; }
@@ -230,12 +237,12 @@ recursive fn RTSLayerUtil__m_getUpgradeCost_1__pO(this: i64, p_rtsLayer: i64) ->
         var l_currentWeaponCost: i64 = 0;
         if true {
             var l_index: i64 = ji(l_size - 1);
-            var jfirst_N83860 = true;
+            var jfirst_N83882 = true;
             loop {
-                if !jfirst_N83860 {
+                if !jfirst_N83882 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N83860 = false;
+                jfirst_N83882 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jasg(l_partInterface, jr_aget(l_partInterfaceArray, l_index));
             if jexc != 0 { break; }
@@ -261,12 +268,12 @@ recursive fn RTSLayerUtil__m_destroyAndClear_1__pO(this: i64, p_list: i64) -> i6
         if true {
             var l_index: i64 = ji(jm_size_0(l_list) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N84457 = true;
+            var jfirst_N84479 = true;
             loop {
-                if !jfirst_N84457 {
+                if !jfirst_N84479 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N84457 = false;
+                jfirst_N84479 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jasg(l_rtsLayer, jm_get_1__hI(l_list, l_index));
             if jexc != 0 { break; }

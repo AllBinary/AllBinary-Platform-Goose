@@ -19,8 +19,15 @@
 // jabstract GameKeyEventSourceInterface getSourceId_0
 var GameKeyEventSourceInterface__sinit: i64 = 0;
 recursive fn GameKeyEventSourceInterface__clinit() -> i64 {
-    if jexc != 0 || GameKeyEventSourceInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameKeyEventSourceInterface__sinit == 2 { return jr_noClassDef("GameKeyEventSourceInterface"); }
+    if GameKeyEventSourceInterface__sinit != 0 { return 0; }
     GameKeyEventSourceInterface__sinit = 1;
+    GameKeyEventSourceInterface__clinitBody();
+    if jexc != 0 { GameKeyEventSourceInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameKeyEventSourceInterface__clinitBody() -> i64 {
     return 0;
 }
 

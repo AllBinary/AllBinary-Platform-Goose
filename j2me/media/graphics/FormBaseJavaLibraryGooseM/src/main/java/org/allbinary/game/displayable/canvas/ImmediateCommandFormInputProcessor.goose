@@ -19,8 +19,15 @@
 // jfield ImmediateCommandFormInputProcessor timeHelper gameCommandCanvas
 var ImmediateCommandFormInputProcessor__sinit: i64 = 0;
 recursive fn ImmediateCommandFormInputProcessor__clinit() -> i64 {
-    if jexc != 0 || ImmediateCommandFormInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImmediateCommandFormInputProcessor__sinit == 2 { return jr_noClassDef("ImmediateCommandFormInputProcessor"); }
+    if ImmediateCommandFormInputProcessor__sinit != 0 { return 0; }
     ImmediateCommandFormInputProcessor__sinit = 1;
+    ImmediateCommandFormInputProcessor__clinitBody();
+    if jexc != 0 { ImmediateCommandFormInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImmediateCommandFormInputProcessor__clinitBody() -> i64 {
     CommandFormInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -57,9 +64,9 @@ recursive fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(thi
         loop {
             CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent);
             if jexc != 0 { break; }
-            let jcond_N80633: i64 = jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this));
+            let jcond_N80655: i64 = jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this));
             if jexc != 0 { break; }
-            if jt(jcond_N80633) {
+            if jt(jcond_N80655) {
                 jm_processInputList_0(this);
                 if jexc != 0 { break; }
                 jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
@@ -82,9 +89,9 @@ recursive fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this
         loop {
             CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent);
             if jexc != 0 { break; }
-            let jcond_N80966: i64 = jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this));
+            let jcond_N80988: i64 = jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this));
             if jexc != 0 { break; }
-            if jt(jcond_N80966) {
+            if jt(jcond_N80988) {
                 jm_processInputList_0(this);
                 if jexc != 0 { break; }
                 jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
@@ -107,9 +114,9 @@ recursive fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this: 
         loop {
             CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent);
             if jexc != 0 { break; }
-            let jcond_N81299: i64 = jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this));
+            let jcond_N81321: i64 = jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this));
             if jexc != 0 { break; }
-            if jt(jcond_N81299) {
+            if jt(jcond_N81321) {
                 jm_processInputList_0(this);
                 if jexc != 0 { break; }
                 jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
@@ -132,9 +139,9 @@ recursive fn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(th
         loop {
             CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent);
             if jexc != 0 { break; }
-            let jcond_N81632: i64 = jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this));
+            let jcond_N81654: i64 = jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this));
             if jexc != 0 { break; }
-            if jt(jcond_N81632) {
+            if jt(jcond_N81654) {
                 jm_processInputList_0(this);
                 if jexc != 0 { break; }
                 jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));

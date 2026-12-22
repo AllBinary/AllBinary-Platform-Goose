@@ -18,8 +18,15 @@
 // jclass CssPropertyValidationFactory extends Object
 var CssPropertyValidationFactory__sinit: i64 = 0;
 recursive fn CssPropertyValidationFactory__clinit() -> i64 {
-    if jexc != 0 || CssPropertyValidationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CssPropertyValidationFactory__sinit == 2 { return jr_noClassDef("CssPropertyValidationFactory"); }
+    if CssPropertyValidationFactory__sinit != 0 { return 0; }
     CssPropertyValidationFactory__sinit = 1;
+    CssPropertyValidationFactory__clinitBody();
+    if jexc != 0 { CssPropertyValidationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CssPropertyValidationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

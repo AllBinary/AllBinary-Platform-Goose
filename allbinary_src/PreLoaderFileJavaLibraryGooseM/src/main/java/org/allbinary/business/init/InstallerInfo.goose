@@ -37,8 +37,15 @@ var InstallerInfo__sv_hasRead: i64 = 0;
 recursive fn InstallerInfo__sget_hasRead() -> i64 { InstallerInfo__clinit(); return InstallerInfo__sv_hasRead; }
 recursive fn InstallerInfo__sset_hasRead(v: i64) -> i64 { InstallerInfo__clinit(); if jexc != 0 { return 0; } InstallerInfo__sv_hasRead = v; return v; }
 recursive fn InstallerInfo__clinit() -> i64 {
-    if jexc != 0 || InstallerInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InstallerInfo__sinit == 2 { return jr_noClassDef("InstallerInfo"); }
+    if InstallerInfo__sinit != 0 { return 0; }
     InstallerInfo__sinit = 1;
+    InstallerInfo__clinitBody();
+    if jexc != 0 { InstallerInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InstallerInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = InstallerInfo__new_0(); if jexc != 0 { return 0; } InstallerInfo__sv_instance = jv; }
@@ -217,7 +224,7 @@ recursive fn InstallerInfo__m_isValid_2__pSS(this: i64, p_userName: i64, p_passw
     var l_password: i64 = p_password;
         jm_updateIfNeeded_0(this);
         if jexc != 0 { return 0; }
-        let jcond_N75248: i64 = jb(((jt(jb(InstallerInfo__uget_userName(this) != 0)) && jt(jb(jm_compareTo_1__hS(InstallerInfo__uget_userName(this), l_userName) == 0))) && jt(jb(InstallerInfo__uget_password(this) != 0))) && jt(jb(jm_compareTo_1__hS(InstallerInfo__uget_password(this), l_password) == 0)));
+        let jcond_N75248: i64 = jb(((jt(jb(InstallerInfo__uget_userName(this) != 0)) && jt(jb(jm_compareTo_1__hS__xString(InstallerInfo__uget_userName(this), l_userName) == 0))) && jt(jb(InstallerInfo__uget_password(this) != 0))) && jt(jb(jm_compareTo_1__hS__xString(InstallerInfo__uget_password(this), l_password) == 0)));
         if jexc != 0 { return 0; }
         if jt(jcond_N75248) {
             return 1;

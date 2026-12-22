@@ -21,8 +21,15 @@ var NullClip__sv_NULL_CONTROL: i64 = 0;
 recursive fn NullClip__sget_NULL_CONTROL() -> i64 { NullClip__clinit(); return NullClip__sv_NULL_CONTROL; }
 recursive fn NullClip__sset_NULL_CONTROL(v: i64) -> i64 { NullClip__clinit(); if jexc != 0 { return 0; } NullClip__sv_NULL_CONTROL = v; return v; }
 recursive fn NullClip__clinit() -> i64 {
-    if jexc != 0 || NullClip__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullClip__sinit == 2 { return jr_noClassDef("NullClip"); }
+    if NullClip__sinit != 0 { return 0; }
     NullClip__sinit = 1;
+    NullClip__clinitBody();
+    if jexc != 0 { NullClip__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullClip__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullJ2SEControl__new_1(jgetf_MUTE(BooleanControl__sget_Type())); if jexc != 0 { return 0; } NullClip__sv_NULL_CONTROL = jv; }

@@ -19,8 +19,15 @@
 // jfield UserHelper logUtil hashMap pageContext request path portion
 var UserHelper__sinit: i64 = 0;
 recursive fn UserHelper__clinit() -> i64 {
-    if jexc != 0 || UserHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UserHelper__sinit == 2 { return jr_noClassDef("UserHelper"); }
+    if UserHelper__sinit != 0 { return 0; }
     UserHelper__sinit = 1;
+    UserHelper__clinitBody();
+    if jexc != 0 { UserHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UserHelper__clinitBody() -> i64 {
     Table__clinit();
     if jexc != 0 { return 0; }
     return 0;

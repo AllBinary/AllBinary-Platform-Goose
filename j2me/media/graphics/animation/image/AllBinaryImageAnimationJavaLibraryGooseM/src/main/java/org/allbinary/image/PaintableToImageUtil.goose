@@ -21,8 +21,15 @@ var PaintableToImageUtil__sv_instance: i64 = 0;
 recursive fn PaintableToImageUtil__sget_instance() -> i64 { PaintableToImageUtil__clinit(); return PaintableToImageUtil__sv_instance; }
 recursive fn PaintableToImageUtil__sset_instance(v: i64) -> i64 { PaintableToImageUtil__clinit(); if jexc != 0 { return 0; } PaintableToImageUtil__sv_instance = v; return v; }
 recursive fn PaintableToImageUtil__clinit() -> i64 {
-    if jexc != 0 || PaintableToImageUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaintableToImageUtil__sinit == 2 { return jr_noClassDef("PaintableToImageUtil"); }
+    if PaintableToImageUtil__sinit != 0 { return 0; }
     PaintableToImageUtil__sinit = 1;
+    PaintableToImageUtil__clinitBody();
+    if jexc != 0 { PaintableToImageUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaintableToImageUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PaintableToImageUtil__new_0(); if jexc != 0 { return 0; } PaintableToImageUtil__sv_instance = jv; }

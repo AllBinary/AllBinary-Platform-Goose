@@ -18,8 +18,15 @@
 // jclass TerrainEventFactory extends Object implements AllBinaryEventObjectFactoryInterface
 var TerrainEventFactory__sinit: i64 = 0;
 recursive fn TerrainEventFactory__clinit() -> i64 {
-    if jexc != 0 || TerrainEventFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TerrainEventFactory__sinit == 2 { return jr_noClassDef("TerrainEventFactory"); }
+    if TerrainEventFactory__sinit != 0 { return 0; }
     TerrainEventFactory__sinit = 1;
+    TerrainEventFactory__clinitBody();
+    if jexc != 0 { TerrainEventFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TerrainEventFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

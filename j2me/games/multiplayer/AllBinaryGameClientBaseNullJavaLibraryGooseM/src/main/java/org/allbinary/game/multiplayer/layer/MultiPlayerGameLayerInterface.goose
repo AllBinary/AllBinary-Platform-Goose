@@ -19,8 +19,15 @@
 // jabstract MultiPlayerGameLayerInterface getMultiplayerBehavior_0
 var MultiPlayerGameLayerInterface__sinit: i64 = 0;
 recursive fn MultiPlayerGameLayerInterface__clinit() -> i64 {
-    if jexc != 0 || MultiPlayerGameLayerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MultiPlayerGameLayerInterface__sinit == 2 { return jr_noClassDef("MultiPlayerGameLayerInterface"); }
+    if MultiPlayerGameLayerInterface__sinit != 0 { return 0; }
     MultiPlayerGameLayerInterface__sinit = 1;
+    MultiPlayerGameLayerInterface__clinitBody();
+    if jexc != 0 { MultiPlayerGameLayerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MultiPlayerGameLayerInterface__clinitBody() -> i64 {
     return 0;
 }
 

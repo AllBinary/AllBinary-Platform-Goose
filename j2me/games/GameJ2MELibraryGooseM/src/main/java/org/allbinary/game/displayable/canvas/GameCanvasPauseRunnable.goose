@@ -19,8 +19,15 @@
 // jfield GameCanvasPauseRunnable logUtil allBinaryGameCanvas
 var GameCanvasPauseRunnable__sinit: i64 = 0;
 recursive fn GameCanvasPauseRunnable__clinit() -> i64 {
-    if jexc != 0 || GameCanvasPauseRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameCanvasPauseRunnable__sinit == 2 { return jr_noClassDef("GameCanvasPauseRunnable"); }
+    if GameCanvasPauseRunnable__sinit != 0 { return 0; }
     GameCanvasPauseRunnable__sinit = 1;
+    GameCanvasPauseRunnable__clinitBody();
+    if jexc != 0 { GameCanvasPauseRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameCanvasPauseRunnable__clinitBody() -> i64 {
     GameRunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;

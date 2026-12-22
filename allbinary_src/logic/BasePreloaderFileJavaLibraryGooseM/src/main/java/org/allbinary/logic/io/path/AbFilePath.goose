@@ -18,8 +18,15 @@
 // jclass AbFilePath extends AbPath
 var AbFilePath__sinit: i64 = 0;
 recursive fn AbFilePath__clinit() -> i64 {
-    if jexc != 0 || AbFilePath__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbFilePath__sinit == 2 { return jr_noClassDef("AbFilePath"); }
+    if AbFilePath__sinit != 0 { return 0; }
     AbFilePath__sinit = 1;
+    AbFilePath__clinitBody();
+    if jexc != 0 { AbFilePath__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbFilePath__clinitBody() -> i64 {
     AbPath__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -5,8 +5,15 @@
 // jfield FillAnimation pixelBuffer width height
 var FillAnimation__sinit: i64 = 0;
 recursive fn FillAnimation__clinit() -> i64 {
-    if jexc != 0 || FillAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FillAnimation__sinit == 2 { return jr_noClassDef("FillAnimation"); }
+    if FillAnimation__sinit != 0 { return 0; }
     FillAnimation__sinit = 1;
+    FillAnimation__clinitBody();
+    if jexc != 0 { FillAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FillAnimation__clinitBody() -> i64 {
     IndexedAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

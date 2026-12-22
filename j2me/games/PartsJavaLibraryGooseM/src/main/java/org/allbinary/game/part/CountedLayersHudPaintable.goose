@@ -22,8 +22,15 @@ var CountedLayersHudPaintable__sv_XXStringWidth: i64 = 0;
 recursive fn CountedLayersHudPaintable__sget_XXStringWidth() -> i64 { CountedLayersHudPaintable__clinit(); return CountedLayersHudPaintable__sv_XXStringWidth; }
 recursive fn CountedLayersHudPaintable__sset_XXStringWidth(v: i64) -> i64 { CountedLayersHudPaintable__clinit(); if jexc != 0 { return 0; } CountedLayersHudPaintable__sv_XXStringWidth = v; return v; }
 recursive fn CountedLayersHudPaintable__clinit() -> i64 {
-    if jexc != 0 || CountedLayersHudPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CountedLayersHudPaintable__sinit == 2 { return jr_noClassDef("CountedLayersHudPaintable"); }
+    if CountedLayersHudPaintable__sinit != 0 { return 0; }
     CountedLayersHudPaintable__sinit = 1;
+    CountedLayersHudPaintable__clinitBody();
+    if jexc != 0 { CountedLayersHudPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CountedLayersHudPaintable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     CountedLayersHudPaintable__sv_XXStringWidth = 0;

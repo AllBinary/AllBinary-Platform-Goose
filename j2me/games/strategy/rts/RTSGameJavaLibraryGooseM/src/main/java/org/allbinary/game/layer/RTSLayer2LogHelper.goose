@@ -21,8 +21,15 @@ var RTSLayer2LogHelper__sv_instance: i64 = 0;
 recursive fn RTSLayer2LogHelper__sget_instance() -> i64 { RTSLayer2LogHelper__clinit(); return RTSLayer2LogHelper__sv_instance; }
 recursive fn RTSLayer2LogHelper__sset_instance(v: i64) -> i64 { RTSLayer2LogHelper__clinit(); if jexc != 0 { return 0; } RTSLayer2LogHelper__sv_instance = v; return v; }
 recursive fn RTSLayer2LogHelper__clinit() -> i64 {
-    if jexc != 0 || RTSLayer2LogHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RTSLayer2LogHelper__sinit == 2 { return jr_noClassDef("RTSLayer2LogHelper"); }
+    if RTSLayer2LogHelper__sinit != 0 { return 0; }
     RTSLayer2LogHelper__sinit = 1;
+    RTSLayer2LogHelper__clinitBody();
+    if jexc != 0 { RTSLayer2LogHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RTSLayer2LogHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = RTSLayer2LogHelper__new_0(); if jexc != 0 { return 0; } RTSLayer2LogHelper__sv_instance = jv; }

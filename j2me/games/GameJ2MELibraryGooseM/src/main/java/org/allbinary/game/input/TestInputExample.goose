@@ -19,8 +19,15 @@
 // jfield TestInputExample testValue
 var TestInputExample__sinit: i64 = 0;
 recursive fn TestInputExample__clinit() -> i64 {
-    if jexc != 0 || TestInputExample__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TestInputExample__sinit == 2 { return jr_noClassDef("TestInputExample"); }
+    if TestInputExample__sinit != 0 { return 0; }
     TestInputExample__sinit = 1;
+    TestInputExample__clinitBody();
+    if jexc != 0 { TestInputExample__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TestInputExample__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield RemoveActionScriptItemJPanel logUtil genericProfileActionJPanel profileActionScriptConditionInterface removeJButton
 var RemoveActionScriptItemJPanel__sinit: i64 = 0;
 recursive fn RemoveActionScriptItemJPanel__clinit() -> i64 {
-    if jexc != 0 || RemoveActionScriptItemJPanel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RemoveActionScriptItemJPanel__sinit == 2 { return jr_noClassDef("RemoveActionScriptItemJPanel"); }
+    if RemoveActionScriptItemJPanel__sinit != 0 { return 0; }
     RemoveActionScriptItemJPanel__sinit = 1;
+    RemoveActionScriptItemJPanel__clinitBody();
+    if jexc != 0 { RemoveActionScriptItemJPanel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RemoveActionScriptItemJPanel__clinitBody() -> i64 {
     Panel__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -62,7 +69,7 @@ recursive fn RemoveActionScriptItemJPanel__m_initComponents_0(this: i64) -> i64 
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(RemoveActionScriptItemJPanel__uget_removeJButton(this), RemoveActionScriptItemJPanel_1__new_1(this));
         if jexc != 0 { return 0; }
-        RemoveActionScriptItemJPanel__u_add_1__hO(this, RemoveActionScriptItemJPanel__uget_removeJButton(this));
+        RemoveActionScriptItemJPanel__u_add_1__hO__xComponent(this, RemoveActionScriptItemJPanel__uget_removeJButton(this));
         if jexc != 0 { return 0; }
     return 0;
 }

@@ -18,8 +18,15 @@
 // jclass SpecialFireGameInputProcessor extends SpecialGameInputProcessor
 var SpecialFireGameInputProcessor__sinit: i64 = 0;
 recursive fn SpecialFireGameInputProcessor__clinit() -> i64 {
-    if jexc != 0 || SpecialFireGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialFireGameInputProcessor__sinit == 2 { return jr_noClassDef("SpecialFireGameInputProcessor"); }
+    if SpecialFireGameInputProcessor__sinit != 0 { return 0; }
     SpecialFireGameInputProcessor__sinit = 1;
+    SpecialFireGameInputProcessor__clinitBody();
+    if jexc != 0 { SpecialFireGameInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialFireGameInputProcessor__clinitBody() -> i64 {
     SpecialGameInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

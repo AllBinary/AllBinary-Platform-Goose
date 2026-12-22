@@ -19,8 +19,15 @@
 // jfield SimpleTransform xsltFilePath dataFilePath
 var SimpleTransform__sinit: i64 = 0;
 recursive fn SimpleTransform__clinit() -> i64 {
-    if jexc != 0 || SimpleTransform__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SimpleTransform__sinit == 2 { return jr_noClassDef("SimpleTransform"); }
+    if SimpleTransform__sinit != 0 { return 0; }
     SimpleTransform__sinit = 1;
+    SimpleTransform__clinitBody();
+    if jexc != 0 { SimpleTransform__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SimpleTransform__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -52,9 +59,9 @@ recursive fn SimpleTransform__m_transform_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_inputStream: i64 = AbFileLocalInputStream__new_1(AbFile__s_createAbFileFromAbPath_1__hO(SimpleTransform__uget_xsltFilePath(this)));
         if jexc != 0 { return 0; }
-        var l_document: i64 = DomDocumentHelper__s_create_1__hO(AbFileLocalInputStream__new_1(AbFile__s_createAbFileFromAbPath_1__hO(SimpleTransform__uget_dataFilePath(this))));
+        var l_document: i64 = DomDocumentHelper__s_create_1__hO__xInputStream(AbFileLocalInputStream__new_1(AbFile__s_createAbFileFromAbPath_1__hO(SimpleTransform__uget_dataFilePath(this))));
         if jexc != 0 { return 0; }
-        var l_result: i64 = jm_translate_2__hOO(XslHelper__s_getInstance_0(), StreamSource__new_1(l_inputStream), StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO(l_document))));
+        var l_result: i64 = jm_translate_2__hOO__xStreamSource_StreamSource(XslHelper__s_getInstance_0(), StreamSource__new_1(l_inputStream), StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO(l_document))));
         if jexc != 0 { return 0; }
         return l_result;
     return 0;

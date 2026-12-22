@@ -19,8 +19,15 @@
 // jfield CustomizersView logUtil commonStrings customizersVector
 var CustomizersView__sinit: i64 = 0;
 recursive fn CustomizersView__clinit() -> i64 {
-    if jexc != 0 || CustomizersView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomizersView__sinit == 2 { return jr_noClassDef("CustomizersView"); }
+    if CustomizersView__sinit != 0 { return 0; }
     CustomizersView__sinit = 1;
+    CustomizersView__clinitBody();
+    if jexc != 0 { CustomizersView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomizersView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -63,18 +70,18 @@ recursive fn CustomizersView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N74498 = true;
+                var jfirst_N74520 = true;
                 loop {
-                    if !jfirst_N74498 {
+                    if !jfirst_N74520 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N74498 = false;
+                    jfirst_N74520 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_viewName: i64 = jm_get_1__hI(CustomizersView__uget_customizersVector(this), l_index);
                 if jexc != 0 { break; }
-                let jcond_N74593: i64 = jb(((jt(jb(jm_indexOf_1__hS(l_viewName, CustomizerTransformInfoData__sget_NAME()) > 0)) && jt(jb(jm_indexOf_1__hS(l_viewName, GLOBALS2__sget_EDIT()) > 0))) && jt(jb(jm_indexOf_1__hS(l_viewName, jgetf_VIEWNAMEKEY(BodyData__s_getInstance_0())) > 0))) && jt(jb(jm_indexOf_1__hS(l_viewName, jgetf_VIEWNAMEKEY(TitleData__s_getInstance_0())) > 0)));
+                let jcond_N74615: i64 = jb(((jt(jb(jm_indexOf_1__hS__xString(l_viewName, CustomizerTransformInfoData__sget_NAME()) > 0)) && jt(jb(jm_indexOf_1__hS__xString(l_viewName, GLOBALS2__sget_EDIT()) > 0))) && jt(jb(jm_indexOf_1__hS__xString(l_viewName, jgetf_VIEWNAMEKEY(BodyData__s_getInstance_0())) > 0))) && jt(jb(jm_indexOf_1__hS__xString(l_viewName, jgetf_VIEWNAMEKEY(TitleData__s_getInstance_0())) > 0)));
                 if jexc != 0 { break; }
-                if jt(jcond_N74593) {
+                if jt(jcond_N74615) {
                     jm_add_1__hS(l_unsortedCustomizerViewVector, l_viewName);
                     if jexc != 0 { break; }
                 }
@@ -87,16 +94,16 @@ recursive fn CustomizersView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N75102 = true;
+                var jfirst_N75128 = true;
                 loop {
-                    if !jfirst_N75102 {
+                    if !jfirst_N75128 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N75102 = false;
-                    let jcond_N75389: i64 = jb(l_index < jr_alen(l_objectArray)); if jexc != 0 || !jt(jcond_N75389) { break; }
+                    jfirst_N75128 = false;
+                    let jcond_N75416: i64 = jb(l_index < jr_alen(l_objectArray)); if jexc != 0 || !jt(jcond_N75416) { break; }
                 var l_viewName: i64 = jr_aget(l_objectArray, l_index);
                 if jexc != 0 { break; }
-                var l_viewNameNode: i64 = ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName, jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this))));
+                var l_viewNameNode: i64 = ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName, jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this))));
                 if jexc != 0 { break; }
                 jm_appendChild_1__hO(l_node, l_viewNameNode);
                 if jexc != 0 { break; }
@@ -109,9 +116,9 @@ recursive fn CustomizersView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N75497: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75524: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75497) {
+            if jt(jcond_N75524) {
                 jm_put_4__hSOSO(CustomizersView__uget_logUtil(this), jgetf_FAILURE(CustomizersView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -137,9 +144,9 @@ recursive fn CustomizersView__m_view_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N75846: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75873: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75846) {
+            if jt(jcond_N75873) {
                 jm_put_4__hSOSO(CustomizersView__uget_logUtil(this), jgetf_EXCEPTION(CustomizersView__uget_commonStrings(this)), this, jr_str("view()"), l_e);
                 if jexc != 0 { return 0; }
             }

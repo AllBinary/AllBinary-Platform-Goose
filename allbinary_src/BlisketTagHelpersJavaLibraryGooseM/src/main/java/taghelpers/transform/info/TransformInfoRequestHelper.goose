@@ -19,8 +19,15 @@
 // jfield TransformInfoRequestHelper logUtil transformInfoInterface
 var TransformInfoRequestHelper__sinit: i64 = 0;
 recursive fn TransformInfoRequestHelper__clinit() -> i64 {
-    if jexc != 0 || TransformInfoRequestHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoRequestHelper__sinit == 2 { return jr_noClassDef("TransformInfoRequestHelper"); }
+    if TransformInfoRequestHelper__sinit != 0 { return 0; }
     TransformInfoRequestHelper__sinit = 1;
+    TransformInfoRequestHelper__clinitBody();
+    if jexc != 0 { TransformInfoRequestHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoRequestHelper__clinitBody() -> i64 {
     ModifyTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

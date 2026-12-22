@@ -19,8 +19,15 @@
 // jfield SaveCapturedImageWorker logUtil commonStrings running capturedImageWorkerResultsEventVector
 var SaveCapturedImageWorker__sinit: i64 = 0;
 recursive fn SaveCapturedImageWorker__clinit() -> i64 {
-    if jexc != 0 || SaveCapturedImageWorker__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SaveCapturedImageWorker__sinit == 2 { return jr_noClassDef("SaveCapturedImageWorker"); }
+    if SaveCapturedImageWorker__sinit != 0 { return 0; }
     SaveCapturedImageWorker__sinit = 1;
+    SaveCapturedImageWorker__clinitBody();
+    if jexc != 0 { SaveCapturedImageWorker__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SaveCapturedImageWorker__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     return 0;

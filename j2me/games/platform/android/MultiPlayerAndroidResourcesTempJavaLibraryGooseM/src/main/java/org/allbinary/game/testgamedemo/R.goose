@@ -11,8 +11,15 @@
 // jclass R extends Object
 var R__sinit: i64 = 0;
 recursive fn R__clinit() -> i64 {
-    if jexc != 0 || R__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if R__sinit == 2 { return jr_noClassDef("R"); }
+    if R__sinit != 0 { return 0; }
     R__sinit = 1;
+    R__clinitBody();
+    if jexc != 0 { R__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn R__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -39,8 +46,15 @@ recursive fn R__new_0() -> i64 {
 // jouter attr R
 var attr__sinit: i64 = 0;
 recursive fn attr__clinit() -> i64 {
-    if jexc != 0 || attr__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if attr__sinit == 2 { return jr_noClassDef("attr"); }
+    if attr__sinit != 0 { return 0; }
     attr__sinit = 1;
+    attr__clinitBody();
+    if jexc != 0 { attr__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn attr__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -73,8 +87,15 @@ var drawable__sv_testgamedemo_wait_256_by_256: i64 = 0;
 recursive fn drawable__sget_testgamedemo_wait_256_by_256() -> i64 { drawable__clinit(); return drawable__sv_testgamedemo_wait_256_by_256; }
 recursive fn drawable__sset_testgamedemo_wait_256_by_256(v: i64) -> i64 { drawable__clinit(); if jexc != 0 { return 0; } drawable__sv_testgamedemo_wait_256_by_256 = v; return v; }
 recursive fn drawable__clinit() -> i64 {
-    if jexc != 0 || drawable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if drawable__sinit == 2 { return jr_noClassDef("drawable"); }
+    if drawable__sinit != 0 { return 0; }
     drawable__sinit = 1;
+    drawable__clinitBody();
+    if jexc != 0 { drawable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn drawable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     drawable__sv_testgamedemo_icon = 0x7f020000;
@@ -121,8 +142,15 @@ var id__sv_testgamedemo_gl: i64 = 0;
 recursive fn id__sget_testgamedemo_gl() -> i64 { id__clinit(); return id__sv_testgamedemo_gl; }
 recursive fn id__sset_testgamedemo_gl(v: i64) -> i64 { id__clinit(); if jexc != 0 { return 0; } id__sv_testgamedemo_gl = v; return v; }
 recursive fn id__clinit() -> i64 {
-    if jexc != 0 || id__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if id__sinit == 2 { return jr_noClassDef("id"); }
+    if id__sinit != 0 { return 0; }
     id__sinit = 1;
+    id__clinitBody();
+    if jexc != 0 { id__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn id__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     id__sv_ad_area_bottom = 0x7f060002;
@@ -164,8 +192,15 @@ var layout__sv_testgamedemo_layout: i64 = 0;
 recursive fn layout__sget_testgamedemo_layout() -> i64 { layout__clinit(); return layout__sv_testgamedemo_layout; }
 recursive fn layout__sset_testgamedemo_layout(v: i64) -> i64 { layout__clinit(); if jexc != 0 { return 0; } layout__sv_testgamedemo_layout = v; return v; }
 recursive fn layout__clinit() -> i64 {
-    if jexc != 0 || layout__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if layout__sinit == 2 { return jr_noClassDef("layout"); }
+    if layout__sinit != 0 { return 0; }
     layout__sinit = 1;
+    layout__clinitBody();
+    if jexc != 0 { layout__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn layout__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     layout__sv_testgamedemo_ad_overlay_layout = 0x7f030000;
@@ -327,8 +362,15 @@ var raw__sv_touch_button_generic_action_arrow_64_by_64: i64 = 0;
 recursive fn raw__sget_touch_button_generic_action_arrow_64_by_64() -> i64 { raw__clinit(); return raw__sv_touch_button_generic_action_arrow_64_by_64; }
 recursive fn raw__sset_touch_button_generic_action_arrow_64_by_64(v: i64) -> i64 { raw__clinit(); if jexc != 0 { return 0; } raw__sv_touch_button_generic_action_arrow_64_by_64 = v; return v; }
 recursive fn raw__clinit() -> i64 {
-    if jexc != 0 || raw__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if raw__sinit == 2 { return jr_noClassDef("raw"); }
+    if raw__sinit != 0 { return 0; }
     raw__sinit = 1;
+    raw__clinitBody();
+    if jexc != 0 { raw__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn raw__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     raw__sv_error = 0x7f040000;
@@ -405,8 +447,15 @@ var string__sv_testgamedemo_app_name: i64 = 0;
 recursive fn string__sget_testgamedemo_app_name() -> i64 { string__clinit(); return string__sv_testgamedemo_app_name; }
 recursive fn string__sset_testgamedemo_app_name(v: i64) -> i64 { string__clinit(); if jexc != 0 { return 0; } string__sv_testgamedemo_app_name = v; return v; }
 recursive fn string__clinit() -> i64 {
-    if jexc != 0 || string__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if string__sinit == 2 { return jr_noClassDef("string"); }
+    if string__sinit != 0 { return 0; }
     string__sinit = 1;
+    string__clinitBody();
+    if jexc != 0 { string__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn string__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     string__sv_progressbar_in_title_string = 0x7f050001;

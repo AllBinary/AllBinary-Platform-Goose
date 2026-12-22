@@ -21,8 +21,15 @@ var InGameMenuBehavior__sv_instanceC: i64 = 0;
 recursive fn InGameMenuBehavior__sget_instanceC() -> i64 { InGameMenuBehavior__clinit(); return InGameMenuBehavior__sv_instanceC; }
 recursive fn InGameMenuBehavior__sset_instanceC(v: i64) -> i64 { InGameMenuBehavior__clinit(); if jexc != 0 { return 0; } InGameMenuBehavior__sv_instanceC = v; return v; }
 recursive fn InGameMenuBehavior__clinit() -> i64 {
-    if jexc != 0 || InGameMenuBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InGameMenuBehavior__sinit == 2 { return jr_noClassDef("InGameMenuBehavior"); }
+    if InGameMenuBehavior__sinit != 0 { return 0; }
     InGameMenuBehavior__sinit = 1;
+    InGameMenuBehavior__clinitBody();
+    if jexc != 0 { InGameMenuBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InGameMenuBehavior__clinitBody() -> i64 {
     BaseMenuBehavior__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = InGameMenuBehavior__new_0(); if jexc != 0 { return 0; } InGameMenuBehavior__sv_instanceC = jv; }

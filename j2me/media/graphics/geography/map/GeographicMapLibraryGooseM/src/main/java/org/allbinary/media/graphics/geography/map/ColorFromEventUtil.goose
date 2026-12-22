@@ -22,8 +22,15 @@ var ColorFromEventUtil__sv_instance: i64 = 0;
 recursive fn ColorFromEventUtil__sget_instance() -> i64 { ColorFromEventUtil__clinit(); return ColorFromEventUtil__sv_instance; }
 recursive fn ColorFromEventUtil__sset_instance(v: i64) -> i64 { ColorFromEventUtil__clinit(); if jexc != 0 { return 0; } ColorFromEventUtil__sv_instance = v; return v; }
 recursive fn ColorFromEventUtil__clinit() -> i64 {
-    if jexc != 0 || ColorFromEventUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ColorFromEventUtil__sinit == 2 { return jr_noClassDef("ColorFromEventUtil"); }
+    if ColorFromEventUtil__sinit != 0 { return 0; }
     ColorFromEventUtil__sinit = 1;
+    ColorFromEventUtil__clinitBody();
+    if jexc != 0 { ColorFromEventUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ColorFromEventUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ColorFromEventUtil__new_0(); if jexc != 0 { return 0; } ColorFromEventUtil__sv_instance = jv; }

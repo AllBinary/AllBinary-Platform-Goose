@@ -19,8 +19,15 @@
 // jfield BasketHelperFactory logUtil
 var BasketHelperFactory__sinit: i64 = 0;
 recursive fn BasketHelperFactory__clinit() -> i64 {
-    if jexc != 0 || BasketHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasketHelperFactory__sinit == 2 { return jr_noClassDef("BasketHelperFactory"); }
+    if BasketHelperFactory__sinit != 0 { return 0; }
     BasketHelperFactory__sinit = 1;
+    BasketHelperFactory__clinitBody();
+    if jexc != 0 { BasketHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasketHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

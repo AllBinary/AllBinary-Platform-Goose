@@ -18,8 +18,15 @@
 // jclass OpenGLVUtilBase extends Object
 var OpenGLVUtilBase__sinit: i64 = 0;
 recursive fn OpenGLVUtilBase__clinit() -> i64 {
-    if jexc != 0 || OpenGLVUtilBase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLVUtilBase__sinit == 2 { return jr_noClassDef("OpenGLVUtilBase"); }
+    if OpenGLVUtilBase__sinit != 0 { return 0; }
     OpenGLVUtilBase__sinit = 1;
+    OpenGLVUtilBase__clinitBody();
+    if jexc != 0 { OpenGLVUtilBase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLVUtilBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

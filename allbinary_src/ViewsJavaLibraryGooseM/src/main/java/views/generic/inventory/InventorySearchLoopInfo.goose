@@ -19,8 +19,15 @@
 // jfield InventorySearchLoopInfo lastPage currentPage numberOfResultsOnCurrentPage numberOfResults CURRENT NUM LAST
 var InventorySearchLoopInfo__sinit: i64 = 0;
 recursive fn InventorySearchLoopInfo__clinit() -> i64 {
-    if jexc != 0 || InventorySearchLoopInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InventorySearchLoopInfo__sinit == 2 { return jr_noClassDef("InventorySearchLoopInfo"); }
+    if InventorySearchLoopInfo__sinit != 0 { return 0; }
     InventorySearchLoopInfo__sinit = 1;
+    InventorySearchLoopInfo__clinitBody();
+    if jexc != 0 { InventorySearchLoopInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InventorySearchLoopInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

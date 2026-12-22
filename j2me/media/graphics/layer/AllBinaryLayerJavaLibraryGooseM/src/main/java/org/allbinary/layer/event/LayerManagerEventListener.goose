@@ -18,8 +18,15 @@
 // jclass LayerManagerEventListener extends Object implements LayerManagerEventListenerInterface
 var LayerManagerEventListener__sinit: i64 = 0;
 recursive fn LayerManagerEventListener__clinit() -> i64 {
-    if jexc != 0 || LayerManagerEventListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LayerManagerEventListener__sinit == 2 { return jr_noClassDef("LayerManagerEventListener"); }
+    if LayerManagerEventListener__sinit != 0 { return 0; }
     LayerManagerEventListener__sinit = 1;
+    LayerManagerEventListener__clinitBody();
+    if jexc != 0 { LayerManagerEventListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LayerManagerEventListener__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

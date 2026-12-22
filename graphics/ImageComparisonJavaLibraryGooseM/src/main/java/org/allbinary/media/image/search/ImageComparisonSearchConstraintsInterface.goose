@@ -19,8 +19,15 @@
 // jabstract ImageComparisonSearchConstraintsInterface getStatisticalMatchConstraintsVector_0
 var ImageComparisonSearchConstraintsInterface__sinit: i64 = 0;
 recursive fn ImageComparisonSearchConstraintsInterface__clinit() -> i64 {
-    if jexc != 0 || ImageComparisonSearchConstraintsInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageComparisonSearchConstraintsInterface__sinit == 2 { return jr_noClassDef("ImageComparisonSearchConstraintsInterface"); }
+    if ImageComparisonSearchConstraintsInterface__sinit != 0 { return 0; }
     ImageComparisonSearchConstraintsInterface__sinit = 1;
+    ImageComparisonSearchConstraintsInterface__clinitBody();
+    if jexc != 0 { ImageComparisonSearchConstraintsInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageComparisonSearchConstraintsInterface__clinitBody() -> i64 {
     return 0;
 }
 

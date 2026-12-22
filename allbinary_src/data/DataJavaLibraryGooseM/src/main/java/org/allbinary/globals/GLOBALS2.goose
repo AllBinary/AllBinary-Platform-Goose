@@ -213,8 +213,15 @@ var GLOBALS2__sv_SEARCH: i64 = 0;
 recursive fn GLOBALS2__sget_SEARCH() -> i64 { GLOBALS2__clinit(); return GLOBALS2__sv_SEARCH; }
 recursive fn GLOBALS2__sset_SEARCH(v: i64) -> i64 { GLOBALS2__clinit(); if jexc != 0 { return 0; } GLOBALS2__sv_SEARCH = v; return v; }
 recursive fn GLOBALS2__clinit() -> i64 {
-    if jexc != 0 || GLOBALS2__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GLOBALS2__sinit == 2 { return jr_noClassDef("GLOBALS2"); }
+    if GLOBALS2__sinit != 0 { return 0; }
     GLOBALS2__sinit = 1;
+    GLOBALS2__clinitBody();
+    if jexc != 0 { GLOBALS2__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GLOBALS2__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     GLOBALS2__sv_GETCURRENTLOCATION = jr_str("Get Current Location");

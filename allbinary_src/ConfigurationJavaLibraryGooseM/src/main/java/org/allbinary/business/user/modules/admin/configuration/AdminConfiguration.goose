@@ -19,8 +19,15 @@
 // jfield AdminConfiguration logUtil commonStrings contextConfigurationInterface
 var AdminConfiguration__sinit: i64 = 0;
 recursive fn AdminConfiguration__clinit() -> i64 {
-    if jexc != 0 || AdminConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdminConfiguration__sinit == 2 { return jr_noClassDef("AdminConfiguration"); }
+    if AdminConfiguration__sinit != 0 { return 0; }
     AdminConfiguration__sinit = 1;
+    AdminConfiguration__clinitBody();
+    if jexc != 0 { AdminConfiguration__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdminConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -40,7 +47,7 @@ recursive fn AdminConfiguration__init_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
-        AdminConfiguration__uset_contextConfigurationInterface(this, jm_getInstance_1__hS(ContextConfigurationInterfaceFactory__s_getInstance_0(), AdminConfigurationData__sget_CONTEXTNAME()));
+        AdminConfiguration__uset_contextConfigurationInterface(this, jm_getInstance_1__hS__xString(ContextConfigurationInterfaceFactory__s_getInstance_0(), AdminConfigurationData__sget_CONTEXTNAME()));
         if jexc != 0 { return 0; }
     return 0;
 }

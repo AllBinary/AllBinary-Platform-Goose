@@ -19,8 +19,15 @@
 // jfield ImageAnalysisResultsJPanel avgBlueJTextField avgGreenJTextField avgRedJTextField jComboBox1 jLabel1 jLabel10 jLabel11 jLabel12 jLabel13 jLabel2 jLabel3 jLabel4 jLabel5 jLabel6 jLabel7 jLabel8 jLabel9 matchingPixelsJTextField maxBlueJTextField maxGreenJTextField maxRedJTextField minBlueJTextField minGreenJTextField minRedJTextField percentMatchingJTextField totalPixelsJTextField
 var ImageAnalysisResultsJPanel__sinit: i64 = 0;
 recursive fn ImageAnalysisResultsJPanel__clinit() -> i64 {
-    if jexc != 0 || ImageAnalysisResultsJPanel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageAnalysisResultsJPanel__sinit == 2 { return jr_noClassDef("ImageAnalysisResultsJPanel"); }
+    if ImageAnalysisResultsJPanel__sinit != 0 { return 0; }
     ImageAnalysisResultsJPanel__sinit = 1;
+    ImageAnalysisResultsJPanel__clinitBody();
+    if jexc != 0 { ImageAnalysisResultsJPanel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageAnalysisResultsJPanel__clinitBody() -> i64 {
     JPanel__clinit();
     if jexc != 0 { return 0; }
     return 0;

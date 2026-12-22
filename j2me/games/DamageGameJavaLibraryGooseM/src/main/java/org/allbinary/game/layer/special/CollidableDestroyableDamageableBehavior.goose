@@ -19,8 +19,15 @@
 // jfield CollidableDestroyableDamageableBehavior damageUtil
 var CollidableDestroyableDamageableBehavior__sinit: i64 = 0;
 recursive fn CollidableDestroyableDamageableBehavior__clinit() -> i64 {
-    if jexc != 0 || CollidableDestroyableDamageableBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableDestroyableDamageableBehavior__sinit == 2 { return jr_noClassDef("CollidableDestroyableDamageableBehavior"); }
+    if CollidableDestroyableDamageableBehavior__sinit != 0 { return 0; }
     CollidableDestroyableDamageableBehavior__sinit = 1;
+    CollidableDestroyableDamageableBehavior__clinitBody();
+    if jexc != 0 { CollidableDestroyableDamageableBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableDestroyableDamageableBehavior__clinitBody() -> i64 {
     CollidableBaseBehavior__clinit();
     if jexc != 0 { return 0; }
     return 0;

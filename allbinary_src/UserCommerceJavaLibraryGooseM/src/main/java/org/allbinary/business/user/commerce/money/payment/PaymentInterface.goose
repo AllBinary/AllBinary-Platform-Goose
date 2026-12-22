@@ -30,8 +30,15 @@
 // jabstract PaymentInterface isDefault_0
 var PaymentInterface__sinit: i64 = 0;
 recursive fn PaymentInterface__clinit() -> i64 {
-    if jexc != 0 || PaymentInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentInterface__sinit == 2 { return jr_noClassDef("PaymentInterface"); }
+    if PaymentInterface__sinit != 0 { return 0; }
     PaymentInterface__sinit = 1;
+    PaymentInterface__clinitBody();
+    if jexc != 0 { PaymentInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentInterface__clinitBody() -> i64 {
     return 0;
 }
 

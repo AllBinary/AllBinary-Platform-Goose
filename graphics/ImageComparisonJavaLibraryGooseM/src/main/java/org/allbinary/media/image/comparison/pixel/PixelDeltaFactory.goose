@@ -22,8 +22,15 @@ var PixelDeltaFactory__sv_cacheInterface: i64 = 0;
 recursive fn PixelDeltaFactory__sget_cacheInterface() -> i64 { PixelDeltaFactory__clinit(); return PixelDeltaFactory__sv_cacheInterface; }
 recursive fn PixelDeltaFactory__sset_cacheInterface(v: i64) -> i64 { PixelDeltaFactory__clinit(); if jexc != 0 { return 0; } PixelDeltaFactory__sv_cacheInterface = v; return v; }
 recursive fn PixelDeltaFactory__clinit() -> i64 {
-    if jexc != 0 || PixelDeltaFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PixelDeltaFactory__sinit == 2 { return jr_noClassDef("PixelDeltaFactory"); }
+    if PixelDeltaFactory__sinit != 0 { return 0; }
     PixelDeltaFactory__sinit = 1;
+    PixelDeltaFactory__clinitBody();
+    if jexc != 0 { PixelDeltaFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PixelDeltaFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     PixelDeltaFactory__sv_cacheInterface = 0;

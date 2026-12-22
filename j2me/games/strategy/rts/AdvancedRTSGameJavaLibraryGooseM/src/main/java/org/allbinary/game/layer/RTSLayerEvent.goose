@@ -18,8 +18,15 @@
 // jfield RTSLayerEvent rtsLayer
 var RTSLayerEvent__sinit: i64 = 0;
 recursive fn RTSLayerEvent__clinit() -> i64 {
-    if jexc != 0 || RTSLayerEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RTSLayerEvent__sinit == 2 { return jr_noClassDef("RTSLayerEvent"); }
+    if RTSLayerEvent__sinit != 0 { return 0; }
     RTSLayerEvent__sinit = 1;
+    RTSLayerEvent__clinitBody();
+    if jexc != 0 { RTSLayerEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RTSLayerEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

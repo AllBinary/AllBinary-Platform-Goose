@@ -19,8 +19,15 @@
 // jabstract PickupProcessorInterface process_1
 var PickupProcessorInterface__sinit: i64 = 0;
 recursive fn PickupProcessorInterface__clinit() -> i64 {
-    if jexc != 0 || PickupProcessorInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PickupProcessorInterface__sinit == 2 { return jr_noClassDef("PickupProcessorInterface"); }
+    if PickupProcessorInterface__sinit != 0 { return 0; }
     PickupProcessorInterface__sinit = 1;
+    PickupProcessorInterface__clinitBody();
+    if jexc != 0 { PickupProcessorInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PickupProcessorInterface__clinitBody() -> i64 {
     return 0;
 }
 

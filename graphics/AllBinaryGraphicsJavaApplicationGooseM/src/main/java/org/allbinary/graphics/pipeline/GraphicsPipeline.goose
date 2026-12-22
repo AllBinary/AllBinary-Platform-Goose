@@ -18,8 +18,15 @@
 // jclass GraphicsPipeline extends BasicGraphicsPipeline
 var GraphicsPipeline__sinit: i64 = 0;
 recursive fn GraphicsPipeline__clinit() -> i64 {
-    if jexc != 0 || GraphicsPipeline__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GraphicsPipeline__sinit == 2 { return jr_noClassDef("GraphicsPipeline"); }
+    if GraphicsPipeline__sinit != 0 { return 0; }
     GraphicsPipeline__sinit = 1;
+    GraphicsPipeline__clinitBody();
+    if jexc != 0 { GraphicsPipeline__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GraphicsPipeline__clinitBody() -> i64 {
     BasicGraphicsPipeline__clinit();
     if jexc != 0 { return 0; }
     return 0;

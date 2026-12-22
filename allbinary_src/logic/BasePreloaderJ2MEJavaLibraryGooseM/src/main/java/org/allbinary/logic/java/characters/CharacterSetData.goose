@@ -22,8 +22,15 @@ var CharacterSetData__sv_instance: i64 = 0;
 recursive fn CharacterSetData__sget_instance() -> i64 { CharacterSetData__clinit(); return CharacterSetData__sv_instance; }
 recursive fn CharacterSetData__sset_instance(v: i64) -> i64 { CharacterSetData__clinit(); if jexc != 0 { return 0; } CharacterSetData__sv_instance = v; return v; }
 recursive fn CharacterSetData__clinit() -> i64 {
-    if jexc != 0 || CharacterSetData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CharacterSetData__sinit == 2 { return jr_noClassDef("CharacterSetData"); }
+    if CharacterSetData__sinit != 0 { return 0; }
     CharacterSetData__sinit = 1;
+    CharacterSetData__clinitBody();
+    if jexc != 0 { CharacterSetData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CharacterSetData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CharacterSetData__new_0(); if jexc != 0 { return 0; } CharacterSetData__sv_instance = jv; }

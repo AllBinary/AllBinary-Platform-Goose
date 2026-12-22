@@ -66,8 +66,15 @@ var AuthorizeNetSimData__sv_X_RELAY_URL: i64 = 0;
 recursive fn AuthorizeNetSimData__sget_X_RELAY_URL() -> i64 { AuthorizeNetSimData__clinit(); return AuthorizeNetSimData__sv_X_RELAY_URL; }
 recursive fn AuthorizeNetSimData__sset_X_RELAY_URL(v: i64) -> i64 { AuthorizeNetSimData__clinit(); if jexc != 0 { return 0; } AuthorizeNetSimData__sv_X_RELAY_URL = v; return v; }
 recursive fn AuthorizeNetSimData__clinit() -> i64 {
-    if jexc != 0 || AuthorizeNetSimData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AuthorizeNetSimData__sinit == 2 { return jr_noClassDef("AuthorizeNetSimData"); }
+    if AuthorizeNetSimData__sinit != 0 { return 0; }
     AuthorizeNetSimData__sinit = 1;
+    AuthorizeNetSimData__clinitBody();
+    if jexc != 0 { AuthorizeNetSimData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AuthorizeNetSimData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AuthorizeNetSimData__sv_X_FP_HASH = jr_str("x_fp_hash");

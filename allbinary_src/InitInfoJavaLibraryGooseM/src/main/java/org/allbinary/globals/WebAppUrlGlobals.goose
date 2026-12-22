@@ -19,8 +19,15 @@
 // jfield WebAppUrlGlobals path isWebappPathSet
 var WebAppUrlGlobals__sinit: i64 = 0;
 recursive fn WebAppUrlGlobals__clinit() -> i64 {
-    if jexc != 0 || WebAppUrlGlobals__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WebAppUrlGlobals__sinit == 2 { return jr_noClassDef("WebAppUrlGlobals"); }
+    if WebAppUrlGlobals__sinit != 0 { return 0; }
     WebAppUrlGlobals__sinit = 1;
+    WebAppUrlGlobals__clinitBody();
+    if jexc != 0 { WebAppUrlGlobals__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WebAppUrlGlobals__clinitBody() -> i64 {
     UrlGlobalsInterface__clinit();
     if jexc != 0 { return 0; }
     return 0;

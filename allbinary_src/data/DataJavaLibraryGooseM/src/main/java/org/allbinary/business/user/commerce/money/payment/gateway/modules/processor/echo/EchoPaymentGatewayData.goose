@@ -228,8 +228,15 @@ var EchoPaymentGatewayData__sv_SALES_TAX: i64 = 0;
 recursive fn EchoPaymentGatewayData__sget_SALES_TAX() -> i64 { EchoPaymentGatewayData__clinit(); return EchoPaymentGatewayData__sv_SALES_TAX; }
 recursive fn EchoPaymentGatewayData__sset_SALES_TAX(v: i64) -> i64 { EchoPaymentGatewayData__clinit(); if jexc != 0 { return 0; } EchoPaymentGatewayData__sv_SALES_TAX = v; return v; }
 recursive fn EchoPaymentGatewayData__clinit() -> i64 {
-    if jexc != 0 || EchoPaymentGatewayData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EchoPaymentGatewayData__sinit == 2 { return jr_noClassDef("EchoPaymentGatewayData"); }
+    if EchoPaymentGatewayData__sinit != 0 { return 0; }
     EchoPaymentGatewayData__sinit = 1;
+    EchoPaymentGatewayData__clinitBody();
+    if jexc != 0 { EchoPaymentGatewayData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EchoPaymentGatewayData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     EchoPaymentGatewayData__sv_TRANSACTION_TYPE = jr_str("transaction_type");

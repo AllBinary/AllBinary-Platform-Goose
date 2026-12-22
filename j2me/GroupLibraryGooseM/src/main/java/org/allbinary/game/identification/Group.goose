@@ -19,8 +19,15 @@
 // jfield Group name teamId string
 var Group__sinit: i64 = 0;
 recursive fn Group__clinit() -> i64 {
-    if jexc != 0 || Group__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Group__sinit == 2 { return jr_noClassDef("Group"); }
+    if Group__sinit != 0 { return 0; }
     Group__sinit = 1;
+    Group__clinitBody();
+    if jexc != 0 { Group__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Group__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

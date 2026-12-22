@@ -18,8 +18,15 @@
 // jclass WorkFlowsTag extends StoreValidationTransformTag
 var WorkFlowsTag__sinit: i64 = 0;
 recursive fn WorkFlowsTag__clinit() -> i64 {
-    if jexc != 0 || WorkFlowsTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkFlowsTag__sinit == 2 { return jr_noClassDef("WorkFlowsTag"); }
+    if WorkFlowsTag__sinit != 0 { return 0; }
     WorkFlowsTag__sinit = 1;
+    WorkFlowsTag__clinitBody();
+    if jexc != 0 { WorkFlowsTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkFlowsTag__clinitBody() -> i64 {
     StoreValidationTransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -49,7 +56,7 @@ recursive fn WorkFlowsTag__m_doStartTag_0(this: i64) -> i64 {
             let jcond_N67380: i64 = jb(jm_getCommand_0(this) != 0);
             if jexc != 0 { break; }
             if jt(jcond_N67380) {
-                let jcond_N67413: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0);
+                let jcond_N67413: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N67413) {
                     jm_setName_1__hS(this, jr_str("New WorkFlow View"));
@@ -57,67 +64,67 @@ recursive fn WorkFlowsTag__m_doStartTag_0(this: i64) -> i64 {
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.workflow.NewView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67472: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(WorkFlowsTag__uget_commonStrings(this))) == 0);
+                let jcond_N67473: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_INSERT(WorkFlowsTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67472) {
+                if jt(jcond_N67473) {
                     jm_setName_1__hS(this, jr_str("Add Validation WorkFlow View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.workflow.AddValidationView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67538: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
+                let jcond_N67540: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67538) {
+                if jt(jcond_N67540) {
                     jm_setName_1__hS(this, jr_str("Validation WorkFlow View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.workflow.WorkflowsValidationView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67597: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0);
+                let jcond_N67600: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67597) {
+                if jt(jcond_N67600) {
                     jm_setName_1__hS(this, jr_str("Validation WorkFlow View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.workflow.EditValidationView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67656: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(WorkFlowsTag__uget_commonStrings(this))) == 0);
+                let jcond_N67660: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_UPDATE(WorkFlowsTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67656) {
+                if jt(jcond_N67660) {
                     jm_setName_1__hS(this, jr_str("Update Validation WorkFlow View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.workflow.UpdateValidationView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67722: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(WorkFlowsTag__uget_commonStrings(this))) == 0);
+                let jcond_N67727: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DELETE(WorkFlowsTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67722) {
+                if jt(jcond_N67727) {
                     jm_setName_1__hS(this, jr_str("Delete Validation WorkFlow View"));
                     if jexc != 0 { break; }
                     jm_setObjectFile_1__hS(this, jr_str("views.admin.workflow.DeleteValidationView"));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67788: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) == 0);
+                let jcond_N67794: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67788) {
+                if jt(jcond_N67794) {
                     jthrow(Exception__new_1(jr_str("View not implemented")));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67847: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) == 0);
+                let jcond_N67854: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67847) {
+                if jt(jcond_N67854) {
                     jthrow(Exception__new_1(jr_str("View not implemented")));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67906: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(WorkFlowsTag__uget_commonStrings(this))) == 0);
+                let jcond_N67914: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_DROP(WorkFlowsTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67906) {
+                if jt(jcond_N67914) {
                     jthrow(Exception__new_1(jr_str("View not implemented")));
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67972: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(WorkFlowsTag__uget_commonStrings(this))) == 0);
+                let jcond_N67981: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), jgetf_CREATE(WorkFlowsTag__uget_commonStrings(this))) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67972) {
+                if jt(jcond_N67981) {
                     jthrow(Exception__new_1(jr_str("View not implemented")));
                     if jexc != 0 { break; }
                 } else {

@@ -52,8 +52,15 @@ var CanvasDom__sv_REAL_SIZE: i64 = 0;
 recursive fn CanvasDom__sget_REAL_SIZE() -> i64 { CanvasDom__clinit(); return CanvasDom__sv_REAL_SIZE; }
 recursive fn CanvasDom__sset_REAL_SIZE(v: i64) -> i64 { CanvasDom__clinit(); if jexc != 0 { return 0; } CanvasDom__sv_REAL_SIZE = v; return v; }
 recursive fn CanvasDom__clinit() -> i64 {
-    if jexc != 0 || CanvasDom__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CanvasDom__sinit == 2 { return jr_noClassDef("CanvasDom"); }
+    if CanvasDom__sinit != 0 { return 0; }
     CanvasDom__sinit = 1;
+    CanvasDom__clinitBody();
+    if jexc != 0 { CanvasDom__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CanvasDom__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     CanvasDom__sv_FRAME = jr_str("frame");
@@ -89,12 +96,12 @@ recursive fn CanvasDom__init_1(this: i64, p_canvasNode: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_name: i64 = jm_getNodeName_0(l_canvasNode);
         if jexc != 0 { return 0; }
-        let jcond_N74100: i64 = jb(jm_compareTo_1__hS(l_name, CanvasDom__sget_FRAME()) == 0);
+        let jcond_N74122: i64 = jb(jm_compareTo_1__hS__xString(l_name, CanvasDom__sget_FRAME()) == 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N74100) {
+        if jt(jcond_N74122) {
             CanvasDom__uset_graphicItemHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            var l_angleNode: i64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), CanvasDom__uget_ROTATE(this), jm_getChildNodes_0(l_canvasNode));
+            var l_angleNode: i64 = jm_searchNodeList_2__hSO__xString_NodeList(DomHelper__s_getInstance_0(), CanvasDom__uget_ROTATE(this), jm_getChildNodes_0(l_canvasNode));
             if jexc != 0 { return 0; }
             var l_angleTextNode: i64 = jm_getFirstChild_0(l_angleNode);
             if jexc != 0 { return 0; }
@@ -102,15 +109,15 @@ recursive fn CanvasDom__init_1(this: i64, p_canvasNode: i64) -> i64 {
             if jexc != 0 { return 0; }
             jm_setAngle_1__hD(this, l_angle);
             if jexc != 0 { return 0; }
-            var l_sizeNode: i64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), CanvasDom__uget_SIZE(this), jm_getChildNodes_0(l_canvasNode));
+            var l_sizeNode: i64 = jm_searchNodeList_2__hSO__xString_NodeList(DomHelper__s_getInstance_0(), CanvasDom__uget_SIZE(this), jm_getChildNodes_0(l_canvasNode));
             if jexc != 0 { return 0; }
-            var l_xNode: i64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), CanvasDom__uget_X(this), jm_getChildNodes_0(l_sizeNode));
+            var l_xNode: i64 = jm_searchNodeList_2__hSO__xString_NodeList(DomHelper__s_getInstance_0(), CanvasDom__uget_X(this), jm_getChildNodes_0(l_sizeNode));
             if jexc != 0 { return 0; }
             var l_xTextNode: i64 = jm_getFirstChild_0(l_xNode);
             if jexc != 0 { return 0; }
             var l_x: i64 = jm_intValue_0(Integer__new_1(jm_getNodeValue_0(l_xTextNode)));
             if jexc != 0 { return 0; }
-            var l_yNode: i64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), CanvasDom__uget_Y(this), jm_getChildNodes_0(l_sizeNode));
+            var l_yNode: i64 = jm_searchNodeList_2__hSO__xString_NodeList(DomHelper__s_getInstance_0(), CanvasDom__uget_Y(this), jm_getChildNodes_0(l_sizeNode));
             if jexc != 0 { return 0; }
             var l_yTextNode: i64 = jm_getFirstChild_0(l_yNode);
             if jexc != 0 { return 0; }
@@ -118,23 +125,23 @@ recursive fn CanvasDom__init_1(this: i64, p_canvasNode: i64) -> i64 {
             if jexc != 0 { return 0; }
             jm_setWorkArea_2__hII(this, l_x, l_y);
             if jexc != 0 { return 0; }
-            var l_zoomNode: i64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), CanvasDom__uget_ZOOM(this), jm_getChildNodes_0(l_canvasNode));
+            var l_zoomNode: i64 = jm_searchNodeList_2__hSO__xString_NodeList(DomHelper__s_getInstance_0(), CanvasDom__uget_ZOOM(this), jm_getChildNodes_0(l_canvasNode));
             if jexc != 0 { return 0; }
             var l_zoomTextNode: i64 = jm_getFirstChild_0(l_zoomNode);
             if jexc != 0 { return 0; }
             jm_setZoom_1__hI(CanvasDom__uget_grid(this), jm_intValue_0(Integer__new_1(jm_getNodeValue_0(l_zoomTextNode))));
             if jexc != 0 { return 0; }
-            var l_gridNode: i64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), CanvasDom__uget_GRID(this), jm_getChildNodes_0(l_canvasNode));
+            var l_gridNode: i64 = jm_searchNodeList_2__hSO__xString_NodeList(DomHelper__s_getInstance_0(), CanvasDom__uget_GRID(this), jm_getChildNodes_0(l_canvasNode));
             if jexc != 0 { return 0; }
-            var l_gridSizeNode: i64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), CanvasDom__uget_SIZE(this), jm_getChildNodes_0(l_gridNode));
+            var l_gridSizeNode: i64 = jm_searchNodeList_2__hSO__xString_NodeList(DomHelper__s_getInstance_0(), CanvasDom__uget_SIZE(this), jm_getChildNodes_0(l_gridNode));
             if jexc != 0 { return 0; }
-            var l_gridXNode: i64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), CanvasDom__uget_X(this), jm_getChildNodes_0(l_gridSizeNode));
+            var l_gridXNode: i64 = jm_searchNodeList_2__hSO__xString_NodeList(DomHelper__s_getInstance_0(), CanvasDom__uget_X(this), jm_getChildNodes_0(l_gridSizeNode));
             if jexc != 0 { return 0; }
             var l_gridXTextNode: i64 = jm_getFirstChild_0(l_gridXNode);
             if jexc != 0 { return 0; }
             var l_gridX: i64 = jm_intValue_0(Integer__new_1(jm_getNodeValue_0(l_gridXTextNode)));
             if jexc != 0 { return 0; }
-            var l_gridYNode: i64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), CanvasDom__uget_Y(this), jm_getChildNodes_0(l_gridSizeNode));
+            var l_gridYNode: i64 = jm_searchNodeList_2__hSO__xString_NodeList(DomHelper__s_getInstance_0(), CanvasDom__uget_Y(this), jm_getChildNodes_0(l_gridSizeNode));
             if jexc != 0 { return 0; }
             var l_gridYTextNode: i64 = jm_getFirstChild_0(l_gridYNode);
             if jexc != 0 { return 0; }
@@ -142,13 +149,13 @@ recursive fn CanvasDom__init_1(this: i64, p_canvasNode: i64) -> i64 {
             if jexc != 0 { return 0; }
             jm_setGrid_2__hII(this, l_gridX, l_gridY);
             if jexc != 0 { return 0; }
-            var l_enableNode: i64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), CanvasDom__uget_ENABLED(this), jm_getChildNodes_0(l_gridNode));
+            var l_enableNode: i64 = jm_searchNodeList_2__hSO__xString_NodeList(DomHelper__s_getInstance_0(), CanvasDom__uget_ENABLED(this), jm_getChildNodes_0(l_gridNode));
             if jexc != 0 { return 0; }
             var l_enableTextNode: i64 = jm_getFirstChild_0(l_enableNode);
             if jexc != 0 { return 0; }
             jm_showGrid_1__hZ(CanvasDom__uget_grid(this), jm_booleanValue_0(Boolean__new_1(jm_getNodeValue_0(l_enableTextNode))));
             if jexc != 0 { return 0; }
-            var l_possibleNode: i64 = jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), CanvasDom__uget_POSSIBLE(this), jm_getChildNodes_0(l_gridNode));
+            var l_possibleNode: i64 = jm_searchNodeList_2__hSO__xString_NodeList(DomHelper__s_getInstance_0(), CanvasDom__uget_POSSIBLE(this), jm_getChildNodes_0(l_gridNode));
             if jexc != 0 { return 0; }
             var l_possibleTextNode: i64 = jm_getFirstChild_0(l_possibleNode);
             if jexc != 0 { return 0; }
@@ -157,7 +164,7 @@ recursive fn CanvasDom__init_1(this: i64, p_canvasNode: i64) -> i64 {
             var l_graphicItemNodeList: i64 = jm_getChildrenWithoutTextNodes_2__hSO(DomHelper__s_getInstance_0(), CanvasDom__uget_GRAPHICITEMS(this), jm_getChildNodes_0(l_canvasNode));
             if jexc != 0 { return 0; }
             if jt(jb(l_graphicItemNodeList != 0)) {
-                CanvasDom__uset_graphicItemHashMap(this, jm_getInstance_1__hO(GraphicItemFactory__s_getInstance_0(), l_graphicItemNodeList));
+                CanvasDom__uset_graphicItemHashMap(this, jm_getInstance_1__hO__xBasicArrayList(GraphicItemFactory__s_getInstance_0(), l_graphicItemNodeList));
                 if jexc != 0 { return 0; }
             }
         } else {
@@ -342,21 +349,21 @@ recursive fn CanvasDom__m_toDom_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N80707 = true;
+            var jfirst_N80742 = true;
             loop {
-                if !jfirst_N80707 {
+                if !jfirst_N80742 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N80707 = false;
+                jfirst_N80742 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_item: i64 = jm_get_1__hO(CanvasDom__uget_graphicItemHashMap(this), jr_aget(l_graphicItemArray, l_index));
             if jexc != 0 { break; }
-            let jcond_N80812: i64 = jb(jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0());
+            let jcond_N80847: i64 = jb(jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0());
             if jexc != 0 { break; }
-            if jt(jcond_N80812) {
-                let jcond_N80864: i64 = jm_isValid_0(l_item);
+            if jt(jcond_N80847) {
+                let jcond_N80899: i64 = jm_isValid_0(l_item);
                 if jexc != 0 { break; }
-                if jt(jcond_N80864) {
+                if jt(jcond_N80899) {
                     jm_appendChild_1__hO(l_graphicItemNode, jm_toDom_1__hO(l_item, this));
                     if jexc != 0 { break; }
                 }

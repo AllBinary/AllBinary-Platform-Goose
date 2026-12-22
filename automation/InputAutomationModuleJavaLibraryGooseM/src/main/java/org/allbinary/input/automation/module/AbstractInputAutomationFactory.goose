@@ -19,8 +19,15 @@
 // jfield AbstractInputAutomationFactory name jPanel helpSet
 var AbstractInputAutomationFactory__sinit: i64 = 0;
 recursive fn AbstractInputAutomationFactory__clinit() -> i64 {
-    if jexc != 0 || AbstractInputAutomationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbstractInputAutomationFactory__sinit == 2 { return jr_noClassDef("AbstractInputAutomationFactory"); }
+    if AbstractInputAutomationFactory__sinit != 0 { return 0; }
     AbstractInputAutomationFactory__sinit = 1;
+    AbstractInputAutomationFactory__clinitBody();
+    if jexc != 0 { AbstractInputAutomationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbstractInputAutomationFactory__clinitBody() -> i64 {
     InputAutomationModuleFactoryInterface__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -62,7 +69,7 @@ recursive fn AbstractInputAutomationFactory__init_2(this: i64, p_name: i64, p_jP
         AbstractInputAutomationFactory__uset_jPanel(this, l_jPanel);
         var l_url: i64 = jm_getResource_1__hS(jr_classNameOf(this), jr_str("/help/Help.hs"));
         if jexc != 0 { return 0; }
-        AbstractInputAutomationFactory__uset_helpSet(this, jm_getHelpSet_1__hO(JavaHelpUtil__s_getInstance_0(), l_url));
+        AbstractInputAutomationFactory__uset_helpSet(this, jm_getHelpSet_1__hO__xURL(JavaHelpUtil__s_getInstance_0(), l_url));
         if jexc != 0 { return 0; }
     return 0;
 }

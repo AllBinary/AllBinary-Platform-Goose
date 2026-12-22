@@ -18,8 +18,15 @@
 // jclass RequestWorkFlowFactory extends Object
 var RequestWorkFlowFactory__sinit: i64 = 0;
 recursive fn RequestWorkFlowFactory__clinit() -> i64 {
-    if jexc != 0 || RequestWorkFlowFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RequestWorkFlowFactory__sinit == 2 { return jr_noClassDef("RequestWorkFlowFactory"); }
+    if RequestWorkFlowFactory__sinit != 0 { return 0; }
     RequestWorkFlowFactory__sinit = 1;
+    RequestWorkFlowFactory__clinitBody();
+    if jexc != 0 { RequestWorkFlowFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RequestWorkFlowFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -53,7 +60,7 @@ recursive fn RequestWorkFlowFactory__s_getInstance_4__pOOOO(p_request: i64, p_re
         var l_httpRequest: i64 = l_request;
         var l_requestCommand: i64 = jm_getPathInfo_0(l_httpRequest);
         if jexc != 0 { return 0; }
-        var l_index: i64 = jm_indexOf_1__hS(l_requestCommand, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+        var l_index: i64 = jm_indexOf_1__hS__xString(l_requestCommand, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
         if jexc != 0 { return 0; }
         var l_storeName: i64 = jm_substring_2__hII(l_requestCommand, 0, l_index);
         if jexc != 0 { return 0; }

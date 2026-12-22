@@ -18,8 +18,15 @@
 // jclass TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory extends TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory
 var TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__sinit: i64 = 0;
 recursive fn TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__clinit() -> i64 {
-    if jexc != 0 || TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__sinit == 2 { return jr_noClassDef("TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory"); }
+    if TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__sinit != 0 { return 0; }
     TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__sinit = 1;
+    TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__clinitBody();
+    if jexc != 0 { TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__clinitBody() -> i64 {
     TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

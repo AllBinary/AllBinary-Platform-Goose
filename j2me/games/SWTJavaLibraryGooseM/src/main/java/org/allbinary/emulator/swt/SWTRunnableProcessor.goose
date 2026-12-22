@@ -21,8 +21,15 @@ var SWTRunnableProcessor__sv_instanceR: i64 = 0;
 recursive fn SWTRunnableProcessor__sget_instanceR() -> i64 { SWTRunnableProcessor__clinit(); return SWTRunnableProcessor__sv_instanceR; }
 recursive fn SWTRunnableProcessor__sset_instanceR(v: i64) -> i64 { SWTRunnableProcessor__clinit(); if jexc != 0 { return 0; } SWTRunnableProcessor__sv_instanceR = v; return v; }
 recursive fn SWTRunnableProcessor__clinit() -> i64 {
-    if jexc != 0 || SWTRunnableProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SWTRunnableProcessor__sinit == 2 { return jr_noClassDef("SWTRunnableProcessor"); }
+    if SWTRunnableProcessor__sinit != 0 { return 0; }
     SWTRunnableProcessor__sinit = 1;
+    SWTRunnableProcessor__clinitBody();
+    if jexc != 0 { SWTRunnableProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SWTRunnableProcessor__clinitBody() -> i64 {
     SWTProcessor__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = SWTRunnableProcessor__new_0(); if jexc != 0 { return 0; } SWTRunnableProcessor__sv_instanceR = jv; }

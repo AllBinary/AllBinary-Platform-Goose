@@ -20,8 +20,15 @@
 // jabstract LockedUtilInterface isLockedFeature_1
 var LockedUtilInterface__sinit: i64 = 0;
 recursive fn LockedUtilInterface__clinit() -> i64 {
-    if jexc != 0 || LockedUtilInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LockedUtilInterface__sinit == 2 { return jr_noClassDef("LockedUtilInterface"); }
+    if LockedUtilInterface__sinit != 0 { return 0; }
     LockedUtilInterface__sinit = 1;
+    LockedUtilInterface__clinitBody();
+    if jexc != 0 { LockedUtilInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LockedUtilInterface__clinitBody() -> i64 {
     return 0;
 }
 

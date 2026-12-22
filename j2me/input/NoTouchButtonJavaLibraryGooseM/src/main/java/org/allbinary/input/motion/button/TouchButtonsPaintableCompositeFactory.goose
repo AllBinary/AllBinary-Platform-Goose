@@ -18,8 +18,15 @@
 // jclass TouchButtonsPaintableCompositeFactory extends Object
 var TouchButtonsPaintableCompositeFactory__sinit: i64 = 0;
 recursive fn TouchButtonsPaintableCompositeFactory__clinit() -> i64 {
-    if jexc != 0 || TouchButtonsPaintableCompositeFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButtonsPaintableCompositeFactory__sinit == 2 { return jr_noClassDef("TouchButtonsPaintableCompositeFactory"); }
+    if TouchButtonsPaintableCompositeFactory__sinit != 0 { return 0; }
     TouchButtonsPaintableCompositeFactory__sinit = 1;
+    TouchButtonsPaintableCompositeFactory__clinitBody();
+    if jexc != 0 { TouchButtonsPaintableCompositeFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButtonsPaintableCompositeFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

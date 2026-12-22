@@ -19,8 +19,15 @@
 // jfield ShippingMethods logUtil commonStrings shippingVector defaultShippingMethodInterface
 var ShippingMethods__sinit: i64 = 0;
 recursive fn ShippingMethods__clinit() -> i64 {
-    if jexc != 0 || ShippingMethods__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingMethods__sinit == 2 { return jr_noClassDef("ShippingMethods"); }
+    if ShippingMethods__sinit != 0 { return 0; }
     ShippingMethods__sinit = 1;
+    ShippingMethods__clinitBody();
+    if jexc != 0 { ShippingMethods__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingMethods__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -76,7 +83,7 @@ recursive fn ShippingMethods__m_getShippingInterface_1__pS(this: i64, p_name: i6
                 if !jt(jb(l_index < l_size)) { break; }
             jasg(l_shipping, jm_get_1__hI(ShippingMethods__uget_shippingVector(this), l_index));
             if jexc != 0 { break; }
-            let jcond_N70602: i64 = jb(jm_compareTo_1__hS(l_name, jm_getName_0(l_shipping)) == 0);
+            let jcond_N70602: i64 = jb(jm_compareTo_1__hS__xString(l_name, jm_getName_0(l_shipping)) == 0);
             if jexc != 0 { break; }
             if jt(jcond_N70602) {
                 return l_shipping;
@@ -85,9 +92,9 @@ recursive fn ShippingMethods__m_getShippingInterface_1__pS(this: i64, p_name: i6
         }
         if jexc != 0 { return 0; }
         var l_error: i64 = jr_concat(jr_str("Error Finding Shipping: "), l_name);
-        let jcond_N70794: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SHIPPINGERROR(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N70795: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SHIPPINGERROR(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70794) {
+        if jt(jcond_N70795) {
             jm_putF_3__hSOS(ShippingMethods__uget_logUtil(this), jgetf_EXCEPTION(ShippingMethods__uget_commonStrings(this)), this, jr_str("getShippingInterface(String name)"));
             if jexc != 0 { return 0; }
         }

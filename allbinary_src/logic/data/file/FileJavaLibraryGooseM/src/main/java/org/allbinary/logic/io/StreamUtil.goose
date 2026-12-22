@@ -22,8 +22,15 @@ var StreamUtil__sv_instance: i64 = 0;
 recursive fn StreamUtil__sget_instance() -> i64 { StreamUtil__clinit(); return StreamUtil__sv_instance; }
 recursive fn StreamUtil__sset_instance(v: i64) -> i64 { StreamUtil__clinit(); if jexc != 0 { return 0; } StreamUtil__sv_instance = v; return v; }
 recursive fn StreamUtil__clinit() -> i64 {
-    if jexc != 0 || StreamUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StreamUtil__sinit == 2 { return jr_noClassDef("StreamUtil"); }
+    if StreamUtil__sinit != 0 { return 0; }
     StreamUtil__sinit = 1;
+    StreamUtil__clinitBody();
+    if jexc != 0 { StreamUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StreamUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = StreamUtil__new_0(); if jexc != 0 { return 0; } StreamUtil__sv_instance = jv; }

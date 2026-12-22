@@ -18,8 +18,15 @@
 // jclass MiniBasketTag extends StoreValidationTransformTag
 var MiniBasketTag__sinit: i64 = 0;
 recursive fn MiniBasketTag__clinit() -> i64 {
-    if jexc != 0 || MiniBasketTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MiniBasketTag__sinit == 2 { return jr_noClassDef("MiniBasketTag"); }
+    if MiniBasketTag__sinit != 0 { return 0; }
     MiniBasketTag__sinit = 1;
+    MiniBasketTag__clinitBody();
+    if jexc != 0 { MiniBasketTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MiniBasketTag__clinitBody() -> i64 {
     StoreValidationTransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -53,7 +60,7 @@ recursive fn MiniBasketTag__m_doStartTag_0(this: i64) -> i64 {
             let jcond_N67496: i64 = jb(jm_getCommand_0(this) != 0);
             if jexc != 0 { break; }
             if jt(jcond_N67496) {
-                let jcond_N67529: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
+                let jcond_N67529: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N67529) {
                 } else {

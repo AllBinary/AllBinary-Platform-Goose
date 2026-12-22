@@ -19,8 +19,15 @@
 // jfield CategoryAbstractFactory logUtil commonStrings
 var CategoryAbstractFactory__sinit: i64 = 0;
 recursive fn CategoryAbstractFactory__clinit() -> i64 {
-    if jexc != 0 || CategoryAbstractFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoryAbstractFactory__sinit == 2 { return jr_noClassDef("CategoryAbstractFactory"); }
+    if CategoryAbstractFactory__sinit != 0 { return 0; }
     CategoryAbstractFactory__sinit = 1;
+    CategoryAbstractFactory__clinitBody();
+    if jexc != 0 { CategoryAbstractFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoryAbstractFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

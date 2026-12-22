@@ -19,8 +19,15 @@
 // jfield OrderItemsTag logUtil status
 var OrderItemsTag__sinit: i64 = 0;
 recursive fn OrderItemsTag__clinit() -> i64 {
-    if jexc != 0 || OrderItemsTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderItemsTag__sinit == 2 { return jr_noClassDef("OrderItemsTag"); }
+    if OrderItemsTag__sinit != 0 { return 0; }
     OrderItemsTag__sinit = 1;
+    OrderItemsTag__clinitBody();
+    if jexc != 0 { OrderItemsTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderItemsTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -115,7 +122,7 @@ recursive fn OrderItemsTag__m_doStartTag_0(this: i64) -> i64 {
                 if jt(jcond_N71276) {
                     jm_put_2__hSS(jm_getPropertiesHashMap_0(this), OrderHistoryData__sget_STATUS(), OrderItemsTag__uget_status(this));
                     if jexc != 0 { break; }
-                    let jcond_N71370: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), OrderHistoryData__sget_SETSTATUS()) == 0);
+                    let jcond_N71370: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), OrderHistoryData__sget_SETSTATUS()) == 0);
                     if jexc != 0 { break; }
                     if jt(jcond_N71370) {
                         jm_print_1__hS(jm_getOut_0(OrderItemsTag__uget_pageContext(this)), jm_setOrderStatus_0(this));

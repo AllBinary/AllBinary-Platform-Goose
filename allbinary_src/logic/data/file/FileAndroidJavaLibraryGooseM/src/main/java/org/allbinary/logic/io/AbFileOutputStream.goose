@@ -19,8 +19,15 @@
 // jfield AbFileOutputStream fileOutputStream
 var AbFileOutputStream__sinit: i64 = 0;
 recursive fn AbFileOutputStream__clinit() -> i64 {
-    if jexc != 0 || AbFileOutputStream__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbFileOutputStream__sinit == 2 { return jr_noClassDef("AbFileOutputStream"); }
+    if AbFileOutputStream__sinit != 0 { return 0; }
     AbFileOutputStream__sinit = 1;
+    AbFileOutputStream__clinitBody();
+    if jexc != 0 { AbFileOutputStream__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbFileOutputStream__clinitBody() -> i64 {
     OutputStream__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -90,7 +97,7 @@ recursive fn AbFileOutputStream__m_getChannel_0(this: i64) -> i64 {
 recursive fn AbFileOutputStream__m_write_1__pA(this: i64, p_buffer: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_buffer: i64 = p_buffer;
-        jm_write_1__hA(AbFileOutputStream__uget_fileOutputStream(this), l_buffer);
+        jm_write_1__hA__xbyteA(AbFileOutputStream__uget_fileOutputStream(this), l_buffer);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -106,7 +113,7 @@ recursive fn AbFileOutputStream__m_write_3__pAII(this: i64, p_buffer: i64, p_off
 recursive fn AbFileOutputStream__m_write_1__pI(this: i64, p_b: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_b: i64 = p_b;
-        jm_write_1__hI(AbFileOutputStream__uget_fileOutputStream(this), l_b);
+        jm_write_1__hI__xint(AbFileOutputStream__uget_fileOutputStream(this), l_b);
         if jexc != 0 { return 0; }
     return 0;
 }

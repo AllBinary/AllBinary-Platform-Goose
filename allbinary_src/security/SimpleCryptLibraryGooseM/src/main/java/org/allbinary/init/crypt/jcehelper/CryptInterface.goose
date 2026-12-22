@@ -20,8 +20,15 @@
 // jabstract CryptInterface decrypt_1
 var CryptInterface__sinit: i64 = 0;
 recursive fn CryptInterface__clinit() -> i64 {
-    if jexc != 0 || CryptInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CryptInterface__sinit == 2 { return jr_noClassDef("CryptInterface"); }
+    if CryptInterface__sinit != 0 { return 0; }
     CryptInterface__sinit = 1;
+    CryptInterface__clinitBody();
+    if jexc != 0 { CryptInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CryptInterface__clinitBody() -> i64 {
     return 0;
 }
 

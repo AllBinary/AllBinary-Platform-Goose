@@ -22,8 +22,15 @@ var HtmlMetaAttributeDataFactory__sv_instance: i64 = 0;
 recursive fn HtmlMetaAttributeDataFactory__sget_instance() -> i64 { HtmlMetaAttributeDataFactory__clinit(); return HtmlMetaAttributeDataFactory__sv_instance; }
 recursive fn HtmlMetaAttributeDataFactory__sset_instance(v: i64) -> i64 { HtmlMetaAttributeDataFactory__clinit(); if jexc != 0 { return 0; } HtmlMetaAttributeDataFactory__sv_instance = v; return v; }
 recursive fn HtmlMetaAttributeDataFactory__clinit() -> i64 {
-    if jexc != 0 || HtmlMetaAttributeDataFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlMetaAttributeDataFactory__sinit == 2 { return jr_noClassDef("HtmlMetaAttributeDataFactory"); }
+    if HtmlMetaAttributeDataFactory__sinit != 0 { return 0; }
     HtmlMetaAttributeDataFactory__sinit = 1;
+    HtmlMetaAttributeDataFactory__clinitBody();
+    if jexc != 0 { HtmlMetaAttributeDataFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlMetaAttributeDataFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = HtmlMetaAttributeDataFactory__new_0(); if jexc != 0 { return 0; } HtmlMetaAttributeDataFactory__sv_instance = jv; }

@@ -19,8 +19,15 @@
 // jfield VehicleFrictionProperties TIRE_FRICTION_NOMINATOR BRAKE_FRICTION_NOMINATOR AIR_FRICTION_NOMINATOR CRASH_FRICTION_NOMINATOR
 var VehicleFrictionProperties__sinit: i64 = 0;
 recursive fn VehicleFrictionProperties__clinit() -> i64 {
-    if jexc != 0 || VehicleFrictionProperties__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VehicleFrictionProperties__sinit == 2 { return jr_noClassDef("VehicleFrictionProperties"); }
+    if VehicleFrictionProperties__sinit != 0 { return 0; }
     VehicleFrictionProperties__sinit = 1;
+    VehicleFrictionProperties__clinitBody();
+    if jexc != 0 { VehicleFrictionProperties__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VehicleFrictionProperties__clinitBody() -> i64 {
     FrictionProperties__clinit();
     if jexc != 0 { return 0; }
     return 0;

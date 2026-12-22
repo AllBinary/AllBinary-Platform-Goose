@@ -18,8 +18,15 @@
 // jclass GeographicMapCellPositionBaseFactory extends Object
 var GeographicMapCellPositionBaseFactory__sinit: i64 = 0;
 recursive fn GeographicMapCellPositionBaseFactory__clinit() -> i64 {
-    if jexc != 0 || GeographicMapCellPositionBaseFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeographicMapCellPositionBaseFactory__sinit == 2 { return jr_noClassDef("GeographicMapCellPositionBaseFactory"); }
+    if GeographicMapCellPositionBaseFactory__sinit != 0 { return 0; }
     GeographicMapCellPositionBaseFactory__sinit = 1;
+    GeographicMapCellPositionBaseFactory__clinitBody();
+    if jexc != 0 { GeographicMapCellPositionBaseFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeographicMapCellPositionBaseFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield HumanRTSPlayerGameInput isDragging gameStateFactory rectangleCollisionUtil touchMotionGestureFactory PRESSED RELEASED touchButtonsBuilderFactory notYoursGameNotificationEvent selectedRtsLayer startPoint endPoint POSSIBLE AT METHOD ADDING SPACE multiSelectPaintable
 var HumanRTSPlayerGameInput__sinit: i64 = 0;
 recursive fn HumanRTSPlayerGameInput__clinit() -> i64 {
-    if jexc != 0 || HumanRTSPlayerGameInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HumanRTSPlayerGameInput__sinit == 2 { return jr_noClassDef("HumanRTSPlayerGameInput"); }
+    if HumanRTSPlayerGameInput__sinit != 0 { return 0; }
     HumanRTSPlayerGameInput__sinit = 1;
+    HumanRTSPlayerGameInput__clinitBody();
+    if jexc != 0 { HumanRTSPlayerGameInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HumanRTSPlayerGameInput__clinitBody() -> i64 {
     RTSPlayerGameInput__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -106,24 +113,24 @@ recursive fn HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO(this: i
         if jt(jb(l_motionGestureInput == HumanRTSPlayerGameInput__uget_PRESSED(this))) {
             var l_point: i64 = jm_getCurrentPoint_0(l_motionGestureEvent);
             if jexc != 0 { return 0; }
-            let jcond_N99944: i64 = jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point);
+            let jcond_N99966: i64 = jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point);
             if jexc != 0 { return 0; }
-            if jt(jcond_N99944) {
+            if jt(jcond_N99966) {
                 HumanRTSPlayerGameInput__uset_isDragging(this, jm_processSticky_4__hOOOO(l_rtsFormInput, jm_getSelectedRtsLayer_0(this), jm_getRtsPlayerLayerInterface_0(this), l_layerManager, l_point));
                 if jexc != 0 { return 0; }
             }
         } else if jt(jb(l_motionGestureInput == HumanRTSPlayerGameInput__uget_RELEASED(this))) {
             var l_point: i64 = jm_getCurrentPoint_0(l_motionGestureEvent);
             if jexc != 0 { return 0; }
-            let jcond_N99357: i64 = jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point);
+            let jcond_N99379: i64 = jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point);
             if jexc != 0 { return 0; }
-            if jt(jcond_N99357) {
+            if jt(jcond_N99379) {
                 jm_processAtPoint_4__hOOOO(l_rtsFormInput, jm_getSelectedRtsLayer_0(this), jm_getRtsPlayerLayerInterface_0(this), l_layerManager, l_point);
                 if jexc != 0 { return 0; }
             } else {
-            let jcond_N99406: i64 = jm_isStickyItemSelected_0(l_rtsFormInput);
+            let jcond_N99428: i64 = jm_isStickyItemSelected_0(l_rtsFormInput);
             if jexc != 0 { return 0; }
-            if jt(jcond_N99406) {
+            if jt(jcond_N99428) {
                 var l_previousRtsFormInput: i64 = l_rtsFormInput;
                 jm_select_1__hO(this, l_motionGestureEvent);
                 if jexc != 0 { return 0; }
@@ -195,12 +202,12 @@ recursive fn HumanRTSPlayerGameInput__m_makeSelection_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = ji(jm_size_0(l_rtsLayerList) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N101417 = true;
+            var jfirst_N101439 = true;
             loop {
-                if !jfirst_N101417 {
+                if !jfirst_N101439 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N101417 = false;
+                jfirst_N101439 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jasg(l_rtsLayer, jm_get_1__hI(l_rtsLayerList, l_index));
             if jexc != 0 { break; }
@@ -224,9 +231,9 @@ recursive fn HumanRTSPlayerGameInput__m_makeSelection_0(this: i64) -> i64 {
             if jexc != 0 { break; }
             jm_putF_3__hSOS(HumanRTSPlayerGameInput__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, HumanRTSPlayerGameInput__uget_METHOD(this));
             if jexc != 0 { break; }
-            let jcond_N102023: i64 = jm_isInside_6__hIIIIII(HumanRTSPlayerGameInput__uget_rectangleCollisionUtil(this), l_rectX1, l_rectY1, l_rectX2, l_rectY2, ji(jm_getX_0(l_viewPosition) + jm_getHalfWidth_0(l_rtsLayer)), ji(jm_getY_0(l_viewPosition) + jm_getHalfHeight_0(l_rtsLayer)));
+            let jcond_N102045: i64 = jm_isInside_6__hIIIIII(HumanRTSPlayerGameInput__uget_rectangleCollisionUtil(this), l_rectX1, l_rectY1, l_rectX2, l_rectY2, ji(jm_getX_0(l_viewPosition) + jm_getHalfWidth_0(l_rtsLayer)), ji(jm_getY_0(l_viewPosition) + jm_getHalfHeight_0(l_rtsLayer)));
             if jexc != 0 { break; }
-            if jt(jcond_N102023) {
+            if jt(jcond_N102045) {
                 jm_putF_3__hSOS(HumanRTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), HumanRTSPlayerGameInput__uget_ADDING(this)), jm_getName_0(l_rtsLayer))), this, HumanRTSPlayerGameInput__uget_METHOD(this));
                 if jexc != 0 { break; }
                 jm_select_0(l_rtsLayer);
@@ -239,13 +246,13 @@ recursive fn HumanRTSPlayerGameInput__m_makeSelection_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_gameLayer: i64 = jm_getLastSelectedRtsLayer_0(jm_getSelectedBuildingPlayerGameInput_0(this));
         if jexc != 0 { return 0; }
-        let jcond_N102546: i64 = jb(l_gameLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0());
+        let jcond_N102568: i64 = jb(l_gameLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jcond_N102546) {
+        if jt(jcond_N102568) {
             var l_lastRTSLayer: i64 = l_gameLayer;
-            let jcond_N102645: i64 = jb(jm_getScrollSelectionForm_0(l_lastRTSLayer) != ScrollSelectionForm__s_getNullScrollSelectionForm_0());
+            let jcond_N102667: i64 = jb(jm_getScrollSelectionForm_0(l_lastRTSLayer) != ScrollSelectionForm__s_getNullScrollSelectionForm_0());
             if jexc != 0 { return 0; }
-            if jt(jcond_N102645) {
+            if jt(jcond_N102667) {
                 jm_updateForm_2__hOO(this, jm_getScrollSelectionForm_0(l_lastRTSLayer), jm_getRTSFormInput_0(l_lastRTSLayer));
                 if jexc != 0 { return 0; }
                 jm_setSelectedRtsLayer_1__hO(this, l_lastRTSLayer);
@@ -262,12 +269,12 @@ recursive fn HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO(thi
         if true {
             var l_index: i64 = ji(jm_size_0(jm_getMotionGestureInputList_0(this)) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N102836 = true;
+            var jfirst_N102858 = true;
             loop {
-                if !jfirst_N102836 {
+                if !jfirst_N102858 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N102836 = false;
+                jfirst_N102858 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_motionGestureEvent: i64 = jm_get_1__hI(jm_getMotionGestureInputList_0(this), l_index);
             if jexc != 0 { break; }
@@ -275,15 +282,15 @@ recursive fn HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO(thi
             if jexc != 0 { break; }
             var l_point: i64 = jm_getCurrentPoint_0(l_motionGestureEvent);
             if jexc != 0 { break; }
-            let jcond_N103046: i64 = jb(l_motionGestureInput == jgetf_PRESSED(HumanRTSPlayerGameInput__uget_touchMotionGestureFactory(this)));
+            let jcond_N103068: i64 = jb(l_motionGestureInput == jgetf_PRESSED(HumanRTSPlayerGameInput__uget_touchMotionGestureFactory(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N103046) {
+            if jt(jcond_N103068) {
                 HumanRTSPlayerGameInput__uset_startPoint(this, l_point);
                 HumanRTSPlayerGameInput__uset_endPoint(this, l_point);
             } else {
-            let jcond_N103088: i64 = jb(l_motionGestureInput == jgetf_RELEASED(HumanRTSPlayerGameInput__uget_touchMotionGestureFactory(this)));
+            let jcond_N103110: i64 = jb(l_motionGestureInput == jgetf_RELEASED(HumanRTSPlayerGameInput__uget_touchMotionGestureFactory(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N103088) {
+            if jt(jcond_N103110) {
                 HumanRTSPlayerGameInput__uset_endPoint(this, l_point);
                 jm_makeSelection_0(this);
                 if jexc != 0 { break; }
@@ -303,9 +310,9 @@ recursive fn HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO(thi
 recursive fn HumanRTSPlayerGameInput__m_processMotionInput_1__pO(this: i64, p_layerManager: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_layerManager: i64 = p_layerManager;
-        let jcond_N103582: i64 = jb(jm_size_0(jm_getMotionGestureInputList_0(this)) > 0);
+        let jcond_N103604: i64 = jb(jm_size_0(jm_getMotionGestureInputList_0(this)) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N103582) {
+        if jt(jcond_N103604) {
             var l_endDrag: i64 = jm_processDraggingMotionInput_1__hO(this, l_layerManager);
             if jexc != 0 { return 0; }
             if jt(jnot(HumanRTSPlayerGameInput__uget_isDragging(this))) {
@@ -338,9 +345,9 @@ recursive fn HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO(this: i64, p_rt
     var l_rtsLayer: i64 = p_rtsLayer;
         var l_scrollSelectionForm: i64 = jm_getScrollSelectionForm_0(l_rtsLayer);
         if jexc != 0 { return 0; }
-        let jcond_N104310: i64 = jb(jt(jb(l_scrollSelectionForm != ScrollSelectionForm__s_getNullScrollSelectionForm_0())) && jt(jb(jr_aget(jm_getGroupInterface_0(jm_getRtsPlayerLayerInterface_0(this)), 0) == jr_aget(jm_getGroupInterface_0(l_rtsLayer), 0))));
+        let jcond_N104332: i64 = jb(jt(jb(l_scrollSelectionForm != ScrollSelectionForm__s_getNullScrollSelectionForm_0())) && jt(jb(jr_aget(jm_getGroupInterface_0(jm_getRtsPlayerLayerInterface_0(this)), 0) == jr_aget(jm_getGroupInterface_0(l_rtsLayer), 0))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N104310) {
+        if jt(jcond_N104332) {
             jm_updateForm_2__hOO(this, l_scrollSelectionForm, jm_getRTSFormInput_0(l_rtsLayer));
             if jexc != 0 { return 0; }
             jm_setSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(this), CollidableDestroyableDamageableLayer__s_getNullInstance_0());
@@ -371,9 +378,9 @@ recursive fn HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this: i64, p_
     if jexc != 0 { return 0; }
     var l_rtSLayer: i64 = p_rtSLayer;
     var l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
-        let jcond_N104939: i64 = jb(jt(jb(l_rtSLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0())) && jt(jb(jr_aget(jm_getGroupInterface_0(jm_getRtsPlayerLayerInterface_0(this)), 0) != jr_aget(jm_getGroupInterface_0(l_rtSLayer), 0))));
+        let jcond_N104961: i64 = jb(jt(jb(l_rtSLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0())) && jt(jb(jr_aget(jm_getGroupInterface_0(jm_getRtsPlayerLayerInterface_0(this)), 0) != jr_aget(jm_getGroupInterface_0(l_rtSLayer), 0))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N104939) {
+        if jt(jcond_N104961) {
             jm_add_1__hO(jm_getRtsPlayerLayerInterface_0(this), ErrorSound__s_getInstance_0());
             if jexc != 0 { return 0; }
             jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), HumanRTSPlayerGameInput__uget_notYoursGameNotificationEvent(this));
@@ -382,9 +389,9 @@ recursive fn HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this: i64, p_
         }
         var l_gameCanvas: i64 = jm_getGameCanvas_0(this);
         if jexc != 0 { return 0; }
-        let jcond_N105222: i64 = jb(l_rtSLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0());
+        let jcond_N105244: i64 = jb(l_rtSLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jcond_N105222) {
+        if jt(jcond_N105244) {
             jm_add_1__hO(jm_getRtsPlayerLayerInterface_0(this), SelectBuildingSound__s_getInstance_0());
             if jexc != 0 { return 0; }
             var l_rtsLayer: i64 = l_rtSLayer;
@@ -392,12 +399,12 @@ recursive fn HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this: i64, p_
             if jexc != 0 { return 0; }
             jm_updateFormForLayer_1__hO(this, l_rtsLayer);
             if jexc != 0 { return 0; }
-            let jcond_N105910: i64 = jb(jm_getGameState_0(l_gameCanvas) == jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this)));
+            let jcond_N105932: i64 = jb(jm_getGameState_0(l_gameCanvas) == jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N105910) {
-                let jcond_N106145: i64 = jm_isSelfUpgradeable_0(l_rtsLayer);
+            if jt(jcond_N105932) {
+                let jcond_N106167: i64 = jm_isSelfUpgradeable_0(l_rtsLayer);
                 if jexc != 0 { return 0; }
-                if jt(jcond_N106145) {
+                if jt(jcond_N106167) {
                     jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, RTSTouchButtonsBuilder__new_0());
                     if jexc != 0 { return 0; }
                 } else {
@@ -423,9 +430,9 @@ recursive fn HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this: i64, p_
             if jexc != 0 { return 0; }
             jm_setSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(this), CollidableDestroyableDamageableLayer__s_getNullInstance_0());
             if jexc != 0 { return 0; }
-            let jcond_N105464: i64 = jb(jm_getGameState_0(l_gameCanvas) == jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this)));
+            let jcond_N105486: i64 = jb(jm_getGameState_0(l_gameCanvas) == jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N105464) {
+            if jt(jcond_N105486) {
                 jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0());
                 if jexc != 0 { return 0; }
             } else {
@@ -451,9 +458,9 @@ recursive fn HumanRTSPlayerGameInput__m_updatePaintable_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_list: i64 = jm_getSelectedBasicArrayList_0(jm_getSelectedBuildingPlayerGameInput_0(this));
         if jexc != 0 { return 0; }
-        let jcond_N106578: i64 = jb(jm_size_0(l_list) > 1);
+        let jcond_N106600: i64 = jb(jm_size_0(l_list) > 1);
         if jexc != 0 { return 0; }
-        if jt(jcond_N106578) {
+        if jt(jcond_N106600) {
             var l_geographicMapCompositeInterface: i64 = jm_getGameCanvas_0(this);
             if jexc != 0 { return 0; }
             var l_geographicMapInterface: i64 = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0);
@@ -465,9 +472,9 @@ recursive fn HumanRTSPlayerGameInput__m_updatePaintable_0(this: i64) -> i64 {
             jm_updateRTSLayerInfoSelection_1__hO(jm_getRTSLayerInfoPaintable_0(this), HumanRTSPlayerGameInput__uget_multiSelectPaintable(this));
             if jexc != 0 { return 0; }
         } else {
-        let jcond_N106612: i64 = jb(jm_size_0(l_list) == 1);
+        let jcond_N106634: i64 = jb(jm_size_0(l_list) == 1);
         if jexc != 0 { return 0; }
-        if jt(jcond_N106612) {
+        if jt(jcond_N106634) {
             var l_rtsLayer: i64 = jm_get_1__hI(l_list, 0);
             if jexc != 0 { return 0; }
             jm_updateRTSLayerInfoSelection_1__hO(jm_getRTSLayerInfoPaintable_0(this), jm_createHudPaintable_0(l_rtsLayer));
@@ -484,9 +491,9 @@ recursive fn HumanRTSPlayerGameInput__m_paint_1__pO(this: i64, p_graphics: i64) 
     var l_graphics: i64 = p_graphics;
         RTSPlayerGameInput__m_paint_1__hO(this, l_graphics);
         if jexc != 0 { return 0; }
-        let jcond_N107176: i64 = jb(jt(jb(HumanRTSPlayerGameInput__uget_startPoint(this) != jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()))) && jt(jb(HumanRTSPlayerGameInput__uget_endPoint(this) != jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()))));
+        let jcond_N107198: i64 = jb(jt(jb(HumanRTSPlayerGameInput__uget_startPoint(this) != jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()))) && jt(jb(HumanRTSPlayerGameInput__uget_endPoint(this) != jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N107176) {
+        if jt(jcond_N107198) {
             jm_setColor_1__hI(l_graphics, jm_intValue_0(jgetf_RED(BasicColorFactory__s_getInstance_0())));
             if jexc != 0 { return 0; }
             var l_rectX1: i64 = jm_getX_0(HumanRTSPlayerGameInput__uget_startPoint(this));

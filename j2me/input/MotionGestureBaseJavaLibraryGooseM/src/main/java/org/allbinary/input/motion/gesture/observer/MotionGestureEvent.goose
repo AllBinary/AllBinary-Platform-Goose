@@ -25,8 +25,15 @@ var MotionGestureEvent__sv_HASHCODE: i64 = 0;
 recursive fn MotionGestureEvent__sget_HASHCODE() -> i64 { MotionGestureEvent__clinit(); return MotionGestureEvent__sv_HASHCODE; }
 recursive fn MotionGestureEvent__sset_HASHCODE(v: i64) -> i64 { MotionGestureEvent__clinit(); if jexc != 0 { return 0; } MotionGestureEvent__sv_HASHCODE = v; return v; }
 recursive fn MotionGestureEvent__clinit() -> i64 {
-    if jexc != 0 || MotionGestureEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionGestureEvent__sinit == 2 { return jr_noClassDef("MotionGestureEvent"); }
+    if MotionGestureEvent__sinit != 0 { return 0; }
     MotionGestureEvent__sinit = 1;
+    MotionGestureEvent__clinitBody();
+    if jexc != 0 { MotionGestureEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionGestureEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     MotionGestureEvent__sv_PREVIOUS = jr_str(" Previous: ");

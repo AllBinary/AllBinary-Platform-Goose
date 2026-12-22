@@ -22,8 +22,15 @@ var GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT: i64 = 0;
 recursive fn GameNotification__sget_NULL_GAME_NOTIFICATION_EVENT() -> i64 { GameNotification__clinit(); return GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT; }
 recursive fn GameNotification__sset_NULL_GAME_NOTIFICATION_EVENT(v: i64) -> i64 { GameNotification__clinit(); if jexc != 0 { return 0; } GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT = v; return v; }
 recursive fn GameNotification__clinit() -> i64 {
-    if jexc != 0 || GameNotification__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameNotification__sinit == 2 { return jr_noClassDef("GameNotification"); }
+    if GameNotification__sinit != 0 { return 0; }
     GameNotification__sinit = 1;
+    GameNotification__clinitBody();
+    if jexc != 0 { GameNotification__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameNotification__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GameNotificationEvent__new_5(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Integer__new_1(0), jgetf_RED(BasicColorFactory__s_getInstance_0()), jgetf_FALSE(BooleanFactory__s_getInstance_0())); if jexc != 0 { return 0; } GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT = jv; }

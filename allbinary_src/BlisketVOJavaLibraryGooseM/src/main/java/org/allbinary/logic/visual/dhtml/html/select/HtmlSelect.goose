@@ -19,8 +19,15 @@
 // jfield HtmlSelect END STARTSELECT ENDSELECT SIZE NAME STARTOPTION SELETED ENDOPTION before name after size selected options multiple isMultipleSelect
 var HtmlSelect__sinit: i64 = 0;
 recursive fn HtmlSelect__clinit() -> i64 {
-    if jexc != 0 || HtmlSelect__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlSelect__sinit == 2 { return jr_noClassDef("HtmlSelect"); }
+    if HtmlSelect__sinit != 0 { return 0; }
     HtmlSelect__sinit = 1;
+    HtmlSelect__clinitBody();
+    if jexc != 0 { HtmlSelect__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlSelect__clinitBody() -> i64 {
     HtmlTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -78,7 +85,7 @@ recursive fn HtmlSelect__m_addOptions_1__pS(this: i64, p_fileName: i64) -> i64 {
             var l_lineReader: i64 = LineReader__new_1(l_fileName);
             if jexc != 0 { break; }
             loop {
-                let jcond_N69921: i64 = jm_hasNext_0(l_lineReader); if jexc != 0 || !jt(jcond_N69921) { break; }
+                let jcond_N69943: i64 = jm_hasNext_0(l_lineReader); if jexc != 0 || !jt(jcond_N69943) { break; }
                 var l_option: i64 = jm_next_0(l_lineReader);
                 if jexc != 0 { break; }
                 jm_addOption_1__hS(this, l_option);
@@ -125,18 +132,18 @@ recursive fn HtmlSelect__m_getOptions_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N70452 = true;
+            var jfirst_N70474 = true;
             loop {
-                if !jfirst_N70452 {
+                if !jfirst_N70474 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N70452 = false;
+                jfirst_N70474 = false;
                 if !jt(jb(l_i < l_optionsSize)) { break; }
             var l_value: i64 = jr_aget(l_optionsArray, l_i);
             if jexc != 0 { break; }
-            let jcond_N70530: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            let jcond_N70552: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N70530) {
+            if jt(jcond_N70552) {
                 l_result = jr_concat(l_result, HtmlSelect__uget_STARTOPTION(this));
                 l_result = jr_concat(l_result, HtmlSelect__uget_END(this));
                 l_result = jr_concat(l_result, l_value);
@@ -168,20 +175,20 @@ recursive fn HtmlSelect__m_toString_0(this: i64) -> i64 {
         l_result = jr_concat(l_result, jr_str("\" "));
         if true {
             var l_i: i64 = 0;
-            var jfirst_N71324 = true;
+            var jfirst_N71347 = true;
             loop {
-                if !jfirst_N71324 {
+                if !jfirst_N71347 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N71324 = false;
+                jfirst_N71347 = false;
                 if !jt(jb(l_i < l_attributeSize)) { break; }
             var l_key: i64 = jr_aget(l_attributeKeys, l_i);
             if jexc != 0 { break; }
             var l_value: i64 = jm_get_1__hS(HtmlSelect__uget_otherAttributes(this), l_key);
             if jexc != 0 { break; }
-            let jcond_N71478: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
+            let jcond_N71501: i64 = jb(jt(jb(l_value != 0)) && jt(jb(jm_compareTo_1__hS__xString(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)));
             if jexc != 0 { break; }
-            if jt(jcond_N71478) {
+            if jt(jcond_N71501) {
                 l_result = jr_concat(l_result, l_key);
                 l_result = jr_concat(l_result, jr_str("=\""));
                 l_result = jr_concat(l_result, l_value);
@@ -190,9 +197,9 @@ recursive fn HtmlSelect__m_toString_0(this: i64) -> i64 {
             }
         }
         if jexc != 0 { return 0; }
-        let jcond_N71746: i64 = jm_isMultiple_0(this);
+        let jcond_N71770: i64 = jm_isMultiple_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N71746) {
+        if jt(jcond_N71770) {
             l_result = jr_concat(l_result, jr_concat(jr_concat(jr_str(" "), HtmlSelect__uget_multiple(this)), jr_str(" ")));
         }
         l_result = jr_concat(l_result, HtmlSelect__uget_END(this));

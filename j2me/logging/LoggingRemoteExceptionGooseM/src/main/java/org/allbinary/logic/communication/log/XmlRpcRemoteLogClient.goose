@@ -19,8 +19,15 @@
 // jfield XmlRpcRemoteLogClient noCrypt
 var XmlRpcRemoteLogClient__sinit: i64 = 0;
 recursive fn XmlRpcRemoteLogClient__clinit() -> i64 {
-    if jexc != 0 || XmlRpcRemoteLogClient__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if XmlRpcRemoteLogClient__sinit == 2 { return jr_noClassDef("XmlRpcRemoteLogClient"); }
+    if XmlRpcRemoteLogClient__sinit != 0 { return 0; }
     XmlRpcRemoteLogClient__sinit = 1;
+    XmlRpcRemoteLogClient__clinitBody();
+    if jexc != 0 { XmlRpcRemoteLogClient__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn XmlRpcRemoteLogClient__clinitBody() -> i64 {
     XmlRpcAbeClient__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -55,7 +62,7 @@ recursive fn XmlRpcRemoteLogClient__m_get_1__pO(this: i64, p_anyType: i64) -> i6
             if jexc != 0 { break; }
             var l_serverUrl: i64 = jm_getLicenseServer_1__hI(XmlRpcRemoteLogClient__u_getClientInfo_0(this), jm_getServer_0(this));
             if jexc != 0 { break; }
-            var l_index: i64 = jm_lastIndexOf_1__hS(l_serverUrl, jr_str("/"));
+            var l_index: i64 = jm_lastIndexOf_1__hS__xString(l_serverUrl, jr_str("/"));
             if jexc != 0 { break; }
             jasg(l_serverUrl, jr_concat(jm_substring_2__hII(l_serverUrl, 0, ji(l_index + 1)), jr_str("logservssl.php")));
             if jexc != 0 { break; }
@@ -80,9 +87,9 @@ recursive fn XmlRpcRemoteLogClient__m_get_1__pO(this: i64, p_anyType: i64) -> i6
             jexc = 0;
             jr_println(jr_str("IOException Trying Other Servers"));
             if jexc != 0 { return 0; }
-            let jcond_N71107: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this)));
+            let jcond_N71132: i64 = jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71107) {
+            if jt(jcond_N71132) {
                 return jm_tryAnother_1__hO(this, l_anyType);
             } else {
                 jthrow(Exception__new_1(XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED_MSG(this)));

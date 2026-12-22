@@ -19,8 +19,15 @@
 // jfield EditHeaderValidationView logUtil
 var EditHeaderValidationView__sinit: i64 = 0;
 recursive fn EditHeaderValidationView__clinit() -> i64 {
-    if jexc != 0 || EditHeaderValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EditHeaderValidationView__sinit == 2 { return jr_noClassDef("EditHeaderValidationView"); }
+    if EditHeaderValidationView__sinit != 0 { return 0; }
     EditHeaderValidationView__sinit = 1;
+    EditHeaderValidationView__clinitBody();
+    if jexc != 0 { EditHeaderValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EditHeaderValidationView__clinitBody() -> i64 {
     TopBarView__clinit();
     if jexc != 0 { return 0; }
     return 0;

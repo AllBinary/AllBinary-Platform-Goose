@@ -22,8 +22,15 @@ var UniqueIdGenerator__sv_EXT: i64 = 0;
 recursive fn UniqueIdGenerator__sget_EXT() -> i64 { UniqueIdGenerator__clinit(); return UniqueIdGenerator__sv_EXT; }
 recursive fn UniqueIdGenerator__sset_EXT(v: i64) -> i64 { UniqueIdGenerator__clinit(); if jexc != 0 { return 0; } UniqueIdGenerator__sv_EXT = v; return v; }
 recursive fn UniqueIdGenerator__clinit() -> i64 {
-    if jexc != 0 || UniqueIdGenerator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UniqueIdGenerator__sinit == 2 { return jr_noClassDef("UniqueIdGenerator"); }
+    if UniqueIdGenerator__sinit != 0 { return 0; }
     UniqueIdGenerator__sinit = 1;
+    UniqueIdGenerator__clinitBody();
+    if jexc != 0 { UniqueIdGenerator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UniqueIdGenerator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     UniqueIdGenerator__sv_EXT = jr_str(".unq");
@@ -60,7 +67,7 @@ recursive fn UniqueIdGenerator__m_initialize_1__pI(this: i64, p_value: i64) -> i
             if jexc != 0 { break; }
             jm_add_1__hS(l_vector, UniqueIdGenerator__uget_name(this));
             if jexc != 0 { break; }
-            jm_add_1__hS(l_vector, jm_toString_0(Long__s_valueOf_1__hI(l_value)));
+            jm_add_1__hS(l_vector, jm_toString_0(Long__s_valueOf_1__hI__xlong(l_value)));
             if jexc != 0 { break; }
             jm_insert_1__hO(UniqueIdGenerator__uget_idGeneratorEntity(this), l_vector);
             if jexc != 0 { break; }
@@ -69,9 +76,9 @@ recursive fn UniqueIdGenerator__m_initialize_1__pI(this: i64, p_value: i64) -> i
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73453: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73476: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73453) {
+            if jt(jcond_N73476) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_put_4__hSOSO(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("initialize"), l_e);
@@ -93,7 +100,7 @@ recursive fn UniqueIdGenerator__m_getNext_0(this: i64) -> i64 {
         loop {
             var l_idLong: i64 = jm_get_1__hS(UniqueIdGenerator__uget_idGeneratorEntity(this), UniqueIdGenerator__uget_name(this));
             if jexc != 0 { break; }
-            var l_newValue: i64 = Long__s_valueOf_1__hL(jladd(jm_longValue_0(l_idLong), 1));
+            var l_newValue: i64 = Long__s_valueOf_1__hL__xlong(jladd(jm_longValue_0(l_idLong), 1));
             if jexc != 0 { break; }
             jm_update_2__hSO(UniqueIdGenerator__uget_idGeneratorEntity(this), UniqueIdGenerator__uget_name(this), l_newValue);
             if jexc != 0 { break; }
@@ -103,9 +110,9 @@ recursive fn UniqueIdGenerator__m_getNext_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74069: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74093: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74069) {
+            if jt(jcond_N74093) {
                 var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
                 if jexc != 0 { return 0; }
                 jm_put_4__hSOSO(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("getNext"), l_e);

@@ -19,8 +19,15 @@
 // jfield InputAutomationRobotOSGIServiceVisitor logUtil commonStrings
 var InputAutomationRobotOSGIServiceVisitor__sinit: i64 = 0;
 recursive fn InputAutomationRobotOSGIServiceVisitor__clinit() -> i64 {
-    if jexc != 0 || InputAutomationRobotOSGIServiceVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationRobotOSGIServiceVisitor__sinit == 2 { return jr_noClassDef("InputAutomationRobotOSGIServiceVisitor"); }
+    if InputAutomationRobotOSGIServiceVisitor__sinit != 0 { return 0; }
     InputAutomationRobotOSGIServiceVisitor__sinit = 1;
+    InputAutomationRobotOSGIServiceVisitor__clinitBody();
+    if jexc != 0 { InputAutomationRobotOSGIServiceVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationRobotOSGIServiceVisitor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -51,7 +58,7 @@ recursive fn InputAutomationRobotOSGIServiceVisitor__new_0() -> i64 {
 recursive fn InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xAny(this: i64, p_anyType: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_anyType: i64 = p_anyType;
-        return jm_visit_1__hO(this, l_anyType);
+        return jm_visit_1__hO__xOSGIServiceInterface(this, l_anyType);
     return 0;
 }
 recursive fn InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface(this: i64, p_osgiServiceInterface: i64) -> i64 {
@@ -65,13 +72,13 @@ recursive fn InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIService
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N68990 = true;
+                var jfirst_N68991 = true;
                 loop {
-                    if !jfirst_N68990 {
+                    if !jfirst_N68991 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68990 = false;
-                    let jcond_N69148: i64 = jb(l_index < jr_alen(l_inputRobotInterfaceArray)); if jexc != 0 || !jt(jcond_N69148) { break; }
+                    jfirst_N68991 = false;
+                    let jcond_N69149: i64 = jb(l_index < jr_alen(l_inputRobotInterfaceArray)); if jexc != 0 || !jt(jcond_N69149) { break; }
                 jm_putF_3__hSOS(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jr_concat(jr_str("Adding: "), jm_getName_0(jr_aget(l_inputRobotInterfaceArray, l_index))), this, jr_str("visit"));
                 if jexc != 0 { break; }
                 jm_add_1__hO(InputRobotFactory__s_getInstance_0(), jr_aget(l_inputRobotInterfaceArray, l_index));

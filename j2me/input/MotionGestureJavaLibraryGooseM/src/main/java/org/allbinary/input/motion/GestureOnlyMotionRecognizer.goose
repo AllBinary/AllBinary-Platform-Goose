@@ -25,8 +25,15 @@ var GestureOnlyMotionRecognizer__sv_pointCircularPool: i64 = 0;
 recursive fn GestureOnlyMotionRecognizer__sget_pointCircularPool() -> i64 { GestureOnlyMotionRecognizer__clinit(); return GestureOnlyMotionRecognizer__sv_pointCircularPool; }
 recursive fn GestureOnlyMotionRecognizer__sset_pointCircularPool(v: i64) -> i64 { GestureOnlyMotionRecognizer__clinit(); if jexc != 0 { return 0; } GestureOnlyMotionRecognizer__sv_pointCircularPool = v; return v; }
 recursive fn GestureOnlyMotionRecognizer__clinit() -> i64 {
-    if jexc != 0 || GestureOnlyMotionRecognizer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GestureOnlyMotionRecognizer__sinit == 2 { return jr_noClassDef("GestureOnlyMotionRecognizer"); }
+    if GestureOnlyMotionRecognizer__sinit != 0 { return 0; }
     GestureOnlyMotionRecognizer__sinit = 1;
+    GestureOnlyMotionRecognizer__clinitBody();
+    if jexc != 0 { GestureOnlyMotionRecognizer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GestureOnlyMotionRecognizer__clinitBody() -> i64 {
     MotionRecognizer__clinit();
     if jexc != 0 { return 0; }
     GestureOnlyMotionRecognizer__sv_index = 0;

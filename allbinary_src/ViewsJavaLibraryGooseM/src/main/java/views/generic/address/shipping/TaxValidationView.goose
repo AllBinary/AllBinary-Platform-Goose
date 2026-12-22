@@ -18,8 +18,15 @@
 // jclass TaxValidationView extends ShippingAddressView implements ValidationComponentInterface
 var TaxValidationView__sinit: i64 = 0;
 recursive fn TaxValidationView__clinit() -> i64 {
-    if jexc != 0 || TaxValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TaxValidationView__sinit == 2 { return jr_noClassDef("TaxValidationView"); }
+    if TaxValidationView__sinit != 0 { return 0; }
     TaxValidationView__sinit = 1;
+    TaxValidationView__clinitBody();
+    if jexc != 0 { TaxValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TaxValidationView__clinitBody() -> i64 {
     ShippingAddressView__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -66,7 +73,7 @@ recursive fn TaxValidationView__m_isValid_0(this: i64) -> i64 {
                 if !jt(jb(l_index < l_size)) { break; }
             var l_aStreetAddress: i64 = jm_get_1__hI(l_streetAddressList, l_index);
             if jexc != 0 { break; }
-            let jcond_N73824: i64 = jb(jm_compareTo_1__hS(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0);
+            let jcond_N73824: i64 = jb(jm_compareTo_1__hS__xString(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0);
             if jexc != 0 { break; }
             if jt(jcond_N73824) {
                 TaxValidationView__uset_streetAddress(this, l_aStreetAddress);

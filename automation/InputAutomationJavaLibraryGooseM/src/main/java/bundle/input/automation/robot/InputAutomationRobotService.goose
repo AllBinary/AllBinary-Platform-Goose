@@ -19,8 +19,15 @@
 // jfield InputAutomationRobotService inputRobotInterfaceArray
 var InputAutomationRobotService__sinit: i64 = 0;
 recursive fn InputAutomationRobotService__clinit() -> i64 {
-    if jexc != 0 || InputAutomationRobotService__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationRobotService__sinit == 2 { return jr_noClassDef("InputAutomationRobotService"); }
+    if InputAutomationRobotService__sinit != 0 { return 0; }
     InputAutomationRobotService__sinit = 1;
+    InputAutomationRobotService__clinitBody();
+    if jexc != 0 { InputAutomationRobotService__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationRobotService__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

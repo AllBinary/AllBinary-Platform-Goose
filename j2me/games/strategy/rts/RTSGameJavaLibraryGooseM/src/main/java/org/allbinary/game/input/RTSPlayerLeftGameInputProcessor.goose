@@ -18,8 +18,15 @@
 // jclass RTSPlayerLeftGameInputProcessor extends RTSPlayerGameInputProcessor
 var RTSPlayerLeftGameInputProcessor__sinit: i64 = 0;
 recursive fn RTSPlayerLeftGameInputProcessor__clinit() -> i64 {
-    if jexc != 0 || RTSPlayerLeftGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RTSPlayerLeftGameInputProcessor__sinit == 2 { return jr_noClassDef("RTSPlayerLeftGameInputProcessor"); }
+    if RTSPlayerLeftGameInputProcessor__sinit != 0 { return 0; }
     RTSPlayerLeftGameInputProcessor__sinit = 1;
+    RTSPlayerLeftGameInputProcessor__clinitBody();
+    if jexc != 0 { RTSPlayerLeftGameInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RTSPlayerLeftGameInputProcessor__clinitBody() -> i64 {
     RTSPlayerGameInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

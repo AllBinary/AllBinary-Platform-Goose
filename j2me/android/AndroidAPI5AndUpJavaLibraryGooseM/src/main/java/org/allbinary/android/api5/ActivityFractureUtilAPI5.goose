@@ -22,8 +22,15 @@ var ActivityFractureUtilAPI5__sv_instance5: i64 = 0;
 recursive fn ActivityFractureUtilAPI5__sget_instance5() -> i64 { ActivityFractureUtilAPI5__clinit(); return ActivityFractureUtilAPI5__sv_instance5; }
 recursive fn ActivityFractureUtilAPI5__sset_instance5(v: i64) -> i64 { ActivityFractureUtilAPI5__clinit(); if jexc != 0 { return 0; } ActivityFractureUtilAPI5__sv_instance5 = v; return v; }
 recursive fn ActivityFractureUtilAPI5__clinit() -> i64 {
-    if jexc != 0 || ActivityFractureUtilAPI5__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ActivityFractureUtilAPI5__sinit == 2 { return jr_noClassDef("ActivityFractureUtilAPI5"); }
+    if ActivityFractureUtilAPI5__sinit != 0 { return 0; }
     ActivityFractureUtilAPI5__sinit = 1;
+    ActivityFractureUtilAPI5__clinitBody();
+    if jexc != 0 { ActivityFractureUtilAPI5__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ActivityFractureUtilAPI5__clinitBody() -> i64 {
     ActivityFractureUtilAPI1__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ActivityFractureUtilAPI5__new_0(); if jexc != 0 { return 0; } ActivityFractureUtilAPI5__sv_instance5 = jv; }

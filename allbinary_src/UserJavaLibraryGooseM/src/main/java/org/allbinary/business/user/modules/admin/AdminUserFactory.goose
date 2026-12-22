@@ -18,8 +18,15 @@
 // jclass AdminUserFactory extends Object implements UserFactoryInterface
 var AdminUserFactory__sinit: i64 = 0;
 recursive fn AdminUserFactory__clinit() -> i64 {
-    if jexc != 0 || AdminUserFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdminUserFactory__sinit == 2 { return jr_noClassDef("AdminUserFactory"); }
+    if AdminUserFactory__sinit != 0 { return 0; }
     AdminUserFactory__sinit = 1;
+    AdminUserFactory__clinitBody();
+    if jexc != 0 { AdminUserFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdminUserFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

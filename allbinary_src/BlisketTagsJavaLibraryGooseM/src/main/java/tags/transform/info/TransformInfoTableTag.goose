@@ -18,8 +18,15 @@
 // jclass TransformInfoTableTag extends TableTag
 var TransformInfoTableTag__sinit: i64 = 0;
 recursive fn TransformInfoTableTag__clinit() -> i64 {
-    if jexc != 0 || TransformInfoTableTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoTableTag__sinit == 2 { return jr_noClassDef("TransformInfoTableTag"); }
+    if TransformInfoTableTag__sinit != 0 { return 0; }
     TransformInfoTableTag__sinit = 1;
+    TransformInfoTableTag__clinitBody();
+    if jexc != 0 { TransformInfoTableTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoTableTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

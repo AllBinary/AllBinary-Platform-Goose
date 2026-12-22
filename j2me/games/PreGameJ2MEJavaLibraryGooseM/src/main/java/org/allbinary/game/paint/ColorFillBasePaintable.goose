@@ -19,8 +19,15 @@
 // jfield ColorFillBasePaintable basicColor colorP
 var ColorFillBasePaintable__sinit: i64 = 0;
 recursive fn ColorFillBasePaintable__clinit() -> i64 {
-    if jexc != 0 || ColorFillBasePaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ColorFillBasePaintable__sinit == 2 { return jr_noClassDef("ColorFillBasePaintable"); }
+    if ColorFillBasePaintable__sinit != 0 { return 0; }
     ColorFillBasePaintable__sinit = 1;
+    ColorFillBasePaintable__clinitBody();
+    if jexc != 0 { ColorFillBasePaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ColorFillBasePaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield InventoryUploadMediaUtil logUtil mediaUtil LARGEWIDTH LARGEHEIGHT MEDIUMWIDTH MEDIUMHEIGHT SMALLWIDTH SMALLHEIGHT SMALL MEDIUM LARGE storeFrontInterface itemInterface
 var InventoryUploadMediaUtil__sinit: i64 = 0;
 recursive fn InventoryUploadMediaUtil__clinit() -> i64 {
-    if jexc != 0 || InventoryUploadMediaUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InventoryUploadMediaUtil__sinit == 2 { return jr_noClassDef("InventoryUploadMediaUtil"); }
+    if InventoryUploadMediaUtil__sinit != 0 { return 0; }
     InventoryUploadMediaUtil__sinit = 1;
+    InventoryUploadMediaUtil__clinitBody();
+    if jexc != 0 { InventoryUploadMediaUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InventoryUploadMediaUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -118,15 +125,15 @@ recursive fn InventoryUploadMediaUtil__m_saveFiles_3__pASO(this: i64, p_byteArra
         }
         jm_createNewFile_0(l_originalImageFile);
         if jexc != 0 { return 0; }
-        jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_originalImageFile);
+        jm_write_2__hOO__xInputStream_AbFile(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_originalImageFile);
         if jexc != 0 { return 0; }
         var l_uploadMedia: i64 = UploadMediaSingleton__s_getInstance_0();
         if jexc != 0 { return 0; }
         var l_isMediaSupported: i64 = jb(jt(jm_isWriterSupported_1__hS(l_uploadMedia, jm_getName_0(l_mediaData))) || jt(jm_isReaderSupported_1__hS(l_uploadMedia, jm_getName_0(l_mediaData))));
         if jexc != 0 { return 0; }
-        let jcond_N75090: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N75091: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75090) {
+        if jt(jcond_N75091) {
             jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
             if jexc != 0 { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("Is Image Type: "));
@@ -147,9 +154,9 @@ recursive fn InventoryUploadMediaUtil__m_saveFiles_3__pASO(this: i64, p_byteArra
         if jt(l_isMediaSupported) {
             var l_isMediaResizable: i64 = jm_isWriterMedia_2__hSS(l_uploadMedia, jm_getName_0(l_mediaData), jgetf_RESIZABLE_MEDIA(MediaTypeData__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            let jcond_N75607: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N75608: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N75607) {
+            if jt(jcond_N75608) {
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                 if jexc != 0 { return 0; }
                 jm_append_1__hS(l_stringBuffer, jr_str("Is "));
@@ -168,9 +175,9 @@ recursive fn InventoryUploadMediaUtil__m_saveFiles_3__pASO(this: i64, p_byteArra
                 if jexc != 0 { return 0; }
             }
             if jt(l_isMediaResizable) {
-                let jcond_N77510: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N77514: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N77510) {
+                if jt(jcond_N77514) {
                     jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str("Saving Small Image: "), jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this))), this, jr_str("saveFiles()"));
                     if jexc != 0 { return 0; }
                 }
@@ -183,9 +190,9 @@ recursive fn InventoryUploadMediaUtil__m_saveFiles_3__pASO(this: i64, p_byteArra
             } else {
                 var l_isConvertable: i64 = jm_isConvertableTo_1__hO(l_mediaData, l_defaultMediaData);
                 if jexc != 0 { return 0; }
-                let jcond_N76110: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N76111: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { return 0; }
-                if jt(jcond_N76110) {
+                if jt(jcond_N76111) {
                     jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
                     if jexc != 0 { return 0; }
                     jm_append_1__hS(l_stringBuffer, jr_str("Converting: "));
@@ -204,9 +211,9 @@ recursive fn InventoryUploadMediaUtil__m_saveFiles_3__pASO(this: i64, p_byteArra
                     if jexc != 0 { return 0; }
                 }
                 if jt(l_isConvertable) {
-                    let jcond_N77033: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
+                    let jcond_N77037: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
                     if jexc != 0 { return 0; }
-                    if jt(jcond_N77033) {
+                    if jt(jcond_N77037) {
                         jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str("Saving Small Image: "), jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this))), this, jr_str("saveFiles()"));
                         if jexc != 0 { return 0; }
                     }
@@ -221,26 +228,26 @@ recursive fn InventoryUploadMediaUtil__m_saveFiles_3__pASO(this: i64, p_byteArra
                     if jexc != 0 { return 0; }
                     jm_createNewFile_0(l_smallImageFile);
                     if jexc != 0 { return 0; }
-                    jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_smallImageFile);
+                    jm_write_2__hOO__xInputStream_AbFile(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_smallImageFile);
                     if jexc != 0 { return 0; }
                     var l_mediumImageFile: i64 = AbFile__s_createAbFile_1__hS(jm_getMediumImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)));
                     if jexc != 0 { return 0; }
                     jm_createNewFile_0(l_smallImageFile);
                     if jexc != 0 { return 0; }
-                    jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_mediumImageFile);
+                    jm_write_2__hOO__xInputStream_AbFile(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_mediumImageFile);
                     if jexc != 0 { return 0; }
                     var l_largeImageFile: i64 = AbFile__s_createAbFile_1__hS(jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)));
                     if jexc != 0 { return 0; }
                     jm_createNewFile_0(l_largeImageFile);
                     if jexc != 0 { return 0; }
-                    jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_largeImageFile);
+                    jm_write_2__hOO__xInputStream_AbFile(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_largeImageFile);
                     if jexc != 0 { return 0; }
                 }
             }
         }
-        let jcond_N77987: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N77991: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N77987) {
+        if jt(jcond_N77991) {
             var l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jgetf_END(l_commonStrings), this, jr_str("saveFiles()"));

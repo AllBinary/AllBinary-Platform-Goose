@@ -22,8 +22,15 @@ var DrawStringUtil__sv_instance: i64 = 0;
 recursive fn DrawStringUtil__sget_instance() -> i64 { DrawStringUtil__clinit(); return DrawStringUtil__sv_instance; }
 recursive fn DrawStringUtil__sset_instance(v: i64) -> i64 { DrawStringUtil__clinit(); if jexc != 0 { return 0; } DrawStringUtil__sv_instance = v; return v; }
 recursive fn DrawStringUtil__clinit() -> i64 {
-    if jexc != 0 || DrawStringUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DrawStringUtil__sinit == 2 { return jr_noClassDef("DrawStringUtil"); }
+    if DrawStringUtil__sinit != 0 { return 0; }
     DrawStringUtil__sinit = 1;
+    DrawStringUtil__clinitBody();
+    if jexc != 0 { DrawStringUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DrawStringUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = DrawStringUtil__new_0(); if jexc != 0 { return 0; } DrawStringUtil__sv_instance = jv; }

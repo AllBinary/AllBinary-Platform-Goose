@@ -18,8 +18,15 @@
 // jclass GatewayValidationView extends HttpStoreComponentView implements ValidationComponentInterface
 var GatewayValidationView__sinit: i64 = 0;
 recursive fn GatewayValidationView__clinit() -> i64 {
-    if jexc != 0 || GatewayValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GatewayValidationView__sinit == 2 { return jr_noClassDef("GatewayValidationView"); }
+    if GatewayValidationView__sinit != 0 { return 0; }
     GatewayValidationView__sinit = 1;
+    GatewayValidationView__clinitBody();
+    if jexc != 0 { GatewayValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GatewayValidationView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

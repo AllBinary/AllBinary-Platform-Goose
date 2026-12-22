@@ -22,8 +22,15 @@ var DistanceUtil__sv_instance: i64 = 0;
 recursive fn DistanceUtil__sget_instance() -> i64 { DistanceUtil__clinit(); return DistanceUtil__sv_instance; }
 recursive fn DistanceUtil__sset_instance(v: i64) -> i64 { DistanceUtil__clinit(); if jexc != 0 { return 0; } DistanceUtil__sv_instance = v; return v; }
 recursive fn DistanceUtil__clinit() -> i64 {
-    if jexc != 0 || DistanceUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DistanceUtil__sinit == 2 { return jr_noClassDef("DistanceUtil"); }
+    if DistanceUtil__sinit != 0 { return 0; }
     DistanceUtil__sinit = 1;
+    DistanceUtil__clinitBody();
+    if jexc != 0 { DistanceUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DistanceUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = DistanceUtil__new_0(); if jexc != 0 { return 0; } DistanceUtil__sv_instance = jv; }

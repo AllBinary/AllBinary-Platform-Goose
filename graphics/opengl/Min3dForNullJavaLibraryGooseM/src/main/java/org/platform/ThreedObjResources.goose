@@ -22,8 +22,15 @@ var ThreedObjResources__sv_instance: i64 = 0;
 recursive fn ThreedObjResources__sget_instance() -> i64 { ThreedObjResources__clinit(); return ThreedObjResources__sv_instance; }
 recursive fn ThreedObjResources__sset_instance(v: i64) -> i64 { ThreedObjResources__clinit(); if jexc != 0 { return 0; } ThreedObjResources__sv_instance = v; return v; }
 recursive fn ThreedObjResources__clinit() -> i64 {
-    if jexc != 0 || ThreedObjResources__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ThreedObjResources__sinit == 2 { return jr_noClassDef("ThreedObjResources"); }
+    if ThreedObjResources__sinit != 0 { return 0; }
     ThreedObjResources__sinit = 1;
+    ThreedObjResources__clinitBody();
+    if jexc != 0 { ThreedObjResources__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ThreedObjResources__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ThreedObjResources__new_0(); if jexc != 0 { return 0; } ThreedObjResources__sv_instance = jv; }

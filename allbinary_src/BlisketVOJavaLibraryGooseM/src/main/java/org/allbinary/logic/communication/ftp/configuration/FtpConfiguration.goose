@@ -19,8 +19,15 @@
 // jfield FtpConfiguration ftpServer ftpPath ftpUserName ftpPassword
 var FtpConfiguration__sinit: i64 = 0;
 recursive fn FtpConfiguration__clinit() -> i64 {
-    if jexc != 0 || FtpConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FtpConfiguration__sinit == 2 { return jr_noClassDef("FtpConfiguration"); }
+    if FtpConfiguration__sinit != 0 { return 0; }
     FtpConfiguration__sinit = 1;
+    FtpConfiguration__clinitBody();
+    if jexc != 0 { FtpConfiguration__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FtpConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

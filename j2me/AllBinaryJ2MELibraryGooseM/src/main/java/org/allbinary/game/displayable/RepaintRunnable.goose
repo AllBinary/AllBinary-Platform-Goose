@@ -19,8 +19,15 @@
 // jfield RepaintRunnable canvas
 var RepaintRunnable__sinit: i64 = 0;
 recursive fn RepaintRunnable__clinit() -> i64 {
-    if jexc != 0 || RepaintRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RepaintRunnable__sinit == 2 { return jr_noClassDef("RepaintRunnable"); }
+    if RepaintRunnable__sinit != 0 { return 0; }
     RepaintRunnable__sinit = 1;
+    RepaintRunnable__clinitBody();
+    if jexc != 0 { RepaintRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RepaintRunnable__clinitBody() -> i64 {
     ARunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;

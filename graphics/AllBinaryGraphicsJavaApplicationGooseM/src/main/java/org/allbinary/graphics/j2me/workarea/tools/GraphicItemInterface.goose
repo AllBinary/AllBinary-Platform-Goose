@@ -49,8 +49,15 @@
 // jabstract GraphicItemInterface duplicate_0
 var GraphicItemInterface__sinit: i64 = 0;
 recursive fn GraphicItemInterface__clinit() -> i64 {
-    if jexc != 0 || GraphicItemInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GraphicItemInterface__sinit == 2 { return jr_noClassDef("GraphicItemInterface"); }
+    if GraphicItemInterface__sinit != 0 { return 0; }
     GraphicItemInterface__sinit = 1;
+    GraphicItemInterface__clinitBody();
+    if jexc != 0 { GraphicItemInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GraphicItemInterface__clinitBody() -> i64 {
     return 0;
 }
 

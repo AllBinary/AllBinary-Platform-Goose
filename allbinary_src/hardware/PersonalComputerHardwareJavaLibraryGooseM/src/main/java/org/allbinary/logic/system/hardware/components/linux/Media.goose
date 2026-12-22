@@ -19,8 +19,15 @@
 // jfield Media data
 var Media__sinit: i64 = 0;
 recursive fn Media__clinit() -> i64 {
-    if jexc != 0 || Media__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Media__sinit == 2 { return jr_noClassDef("Media"); }
+    if Media__sinit != 0 { return 0; }
     Media__sinit = 1;
+    Media__clinitBody();
+    if jexc != 0 { Media__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Media__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

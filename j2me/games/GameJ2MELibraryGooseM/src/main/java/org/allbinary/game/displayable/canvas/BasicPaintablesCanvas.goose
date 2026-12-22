@@ -19,8 +19,15 @@
 // jfield BasicPaintablesCanvas paintableArray colorFillPaintable
 var BasicPaintablesCanvas__sinit: i64 = 0;
 recursive fn BasicPaintablesCanvas__clinit() -> i64 {
-    if jexc != 0 || BasicPaintablesCanvas__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicPaintablesCanvas__sinit == 2 { return jr_noClassDef("BasicPaintablesCanvas"); }
+    if BasicPaintablesCanvas__sinit != 0 { return 0; }
     BasicPaintablesCanvas__sinit = 1;
+    BasicPaintablesCanvas__clinitBody();
+    if jexc != 0 { BasicPaintablesCanvas__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicPaintablesCanvas__clinitBody() -> i64 {
     GameCommandCanvas__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -61,12 +68,12 @@ recursive fn BasicPaintablesCanvas__m_paint_1__pO(this: i64, p_graphics: i64) ->
         if true {
             var l_index: i64 = ji(jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N79143 = true;
+            var jfirst_N79165 = true;
             loop {
-                if !jfirst_N79143 {
+                if !jfirst_N79165 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N79143 = false;
+                jfirst_N79165 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics);
             if jexc != 0 { break; }

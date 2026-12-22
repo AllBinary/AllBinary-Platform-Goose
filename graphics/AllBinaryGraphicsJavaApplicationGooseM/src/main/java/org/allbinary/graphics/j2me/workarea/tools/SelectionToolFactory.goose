@@ -18,8 +18,15 @@
 // jclass SelectionToolFactory extends Object implements GraphicsItemInterfaceFactoryInterface
 var SelectionToolFactory__sinit: i64 = 0;
 recursive fn SelectionToolFactory__clinit() -> i64 {
-    if jexc != 0 || SelectionToolFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SelectionToolFactory__sinit == 2 { return jr_noClassDef("SelectionToolFactory"); }
+    if SelectionToolFactory__sinit != 0 { return 0; }
     SelectionToolFactory__sinit = 1;
+    SelectionToolFactory__clinitBody();
+    if jexc != 0 { SelectionToolFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SelectionToolFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

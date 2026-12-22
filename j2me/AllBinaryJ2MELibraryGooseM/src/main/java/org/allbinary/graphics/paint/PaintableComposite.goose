@@ -19,8 +19,15 @@
 // jfield PaintableComposite paintableArray
 var PaintableComposite__sinit: i64 = 0;
 recursive fn PaintableComposite__clinit() -> i64 {
-    if jexc != 0 || PaintableComposite__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaintableComposite__sinit == 2 { return jr_noClassDef("PaintableComposite"); }
+    if PaintableComposite__sinit != 0 { return 0; }
     PaintableComposite__sinit = 1;
+    PaintableComposite__clinitBody();
+    if jexc != 0 { PaintableComposite__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaintableComposite__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

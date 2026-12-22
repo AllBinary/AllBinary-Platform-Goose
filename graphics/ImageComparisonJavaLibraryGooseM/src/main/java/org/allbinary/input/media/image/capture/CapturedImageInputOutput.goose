@@ -19,8 +19,15 @@
 // jfield CapturedImageInputOutput logUtil
 var CapturedImageInputOutput__sinit: i64 = 0;
 recursive fn CapturedImageInputOutput__clinit() -> i64 {
-    if jexc != 0 || CapturedImageInputOutput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CapturedImageInputOutput__sinit == 2 { return jr_noClassDef("CapturedImageInputOutput"); }
+    if CapturedImageInputOutput__sinit != 0 { return 0; }
     CapturedImageInputOutput__sinit = 1;
+    CapturedImageInputOutput__clinitBody();
+    if jexc != 0 { CapturedImageInputOutput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CapturedImageInputOutput__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -75,11 +82,11 @@ recursive fn CapturedImageInputOutput__m_save_2__pOO(this: i64, p_bufferedImage:
         if jexc != 0 { return 0; }
         var l_filePath: i64 = jm_toString_0(l_filePathStringBuffer);
         if jexc != 0 { return 0; }
-        jm_putF_3__hSOS(CapturedImageInputOutput__uget_logUtil(this), (jr_concat(jr_concat(jr_str("Image File Path: "), l_filePath), jm_toString_1__hO(l_imageUtil, l_bufferedImage))), this, jgetf_SAVE(l_commonStrings));
+        jm_putF_3__hSOS(CapturedImageInputOutput__uget_logUtil(this), (jr_concat(jr_concat(jr_str("Image File Path: "), l_filePath), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage))), this, jgetf_SAVE(l_commonStrings));
         if jexc != 0 { return 0; }
         var l_imagePersistanceUtil: i64 = ImagePersistanceUtil__s_getInstance_0();
         if jexc != 0 { return 0; }
-        jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, l_filePath, l_bufferedImage);
+        jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, l_filePath, l_bufferedImage);
         if jexc != 0 { return 0; }
     return 0;
 }

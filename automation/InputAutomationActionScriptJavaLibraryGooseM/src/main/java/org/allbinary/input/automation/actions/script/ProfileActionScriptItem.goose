@@ -55,8 +55,15 @@ var ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT: i64 = 0;
 recursive fn ProfileActionScriptItem__sget_NEW_IMAGE_OUTPUT() -> i64 { ProfileActionScriptItem__clinit(); return ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT; }
 recursive fn ProfileActionScriptItem__sset_NEW_IMAGE_OUTPUT(v: i64) -> i64 { ProfileActionScriptItem__clinit(); if jexc != 0 { return 0; } ProfileActionScriptItem__sv_NEW_IMAGE_OUTPUT = v; return v; }
 recursive fn ProfileActionScriptItem__clinit() -> i64 {
-    if jexc != 0 || ProfileActionScriptItem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ProfileActionScriptItem__sinit == 2 { return jr_noClassDef("ProfileActionScriptItem"); }
+    if ProfileActionScriptItem__sinit != 0 { return 0; }
     ProfileActionScriptItem__sinit = 1;
+    ProfileActionScriptItem__clinitBody();
+    if jexc != 0 { ProfileActionScriptItem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ProfileActionScriptItem__clinitBody() -> i64 {
     DefaultMutableTreeNode__clinit();
     if jexc != 0 { return 0; }
     ProfileActionScriptItem__sv_EDIT = jr_str("Edit");
@@ -135,9 +142,9 @@ recursive fn ProfileActionScriptItem__m_init_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         jm_addActionListener_1__hO(l_jMenuItemDelete, this);
         if jexc != 0 { return 0; }
-        jm_add_1__hO(jm_getJPopupMenu_0(this), l_jMenuItemEdit);
+        jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this), l_jMenuItemEdit);
         if jexc != 0 { return 0; }
-        jm_add_1__hO(jm_getJPopupMenu_0(this), l_jMenuItemDelete);
+        jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this), l_jMenuItemDelete);
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -162,9 +169,9 @@ recursive fn ProfileActionScriptItem__m_showDialog_0(this: i64) -> i64 {
 recursive fn ProfileActionScriptItem__m_actionPerformed_1__pO(this: i64, p_actionEvent: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_actionEvent: i64 = p_actionEvent;
-        let jcond_N70797: i64 = jb(jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), ProfileActionScriptItem__sget_EDIT()) == 0);
+        let jcond_N70799: i64 = jb(jm_compareTo_1__hS__xString(jm_getActionCommand_0(l_actionEvent), ProfileActionScriptItem__sget_EDIT()) == 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N70797) {
+        if jt(jcond_N70799) {
             jm_showDialog_0(this);
             if jexc != 0 { return 0; }
         }

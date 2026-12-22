@@ -22,8 +22,15 @@ var TransformInfosData__sv_instance: i64 = 0;
 recursive fn TransformInfosData__sget_instance() -> i64 { TransformInfosData__clinit(); return TransformInfosData__sv_instance; }
 recursive fn TransformInfosData__sset_instance(v: i64) -> i64 { TransformInfosData__clinit(); if jexc != 0 { return 0; } TransformInfosData__sv_instance = v; return v; }
 recursive fn TransformInfosData__clinit() -> i64 {
-    if jexc != 0 || TransformInfosData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfosData__sinit == 2 { return jr_noClassDef("TransformInfosData"); }
+    if TransformInfosData__sinit != 0 { return 0; }
     TransformInfosData__sinit = 1;
+    TransformInfosData__clinitBody();
+    if jexc != 0 { TransformInfosData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfosData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TransformInfosData__new_0(); if jexc != 0 { return 0; } TransformInfosData__sv_instance = jv; }

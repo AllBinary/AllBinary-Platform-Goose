@@ -33,8 +33,15 @@ var UrlGlobalsData__sv_MAINPATH: i64 = 0;
 recursive fn UrlGlobalsData__sget_MAINPATH() -> i64 { UrlGlobalsData__clinit(); return UrlGlobalsData__sv_MAINPATH; }
 recursive fn UrlGlobalsData__sset_MAINPATH(v: i64) -> i64 { UrlGlobalsData__clinit(); if jexc != 0 { return 0; } UrlGlobalsData__sv_MAINPATH = v; return v; }
 recursive fn UrlGlobalsData__clinit() -> i64 {
-    if jexc != 0 || UrlGlobalsData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UrlGlobalsData__sinit == 2 { return jr_noClassDef("UrlGlobalsData"); }
+    if UrlGlobalsData__sinit != 0 { return 0; }
     UrlGlobalsData__sinit = 1;
+    UrlGlobalsData__clinitBody();
+    if jexc != 0 { UrlGlobalsData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UrlGlobalsData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     UrlGlobalsData__sv_NAME = jr_str("URLGLOBALS_NAME");

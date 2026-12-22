@@ -19,8 +19,15 @@
 // jfield TrackingEvent layerInterface
 var TrackingEvent__sinit: i64 = 0;
 recursive fn TrackingEvent__clinit() -> i64 {
-    if jexc != 0 || TrackingEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TrackingEvent__sinit == 2 { return jr_noClassDef("TrackingEvent"); }
+    if TrackingEvent__sinit != 0 { return 0; }
     TrackingEvent__sinit = 1;
+    TrackingEvent__clinitBody();
+    if jexc != 0 { TrackingEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TrackingEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

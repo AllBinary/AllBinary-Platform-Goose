@@ -19,8 +19,15 @@
 // jfield GameCanvasNonBotPaintable gameCanvas
 var GameCanvasNonBotPaintable__sinit: i64 = 0;
 recursive fn GameCanvasNonBotPaintable__clinit() -> i64 {
-    if jexc != 0 || GameCanvasNonBotPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameCanvasNonBotPaintable__sinit == 2 { return jr_noClassDef("GameCanvasNonBotPaintable"); }
+    if GameCanvasNonBotPaintable__sinit != 0 { return 0; }
     GameCanvasNonBotPaintable__sinit = 1;
+    GameCanvasNonBotPaintable__clinitBody();
+    if jexc != 0 { GameCanvasNonBotPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameCanvasNonBotPaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

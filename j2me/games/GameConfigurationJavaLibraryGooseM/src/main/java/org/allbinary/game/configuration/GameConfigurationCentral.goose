@@ -22,8 +22,15 @@ var GameConfigurationCentral__sv_SINGLETON: i64 = 0;
 recursive fn GameConfigurationCentral__sget_SINGLETON() -> i64 { GameConfigurationCentral__clinit(); return GameConfigurationCentral__sv_SINGLETON; }
 recursive fn GameConfigurationCentral__sset_SINGLETON(v: i64) -> i64 { GameConfigurationCentral__clinit(); if jexc != 0 { return 0; } GameConfigurationCentral__sv_SINGLETON = v; return v; }
 recursive fn GameConfigurationCentral__clinit() -> i64 {
-    if jexc != 0 || GameConfigurationCentral__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameConfigurationCentral__sinit == 2 { return jr_noClassDef("GameConfigurationCentral"); }
+    if GameConfigurationCentral__sinit != 0 { return 0; }
     GameConfigurationCentral__sinit = 1;
+    GameConfigurationCentral__clinitBody();
+    if jexc != 0 { GameConfigurationCentral__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameConfigurationCentral__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } GameConfigurationCentral__sv_SINGLETON = jv; }
@@ -107,13 +114,13 @@ recursive fn GameConfigurationCentral__m_load_1__pO(this: i64, p_abeClientInform
             if jexc != 0 { break; }
             jm_clear_0(l_keyValuePersistance);
             if jexc != 0 { break; }
-            jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation);
+            jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation);
             if jexc != 0 { break; }
             var l_list: i64 = jm_getIds_0(l_keyValuePersistance);
             if jexc != 0 { break; }
-            let jcond_N72927: i64 = jb(jm_size_0(l_list) > 0);
+            let jcond_N72928: i64 = jb(jm_size_0(l_list) > 0);
             if jexc != 0 { break; }
-            if jt(jcond_N72927) {
+            if jt(jcond_N72928) {
                 var l_hashtable: i64 = jm_get_1__hI(l_keyValuePersistance, 0);
                 if jexc != 0 { break; }
                 var l_anyType: i64 = jm_getName_0(GameConfigurationCentral__uget_SCALE(this));

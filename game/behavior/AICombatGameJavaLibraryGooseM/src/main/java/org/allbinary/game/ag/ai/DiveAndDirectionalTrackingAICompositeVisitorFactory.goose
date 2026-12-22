@@ -18,8 +18,15 @@
 // jclass DiveAndDirectionalTrackingAICompositeVisitorFactory extends Object
 var DiveAndDirectionalTrackingAICompositeVisitorFactory__sinit: i64 = 0;
 recursive fn DiveAndDirectionalTrackingAICompositeVisitorFactory__clinit() -> i64 {
-    if jexc != 0 || DiveAndDirectionalTrackingAICompositeVisitorFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DiveAndDirectionalTrackingAICompositeVisitorFactory__sinit == 2 { return jr_noClassDef("DiveAndDirectionalTrackingAICompositeVisitorFactory"); }
+    if DiveAndDirectionalTrackingAICompositeVisitorFactory__sinit != 0 { return 0; }
     DiveAndDirectionalTrackingAICompositeVisitorFactory__sinit = 1;
+    DiveAndDirectionalTrackingAICompositeVisitorFactory__clinitBody();
+    if jexc != 0 { DiveAndDirectionalTrackingAICompositeVisitorFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DiveAndDirectionalTrackingAICompositeVisitorFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

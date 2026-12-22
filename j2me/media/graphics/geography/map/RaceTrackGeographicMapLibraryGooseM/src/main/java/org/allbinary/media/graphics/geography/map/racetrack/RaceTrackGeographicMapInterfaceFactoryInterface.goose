@@ -20,8 +20,15 @@
 // jabstract RaceTrackGeographicMapInterfaceFactoryInterface getTrackInstance_1
 var RaceTrackGeographicMapInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn RaceTrackGeographicMapInterfaceFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || RaceTrackGeographicMapInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RaceTrackGeographicMapInterfaceFactoryInterface__sinit == 2 { return jr_noClassDef("RaceTrackGeographicMapInterfaceFactoryInterface"); }
+    if RaceTrackGeographicMapInterfaceFactoryInterface__sinit != 0 { return 0; }
     RaceTrackGeographicMapInterfaceFactoryInterface__sinit = 1;
+    RaceTrackGeographicMapInterfaceFactoryInterface__clinitBody();
+    if jexc != 0 { RaceTrackGeographicMapInterfaceFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RaceTrackGeographicMapInterfaceFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

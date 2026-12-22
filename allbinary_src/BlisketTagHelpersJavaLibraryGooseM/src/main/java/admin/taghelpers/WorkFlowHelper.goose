@@ -19,8 +19,15 @@
 // jfield WorkFlowHelper logUtil hashMap pageContext portion
 var WorkFlowHelper__sinit: i64 = 0;
 recursive fn WorkFlowHelper__clinit() -> i64 {
-    if jexc != 0 || WorkFlowHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkFlowHelper__sinit == 2 { return jr_noClassDef("WorkFlowHelper"); }
+    if WorkFlowHelper__sinit != 0 { return 0; }
     WorkFlowHelper__sinit = 1;
+    WorkFlowHelper__clinitBody();
+    if jexc != 0 { WorkFlowHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkFlowHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

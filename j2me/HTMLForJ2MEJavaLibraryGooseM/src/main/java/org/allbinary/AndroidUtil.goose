@@ -18,8 +18,15 @@
 // jclass AndroidUtil extends Object
 var AndroidUtil__sinit: i64 = 0;
 recursive fn AndroidUtil__clinit() -> i64 {
-    if jexc != 0 || AndroidUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AndroidUtil__sinit == 2 { return jr_noClassDef("AndroidUtil"); }
+    if AndroidUtil__sinit != 0 { return 0; }
     AndroidUtil__sinit = 1;
+    AndroidUtil__clinitBody();
+    if jexc != 0 { AndroidUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AndroidUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass DirectoryFileVisitor extends Object implements VisitorInterface FileFilter
 var DirectoryFileVisitor__sinit: i64 = 0;
 recursive fn DirectoryFileVisitor__clinit() -> i64 {
-    if jexc != 0 || DirectoryFileVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DirectoryFileVisitor__sinit == 2 { return jr_noClassDef("DirectoryFileVisitor"); }
+    if DirectoryFileVisitor__sinit != 0 { return 0; }
     DirectoryFileVisitor__sinit = 1;
+    DirectoryFileVisitor__clinitBody();
+    if jexc != 0 { DirectoryFileVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DirectoryFileVisitor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

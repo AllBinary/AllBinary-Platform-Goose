@@ -19,8 +19,15 @@
 // jfield DestroyEventFactory combatGameCanvas
 var DestroyEventFactory__sinit: i64 = 0;
 recursive fn DestroyEventFactory__clinit() -> i64 {
-    if jexc != 0 || DestroyEventFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DestroyEventFactory__sinit == 2 { return jr_noClassDef("DestroyEventFactory"); }
+    if DestroyEventFactory__sinit != 0 { return 0; }
     DestroyEventFactory__sinit = 1;
+    DestroyEventFactory__clinitBody();
+    if jexc != 0 { DestroyEventFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DestroyEventFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

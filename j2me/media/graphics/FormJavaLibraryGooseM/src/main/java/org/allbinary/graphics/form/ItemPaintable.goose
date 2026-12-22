@@ -18,8 +18,15 @@
 // jclass ItemPaintable extends Object
 var ItemPaintable__sinit: i64 = 0;
 recursive fn ItemPaintable__clinit() -> i64 {
-    if jexc != 0 || ItemPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ItemPaintable__sinit == 2 { return jr_noClassDef("ItemPaintable"); }
+    if ItemPaintable__sinit != 0 { return 0; }
     ItemPaintable__sinit = 1;
+    ItemPaintable__clinitBody();
+    if jexc != 0 { ItemPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ItemPaintable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

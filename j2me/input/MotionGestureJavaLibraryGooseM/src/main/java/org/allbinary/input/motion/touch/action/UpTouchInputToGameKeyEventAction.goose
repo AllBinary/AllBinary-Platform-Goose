@@ -21,8 +21,15 @@ var UpTouchInputToGameKeyEventAction__sv_instance: i64 = 0;
 recursive fn UpTouchInputToGameKeyEventAction__sget_instance() -> i64 { UpTouchInputToGameKeyEventAction__clinit(); return UpTouchInputToGameKeyEventAction__sv_instance; }
 recursive fn UpTouchInputToGameKeyEventAction__sset_instance(v: i64) -> i64 { UpTouchInputToGameKeyEventAction__clinit(); if jexc != 0 { return 0; } UpTouchInputToGameKeyEventAction__sv_instance = v; return v; }
 recursive fn UpTouchInputToGameKeyEventAction__clinit() -> i64 {
-    if jexc != 0 || UpTouchInputToGameKeyEventAction__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UpTouchInputToGameKeyEventAction__sinit == 2 { return jr_noClassDef("UpTouchInputToGameKeyEventAction"); }
+    if UpTouchInputToGameKeyEventAction__sinit != 0 { return 0; }
     UpTouchInputToGameKeyEventAction__sinit = 1;
+    UpTouchInputToGameKeyEventAction__clinitBody();
+    if jexc != 0 { UpTouchInputToGameKeyEventAction__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UpTouchInputToGameKeyEventAction__clinitBody() -> i64 {
     GameKeyCompleteMotionGestureInputEvent__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } UpTouchInputToGameKeyEventAction__sv_instance = jv; }

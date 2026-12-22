@@ -19,8 +19,15 @@
 // jfield AllBinarySpriteRotationAnimationFactory animationFactorySpriteScaleUtil
 var AllBinarySpriteRotationAnimationFactory__sinit: i64 = 0;
 recursive fn AllBinarySpriteRotationAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || AllBinarySpriteRotationAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinarySpriteRotationAnimationFactory__sinit == 2 { return jr_noClassDef("AllBinarySpriteRotationAnimationFactory"); }
+    if AllBinarySpriteRotationAnimationFactory__sinit != 0 { return 0; }
     AllBinarySpriteRotationAnimationFactory__sinit = 1;
+    AllBinarySpriteRotationAnimationFactory__clinitBody();
+    if jexc != 0 { AllBinarySpriteRotationAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinarySpriteRotationAnimationFactory__clinitBody() -> i64 {
     BaseImageAnimationFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

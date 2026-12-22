@@ -19,8 +19,15 @@
 // jfield ImageRotationAnimationFactory angleIncrement
 var ImageRotationAnimationFactory__sinit: i64 = 0;
 recursive fn ImageRotationAnimationFactory__clinit() -> i64 {
-    if jexc != 0 || ImageRotationAnimationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageRotationAnimationFactory__sinit == 2 { return jr_noClassDef("ImageRotationAnimationFactory"); }
+    if ImageRotationAnimationFactory__sinit != 0 { return 0; }
     ImageRotationAnimationFactory__sinit = 1;
+    ImageRotationAnimationFactory__clinitBody();
+    if jexc != 0 { ImageRotationAnimationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageRotationAnimationFactory__clinitBody() -> i64 {
     BaseImageAnimationFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

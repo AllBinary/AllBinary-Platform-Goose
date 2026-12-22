@@ -18,8 +18,15 @@
 // jclass MultiPlayerGameLayer extends CollidableDestroyableDamageableLayer implements MultiPlayerGameLayerInterface
 var MultiPlayerGameLayer__sinit: i64 = 0;
 recursive fn MultiPlayerGameLayer__clinit() -> i64 {
-    if jexc != 0 || MultiPlayerGameLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MultiPlayerGameLayer__sinit == 2 { return jr_noClassDef("MultiPlayerGameLayer"); }
+    if MultiPlayerGameLayer__sinit != 0 { return 0; }
     MultiPlayerGameLayer__sinit = 1;
+    MultiPlayerGameLayer__clinitBody();
+    if jexc != 0 { MultiPlayerGameLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MultiPlayerGameLayer__clinitBody() -> i64 {
     CollidableDestroyableDamageableLayer__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield ColorAverage avgRed avgGreen avgBlue
 var ColorAverage__sinit: i64 = 0;
 recursive fn ColorAverage__clinit() -> i64 {
-    if jexc != 0 || ColorAverage__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ColorAverage__sinit == 2 { return jr_noClassDef("ColorAverage"); }
+    if ColorAverage__sinit != 0 { return 0; }
     ColorAverage__sinit = 1;
+    ColorAverage__clinitBody();
+    if jexc != 0 { ColorAverage__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ColorAverage__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

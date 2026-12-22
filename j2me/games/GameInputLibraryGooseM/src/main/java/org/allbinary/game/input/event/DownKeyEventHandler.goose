@@ -25,8 +25,15 @@ var DownKeyEventHandler__sv_instanceArray: i64 = 0;
 recursive fn DownKeyEventHandler__sget_instanceArray() -> i64 { DownKeyEventHandler__clinit(); return DownKeyEventHandler__sv_instanceArray; }
 recursive fn DownKeyEventHandler__sset_instanceArray(v: i64) -> i64 { DownKeyEventHandler__clinit(); if jexc != 0 { return 0; } DownKeyEventHandler__sv_instanceArray = v; return v; }
 recursive fn DownKeyEventHandler__clinit() -> i64 {
-    if jexc != 0 || DownKeyEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DownKeyEventHandler__sinit == 2 { return jr_noClassDef("DownKeyEventHandler"); }
+    if DownKeyEventHandler__sinit != 0 { return 0; }
     DownKeyEventHandler__sinit = 1;
+    DownKeyEventHandler__clinitBody();
+    if jexc != 0 { DownKeyEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DownKeyEventHandler__clinitBody() -> i64 {
     DownKeyEventHandlerBase__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = DownKeyEventHandler__new_0(); if jexc != 0 { return 0; } DownKeyEventHandler__sv_instance = jv; }

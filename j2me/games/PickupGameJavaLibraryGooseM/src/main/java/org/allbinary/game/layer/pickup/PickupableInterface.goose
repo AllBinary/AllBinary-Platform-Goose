@@ -18,8 +18,15 @@
 // jinterface PickupableInterface
 var PickupableInterface__sinit: i64 = 0;
 recursive fn PickupableInterface__clinit() -> i64 {
-    if jexc != 0 || PickupableInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PickupableInterface__sinit == 2 { return jr_noClassDef("PickupableInterface"); }
+    if PickupableInterface__sinit != 0 { return 0; }
     PickupableInterface__sinit = 1;
+    PickupableInterface__clinitBody();
+    if jexc != 0 { PickupableInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PickupableInterface__clinitBody() -> i64 {
     return 0;
 }
 

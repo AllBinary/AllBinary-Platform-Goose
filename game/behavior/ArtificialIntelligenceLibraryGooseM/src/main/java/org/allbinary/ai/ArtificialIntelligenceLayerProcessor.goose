@@ -18,8 +18,15 @@
 // jclass ArtificialIntelligenceLayerProcessor extends LayerProcessor
 var ArtificialIntelligenceLayerProcessor__sinit: i64 = 0;
 recursive fn ArtificialIntelligenceLayerProcessor__clinit() -> i64 {
-    if jexc != 0 || ArtificialIntelligenceLayerProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ArtificialIntelligenceLayerProcessor__sinit == 2 { return jr_noClassDef("ArtificialIntelligenceLayerProcessor"); }
+    if ArtificialIntelligenceLayerProcessor__sinit != 0 { return 0; }
     ArtificialIntelligenceLayerProcessor__sinit = 1;
+    ArtificialIntelligenceLayerProcessor__clinitBody();
+    if jexc != 0 { ArtificialIntelligenceLayerProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ArtificialIntelligenceLayerProcessor__clinitBody() -> i64 {
     LayerProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield PaymentGatewayMapping paymentGatewayInterface
 var PaymentGatewayMapping__sinit: i64 = 0;
 recursive fn PaymentGatewayMapping__clinit() -> i64 {
-    if jexc != 0 || PaymentGatewayMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGatewayMapping__sinit == 2 { return jr_noClassDef("PaymentGatewayMapping"); }
+    if PaymentGatewayMapping__sinit != 0 { return 0; }
     PaymentGatewayMapping__sinit = 1;
+    PaymentGatewayMapping__clinitBody();
+    if jexc != 0 { PaymentGatewayMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGatewayMapping__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

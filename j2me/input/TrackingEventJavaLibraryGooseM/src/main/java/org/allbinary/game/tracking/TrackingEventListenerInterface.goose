@@ -19,8 +19,15 @@
 // jabstract TrackingEventListenerInterface onMovement_1
 var TrackingEventListenerInterface__sinit: i64 = 0;
 recursive fn TrackingEventListenerInterface__clinit() -> i64 {
-    if jexc != 0 || TrackingEventListenerInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TrackingEventListenerInterface__sinit == 2 { return jr_noClassDef("TrackingEventListenerInterface"); }
+    if TrackingEventListenerInterface__sinit != 0 { return 0; }
     TrackingEventListenerInterface__sinit = 1;
+    TrackingEventListenerInterface__clinitBody();
+    if jexc != 0 { TrackingEventListenerInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TrackingEventListenerInterface__clinitBody() -> i64 {
     return 0;
 }
 

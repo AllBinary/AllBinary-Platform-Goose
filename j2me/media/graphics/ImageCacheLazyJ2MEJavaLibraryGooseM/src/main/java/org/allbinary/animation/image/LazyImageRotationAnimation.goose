@@ -22,8 +22,15 @@ var LazyImageRotationAnimation__sv_SET_REAL_ANIMATION: i64 = 0;
 recursive fn LazyImageRotationAnimation__sget_SET_REAL_ANIMATION() -> i64 { LazyImageRotationAnimation__clinit(); return LazyImageRotationAnimation__sv_SET_REAL_ANIMATION; }
 recursive fn LazyImageRotationAnimation__sset_SET_REAL_ANIMATION(v: i64) -> i64 { LazyImageRotationAnimation__clinit(); if jexc != 0 { return 0; } LazyImageRotationAnimation__sv_SET_REAL_ANIMATION = v; return v; }
 recursive fn LazyImageRotationAnimation__clinit() -> i64 {
-    if jexc != 0 || LazyImageRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LazyImageRotationAnimation__sinit == 2 { return jr_noClassDef("LazyImageRotationAnimation"); }
+    if LazyImageRotationAnimation__sinit != 0 { return 0; }
     LazyImageRotationAnimation__sinit = 1;
+    LazyImageRotationAnimation__clinitBody();
+    if jexc != 0 { LazyImageRotationAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LazyImageRotationAnimation__clinitBody() -> i64 {
     RotationAnimation__clinit();
     if jexc != 0 { return 0; }
     LazyImageRotationAnimation__sv_SET_REAL_ANIMATION = jr_str("setRealAnimation");
@@ -345,8 +352,15 @@ recursive fn ActualRotationAnimation__initCaptured(this: i64, p_c_animationBehav
 // jouter ActualRotationAnimation LazyImageRotationAnimation
 var ActualRotationAnimation__sinit: i64 = 0;
 recursive fn ActualRotationAnimation__clinit() -> i64 {
-    if jexc != 0 || ActualRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ActualRotationAnimation__sinit == 2 { return jr_noClassDef("ActualRotationAnimation"); }
+    if ActualRotationAnimation__sinit != 0 { return 0; }
     ActualRotationAnimation__sinit = 1;
+    ActualRotationAnimation__clinitBody();
+    if jexc != 0 { ActualRotationAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ActualRotationAnimation__clinitBody() -> i64 {
     RotationAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

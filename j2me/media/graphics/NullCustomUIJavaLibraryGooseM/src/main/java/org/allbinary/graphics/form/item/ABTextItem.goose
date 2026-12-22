@@ -4,8 +4,15 @@
 // jclass ABTextItem extends CustomCustomItem implements ABCustomItemInterface
 var ABTextItem__sinit: i64 = 0;
 recursive fn ABTextItem__clinit() -> i64 {
-    if jexc != 0 || ABTextItem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ABTextItem__sinit == 2 { return jr_noClassDef("ABTextItem"); }
+    if ABTextItem__sinit != 0 { return 0; }
     ABTextItem__sinit = 1;
+    ABTextItem__clinitBody();
+    if jexc != 0 { ABTextItem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ABTextItem__clinitBody() -> i64 {
     CustomCustomItem__clinit();
     if jexc != 0 { return 0; }
     return 0;

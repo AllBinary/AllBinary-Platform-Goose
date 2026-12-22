@@ -21,8 +21,15 @@ var PostLoadPlatformImage__sv_instance: i64 = 0;
 recursive fn PostLoadPlatformImage__sget_instance() -> i64 { PostLoadPlatformImage__clinit(); return PostLoadPlatformImage__sv_instance; }
 recursive fn PostLoadPlatformImage__sset_instance(v: i64) -> i64 { PostLoadPlatformImage__clinit(); if jexc != 0 { return 0; } PostLoadPlatformImage__sv_instance = v; return v; }
 recursive fn PostLoadPlatformImage__clinit() -> i64 {
-    if jexc != 0 || PostLoadPlatformImage__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PostLoadPlatformImage__sinit == 2 { return jr_noClassDef("PostLoadPlatformImage"); }
+    if PostLoadPlatformImage__sinit != 0 { return 0; }
     PostLoadPlatformImage__sinit = 1;
+    PostLoadPlatformImage__clinitBody();
+    if jexc != 0 { PostLoadPlatformImage__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PostLoadPlatformImage__clinitBody() -> i64 {
     PlatformImage__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PostLoadPlatformImage__new_0(); if jexc != 0 { return 0; } PostLoadPlatformImage__sv_instance = jv; }

@@ -19,8 +19,15 @@
 // jfield DeleteFileValidationView id
 var DeleteFileValidationView__sinit: i64 = 0;
 recursive fn DeleteFileValidationView__clinit() -> i64 {
-    if jexc != 0 || DeleteFileValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DeleteFileValidationView__sinit == 2 { return jr_noClassDef("DeleteFileValidationView"); }
+    if DeleteFileValidationView__sinit != 0 { return 0; }
     DeleteFileValidationView__sinit = 1;
+    DeleteFileValidationView__clinitBody();
+    if jexc != 0 { DeleteFileValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DeleteFileValidationView__clinitBody() -> i64 {
     InventoryItemView__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield ShippingAddressView logUtil request streetAddress
 var ShippingAddressView__sinit: i64 = 0;
 recursive fn ShippingAddressView__clinit() -> i64 {
-    if jexc != 0 || ShippingAddressView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingAddressView__sinit == 2 { return jr_noClassDef("ShippingAddressView"); }
+    if ShippingAddressView__sinit != 0 { return 0; }
     ShippingAddressView__sinit = 1;
+    ShippingAddressView__clinitBody();
+    if jexc != 0 { ShippingAddressView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingAddressView__clinitBody() -> i64 {
     HttpStoreComponentView__clinit();
     if jexc != 0 { return 0; }
     return 0;

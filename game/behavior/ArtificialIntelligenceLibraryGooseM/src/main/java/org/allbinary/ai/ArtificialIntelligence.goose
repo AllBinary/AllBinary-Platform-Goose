@@ -24,8 +24,15 @@ var ArtificialIntelligence__sv_instance: i64 = 0;
 recursive fn ArtificialIntelligence__sget_instance() -> i64 { ArtificialIntelligence__clinit(); return ArtificialIntelligence__sv_instance; }
 recursive fn ArtificialIntelligence__sset_instance(v: i64) -> i64 { ArtificialIntelligence__clinit(); if jexc != 0 { return 0; } ArtificialIntelligence__sv_instance = v; return v; }
 recursive fn ArtificialIntelligence__clinit() -> i64 {
-    if jexc != 0 || ArtificialIntelligence__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ArtificialIntelligence__sinit == 2 { return jr_noClassDef("ArtificialIntelligence"); }
+    if ArtificialIntelligence__sinit != 0 { return 0; }
     ArtificialIntelligence__sinit = 1;
+    ArtificialIntelligence__clinitBody();
+    if jexc != 0 { ArtificialIntelligence__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ArtificialIntelligence__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ArtificialIntelligence__sv_AI_ID = 2;

@@ -19,8 +19,15 @@
 // jfield AbBasicCrypt cipher secretKey algorithm key
 var AbBasicCrypt__sinit: i64 = 0;
 recursive fn AbBasicCrypt__clinit() -> i64 {
-    if jexc != 0 || AbBasicCrypt__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbBasicCrypt__sinit == 2 { return jr_noClassDef("AbBasicCrypt"); }
+    if AbBasicCrypt__sinit != 0 { return 0; }
     AbBasicCrypt__sinit = 1;
+    AbBasicCrypt__clinitBody();
+    if jexc != 0 { AbBasicCrypt__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbBasicCrypt__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -95,7 +102,7 @@ recursive fn AbBasicCrypt__m_encrypt_1__pA(this: i64, p_array: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_array: i64 = p_array;
         loop {
-            jm_init_2__hIO(AbBasicCrypt__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), AbBasicCrypt__uget_secretKey(this));
+            jm_init_2__hIO__xint_Key(AbBasicCrypt__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), AbBasicCrypt__uget_secretKey(this));
             if jexc != 0 { break; }
             var l_ivArray: i64 = jm_getEncoded_0(AbBasicCrypt__uget_secretKey(this));
             if jexc != 0 { break; }
@@ -107,13 +114,13 @@ recursive fn AbBasicCrypt__m_encrypt_1__pA(this: i64, p_array: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N67983 = true;
+                var jfirst_N67984 = true;
                 loop {
-                    if !jfirst_N67983 {
+                    if !jfirst_N67984 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N67983 = false;
-                    let jcond_N68054: i64 = jb(l_index < jr_alen(l_ivArray)); if jexc != 0 || !jt(jcond_N68054) { break; }
+                    jfirst_N67984 = false;
+                    let jcond_N68055: i64 = jb(l_index < jr_alen(l_ivArray)); if jexc != 0 || !jt(jcond_N68055) { break; }
                 jr_aset(l_result, l_index, jr_aget(l_ivArray, l_index));
                 if jexc != 0 { break; }
                 }
@@ -121,13 +128,13 @@ recursive fn AbBasicCrypt__m_encrypt_1__pA(this: i64, p_array: i64) -> i64 {
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N68141 = true;
+                var jfirst_N68142 = true;
                 loop {
-                    if !jfirst_N68141 {
+                    if !jfirst_N68142 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68141 = false;
-                    let jcond_N68239: i64 = jb(l_index < jr_alen(l_encrypted)); if jexc != 0 || !jt(jcond_N68239) { break; }
+                    jfirst_N68142 = false;
+                    let jcond_N68240: i64 = jb(l_index < jr_alen(l_encrypted)); if jexc != 0 || !jt(jcond_N68240) { break; }
                 jr_aset(l_result, ji(l_index + jr_alen(l_ivArray)), jr_aget(l_encrypted, l_index));
                 if jexc != 0 { break; }
                 }
@@ -150,18 +157,18 @@ recursive fn AbBasicCrypt__m_decrypt_1__pA(this: i64, p_array: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_array: i64 = p_array;
         loop {
-            jm_init_2__hIO(AbBasicCrypt__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), AbBasicCrypt__uget_secretKey(this));
+            jm_init_2__hIO__xint_Key(AbBasicCrypt__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), AbBasicCrypt__uget_secretKey(this));
             if jexc != 0 { break; }
             var l_ivArray: i64 = jr_newArray(8);
             if jexc != 0 { break; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N68605 = true;
+                var jfirst_N68607 = true;
                 loop {
-                    if !jfirst_N68605 {
+                    if !jfirst_N68607 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68605 = false;
+                    jfirst_N68607 = false;
                     if !jt(jb(l_index < 8)) { break; }
                 jr_aset(l_ivArray, l_index, jr_aget(l_array, l_index));
                 if jexc != 0 { break; }
@@ -175,13 +182,13 @@ recursive fn AbBasicCrypt__m_decrypt_1__pA(this: i64, p_array: i64) -> i64 {
             if true {
                 var l_index: i64 = jr_alen(l_ivArray);
                 if jexc != 0 { break; }
-                var jfirst_N68917 = true;
+                var jfirst_N68919 = true;
                 loop {
-                    if !jfirst_N68917 {
+                    if !jfirst_N68919 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N68917 = false;
-                    let jcond_N69015: i64 = jb(l_index < jr_alen(l_array)); if jexc != 0 || !jt(jcond_N69015) { break; }
+                    jfirst_N68919 = false;
+                    let jcond_N69017: i64 = jb(l_index < jr_alen(l_array)); if jexc != 0 || !jt(jcond_N69017) { break; }
                 jr_aset(l_result, ji(l_index - jr_alen(l_ivArray)), jr_aget(l_array, l_index));
                 if jexc != 0 { break; }
                 }

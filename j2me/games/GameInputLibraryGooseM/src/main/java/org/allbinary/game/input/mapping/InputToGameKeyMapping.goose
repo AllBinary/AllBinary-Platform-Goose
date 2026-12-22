@@ -22,8 +22,15 @@ var InputToGameKeyMapping__sv_instance: i64 = 0;
 recursive fn InputToGameKeyMapping__sget_instance() -> i64 { InputToGameKeyMapping__clinit(); return InputToGameKeyMapping__sv_instance; }
 recursive fn InputToGameKeyMapping__sset_instance(v: i64) -> i64 { InputToGameKeyMapping__clinit(); if jexc != 0 { return 0; } InputToGameKeyMapping__sv_instance = v; return v; }
 recursive fn InputToGameKeyMapping__clinit() -> i64 {
-    if jexc != 0 || InputToGameKeyMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputToGameKeyMapping__sinit == 2 { return jr_noClassDef("InputToGameKeyMapping"); }
+    if InputToGameKeyMapping__sinit != 0 { return 0; }
     InputToGameKeyMapping__sinit = 1;
+    InputToGameKeyMapping__clinitBody();
+    if jexc != 0 { InputToGameKeyMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputToGameKeyMapping__clinitBody() -> i64 {
     InputMapping__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()); if jexc != 0 { return 0; } InputToGameKeyMapping__sv_instance = jv; }

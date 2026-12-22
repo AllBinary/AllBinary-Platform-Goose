@@ -19,8 +19,15 @@
 // jfield DamageTechnology level maxLevel
 var DamageTechnology__sinit: i64 = 0;
 recursive fn DamageTechnology__clinit() -> i64 {
-    if jexc != 0 || DamageTechnology__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DamageTechnology__sinit == 2 { return jr_noClassDef("DamageTechnology"); }
+    if DamageTechnology__sinit != 0 { return 0; }
     DamageTechnology__sinit = 1;
+    DamageTechnology__clinitBody();
+    if jexc != 0 { DamageTechnology__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DamageTechnology__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

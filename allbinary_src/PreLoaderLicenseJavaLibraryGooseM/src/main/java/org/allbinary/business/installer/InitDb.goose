@@ -19,8 +19,15 @@
 // jfield InitDb anyType METHOD_CALL_GET_HOST_NAME METHOD_CALL_ADD_USERS METHOD_CALL_ADD_DATABASES METHOD_CALL_ADD_TABLES METHOD_CALL_TEMP_MAIN_PATH METHOD_CALL_MAIN_PATH
 var InitDb__sinit: i64 = 0;
 recursive fn InitDb__clinit() -> i64 {
-    if jexc != 0 || InitDb__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InitDb__sinit == 2 { return jr_noClassDef("InitDb"); }
+    if InitDb__sinit != 0 { return 0; }
     InitDb__sinit = 1;
+    InitDb__clinitBody();
+    if jexc != 0 { InitDb__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InitDb__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

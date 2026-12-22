@@ -18,8 +18,15 @@
 // jclass DomSearchHelper extends Object
 var DomSearchHelper__sinit: i64 = 0;
 recursive fn DomSearchHelper__clinit() -> i64 {
-    if jexc != 0 || DomSearchHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DomSearchHelper__sinit == 2 { return jr_noClassDef("DomSearchHelper"); }
+    if DomSearchHelper__sinit != 0 { return 0; }
     DomSearchHelper__sinit = 1;
+    DomSearchHelper__clinitBody();
+    if jexc != 0 { DomSearchHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DomSearchHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -61,7 +68,7 @@ recursive fn DomSearchHelper__s_getNodeNoThrow_2__pSO(p_nodeName: i64, p_nodeLis
                 if !jt(jb(l_index < l_numberOfNodes)) { break; }
             var l_node: i64 = jm_item_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
-            let jcond_N68346: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0);
+            let jcond_N68346: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_node), l_nodeName) == 0);
             if jexc != 0 { break; }
             if jt(jcond_N68346) {
                 return l_node;
@@ -123,18 +130,18 @@ recursive fn DomSearchHelper__s_getAllNodesNoThrow_2__pSO(p_nodeName: i64, p_nod
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N69339 = true;
+            var jfirst_N69340 = true;
             loop {
-                if !jfirst_N69339 {
+                if !jfirst_N69340 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69339 = false;
+                jfirst_N69340 = false;
                 if !jt(jb(l_index < l_numberOfNodes)) { break; }
             var l_node: i64 = jm_item_1__hI(l_nodeList, l_index);
             if jexc != 0 { break; }
-            let jcond_N69409: i64 = jb(jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0);
+            let jcond_N69410: i64 = jb(jm_compareTo_1__hS__xString(jm_getNodeName_0(l_node), l_nodeName) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N69409) {
+            if jt(jcond_N69410) {
                 jm_add_1__hO(l_nodeVector, l_node);
                 if jexc != 0 { break; }
             }

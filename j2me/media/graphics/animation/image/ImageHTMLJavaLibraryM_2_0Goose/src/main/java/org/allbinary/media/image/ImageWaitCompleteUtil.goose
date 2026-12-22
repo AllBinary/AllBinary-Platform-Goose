@@ -19,8 +19,15 @@
 // jfield ImageWaitCompleteUtil logUtil timeDelayHelper allTimeDelayHelper
 var ImageWaitCompleteUtil__sinit: i64 = 0;
 recursive fn ImageWaitCompleteUtil__clinit() -> i64 {
-    if jexc != 0 || ImageWaitCompleteUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageWaitCompleteUtil__sinit == 2 { return jr_noClassDef("ImageWaitCompleteUtil"); }
+    if ImageWaitCompleteUtil__sinit != 0 { return 0; }
     ImageWaitCompleteUtil__sinit = 1;
+    ImageWaitCompleteUtil__clinitBody();
+    if jexc != 0 { ImageWaitCompleteUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageWaitCompleteUtil__clinitBody() -> i64 {
     ImageCompleteUtil__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -92,7 +99,7 @@ recursive fn ImageWaitCompleteUtil__m_waitForATime_3__pOSO(this: i64, p_image: i
         let jcond_N73642: i64 = jnot(jm_isReady_0(l_image));
         if jexc != 0 { return 0; }
         if jt(jcond_N73642) {
-            jm_init_1__hO(l_image, jm_getImage_0(l_image));
+            jm_init_1__hO__xAny(l_image, jm_getImage_0(l_image));
             if jexc != 0 { return 0; }
         }
     return 0;
@@ -111,12 +118,12 @@ recursive fn ImageWaitCompleteUtil__m_waitForAll_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N74140 = true;
+            var jfirst_N74141 = true;
             loop {
-                if !jfirst_N74140 {
+                if !jfirst_N74141 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74140 = false;
+                jfirst_N74141 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_waitForATime_3__hOSO(this, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)), jr_aget(l_objectArray, l_index), ImageWaitCompleteUtil__uget_allTimeDelayHelper(this));
             if jexc != 0 { break; }

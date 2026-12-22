@@ -18,8 +18,15 @@
 // jclass AllBinaryEventCircularPool extends BaseCircularPool
 var AllBinaryEventCircularPool__sinit: i64 = 0;
 recursive fn AllBinaryEventCircularPool__clinit() -> i64 {
-    if jexc != 0 || AllBinaryEventCircularPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryEventCircularPool__sinit == 2 { return jr_noClassDef("AllBinaryEventCircularPool"); }
+    if AllBinaryEventCircularPool__sinit != 0 { return 0; }
     AllBinaryEventCircularPool__sinit = 1;
+    AllBinaryEventCircularPool__clinitBody();
+    if jexc != 0 { AllBinaryEventCircularPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryEventCircularPool__clinitBody() -> i64 {
     BaseCircularPool__clinit();
     if jexc != 0 { return 0; }
     return 0;

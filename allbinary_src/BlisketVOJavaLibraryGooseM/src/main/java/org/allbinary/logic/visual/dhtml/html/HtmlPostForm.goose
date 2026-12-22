@@ -18,8 +18,15 @@
 // jclass HtmlPostForm extends HtmlForm
 var HtmlPostForm__sinit: i64 = 0;
 recursive fn HtmlPostForm__clinit() -> i64 {
-    if jexc != 0 || HtmlPostForm__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlPostForm__sinit == 2 { return jr_noClassDef("HtmlPostForm"); }
+    if HtmlPostForm__sinit != 0 { return 0; }
     HtmlPostForm__sinit = 1;
+    HtmlPostForm__clinitBody();
+    if jexc != 0 { HtmlPostForm__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlPostForm__clinitBody() -> i64 {
     HtmlForm__clinit();
     if jexc != 0 { return 0; }
     return 0;

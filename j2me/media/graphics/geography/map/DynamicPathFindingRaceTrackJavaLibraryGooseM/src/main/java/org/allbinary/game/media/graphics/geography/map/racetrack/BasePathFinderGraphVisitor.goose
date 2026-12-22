@@ -19,8 +19,15 @@
 // jfield BasePathFinderGraphVisitor geographicMapInterface edgeMinimum minPathWeight maxPathWeight
 var BasePathFinderGraphVisitor__sinit: i64 = 0;
 recursive fn BasePathFinderGraphVisitor__clinit() -> i64 {
-    if jexc != 0 || BasePathFinderGraphVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasePathFinderGraphVisitor__sinit == 2 { return jr_noClassDef("BasePathFinderGraphVisitor"); }
+    if BasePathFinderGraphVisitor__sinit != 0 { return 0; }
     BasePathFinderGraphVisitor__sinit = 1;
+    BasePathFinderGraphVisitor__clinitBody();
+    if jexc != 0 { BasePathFinderGraphVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasePathFinderGraphVisitor__clinitBody() -> i64 {
     PathFinderGraphVisitorBase__clinit();
     if jexc != 0 { return 0; }
     return 0;

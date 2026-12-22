@@ -19,8 +19,15 @@
 // jfield Grid grid isGridOn isGridPossible zoom isChanged
 var Grid__sinit: i64 = 0;
 recursive fn Grid__clinit() -> i64 {
-    if jexc != 0 || Grid__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Grid__sinit == 2 { return jr_noClassDef("Grid"); }
+    if Grid__sinit != 0 { return 0; }
     Grid__sinit = 1;
+    Grid__clinitBody();
+    if jexc != 0 { Grid__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Grid__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

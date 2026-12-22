@@ -18,8 +18,15 @@
 // jclass WorkflowEditorWebStoreAdminUserFactory extends Object implements UserFactoryInterface
 var WorkflowEditorWebStoreAdminUserFactory__sinit: i64 = 0;
 recursive fn WorkflowEditorWebStoreAdminUserFactory__clinit() -> i64 {
-    if jexc != 0 || WorkflowEditorWebStoreAdminUserFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkflowEditorWebStoreAdminUserFactory__sinit == 2 { return jr_noClassDef("WorkflowEditorWebStoreAdminUserFactory"); }
+    if WorkflowEditorWebStoreAdminUserFactory__sinit != 0 { return 0; }
     WorkflowEditorWebStoreAdminUserFactory__sinit = 1;
+    WorkflowEditorWebStoreAdminUserFactory__clinitBody();
+    if jexc != 0 { WorkflowEditorWebStoreAdminUserFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkflowEditorWebStoreAdminUserFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

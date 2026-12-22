@@ -18,8 +18,15 @@
 // jclass UrlGlobalsView extends Object implements DomNodeInterface
 var UrlGlobalsView__sinit: i64 = 0;
 recursive fn UrlGlobalsView__clinit() -> i64 {
-    if jexc != 0 || UrlGlobalsView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UrlGlobalsView__sinit == 2 { return jr_noClassDef("UrlGlobalsView"); }
+    if UrlGlobalsView__sinit != 0 { return 0; }
     UrlGlobalsView__sinit = 1;
+    UrlGlobalsView__clinitBody();
+    if jexc != 0 { UrlGlobalsView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UrlGlobalsView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -50,7 +57,7 @@ recursive fn UrlGlobalsView__m_toXmlNode_1__pO(this: i64, p_document: i64) -> i6
         if jexc != 0 { return 0; }
         jm_put_2__hSS(l_hashMap, UrlGlobalsData__sget_WEBAPPPATH(), jm_getWebappPath_0(UrlGlobalsView__uget_URLGLOBALS(this)));
         if jexc != 0 { return 0; }
-        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UrlGlobalsData__sget_NAME(), l_hashMap);
+        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, UrlGlobalsData__sget_NAME(), l_hashMap);
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

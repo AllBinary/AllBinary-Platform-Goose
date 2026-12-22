@@ -22,8 +22,15 @@ var ImageComparisonResultCacheSingleton__sv_cacheInterface: i64 = 0;
 recursive fn ImageComparisonResultCacheSingleton__sget_cacheInterface() -> i64 { ImageComparisonResultCacheSingleton__clinit(); return ImageComparisonResultCacheSingleton__sv_cacheInterface; }
 recursive fn ImageComparisonResultCacheSingleton__sset_cacheInterface(v: i64) -> i64 { ImageComparisonResultCacheSingleton__clinit(); if jexc != 0 { return 0; } ImageComparisonResultCacheSingleton__sv_cacheInterface = v; return v; }
 recursive fn ImageComparisonResultCacheSingleton__clinit() -> i64 {
-    if jexc != 0 || ImageComparisonResultCacheSingleton__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageComparisonResultCacheSingleton__sinit == 2 { return jr_noClassDef("ImageComparisonResultCacheSingleton"); }
+    if ImageComparisonResultCacheSingleton__sinit != 0 { return 0; }
     ImageComparisonResultCacheSingleton__sinit = 1;
+    ImageComparisonResultCacheSingleton__clinitBody();
+    if jexc != 0 { ImageComparisonResultCacheSingleton__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageComparisonResultCacheSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ImageComparisonResultCacheSingleton__sv_cacheInterface = 0;

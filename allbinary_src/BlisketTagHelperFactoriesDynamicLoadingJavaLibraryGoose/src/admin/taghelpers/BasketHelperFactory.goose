@@ -24,8 +24,15 @@ var BasketHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn BasketHelperFactory__sget_FACTORYNAME() -> i64 { BasketHelperFactory__clinit(); return BasketHelperFactory__sv_FACTORYNAME; }
 recursive fn BasketHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { BasketHelperFactory__clinit(); if jexc != 0 { return 0; } BasketHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn BasketHelperFactory__clinit() -> i64 {
-    if jexc != 0 || BasketHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasketHelperFactory__sinit == 2 { return jr_noClassDef("BasketHelperFactory"); }
+    if BasketHelperFactory__sinit != 0 { return 0; }
     BasketHelperFactory__sinit = 1;
+    BasketHelperFactory__clinitBody();
+    if jexc != 0 { BasketHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasketHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     BasketHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.BasketHelper");

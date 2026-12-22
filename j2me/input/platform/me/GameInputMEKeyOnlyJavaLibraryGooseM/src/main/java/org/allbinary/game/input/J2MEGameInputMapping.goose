@@ -18,8 +18,15 @@
 // jclass J2MEGameInputMapping extends PersistentInputMapping
 var J2MEGameInputMapping__sinit: i64 = 0;
 recursive fn J2MEGameInputMapping__clinit() -> i64 {
-    if jexc != 0 || J2MEGameInputMapping__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if J2MEGameInputMapping__sinit == 2 { return jr_noClassDef("J2MEGameInputMapping"); }
+    if J2MEGameInputMapping__sinit != 0 { return 0; }
     J2MEGameInputMapping__sinit = 1;
+    J2MEGameInputMapping__clinitBody();
+    if jexc != 0 { J2MEGameInputMapping__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn J2MEGameInputMapping__clinitBody() -> i64 {
     PersistentInputMapping__clinit();
     if jexc != 0 { return 0; }
     return 0;

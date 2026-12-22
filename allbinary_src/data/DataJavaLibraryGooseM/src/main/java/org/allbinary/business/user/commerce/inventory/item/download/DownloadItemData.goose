@@ -75,8 +75,15 @@ var DownloadItemData__sv_RETRIES: i64 = 0;
 recursive fn DownloadItemData__sget_RETRIES() -> i64 { DownloadItemData__clinit(); return DownloadItemData__sv_RETRIES; }
 recursive fn DownloadItemData__sset_RETRIES(v: i64) -> i64 { DownloadItemData__clinit(); if jexc != 0 { return 0; } DownloadItemData__sv_RETRIES = v; return v; }
 recursive fn DownloadItemData__clinit() -> i64 {
-    if jexc != 0 || DownloadItemData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DownloadItemData__sinit == 2 { return jr_noClassDef("DownloadItemData"); }
+    if DownloadItemData__sinit != 0 { return 0; }
     DownloadItemData__sinit = 1;
+    DownloadItemData__clinitBody();
+    if jexc != 0 { DownloadItemData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DownloadItemData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     DownloadItemData__sv_NAME = jr_str("DOWNLOADITEM_NAME");

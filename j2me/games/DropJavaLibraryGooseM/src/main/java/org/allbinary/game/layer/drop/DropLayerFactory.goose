@@ -22,8 +22,15 @@ var DropLayerFactory__sv_DROP_LAYER_FACTORY: i64 = 0;
 recursive fn DropLayerFactory__sget_DROP_LAYER_FACTORY() -> i64 { DropLayerFactory__clinit(); return DropLayerFactory__sv_DROP_LAYER_FACTORY; }
 recursive fn DropLayerFactory__sset_DROP_LAYER_FACTORY(v: i64) -> i64 { DropLayerFactory__clinit(); if jexc != 0 { return 0; } DropLayerFactory__sv_DROP_LAYER_FACTORY = v; return v; }
 recursive fn DropLayerFactory__clinit() -> i64 {
-    if jexc != 0 || DropLayerFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DropLayerFactory__sinit == 2 { return jr_noClassDef("DropLayerFactory"); }
+    if DropLayerFactory__sinit != 0 { return 0; }
     DropLayerFactory__sinit = 1;
+    DropLayerFactory__clinitBody();
+    if jexc != 0 { DropLayerFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DropLayerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = DropLayerFactory__new_0(); if jexc != 0 { return 0; } DropLayerFactory__sv_DROP_LAYER_FACTORY = jv; }

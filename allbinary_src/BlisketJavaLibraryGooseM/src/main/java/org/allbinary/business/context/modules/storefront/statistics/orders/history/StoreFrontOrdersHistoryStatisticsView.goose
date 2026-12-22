@@ -19,8 +19,15 @@
 // jfield StoreFrontOrdersHistoryStatisticsView storeFrontOrdersHistoryStatisticsInterface
 var StoreFrontOrdersHistoryStatisticsView__sinit: i64 = 0;
 recursive fn StoreFrontOrdersHistoryStatisticsView__clinit() -> i64 {
-    if jexc != 0 || StoreFrontOrdersHistoryStatisticsView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontOrdersHistoryStatisticsView__sinit == 2 { return jr_noClassDef("StoreFrontOrdersHistoryStatisticsView"); }
+    if StoreFrontOrdersHistoryStatisticsView__sinit != 0 { return 0; }
     StoreFrontOrdersHistoryStatisticsView__sinit = 1;
+    StoreFrontOrdersHistoryStatisticsView__clinitBody();
+    if jexc != 0 { StoreFrontOrdersHistoryStatisticsView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontOrdersHistoryStatisticsView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -51,7 +58,7 @@ recursive fn StoreFrontOrdersHistoryStatisticsView__m_toXmlNode_1__pO(this: i64,
     var l_document: i64 = p_document;
         var l_hashMap: i64 = jm_toHashMap_0(StoreFrontOrdersHistoryStatisticsView__uget_storeFrontOrdersHistoryStatisticsInterface(this));
         if jexc != 0 { return 0; }
-        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(StoreFrontOrdersHistoryStatisticsData__s_getInstance_0()), l_hashMap);
+        var l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(StoreFrontOrdersHistoryStatisticsData__s_getInstance_0()), l_hashMap);
         if jexc != 0 { return 0; }
         return l_node;
     return 0;

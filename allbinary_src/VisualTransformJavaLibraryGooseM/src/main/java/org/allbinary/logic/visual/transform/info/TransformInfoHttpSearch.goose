@@ -18,8 +18,15 @@
 // jclass TransformInfoHttpSearch extends TransformInfoHttp
 var TransformInfoHttpSearch__sinit: i64 = 0;
 recursive fn TransformInfoHttpSearch__clinit() -> i64 {
-    if jexc != 0 || TransformInfoHttpSearch__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoHttpSearch__sinit == 2 { return jr_noClassDef("TransformInfoHttpSearch"); }
+    if TransformInfoHttpSearch__sinit != 0 { return 0; }
     TransformInfoHttpSearch__sinit = 1;
+    TransformInfoHttpSearch__clinitBody();
+    if jexc != 0 { TransformInfoHttpSearch__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoHttpSearch__clinitBody() -> i64 {
     TransformInfoHttp__clinit();
     if jexc != 0 { return 0; }
     return 0;

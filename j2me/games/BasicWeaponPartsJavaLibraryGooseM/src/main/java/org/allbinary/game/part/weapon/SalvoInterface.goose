@@ -20,8 +20,15 @@
 // jabstract SalvoInterface processScore_5
 var SalvoInterface__sinit: i64 = 0;
 recursive fn SalvoInterface__clinit() -> i64 {
-    if jexc != 0 || SalvoInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SalvoInterface__sinit == 2 { return jr_noClassDef("SalvoInterface"); }
+    if SalvoInterface__sinit != 0 { return 0; }
     SalvoInterface__sinit = 1;
+    SalvoInterface__clinitBody();
+    if jexc != 0 { SalvoInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SalvoInterface__clinitBody() -> i64 {
     return 0;
 }
 

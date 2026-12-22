@@ -18,8 +18,15 @@
 // jclass ResourceInitialization extends Init
 var ResourceInitialization__sinit: i64 = 0;
 recursive fn ResourceInitialization__clinit() -> i64 {
-    if jexc != 0 || ResourceInitialization__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ResourceInitialization__sinit == 2 { return jr_noClassDef("ResourceInitialization"); }
+    if ResourceInitialization__sinit != 0 { return 0; }
     ResourceInitialization__sinit = 1;
+    ResourceInitialization__clinitBody();
+    if jexc != 0 { ResourceInitialization__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ResourceInitialization__clinitBody() -> i64 {
     Init__clinit();
     if jexc != 0 { return 0; }
     return 0;

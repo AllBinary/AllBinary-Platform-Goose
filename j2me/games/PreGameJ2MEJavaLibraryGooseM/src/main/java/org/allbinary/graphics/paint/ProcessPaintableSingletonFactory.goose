@@ -21,8 +21,15 @@ var ProcessPaintableSingletonFactory__sv_SINGLETON: i64 = 0;
 recursive fn ProcessPaintableSingletonFactory__sget_SINGLETON() -> i64 { ProcessPaintableSingletonFactory__clinit(); return ProcessPaintableSingletonFactory__sv_SINGLETON; }
 recursive fn ProcessPaintableSingletonFactory__sset_SINGLETON(v: i64) -> i64 { ProcessPaintableSingletonFactory__clinit(); if jexc != 0 { return 0; } ProcessPaintableSingletonFactory__sv_SINGLETON = v; return v; }
 recursive fn ProcessPaintableSingletonFactory__clinit() -> i64 {
-    if jexc != 0 || ProcessPaintableSingletonFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ProcessPaintableSingletonFactory__sinit == 2 { return jr_noClassDef("ProcessPaintableSingletonFactory"); }
+    if ProcessPaintableSingletonFactory__sinit != 0 { return 0; }
     ProcessPaintableSingletonFactory__sinit = 1;
+    ProcessPaintableSingletonFactory__clinitBody();
+    if jexc != 0 { ProcessPaintableSingletonFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ProcessPaintableSingletonFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ProcessPaintable__new_0(); if jexc != 0 { return 0; } ProcessPaintableSingletonFactory__sv_SINGLETON = jv; }

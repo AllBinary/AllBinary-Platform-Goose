@@ -19,8 +19,15 @@
 // jfield CanvasImageJPanel logUtil commonStrings commonSeps imageStrings imageProcessorInput result generateJButton heightReductionTextField heightReductionTextField1 jLabel4 jLabel5 jLabel6 jLabel7 jLabel8 jPanel1 jPanel2 widthReductionTextField widthReductionTextField1 writeOverOriginalJCheckBox
 var CanvasImageJPanel__sinit: i64 = 0;
 recursive fn CanvasImageJPanel__clinit() -> i64 {
-    if jexc != 0 || CanvasImageJPanel__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CanvasImageJPanel__sinit == 2 { return jr_noClassDef("CanvasImageJPanel"); }
+    if CanvasImageJPanel__sinit != 0 { return 0; }
     CanvasImageJPanel__sinit = 1;
+    CanvasImageJPanel__clinitBody();
+    if jexc != 0 { CanvasImageJPanel__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CanvasImageJPanel__clinitBody() -> i64 {
     JPanel__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -193,19 +200,19 @@ recursive fn CanvasImageJPanel__m_visit_3__pOSI(this: i64, p_generatedBufferedIm
         if jexc != 0 { return 0; }
         var l_file: i64 = jr_aget(jm_getFiles_0(CanvasImageJPanel__uget_imageProcessorInput(this)), l_index);
         if jexc != 0 { return 0; }
-        let jcond_N78585: i64 = jnot(jm_isSelected_0(CanvasImageJPanel__uget_writeOverOriginalJCheckBox(this)));
+        let jcond_N78589: i64 = jnot(jm_isSelected_0(CanvasImageJPanel__uget_writeOverOriginalJCheckBox(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N78585) {
+        if jt(jcond_N78589) {
             var l_filePath: i64 = jm_getAbsolutePath_0(l_file);
             if jexc != 0 { return 0; }
-            var l_extensionIndex: i64 = jm_indexOf_1__hS(l_filePath, jgetf_PNG_EXTENSION(CanvasImageJPanel__uget_imageStrings(this)));
+            var l_extensionIndex: i64 = jm_indexOf_1__hS__xString(l_filePath, jgetf_PNG_EXTENSION(CanvasImageJPanel__uget_imageStrings(this)));
             if jexc != 0 { return 0; }
             jasg(l_filePath, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CanvasImageJPanel__uget_commonSeps(this))), l_name), jgetf_PNG_EXTENSION(CanvasImageJPanel__uget_imageStrings(this)))));
             if jexc != 0 { return 0; }
             jasg(l_file, File__new_1(l_filePath));
             if jexc != 0 { return 0; }
         }
-        var l_isWritten: i64 = ImageIO__s_write_3__hOSO(CanvasImageJPanel__uget_result(this), jgetf_PNG(CanvasImageJPanel__uget_imageStrings(this)), l_file);
+        var l_isWritten: i64 = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(jgetf_result(this), jgetf_PNG(CanvasImageJPanel__uget_imageStrings(this)), l_file);
         if jexc != 0 { return 0; }
         jm_putF_3__hSOS(CanvasImageJPanel__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("File: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_file)), jr_str(" Wrote: ")), l_isWritten)), this, jgetf_RUN(CanvasImageJPanel__uget_commonStrings(this)));
         if jexc != 0 { return 0; }
@@ -285,8 +292,8 @@ recursive fn CanvasImageJPanel_2__new_1(p_jouter: i64) -> i64 {
 recursive fn CanvasImageJPanel_2__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
-                if jt(jb(CanvasImageJPanel_2__uget_result(this) != 0)) {
-                    jm_drawImage_6__hOIIIIN(l_graphics, CanvasImageJPanel_2__uget_result(this), 0, 0, jm_getWidth_1__hN(CanvasImageJPanel_2__uget_result(this), 0), jm_getHeight_1__hN(CanvasImageJPanel_2__uget_result(this), 0), 0);
+                if jt(jb(jgetf_result(CanvasImageJPanel_2__uget_jouter(this)) != 0)) {
+                    jm_drawImage_6__hOIIIIN(l_graphics, jgetf_result(CanvasImageJPanel_2__uget_jouter(this)), 0, 0, jm_getWidth_1__hN(jgetf_result(CanvasImageJPanel_2__uget_jouter(this)), 0), jm_getHeight_1__hN(jgetf_result(CanvasImageJPanel_2__uget_jouter(this)), 0), 0);
                     if jexc != 0 { return 0; }
                 }
     return 0;

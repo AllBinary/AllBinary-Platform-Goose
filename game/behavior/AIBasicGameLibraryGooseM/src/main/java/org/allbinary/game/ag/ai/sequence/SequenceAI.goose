@@ -22,8 +22,15 @@ var SequenceAI__sv_SEQUENCE_AI: i64 = 0;
 recursive fn SequenceAI__sget_SEQUENCE_AI() -> i64 { SequenceAI__clinit(); return SequenceAI__sv_SEQUENCE_AI; }
 recursive fn SequenceAI__sset_SEQUENCE_AI(v: i64) -> i64 { SequenceAI__clinit(); if jexc != 0 { return 0; } SequenceAI__sv_SEQUENCE_AI = v; return v; }
 recursive fn SequenceAI__clinit() -> i64 {
-    if jexc != 0 || SequenceAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SequenceAI__sinit == 2 { return jr_noClassDef("SequenceAI"); }
+    if SequenceAI__sinit != 0 { return 0; }
     SequenceAI__sinit = 1;
+    SequenceAI__clinitBody();
+    if jexc != 0 { SequenceAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SequenceAI__clinitBody() -> i64 {
     ArrayAI__clinit();
     if jexc != 0 { return 0; }
     SequenceAI__sv_SEQUENCE_AI = jr_str("Sequence AI");

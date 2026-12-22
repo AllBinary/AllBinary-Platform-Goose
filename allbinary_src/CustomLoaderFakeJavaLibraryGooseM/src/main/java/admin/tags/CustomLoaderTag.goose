@@ -19,8 +19,15 @@
 // jfield CustomLoaderTag logUtil command webappPath
 var CustomLoaderTag__sinit: i64 = 0;
 recursive fn CustomLoaderTag__clinit() -> i64 {
-    if jexc != 0 || CustomLoaderTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomLoaderTag__sinit == 2 { return jr_noClassDef("CustomLoaderTag"); }
+    if CustomLoaderTag__sinit != 0 { return 0; }
     CustomLoaderTag__sinit = 1;
+    CustomLoaderTag__clinitBody();
+    if jexc != 0 { CustomLoaderTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomLoaderTag__clinitBody() -> i64 {
     CustomTagSupport__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -92,7 +99,7 @@ recursive fn CustomLoaderTag__m_doStartTag_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
             }
             if jt(jb(CustomLoaderTag__uget_command(this) != 0)) {
-                let jcond_N69659: i64 = jb(jm_compareTo_1__hS(CustomLoaderTag__uget_command(this), GLOBALS2__sget_SET()) == 0);
+                let jcond_N69659: i64 = jb(jm_compareTo_1__hS__xString(CustomLoaderTag__uget_command(this), GLOBALS2__sget_SET()) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N69659) {
                     jm_setCustomLoaderWebappPath_0(this);

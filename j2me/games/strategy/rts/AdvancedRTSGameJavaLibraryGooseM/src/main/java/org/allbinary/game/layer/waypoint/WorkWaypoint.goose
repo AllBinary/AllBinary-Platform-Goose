@@ -21,8 +21,15 @@ var WorkWaypoint__sv_ID: i64 = 0;
 recursive fn WorkWaypoint__sget_ID() -> i64 { WorkWaypoint__clinit(); return WorkWaypoint__sv_ID; }
 recursive fn WorkWaypoint__sset_ID(v: i64) -> i64 { WorkWaypoint__clinit(); if jexc != 0 { return 0; } WorkWaypoint__sv_ID = v; return v; }
 recursive fn WorkWaypoint__clinit() -> i64 {
-    if jexc != 0 || WorkWaypoint__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkWaypoint__sinit == 2 { return jr_noClassDef("WorkWaypoint"); }
+    if WorkWaypoint__sinit != 0 { return 0; }
     WorkWaypoint__sinit = 1;
+    WorkWaypoint__clinitBody();
+    if jexc != 0 { WorkWaypoint__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkWaypoint__clinitBody() -> i64 {
     Waypoint__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 25); if jexc != 0 { return 0; } WorkWaypoint__sv_ID = jv; }

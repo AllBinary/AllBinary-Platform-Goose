@@ -24,8 +24,15 @@
 // jabstract TestInputInterface strafeRight_0
 var TestInputInterface__sinit: i64 = 0;
 recursive fn TestInputInterface__clinit() -> i64 {
-    if jexc != 0 || TestInputInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TestInputInterface__sinit == 2 { return jr_noClassDef("TestInputInterface"); }
+    if TestInputInterface__sinit != 0 { return 0; }
     TestInputInterface__sinit = 1;
+    TestInputInterface__clinitBody();
+    if jexc != 0 { TestInputInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TestInputInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -19,8 +19,15 @@
 // jfield PreGameScrollSelectionTouchButtonsBuilder logUtil
 var PreGameScrollSelectionTouchButtonsBuilder__sinit: i64 = 0;
 recursive fn PreGameScrollSelectionTouchButtonsBuilder__clinit() -> i64 {
-    if jexc != 0 || PreGameScrollSelectionTouchButtonsBuilder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PreGameScrollSelectionTouchButtonsBuilder__sinit == 2 { return jr_noClassDef("PreGameScrollSelectionTouchButtonsBuilder"); }
+    if PreGameScrollSelectionTouchButtonsBuilder__sinit != 0 { return 0; }
     PreGameScrollSelectionTouchButtonsBuilder__sinit = 1;
+    PreGameScrollSelectionTouchButtonsBuilder__clinitBody();
+    if jexc != 0 { PreGameScrollSelectionTouchButtonsBuilder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PreGameScrollSelectionTouchButtonsBuilder__clinitBody() -> i64 {
     BaseTouchInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

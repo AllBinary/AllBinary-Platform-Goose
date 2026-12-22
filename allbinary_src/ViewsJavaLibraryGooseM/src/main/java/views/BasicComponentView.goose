@@ -19,8 +19,15 @@
 // jfield BasicComponentView logUtil commonStrings abeClientInformation transformDocumentInterface transformInfoInterface NO_TYPE
 var BasicComponentView__sinit: i64 = 0;
 recursive fn BasicComponentView__clinit() -> i64 {
-    if jexc != 0 || BasicComponentView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicComponentView__sinit == 2 { return jr_noClassDef("BasicComponentView"); }
+    if BasicComponentView__sinit != 0 { return 0; }
     BasicComponentView__sinit = 1;
+    BasicComponentView__clinitBody();
+    if jexc != 0 { BasicComponentView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicComponentView__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

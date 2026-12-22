@@ -19,8 +19,15 @@
 // jfield AllBinaryJ2SEImageRotationAnimation imageRotationUtil imageModifierUtil realOriginalImage originalImageArray twoImages imageToShow bufferedImageIndex lastScaleX lastScaleY scaleX scaleY maxScaleX maxScaleY alphaProcessor setColorProcessor changeColorProcessor scaleProcessor
 var AllBinaryJ2SEImageRotationAnimation__sinit: i64 = 0;
 recursive fn AllBinaryJ2SEImageRotationAnimation__clinit() -> i64 {
-    if jexc != 0 || AllBinaryJ2SEImageRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AllBinaryJ2SEImageRotationAnimation__sinit == 2 { return jr_noClassDef("AllBinaryJ2SEImageRotationAnimation"); }
+    if AllBinaryJ2SEImageRotationAnimation__sinit != 0 { return 0; }
     AllBinaryJ2SEImageRotationAnimation__sinit = 1;
+    AllBinaryJ2SEImageRotationAnimation__clinitBody();
+    if jexc != 0 { AllBinaryJ2SEImageRotationAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AllBinaryJ2SEImageRotationAnimation__clinitBody() -> i64 {
     ImageBaseRotationAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -81,9 +88,9 @@ recursive fn AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO(this: i
     if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         var l_changed: i64 = 0;
-        let jcond_N75478: i64 = jb(jt(jb(jm_getBasicColorP_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))));
+        let jcond_N75472: i64 = jb(jt(jb(jm_getBasicColorP_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75478) {
+        if jt(jcond_N75472) {
             l_changed = 1;
         }
         ImageBaseRotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
@@ -100,9 +107,9 @@ recursive fn AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO(this:
     if jexc != 0 { return 0; }
     var l_basicColor: i64 = p_basicColor;
         var l_changed: i64 = 0;
-        let jcond_N75797: i64 = jb(jt(jb(jm_getChangeBasicColor_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor))));
+        let jcond_N75791: i64 = jb(jt(jb(jm_getChangeBasicColor_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N75797) {
+        if jt(jcond_N75791) {
             l_changed = 1;
         }
         ImageBaseRotationAnimation__m_changeBasicColor_1__hO(this, l_basicColor);
@@ -229,12 +236,12 @@ recursive fn AllBinaryJ2SEImageRotationAnimation__m_close_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78357 = true;
+            var jfirst_N78351 = true;
             loop {
-                if !jfirst_N78357 {
+                if !jfirst_N78351 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78357 = false;
+                jfirst_N78351 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), l_index));
             if jexc != 0 { break; }
@@ -245,12 +252,12 @@ recursive fn AllBinaryJ2SEImageRotationAnimation__m_close_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78552 = true;
+            var jfirst_N78546 = true;
             loop {
-                if !jfirst_N78552 {
+                if !jfirst_N78546 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78552 = false;
+                jfirst_N78546 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), l_index));
             if jexc != 0 { break; }
@@ -273,12 +280,12 @@ recursive fn AllBinaryJ2SEImageRotationAnimation__m_finalize_0(this: i64) -> i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78946 = true;
+            var jfirst_N78940 = true;
             loop {
-                if !jfirst_N78946 {
+                if !jfirst_N78940 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78946 = false;
+                jfirst_N78940 = false;
                 if !jt(jb(l_index < l_size2)) { break; }
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), l_index));
             if jexc != 0 { break; }
@@ -289,12 +296,12 @@ recursive fn AllBinaryJ2SEImageRotationAnimation__m_finalize_0(this: i64) -> i64
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N79141 = true;
+            var jfirst_N79135 = true;
             loop {
-                if !jfirst_N79141 {
+                if !jfirst_N79135 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79141 = false;
+                jfirst_N79135 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), l_index));
             if jexc != 0 { break; }

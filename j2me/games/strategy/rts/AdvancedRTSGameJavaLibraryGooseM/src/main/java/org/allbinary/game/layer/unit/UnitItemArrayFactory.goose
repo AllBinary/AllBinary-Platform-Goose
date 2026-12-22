@@ -22,8 +22,15 @@ var UnitItemArrayFactory__sv_ITEMS: i64 = 0;
 recursive fn UnitItemArrayFactory__sget_ITEMS() -> i64 { UnitItemArrayFactory__clinit(); return UnitItemArrayFactory__sv_ITEMS; }
 recursive fn UnitItemArrayFactory__sset_ITEMS(v: i64) -> i64 { UnitItemArrayFactory__clinit(); if jexc != 0 { return 0; } UnitItemArrayFactory__sv_ITEMS = v; return v; }
 recursive fn UnitItemArrayFactory__clinit() -> i64 {
-    if jexc != 0 || UnitItemArrayFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UnitItemArrayFactory__sinit == 2 { return jr_noClassDef("UnitItemArrayFactory"); }
+    if UnitItemArrayFactory__sinit != 0 { return 0; }
     UnitItemArrayFactory__sinit = 1;
+    UnitItemArrayFactory__clinitBody();
+    if jexc != 0 { UnitItemArrayFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UnitItemArrayFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jgetf_CUSTOM_ITEM_ARRAY(CustomItemUtil__s_getInstance_0()); if jexc != 0 { return 0; } UnitItemArrayFactory__sv_ITEMS = jv; }
@@ -60,7 +67,7 @@ recursive fn UnitItemArrayFactory__m_createFlagItem_2__pOO(this: i64, p_flagReso
     var l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
         var l_name: i64 = jgetf_NAME(l_flagResources);
         if jexc != 0 { return 0; }
-        var l_index: i64 = jm_indexOf_1__hS(l_name, jgetf_SPACE(UnitItemArrayFactory__uget_commonSeps(this)));
+        var l_index: i64 = jm_indexOf_1__hS__xString(l_name, jgetf_SPACE(UnitItemArrayFactory__uget_commonSeps(this)));
         if jexc != 0 { return 0; }
         if jt(jb(l_index >= 0)) {
             jasg(l_name, jm_substring_1__hI(l_name, l_index));
@@ -99,16 +106,16 @@ recursive fn UnitItemArrayFactory__m_indexOf_1__pO(this: i64, p_basicGameResourc
         if true {
             var l_index: i64 = ji(jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N79194 = true;
+            var jfirst_N79195 = true;
             loop {
-                if !jfirst_N79194 {
+                if !jfirst_N79195 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N79194 = false;
+                jfirst_N79195 = false;
                 if !jt(jb(l_index >= 0)) { break; }
-            let jcond_N79202: i64 = jb(jr_aget(UnitItemArrayFactory__uget_resources(this), l_index) == l_basicGameResources);
+            let jcond_N79203: i64 = jb(jr_aget(UnitItemArrayFactory__uget_resources(this), l_index) == l_basicGameResources);
             if jexc != 0 { break; }
-            if jt(jcond_N79202) {
+            if jt(jcond_N79203) {
                 return l_index;
             }
             }

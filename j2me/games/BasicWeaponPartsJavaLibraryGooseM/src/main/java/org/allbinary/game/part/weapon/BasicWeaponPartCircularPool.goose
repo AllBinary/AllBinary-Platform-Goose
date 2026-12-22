@@ -22,8 +22,15 @@ var BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL: i64 = 
 recursive fn BasicWeaponPartCircularPool__sget_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL() -> i64 { BasicWeaponPartCircularPool__clinit(); return BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL; }
 recursive fn BasicWeaponPartCircularPool__sset_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL(v: i64) -> i64 { BasicWeaponPartCircularPool__clinit(); if jexc != 0 { return 0; } BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = v; return v; }
 recursive fn BasicWeaponPartCircularPool__clinit() -> i64 {
-    if jexc != 0 || BasicWeaponPartCircularPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicWeaponPartCircularPool__sinit == 2 { return jr_noClassDef("BasicWeaponPartCircularPool"); }
+    if BasicWeaponPartCircularPool__sinit != 0 { return 0; }
     BasicWeaponPartCircularPool__sinit = 1;
+    BasicWeaponPartCircularPool__clinitBody();
+    if jexc != 0 { BasicWeaponPartCircularPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicWeaponPartCircularPool__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicWeaponPartCircularPool__new_0(); if jexc != 0 { return 0; } BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = jv; }

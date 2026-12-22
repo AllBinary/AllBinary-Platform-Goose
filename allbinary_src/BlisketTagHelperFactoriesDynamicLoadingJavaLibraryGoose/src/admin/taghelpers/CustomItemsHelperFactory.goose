@@ -24,8 +24,15 @@ var CustomItemsHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn CustomItemsHelperFactory__sget_FACTORYNAME() -> i64 { CustomItemsHelperFactory__clinit(); return CustomItemsHelperFactory__sv_FACTORYNAME; }
 recursive fn CustomItemsHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { CustomItemsHelperFactory__clinit(); if jexc != 0 { return 0; } CustomItemsHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn CustomItemsHelperFactory__clinit() -> i64 {
-    if jexc != 0 || CustomItemsHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomItemsHelperFactory__sinit == 2 { return jr_noClassDef("CustomItemsHelperFactory"); }
+    if CustomItemsHelperFactory__sinit != 0 { return 0; }
     CustomItemsHelperFactory__sinit = 1;
+    CustomItemsHelperFactory__clinitBody();
+    if jexc != 0 { CustomItemsHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomItemsHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     CustomItemsHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.CustomItemsHelper");

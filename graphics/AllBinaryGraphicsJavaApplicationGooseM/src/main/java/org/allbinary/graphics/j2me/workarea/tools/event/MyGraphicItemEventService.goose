@@ -36,8 +36,15 @@ var MyGraphicItemEventService__sv_ROTATE: i64 = 0;
 recursive fn MyGraphicItemEventService__sget_ROTATE() -> i64 { MyGraphicItemEventService__clinit(); return MyGraphicItemEventService__sv_ROTATE; }
 recursive fn MyGraphicItemEventService__sset_ROTATE(v: i64) -> i64 { MyGraphicItemEventService__clinit(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_ROTATE = v; return v; }
 recursive fn MyGraphicItemEventService__clinit() -> i64 {
-    if jexc != 0 || MyGraphicItemEventService__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MyGraphicItemEventService__sinit == 2 { return jr_noClassDef("MyGraphicItemEventService"); }
+    if MyGraphicItemEventService__sinit != 0 { return 0; }
     MyGraphicItemEventService__sinit = 1;
+    MyGraphicItemEventService__clinitBody();
+    if jexc != 0 { MyGraphicItemEventService__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MyGraphicItemEventService__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = EventListenerList__new_0(); if jexc != 0 { return 0; } MyGraphicItemEventService__sv_listenerList = jv; }
@@ -97,37 +104,37 @@ recursive fn MyGraphicItemEventService__s_fire_1__pO(p_evt: i64) -> i64 {
                     l_i = ji(l_i + 2);
                 }
                 jfirst_N67217 = false;
-                let jcond_N68100: i64 = jb(l_i < jr_alen(l_listeners)); if jexc != 0 || !jt(jcond_N68100) { break; }
+                let jcond_N68105: i64 = jb(l_i < jr_alen(l_listeners)); if jexc != 0 || !jt(jcond_N68105) { break; }
             let jcond_N67225: i64 = jb(jr_aget(l_listeners, l_i) == jr_classNameOf(jr_aget(l_listeners, ji(l_i + 1))));
             if jexc != 0 { break; }
             if jt(jcond_N67225) {
-                let jcond_N67311: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_SELECT()) == 0);
+                let jcond_N67311: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_SELECT()) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N67311) {
                     jm_highlight_1__hO((jr_aget(l_listeners, ji(l_i + 1))), l_evt);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67377: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DESELECT()) == 0);
+                let jcond_N67378: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DESELECT()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67377) {
+                if jt(jcond_N67378) {
                     jm_deselect_1__hO((jr_aget(l_listeners, ji(l_i + 1))), l_evt);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67443: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DELETE()) == 0);
+                let jcond_N67445: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DELETE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67443) {
+                if jt(jcond_N67445) {
                     jm_delete_1__hO((jr_aget(l_listeners, ji(l_i + 1))), l_evt);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67509: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DUPLICATE()) == 0);
+                let jcond_N67512: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DUPLICATE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67509) {
+                if jt(jcond_N67512) {
                     jm_duplicate_1__hO((jr_aget(l_listeners, ji(l_i + 1))), l_evt);
                     if jexc != 0 { break; }
                 } else {
-                let jcond_N67575: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_ROTATE()) == 0);
+                let jcond_N67579: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_ROTATE()) == 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N67575) {
+                if jt(jcond_N67579) {
                     jm_rotate_1__hO((jr_aget(l_listeners, ji(l_i + 1))), l_evt);
                     if jexc != 0 { break; }
                 }

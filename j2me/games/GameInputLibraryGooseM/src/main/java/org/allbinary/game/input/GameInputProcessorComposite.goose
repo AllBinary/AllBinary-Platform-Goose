@@ -19,8 +19,15 @@
 // jfield GameInputProcessorComposite name gameInputProcessorInterface NAME_LABEL
 var GameInputProcessorComposite__sinit: i64 = 0;
 recursive fn GameInputProcessorComposite__clinit() -> i64 {
-    if jexc != 0 || GameInputProcessorComposite__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInputProcessorComposite__sinit == 2 { return jr_noClassDef("GameInputProcessorComposite"); }
+    if GameInputProcessorComposite__sinit != 0 { return 0; }
     GameInputProcessorComposite__sinit = 1;
+    GameInputProcessorComposite__clinitBody();
+    if jexc != 0 { GameInputProcessorComposite__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInputProcessorComposite__clinitBody() -> i64 {
     PlayerGameInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

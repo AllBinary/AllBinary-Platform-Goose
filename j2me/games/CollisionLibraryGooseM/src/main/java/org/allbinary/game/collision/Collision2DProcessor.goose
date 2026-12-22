@@ -4,8 +4,15 @@
 // jclass Collision2DProcessor extends CollisionProcessor
 var Collision2DProcessor__sinit: i64 = 0;
 recursive fn Collision2DProcessor__clinit() -> i64 {
-    if jexc != 0 || Collision2DProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Collision2DProcessor__sinit == 2 { return jr_noClassDef("Collision2DProcessor"); }
+    if Collision2DProcessor__sinit != 0 { return 0; }
     Collision2DProcessor__sinit = 1;
+    Collision2DProcessor__clinitBody();
+    if jexc != 0 { Collision2DProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Collision2DProcessor__clinitBody() -> i64 {
     CollisionProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -18,8 +18,15 @@
 // jclass NoImageComparatorConstraints extends ImageComparatorConstraints
 var NoImageComparatorConstraints__sinit: i64 = 0;
 recursive fn NoImageComparatorConstraints__clinit() -> i64 {
-    if jexc != 0 || NoImageComparatorConstraints__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoImageComparatorConstraints__sinit == 2 { return jr_noClassDef("NoImageComparatorConstraints"); }
+    if NoImageComparatorConstraints__sinit != 0 { return 0; }
     NoImageComparatorConstraints__sinit = 1;
+    NoImageComparatorConstraints__clinitBody();
+    if jexc != 0 { NoImageComparatorConstraints__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoImageComparatorConstraints__clinitBody() -> i64 {
     ImageComparatorConstraints__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -20,8 +20,15 @@
 // jabstract RootCategoryPropertiesInterface getRootFilePath_0
 var RootCategoryPropertiesInterface__sinit: i64 = 0;
 recursive fn RootCategoryPropertiesInterface__clinit() -> i64 {
-    if jexc != 0 || RootCategoryPropertiesInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RootCategoryPropertiesInterface__sinit == 2 { return jr_noClassDef("RootCategoryPropertiesInterface"); }
+    if RootCategoryPropertiesInterface__sinit != 0 { return 0; }
     RootCategoryPropertiesInterface__sinit = 1;
+    RootCategoryPropertiesInterface__clinitBody();
+    if jexc != 0 { RootCategoryPropertiesInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RootCategoryPropertiesInterface__clinitBody() -> i64 {
     return 0;
 }
 

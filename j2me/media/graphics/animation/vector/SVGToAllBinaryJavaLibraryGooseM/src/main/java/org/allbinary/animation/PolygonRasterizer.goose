@@ -7,8 +7,15 @@ var PolygonRasterizer__sv_instance: i64 = 0;
 recursive fn PolygonRasterizer__sget_instance() -> i64 { PolygonRasterizer__clinit(); return PolygonRasterizer__sv_instance; }
 recursive fn PolygonRasterizer__sset_instance(v: i64) -> i64 { PolygonRasterizer__clinit(); if jexc != 0 { return 0; } PolygonRasterizer__sv_instance = v; return v; }
 recursive fn PolygonRasterizer__clinit() -> i64 {
-    if jexc != 0 || PolygonRasterizer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PolygonRasterizer__sinit == 2 { return jr_noClassDef("PolygonRasterizer"); }
+    if PolygonRasterizer__sinit != 0 { return 0; }
     PolygonRasterizer__sinit = 1;
+    PolygonRasterizer__clinitBody();
+    if jexc != 0 { PolygonRasterizer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PolygonRasterizer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PolygonRasterizer__new_0(); if jexc != 0 { return 0; } PolygonRasterizer__sv_instance = jv; }

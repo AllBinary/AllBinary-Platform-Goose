@@ -18,8 +18,15 @@
 // jclass AutoValidationInventoryView extends InventoryView implements ValidationComponentInterface
 var AutoValidationInventoryView__sinit: i64 = 0;
 recursive fn AutoValidationInventoryView__clinit() -> i64 {
-    if jexc != 0 || AutoValidationInventoryView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AutoValidationInventoryView__sinit == 2 { return jr_noClassDef("AutoValidationInventoryView"); }
+    if AutoValidationInventoryView__sinit != 0 { return 0; }
     AutoValidationInventoryView__sinit = 1;
+    AutoValidationInventoryView__clinitBody();
+    if jexc != 0 { AutoValidationInventoryView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AutoValidationInventoryView__clinitBody() -> i64 {
     InventoryView__clinit();
     if jexc != 0 { return 0; }
     return 0;

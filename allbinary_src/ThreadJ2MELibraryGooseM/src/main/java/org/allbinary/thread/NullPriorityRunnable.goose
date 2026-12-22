@@ -18,8 +18,15 @@
 // jclass NullPriorityRunnable extends Object implements PriorityRunnable
 var NullPriorityRunnable__sinit: i64 = 0;
 recursive fn NullPriorityRunnable__clinit() -> i64 {
-    if jexc != 0 || NullPriorityRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullPriorityRunnable__sinit == 2 { return jr_noClassDef("NullPriorityRunnable"); }
+    if NullPriorityRunnable__sinit != 0 { return 0; }
     NullPriorityRunnable__sinit = 1;
+    NullPriorityRunnable__clinitBody();
+    if jexc != 0 { NullPriorityRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullPriorityRunnable__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

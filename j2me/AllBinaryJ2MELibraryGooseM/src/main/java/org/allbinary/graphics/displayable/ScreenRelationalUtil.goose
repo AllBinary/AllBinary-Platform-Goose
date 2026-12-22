@@ -7,8 +7,15 @@ var ScreenRelationalUtil__sv_instance: i64 = 0;
 recursive fn ScreenRelationalUtil__sget_instance() -> i64 { ScreenRelationalUtil__clinit(); return ScreenRelationalUtil__sv_instance; }
 recursive fn ScreenRelationalUtil__sset_instance(v: i64) -> i64 { ScreenRelationalUtil__clinit(); if jexc != 0 { return 0; } ScreenRelationalUtil__sv_instance = v; return v; }
 recursive fn ScreenRelationalUtil__clinit() -> i64 {
-    if jexc != 0 || ScreenRelationalUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScreenRelationalUtil__sinit == 2 { return jr_noClassDef("ScreenRelationalUtil"); }
+    if ScreenRelationalUtil__sinit != 0 { return 0; }
     ScreenRelationalUtil__sinit = 1;
+    ScreenRelationalUtil__clinitBody();
+    if jexc != 0 { ScreenRelationalUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScreenRelationalUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ScreenRelationalUtil__new_0(); if jexc != 0 { return 0; } ScreenRelationalUtil__sv_instance = jv; }

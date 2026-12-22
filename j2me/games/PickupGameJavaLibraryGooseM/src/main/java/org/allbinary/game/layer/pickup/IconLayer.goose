@@ -22,8 +22,15 @@ var IconLayer__sv_NULL_ICON_LAYER: i64 = 0;
 recursive fn IconLayer__sget_NULL_ICON_LAYER() -> i64 { IconLayer__clinit(); return IconLayer__sv_NULL_ICON_LAYER; }
 recursive fn IconLayer__sset_NULL_ICON_LAYER(v: i64) -> i64 { IconLayer__clinit(); if jexc != 0 { return 0; } IconLayer__sv_NULL_ICON_LAYER = v; return v; }
 recursive fn IconLayer__clinit() -> i64 {
-    if jexc != 0 || IconLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if IconLayer__sinit == 2 { return jr_noClassDef("IconLayer"); }
+    if IconLayer__sinit != 0 { return 0; }
     IconLayer__sinit = 1;
+    IconLayer__clinitBody();
+    if jexc != 0 { IconLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn IconLayer__clinitBody() -> i64 {
     AllBinaryLayer__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = IconLayer__new_3(jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), 0, 0); if jexc != 0 { return 0; } IconLayer__sv_NULL_ICON_LAYER = jv; }

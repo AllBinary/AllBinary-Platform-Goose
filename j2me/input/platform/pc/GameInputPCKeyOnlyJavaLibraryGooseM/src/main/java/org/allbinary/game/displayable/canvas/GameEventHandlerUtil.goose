@@ -18,8 +18,15 @@
 // jclass GameEventHandlerUtil extends Object
 var GameEventHandlerUtil__sinit: i64 = 0;
 recursive fn GameEventHandlerUtil__clinit() -> i64 {
-    if jexc != 0 || GameEventHandlerUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameEventHandlerUtil__sinit == 2 { return jr_noClassDef("GameEventHandlerUtil"); }
+    if GameEventHandlerUtil__sinit != 0 { return 0; }
     GameEventHandlerUtil__sinit = 1;
+    GameEventHandlerUtil__clinitBody();
+    if jexc != 0 { GameEventHandlerUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameEventHandlerUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

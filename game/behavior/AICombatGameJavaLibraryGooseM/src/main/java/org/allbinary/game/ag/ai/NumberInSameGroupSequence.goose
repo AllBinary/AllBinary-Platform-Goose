@@ -19,8 +19,15 @@
 // jfield NumberInSameGroupSequence NUMBER_ON_SAME_TEAM_SEQUENCE_ZERO NUMBER_ON_SAME_TEAM_SEQUENCE_ONE NUMBER_ON_SAME_TEAM_SEQUENCE_TWO NUMBER_ON_SAME_TEAM_SEQUENCE_THREE NUMBER_ON_SAME_TEAM_SEQUENCE_FOUR NUMBER_ON_SAME_TEAM_SEQUENCE_FIVE NUMBER_ON_SAME_TEAM_SEQUENCE_SIX NUMBER_ON_SAME_TEAM_SEQUENCE_SEVEN NUMBER_ON_SAME_TEAM_SEQUENCE_EIGHT NUMBER_ON_SAME_TEAM_SEQUENCE_NINE NUMBER_ON_SAME_TEAM_SEQUENCE
 var NumberInSameGroupSequence__sinit: i64 = 0;
 recursive fn NumberInSameGroupSequence__clinit() -> i64 {
-    if jexc != 0 || NumberInSameGroupSequence__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NumberInSameGroupSequence__sinit == 2 { return jr_noClassDef("NumberInSameGroupSequence"); }
+    if NumberInSameGroupSequence__sinit != 0 { return 0; }
     NumberInSameGroupSequence__sinit = 1;
+    NumberInSameGroupSequence__clinitBody();
+    if jexc != 0 { NumberInSameGroupSequence__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NumberInSameGroupSequence__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

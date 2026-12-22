@@ -22,8 +22,15 @@ var FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE: i64 = 0;
 recursive fn FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE() -> i64 { FeaturedResourceRelativeRelationshipFactory__clinit(); return FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE; }
 recursive fn FeaturedResourceRelativeRelationshipFactory__sset_INSTANCE(v: i64) -> i64 { FeaturedResourceRelativeRelationshipFactory__clinit(); if jexc != 0 { return 0; } FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE = v; return v; }
 recursive fn FeaturedResourceRelativeRelationshipFactory__clinit() -> i64 {
-    if jexc != 0 || FeaturedResourceRelativeRelationshipFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FeaturedResourceRelativeRelationshipFactory__sinit == 2 { return jr_noClassDef("FeaturedResourceRelativeRelationshipFactory"); }
+    if FeaturedResourceRelativeRelationshipFactory__sinit != 0 { return 0; }
     FeaturedResourceRelativeRelationshipFactory__sinit = 1;
+    FeaturedResourceRelativeRelationshipFactory__clinitBody();
+    if jexc != 0 { FeaturedResourceRelativeRelationshipFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FeaturedResourceRelativeRelationshipFactory__clinitBody() -> i64 {
     FeaturedResourceFactory__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = FeaturedResourceRelativeRelationshipFactory__new_0(); if jexc != 0 { return 0; } FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE = jv; }

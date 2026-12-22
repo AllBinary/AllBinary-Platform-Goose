@@ -19,8 +19,15 @@
 // jfield GeographicMapCellPositionEvent geographicMapCellPosition
 var GeographicMapCellPositionEvent__sinit: i64 = 0;
 recursive fn GeographicMapCellPositionEvent__clinit() -> i64 {
-    if jexc != 0 || GeographicMapCellPositionEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeographicMapCellPositionEvent__sinit == 2 { return jr_noClassDef("GeographicMapCellPositionEvent"); }
+    if GeographicMapCellPositionEvent__sinit != 0 { return 0; }
     GeographicMapCellPositionEvent__sinit = 1;
+    GeographicMapCellPositionEvent__clinitBody();
+    if jexc != 0 { GeographicMapCellPositionEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeographicMapCellPositionEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

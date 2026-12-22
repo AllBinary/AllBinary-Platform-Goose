@@ -22,8 +22,15 @@ var ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface: i64 = 
 recursive fn ConsolidatedMotionRectanglesResultsCacheSingleton__sget_cacheInterface() -> i64 { ConsolidatedMotionRectanglesResultsCacheSingleton__clinit(); return ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface; }
 recursive fn ConsolidatedMotionRectanglesResultsCacheSingleton__sset_cacheInterface(v: i64) -> i64 { ConsolidatedMotionRectanglesResultsCacheSingleton__clinit(); if jexc != 0 { return 0; } ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface = v; return v; }
 recursive fn ConsolidatedMotionRectanglesResultsCacheSingleton__clinit() -> i64 {
-    if jexc != 0 || ConsolidatedMotionRectanglesResultsCacheSingleton__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ConsolidatedMotionRectanglesResultsCacheSingleton__sinit == 2 { return jr_noClassDef("ConsolidatedMotionRectanglesResultsCacheSingleton"); }
+    if ConsolidatedMotionRectanglesResultsCacheSingleton__sinit != 0 { return 0; }
     ConsolidatedMotionRectanglesResultsCacheSingleton__sinit = 1;
+    ConsolidatedMotionRectanglesResultsCacheSingleton__clinitBody();
+    if jexc != 0 { ConsolidatedMotionRectanglesResultsCacheSingleton__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ConsolidatedMotionRectanglesResultsCacheSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     ConsolidatedMotionRectanglesResultsCacheSingleton__sv_cacheInterface = 0;

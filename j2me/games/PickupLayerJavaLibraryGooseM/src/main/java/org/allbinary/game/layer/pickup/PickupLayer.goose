@@ -19,8 +19,15 @@
 // jfield PickupLayer pickedUpLayerInterfaceFactoryInterface destroyed animationInterface
 var PickupLayer__sinit: i64 = 0;
 recursive fn PickupLayer__clinit() -> i64 {
-    if jexc != 0 || PickupLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PickupLayer__sinit == 2 { return jr_noClassDef("PickupLayer"); }
+    if PickupLayer__sinit != 0 { return 0; }
     PickupLayer__sinit = 1;
+    PickupLayer__clinitBody();
+    if jexc != 0 { PickupLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PickupLayer__clinitBody() -> i64 {
     MultiPlayerGameLayer__clinit();
     if jexc != 0 { return 0; }
     return 0;

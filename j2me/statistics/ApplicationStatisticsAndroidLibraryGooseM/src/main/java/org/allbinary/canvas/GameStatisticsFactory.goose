@@ -22,8 +22,15 @@ var GameStatisticsFactory__sv_SINGLETON: i64 = 0;
 recursive fn GameStatisticsFactory__sget_SINGLETON() -> i64 { GameStatisticsFactory__clinit(); return GameStatisticsFactory__sv_SINGLETON; }
 recursive fn GameStatisticsFactory__sset_SINGLETON(v: i64) -> i64 { GameStatisticsFactory__clinit(); if jexc != 0 { return 0; } GameStatisticsFactory__sv_SINGLETON = v; return v; }
 recursive fn GameStatisticsFactory__clinit() -> i64 {
-    if jexc != 0 || GameStatisticsFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameStatisticsFactory__sinit == 2 { return jr_noClassDef("GameStatisticsFactory"); }
+    if GameStatisticsFactory__sinit != 0 { return 0; }
     GameStatisticsFactory__sinit = 1;
+    GameStatisticsFactory__clinitBody();
+    if jexc != 0 { GameStatisticsFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameStatisticsFactory__clinitBody() -> i64 {
     AndroidGameStatistics__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GameStatisticsFactory__new_0(); if jexc != 0 { return 0; } GameStatisticsFactory__sv_SINGLETON = jv; }

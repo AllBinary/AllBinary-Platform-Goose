@@ -18,8 +18,15 @@
 // jclass OpenGLESGL11VBOImageFactory extends OpenGLImageFactory
 var OpenGLESGL11VBOImageFactory__sinit: i64 = 0;
 recursive fn OpenGLESGL11VBOImageFactory__clinit() -> i64 {
-    if jexc != 0 || OpenGLESGL11VBOImageFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLESGL11VBOImageFactory__sinit == 2 { return jr_noClassDef("OpenGLESGL11VBOImageFactory"); }
+    if OpenGLESGL11VBOImageFactory__sinit != 0 { return 0; }
     OpenGLESGL11VBOImageFactory__sinit = 1;
+    OpenGLESGL11VBOImageFactory__clinitBody();
+    if jexc != 0 { OpenGLESGL11VBOImageFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLESGL11VBOImageFactory__clinitBody() -> i64 {
     OpenGLImageFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

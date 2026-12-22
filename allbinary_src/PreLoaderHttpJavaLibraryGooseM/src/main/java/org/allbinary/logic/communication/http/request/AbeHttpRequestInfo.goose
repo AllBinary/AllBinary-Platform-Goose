@@ -19,8 +19,15 @@
 // jfield AbeHttpRequestInfo NAME abeHttpRequestInfoData commonSeps httpUserAgent remoteAddress remoteHost remoteHostByAddr remotePort requestedFilePath
 var AbeHttpRequestInfo__sinit: i64 = 0;
 recursive fn AbeHttpRequestInfo__clinit() -> i64 {
-    if jexc != 0 || AbeHttpRequestInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbeHttpRequestInfo__sinit == 2 { return jr_noClassDef("AbeHttpRequestInfo"); }
+    if AbeHttpRequestInfo__sinit != 0 { return 0; }
     AbeHttpRequestInfo__sinit = 1;
+    AbeHttpRequestInfo__clinitBody();
+    if jexc != 0 { AbeHttpRequestInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbeHttpRequestInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -78,14 +85,14 @@ recursive fn AbeHttpRequestInfo__init_b_1(this: i64, p_httpServletRequest: i64) 
         var l_enumuration: i64 = jm_getHeaderNames_0(l_httpServletRequest);
         if jexc != 0 { return 0; }
         loop {
-            let jcond_N69463: i64 = jm_hasMoreElements_0(l_enumuration); if jexc != 0 || !jt(jcond_N69463) { break; }
+            let jcond_N69486: i64 = jm_hasMoreElements_0(l_enumuration); if jexc != 0 || !jt(jcond_N69486) { break; }
             var l_key: i64 = jm_nextElement_0(l_enumuration);
             if jexc != 0 { break; }
             var l_value: i64 = jm_getHeader_1__hS(l_httpServletRequest, l_key);
             if jexc != 0 { break; }
-            let jcond_N69349: i64 = jb(jm_indexOf_1__hS(l_key, jr_str("user")) >= 0);
+            let jcond_N69371: i64 = jb(jm_indexOf_1__hS__xString(l_key, jr_str("user")) >= 0);
             if jexc != 0 { break; }
-            if jt(jcond_N69349) {
+            if jt(jcond_N69371) {
                 AbeHttpRequestInfo__uset_httpUserAgent(this, jr_concat(jr_concat(jr_concat(jr_str("key: "), l_key), jr_str(" value: ")), l_value));
             }
         }

@@ -19,8 +19,15 @@
 // jfield Unknown data
 var Unknown__sinit: i64 = 0;
 recursive fn Unknown__clinit() -> i64 {
-    if jexc != 0 || Unknown__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Unknown__sinit == 2 { return jr_noClassDef("Unknown"); }
+    if Unknown__sinit != 0 { return 0; }
     Unknown__sinit = 1;
+    Unknown__clinitBody();
+    if jexc != 0 { Unknown__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Unknown__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

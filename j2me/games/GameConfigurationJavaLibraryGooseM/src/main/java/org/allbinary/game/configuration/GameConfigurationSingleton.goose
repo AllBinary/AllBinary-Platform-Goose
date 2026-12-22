@@ -22,8 +22,15 @@ var GameConfigurationSingleton__sv_SINGLETON: i64 = 0;
 recursive fn GameConfigurationSingleton__sget_SINGLETON() -> i64 { GameConfigurationSingleton__clinit(); return GameConfigurationSingleton__sv_SINGLETON; }
 recursive fn GameConfigurationSingleton__sset_SINGLETON(v: i64) -> i64 { GameConfigurationSingleton__clinit(); if jexc != 0 { return 0; } GameConfigurationSingleton__sv_SINGLETON = v; return v; }
 recursive fn GameConfigurationSingleton__clinit() -> i64 {
-    if jexc != 0 || GameConfigurationSingleton__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameConfigurationSingleton__sinit == 2 { return jr_noClassDef("GameConfigurationSingleton"); }
+    if GameConfigurationSingleton__sinit != 0 { return 0; }
     GameConfigurationSingleton__sinit = 1;
+    GameConfigurationSingleton__clinitBody();
+    if jexc != 0 { GameConfigurationSingleton__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameConfigurationSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GameConfigurationSingleton__new_0(); if jexc != 0 { return 0; } GameConfigurationSingleton__sv_SINGLETON = jv; }

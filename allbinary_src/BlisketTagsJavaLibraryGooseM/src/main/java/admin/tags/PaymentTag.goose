@@ -19,8 +19,15 @@
 // jfield PaymentTag logUtil storeName propertiesHashMap
 var PaymentTag__sinit: i64 = 0;
 recursive fn PaymentTag__clinit() -> i64 {
-    if jexc != 0 || PaymentTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentTag__sinit == 2 { return jr_noClassDef("PaymentTag"); }
+    if PaymentTag__sinit != 0 { return 0; }
     PaymentTag__sinit = 1;
+    PaymentTag__clinitBody();
+    if jexc != 0 { PaymentTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -80,9 +87,9 @@ recursive fn PaymentTag__m_select_0(this: i64) -> i64 {
             var l_e: i64 = jexc;
             jexc = 0;
             var l_error: i64 = jr_str("Failed to select Payment");
-            let jcond_N71717: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N71739: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N71717) {
+            if jt(jcond_N71739) {
                 jm_put_4__hSOSO(PaymentTag__uget_logUtil(this), jgetf_EXCEPTION(PaymentTag__uget_commonStrings(this)), this, jr_str("selectPayment()"), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -94,24 +101,24 @@ recursive fn PaymentTag__m_select_0(this: i64) -> i64 {
 recursive fn PaymentTag__m_doStartTag_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            let jcond_N71944: i64 = jm_isEnabled_0(this);
+            let jcond_N71966: i64 = jm_isEnabled_0(this);
             if jexc != 0 { break; }
-            if jt(jcond_N71944) {
+            if jt(jcond_N71966) {
                 PaymentTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
                 if jexc != 0 { break; }
                 jm_put_2__hSS(PaymentTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), PaymentTag__uget_storeName(this));
                 if jexc != 0 { break; }
-                let jcond_N72090: i64 = jb(jm_getCommand_0(this) != 0);
+                let jcond_N72112: i64 = jb(jm_getCommand_0(this) != 0);
                 if jexc != 0 { break; }
-                if jt(jcond_N72090) {
-                    let jcond_N72123: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_SELECT()) == 0);
+                if jt(jcond_N72112) {
+                    let jcond_N72145: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), PaymentData__sget_SELECT()) == 0);
                     if jexc != 0 { break; }
-                    if jt(jcond_N72123) {
+                    if jt(jcond_N72145) {
                         var l_output: i64 = jm_select_0(this);
                         if jexc != 0 { break; }
-                        let jcond_N72257: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
+                        let jcond_N72280: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()));
                         if jexc != 0 { break; }
-                        if jt(jcond_N72257) {
+                        if jt(jcond_N72280) {
                             jm_print_1__hS(jm_getOut_0(PaymentTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")));
                             if jexc != 0 { break; }
                         }

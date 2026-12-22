@@ -28,8 +28,15 @@ var UnitLayer__sv_MOVE: i64 = 0;
 recursive fn UnitLayer__sget_MOVE() -> i64 { UnitLayer__clinit(); return UnitLayer__sv_MOVE; }
 recursive fn UnitLayer__sset_MOVE(v: i64) -> i64 { UnitLayer__clinit(); if jexc != 0 { return 0; } UnitLayer__sv_MOVE = v; return v; }
 recursive fn UnitLayer__clinit() -> i64 {
-    if jexc != 0 || UnitLayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UnitLayer__sinit == 2 { return jr_noClassDef("UnitLayer"); }
+    if UnitLayer__sinit != 0 { return 0; }
     UnitLayer__sinit = 1;
+    UnitLayer__clinitBody();
+    if jexc != 0 { UnitLayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UnitLayer__clinitBody() -> i64 {
     AdvancedRTSGameLayer__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicArrayListS__new_1(4); if jexc != 0 { return 0; } UnitLayer__sv_partialPositionList = jv; }
@@ -110,9 +117,9 @@ recursive fn UnitLayer__init_25(this: i64, p_remoteInfo: i64, p_parentLayer: i64
         UnitLayer__uset_maxResourceLoad(this, jm_shortValue_0(l_maxResourceLoad));
         if jexc != 0 { return 0; }
         UnitLayer__uset_moveSoundInterface(this, l_moveSoundInterface);
-        let jcond_N102761: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_DAMAGE_FLOATERS(GameFeatureFactory__s_getInstance_0()));
+        let jcond_N102783: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_DAMAGE_FLOATERS(GameFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N102761) {
+        if jt(jcond_N102783) {
             UnitLayer__uset_damageFloaters(this, PtsDamageFloaters__new_1(this));
             if jexc != 0 { return 0; }
             UnitLayer__uset_damageFloatersPaintableInterface(this, UnitLayer__uget_damageFloaters(this));
@@ -122,9 +129,9 @@ recursive fn UnitLayer__init_25(this: i64, p_remoteInfo: i64, p_parentLayer: i64
             UnitLayer__uset_damageFloaters(this, DamageFloaters__new_0());
             if jexc != 0 { return 0; }
         }
-        let jcond_N103000: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_HEALTH_BARS(GameFeatureFactory__s_getInstance_0()));
+        let jcond_N103022: i64 = jm_isFeature_1__hO(Features__s_getInstance_0(), jgetf_HEALTH_BARS(GameFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N103000) {
+        if jt(jcond_N103022) {
             UnitLayer__uset_healthBar(this, HealthBar__new_4(this, jm_getHealthInterface_0(this), HealthBarTwodAnimation__new_2(this, jgetf_BOTTOMLEFT(BasicHudFactory__s_getInstance_0())), (-1)));
             if jexc != 0 { return 0; }
         } else {
@@ -214,9 +221,9 @@ recursive fn UnitLayer__m_construct_1__pO(this: i64, p_rtsPlayerLayerInterface: 
 }
 recursive fn UnitLayer__m_updateSensorGeographicMapCellPositionList_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N105675: i64 = jm_shouldProcess_0(VisibleCellPositionsSingleton__s_getInstance_0());
+        let jcond_N105697: i64 = jm_shouldProcess_0(VisibleCellPositionsSingleton__s_getInstance_0());
         if jexc != 0 { return 0; }
-        if jt(jcond_N105675) {
+        if jt(jcond_N105697) {
             var l_currentGeographicMapCellPosition: i64 = jm_getCurrentGeographicMapCellPosition_0(this);
             if jexc != 0 { return 0; }
             jm_clear_0(UnitLayer__uget_sensorGeographicMapCellPositionList(this));
@@ -239,15 +246,15 @@ recursive fn UnitLayer__m_updateSensorGeographicMapCellPositionList_0(this: i64)
             if jexc != 0 { return 0; }
             var l_lastColumn: i64 = ji(l_column + l_totalCells);
             var l_lastRow: i64 = ji(l_row + l_totalCells);
-            let jcond_N106437: i64 = jb(l_lastColumn > jm_getColumns_0(l_tiledLayer));
+            let jcond_N106459: i64 = jb(l_lastColumn > jm_getColumns_0(l_tiledLayer));
             if jexc != 0 { return 0; }
-            if jt(jcond_N106437) {
+            if jt(jcond_N106459) {
                 jasg(l_lastColumn, jm_getColumns_0(l_tiledLayer));
                 if jexc != 0 { return 0; }
             }
-            let jcond_N106522: i64 = jb(l_lastRow > jm_getRows_0(l_tiledLayer));
+            let jcond_N106544: i64 = jb(l_lastRow > jm_getRows_0(l_tiledLayer));
             if jexc != 0 { return 0; }
-            if jt(jcond_N106522) {
+            if jt(jcond_N106544) {
                 jasg(l_lastRow, jm_getRows_0(l_tiledLayer));
                 if jexc != 0 { return 0; }
             }
@@ -261,27 +268,27 @@ recursive fn UnitLayer__m_updateSensorGeographicMapCellPositionList_0(this: i64)
             }
             if true {
                 var l_index: i64 = ji(l_lastColumn - 1);
-                var jfirst_N106813 = true;
+                var jfirst_N106835 = true;
                 loop {
-                    if !jfirst_N106813 {
+                    if !jfirst_N106835 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N106813 = false;
+                    jfirst_N106835 = false;
                     if !jt(jb(l_index >= l_firstColumn)) { break; }
                 if true {
                     var l_index2: i64 = ji(l_lastRow - 1);
-                    var jfirst_N106821 = true;
+                    var jfirst_N106843 = true;
                     loop {
-                        if !jfirst_N106821 {
+                        if !jfirst_N106843 {
                             l_index2 = ji(l_index2 - 1);
                         }
-                        jfirst_N106821 = false;
+                        jfirst_N106843 = false;
                         if !jt(jb(l_index2 >= l_firstRow)) { break; }
                     var l_geographicMapCellPosition: i64 = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_index, l_index2);
                     if jexc != 0 { break; }
-                    let jcond_N106907: i64 = jnot(jm_contains_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition));
+                    let jcond_N106929: i64 = jnot(jm_contains_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition));
                     if jexc != 0 { break; }
-                    if jt(jcond_N106907) {
+                    if jt(jcond_N106929) {
                         jm_add_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition);
                         if jexc != 0 { break; }
                     }
@@ -347,12 +354,12 @@ recursive fn UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this: i64, p_
         if true {
             var l_index: i64 = ji(jm_size_0(l_pathsList) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N107954 = true;
+            var jfirst_N107976 = true;
             loop {
-                if !jfirst_N107954 {
+                if !jfirst_N107976 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N107954 = false;
+                jfirst_N107976 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_geographicMapCellPositionBasicArrayList: i64 = jm_get_1__hI(l_pathsList, l_index);
             if jexc != 0 { break; }
@@ -391,9 +398,9 @@ recursive fn UnitLayer__m_onMovement_1__pO(this: i64, p_trackingEvent: i64) -> i
         loop {
             var l_layerInterface: i64 = jm_getLayerInterface_0(l_trackingEvent);
             if jexc != 0 { break; }
-            let jcond_N108924: i64 = jb(jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(this), 0));
+            let jcond_N108946: i64 = jb(jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(this), 0));
             if jexc != 0 { break; }
-            if jt(jcond_N108924) {
+            if jt(jcond_N108946) {
                 jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
                 if jexc != 0 { break; }
                 jm_onMovementFound_1__hO(l_layerInterface, jm_getTrackingEvent_0(this));
@@ -415,9 +422,9 @@ recursive fn UnitLayer__m_onMovementFound_1__pO(this: i64, p_trackingEvent: i64)
     var l_trackingEvent: i64 = p_trackingEvent;
         var l_layerInterface: i64 = jm_getLayerInterface_0(l_trackingEvent);
         if jexc != 0 { return 0; }
-        let jcond_N109338: i64 = jb(jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(this), 0));
+        let jcond_N109360: i64 = jb(jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(this), 0));
         if jexc != 0 { return 0; }
-        if jt(jcond_N109338) {
+        if jt(jcond_N109360) {
             jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
             if jexc != 0 { return 0; }
         }
@@ -445,20 +452,20 @@ recursive fn UnitLayer__m_initRangeHack_0(this: i64) -> i64 {
 recursive fn UnitLayer__m_processBuiltTick_1__pO(this: i64, p_allBinaryLayerManager: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
-        let jcond_N110177: i64 = jnot(jm_isAlive_0(jm_getHealthInterface_0(this)));
+        let jcond_N110199: i64 = jnot(jm_isAlive_0(jm_getHealthInterface_0(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N110177) {
-            let jcond_N110253: i64 = jm_isReadyForExplosion_0(this);
+        if jt(jcond_N110199) {
+            let jcond_N110275: i64 = jm_isReadyForExplosion_0(this);
             if jexc != 0 { return 0; }
-            if jt(jcond_N110253) {
+            if jt(jcond_N110275) {
                 var l_currentFrame: i64 = jm_getFrame_0(UnitLayer__uget_destroyAnimationInterface(this));
                 if jexc != 0 { return 0; }
                 var l_size: i64 = ji(jm_getSize_0(UnitLayer__uget_destroyAnimationInterface(this)) - 1);
                 if jexc != 0 { return 0; }
                 if jt(jb(l_currentFrame == l_size)) {
-                    let jcond_N110692: i64 = jnot(jm_isAlive_0(jm_getHealthInterface_0(this)));
+                    let jcond_N110714: i64 = jnot(jm_isAlive_0(jm_getHealthInterface_0(this)));
                     if jexc != 0 { return 0; }
-                    if jt(jcond_N110692) {
+                    if jt(jcond_N110714) {
                         jm_setDestroyed_1__hZ(this, 1);
                         if jexc != 0 { return 0; }
                     }
@@ -505,9 +512,9 @@ recursive fn UnitLayer__m_getCurrentGeographicMapCellPosition_0(this: i64) -> i6
         var l_geographicMapCellPosition: i64 = jm_getCellPositionAtXY_2__hII(l_geographicMapInterface, ji(UnitLayer__uget_x(this) + jm_getHalfWidth_0(this)), ji(UnitLayer__uget_y(this) + jm_getHalfHeight_0(this)));
         if jexc != 0 { return 0; }
         var l_raceTrackGeographicMap: i64 = l_geographicMapInterface;
-        let jcond_N111473: i64 = jnot(jm_isValid_1__hO(l_raceTrackGeographicMap, l_geographicMapCellPosition));
+        let jcond_N111495: i64 = jnot(jm_isValid_1__hO(l_raceTrackGeographicMap, l_geographicMapCellPosition));
         if jexc != 0 { return 0; }
-        if jt(jcond_N111473) {
+        if jt(jcond_N111495) {
             jthrow(Exception__new_1(jr_concat(jr_str("Position is not really on the map: "), jr_strOf(l_geographicMapCellPosition))));
             if jexc != 0 { return 0; }
         }
@@ -518,9 +525,9 @@ recursive fn UnitLayer__m_fire_2__pOO(this: i64, p_layerManager: i64, p_gameKeyE
     if jexc != 0 { return 0; }
     var l_layerManager: i64 = p_layerManager;
     var l_gameKeyEvent: i64 = p_gameKeyEvent;
-        let jcond_N111631: i64 = jm_isTimeTNT_0(UnitLayer__uget_fireTimeHelper(this));
+        let jcond_N111653: i64 = jm_isTimeTNT_0(UnitLayer__uget_fireTimeHelper(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N111631) {
+        if jt(jcond_N111653) {
             jm_fireAll_1__hO(this, l_layerManager);
             if jexc != 0 { return 0; }
         } else {
@@ -553,9 +560,9 @@ recursive fn UnitLayer__m_down_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_velocityProperties: i64 = jm_getVelocityProperties_0(jm_getVehicleProperties_0(this));
         if jexc != 0 { return 0; }
-        let jcond_N112148: i64 = jnot(jm_isOverXYMaxForwardVelocity_0(l_velocityProperties));
+        let jcond_N112170: i64 = jnot(jm_isOverXYMaxForwardVelocity_0(l_velocityProperties));
         if jexc != 0 { return 0; }
-        if jt(jcond_N112148) {
+        if jt(jcond_N112170) {
             jm_accelerate_1__hO(this, UnitLayer__uget_decelerationBasicDecimal(this));
             if jexc != 0 { return 0; }
         }
@@ -565,9 +572,9 @@ recursive fn UnitLayer__m_up_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_velocityProperties: i64 = jm_getVelocityProperties_0(jm_getVehicleProperties_0(this));
         if jexc != 0 { return 0; }
-        let jcond_N112317: i64 = jnot(jm_isOverXYMaxForwardVelocity_0(l_velocityProperties));
+        let jcond_N112339: i64 = jnot(jm_isOverXYMaxForwardVelocity_0(l_velocityProperties));
         if jexc != 0 { return 0; }
-        if jt(jcond_N112317) {
+        if jt(jcond_N112339) {
             jm_accelerate_1__hO(this, UnitLayer__uget_accelerationBasicDecimal(this));
             if jexc != 0 { return 0; }
         }
@@ -600,12 +607,12 @@ recursive fn UnitLayer__m_processInput_1__pO(this: i64, p_layerManager: i64) -> 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N113017 = true;
+            var jfirst_N113039 = true;
             loop {
-                if !jfirst_N113017 {
+                if !jfirst_N113039 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N113017 = false;
+                jfirst_N113039 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_anyType: i64 = jm_get_1__hI(l_list, l_index);
             if jexc != 0 { break; }
@@ -648,9 +655,9 @@ recursive fn UnitLayer__m_fireAll_1__pO(this: i64, p_layerManager: i64) -> i64 {
 }
 recursive fn UnitLayer__m_downgrade_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N114095: i64 = jb(jm_getLevel_0(this) > 1);
+        let jcond_N114117: i64 = jb(jm_getLevel_0(this) > 1);
         if jexc != 0 { return 0; }
-        if jt(jcond_N114095) {
+        if jt(jcond_N114117) {
             AdvancedRTSGameLayer__m_downgrade_0(this);
             if jexc != 0 { return 0; }
         }
@@ -708,9 +715,9 @@ recursive fn UnitLayer__m_turnTo_3__pIII(this: i64, p_dx: i64, p_dy: i64, p_targ
         var l_nextUnvisitedPathGeographicMapCellPosition: i64 = jm_getNextUnvisitedPathGeographicMapCellPosition_0(l_waypointBehaviorBase);
         if jexc != 0 { return 0; }
         var l_evading: i64 = 0;
-        let jcond_N115323: i64 = jb(jm_getSensorAction_0(jm_getUnitWaypointBehavior_0(this)) == jgetf_EVADE(SensorActionFactory__s_getInstance_0()));
+        let jcond_N115345: i64 = jb(jm_getSensorAction_0(jm_getUnitWaypointBehavior_0(this)) == jgetf_EVADE(SensorActionFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N115323) {
+        if jt(jcond_N115345) {
             jm_evade_1__hO(UnitLayer__uget_rtsLogHelper(this), this);
             if jexc != 0 { return 0; }
             l_evading = 1;
@@ -729,61 +736,61 @@ recursive fn UnitLayer__m_turnTo_3__pIII(this: i64, p_dx: i64, p_dy: i64, p_targ
             if jexc != 0 { return 0; }
             return 1;
         } else {
-        let jcond_N115851: i64 = jb((jm_getValue_0(UnitLayer__uget_movementAngle(this))) == l_angle);
+        let jcond_N115873: i64 = jb((jm_getValue_0(UnitLayer__uget_movementAngle(this))) == l_angle);
         if jexc != 0 { return 0; }
-        if jt(jcond_N115851) {
-            let jcond_N116650: i64 = jb(jt(jb(l_dx > 0)) && jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_LEFT(UnitLayer__uget_angleFactory(this)))));
+        if jt(jcond_N115873) {
+            let jcond_N116674: i64 = jb(jt(jb(l_dx > 0)) && jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_LEFT(UnitLayer__uget_angleFactory(this)))));
             if jexc != 0 { return 0; }
-            if jt(jcond_N116650) {
+            if jt(jcond_N116674) {
                 jm_movingLeft_1__hO(UnitLayer__uget_rtsLogHelper(this), this);
                 if jexc != 0 { return 0; }
                 return 0;
             }
-            let jcond_N116774: i64 = jb(jt(jb(l_dx < 0)) && jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_RIGHT(UnitLayer__uget_angleFactory(this)))));
+            let jcond_N116798: i64 = jb(jt(jb(l_dx < 0)) && jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_RIGHT(UnitLayer__uget_angleFactory(this)))));
             if jexc != 0 { return 0; }
-            if jt(jcond_N116774) {
+            if jt(jcond_N116798) {
                 jm_movingRight_1__hO(UnitLayer__uget_rtsLogHelper(this), this);
                 if jexc != 0 { return 0; }
                 return 0;
             }
-            let jcond_N116898: i64 = jb(jt(jb(l_dy > 0)) && jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_UP(UnitLayer__uget_angleFactory(this)))));
+            let jcond_N116922: i64 = jb(jt(jb(l_dy > 0)) && jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_UP(UnitLayer__uget_angleFactory(this)))));
             if jexc != 0 { return 0; }
-            if jt(jcond_N116898) {
+            if jt(jcond_N116922) {
                 jm_movingUp_1__hO(UnitLayer__uget_rtsLogHelper(this), this);
                 if jexc != 0 { return 0; }
                 return 0;
             }
-            let jcond_N117022: i64 = jb(jt(jb(l_dy < 0)) && jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_DOWN(UnitLayer__uget_angleFactory(this)))));
+            let jcond_N117046: i64 = jb(jt(jb(l_dy < 0)) && jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_DOWN(UnitLayer__uget_angleFactory(this)))));
             if jexc != 0 { return 0; }
-            if jt(jcond_N117022) {
+            if jt(jcond_N117046) {
                 jm_movingDown_1__hO(UnitLayer__uget_rtsLogHelper(this), this);
                 if jexc != 0 { return 0; }
                 return 0;
             }
             jm_currentMoveEnded_1__hO(UnitLayer__uget_rtsLogHelper(this), this);
             if jexc != 0 { return 0; }
-            let jcond_N117180: i64 = jb(jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_LEFT(UnitLayer__uget_angleFactory(this)))) || jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_RIGHT(UnitLayer__uget_angleFactory(this)))));
+            let jcond_N117204: i64 = jb(jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_LEFT(UnitLayer__uget_angleFactory(this)))) || jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_RIGHT(UnitLayer__uget_angleFactory(this)))));
             if jexc != 0 { return 0; }
-            if jt(jcond_N117180) {
+            if jt(jcond_N117204) {
                 jm_handleDeltalY_2__hII(this, l_dx, l_dy);
                 if jexc != 0 { return 0; }
             } else {
-            let jcond_N117276: i64 = jb(jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_UP(UnitLayer__uget_angleFactory(this)))) || jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_DOWN(UnitLayer__uget_angleFactory(this)))));
+            let jcond_N117300: i64 = jb(jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_UP(UnitLayer__uget_angleFactory(this)))) || jt(jb(UnitLayer__uget_movementAngle(this) == jgetf_DOWN(UnitLayer__uget_angleFactory(this)))));
             if jexc != 0 { return 0; }
-            if jt(jcond_N117276) {
+            if jt(jcond_N117300) {
                 jm_handleDeltalX_2__hII(this, l_dx, l_dy);
                 if jexc != 0 { return 0; }
             }
             }
             return 1;
         } else {
-            let jcond_N115914: i64 = jb(l_nextUnvisitedPathGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
+            let jcond_N115936: i64 = jb(l_nextUnvisitedPathGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION());
             if jexc != 0 { return 0; }
-            if jt(jcond_N115914) {
+            if jt(jcond_N115936) {
                 if jt(jb(UnitLayer__uget_steeringInsideGeographicMapCellPosition(this) != l_nextUnvisitedPathGeographicMapCellPosition)) {
-                    let jcond_N116033: i64 = jb(jt(jb(jr_iabs(l_dx) > jr_iabs(l_dy))) && jt(jb(l_dy != 0)));
+                    let jcond_N116055: i64 = jb(jt(jb(jr_iabs(l_dx) > jr_iabs(l_dy))) && jt(jb(l_dy != 0)));
                     if jexc != 0 { return 0; }
-                    if jt(jcond_N116033) {
+                    if jt(jcond_N116055) {
                         jm_handleDeltalY_2__hII(this, l_dx, l_dy);
                         if jexc != 0 { return 0; }
                     } else if jt(jb(l_dx != 0)) {
@@ -864,18 +871,18 @@ recursive fn UnitLayer__m_trackToDXYTargetAngle_3__pIII(this: i64, p_dx: i64, p_
     var l_targetAngle: i64 = p_targetAngle;
         var l_list: i64 = jm_getSteeringVisitorList_0(jm_getUnitWaypointBehavior_0(this));
         if jexc != 0 { return 0; }
-        let jcond_N118550: i64 = jb(jm_size_0(l_list) > 0);
+        let jcond_N118574: i64 = jb(jm_size_0(l_list) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N118550) {
+        if jt(jcond_N118574) {
             if true {
                 var l_index: i64 = ji(jm_size_0(l_list) - 1);
                 if jexc != 0 { return 0; }
-                var jfirst_N118669 = true;
+                var jfirst_N118693 = true;
                 loop {
-                    if !jfirst_N118669 {
+                    if !jfirst_N118693 {
                         l_index = ji(l_index - 1);
                     }
-                    jfirst_N118669 = false;
+                    jfirst_N118693 = false;
                     if !jt(jb(l_index >= 0)) { break; }
                 var l_steeringVisitor: i64 = jm_get_1__hI(l_list, l_index);
                 if jexc != 0 { break; }
@@ -891,9 +898,9 @@ recursive fn UnitLayer__m_trackToDXYTargetAngle_3__pIII(this: i64, p_dx: i64, p_
             jm_fireOrMove_0(this);
             if jexc != 0 { return 0; }
         } else {
-        let jcond_N118584: i64 = jnot(jm_turnTo_3__hIII(this, l_dx, l_dy, l_targetAngle));
+        let jcond_N118608: i64 = jnot(jm_turnTo_3__hIII(this, l_dx, l_dy, l_targetAngle));
         if jexc != 0 { return 0; }
-        if jt(jcond_N118584) {
+        if jt(jcond_N118608) {
             jm_fireOrMove_0(this);
             if jexc != 0 { return 0; }
         }
@@ -904,14 +911,14 @@ recursive fn UnitLayer__m_fireOrMove_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_gameKeyEventFactory: i64 = GameKeyEventFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N119215: i64 = jm_needToMove_0(jm_getUnitWaypointBehavior_0(this));
+        let jcond_N119239: i64 = jm_needToMove_0(jm_getUnitWaypointBehavior_0(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N119215) {
+        if jt(jcond_N119239) {
             jm_steeringUp_1__hO(UnitLayer__uget_rtsLayer2LogHelper(this), this);
             if jexc != 0 { return 0; }
-            let jcond_N119555: i64 = jb(jt(UnitLayer__uget_showMoreCaptionStates(this)) && jt(jnot(jm_isShowing_0(UnitLayer__uget_captionAnimationHelper(this)))));
+            let jcond_N119579: i64 = jb(jt(UnitLayer__uget_showMoreCaptionStates(this)) && jt(jnot(jm_isShowing_0(UnitLayer__uget_captionAnimationHelper(this)))));
             if jexc != 0 { return 0; }
-            if jt(jcond_N119555) {
+            if jt(jcond_N119579) {
                 jm_update_2__hSO(UnitLayer__uget_captionAnimationHelper(this), UnitLayer__sget_MOVE(), jgetf_GREEN(UnitLayer__uget_basicColorFactory(this)));
                 if jexc != 0 { return 0; }
             }
@@ -952,9 +959,9 @@ recursive fn UnitLayer__m_move_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 var l_cellPosition: i64 = jm_getCellPositionWithDrop_1__hO(DropCellPositionHistory__s_getInstance_0(), UnitLayer__s_getPartialpositionlist_0());
                 if jexc != 0 { break; }
-                let jcond_N120473: i64 = jb(l_cellPosition == jgetf_NONE(UnitLayer__uget_cellPositionFactory(this)));
+                let jcond_N120497: i64 = jb(l_cellPosition == jgetf_NONE(UnitLayer__uget_cellPositionFactory(this)));
                 if jexc != 0 { break; }
-                if jt(jcond_N120473) {
+                if jt(jcond_N120497) {
                     var l_tiledLayer: i64 = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface);
                     if jexc != 0 { break; }
                     var l_tiledLayerUtil: i64 = TiledLayerUtil__s_getInstance_0();
@@ -976,18 +983,18 @@ recursive fn UnitLayer__m_move_0(this: i64) -> i64 {
                     if jexc != 0 { break; }
                 }
             }
-            let jcond_N121133: i64 = jm_isMoving_0(jm_getUnitWaypointBehavior_0(this));
+            let jcond_N121157: i64 = jm_isMoving_0(jm_getUnitWaypointBehavior_0(this));
             if jexc != 0 { break; }
-            if jt(jcond_N121133) {
+            if jt(jcond_N121157) {
                 jm_fireEvent_1__hO(TrackingEventHandler__s_getInstance_0(), jm_getTrackingEvent_0(this));
                 if jexc != 0 { break; }
             } else {
                 jm_setMovingFromStopped_1__hZ(jm_getUnitWaypointBehavior_0(this), 0);
                 if jexc != 0 { break; }
             }
-            let jcond_N121265: i64 = jb(jt(jm_isMovingFromStopped_0(jm_getUnitWaypointBehavior_0(this))) && jt(jm_isVisible_0(this)));
+            let jcond_N121289: i64 = jb(jt(jm_isMovingFromStopped_0(jm_getUnitWaypointBehavior_0(this))) && jt(jm_isVisible_0(this)));
             if jexc != 0 { break; }
-            if jt(jcond_N121265) {
+            if jt(jcond_N121289) {
                 jm_add_1__hO(SecondaryPlayerQueueFactory__s_getInstance_0(), UnitLayer__uget_moveSoundInterface(this));
                 if jexc != 0 { break; }
             }
@@ -1015,9 +1022,9 @@ recursive fn UnitLayer__m_allStop_0(this: i64) -> i64 {
 recursive fn UnitLayer__m_paint_1__pO(this: i64, p_graphics: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_graphics: i64 = p_graphics;
-        let jcond_N121691: i64 = jm_isVisible_0(this);
+        let jcond_N121715: i64 = jm_isVisible_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N121691) {
+        if jt(jcond_N121715) {
             AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics);
             if jexc != 0 { return 0; }
             var l_viewPosition: i64 = jm_getViewPosition_0(this);
@@ -1086,18 +1093,18 @@ recursive fn UnitLayer__m_setDestroyed_1__pZ(this: i64, p_destroyed: i64) -> i64
         if jexc != 0 { return 0; }
         AdvancedRTSGameLayer__m_setDestroyed_1__hZ(this, l_destroyed);
         if jexc != 0 { return 0; }
-        let jcond_N123008: i64 = jm_isDestroyed_0(this);
+        let jcond_N123032: i64 = jm_isDestroyed_0(this);
         if jexc != 0 { return 0; }
-        if jt(jcond_N123008) {
+        if jt(jcond_N123032) {
             jm_removeListener_1__hO(WaypointEventHandlerFactory__s_getInstance_1__hO(jr_aget(jm_getGroupInterface_0(this), 0)), jm_getUnitWaypointBehavior_0(this));
             if jexc != 0 { return 0; }
             jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this);
             if jexc != 0 { return 0; }
             jm_removeListener_1__hO(BuildingEventHandler__s_getInstance_0(), this);
             if jexc != 0 { return 0; }
-            let jcond_N123188: i64 = jnot(jm_isAlive_0(jm_getHealthInterface_0(this)));
+            let jcond_N123212: i64 = jnot(jm_isAlive_0(jm_getHealthInterface_0(this)));
             if jexc != 0 { return 0; }
-            if jt(jcond_N123188) {
+            if jt(jcond_N123212) {
                 var l_damage: i64 = jm_getMaxHealth_0(jm_getHealthInterface_0(this));
                 if jexc != 0 { return 0; }
                 if jt(jb(l_damage > 10)) {
@@ -1156,9 +1163,9 @@ recursive fn UnitLayer__m_addLoad_1__pI(this: i64, p_resource: i64) -> i64 {
 recursive fn UnitLayer__m_handleCost_1__pO(this: i64, p_ownerLayer: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_ownerLayer: i64 = p_ownerLayer;
-        let jcond_N124287: i64 = jb(jm_getLoad_0(this) > 0);
+        let jcond_N124311: i64 = jb(jm_getLoad_0(this) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N124287) {
+        if jt(jcond_N124311) {
             jm_setValue_1__hI(UnitLayer__uget_CAPITAL_EVENT(this), jm_getLoad_0(this));
             if jexc != 0 { return 0; }
             jm_fireEvent_1__hO(CapitalEventHandlerFactory__s_getInstance_1__hO(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0)), UnitLayer__uget_CAPITAL_EVENT(this));

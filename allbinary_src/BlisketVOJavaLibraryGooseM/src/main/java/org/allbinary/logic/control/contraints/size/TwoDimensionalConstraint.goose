@@ -19,8 +19,15 @@
 // jfield TwoDimensionalConstraint widthSizeConstraintInterface heightSizeConstraintInterface
 var TwoDimensionalConstraint__sinit: i64 = 0;
 recursive fn TwoDimensionalConstraint__clinit() -> i64 {
-    if jexc != 0 || TwoDimensionalConstraint__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TwoDimensionalConstraint__sinit == 2 { return jr_noClassDef("TwoDimensionalConstraint"); }
+    if TwoDimensionalConstraint__sinit != 0 { return 0; }
     TwoDimensionalConstraint__sinit = 1;
+    TwoDimensionalConstraint__clinitBody();
+    if jexc != 0 { TwoDimensionalConstraint__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TwoDimensionalConstraint__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

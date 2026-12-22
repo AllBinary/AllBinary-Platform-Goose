@@ -19,8 +19,15 @@
 // jfield ScoreComparator logUtil isHighestBest
 var ScoreComparator__sinit: i64 = 0;
 recursive fn ScoreComparator__clinit() -> i64 {
-    if jexc != 0 || ScoreComparator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScoreComparator__sinit == 2 { return jr_noClassDef("ScoreComparator"); }
+    if ScoreComparator__sinit != 0 { return 0; }
     ScoreComparator__sinit = 1;
+    ScoreComparator__clinitBody();
+    if jexc != 0 { ScoreComparator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScoreComparator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

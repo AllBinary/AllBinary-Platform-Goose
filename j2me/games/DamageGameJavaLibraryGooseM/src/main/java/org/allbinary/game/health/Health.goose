@@ -31,8 +31,15 @@ var Health__sv_MAX_HEALTH_LABEL: i64 = 0;
 recursive fn Health__sget_MAX_HEALTH_LABEL() -> i64 { Health__clinit(); return Health__sv_MAX_HEALTH_LABEL; }
 recursive fn Health__sset_MAX_HEALTH_LABEL(v: i64) -> i64 { Health__clinit(); if jexc != 0 { return 0; } Health__sv_MAX_HEALTH_LABEL = v; return v; }
 recursive fn Health__clinit() -> i64 {
-    if jexc != 0 || Health__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Health__sinit == 2 { return jr_noClassDef("Health"); }
+    if Health__sinit != 0 { return 0; }
     Health__sinit = 1;
+    Health__clinitBody();
+    if jexc != 0 { Health__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Health__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = Health__new_1(0); if jexc != 0 { return 0; } Health__sv_NULL_HEALTH = jv; }

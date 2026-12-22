@@ -19,8 +19,15 @@
 // jfield DismissTitleProgressBarRunnable logUtil ZOOM_OUT_AND_IN
 var DismissTitleProgressBarRunnable__sinit: i64 = 0;
 recursive fn DismissTitleProgressBarRunnable__clinit() -> i64 {
-    if jexc != 0 || DismissTitleProgressBarRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DismissTitleProgressBarRunnable__sinit == 2 { return jr_noClassDef("DismissTitleProgressBarRunnable"); }
+    if DismissTitleProgressBarRunnable__sinit != 0 { return 0; }
     DismissTitleProgressBarRunnable__sinit = 1;
+    DismissTitleProgressBarRunnable__clinitBody();
+    if jexc != 0 { DismissTitleProgressBarRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DismissTitleProgressBarRunnable__clinitBody() -> i64 {
     ProgressRunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;

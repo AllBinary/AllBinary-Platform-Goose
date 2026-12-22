@@ -22,8 +22,15 @@ var LockedResources__sv_instance: i64 = 0;
 recursive fn LockedResources__sget_instance() -> i64 { LockedResources__clinit(); return LockedResources__sv_instance; }
 recursive fn LockedResources__sset_instance(v: i64) -> i64 { LockedResources__clinit(); if jexc != 0 { return 0; } LockedResources__sv_instance = v; return v; }
 recursive fn LockedResources__clinit() -> i64 {
-    if jexc != 0 || LockedResources__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LockedResources__sinit == 2 { return jr_noClassDef("LockedResources"); }
+    if LockedResources__sinit != 0 { return 0; }
     LockedResources__sinit = 1;
+    LockedResources__clinitBody();
+    if jexc != 0 { LockedResources__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LockedResources__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = LockedResources__new_0(); if jexc != 0 { return 0; } LockedResources__sv_instance = jv; }

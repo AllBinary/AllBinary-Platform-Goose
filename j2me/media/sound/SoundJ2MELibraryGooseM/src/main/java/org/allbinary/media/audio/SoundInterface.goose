@@ -21,8 +21,15 @@
 // jabstract SoundInterface init_0
 var SoundInterface__sinit: i64 = 0;
 recursive fn SoundInterface__clinit() -> i64 {
-    if jexc != 0 || SoundInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SoundInterface__sinit == 2 { return jr_noClassDef("SoundInterface"); }
+    if SoundInterface__sinit != 0 { return 0; }
     SoundInterface__sinit = 1;
+    SoundInterface__clinitBody();
+    if jexc != 0 { SoundInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SoundInterface__clinitBody() -> i64 {
     return 0;
 }
 

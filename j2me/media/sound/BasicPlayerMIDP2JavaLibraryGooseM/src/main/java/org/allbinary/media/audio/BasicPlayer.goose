@@ -22,8 +22,15 @@ var BasicPlayer__sv_CONTROL_TYPE: i64 = 0;
 recursive fn BasicPlayer__sget_CONTROL_TYPE() -> i64 { BasicPlayer__clinit(); return BasicPlayer__sv_CONTROL_TYPE; }
 recursive fn BasicPlayer__sset_CONTROL_TYPE(v: i64) -> i64 { BasicPlayer__clinit(); if jexc != 0 { return 0; } BasicPlayer__sv_CONTROL_TYPE = v; return v; }
 recursive fn BasicPlayer__clinit() -> i64 {
-    if jexc != 0 || BasicPlayer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicPlayer__sinit == 2 { return jr_noClassDef("BasicPlayer"); }
+    if BasicPlayer__sinit != 0 { return 0; }
     BasicPlayer__sinit = 1;
+    BasicPlayer__clinitBody();
+    if jexc != 0 { BasicPlayer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicPlayer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     BasicPlayer__sv_CONTROL_TYPE = jr_str("ToneControl");

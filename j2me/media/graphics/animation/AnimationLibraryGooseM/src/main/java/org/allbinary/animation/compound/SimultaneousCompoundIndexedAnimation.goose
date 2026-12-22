@@ -19,8 +19,15 @@
 // jfield SimultaneousCompoundIndexedAnimation animationInterfaceArray
 var SimultaneousCompoundIndexedAnimation__sinit: i64 = 0;
 recursive fn SimultaneousCompoundIndexedAnimation__clinit() -> i64 {
-    if jexc != 0 || SimultaneousCompoundIndexedAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SimultaneousCompoundIndexedAnimation__sinit == 2 { return jr_noClassDef("SimultaneousCompoundIndexedAnimation"); }
+    if SimultaneousCompoundIndexedAnimation__sinit != 0 { return 0; }
     SimultaneousCompoundIndexedAnimation__sinit = 1;
+    SimultaneousCompoundIndexedAnimation__clinitBody();
+    if jexc != 0 { SimultaneousCompoundIndexedAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SimultaneousCompoundIndexedAnimation__clinitBody() -> i64 {
     IndexedAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

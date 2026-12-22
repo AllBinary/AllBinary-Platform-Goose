@@ -18,8 +18,15 @@
 // jclass ScrollMapUpGameInputProcessor extends ScrollMapGameInputProcessor
 var ScrollMapUpGameInputProcessor__sinit: i64 = 0;
 recursive fn ScrollMapUpGameInputProcessor__clinit() -> i64 {
-    if jexc != 0 || ScrollMapUpGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScrollMapUpGameInputProcessor__sinit == 2 { return jr_noClassDef("ScrollMapUpGameInputProcessor"); }
+    if ScrollMapUpGameInputProcessor__sinit != 0 { return 0; }
     ScrollMapUpGameInputProcessor__sinit = 1;
+    ScrollMapUpGameInputProcessor__clinitBody();
+    if jexc != 0 { ScrollMapUpGameInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScrollMapUpGameInputProcessor__clinitBody() -> i64 {
     ScrollMapGameInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

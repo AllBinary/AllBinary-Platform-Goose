@@ -19,8 +19,15 @@
 // jfield UpgradeDowngradeTouchButtonsBuilder logUtil
 var UpgradeDowngradeTouchButtonsBuilder__sinit: i64 = 0;
 recursive fn UpgradeDowngradeTouchButtonsBuilder__clinit() -> i64 {
-    if jexc != 0 || UpgradeDowngradeTouchButtonsBuilder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UpgradeDowngradeTouchButtonsBuilder__sinit == 2 { return jr_noClassDef("UpgradeDowngradeTouchButtonsBuilder"); }
+    if UpgradeDowngradeTouchButtonsBuilder__sinit != 0 { return 0; }
     UpgradeDowngradeTouchButtonsBuilder__sinit = 1;
+    UpgradeDowngradeTouchButtonsBuilder__clinitBody();
+    if jexc != 0 { UpgradeDowngradeTouchButtonsBuilder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UpgradeDowngradeTouchButtonsBuilder__clinitBody() -> i64 {
     BaseTouchInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

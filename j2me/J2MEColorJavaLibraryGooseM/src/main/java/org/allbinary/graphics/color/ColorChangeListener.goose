@@ -18,8 +18,15 @@
 // jinterface ColorChangeListener extends EventListenerInterface
 var ColorChangeListener__sinit: i64 = 0;
 recursive fn ColorChangeListener__clinit() -> i64 {
-    if jexc != 0 || ColorChangeListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ColorChangeListener__sinit == 2 { return jr_noClassDef("ColorChangeListener"); }
+    if ColorChangeListener__sinit != 0 { return 0; }
     ColorChangeListener__sinit = 1;
+    ColorChangeListener__clinitBody();
+    if jexc != 0 { ColorChangeListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ColorChangeListener__clinitBody() -> i64 {
     return 0;
 }
 

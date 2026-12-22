@@ -19,8 +19,15 @@
 // jfield PickedUpLayerType name
 var PickedUpLayerType__sinit: i64 = 0;
 recursive fn PickedUpLayerType__clinit() -> i64 {
-    if jexc != 0 || PickedUpLayerType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PickedUpLayerType__sinit == 2 { return jr_noClassDef("PickedUpLayerType"); }
+    if PickedUpLayerType__sinit != 0 { return 0; }
     PickedUpLayerType__sinit = 1;
+    PickedUpLayerType__clinitBody();
+    if jexc != 0 { PickedUpLayerType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PickedUpLayerType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

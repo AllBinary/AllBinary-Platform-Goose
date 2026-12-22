@@ -18,8 +18,15 @@
 // jclass StatePaintable extends Paintable implements StateControlledInterface
 var StatePaintable__sinit: i64 = 0;
 recursive fn StatePaintable__clinit() -> i64 {
-    if jexc != 0 || StatePaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StatePaintable__sinit == 2 { return jr_noClassDef("StatePaintable"); }
+    if StatePaintable__sinit != 0 { return 0; }
     StatePaintable__sinit = 1;
+    StatePaintable__clinitBody();
+    if jexc != 0 { StatePaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StatePaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

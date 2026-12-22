@@ -22,8 +22,15 @@ var DamageUtil__sv_instance: i64 = 0;
 recursive fn DamageUtil__sget_instance() -> i64 { DamageUtil__clinit(); return DamageUtil__sv_instance; }
 recursive fn DamageUtil__sset_instance(v: i64) -> i64 { DamageUtil__clinit(); if jexc != 0 { return 0; } DamageUtil__sv_instance = v; return v; }
 recursive fn DamageUtil__clinit() -> i64 {
-    if jexc != 0 || DamageUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DamageUtil__sinit == 2 { return jr_noClassDef("DamageUtil"); }
+    if DamageUtil__sinit != 0 { return 0; }
     DamageUtil__sinit = 1;
+    DamageUtil__clinitBody();
+    if jexc != 0 { DamageUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DamageUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = DamageUtil__new_0(); if jexc != 0 { return 0; } DamageUtil__sv_instance = jv; }

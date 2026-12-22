@@ -19,8 +19,15 @@
 // jfield AdConfiguration INNERACTIVE LEADBOLT ADMOB
 var AdConfiguration__sinit: i64 = 0;
 recursive fn AdConfiguration__clinit() -> i64 {
-    if jexc != 0 || AdConfiguration__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdConfiguration__sinit == 2 { return jr_noClassDef("AdConfiguration"); }
+    if AdConfiguration__sinit != 0 { return 0; }
     AdConfiguration__sinit = 1;
+    AdConfiguration__clinitBody();
+    if jexc != 0 { AdConfiguration__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdConfiguration__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -24,8 +24,15 @@ var StaticTileLayerIntoPositionViewPosition__sv_layer: i64 = 0;
 recursive fn StaticTileLayerIntoPositionViewPosition__sget_layer() -> i64 { StaticTileLayerIntoPositionViewPosition__clinit(); return StaticTileLayerIntoPositionViewPosition__sv_layer; }
 recursive fn StaticTileLayerIntoPositionViewPosition__sset_layer(v: i64) -> i64 { StaticTileLayerIntoPositionViewPosition__clinit(); if jexc != 0 { return 0; } StaticTileLayerIntoPositionViewPosition__sv_layer = v; return v; }
 recursive fn StaticTileLayerIntoPositionViewPosition__clinit() -> i64 {
-    if jexc != 0 || StaticTileLayerIntoPositionViewPosition__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StaticTileLayerIntoPositionViewPosition__sinit == 2 { return jr_noClassDef("StaticTileLayerIntoPositionViewPosition"); }
+    if StaticTileLayerIntoPositionViewPosition__sinit != 0 { return 0; }
     StaticTileLayerIntoPositionViewPosition__sinit = 1;
+    StaticTileLayerIntoPositionViewPosition__clinitBody();
+    if jexc != 0 { StaticTileLayerIntoPositionViewPosition__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StaticTileLayerIntoPositionViewPosition__clinitBody() -> i64 {
     ViewPosition__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullLayer__s_getInstance_0(); if jexc != 0 { return 0; } StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = jv; }

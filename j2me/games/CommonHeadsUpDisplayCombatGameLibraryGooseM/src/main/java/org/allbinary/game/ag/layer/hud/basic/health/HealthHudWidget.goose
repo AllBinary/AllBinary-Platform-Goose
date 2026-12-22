@@ -19,8 +19,15 @@
 // jfield HealthHudWidget healthScale animationInterface healthInterface max xArray gameTickTimeDelayHelper timeDelayHelper slowBeatTimeDelayHelper mediumBeatTimeDelayHelper fastBeatTimeDelayHelper
 var HealthHudWidget__sinit: i64 = 0;
 recursive fn HealthHudWidget__clinit() -> i64 {
-    if jexc != 0 || HealthHudWidget__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HealthHudWidget__sinit == 2 { return jr_noClassDef("HealthHudWidget"); }
+    if HealthHudWidget__sinit != 0 { return 0; }
     HealthHudWidget__sinit = 1;
+    HealthHudWidget__clinitBody();
+    if jexc != 0 { HealthHudWidget__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HealthHudWidget__clinitBody() -> i64 {
     BasicHud__clinit();
     if jexc != 0 { return 0; }
     return 0;

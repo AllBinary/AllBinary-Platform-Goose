@@ -22,8 +22,15 @@ var OpenGLVersionValidator__sv_instance: i64 = 0;
 recursive fn OpenGLVersionValidator__sget_instance() -> i64 { OpenGLVersionValidator__clinit(); return OpenGLVersionValidator__sv_instance; }
 recursive fn OpenGLVersionValidator__sset_instance(v: i64) -> i64 { OpenGLVersionValidator__clinit(); if jexc != 0 { return 0; } OpenGLVersionValidator__sv_instance = v; return v; }
 recursive fn OpenGLVersionValidator__clinit() -> i64 {
-    if jexc != 0 || OpenGLVersionValidator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLVersionValidator__sinit == 2 { return jr_noClassDef("OpenGLVersionValidator"); }
+    if OpenGLVersionValidator__sinit != 0 { return 0; }
     OpenGLVersionValidator__sinit = 1;
+    OpenGLVersionValidator__clinitBody();
+    if jexc != 0 { OpenGLVersionValidator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLVersionValidator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = OpenGLVersionValidator__new_0(); if jexc != 0 { return 0; } OpenGLVersionValidator__sv_instance = jv; }

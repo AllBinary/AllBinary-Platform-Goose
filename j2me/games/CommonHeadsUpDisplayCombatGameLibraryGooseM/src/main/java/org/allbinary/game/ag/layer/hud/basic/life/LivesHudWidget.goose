@@ -19,8 +19,15 @@
 // jfield LivesHudWidget lifeInterface xArray animationInterface
 var LivesHudWidget__sinit: i64 = 0;
 recursive fn LivesHudWidget__clinit() -> i64 {
-    if jexc != 0 || LivesHudWidget__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LivesHudWidget__sinit == 2 { return jr_noClassDef("LivesHudWidget"); }
+    if LivesHudWidget__sinit != 0 { return 0; }
     LivesHudWidget__sinit = 1;
+    LivesHudWidget__clinitBody();
+    if jexc != 0 { LivesHudWidget__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LivesHudWidget__clinitBody() -> i64 {
     BasicHud__clinit();
     if jexc != 0 { return 0; }
     return 0;

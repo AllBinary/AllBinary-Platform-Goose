@@ -18,8 +18,15 @@
 // jclass TransformInfoCustomUriTransformer extends BasicTransformer
 var TransformInfoCustomUriTransformer__sinit: i64 = 0;
 recursive fn TransformInfoCustomUriTransformer__clinit() -> i64 {
-    if jexc != 0 || TransformInfoCustomUriTransformer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoCustomUriTransformer__sinit == 2 { return jr_noClassDef("TransformInfoCustomUriTransformer"); }
+    if TransformInfoCustomUriTransformer__sinit != 0 { return 0; }
     TransformInfoCustomUriTransformer__sinit = 1;
+    TransformInfoCustomUriTransformer__clinitBody();
+    if jexc != 0 { TransformInfoCustomUriTransformer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoCustomUriTransformer__clinitBody() -> i64 {
     BasicTransformer__clinit();
     if jexc != 0 { return 0; }
     return 0;

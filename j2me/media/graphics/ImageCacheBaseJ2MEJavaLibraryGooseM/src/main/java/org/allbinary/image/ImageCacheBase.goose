@@ -19,8 +19,15 @@
 // jfield ImageCacheBase logUtil imageFactory hashtable SIZE widths heights listOfList availableListOfList volume nextIndex
 var ImageCacheBase__sinit: i64 = 0;
 recursive fn ImageCacheBase__clinit() -> i64 {
-    if jexc != 0 || ImageCacheBase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageCacheBase__sinit == 2 { return jr_noClassDef("ImageCacheBase"); }
+    if ImageCacheBase__sinit != 0 { return 0; }
     ImageCacheBase__sinit = 1;
+    ImageCacheBase__clinitBody();
+    if jexc != 0 { ImageCacheBase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageCacheBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -54,12 +61,12 @@ recursive fn ImageCacheBase__init_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = ji(jr_alen(ImageCacheBase__uget_listOfList(this)) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N74980 = true;
+            var jfirst_N75002 = true;
             loop {
-                if !jfirst_N74980 {
+                if !jfirst_N75002 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N74980 = false;
+                jfirst_N75002 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jr_aset(ImageCacheBase__uget_listOfList(this), l_index, BasicArrayListD__new_0());
             if jexc != 0 { break; }
@@ -69,12 +76,12 @@ recursive fn ImageCacheBase__init_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = ji(jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N75150 = true;
+            var jfirst_N75172 = true;
             loop {
-                if !jfirst_N75150 {
+                if !jfirst_N75172 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N75150 = false;
+                jfirst_N75172 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jr_aset(ImageCacheBase__uget_availableListOfList(this), l_index, BasicArrayListD__new_0());
             if jexc != 0 { break; }
@@ -107,12 +114,12 @@ recursive fn ImageCacheBase__m_releaseAll_0(this: i64) -> i64 {
         if true {
             var l_index: i64 = ji(jr_alen(ImageCacheBase__uget_listOfList(this)) - 1);
             if jexc != 0 { return 0; }
-            var jfirst_N75550 = true;
+            var jfirst_N75572 = true;
             loop {
-                if !jfirst_N75550 {
+                if !jfirst_N75572 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N75550 = false;
+                jfirst_N75572 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             jm_clear_0(jr_aget(ImageCacheBase__uget_availableListOfList(this), l_index));
             if jexc != 0 { break; }
@@ -134,16 +141,16 @@ recursive fn ImageCacheBase__m_getIndexWH_2__pII(this: i64, p_width: i64, p_heig
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N76002 = true;
+            var jfirst_N76024 = true;
             loop {
-                if !jfirst_N76002 {
+                if !jfirst_N76024 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N76002 = false;
+                jfirst_N76024 = false;
                 if !jt(jb(l_index < l_size)) { break; }
-            let jcond_N76010: i64 = jb(jt(jb(jr_aget(ImageCacheBase__uget_widths(this), l_index) == l_width)) && jt(jb(jr_aget(ImageCacheBase__uget_heights(this), l_index) == l_height)));
+            let jcond_N76032: i64 = jb(jt(jb(jr_aget(ImageCacheBase__uget_widths(this), l_index) == l_width)) && jt(jb(jr_aget(ImageCacheBase__uget_heights(this), l_index) == l_height)));
             if jexc != 0 { break; }
-            if jt(jcond_N76010) {
+            if jt(jcond_N76032) {
                 l_foundIndex = l_index;
                 return l_foundIndex;
             }
@@ -159,9 +166,9 @@ recursive fn ImageCacheBase__m_getFromAvailable_3__pIII(this: i64, p_foundIndex:
     var l_width: i64 = p_width;
     var l_height: i64 = p_height;
         if jt(jb(l_foundIndex != (-1))) {
-            let jcond_N76348: i64 = jb(jm_size_0(jr_aget(ImageCacheBase__uget_availableListOfList(this), l_foundIndex)) > 0);
+            let jcond_N76370: i64 = jb(jm_size_0(jr_aget(ImageCacheBase__uget_availableListOfList(this), l_foundIndex)) > 0);
             if jexc != 0 { return 0; }
-            if jt(jcond_N76348) {
+            if jt(jcond_N76370) {
                 var l_list: i64 = jr_aget(ImageCacheBase__uget_availableListOfList(this), l_foundIndex);
                 if jexc != 0 { return 0; }
                 return jm_removeAt_1__hI(l_list, ji(jm_size_0(l_list) - 1));
@@ -207,12 +214,12 @@ recursive fn ImageCacheBase__m_toString_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = ji(ImageCacheBase__uget_nextIndex(this) - 1);
-            var jfirst_N77237 = true;
+            var jfirst_N77259 = true;
             loop {
-                if !jfirst_N77237 {
+                if !jfirst_N77259 {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N77237 = false;
+                jfirst_N77259 = false;
                 if !jt(jb(l_index >= 0)) { break; }
             var l_width: i64 = jr_aget(ImageCacheBase__uget_widths(this), l_index);
             if jexc != 0 { break; }

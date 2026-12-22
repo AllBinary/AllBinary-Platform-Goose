@@ -19,8 +19,15 @@
 // jfield CategoryHierarchy rootCategoryInterface parentCategoryInterface level
 var CategoryHierarchy__sinit: i64 = 0;
 recursive fn CategoryHierarchy__clinit() -> i64 {
-    if jexc != 0 || CategoryHierarchy__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoryHierarchy__sinit == 2 { return jr_noClassDef("CategoryHierarchy"); }
+    if CategoryHierarchy__sinit != 0 { return 0; }
     CategoryHierarchy__sinit = 1;
+    CategoryHierarchy__clinitBody();
+    if jexc != 0 { CategoryHierarchy__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoryHierarchy__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@ var AdvertisementAreasEntityFactory__sv_CLASSNAME: i64 = 0;
 recursive fn AdvertisementAreasEntityFactory__sget_CLASSNAME() -> i64 { AdvertisementAreasEntityFactory__clinit(); return AdvertisementAreasEntityFactory__sv_CLASSNAME; }
 recursive fn AdvertisementAreasEntityFactory__sset_CLASSNAME(v: i64) -> i64 { AdvertisementAreasEntityFactory__clinit(); if jexc != 0 { return 0; } AdvertisementAreasEntityFactory__sv_CLASSNAME = v; return v; }
 recursive fn AdvertisementAreasEntityFactory__clinit() -> i64 {
-    if jexc != 0 || AdvertisementAreasEntityFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdvertisementAreasEntityFactory__sinit == 2 { return jr_noClassDef("AdvertisementAreasEntityFactory"); }
+    if AdvertisementAreasEntityFactory__sinit != 0 { return 0; }
     AdvertisementAreasEntityFactory__sinit = 1;
+    AdvertisementAreasEntityFactory__clinitBody();
+    if jexc != 0 { AdvertisementAreasEntityFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdvertisementAreasEntityFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     AdvertisementAreasEntityFactory__sv_CLASSNAME = jr_str("org.allbinary.data.tables.AdvertisementEntity");

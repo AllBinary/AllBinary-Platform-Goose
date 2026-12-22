@@ -19,8 +19,15 @@
 // jfield HighScoresBase commonStrings
 var HighScoresBase__sinit: i64 = 0;
 recursive fn HighScoresBase__clinit() -> i64 {
-    if jexc != 0 || HighScoresBase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScoresBase__sinit == 2 { return jr_noClassDef("HighScoresBase"); }
+    if HighScoresBase__sinit != 0 { return 0; }
     HighScoresBase__sinit = 1;
+    HighScoresBase__clinitBody();
+    if jexc != 0 { HighScoresBase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScoresBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

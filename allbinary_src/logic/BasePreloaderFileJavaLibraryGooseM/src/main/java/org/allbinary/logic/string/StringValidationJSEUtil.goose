@@ -18,8 +18,15 @@
 // jclass StringValidationJSEUtil extends Object
 var StringValidationJSEUtil__sinit: i64 = 0;
 recursive fn StringValidationJSEUtil__clinit() -> i64 {
-    if jexc != 0 || StringValidationJSEUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StringValidationJSEUtil__sinit == 2 { return jr_noClassDef("StringValidationJSEUtil"); }
+    if StringValidationJSEUtil__sinit != 0 { return 0; }
     StringValidationJSEUtil__sinit = 1;
+    StringValidationJSEUtil__clinitBody();
+    if jexc != 0 { StringValidationJSEUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StringValidationJSEUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -60,7 +67,7 @@ recursive fn StringValidationJSEUtil__s_isBlank_1__pS(p_string: i64) -> i64 {
                 if !jt(jb(l_i < l_len)) { break; }
             var l_c: i64 = jm_charAt_1__hI(l_string, l_i);
             if jexc != 0 { break; }
-            let jcond_N66241: i64 = jb(Character__s_isWhitespace_1__hC(l_c) == 0);
+            let jcond_N66241: i64 = jb(Character__s_isWhitespace_1__hC__xchar(l_c) == 0);
             if jexc != 0 { break; }
             if jt(jcond_N66241) {
                 return 0;

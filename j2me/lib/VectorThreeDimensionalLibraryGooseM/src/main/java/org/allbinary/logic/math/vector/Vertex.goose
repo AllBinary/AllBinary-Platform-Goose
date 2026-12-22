@@ -19,8 +19,15 @@
 // jfield Vertex x y z
 var Vertex__sinit: i64 = 0;
 recursive fn Vertex__clinit() -> i64 {
-    if jexc != 0 || Vertex__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Vertex__sinit == 2 { return jr_noClassDef("Vertex"); }
+    if Vertex__sinit != 0 { return 0; }
     Vertex__sinit = 1;
+    Vertex__clinitBody();
+    if jexc != 0 { Vertex__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Vertex__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

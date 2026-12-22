@@ -5,8 +5,15 @@
 // jfield CustomCustomItem updateMyFontProcessor myFontProcessor
 var CustomCustomItem__sinit: i64 = 0;
 recursive fn CustomCustomItem__clinit() -> i64 {
-    if jexc != 0 || CustomCustomItem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomCustomItem__sinit == 2 { return jr_noClassDef("CustomCustomItem"); }
+    if CustomCustomItem__sinit != 0 { return 0; }
     CustomCustomItem__sinit = 1;
+    CustomCustomItem__clinitBody();
+    if jexc != 0 { CustomCustomItem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomCustomItem__clinitBody() -> i64 {
     ABCustomItem__clinit();
     if jexc != 0 { return 0; }
     return 0;

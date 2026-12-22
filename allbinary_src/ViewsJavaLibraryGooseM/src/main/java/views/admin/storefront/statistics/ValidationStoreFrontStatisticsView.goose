@@ -19,8 +19,15 @@
 // jfield ValidationStoreFrontStatisticsView logUtil newStoreFrontInterface
 var ValidationStoreFrontStatisticsView__sinit: i64 = 0;
 recursive fn ValidationStoreFrontStatisticsView__clinit() -> i64 {
-    if jexc != 0 || ValidationStoreFrontStatisticsView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ValidationStoreFrontStatisticsView__sinit == 2 { return jr_noClassDef("ValidationStoreFrontStatisticsView"); }
+    if ValidationStoreFrontStatisticsView__sinit != 0 { return 0; }
     ValidationStoreFrontStatisticsView__sinit = 1;
+    ValidationStoreFrontStatisticsView__clinitBody();
+    if jexc != 0 { ValidationStoreFrontStatisticsView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ValidationStoreFrontStatisticsView__clinitBody() -> i64 {
     StoreFrontStatisticsComponent__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield LogConfig isEnabled name description path fileName
 var LogConfig__sinit: i64 = 0;
 recursive fn LogConfig__clinit() -> i64 {
-    if jexc != 0 || LogConfig__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogConfig__sinit == 2 { return jr_noClassDef("LogConfig"); }
+    if LogConfig__sinit != 0 { return 0; }
     LogConfig__sinit = 1;
+    LogConfig__clinitBody();
+    if jexc != 0 { LogConfig__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogConfig__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -156,7 +163,7 @@ recursive fn LogConfig__m_getDoc_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_file: i64 = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer));
         if jexc != 0 { return 0; }
-        var l_document: i64 = DomDocumentHelper__s_create_1__hO(AbFileLocalInputStream__new_1(l_file));
+        var l_document: i64 = DomDocumentHelper__s_create_1__hO__xInputStream(AbFileLocalInputStream__new_1(l_file));
         if jexc != 0 { return 0; }
         return l_document;
     return 0;
@@ -177,12 +184,12 @@ recursive fn LogConfig__m_getTypeVector_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_i: i64 = 0;
-            var jfirst_N74631 = true;
+            var jfirst_N74632 = true;
             loop {
-                if !jfirst_N74631 {
+                if !jfirst_N74632 {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N74631 = false;
+                jfirst_N74632 = false;
                 if !jt(jb(l_i < l_size)) { break; }
             var l_node: i64 = jm_get_1__hI(l_logConfigTypeNodeVector, l_i);
             if jexc != 0 { break; }

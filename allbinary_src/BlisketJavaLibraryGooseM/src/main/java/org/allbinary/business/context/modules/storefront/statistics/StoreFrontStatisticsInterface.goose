@@ -22,8 +22,15 @@
 // jabstract StoreFrontStatisticsInterface getOrders_0
 var StoreFrontStatisticsInterface__sinit: i64 = 0;
 recursive fn StoreFrontStatisticsInterface__clinit() -> i64 {
-    if jexc != 0 || StoreFrontStatisticsInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreFrontStatisticsInterface__sinit == 2 { return jr_noClassDef("StoreFrontStatisticsInterface"); }
+    if StoreFrontStatisticsInterface__sinit != 0 { return 0; }
     StoreFrontStatisticsInterface__sinit = 1;
+    StoreFrontStatisticsInterface__clinitBody();
+    if jexc != 0 { StoreFrontStatisticsInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreFrontStatisticsInterface__clinitBody() -> i64 {
     return 0;
 }
 

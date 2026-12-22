@@ -18,8 +18,15 @@
 // jclass AdminUser extends User
 var AdminUser__sinit: i64 = 0;
 recursive fn AdminUser__clinit() -> i64 {
-    if jexc != 0 || AdminUser__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdminUser__sinit == 2 { return jr_noClassDef("AdminUser"); }
+    if AdminUser__sinit != 0 { return 0; }
     AdminUser__sinit = 1;
+    AdminUser__clinitBody();
+    if jexc != 0 { AdminUser__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdminUser__clinitBody() -> i64 {
     User__clinit();
     if jexc != 0 { return 0; }
     return 0;

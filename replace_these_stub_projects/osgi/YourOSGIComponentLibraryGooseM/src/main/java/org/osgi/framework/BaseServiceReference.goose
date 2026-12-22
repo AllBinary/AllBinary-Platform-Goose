@@ -18,8 +18,15 @@
 // jclass BaseServiceReference extends Object implements ServiceReference
 var BaseServiceReference__sinit: i64 = 0;
 recursive fn BaseServiceReference__clinit() -> i64 {
-    if jexc != 0 || BaseServiceReference__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseServiceReference__sinit == 2 { return jr_noClassDef("BaseServiceReference"); }
+    if BaseServiceReference__sinit != 0 { return 0; }
     BaseServiceReference__sinit = 1;
+    BaseServiceReference__clinitBody();
+    if jexc != 0 { BaseServiceReference__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseServiceReference__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

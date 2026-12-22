@@ -19,8 +19,15 @@
 // jfield PositionWidget position positionString
 var PositionWidget__sinit: i64 = 0;
 recursive fn PositionWidget__clinit() -> i64 {
-    if jexc != 0 || PositionWidget__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PositionWidget__sinit == 2 { return jr_noClassDef("PositionWidget"); }
+    if PositionWidget__sinit != 0 { return 0; }
     PositionWidget__sinit = 1;
+    PositionWidget__clinitBody();
+    if jexc != 0 { PositionWidget__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PositionWidget__clinitBody() -> i64 {
     BasicHud__clinit();
     if jexc != 0 { return 0; }
     return 0;

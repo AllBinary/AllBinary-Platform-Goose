@@ -19,8 +19,15 @@
 // jfield AbstractInputRobot logUtil helpSet
 var AbstractInputRobot__sinit: i64 = 0;
 recursive fn AbstractInputRobot__clinit() -> i64 {
-    if jexc != 0 || AbstractInputRobot__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbstractInputRobot__sinit == 2 { return jr_noClassDef("AbstractInputRobot"); }
+    if AbstractInputRobot__sinit != 0 { return 0; }
     AbstractInputRobot__sinit = 1;
+    AbstractInputRobot__clinitBody();
+    if jexc != 0 { AbstractInputRobot__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbstractInputRobot__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

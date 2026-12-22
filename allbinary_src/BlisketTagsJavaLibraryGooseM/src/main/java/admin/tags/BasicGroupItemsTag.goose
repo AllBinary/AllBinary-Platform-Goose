@@ -19,8 +19,15 @@
 // jfield BasicGroupItemsTag propertiesHashMap
 var BasicGroupItemsTag__sinit: i64 = 0;
 recursive fn BasicGroupItemsTag__clinit() -> i64 {
-    if jexc != 0 || BasicGroupItemsTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicGroupItemsTag__sinit == 2 { return jr_noClassDef("BasicGroupItemsTag"); }
+    if BasicGroupItemsTag__sinit != 0 { return 0; }
     BasicGroupItemsTag__sinit = 1;
+    BasicGroupItemsTag__clinitBody();
+    if jexc != 0 { BasicGroupItemsTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicGroupItemsTag__clinitBody() -> i64 {
     TableTag__clinit();
     if jexc != 0 { return 0; }
     return 0;

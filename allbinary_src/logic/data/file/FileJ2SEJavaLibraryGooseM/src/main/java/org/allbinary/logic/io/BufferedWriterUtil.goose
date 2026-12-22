@@ -22,8 +22,15 @@ var BufferedWriterUtil__sv_instance: i64 = 0;
 recursive fn BufferedWriterUtil__sget_instance() -> i64 { BufferedWriterUtil__clinit(); return BufferedWriterUtil__sv_instance; }
 recursive fn BufferedWriterUtil__sset_instance(v: i64) -> i64 { BufferedWriterUtil__clinit(); if jexc != 0 { return 0; } BufferedWriterUtil__sv_instance = v; return v; }
 recursive fn BufferedWriterUtil__clinit() -> i64 {
-    if jexc != 0 || BufferedWriterUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BufferedWriterUtil__sinit == 2 { return jr_noClassDef("BufferedWriterUtil"); }
+    if BufferedWriterUtil__sinit != 0 { return 0; }
     BufferedWriterUtil__sinit = 1;
+    BufferedWriterUtil__clinitBody();
+    if jexc != 0 { BufferedWriterUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BufferedWriterUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BufferedWriterUtil__new_0(); if jexc != 0 { return 0; } BufferedWriterUtil__sv_instance = jv; }
@@ -139,7 +146,7 @@ recursive fn BufferedWriterUtil__m_write_2__pOS(this: i64, p_abFile: i64, p_data
     var l_data: i64 = p_data;
         var l_fileOut: i64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_abFile)));
         if jexc != 0 { return 0; }
-        jm_write_3__hSII(l_fileOut, l_data, 0, jm_length_0(l_data));
+        jm_write_3__hSII__xString_int_int(l_fileOut, l_data, 0, jm_length_0(l_data));
         if jexc != 0 { return 0; }
         jm_newLine_0(l_fileOut);
         if jexc != 0 { return 0; }

@@ -19,8 +19,15 @@
 // jfield CollidableBaseBehavior logUtil commonStrings layerCollisionUtil collidable
 var CollidableBaseBehavior__sinit: i64 = 0;
 recursive fn CollidableBaseBehavior__clinit() -> i64 {
-    if jexc != 0 || CollidableBaseBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CollidableBaseBehavior__sinit == 2 { return jr_noClassDef("CollidableBaseBehavior"); }
+    if CollidableBaseBehavior__sinit != 0 { return 0; }
     CollidableBaseBehavior__sinit = 1;
+    CollidableBaseBehavior__clinitBody();
+    if jexc != 0 { CollidableBaseBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CollidableBaseBehavior__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -21,8 +21,15 @@ var BaseGameBehavior__sv_instanceC: i64 = 0;
 recursive fn BaseGameBehavior__sget_instanceC() -> i64 { BaseGameBehavior__clinit(); return BaseGameBehavior__sv_instanceC; }
 recursive fn BaseGameBehavior__sset_instanceC(v: i64) -> i64 { BaseGameBehavior__clinit(); if jexc != 0 { return 0; } BaseGameBehavior__sv_instanceC = v; return v; }
 recursive fn BaseGameBehavior__clinit() -> i64 {
-    if jexc != 0 || BaseGameBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseGameBehavior__sinit == 2 { return jr_noClassDef("BaseGameBehavior"); }
+    if BaseGameBehavior__sinit != 0 { return 0; }
     BaseGameBehavior__sinit = 1;
+    BaseGameBehavior__clinitBody();
+    if jexc != 0 { BaseGameBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseGameBehavior__clinitBody() -> i64 {
     DemoGameBehavior__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BaseGameBehavior__new_0(); if jexc != 0 { return 0; } BaseGameBehavior__sv_instanceC = jv; }
@@ -64,9 +71,9 @@ recursive fn BaseGameBehavior__m_pause_1__pO(this: i64, p_allBinaryGameCanvas: i
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
         var l_features: i64 = Features__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N82628: i64 = jm_isDefault_1__hO(l_features, jgetf_OPENGL_AS_GAME_THREAD(OpenGLFeatureFactory__s_getInstance_0()));
+        let jcond_N82650: i64 = jm_isDefault_1__hO(l_features, jgetf_OPENGL_AS_GAME_THREAD(OpenGLFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N82628) {
+        if jt(jcond_N82650) {
             var l_currentDisplayableFactory: i64 = CurrentDisplayableFactory__s_getInstance_0();
             if jexc != 0 { return 0; }
             jm_setRunnable_1__hO(l_currentDisplayableFactory, jgetf_gamePauseRunnable(l_allBinaryGameCanvas));
@@ -77,9 +84,9 @@ recursive fn BaseGameBehavior__m_pause_1__pO(this: i64, p_allBinaryGameCanvas: i
 recursive fn BaseGameBehavior__m_unPause_1__pO(this: i64, p_allBinaryGameCanvas: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
-        let jcond_N82867: i64 = jm_isDefault_1__hO(Features__s_getInstance_0(), jgetf_OPENGL_AS_GAME_THREAD(OpenGLFeatureFactory__s_getInstance_0()));
+        let jcond_N82889: i64 = jm_isDefault_1__hO(Features__s_getInstance_0(), jgetf_OPENGL_AS_GAME_THREAD(OpenGLFeatureFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N82867) {
+        if jt(jcond_N82889) {
             var l_currentDisplayableFactory: i64 = CurrentDisplayableFactory__s_getInstance_0();
             if jexc != 0 { return 0; }
             jm_setRunnable_1__hO(l_currentDisplayableFactory, jgetf_gameRunnable(l_allBinaryGameCanvas));

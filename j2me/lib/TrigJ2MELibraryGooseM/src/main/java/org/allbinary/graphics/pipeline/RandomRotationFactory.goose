@@ -22,8 +22,15 @@ var RandomRotationFactory__sv_instance: i64 = 0;
 recursive fn RandomRotationFactory__sget_instance() -> i64 { RandomRotationFactory__clinit(); return RandomRotationFactory__sv_instance; }
 recursive fn RandomRotationFactory__sset_instance(v: i64) -> i64 { RandomRotationFactory__clinit(); if jexc != 0 { return 0; } RandomRotationFactory__sv_instance = v; return v; }
 recursive fn RandomRotationFactory__clinit() -> i64 {
-    if jexc != 0 || RandomRotationFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RandomRotationFactory__sinit == 2 { return jr_noClassDef("RandomRotationFactory"); }
+    if RandomRotationFactory__sinit != 0 { return 0; }
     RandomRotationFactory__sinit = 1;
+    RandomRotationFactory__clinitBody();
+    if jexc != 0 { RandomRotationFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RandomRotationFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = RandomRotationFactory__new_0(); if jexc != 0 { return 0; } RandomRotationFactory__sv_instance = jv; }

@@ -19,8 +19,15 @@
 // jfield ProgressRunnable midletActivity progressCanvas
 var ProgressRunnable__sinit: i64 = 0;
 recursive fn ProgressRunnable__clinit() -> i64 {
-    if jexc != 0 || ProgressRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ProgressRunnable__sinit == 2 { return jr_noClassDef("ProgressRunnable"); }
+    if ProgressRunnable__sinit != 0 { return 0; }
     ProgressRunnable__sinit = 1;
+    ProgressRunnable__clinitBody();
+    if jexc != 0 { ProgressRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ProgressRunnable__clinitBody() -> i64 {
     ARunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -22,8 +22,15 @@ var MotionEventFactory__sv_index: i64 = 0;
 recursive fn MotionEventFactory__sget_index() -> i64 { MotionEventFactory__clinit(); return MotionEventFactory__sv_index; }
 recursive fn MotionEventFactory__sset_index(v: i64) -> i64 { MotionEventFactory__clinit(); if jexc != 0 { return 0; } MotionEventFactory__sv_index = v; return v; }
 recursive fn MotionEventFactory__clinit() -> i64 {
-    if jexc != 0 || MotionEventFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionEventFactory__sinit == 2 { return jr_noClassDef("MotionEventFactory"); }
+    if MotionEventFactory__sinit != 0 { return 0; }
     MotionEventFactory__sinit = 1;
+    MotionEventFactory__clinitBody();
+    if jexc != 0 { MotionEventFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionEventFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     MotionEventFactory__sv_index = 0;

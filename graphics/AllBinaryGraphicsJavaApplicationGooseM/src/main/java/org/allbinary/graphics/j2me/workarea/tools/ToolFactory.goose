@@ -22,8 +22,15 @@ var ToolFactory__sv_instance: i64 = 0;
 recursive fn ToolFactory__sget_instance() -> i64 { ToolFactory__clinit(); return ToolFactory__sv_instance; }
 recursive fn ToolFactory__sset_instance(v: i64) -> i64 { ToolFactory__clinit(); if jexc != 0 { return 0; } ToolFactory__sv_instance = v; return v; }
 recursive fn ToolFactory__clinit() -> i64 {
-    if jexc != 0 || ToolFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ToolFactory__sinit == 2 { return jr_noClassDef("ToolFactory"); }
+    if ToolFactory__sinit != 0 { return 0; }
     ToolFactory__sinit = 1;
+    ToolFactory__clinitBody();
+    if jexc != 0 { ToolFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ToolFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ToolFactory__new_0(); if jexc != 0 { return 0; } ToolFactory__sv_instance = jv; }
@@ -82,7 +89,7 @@ recursive fn ToolFactory__m_getSelectedToolFactory_0(this: i64) -> i64 {
         jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jr_str("Tool In Use: "), ToolFactory__uget_tool(this)));
         if jexc != 0 { return 0; }
         if jt(jb(ToolFactory__uget_tool(this) != 0)) {
-            ToolFactory__uset_selectedTool(this, jm_getInstance_1__hS(GraphicItemFactory__s_getInstance_0(), ToolFactory__uget_tool(this)));
+            ToolFactory__uset_selectedTool(this, jm_getInstance_1__hS__xString(GraphicItemFactory__s_getInstance_0(), ToolFactory__uget_tool(this)));
             if jexc != 0 { return 0; }
             jm_putF_3__hSOS(ToolFactory__uget_logUtil(this), jr_concat(jr_str("New Tool: "), jr_strOf(ToolFactory__uget_selectedTool(this))), this, jr_str("getSelectedToolFactory"));
             if jexc != 0 { return 0; }

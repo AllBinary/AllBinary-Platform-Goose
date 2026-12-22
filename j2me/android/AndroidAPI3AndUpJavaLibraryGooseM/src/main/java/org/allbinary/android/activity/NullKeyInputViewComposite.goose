@@ -21,8 +21,15 @@ var NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE: i64 = 0;
 recursive fn NullKeyInputViewComposite__sget_NULL_KEY_INPUT_VIEW_COMPOSITE() -> i64 { NullKeyInputViewComposite__clinit(); return NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE; }
 recursive fn NullKeyInputViewComposite__sset_NULL_KEY_INPUT_VIEW_COMPOSITE(v: i64) -> i64 { NullKeyInputViewComposite__clinit(); if jexc != 0 { return 0; } NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE = v; return v; }
 recursive fn NullKeyInputViewComposite__clinit() -> i64 {
-    if jexc != 0 || NullKeyInputViewComposite__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullKeyInputViewComposite__sinit == 2 { return jr_noClassDef("NullKeyInputViewComposite"); }
+    if NullKeyInputViewComposite__sinit != 0 { return 0; }
     NullKeyInputViewComposite__sinit = 1;
+    NullKeyInputViewComposite__clinitBody();
+    if jexc != 0 { NullKeyInputViewComposite__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullKeyInputViewComposite__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullKeyInputViewComposite__new_0(); if jexc != 0 { return 0; } NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE = jv; }

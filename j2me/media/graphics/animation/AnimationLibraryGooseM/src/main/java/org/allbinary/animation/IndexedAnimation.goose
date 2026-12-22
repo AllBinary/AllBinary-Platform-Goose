@@ -19,8 +19,15 @@
 // jfield IndexedAnimation logUtil commonStrings animationBehaviorP
 var IndexedAnimation__sinit: i64 = 0;
 recursive fn IndexedAnimation__clinit() -> i64 {
-    if jexc != 0 || IndexedAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if IndexedAnimation__sinit == 2 { return jr_noClassDef("IndexedAnimation"); }
+    if IndexedAnimation__sinit != 0 { return 0; }
     IndexedAnimation__sinit = 1;
+    IndexedAnimation__clinitBody();
+    if jexc != 0 { IndexedAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn IndexedAnimation__clinitBody() -> i64 {
     Animation__clinit();
     if jexc != 0 { return 0; }
     return 0;

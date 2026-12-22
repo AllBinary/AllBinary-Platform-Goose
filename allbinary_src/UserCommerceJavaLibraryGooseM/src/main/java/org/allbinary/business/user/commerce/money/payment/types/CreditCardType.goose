@@ -22,8 +22,15 @@ var CreditCardType__sv_MAXLEN: i64 = 0;
 recursive fn CreditCardType__sget_MAXLEN() -> i64 { CreditCardType__clinit(); return CreditCardType__sv_MAXLEN; }
 recursive fn CreditCardType__sset_MAXLEN(v: i64) -> i64 { CreditCardType__clinit(); if jexc != 0 { return 0; } CreditCardType__sv_MAXLEN = v; return v; }
 recursive fn CreditCardType__clinit() -> i64 {
-    if jexc != 0 || CreditCardType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CreditCardType__sinit == 2 { return jr_noClassDef("CreditCardType"); }
+    if CreditCardType__sinit != 0 { return 0; }
     CreditCardType__sinit = 1;
+    CreditCardType__clinitBody();
+    if jexc != 0 { CreditCardType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CreditCardType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     CreditCardType__sv_MAXLEN = 19;

@@ -19,8 +19,15 @@
 // jfield Portion current total
 var Portion__sinit: i64 = 0;
 recursive fn Portion__clinit() -> i64 {
-    if jexc != 0 || Portion__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Portion__sinit == 2 { return jr_noClassDef("Portion"); }
+    if Portion__sinit != 0 { return 0; }
     Portion__sinit = 1;
+    Portion__clinitBody();
+    if jexc != 0 { Portion__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Portion__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

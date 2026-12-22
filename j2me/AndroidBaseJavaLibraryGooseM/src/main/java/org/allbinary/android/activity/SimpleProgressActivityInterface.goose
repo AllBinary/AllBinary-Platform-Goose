@@ -22,8 +22,15 @@
 // jabstract SimpleProgressActivityInterface onShowProgress_2
 var SimpleProgressActivityInterface__sinit: i64 = 0;
 recursive fn SimpleProgressActivityInterface__clinit() -> i64 {
-    if jexc != 0 || SimpleProgressActivityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SimpleProgressActivityInterface__sinit == 2 { return jr_noClassDef("SimpleProgressActivityInterface"); }
+    if SimpleProgressActivityInterface__sinit != 0 { return 0; }
     SimpleProgressActivityInterface__sinit = 1;
+    SimpleProgressActivityInterface__clinitBody();
+    if jexc != 0 { SimpleProgressActivityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SimpleProgressActivityInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -22,8 +22,15 @@ var TransformTemplateFactory__sv_instance: i64 = 0;
 recursive fn TransformTemplateFactory__sget_instance() -> i64 { TransformTemplateFactory__clinit(); return TransformTemplateFactory__sv_instance; }
 recursive fn TransformTemplateFactory__sset_instance(v: i64) -> i64 { TransformTemplateFactory__clinit(); if jexc != 0 { return 0; } TransformTemplateFactory__sv_instance = v; return v; }
 recursive fn TransformTemplateFactory__clinit() -> i64 {
-    if jexc != 0 || TransformTemplateFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformTemplateFactory__sinit == 2 { return jr_noClassDef("TransformTemplateFactory"); }
+    if TransformTemplateFactory__sinit != 0 { return 0; }
     TransformTemplateFactory__sinit = 1;
+    TransformTemplateFactory__clinitBody();
+    if jexc != 0 { TransformTemplateFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformTemplateFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = TransformTemplateFactory__new_0(); if jexc != 0 { return 0; } TransformTemplateFactory__sv_instance = jv; }

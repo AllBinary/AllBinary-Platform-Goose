@@ -19,8 +19,15 @@
 // jfield BasicWorkFlow logUtil commonStrings abeClientInformation validationDomNodeInterface propertiesHashMap pageContext
 var BasicWorkFlow__sinit: i64 = 0;
 recursive fn BasicWorkFlow__clinit() -> i64 {
-    if jexc != 0 || BasicWorkFlow__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicWorkFlow__sinit == 2 { return jr_noClassDef("BasicWorkFlow"); }
+    if BasicWorkFlow__sinit != 0 { return 0; }
     BasicWorkFlow__sinit = 1;
+    BasicWorkFlow__clinitBody();
+    if jexc != 0 { BasicWorkFlow__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicWorkFlow__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -50,7 +57,7 @@ recursive fn BasicWorkFlow__init_2(this: i64, p_propertiesHashMap: i64, p_pageCo
         }
         BasicWorkFlow__uset_propertiesHashMap(this, l_propertiesHashMap);
         BasicWorkFlow__uset_pageContext(this, l_pageContext);
-        BasicWorkFlow__uset_validationDomNodeInterface(this, jm_getInstance_3__hOOO(TransformFactory__s_getInstance_0(), BasicWorkFlow__uget_abeClientInformation(this), l_propertiesHashMap, l_pageContext));
+        BasicWorkFlow__uset_validationDomNodeInterface(this, jm_getInstance_3__hOOO__xAbeClientInformationInterface_HashMap_PageContext(TransformFactory__s_getInstance_0(), BasicWorkFlow__uget_abeClientInformation(this), l_propertiesHashMap, l_pageContext));
         if jexc != 0 { return 0; }
     return 0;
 }
@@ -79,15 +86,15 @@ recursive fn BasicWorkFlow__m_getPageContext_0(this: i64) -> i64 {
 }
 recursive fn BasicWorkFlow__m_process_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N70952: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW(LogConfigTypeFactory__s_getInstance_0()));
+        let jcond_N70953: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW(LogConfigTypeFactory__s_getInstance_0()));
         if jexc != 0 { return 0; }
-        if jt(jcond_N70952) {
+        if jt(jcond_N70953) {
             jm_putF_3__hSOS(BasicWorkFlow__uget_logUtil(this), jgetf_START(BasicWorkFlow__uget_commonStrings(this)), this, jgetf_PROCESS(BasicWorkFlow__uget_commonStrings(this)));
             if jexc != 0 { return 0; }
         }
-        let jcond_N71104: i64 = jm_booleanValue_0(jm_isValid_0(BasicWorkFlow__uget_validationDomNodeInterface(this)));
+        let jcond_N71105: i64 = jm_booleanValue_0(jm_isValid_0(BasicWorkFlow__uget_validationDomNodeInterface(this)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N71104) {
+        if jt(jcond_N71105) {
             jm_print_1__hS(jm_getOut_0(BasicWorkFlow__uget_pageContext(this)), jm_view_0(BasicWorkFlow__uget_validationDomNodeInterface(this)));
             if jexc != 0 { return 0; }
             return Integer__s_valueOf_1__hU(TagSupport__sget_EVAL_BODY_INCLUDE());

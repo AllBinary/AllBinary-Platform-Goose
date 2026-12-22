@@ -19,8 +19,15 @@
 // jfield ImageColorRangeResults colorRangeInterface matchingPixelsChecked totalPixelsChecked
 var ImageColorRangeResults__sinit: i64 = 0;
 recursive fn ImageColorRangeResults__clinit() -> i64 {
-    if jexc != 0 || ImageColorRangeResults__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageColorRangeResults__sinit == 2 { return jr_noClassDef("ImageColorRangeResults"); }
+    if ImageColorRangeResults__sinit != 0 { return 0; }
     ImageColorRangeResults__sinit = 1;
+    ImageColorRangeResults__clinitBody();
+    if jexc != 0 { ImageColorRangeResults__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageColorRangeResults__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

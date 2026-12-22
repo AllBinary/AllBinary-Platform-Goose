@@ -19,8 +19,15 @@
 // jfield AnimationCompositePaintable animationInterface
 var AnimationCompositePaintable__sinit: i64 = 0;
 recursive fn AnimationCompositePaintable__clinit() -> i64 {
-    if jexc != 0 || AnimationCompositePaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AnimationCompositePaintable__sinit == 2 { return jr_noClassDef("AnimationCompositePaintable"); }
+    if AnimationCompositePaintable__sinit != 0 { return 0; }
     AnimationCompositePaintable__sinit = 1;
+    AnimationCompositePaintable__clinitBody();
+    if jexc != 0 { AnimationCompositePaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AnimationCompositePaintable__clinitBody() -> i64 {
     InitUpdatePaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

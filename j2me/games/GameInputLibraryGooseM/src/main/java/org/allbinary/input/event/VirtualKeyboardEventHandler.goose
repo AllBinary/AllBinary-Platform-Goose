@@ -22,8 +22,15 @@ var VirtualKeyboardEventHandler__sv_gameKeyEventHandler: i64 = 0;
 recursive fn VirtualKeyboardEventHandler__sget_gameKeyEventHandler() -> i64 { VirtualKeyboardEventHandler__clinit(); return VirtualKeyboardEventHandler__sv_gameKeyEventHandler; }
 recursive fn VirtualKeyboardEventHandler__sset_gameKeyEventHandler(v: i64) -> i64 { VirtualKeyboardEventHandler__clinit(); if jexc != 0 { return 0; } VirtualKeyboardEventHandler__sv_gameKeyEventHandler = v; return v; }
 recursive fn VirtualKeyboardEventHandler__clinit() -> i64 {
-    if jexc != 0 || VirtualKeyboardEventHandler__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VirtualKeyboardEventHandler__sinit == 2 { return jr_noClassDef("VirtualKeyboardEventHandler"); }
+    if VirtualKeyboardEventHandler__sinit != 0 { return 0; }
     VirtualKeyboardEventHandler__sinit = 1;
+    VirtualKeyboardEventHandler__clinitBody();
+    if jexc != 0 { VirtualKeyboardEventHandler__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VirtualKeyboardEventHandler__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = VirtualKeyboardEventHandler__new_0(); if jexc != 0 { return 0; } VirtualKeyboardEventHandler__sv_gameKeyEventHandler = jv; }
@@ -70,7 +77,7 @@ recursive fn VirtualKeyboardEventHandler__m_process_2__pOO(this: i64, p_eventObj
 recursive fn VirtualKeyboardEventHandler__m_open_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            Thread__s_sleep_1__hI(120);
+            Thread__s_sleep_1__hI__xlong(120);
             if jexc != 0 { break; }
             jm_fireEvent_1__hO(this, VirtualKeyboardEventHandler__uget_SHOW_EVENT(this));
             if jexc != 0 { break; }
@@ -88,7 +95,7 @@ recursive fn VirtualKeyboardEventHandler__m_open_0(this: i64) -> i64 {
 recursive fn VirtualKeyboardEventHandler__m_close_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         loop {
-            Thread__s_sleep_1__hI(120);
+            Thread__s_sleep_1__hI__xlong(120);
             if jexc != 0 { break; }
             jm_fireEvent_1__hO(this, VirtualKeyboardEventHandler__uget_HIDE_EVENT(this));
             if jexc != 0 { break; }

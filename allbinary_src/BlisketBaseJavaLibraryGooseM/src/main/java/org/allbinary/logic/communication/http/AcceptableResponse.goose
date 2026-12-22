@@ -19,8 +19,15 @@
 // jfield AcceptableResponse logUtil commonStrings
 var AcceptableResponse__sinit: i64 = 0;
 recursive fn AcceptableResponse__clinit() -> i64 {
-    if jexc != 0 || AcceptableResponse__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AcceptableResponse__sinit == 2 { return jr_noClassDef("AcceptableResponse"); }
+    if AcceptableResponse__sinit != 0 { return 0; }
     AcceptableResponse__sinit = 1;
+    AcceptableResponse__clinitBody();
+    if jexc != 0 { AcceptableResponse__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AcceptableResponse__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield HitPointGameObject damaged closeDeath HP_LABEL IS_DAMAGED_LABEL IS_CLOSE_DEATH_LABEL
 var HitPointGameObject__sinit: i64 = 0;
 recursive fn HitPointGameObject__clinit() -> i64 {
-    if jexc != 0 || HitPointGameObject__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HitPointGameObject__sinit == 2 { return jr_noClassDef("HitPointGameObject"); }
+    if HitPointGameObject__sinit != 0 { return 0; }
     HitPointGameObject__sinit = 1;
+    HitPointGameObject__clinitBody();
+    if jexc != 0 { HitPointGameObject__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HitPointGameObject__clinitBody() -> i64 {
     MeteredGameObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

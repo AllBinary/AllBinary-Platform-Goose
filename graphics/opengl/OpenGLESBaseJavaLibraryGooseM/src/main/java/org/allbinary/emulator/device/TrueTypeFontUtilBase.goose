@@ -19,8 +19,15 @@
 // jfield TrueTypeFontUtilBase shortPattern patternAsBytes pattern charArray _characterWidth characterArray size lastCapIndex currentFont scale CELLS_PER_ROW fontSize baseCharWidth cellSize textureSize actualCellsPerRow
 var TrueTypeFontUtilBase__sinit: i64 = 0;
 recursive fn TrueTypeFontUtilBase__clinit() -> i64 {
-    if jexc != 0 || TrueTypeFontUtilBase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TrueTypeFontUtilBase__sinit == 2 { return jr_noClassDef("TrueTypeFontUtilBase"); }
+    if TrueTypeFontUtilBase__sinit != 0 { return 0; }
     TrueTypeFontUtilBase__sinit = 1;
+    TrueTypeFontUtilBase__clinitBody();
+    if jexc != 0 { TrueTypeFontUtilBase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TrueTypeFontUtilBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -51,9 +58,9 @@ recursive fn TrueTypeFontUtilBase__init_1(this: i64, p_scale: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_shortPattern: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if jexc != 0 { return 0; }
-        let jcond_N70257: i64 = AvianUtil__s_isAvian_0();
+        let jcond_N70258: i64 = AvianUtil__s_isAvian_0();
         if jexc != 0 { return 0; }
-        if jt(jcond_N70257) {
+        if jt(jcond_N70258) {
             var l_shortPatterAsByteArray: i64 = jr_arrayOf([32, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 46, 63, 33, 36, 37, 96, jr_i8((-62)), jr_i8((-84)), jr_i8((-62)), jr_i8((-84)), 34, jr_i8((-62)), jr_i8((-93)), jr_i8((-62)), jr_i8((-93)), 94, 38, 42, 40, 41, 95, 43, 45, 61, 91, 93, 123, 125, 59, 39, 35, 58, 64, 126, 44, 47, 60, 62, 92, 124, jr_i8((-62)), jr_i8((-82)), jr_i8((-62)), jr_i8((-82)), jr_i8((-62)), jr_i8((-87)), jr_i8((-62)), jr_i8((-87))]);
             jasg(l_shortPattern, jr_newString1(l_shortPatterAsByteArray));
             if jexc != 0 { return 0; }

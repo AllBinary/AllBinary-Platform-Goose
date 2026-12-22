@@ -5,8 +5,15 @@
 // jfield TerrainEventListener list
 var TerrainEventListener__sinit: i64 = 0;
 recursive fn TerrainEventListener__clinit() -> i64 {
-    if jexc != 0 || TerrainEventListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TerrainEventListener__sinit == 2 { return jr_noClassDef("TerrainEventListener"); }
+    if TerrainEventListener__sinit != 0 { return 0; }
     TerrainEventListener__sinit = 1;
+    TerrainEventListener__clinitBody();
+    if jexc != 0 { TerrainEventListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TerrainEventListener__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

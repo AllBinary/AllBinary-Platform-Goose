@@ -24,8 +24,15 @@ var WorkFlowRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
 recursive fn WorkFlowRequestHelperFactory__sget_FACTORYNAME() -> i64 { WorkFlowRequestHelperFactory__clinit(); return WorkFlowRequestHelperFactory__sv_FACTORYNAME; }
 recursive fn WorkFlowRequestHelperFactory__sset_FACTORYNAME(v: i64) -> i64 { WorkFlowRequestHelperFactory__clinit(); if jexc != 0 { return 0; } WorkFlowRequestHelperFactory__sv_FACTORYNAME = v; return v; }
 recursive fn WorkFlowRequestHelperFactory__clinit() -> i64 {
-    if jexc != 0 || WorkFlowRequestHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if WorkFlowRequestHelperFactory__sinit == 2 { return jr_noClassDef("WorkFlowRequestHelperFactory"); }
+    if WorkFlowRequestHelperFactory__sinit != 0 { return 0; }
     WorkFlowRequestHelperFactory__sinit = 1;
+    WorkFlowRequestHelperFactory__clinitBody();
+    if jexc != 0 { WorkFlowRequestHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn WorkFlowRequestHelperFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     WorkFlowRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.WorkFlowHelper");

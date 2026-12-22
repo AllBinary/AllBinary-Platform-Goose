@@ -18,8 +18,15 @@
 // jclass GameConfigurationGauge extends Gauge
 var GameConfigurationGauge__sinit: i64 = 0;
 recursive fn GameConfigurationGauge__clinit() -> i64 {
-    if jexc != 0 || GameConfigurationGauge__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameConfigurationGauge__sinit == 2 { return jr_noClassDef("GameConfigurationGauge"); }
+    if GameConfigurationGauge__sinit != 0 { return 0; }
     GameConfigurationGauge__sinit = 1;
+    GameConfigurationGauge__clinitBody();
+    if jexc != 0 { GameConfigurationGauge__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameConfigurationGauge__clinitBody() -> i64 {
     Gauge__clinit();
     if jexc != 0 { return 0; }
     return 0;

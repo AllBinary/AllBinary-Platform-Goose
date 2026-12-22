@@ -19,8 +19,15 @@
 // jfield InitInfoDocument initInfoDocument
 var InitInfoDocument__sinit: i64 = 0;
 recursive fn InitInfoDocument__clinit() -> i64 {
-    if jexc != 0 || InitInfoDocument__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InitInfoDocument__sinit == 2 { return jr_noClassDef("InitInfoDocument"); }
+    if InitInfoDocument__sinit != 0 { return 0; }
     InitInfoDocument__sinit = 1;
+    InitInfoDocument__clinitBody();
+    if jexc != 0 { InitInfoDocument__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InitInfoDocument__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

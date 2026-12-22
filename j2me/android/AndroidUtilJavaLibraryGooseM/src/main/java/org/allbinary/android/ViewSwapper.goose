@@ -8,8 +8,15 @@ var ViewSwapper__sv_NULL_VIEW_ARRAY: i64 = 0;
 recursive fn ViewSwapper__sget_NULL_VIEW_ARRAY() -> i64 { ViewSwapper__clinit(); return ViewSwapper__sv_NULL_VIEW_ARRAY; }
 recursive fn ViewSwapper__sset_NULL_VIEW_ARRAY(v: i64) -> i64 { ViewSwapper__clinit(); if jexc != 0 { return 0; } ViewSwapper__sv_NULL_VIEW_ARRAY = v; return v; }
 recursive fn ViewSwapper__clinit() -> i64 {
-    if jexc != 0 || ViewSwapper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ViewSwapper__sinit == 2 { return jr_noClassDef("ViewSwapper"); }
+    if ViewSwapper__sinit != 0 { return 0; }
     ViewSwapper__sinit = 1;
+    ViewSwapper__clinitBody();
+    if jexc != 0 { ViewSwapper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ViewSwapper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jr_newArray(0); if jexc != 0 { return 0; } ViewSwapper__sv_NULL_VIEW_ARRAY = jv; }

@@ -21,8 +21,15 @@ var ImageScaleUtil__sv_instance: i64 = 0;
 recursive fn ImageScaleUtil__sget_instance() -> i64 { ImageScaleUtil__clinit(); return ImageScaleUtil__sv_instance; }
 recursive fn ImageScaleUtil__sset_instance(v: i64) -> i64 { ImageScaleUtil__clinit(); if jexc != 0 { return 0; } ImageScaleUtil__sv_instance = v; return v; }
 recursive fn ImageScaleUtil__clinit() -> i64 {
-    if jexc != 0 || ImageScaleUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageScaleUtil__sinit == 2 { return jr_noClassDef("ImageScaleUtil"); }
+    if ImageScaleUtil__sinit != 0 { return 0; }
     ImageScaleUtil__sinit = 1;
+    ImageScaleUtil__clinitBody();
+    if jexc != 0 { ImageScaleUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageScaleUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ImageScaleUtil__new_0(); if jexc != 0 { return 0; } ImageScaleUtil__sv_instance = jv; }
@@ -97,13 +104,13 @@ recursive fn ImageScaleUtil__m_createImageInternal_3__pODD(this: i64, p_original
     var l_scaleY: i64 = p_scaleY;
         var l_image: i64 = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jr_d2i((jd2f(jd(jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))) * jf(l_scaleX))))), jr_d2i((jd2f(jd(jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))) * jf(l_scaleY))))));
         if jexc != 0 { return 0; }
-        let jcond_N74394: i64 = jm_isMutable_0(l_image);
+        let jcond_N74408: i64 = jm_isMutable_0(l_image);
         if jexc != 0 { return 0; }
-        if jt(jcond_N74394) {
+        if jt(jcond_N74408) {
             var l_originalPlayNImage: i64 = 0;
-            let jcond_N74502: i64 = jm_isMutable_0(l_originalImage);
+            let jcond_N74500: i64 = jm_isMutable_0(l_originalImage);
             if jexc != 0 { return 0; }
-            if jt(jcond_N74502) {
+            if jt(jcond_N74500) {
                 var l_originalHTMLImage: i64 = l_originalImage;
                 jasg(l_originalPlayNImage, jm_getImage_0(l_originalHTMLImage));
                 if jexc != 0 { return 0; }

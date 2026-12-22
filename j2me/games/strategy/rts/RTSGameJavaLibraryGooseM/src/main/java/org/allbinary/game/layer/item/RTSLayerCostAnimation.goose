@@ -19,8 +19,15 @@
 // jfield RTSLayerCostAnimation logUtil primitiveLongUtil DOLLAR image layerInterfaceFactoryInterface myFontProcessor costString len adjustedCostX fontHeight
 var RTSLayerCostAnimation__sinit: i64 = 0;
 recursive fn RTSLayerCostAnimation__clinit() -> i64 {
-    if jexc != 0 || RTSLayerCostAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RTSLayerCostAnimation__sinit == 2 { return jr_noClassDef("RTSLayerCostAnimation"); }
+    if RTSLayerCostAnimation__sinit != 0 { return 0; }
     RTSLayerCostAnimation__sinit = 1;
+    RTSLayerCostAnimation__clinitBody();
+    if jexc != 0 { RTSLayerCostAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RTSLayerCostAnimation__clinitBody() -> i64 {
     Animation__clinit();
     if jexc != 0 { return 0; }
     return 0;

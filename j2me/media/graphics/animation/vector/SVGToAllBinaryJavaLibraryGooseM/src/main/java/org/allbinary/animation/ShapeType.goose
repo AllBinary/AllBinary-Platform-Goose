@@ -19,8 +19,15 @@
 // jfield ShapeType name
 var ShapeType__sinit: i64 = 0;
 recursive fn ShapeType__clinit() -> i64 {
-    if jexc != 0 || ShapeType__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShapeType__sinit == 2 { return jr_noClassDef("ShapeType"); }
+    if ShapeType__sinit != 0 { return 0; }
     ShapeType__sinit = 1;
+    ShapeType__clinitBody();
+    if jexc != 0 { ShapeType__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShapeType__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

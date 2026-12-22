@@ -19,8 +19,15 @@
 // jfield Basket items
 var Basket__sinit: i64 = 0;
 recursive fn Basket__clinit() -> i64 {
-    if jexc != 0 || Basket__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Basket__sinit == 2 { return jr_noClassDef("Basket"); }
+    if Basket__sinit != 0 { return 0; }
     Basket__sinit = 1;
+    Basket__clinitBody();
+    if jexc != 0 { Basket__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Basket__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -50,9 +57,9 @@ recursive fn Basket__m_addItem_2__pSS(this: i64, p_id: i64, p_num: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_id: i64 = p_id;
     var l_num: i64 = p_num;
-        let jcond_N72132: i64 = jm_containsKey_1__hS(Basket__uget_items(this), l_id);
+        let jcond_N72154: i64 = jm_containsKey_1__hS(Basket__uget_items(this), l_id);
         if jexc != 0 { return 0; }
-        if jt(jcond_N72132) {
+        if jt(jcond_N72154) {
             var l_oldNumStr: i64 = jr_newString1(jm_get_1__hS(Basket__uget_items(this), l_id));
             if jexc != 0 { return 0; }
             var l_oldNumInt: i64 = Integer__s_valueOfString_1(l_oldNumStr);
@@ -80,9 +87,9 @@ recursive fn Basket__m_adjustItem_2__pSS(this: i64, p_id: i64, p_num: i64) -> i6
     if jexc != 0 { return 0; }
     var l_id: i64 = p_id;
     var l_num: i64 = p_num;
-        let jcond_N72752: i64 = jb(jm_intValue_0(Integer__s_valueOfString_1(l_num)) > 0);
+        let jcond_N72776: i64 = jb(jm_intValue_0(Integer__s_valueOfString_1(l_num)) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N72752) {
+        if jt(jcond_N72776) {
             jm_put_2__hSS(Basket__uget_items(this), l_id, l_num);
             if jexc != 0 { return 0; }
         } else {
@@ -97,9 +104,9 @@ recursive fn Basket__m_getTotalWeight_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_totalWeight: i64 = Money__new_0();
         if jexc != 0 { return 0; }
-        let jcond_N73075: i64 = jb(jm_size_0(l_itemsAndNumberInBasket) > 0);
+        let jcond_N73100: i64 = jb(jm_size_0(l_itemsAndNumberInBasket) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N73075) {
+        if jt(jcond_N73100) {
             var l_items: i64 = jm_keySet_0(l_itemsAndNumberInBasket);
             if jexc != 0 { return 0; }
             var l_product: i64 = 0;
@@ -110,12 +117,12 @@ recursive fn Basket__m_getTotalWeight_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N73344 = true;
+                var jfirst_N73369 = true;
                 loop {
-                    if !jfirst_N73344 {
+                    if !jfirst_N73369 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N73344 = false;
+                    jfirst_N73369 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jasg(l_product, jr_newString1(jr_aget(l_itemArray, l_index)));
                 if jexc != 0 { break; }
@@ -123,7 +130,7 @@ recursive fn Basket__m_getTotalWeight_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 jasg(l_weightFloat, Float__new_1(jd2f(jd(jf(jm_floatValue_0(Basket__u_getNumberOf_1__hS(this, l_product))) * jf(jm_floatValue_0(l_weightFloat))))));
                 if jexc != 0 { break; }
-                jm_add_1__hS(l_totalWeight, jm_toString_0(l_weightFloat));
+                jm_add_1__hS__xString(l_totalWeight, jm_toString_0(l_weightFloat));
                 if jexc != 0 { break; }
                 }
             }
@@ -163,9 +170,9 @@ recursive fn Basket__m_getSubTotal_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_subTotal: i64 = Money__new_0();
         if jexc != 0 { return 0; }
-        let jcond_N74247: i64 = jb(jm_size_0(l_itemsAndNumberInBasket) > 0);
+        let jcond_N74274: i64 = jb(jm_size_0(l_itemsAndNumberInBasket) > 0);
         if jexc != 0 { return 0; }
-        if jt(jcond_N74247) {
+        if jt(jcond_N74274) {
             var l_items: i64 = jm_keySet_0(l_itemsAndNumberInBasket);
             if jexc != 0 { return 0; }
             var l_inventoryEntityFactory: i64 = InventoryEntityFactory__s_getInstance_0();
@@ -178,12 +185,12 @@ recursive fn Basket__m_getSubTotal_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N74566 = true;
+                var jfirst_N74593 = true;
                 loop {
-                    if !jfirst_N74566 {
+                    if !jfirst_N74593 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N74566 = false;
+                    jfirst_N74593 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_product: i64 = jr_newString1(jr_aget(l_itemArray, l_index));
                 if jexc != 0 { break; }
@@ -191,9 +198,9 @@ recursive fn Basket__m_getSubTotal_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 var l_productTotal: i64 = jm_getPrice_0(l_itemInterface);
                 if jexc != 0 { break; }
-                jm_multiply_1__hI(l_productTotal, jm_intValue_0(Basket__u_getNumberOf_1__hS(this, l_product)));
+                jm_multiply_1__hI__xint(l_productTotal, jm_intValue_0(Basket__u_getNumberOf_1__hS(this, l_product)));
                 if jexc != 0 { break; }
-                jm_add_1__hS(l_subTotal, jm_toString_0(l_productTotal));
+                jm_add_1__hS__xString(l_subTotal, jm_toString_0(l_productTotal));
                 if jexc != 0 { break; }
                 }
             }

@@ -36,8 +36,15 @@ var NameSpaceRequestParamData__sv_DOCUMENT: i64 = 0;
 recursive fn NameSpaceRequestParamData__sget_DOCUMENT() -> i64 { NameSpaceRequestParamData__clinit(); return NameSpaceRequestParamData__sv_DOCUMENT; }
 recursive fn NameSpaceRequestParamData__sset_DOCUMENT(v: i64) -> i64 { NameSpaceRequestParamData__clinit(); if jexc != 0 { return 0; } NameSpaceRequestParamData__sv_DOCUMENT = v; return v; }
 recursive fn NameSpaceRequestParamData__clinit() -> i64 {
-    if jexc != 0 || NameSpaceRequestParamData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NameSpaceRequestParamData__sinit == 2 { return jr_noClassDef("NameSpaceRequestParamData"); }
+    if NameSpaceRequestParamData__sinit != 0 { return 0; }
     NameSpaceRequestParamData__sinit = 1;
+    NameSpaceRequestParamData__clinitBody();
+    if jexc != 0 { NameSpaceRequestParamData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NameSpaceRequestParamData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     NameSpaceRequestParamData__sv_NAME = jr_str("NAMESPACE_REQUESTDATA_NAME");

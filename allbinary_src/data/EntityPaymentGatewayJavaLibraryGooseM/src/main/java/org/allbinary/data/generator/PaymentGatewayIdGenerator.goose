@@ -19,8 +19,15 @@
 // jfield PaymentGatewayIdGenerator IDFILE
 var PaymentGatewayIdGenerator__sinit: i64 = 0;
 recursive fn PaymentGatewayIdGenerator__clinit() -> i64 {
-    if jexc != 0 || PaymentGatewayIdGenerator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaymentGatewayIdGenerator__sinit == 2 { return jr_noClassDef("PaymentGatewayIdGenerator"); }
+    if PaymentGatewayIdGenerator__sinit != 0 { return 0; }
     PaymentGatewayIdGenerator__sinit = 1;
+    PaymentGatewayIdGenerator__clinitBody();
+    if jexc != 0 { PaymentGatewayIdGenerator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaymentGatewayIdGenerator__clinitBody() -> i64 {
     UniqueIdGenerator__clinit();
     if jexc != 0 { return 0; }
     return 0;

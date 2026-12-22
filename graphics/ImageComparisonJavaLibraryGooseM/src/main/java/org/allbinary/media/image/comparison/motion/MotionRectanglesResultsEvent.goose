@@ -19,8 +19,15 @@
 // jfield MotionRectanglesResultsEvent frame motionRectangles
 var MotionRectanglesResultsEvent__sinit: i64 = 0;
 recursive fn MotionRectanglesResultsEvent__clinit() -> i64 {
-    if jexc != 0 || MotionRectanglesResultsEvent__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MotionRectanglesResultsEvent__sinit == 2 { return jr_noClassDef("MotionRectanglesResultsEvent"); }
+    if MotionRectanglesResultsEvent__sinit != 0 { return 0; }
     MotionRectanglesResultsEvent__sinit = 1;
+    MotionRectanglesResultsEvent__clinitBody();
+    if jexc != 0 { MotionRectanglesResultsEvent__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MotionRectanglesResultsEvent__clinitBody() -> i64 {
     AllBinaryEventObject__clinit();
     if jexc != 0 { return 0; }
     return 0;

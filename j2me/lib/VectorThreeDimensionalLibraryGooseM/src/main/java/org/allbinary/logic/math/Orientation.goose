@@ -25,8 +25,15 @@ var Orientation__sv_SINGLETON: i64 = 0;
 recursive fn Orientation__sget_SINGLETON() -> i64 { Orientation__clinit(); return Orientation__sv_SINGLETON; }
 recursive fn Orientation__sset_SINGLETON(v: i64) -> i64 { Orientation__clinit(); if jexc != 0 { return 0; } Orientation__sv_SINGLETON = v; return v; }
 recursive fn Orientation__clinit() -> i64 {
-    if jexc != 0 || Orientation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Orientation__sinit == 2 { return jr_noClassDef("Orientation"); }
+    if Orientation__sinit != 0 { return 0; }
     Orientation__sinit = 1;
+    Orientation__clinitBody();
+    if jexc != 0 { Orientation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Orientation__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = Orientation__new_3(0, 0, 0); if jexc != 0 { return 0; } Orientation__sv_NONE = jv; }

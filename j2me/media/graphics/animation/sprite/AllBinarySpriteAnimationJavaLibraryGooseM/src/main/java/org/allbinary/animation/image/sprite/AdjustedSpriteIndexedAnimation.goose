@@ -19,8 +19,15 @@
 // jfield AdjustedSpriteIndexedAnimation dx dy
 var AdjustedSpriteIndexedAnimation__sinit: i64 = 0;
 recursive fn AdjustedSpriteIndexedAnimation__clinit() -> i64 {
-    if jexc != 0 || AdjustedSpriteIndexedAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdjustedSpriteIndexedAnimation__sinit == 2 { return jr_noClassDef("AdjustedSpriteIndexedAnimation"); }
+    if AdjustedSpriteIndexedAnimation__sinit != 0 { return 0; }
     AdjustedSpriteIndexedAnimation__sinit = 1;
+    AdjustedSpriteIndexedAnimation__clinitBody();
+    if jexc != 0 { AdjustedSpriteIndexedAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdjustedSpriteIndexedAnimation__clinitBody() -> i64 {
     SpriteIndexedAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -22,8 +22,15 @@ var GameFeatureItemStateListener__sv_toggleList: i64 = 0;
 recursive fn GameFeatureItemStateListener__sget_toggleList() -> i64 { GameFeatureItemStateListener__clinit(); return GameFeatureItemStateListener__sv_toggleList; }
 recursive fn GameFeatureItemStateListener__sset_toggleList(v: i64) -> i64 { GameFeatureItemStateListener__clinit(); if jexc != 0 { return 0; } GameFeatureItemStateListener__sv_toggleList = v; return v; }
 recursive fn GameFeatureItemStateListener__clinit() -> i64 {
-    if jexc != 0 || GameFeatureItemStateListener__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameFeatureItemStateListener__sinit == 2 { return jr_noClassDef("GameFeatureItemStateListener"); }
+    if GameFeatureItemStateListener__sinit != 0 { return 0; }
     GameFeatureItemStateListener__sinit = 1;
+    GameFeatureItemStateListener__clinitBody();
+    if jexc != 0 { GameFeatureItemStateListener__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameFeatureItemStateListener__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicArrayListD__new_0(); if jexc != 0 { return 0; } GameFeatureItemStateListener__sv_toggleList = jv; }
@@ -74,9 +81,9 @@ recursive fn GameFeatureItemStateListener__s_add_1__pO(p_gameFeature: i64) -> i6
     GameFeatureItemStateListener__clinit();
     if jexc != 0 { return 0; }
     var l_gameFeature: i64 = p_gameFeature;
-        let jcond_N80612: i64 = jnot(jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature));
+        let jcond_N80646: i64 = jnot(jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature));
         if jexc != 0 { return 0; }
-        if jt(jcond_N80612) {
+        if jt(jcond_N80646) {
             jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature);
             if jexc != 0 { return 0; }
         }
@@ -96,9 +103,9 @@ recursive fn GameFeatureItemStateListener__m_itemStateChanged_1__pO(this: i64, p
             } else if jt(jb(jisa(jclass(l_item), jcid_ChoiceGroup))) {
                 var l_gameFeatureUtil: i64 = GameFeatureUtil__s_getInstance_0();
                 if jexc != 0 { break; }
-                let jcond_N81053: i64 = jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel);
+                let jcond_N81087: i64 = jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel);
                 if jexc != 0 { break; }
-                if jt(jcond_N81053) {
+                if jt(jcond_N81087) {
                     jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item);
                     if jexc != 0 { break; }
                 } else {

@@ -19,8 +19,15 @@
 // jfield OrderHelper logUtil weblisketSession storeFrontInterface propertiesHashMap pageContext request
 var OrderHelper__sinit: i64 = 0;
 recursive fn OrderHelper__clinit() -> i64 {
-    if jexc != 0 || OrderHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderHelper__sinit == 2 { return jr_noClassDef("OrderHelper"); }
+    if OrderHelper__sinit != 0 { return 0; }
     OrderHelper__sinit = 1;
+    OrderHelper__clinitBody();
+    if jexc != 0 { OrderHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderHelper__clinitBody() -> i64 {
     TagHelper__clinit();
     if jexc != 0 { return 0; }
     return 0;

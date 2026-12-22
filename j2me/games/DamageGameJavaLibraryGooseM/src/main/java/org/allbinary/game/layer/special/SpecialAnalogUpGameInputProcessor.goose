@@ -18,8 +18,15 @@
 // jclass SpecialAnalogUpGameInputProcessor extends SpecialGameInputProcessor
 var SpecialAnalogUpGameInputProcessor__sinit: i64 = 0;
 recursive fn SpecialAnalogUpGameInputProcessor__clinit() -> i64 {
-    if jexc != 0 || SpecialAnalogUpGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialAnalogUpGameInputProcessor__sinit == 2 { return jr_noClassDef("SpecialAnalogUpGameInputProcessor"); }
+    if SpecialAnalogUpGameInputProcessor__sinit != 0 { return 0; }
     SpecialAnalogUpGameInputProcessor__sinit = 1;
+    SpecialAnalogUpGameInputProcessor__clinitBody();
+    if jexc != 0 { SpecialAnalogUpGameInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialAnalogUpGameInputProcessor__clinitBody() -> i64 {
     SpecialGameInputProcessor__clinit();
     if jexc != 0 { return 0; }
     return 0;

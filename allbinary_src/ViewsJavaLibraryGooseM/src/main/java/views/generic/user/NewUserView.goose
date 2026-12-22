@@ -19,8 +19,15 @@
 // jfield NewUserView logUtil
 var NewUserView__sinit: i64 = 0;
 recursive fn NewUserView__clinit() -> i64 {
-    if jexc != 0 || NewUserView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NewUserView__sinit == 2 { return jr_noClassDef("NewUserView"); }
+    if NewUserView__sinit != 0 { return 0; }
     NewUserView__sinit = 1;
+    NewUserView__clinitBody();
+    if jexc != 0 { NewUserView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NewUserView__clinitBody() -> i64 {
     UserView__clinit();
     if jexc != 0 { return 0; }
     return 0;

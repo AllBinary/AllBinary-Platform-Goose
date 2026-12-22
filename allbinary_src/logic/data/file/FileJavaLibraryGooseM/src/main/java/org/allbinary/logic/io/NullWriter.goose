@@ -21,8 +21,15 @@ var NullWriter__sv_NULL_WRITER: i64 = 0;
 recursive fn NullWriter__sget_NULL_WRITER() -> i64 { NullWriter__clinit(); return NullWriter__sv_NULL_WRITER; }
 recursive fn NullWriter__sset_NULL_WRITER(v: i64) -> i64 { NullWriter__clinit(); if jexc != 0 { return 0; } NullWriter__sv_NULL_WRITER = v; return v; }
 recursive fn NullWriter__clinit() -> i64 {
-    if jexc != 0 || NullWriter__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NullWriter__sinit == 2 { return jr_noClassDef("NullWriter"); }
+    if NullWriter__sinit != 0 { return 0; }
     NullWriter__sinit = 1;
+    NullWriter__clinitBody();
+    if jexc != 0 { NullWriter__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NullWriter__clinitBody() -> i64 {
     Writer__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NullWriter__new_0(); if jexc != 0 { return 0; } NullWriter__sv_NULL_WRITER = jv; }

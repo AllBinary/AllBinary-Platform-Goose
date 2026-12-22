@@ -26,8 +26,15 @@
 // jabstract OrderHistoryEntityInterface update_2
 var OrderHistoryEntityInterface__sinit: i64 = 0;
 recursive fn OrderHistoryEntityInterface__clinit() -> i64 {
-    if jexc != 0 || OrderHistoryEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OrderHistoryEntityInterface__sinit == 2 { return jr_noClassDef("OrderHistoryEntityInterface"); }
+    if OrderHistoryEntityInterface__sinit != 0 { return 0; }
     OrderHistoryEntityInterface__sinit = 1;
+    OrderHistoryEntityInterface__clinitBody();
+    if jexc != 0 { OrderHistoryEntityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OrderHistoryEntityInterface__clinitBody() -> i64 {
     return 0;
 }
 

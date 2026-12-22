@@ -19,8 +19,15 @@
 // jfield HtmlMetaAttributeData id name
 var HtmlMetaAttributeData__sinit: i64 = 0;
 recursive fn HtmlMetaAttributeData__clinit() -> i64 {
-    if jexc != 0 || HtmlMetaAttributeData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HtmlMetaAttributeData__sinit == 2 { return jr_noClassDef("HtmlMetaAttributeData"); }
+    if HtmlMetaAttributeData__sinit != 0 { return 0; }
     HtmlMetaAttributeData__sinit = 1;
+    HtmlMetaAttributeData__clinitBody();
+    if jexc != 0 { HtmlMetaAttributeData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HtmlMetaAttributeData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

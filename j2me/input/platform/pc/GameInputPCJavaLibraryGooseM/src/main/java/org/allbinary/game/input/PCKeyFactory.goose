@@ -22,8 +22,15 @@ var PCKeyFactory__sv_SINGLETON: i64 = 0;
 recursive fn PCKeyFactory__sget_SINGLETON() -> i64 { PCKeyFactory__clinit(); return PCKeyFactory__sv_SINGLETON; }
 recursive fn PCKeyFactory__sset_SINGLETON(v: i64) -> i64 { PCKeyFactory__clinit(); if jexc != 0 { return 0; } PCKeyFactory__sv_SINGLETON = v; return v; }
 recursive fn PCKeyFactory__clinit() -> i64 {
-    if jexc != 0 || PCKeyFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PCKeyFactory__sinit == 2 { return jr_noClassDef("PCKeyFactory"); }
+    if PCKeyFactory__sinit != 0 { return 0; }
     PCKeyFactory__sinit = 1;
+    PCKeyFactory__clinitBody();
+    if jexc != 0 { PCKeyFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PCKeyFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PCKeyFactory__new_0(); if jexc != 0 { return 0; } PCKeyFactory__sv_SINGLETON = jv; }

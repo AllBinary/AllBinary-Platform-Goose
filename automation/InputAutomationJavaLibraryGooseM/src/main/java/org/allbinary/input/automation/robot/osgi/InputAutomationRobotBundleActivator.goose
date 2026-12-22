@@ -19,8 +19,15 @@
 // jfield InputAutomationRobotBundleActivator logUtil commonStrings inputRobotInterface serviceFactory
 var InputAutomationRobotBundleActivator__sinit: i64 = 0;
 recursive fn InputAutomationRobotBundleActivator__clinit() -> i64 {
-    if jexc != 0 || InputAutomationRobotBundleActivator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationRobotBundleActivator__sinit == 2 { return jr_noClassDef("InputAutomationRobotBundleActivator"); }
+    if InputAutomationRobotBundleActivator__sinit != 0 { return 0; }
     InputAutomationRobotBundleActivator__sinit = 1;
+    InputAutomationRobotBundleActivator__clinitBody();
+    if jexc != 0 { InputAutomationRobotBundleActivator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationRobotBundleActivator__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

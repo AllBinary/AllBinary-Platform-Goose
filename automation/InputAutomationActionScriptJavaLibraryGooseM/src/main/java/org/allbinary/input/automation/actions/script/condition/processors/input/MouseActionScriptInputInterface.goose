@@ -23,8 +23,15 @@
 // jabstract MouseActionScriptInputInterface log_0
 var MouseActionScriptInputInterface__sinit: i64 = 0;
 recursive fn MouseActionScriptInputInterface__clinit() -> i64 {
-    if jexc != 0 || MouseActionScriptInputInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MouseActionScriptInputInterface__sinit == 2 { return jr_noClassDef("MouseActionScriptInputInterface"); }
+    if MouseActionScriptInputInterface__sinit != 0 { return 0; }
     MouseActionScriptInputInterface__sinit = 1;
+    MouseActionScriptInputInterface__clinitBody();
+    if jexc != 0 { MouseActionScriptInputInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MouseActionScriptInputInterface__clinitBody() -> i64 {
     return 0;
 }
 

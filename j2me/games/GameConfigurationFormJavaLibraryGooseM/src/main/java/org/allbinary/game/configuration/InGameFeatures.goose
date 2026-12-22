@@ -18,8 +18,15 @@
 // jclass InGameFeatures extends Init
 var InGameFeatures__sinit: i64 = 0;
 recursive fn InGameFeatures__clinit() -> i64 {
-    if jexc != 0 || InGameFeatures__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InGameFeatures__sinit == 2 { return jr_noClassDef("InGameFeatures"); }
+    if InGameFeatures__sinit != 0 { return 0; }
     InGameFeatures__sinit = 1;
+    InGameFeatures__clinitBody();
+    if jexc != 0 { InGameFeatures__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InGameFeatures__clinitBody() -> i64 {
     Init__clinit();
     if jexc != 0 { return 0; }
     return 0;

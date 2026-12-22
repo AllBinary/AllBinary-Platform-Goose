@@ -19,8 +19,15 @@
 // jfield HighScores orderedHighScoresList name heading columnOneHeading columnTwoHeading
 var HighScores__sinit: i64 = 0;
 recursive fn HighScores__clinit() -> i64 {
-    if jexc != 0 || HighScores__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScores__sinit == 2 { return jr_noClassDef("HighScores"); }
+    if HighScores__sinit != 0 { return 0; }
     HighScores__sinit = 1;
+    HighScores__clinitBody();
+    if jexc != 0 { HighScores__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScores__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

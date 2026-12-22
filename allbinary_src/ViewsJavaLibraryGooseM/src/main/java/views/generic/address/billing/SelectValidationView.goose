@@ -18,8 +18,15 @@
 // jclass SelectValidationView extends BillingAddressView implements ValidationComponentInterface
 var SelectValidationView__sinit: i64 = 0;
 recursive fn SelectValidationView__clinit() -> i64 {
-    if jexc != 0 || SelectValidationView__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SelectValidationView__sinit == 2 { return jr_noClassDef("SelectValidationView"); }
+    if SelectValidationView__sinit != 0 { return 0; }
     SelectValidationView__sinit = 1;
+    SelectValidationView__clinitBody();
+    if jexc != 0 { SelectValidationView__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SelectValidationView__clinitBody() -> i64 {
     BillingAddressView__clinit();
     if jexc != 0 { return 0; }
     return 0;

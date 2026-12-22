@@ -8,8 +8,15 @@ var FontDebugBase__sv_instanceBase: i64 = 0;
 recursive fn FontDebugBase__sget_instanceBase() -> i64 { FontDebugBase__clinit(); return FontDebugBase__sv_instanceBase; }
 recursive fn FontDebugBase__sset_instanceBase(v: i64) -> i64 { FontDebugBase__clinit(); if jexc != 0 { return 0; } FontDebugBase__sv_instanceBase = v; return v; }
 recursive fn FontDebugBase__clinit() -> i64 {
-    if jexc != 0 || FontDebugBase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FontDebugBase__sinit == 2 { return jr_noClassDef("FontDebugBase"); }
+    if FontDebugBase__sinit != 0 { return 0; }
     FontDebugBase__sinit = 1;
+    FontDebugBase__clinitBody();
+    if jexc != 0 { FontDebugBase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FontDebugBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = FontDebugBase__new_0(); if jexc != 0 { return 0; } FontDebugBase__sv_instanceBase = jv; }

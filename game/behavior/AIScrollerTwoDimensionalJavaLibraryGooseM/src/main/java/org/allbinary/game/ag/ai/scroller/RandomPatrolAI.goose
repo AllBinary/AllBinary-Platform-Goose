@@ -19,8 +19,15 @@
 // jfield RandomPatrolAI changedDirection
 var RandomPatrolAI__sinit: i64 = 0;
 recursive fn RandomPatrolAI__clinit() -> i64 {
-    if jexc != 0 || RandomPatrolAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RandomPatrolAI__sinit == 2 { return jr_noClassDef("RandomPatrolAI"); }
+    if RandomPatrolAI__sinit != 0 { return 0; }
     RandomPatrolAI__sinit = 1;
+    RandomPatrolAI__clinitBody();
+    if jexc != 0 { RandomPatrolAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RandomPatrolAI__clinitBody() -> i64 {
     BasePatrolAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

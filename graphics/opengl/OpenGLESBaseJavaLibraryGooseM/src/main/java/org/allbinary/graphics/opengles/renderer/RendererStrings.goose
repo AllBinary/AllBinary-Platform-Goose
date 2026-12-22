@@ -22,8 +22,15 @@ var RendererStrings__sv_instance: i64 = 0;
 recursive fn RendererStrings__sget_instance() -> i64 { RendererStrings__clinit(); return RendererStrings__sv_instance; }
 recursive fn RendererStrings__sset_instance(v: i64) -> i64 { RendererStrings__clinit(); if jexc != 0 { return 0; } RendererStrings__sv_instance = v; return v; }
 recursive fn RendererStrings__clinit() -> i64 {
-    if jexc != 0 || RendererStrings__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RendererStrings__sinit == 2 { return jr_noClassDef("RendererStrings"); }
+    if RendererStrings__sinit != 0 { return 0; }
     RendererStrings__sinit = 1;
+    RendererStrings__clinitBody();
+    if jexc != 0 { RendererStrings__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RendererStrings__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = RendererStrings__new_0(); if jexc != 0 { return 0; } RendererStrings__sv_instance = jv; }

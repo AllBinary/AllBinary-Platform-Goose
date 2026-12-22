@@ -18,8 +18,15 @@
 // jclass StopAtEdgeAI extends BasicAI
 var StopAtEdgeAI__sinit: i64 = 0;
 recursive fn StopAtEdgeAI__clinit() -> i64 {
-    if jexc != 0 || StopAtEdgeAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StopAtEdgeAI__sinit == 2 { return jr_noClassDef("StopAtEdgeAI"); }
+    if StopAtEdgeAI__sinit != 0 { return 0; }
     StopAtEdgeAI__sinit = 1;
+    StopAtEdgeAI__clinitBody();
+    if jexc != 0 { StopAtEdgeAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StopAtEdgeAI__clinitBody() -> i64 {
     BasicAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

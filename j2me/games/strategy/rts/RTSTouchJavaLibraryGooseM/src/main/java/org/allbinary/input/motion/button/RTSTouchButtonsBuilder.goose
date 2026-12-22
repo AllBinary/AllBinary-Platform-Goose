@@ -19,8 +19,15 @@
 // jfield RTSTouchButtonsBuilder logUtil
 var RTSTouchButtonsBuilder__sinit: i64 = 0;
 recursive fn RTSTouchButtonsBuilder__clinit() -> i64 {
-    if jexc != 0 || RTSTouchButtonsBuilder__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RTSTouchButtonsBuilder__sinit == 2 { return jr_noClassDef("RTSTouchButtonsBuilder"); }
+    if RTSTouchButtonsBuilder__sinit != 0 { return 0; }
     RTSTouchButtonsBuilder__sinit = 1;
+    RTSTouchButtonsBuilder__clinitBody();
+    if jexc != 0 { RTSTouchButtonsBuilder__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RTSTouchButtonsBuilder__clinitBody() -> i64 {
     BaseTouchInput__clinit();
     if jexc != 0 { return 0; }
     return 0;

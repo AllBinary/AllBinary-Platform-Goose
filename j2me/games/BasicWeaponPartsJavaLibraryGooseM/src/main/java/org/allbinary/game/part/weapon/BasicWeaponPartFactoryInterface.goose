@@ -19,8 +19,15 @@
 // jabstract BasicWeaponPartFactoryInterface getInstance_0
 var BasicWeaponPartFactoryInterface__sinit: i64 = 0;
 recursive fn BasicWeaponPartFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || BasicWeaponPartFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicWeaponPartFactoryInterface__sinit == 2 { return jr_noClassDef("BasicWeaponPartFactoryInterface"); }
+    if BasicWeaponPartFactoryInterface__sinit != 0 { return 0; }
     BasicWeaponPartFactoryInterface__sinit = 1;
+    BasicWeaponPartFactoryInterface__clinitBody();
+    if jexc != 0 { BasicWeaponPartFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicWeaponPartFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

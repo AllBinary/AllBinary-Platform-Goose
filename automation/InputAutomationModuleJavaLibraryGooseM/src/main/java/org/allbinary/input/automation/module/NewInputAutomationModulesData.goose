@@ -21,8 +21,15 @@ var NewInputAutomationModulesData__sv_NAME: i64 = 0;
 recursive fn NewInputAutomationModulesData__sget_NAME() -> i64 { NewInputAutomationModulesData__clinit(); return NewInputAutomationModulesData__sv_NAME; }
 recursive fn NewInputAutomationModulesData__sset_NAME(v: i64) -> i64 { NewInputAutomationModulesData__clinit(); if jexc != 0 { return 0; } NewInputAutomationModulesData__sv_NAME = v; return v; }
 recursive fn NewInputAutomationModulesData__clinit() -> i64 {
-    if jexc != 0 || NewInputAutomationModulesData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NewInputAutomationModulesData__sinit == 2 { return jr_noClassDef("NewInputAutomationModulesData"); }
+    if NewInputAutomationModulesData__sinit != 0 { return 0; }
     NewInputAutomationModulesData__sinit = 1;
+    NewInputAutomationModulesData__clinitBody();
+    if jexc != 0 { NewInputAutomationModulesData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NewInputAutomationModulesData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     NewInputAutomationModulesData__sv_NAME = jr_str("NEW_INPUT_AUTOMATION_MODULES");

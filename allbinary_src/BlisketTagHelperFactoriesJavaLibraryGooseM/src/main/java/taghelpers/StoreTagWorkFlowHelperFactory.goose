@@ -19,8 +19,15 @@
 // jfield StoreTagWorkFlowHelperFactory logUtil
 var StoreTagWorkFlowHelperFactory__sinit: i64 = 0;
 recursive fn StoreTagWorkFlowHelperFactory__clinit() -> i64 {
-    if jexc != 0 || StoreTagWorkFlowHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreTagWorkFlowHelperFactory__sinit == 2 { return jr_noClassDef("StoreTagWorkFlowHelperFactory"); }
+    if StoreTagWorkFlowHelperFactory__sinit != 0 { return 0; }
     StoreTagWorkFlowHelperFactory__sinit = 1;
+    StoreTagWorkFlowHelperFactory__clinitBody();
+    if jexc != 0 { StoreTagWorkFlowHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreTagWorkFlowHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

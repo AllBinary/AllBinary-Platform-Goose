@@ -19,8 +19,15 @@
 // jfield TileLayerPositionIntoViewPosition tiledLayer
 var TileLayerPositionIntoViewPosition__sinit: i64 = 0;
 recursive fn TileLayerPositionIntoViewPosition__clinit() -> i64 {
-    if jexc != 0 || TileLayerPositionIntoViewPosition__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TileLayerPositionIntoViewPosition__sinit == 2 { return jr_noClassDef("TileLayerPositionIntoViewPosition"); }
+    if TileLayerPositionIntoViewPosition__sinit != 0 { return 0; }
     TileLayerPositionIntoViewPosition__sinit = 1;
+    TileLayerPositionIntoViewPosition__clinitBody();
+    if jexc != 0 { TileLayerPositionIntoViewPosition__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TileLayerPositionIntoViewPosition__clinitBody() -> i64 {
     ViewPosition__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield MapSelectionGameInputProcessor logUtil gameCanvas raceTrackGeographicMapInterfaceFactoryInterface preGameSelectorPaintable inputTimeHelper playerGameInput lockedIndex abRunnable
 var MapSelectionGameInputProcessor__sinit: i64 = 0;
 recursive fn MapSelectionGameInputProcessor__clinit() -> i64 {
-    if jexc != 0 || MapSelectionGameInputProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MapSelectionGameInputProcessor__sinit == 2 { return jr_noClassDef("MapSelectionGameInputProcessor"); }
+    if MapSelectionGameInputProcessor__sinit != 0 { return 0; }
     MapSelectionGameInputProcessor__sinit = 1;
+    MapSelectionGameInputProcessor__clinitBody();
+    if jexc != 0 { MapSelectionGameInputProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MapSelectionGameInputProcessor__clinitBody() -> i64 {
     Processor__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -73,21 +80,21 @@ recursive fn MapSelectionGameInputProcessor__m_onInput_1__pO(this: i64, p_list: 
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N86111 = true;
+            var jfirst_N86133 = true;
             loop {
-                if !jfirst_N86111 {
+                if !jfirst_N86133 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N86111 = false;
+                jfirst_N86133 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_anyType: i64 = jm_get_1__hI(l_list, l_index);
             if jexc != 0 { break; }
             var l_key: i64 = GameKeyEventUtil__s_getKey_1__hO(l_anyType);
             if jexc != 0 { break; }
             if jt(jb(((jt(jb(l_key == Canvas__sget_LEFT())) || jt(jb(l_key == Canvas__sget_RIGHT()))) || jt(jb(l_key == Canvas__sget_UP()))) || jt(jb(l_key == Canvas__sget_DOWN())))) {
-                let jcond_N86742: i64 = jm_isTimeTNT_0(MapSelectionGameInputProcessor__uget_inputTimeHelper(this));
+                let jcond_N86764: i64 = jm_isTimeTNT_0(MapSelectionGameInputProcessor__uget_inputTimeHelper(this));
                 if jexc != 0 { break; }
-                if jt(jcond_N86742) {
+                if jt(jcond_N86764) {
                     jm_add_1__hO(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
                     if jexc != 0 { break; }
                     jm_processInputKey_1__hI(jm_getPreGameSelectionForm_0(MapSelectionGameInputProcessor__uget_preGameSelectorPaintable(this)), l_key);
@@ -97,12 +104,12 @@ recursive fn MapSelectionGameInputProcessor__m_onInput_1__pO(this: i64, p_list: 
             } else if jt(jb(l_key == Canvas__sget_KEY_NUM0())) {
                 var l_selectedIndex: i64 = jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(MapSelectionGameInputProcessor__uget_preGameSelectorPaintable(this)));
                 if jexc != 0 { break; }
-                let jcond_N86491: i64 = jb(jt(jb(l_selectedIndex < MapSelectionGameInputProcessor__uget_lockedIndex(this))) || jt(jnot(jm_isLocked_0(LockedUtil__s_getInstance_0()))));
+                let jcond_N86513: i64 = jb(jt(jb(l_selectedIndex < MapSelectionGameInputProcessor__uget_lockedIndex(this))) || jt(jnot(jm_isLocked_0(LockedUtil__s_getInstance_0()))));
                 if jexc != 0 { break; }
-                if jt(jcond_N86491) {
-                    let jcond_N86608: i64 = jnot(jm_isRunning_0(MapSelectionGameInputProcessor__uget_abRunnable(this)));
+                if jt(jcond_N86513) {
+                    let jcond_N86630: i64 = jnot(jm_isRunning_0(MapSelectionGameInputProcessor__uget_abRunnable(this)));
                     if jexc != 0 { break; }
-                    if jt(jcond_N86608) {
+                    if jt(jcond_N86630) {
                         jm_setRunning_1__hZ(MapSelectionGameInputProcessor__uget_abRunnable(this), 1);
                         if jexc != 0 { break; }
                         jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(this));
@@ -146,8 +153,15 @@ recursive fn MapSelectionGameInputProcessor__m_getPlayerGameInput_0(this: i64) -
 // jouter MapSelectionRunnable MapSelectionGameInputProcessor
 var MapSelectionRunnable__sinit: i64 = 0;
 recursive fn MapSelectionRunnable__clinit() -> i64 {
-    if jexc != 0 || MapSelectionRunnable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MapSelectionRunnable__sinit == 2 { return jr_noClassDef("MapSelectionRunnable"); }
+    if MapSelectionRunnable__sinit != 0 { return 0; }
     MapSelectionRunnable__sinit = 1;
+    MapSelectionRunnable__clinitBody();
+    if jexc != 0 { MapSelectionRunnable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MapSelectionRunnable__clinitBody() -> i64 {
     ABRunnable__clinit();
     if jexc != 0 { return 0; }
     return 0;

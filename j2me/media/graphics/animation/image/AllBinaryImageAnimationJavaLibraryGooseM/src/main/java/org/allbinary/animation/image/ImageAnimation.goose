@@ -19,8 +19,15 @@
 // jfield ImageAnimation image anchor
 var ImageAnimation__sinit: i64 = 0;
 recursive fn ImageAnimation__clinit() -> i64 {
-    if jexc != 0 || ImageAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageAnimation__sinit == 2 { return jr_noClassDef("ImageAnimation"); }
+    if ImageAnimation__sinit != 0 { return 0; }
     ImageAnimation__sinit = 1;
+    ImageAnimation__clinitBody();
+    if jexc != 0 { ImageAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageAnimation__clinitBody() -> i64 {
     IndexedAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

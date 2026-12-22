@@ -19,8 +19,15 @@
 // jfield HealthBar animationInterface healthInterface allbinaryLayer
 var HealthBar__sinit: i64 = 0;
 recursive fn HealthBar__clinit() -> i64 {
-    if jexc != 0 || HealthBar__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HealthBar__sinit == 2 { return jr_noClassDef("HealthBar"); }
+    if HealthBar__sinit != 0 { return 0; }
     HealthBar__sinit = 1;
+    HealthBar__clinitBody();
+    if jexc != 0 { HealthBar__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HealthBar__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

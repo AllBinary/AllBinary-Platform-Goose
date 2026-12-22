@@ -22,8 +22,15 @@ var InputProcessorFactory__sv_instance: i64 = 0;
 recursive fn InputProcessorFactory__sget_instance() -> i64 { InputProcessorFactory__clinit(); return InputProcessorFactory__sv_instance; }
 recursive fn InputProcessorFactory__sset_instance(v: i64) -> i64 { InputProcessorFactory__clinit(); if jexc != 0 { return 0; } InputProcessorFactory__sv_instance = v; return v; }
 recursive fn InputProcessorFactory__clinit() -> i64 {
-    if jexc != 0 || InputProcessorFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputProcessorFactory__sinit == 2 { return jr_noClassDef("InputProcessorFactory"); }
+    if InputProcessorFactory__sinit != 0 { return 0; }
     InputProcessorFactory__sinit = 1;
+    InputProcessorFactory__clinitBody();
+    if jexc != 0 { InputProcessorFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputProcessorFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = InputProcessorFactory__new_0(); if jexc != 0 { return 0; } InputProcessorFactory__sv_instance = jv; }

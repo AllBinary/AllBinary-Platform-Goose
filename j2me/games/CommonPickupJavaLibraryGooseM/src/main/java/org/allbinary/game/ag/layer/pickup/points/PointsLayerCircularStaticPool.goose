@@ -18,8 +18,15 @@
 // jclass PointsLayerCircularStaticPool extends AllBinaryLayerCircularPool
 var PointsLayerCircularStaticPool__sinit: i64 = 0;
 recursive fn PointsLayerCircularStaticPool__clinit() -> i64 {
-    if jexc != 0 || PointsLayerCircularStaticPool__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PointsLayerCircularStaticPool__sinit == 2 { return jr_noClassDef("PointsLayerCircularStaticPool"); }
+    if PointsLayerCircularStaticPool__sinit != 0 { return 0; }
     PointsLayerCircularStaticPool__sinit = 1;
+    PointsLayerCircularStaticPool__clinitBody();
+    if jexc != 0 { PointsLayerCircularStaticPool__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PointsLayerCircularStaticPool__clinitBody() -> i64 {
     AllBinaryLayerCircularPool__clinit();
     if jexc != 0 { return 0; }
     return 0;

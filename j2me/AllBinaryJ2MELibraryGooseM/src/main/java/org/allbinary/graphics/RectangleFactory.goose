@@ -24,8 +24,15 @@ var RectangleFactory__sv_ARRAY_OF_ARRAYS: i64 = 0;
 recursive fn RectangleFactory__sget_ARRAY_OF_ARRAYS() -> i64 { RectangleFactory__clinit(); return RectangleFactory__sv_ARRAY_OF_ARRAYS; }
 recursive fn RectangleFactory__sset_ARRAY_OF_ARRAYS(v: i64) -> i64 { RectangleFactory__clinit(); if jexc != 0 { return 0; } RectangleFactory__sv_ARRAY_OF_ARRAYS = v; return v; }
 recursive fn RectangleFactory__clinit() -> i64 {
-    if jexc != 0 || RectangleFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RectangleFactory__sinit == 2 { return jr_noClassDef("RectangleFactory"); }
+    if RectangleFactory__sinit != 0 { return 0; }
     RectangleFactory__sinit = 1;
+    RectangleFactory__clinitBody();
+    if jexc != 0 { RectangleFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RectangleFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0); if jexc != 0 { return 0; } RectangleFactory__sv_SINGLETON = jv; }

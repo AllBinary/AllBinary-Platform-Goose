@@ -20,8 +20,15 @@
 // jabstract PaintableInterface paintThreed_1
 var PaintableInterface__sinit: i64 = 0;
 recursive fn PaintableInterface__clinit() -> i64 {
-    if jexc != 0 || PaintableInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PaintableInterface__sinit == 2 { return jr_noClassDef("PaintableInterface"); }
+    if PaintableInterface__sinit != 0 { return 0; }
     PaintableInterface__sinit = 1;
+    PaintableInterface__clinitBody();
+    if jexc != 0 { PaintableInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PaintableInterface__clinitBody() -> i64 {
     return 0;
 }
 

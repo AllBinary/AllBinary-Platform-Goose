@@ -22,8 +22,15 @@ var PrimitiveLongSingleton__sv_instance: i64 = 0;
 recursive fn PrimitiveLongSingleton__sget_instance() -> i64 { PrimitiveLongSingleton__clinit(); return PrimitiveLongSingleton__sv_instance; }
 recursive fn PrimitiveLongSingleton__sset_instance(v: i64) -> i64 { PrimitiveLongSingleton__clinit(); if jexc != 0 { return 0; } PrimitiveLongSingleton__sv_instance = v; return v; }
 recursive fn PrimitiveLongSingleton__clinit() -> i64 {
-    if jexc != 0 || PrimitiveLongSingleton__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PrimitiveLongSingleton__sinit == 2 { return jr_noClassDef("PrimitiveLongSingleton"); }
+    if PrimitiveLongSingleton__sinit != 0 { return 0; }
     PrimitiveLongSingleton__sinit = 1;
+    PrimitiveLongSingleton__clinitBody();
+    if jexc != 0 { PrimitiveLongSingleton__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PrimitiveLongSingleton__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = PrimitiveLongSingleton__new_0(); if jexc != 0 { return 0; } PrimitiveLongSingleton__sv_instance = jv; }

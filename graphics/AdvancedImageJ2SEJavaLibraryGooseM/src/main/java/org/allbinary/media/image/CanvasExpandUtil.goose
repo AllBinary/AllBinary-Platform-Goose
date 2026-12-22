@@ -22,8 +22,15 @@ var CanvasExpandUtil__sv_instance: i64 = 0;
 recursive fn CanvasExpandUtil__sget_instance() -> i64 { CanvasExpandUtil__clinit(); return CanvasExpandUtil__sv_instance; }
 recursive fn CanvasExpandUtil__sset_instance(v: i64) -> i64 { CanvasExpandUtil__clinit(); if jexc != 0 { return 0; } CanvasExpandUtil__sv_instance = v; return v; }
 recursive fn CanvasExpandUtil__clinit() -> i64 {
-    if jexc != 0 || CanvasExpandUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CanvasExpandUtil__sinit == 2 { return jr_noClassDef("CanvasExpandUtil"); }
+    if CanvasExpandUtil__sinit != 0 { return 0; }
     CanvasExpandUtil__sinit = 1;
+    CanvasExpandUtil__clinitBody();
+    if jexc != 0 { CanvasExpandUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CanvasExpandUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CanvasExpandUtil__new_0(); if jexc != 0 { return 0; } CanvasExpandUtil__sv_instance = jv; }

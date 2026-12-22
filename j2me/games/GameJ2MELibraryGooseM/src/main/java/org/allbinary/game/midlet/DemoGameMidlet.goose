@@ -18,8 +18,15 @@
 // jclass DemoGameMidlet extends GameMidlet
 var DemoGameMidlet__sinit: i64 = 0;
 recursive fn DemoGameMidlet__clinit() -> i64 {
-    if jexc != 0 || DemoGameMidlet__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DemoGameMidlet__sinit == 2 { return jr_noClassDef("DemoGameMidlet"); }
+    if DemoGameMidlet__sinit != 0 { return 0; }
     DemoGameMidlet__sinit = 1;
+    DemoGameMidlet__clinitBody();
+    if jexc != 0 { DemoGameMidlet__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DemoGameMidlet__clinitBody() -> i64 {
     GameMidlet__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -48,9 +55,9 @@ recursive fn DemoGameMidlet__m_isContinue_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
         var l_hashtable: i64 = jm_getStartStateHashtable_0(this);
         if jexc != 0 { return 0; }
-        let jcond_N84828: i64 = jb(jt(jb(l_hashtable != 0)) && jt(jb(jm_size_0(l_hashtable) > 0)));
+        let jcond_N84856: i64 = jb(jt(jb(l_hashtable != 0)) && jt(jb(jm_size_0(l_hashtable) > 0)));
         if jexc != 0 { return 0; }
-        if jt(jcond_N84828) {
+        if jt(jcond_N84856) {
             return 1;
         } else {
             return 0;

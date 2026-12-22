@@ -19,8 +19,15 @@
 // jfield LurchAI currentRelativeAngle currentSpeed
 var LurchAI__sinit: i64 = 0;
 recursive fn LurchAI__clinit() -> i64 {
-    if jexc != 0 || LurchAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LurchAI__sinit == 2 { return jr_noClassDef("LurchAI"); }
+    if LurchAI__sinit != 0 { return 0; }
     LurchAI__sinit = 1;
+    LurchAI__clinitBody();
+    if jexc != 0 { LurchAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LurchAI__clinitBody() -> i64 {
     BasicAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield AdjustCustomTextAnimation dx dy
 var AdjustCustomTextAnimation__sinit: i64 = 0;
 recursive fn AdjustCustomTextAnimation__clinit() -> i64 {
-    if jexc != 0 || AdjustCustomTextAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AdjustCustomTextAnimation__sinit == 2 { return jr_noClassDef("AdjustCustomTextAnimation"); }
+    if AdjustCustomTextAnimation__sinit != 0 { return 0; }
     AdjustCustomTextAnimation__sinit = 1;
+    AdjustCustomTextAnimation__clinitBody();
+    if jexc != 0 { AdjustCustomTextAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AdjustCustomTextAnimation__clinitBody() -> i64 {
     CustomTextAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

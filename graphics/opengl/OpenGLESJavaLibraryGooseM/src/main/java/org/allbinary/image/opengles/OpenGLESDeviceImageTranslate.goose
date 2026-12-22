@@ -19,8 +19,15 @@
 // jfield OpenGLESDeviceImageTranslate translateX translateY translateX2 translateY2
 var OpenGLESDeviceImageTranslate__sinit: i64 = 0;
 recursive fn OpenGLESDeviceImageTranslate__clinit() -> i64 {
-    if jexc != 0 || OpenGLESDeviceImageTranslate__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLESDeviceImageTranslate__sinit == 2 { return jr_noClassDef("OpenGLESDeviceImageTranslate"); }
+    if OpenGLESDeviceImageTranslate__sinit != 0 { return 0; }
     OpenGLESDeviceImageTranslate__sinit = 1;
+    OpenGLESDeviceImageTranslate__clinitBody();
+    if jexc != 0 { OpenGLESDeviceImageTranslate__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLESDeviceImageTranslate__clinitBody() -> i64 {
     OpenGLESImageTranslate__clinit();
     if jexc != 0 { return 0; }
     return 0;

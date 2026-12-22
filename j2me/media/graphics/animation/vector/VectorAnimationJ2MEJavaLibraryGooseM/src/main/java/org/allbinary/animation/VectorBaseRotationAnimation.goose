@@ -19,8 +19,15 @@
 // jfield VectorBaseRotationAnimation currentPoints
 var VectorBaseRotationAnimation__sinit: i64 = 0;
 recursive fn VectorBaseRotationAnimation__clinit() -> i64 {
-    if jexc != 0 || VectorBaseRotationAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if VectorBaseRotationAnimation__sinit == 2 { return jr_noClassDef("VectorBaseRotationAnimation"); }
+    if VectorBaseRotationAnimation__sinit != 0 { return 0; }
     VectorBaseRotationAnimation__sinit = 1;
+    VectorBaseRotationAnimation__clinitBody();
+    if jexc != 0 { VectorBaseRotationAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn VectorBaseRotationAnimation__clinitBody() -> i64 {
     RotationAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

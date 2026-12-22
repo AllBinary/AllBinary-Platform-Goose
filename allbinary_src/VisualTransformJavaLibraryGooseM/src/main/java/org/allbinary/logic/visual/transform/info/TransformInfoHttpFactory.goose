@@ -18,8 +18,15 @@
 // jclass TransformInfoHttpFactory extends Object
 var TransformInfoHttpFactory__sinit: i64 = 0;
 recursive fn TransformInfoHttpFactory__clinit() -> i64 {
-    if jexc != 0 || TransformInfoHttpFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformInfoHttpFactory__sinit == 2 { return jr_noClassDef("TransformInfoHttpFactory"); }
+    if TransformInfoHttpFactory__sinit != 0 { return 0; }
     TransformInfoHttpFactory__sinit = 1;
+    TransformInfoHttpFactory__clinitBody();
+    if jexc != 0 { TransformInfoHttpFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformInfoHttpFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

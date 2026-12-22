@@ -18,8 +18,15 @@
 // jclass GeologicalGeographicMapCellPositionFactoryInitVisitor extends Object implements GeographicMapCellPositionFactoryInitVisitorInterface
 var GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit: i64 = 0;
 recursive fn GeologicalGeographicMapCellPositionFactoryInitVisitor__clinit() -> i64 {
-    if jexc != 0 || GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit == 2 { return jr_noClassDef("GeologicalGeographicMapCellPositionFactoryInitVisitor"); }
+    if GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit != 0 { return 0; }
     GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit = 1;
+    GeologicalGeographicMapCellPositionFactoryInitVisitor__clinitBody();
+    if jexc != 0 { GeologicalGeographicMapCellPositionFactoryInitVisitor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GeologicalGeographicMapCellPositionFactoryInitVisitor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

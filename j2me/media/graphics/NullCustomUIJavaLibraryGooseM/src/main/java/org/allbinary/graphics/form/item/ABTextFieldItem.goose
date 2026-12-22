@@ -5,8 +5,15 @@
 // jfield ABTextFieldItem font
 var ABTextFieldItem__sinit: i64 = 0;
 recursive fn ABTextFieldItem__clinit() -> i64 {
-    if jexc != 0 || ABTextFieldItem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ABTextFieldItem__sinit == 2 { return jr_noClassDef("ABTextFieldItem"); }
+    if ABTextFieldItem__sinit != 0 { return 0; }
     ABTextFieldItem__sinit = 1;
+    ABTextFieldItem__clinitBody();
+    if jexc != 0 { ABTextFieldItem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ABTextFieldItem__clinitBody() -> i64 {
     ABTextItem__clinit();
     if jexc != 0 { return 0; }
     return 0;

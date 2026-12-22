@@ -19,8 +19,15 @@
 // jfield ImageComparisonSearchWorker logUtil commonStrings imageComparisonInfoVector index running imageSearchConstraintsInterface
 var ImageComparisonSearchWorker__sinit: i64 = 0;
 recursive fn ImageComparisonSearchWorker__clinit() -> i64 {
-    if jexc != 0 || ImageComparisonSearchWorker__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageComparisonSearchWorker__sinit == 2 { return jr_noClassDef("ImageComparisonSearchWorker"); }
+    if ImageComparisonSearchWorker__sinit != 0 { return 0; }
     ImageComparisonSearchWorker__sinit = 1;
+    ImageComparisonSearchWorker__clinitBody();
+    if jexc != 0 { ImageComparisonSearchWorker__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageComparisonSearchWorker__clinitBody() -> i64 {
     BasicEventHandler__clinit();
     if jexc != 0 { return 0; }
     return 0;

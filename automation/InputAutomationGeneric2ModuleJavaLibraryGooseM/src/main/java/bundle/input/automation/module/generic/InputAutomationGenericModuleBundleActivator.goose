@@ -18,8 +18,15 @@
 // jclass InputAutomationGenericModuleBundleActivator extends InputAutomationModuleBundleActivator
 var InputAutomationGenericModuleBundleActivator__sinit: i64 = 0;
 recursive fn InputAutomationGenericModuleBundleActivator__clinit() -> i64 {
-    if jexc != 0 || InputAutomationGenericModuleBundleActivator__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationGenericModuleBundleActivator__sinit == 2 { return jr_noClassDef("InputAutomationGenericModuleBundleActivator"); }
+    if InputAutomationGenericModuleBundleActivator__sinit != 0 { return 0; }
     InputAutomationGenericModuleBundleActivator__sinit = 1;
+    InputAutomationGenericModuleBundleActivator__clinitBody();
+    if jexc != 0 { InputAutomationGenericModuleBundleActivator__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationGenericModuleBundleActivator__clinitBody() -> i64 {
     InputAutomationModuleBundleActivator__clinit();
     if jexc != 0 { return 0; }
     return 0;

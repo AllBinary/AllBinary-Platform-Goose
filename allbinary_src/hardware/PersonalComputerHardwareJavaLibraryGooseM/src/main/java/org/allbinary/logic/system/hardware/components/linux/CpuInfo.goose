@@ -73,8 +73,15 @@ var CpuInfo__sv_BOGOMIPS: i64 = 0;
 recursive fn CpuInfo__sget_BOGOMIPS() -> i64 { CpuInfo__clinit(); return CpuInfo__sv_BOGOMIPS; }
 recursive fn CpuInfo__sset_BOGOMIPS(v: i64) -> i64 { CpuInfo__clinit(); if jexc != 0 { return 0; } CpuInfo__sv_BOGOMIPS = v; return v; }
 recursive fn CpuInfo__clinit() -> i64 {
-    if jexc != 0 || CpuInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CpuInfo__sinit == 2 { return jr_noClassDef("CpuInfo"); }
+    if CpuInfo__sinit != 0 { return 0; }
     CpuInfo__sinit = 1;
+    CpuInfo__clinitBody();
+    if jexc != 0 { CpuInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CpuInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = CpuInfo__new_1(jr_str("processor")); if jexc != 0 { return 0; } CpuInfo__sv_PROCESSOR = jv; }

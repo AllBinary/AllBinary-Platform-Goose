@@ -21,8 +21,15 @@ var ShaderManagerFactory__sv_instance: i64 = 0;
 recursive fn ShaderManagerFactory__sget_instance() -> i64 { ShaderManagerFactory__clinit(); return ShaderManagerFactory__sv_instance; }
 recursive fn ShaderManagerFactory__sset_instance(v: i64) -> i64 { ShaderManagerFactory__clinit(); if jexc != 0 { return 0; } ShaderManagerFactory__sv_instance = v; return v; }
 recursive fn ShaderManagerFactory__clinit() -> i64 {
-    if jexc != 0 || ShaderManagerFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShaderManagerFactory__sinit == 2 { return jr_noClassDef("ShaderManagerFactory"); }
+    if ShaderManagerFactory__sinit != 0 { return 0; }
     ShaderManagerFactory__sinit = 1;
+    ShaderManagerFactory__clinitBody();
+    if jexc != 0 { ShaderManagerFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShaderManagerFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = ShaderManagerFactory__new_0(); if jexc != 0 { return 0; } ShaderManagerFactory__sv_instance = jv; }

@@ -22,8 +22,15 @@ var Feature__sv_hashtable: i64 = 0;
 recursive fn Feature__sget_hashtable() -> i64 { Feature__clinit(); return Feature__sv_hashtable; }
 recursive fn Feature__sset_hashtable(v: i64) -> i64 { Feature__clinit(); if jexc != 0 { return 0; } Feature__sv_hashtable = v; return v; }
 recursive fn Feature__clinit() -> i64 {
-    if jexc != 0 || Feature__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if Feature__sinit == 2 { return jr_noClassDef("Feature"); }
+    if Feature__sinit != 0 { return 0; }
     Feature__sinit = 1;
+    Feature__clinitBody();
+    if jexc != 0 { Feature__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn Feature__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } Feature__sv_hashtable = jv; }

@@ -18,8 +18,15 @@
 // jclass ProfileActionScriptOutputFactory extends Object
 var ProfileActionScriptOutputFactory__sinit: i64 = 0;
 recursive fn ProfileActionScriptOutputFactory__clinit() -> i64 {
-    if jexc != 0 || ProfileActionScriptOutputFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ProfileActionScriptOutputFactory__sinit == 2 { return jr_noClassDef("ProfileActionScriptOutputFactory"); }
+    if ProfileActionScriptOutputFactory__sinit != 0 { return 0; }
     ProfileActionScriptOutputFactory__sinit = 1;
+    ProfileActionScriptOutputFactory__clinitBody();
+    if jexc != 0 { ProfileActionScriptOutputFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ProfileActionScriptOutputFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

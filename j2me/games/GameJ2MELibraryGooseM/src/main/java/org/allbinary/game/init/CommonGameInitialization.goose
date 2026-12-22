@@ -19,8 +19,15 @@
 // jfield CommonGameInitialization commonStrings
 var CommonGameInitialization__sinit: i64 = 0;
 recursive fn CommonGameInitialization__clinit() -> i64 {
-    if jexc != 0 || CommonGameInitialization__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CommonGameInitialization__sinit == 2 { return jr_noClassDef("CommonGameInitialization"); }
+    if CommonGameInitialization__sinit != 0 { return 0; }
     CommonGameInitialization__sinit = 1;
+    CommonGameInitialization__clinitBody();
+    if jexc != 0 { CommonGameInitialization__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CommonGameInitialization__clinitBody() -> i64 {
     BaseGameInitialization__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -57,9 +64,9 @@ recursive fn CommonGameInitialization__m_init_3__pOOI(this: i64, p_abeClientInfo
         if jexc != 0 { return 0; }
         var l_resourceLoadingLevelFactory: i64 = ResourceLoadingLevelFactory__s_getInstance_0();
         if jexc != 0 { return 0; }
-        let jcond_N80448: i64 = jb(jt(jnot(jm_isGameInitialized_0(this))) && jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))));
+        let jcond_N80470: i64 = jb(jt(jnot(jm_isGameInitialized_0(this))) && jt(jb(l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))));
         if jexc != 0 { return 0; }
-        if jt(jcond_N80448) {
+        if jt(jcond_N80470) {
             jm_setGameInitialized_1__hZ(this, 1);
             if jexc != 0 { return 0; }
             var l_progressCanvas: i64 = ProgressCanvasFactory__s_getInstance_0();

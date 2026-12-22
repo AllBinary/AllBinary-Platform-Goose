@@ -19,8 +19,15 @@
 // jfield UpgradableWideRTSLayerPaintable cost
 var UpgradableWideRTSLayerPaintable__sinit: i64 = 0;
 recursive fn UpgradableWideRTSLayerPaintable__clinit() -> i64 {
-    if jexc != 0 || UpgradableWideRTSLayerPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if UpgradableWideRTSLayerPaintable__sinit == 2 { return jr_noClassDef("UpgradableWideRTSLayerPaintable"); }
+    if UpgradableWideRTSLayerPaintable__sinit != 0 { return 0; }
     UpgradableWideRTSLayerPaintable__sinit = 1;
+    UpgradableWideRTSLayerPaintable__clinitBody();
+    if jexc != 0 { UpgradableWideRTSLayerPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn UpgradableWideRTSLayerPaintable__clinitBody() -> i64 {
     RTSLayerCompositePaintable__clinit();
     if jexc != 0 { return 0; }
     return 0;

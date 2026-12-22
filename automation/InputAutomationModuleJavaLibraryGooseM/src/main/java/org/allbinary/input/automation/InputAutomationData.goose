@@ -24,8 +24,15 @@ var InputAutomationData__sv_INSTALLATION: i64 = 0;
 recursive fn InputAutomationData__sget_INSTALLATION() -> i64 { InputAutomationData__clinit(); return InputAutomationData__sv_INSTALLATION; }
 recursive fn InputAutomationData__sset_INSTALLATION(v: i64) -> i64 { InputAutomationData__clinit(); if jexc != 0 { return 0; } InputAutomationData__sv_INSTALLATION = v; return v; }
 recursive fn InputAutomationData__clinit() -> i64 {
-    if jexc != 0 || InputAutomationData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InputAutomationData__sinit == 2 { return jr_noClassDef("InputAutomationData"); }
+    if InputAutomationData__sinit != 0 { return 0; }
     InputAutomationData__sinit = 1;
+    InputAutomationData__clinitBody();
+    if jexc != 0 { InputAutomationData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InputAutomationData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     InputAutomationData__sv_NAME = jr_str("INPUT_AUTOMATION");

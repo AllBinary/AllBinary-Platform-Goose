@@ -20,8 +20,15 @@
 // jabstract TransformDocumentInterface getDoc_0
 var TransformDocumentInterface__sinit: i64 = 0;
 recursive fn TransformDocumentInterface__clinit() -> i64 {
-    if jexc != 0 || TransformDocumentInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TransformDocumentInterface__sinit == 2 { return jr_noClassDef("TransformDocumentInterface"); }
+    if TransformDocumentInterface__sinit != 0 { return 0; }
     TransformDocumentInterface__sinit = 1;
+    TransformDocumentInterface__clinitBody();
+    if jexc != 0 { TransformDocumentInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TransformDocumentInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -21,8 +21,15 @@
 // jabstract MovementInterface stop_0
 var MovementInterface__sinit: i64 = 0;
 recursive fn MovementInterface__clinit() -> i64 {
-    if jexc != 0 || MovementInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MovementInterface__sinit == 2 { return jr_noClassDef("MovementInterface"); }
+    if MovementInterface__sinit != 0 { return 0; }
     MovementInterface__sinit = 1;
+    MovementInterface__clinitBody();
+    if jexc != 0 { MovementInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MovementInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -18,8 +18,15 @@
 // jclass ViewTag extends StoreValidationTransformTag
 var ViewTag__sinit: i64 = 0;
 recursive fn ViewTag__clinit() -> i64 {
-    if jexc != 0 || ViewTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ViewTag__sinit == 2 { return jr_noClassDef("ViewTag"); }
+    if ViewTag__sinit != 0 { return 0; }
     ViewTag__sinit = 1;
+    ViewTag__clinitBody();
+    if jexc != 0 { ViewTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ViewTag__clinitBody() -> i64 {
     StoreValidationTransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -49,7 +56,7 @@ recursive fn ViewTag__m_doStartTag_0(this: i64) -> i64 {
             let jcond_N67390: i64 = jb(jm_getCommand_0(this) != 0);
             if jexc != 0 { break; }
             if jt(jcond_N67390) {
-                let jcond_N67423: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
+                let jcond_N67423: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N67423) {
                     jm_setName_1__hS(this, jr_str("Validation Gateway View"));

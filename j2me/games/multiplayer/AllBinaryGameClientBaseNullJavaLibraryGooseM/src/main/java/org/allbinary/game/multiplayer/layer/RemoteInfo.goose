@@ -16,8 +16,15 @@ var RemoteInfo__sv_REMOTE_INFO: i64 = 0;
 recursive fn RemoteInfo__sget_REMOTE_INFO() -> i64 { RemoteInfo__clinit(); return RemoteInfo__sv_REMOTE_INFO; }
 recursive fn RemoteInfo__sset_REMOTE_INFO(v: i64) -> i64 { RemoteInfo__clinit(); if jexc != 0 { return 0; } RemoteInfo__sv_REMOTE_INFO = v; return v; }
 recursive fn RemoteInfo__clinit() -> i64 {
-    if jexc != 0 || RemoteInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RemoteInfo__sinit == 2 { return jr_noClassDef("RemoteInfo"); }
+    if RemoteInfo__sinit != 0 { return 0; }
     RemoteInfo__sinit = 1;
+    RemoteInfo__clinitBody();
+    if jexc != 0 { RemoteInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RemoteInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     RemoteInfo__sv_NEW_PLAYER_ID = 0;

@@ -20,8 +20,15 @@
 // jabstract StoreThemeCategoryInterface getThemes_0
 var StoreThemeCategoryInterface__sinit: i64 = 0;
 recursive fn StoreThemeCategoryInterface__clinit() -> i64 {
-    if jexc != 0 || StoreThemeCategoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if StoreThemeCategoryInterface__sinit == 2 { return jr_noClassDef("StoreThemeCategoryInterface"); }
+    if StoreThemeCategoryInterface__sinit != 0 { return 0; }
     StoreThemeCategoryInterface__sinit = 1;
+    StoreThemeCategoryInterface__clinitBody();
+    if jexc != 0 { StoreThemeCategoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn StoreThemeCategoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -22,8 +22,15 @@ var OpenGLFeatureUtil__sv_instance: i64 = 0;
 recursive fn OpenGLFeatureUtil__sget_instance() -> i64 { OpenGLFeatureUtil__clinit(); return OpenGLFeatureUtil__sv_instance; }
 recursive fn OpenGLFeatureUtil__sset_instance(v: i64) -> i64 { OpenGLFeatureUtil__clinit(); if jexc != 0 { return 0; } OpenGLFeatureUtil__sv_instance = v; return v; }
 recursive fn OpenGLFeatureUtil__clinit() -> i64 {
-    if jexc != 0 || OpenGLFeatureUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLFeatureUtil__sinit == 2 { return jr_noClassDef("OpenGLFeatureUtil"); }
+    if OpenGLFeatureUtil__sinit != 0 { return 0; }
     OpenGLFeatureUtil__sinit = 1;
+    OpenGLFeatureUtil__clinitBody();
+    if jexc != 0 { OpenGLFeatureUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLFeatureUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = OpenGLFeatureUtil__new_0(); if jexc != 0 { return 0; } OpenGLFeatureUtil__sv_instance = jv; }

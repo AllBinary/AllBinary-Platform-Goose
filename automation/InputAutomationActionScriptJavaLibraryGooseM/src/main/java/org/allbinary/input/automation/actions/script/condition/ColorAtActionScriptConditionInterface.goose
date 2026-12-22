@@ -23,8 +23,15 @@
 // jabstract ColorAtActionScriptConditionInterface log_0
 var ColorAtActionScriptConditionInterface__sinit: i64 = 0;
 recursive fn ColorAtActionScriptConditionInterface__clinit() -> i64 {
-    if jexc != 0 || ColorAtActionScriptConditionInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ColorAtActionScriptConditionInterface__sinit == 2 { return jr_noClassDef("ColorAtActionScriptConditionInterface"); }
+    if ColorAtActionScriptConditionInterface__sinit != 0 { return 0; }
     ColorAtActionScriptConditionInterface__sinit = 1;
+    ColorAtActionScriptConditionInterface__clinitBody();
+    if jexc != 0 { ColorAtActionScriptConditionInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ColorAtActionScriptConditionInterface__clinitBody() -> i64 {
     return 0;
 }
 

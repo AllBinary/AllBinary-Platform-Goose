@@ -28,8 +28,15 @@ var GameInputMappingInstructionsCanvas__sv_NAME: i64 = 0;
 recursive fn GameInputMappingInstructionsCanvas__sget_NAME() -> i64 { GameInputMappingInstructionsCanvas__clinit(); return GameInputMappingInstructionsCanvas__sv_NAME; }
 recursive fn GameInputMappingInstructionsCanvas__sset_NAME(v: i64) -> i64 { GameInputMappingInstructionsCanvas__clinit(); if jexc != 0 { return 0; } GameInputMappingInstructionsCanvas__sv_NAME = v; return v; }
 recursive fn GameInputMappingInstructionsCanvas__clinit() -> i64 {
-    if jexc != 0 || GameInputMappingInstructionsCanvas__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GameInputMappingInstructionsCanvas__sinit == 2 { return jr_noClassDef("GameInputMappingInstructionsCanvas"); }
+    if GameInputMappingInstructionsCanvas__sinit != 0 { return 0; }
     GameInputMappingInstructionsCanvas__sinit = 1;
+    GameInputMappingInstructionsCanvas__clinitBody();
+    if jexc != 0 { GameInputMappingInstructionsCanvas__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GameInputMappingInstructionsCanvas__clinitBody() -> i64 {
     GameCommandCanvas__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = Command__new_4(jr_str("Help"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1); if jexc != 0 { return 0; } GameInputMappingInstructionsCanvas__sv_DISPLAY = jv; }

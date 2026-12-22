@@ -19,8 +19,15 @@
 // jfield ImageArrayAnimation imageArray totalFrames circularIndexUtil anchor
 var ImageArrayAnimation__sinit: i64 = 0;
 recursive fn ImageArrayAnimation__clinit() -> i64 {
-    if jexc != 0 || ImageArrayAnimation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ImageArrayAnimation__sinit == 2 { return jr_noClassDef("ImageArrayAnimation"); }
+    if ImageArrayAnimation__sinit != 0 { return 0; }
     ImageArrayAnimation__sinit = 1;
+    ImageArrayAnimation__clinitBody();
+    if jexc != 0 { ImageArrayAnimation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ImageArrayAnimation__clinitBody() -> i64 {
     IndexedAnimation__clinit();
     if jexc != 0 { return 0; }
     return 0;

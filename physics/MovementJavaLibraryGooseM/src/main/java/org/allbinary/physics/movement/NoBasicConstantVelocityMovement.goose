@@ -18,8 +18,15 @@
 // jclass NoBasicConstantVelocityMovement extends BasicConstantVelocityMovement
 var NoBasicConstantVelocityMovement__sinit: i64 = 0;
 recursive fn NoBasicConstantVelocityMovement__clinit() -> i64 {
-    if jexc != 0 || NoBasicConstantVelocityMovement__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoBasicConstantVelocityMovement__sinit == 2 { return jr_noClassDef("NoBasicConstantVelocityMovement"); }
+    if NoBasicConstantVelocityMovement__sinit != 0 { return 0; }
     NoBasicConstantVelocityMovement__sinit = 1;
+    NoBasicConstantVelocityMovement__clinitBody();
+    if jexc != 0 { NoBasicConstantVelocityMovement__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoBasicConstantVelocityMovement__clinitBody() -> i64 {
     BasicConstantVelocityMovement__clinit();
     if jexc != 0 { return 0; }
     return 0;

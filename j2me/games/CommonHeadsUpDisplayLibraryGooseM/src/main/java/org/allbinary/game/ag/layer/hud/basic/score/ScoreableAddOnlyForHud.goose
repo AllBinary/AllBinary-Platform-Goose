@@ -19,8 +19,15 @@
 // jfield ScoreableAddOnlyForHud scoreHudWidget
 var ScoreableAddOnlyForHud__sinit: i64 = 0;
 recursive fn ScoreableAddOnlyForHud__clinit() -> i64 {
-    if jexc != 0 || ScoreableAddOnlyForHud__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ScoreableAddOnlyForHud__sinit == 2 { return jr_noClassDef("ScoreableAddOnlyForHud"); }
+    if ScoreableAddOnlyForHud__sinit != 0 { return 0; }
     ScoreableAddOnlyForHud__sinit = 1;
+    ScoreableAddOnlyForHud__clinitBody();
+    if jexc != 0 { ScoreableAddOnlyForHud__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ScoreableAddOnlyForHud__clinitBody() -> i64 {
     Scoreable__clinit();
     if jexc != 0 { return 0; }
     return 0;

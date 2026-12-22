@@ -19,8 +19,15 @@
 // jfield LogBuffer logUtil logEntryVector
 var LogBuffer__sinit: i64 = 0;
 recursive fn LogBuffer__clinit() -> i64 {
-    if jexc != 0 || LogBuffer__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogBuffer__sinit == 2 { return jr_noClassDef("LogBuffer"); }
+    if LogBuffer__sinit != 0 { return 0; }
     LogBuffer__sinit = 1;
+    LogBuffer__clinitBody();
+    if jexc != 0 { LogBuffer__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogBuffer__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -61,12 +68,12 @@ recursive fn LogBuffer__m_logAll_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N68549 = true;
+            var jfirst_N68571 = true;
             loop {
-                if !jfirst_N68549 {
+                if !jfirst_N68571 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N68549 = false;
+                jfirst_N68571 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             var l_log: i64 = jm_get_1__hI(LogBuffer__uget_logEntryVector(this), l_index);
             if jexc != 0 { break; }

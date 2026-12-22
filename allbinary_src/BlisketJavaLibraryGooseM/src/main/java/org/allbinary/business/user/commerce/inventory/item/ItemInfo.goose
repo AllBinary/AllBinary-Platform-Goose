@@ -19,8 +19,15 @@
 // jfield ItemInfo type view data creationDate lastModified
 var ItemInfo__sinit: i64 = 0;
 recursive fn ItemInfo__clinit() -> i64 {
-    if jexc != 0 || ItemInfo__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ItemInfo__sinit == 2 { return jr_noClassDef("ItemInfo"); }
+    if ItemInfo__sinit != 0 { return 0; }
     ItemInfo__sinit = 1;
+    ItemInfo__clinitBody();
+    if jexc != 0 { ItemInfo__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ItemInfo__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -22,8 +22,15 @@ var AbFileSystem__sv_instance: i64 = 0;
 recursive fn AbFileSystem__sget_instance() -> i64 { AbFileSystem__clinit(); return AbFileSystem__sv_instance; }
 recursive fn AbFileSystem__sset_instance(v: i64) -> i64 { AbFileSystem__clinit(); if jexc != 0 { return 0; } AbFileSystem__sv_instance = v; return v; }
 recursive fn AbFileSystem__clinit() -> i64 {
-    if jexc != 0 || AbFileSystem__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AbFileSystem__sinit == 2 { return jr_noClassDef("AbFileSystem"); }
+    if AbFileSystem__sinit != 0 { return 0; }
     AbFileSystem__sinit = 1;
+    AbFileSystem__clinitBody();
+    if jexc != 0 { AbFileSystem__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AbFileSystem__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AbFileSystem__new_0(); if jexc != 0 { return 0; } AbFileSystem__sv_instance = jv; }

@@ -22,8 +22,15 @@ var SpecialItemsEntityFactory__sv_instance: i64 = 0;
 recursive fn SpecialItemsEntityFactory__sget_instance() -> i64 { SpecialItemsEntityFactory__clinit(); return SpecialItemsEntityFactory__sv_instance; }
 recursive fn SpecialItemsEntityFactory__sset_instance(v: i64) -> i64 { SpecialItemsEntityFactory__clinit(); if jexc != 0 { return 0; } SpecialItemsEntityFactory__sv_instance = v; return v; }
 recursive fn SpecialItemsEntityFactory__clinit() -> i64 {
-    if jexc != 0 || SpecialItemsEntityFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SpecialItemsEntityFactory__sinit == 2 { return jr_noClassDef("SpecialItemsEntityFactory"); }
+    if SpecialItemsEntityFactory__sinit != 0 { return 0; }
     SpecialItemsEntityFactory__sinit = 1;
+    SpecialItemsEntityFactory__clinitBody();
+    if jexc != 0 { SpecialItemsEntityFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SpecialItemsEntityFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = SpecialItemsEntityFactory__new_0(); if jexc != 0 { return 0; } SpecialItemsEntityFactory__sv_instance = jv; }

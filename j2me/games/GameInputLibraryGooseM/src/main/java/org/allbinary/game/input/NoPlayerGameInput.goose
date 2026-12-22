@@ -21,8 +21,15 @@ var NoPlayerGameInput__sv_SINGLETON: i64 = 0;
 recursive fn NoPlayerGameInput__sget_SINGLETON() -> i64 { NoPlayerGameInput__clinit(); return NoPlayerGameInput__sv_SINGLETON; }
 recursive fn NoPlayerGameInput__sset_SINGLETON(v: i64) -> i64 { NoPlayerGameInput__clinit(); if jexc != 0 { return 0; } NoPlayerGameInput__sv_SINGLETON = v; return v; }
 recursive fn NoPlayerGameInput__clinit() -> i64 {
-    if jexc != 0 || NoPlayerGameInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if NoPlayerGameInput__sinit == 2 { return jr_noClassDef("NoPlayerGameInput"); }
+    if NoPlayerGameInput__sinit != 0 { return 0; }
     NoPlayerGameInput__sinit = 1;
+    NoPlayerGameInput__clinitBody();
+    if jexc != 0 { NoPlayerGameInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn NoPlayerGameInput__clinitBody() -> i64 {
     PlayerGameInput__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = NoPlayerGameInput__new_0(); if jexc != 0 { return 0; } NoPlayerGameInput__sv_SINGLETON = jv; }

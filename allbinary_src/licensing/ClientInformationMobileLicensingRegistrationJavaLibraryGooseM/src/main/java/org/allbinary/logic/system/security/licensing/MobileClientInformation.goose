@@ -24,8 +24,15 @@ var MobileClientInformation__sv_ANDROID_DESC: i64 = 0;
 recursive fn MobileClientInformation__sget_ANDROID_DESC() -> i64 { MobileClientInformation__clinit(); return MobileClientInformation__sv_ANDROID_DESC; }
 recursive fn MobileClientInformation__sset_ANDROID_DESC(v: i64) -> i64 { MobileClientInformation__clinit(); if jexc != 0 { return 0; } MobileClientInformation__sv_ANDROID_DESC = v; return v; }
 recursive fn MobileClientInformation__clinit() -> i64 {
-    if jexc != 0 || MobileClientInformation__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MobileClientInformation__sinit == 2 { return jr_noClassDef("MobileClientInformation"); }
+    if MobileClientInformation__sinit != 0 { return 0; }
     MobileClientInformation__sinit = 1;
+    MobileClientInformation__clinitBody();
+    if jexc != 0 { MobileClientInformation__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MobileClientInformation__clinitBody() -> i64 {
     AbeClientInformation__clinit();
     if jexc != 0 { return 0; }
     MobileClientInformation__sv_DESC = jr_str("Mobile");

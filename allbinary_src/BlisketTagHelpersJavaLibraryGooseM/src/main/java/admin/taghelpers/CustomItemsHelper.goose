@@ -19,8 +19,15 @@
 // jfield CustomItemsHelper logUtil portion
 var CustomItemsHelper__sinit: i64 = 0;
 recursive fn CustomItemsHelper__clinit() -> i64 {
-    if jexc != 0 || CustomItemsHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CustomItemsHelper__sinit == 2 { return jr_noClassDef("CustomItemsHelper"); }
+    if CustomItemsHelper__sinit != 0 { return 0; }
     CustomItemsHelper__sinit = 1;
+    CustomItemsHelper__clinitBody();
+    if jexc != 0 { CustomItemsHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CustomItemsHelper__clinitBody() -> i64 {
     BasicTable__clinit();
     if jexc != 0 { return 0; }
     return 0;

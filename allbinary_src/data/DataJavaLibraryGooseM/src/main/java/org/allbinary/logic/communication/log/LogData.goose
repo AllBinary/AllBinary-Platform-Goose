@@ -19,8 +19,15 @@
 // jfield LogData MAX extension backupFileExt ALLBINARY NAME DESCRIPTION
 var LogData__sinit: i64 = 0;
 recursive fn LogData__clinit() -> i64 {
-    if jexc != 0 || LogData__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if LogData__sinit == 2 { return jr_noClassDef("LogData"); }
+    if LogData__sinit != 0 { return 0; }
     LogData__sinit = 1;
+    LogData__clinitBody();
+    if jexc != 0 { LogData__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn LogData__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

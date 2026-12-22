@@ -18,8 +18,15 @@
 // jclass DomNodeListHelper extends Object
 var DomNodeListHelper__sinit: i64 = 0;
 recursive fn DomNodeListHelper__clinit() -> i64 {
-    if jexc != 0 || DomNodeListHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DomNodeListHelper__sinit == 2 { return jr_noClassDef("DomNodeListHelper"); }
+    if DomNodeListHelper__sinit != 0 { return 0; }
     DomNodeListHelper__sinit = 1;
+    DomNodeListHelper__clinitBody();
+    if jexc != 0 { DomNodeListHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DomNodeListHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -51,12 +58,12 @@ recursive fn DomNodeListHelper__s_getVector_1__pO(p_nodeList: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N67654 = true;
+            var jfirst_N67676 = true;
             loop {
-                if !jfirst_N67654 {
+                if !jfirst_N67676 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N67654 = false;
+                jfirst_N67676 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             jm_add_1__hS(l_vector, DomNodeHelper__s_getTextNodeValue_1__hO(jm_item_1__hI(l_nodeList, l_index)));
             if jexc != 0 { break; }

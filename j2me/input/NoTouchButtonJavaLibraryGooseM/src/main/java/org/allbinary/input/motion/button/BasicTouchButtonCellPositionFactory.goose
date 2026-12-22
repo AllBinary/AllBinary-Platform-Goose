@@ -18,8 +18,15 @@
 // jclass BasicTouchButtonCellPositionFactory extends Object
 var BasicTouchButtonCellPositionFactory__sinit: i64 = 0;
 recursive fn BasicTouchButtonCellPositionFactory__clinit() -> i64 {
-    if jexc != 0 || BasicTouchButtonCellPositionFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicTouchButtonCellPositionFactory__sinit == 2 { return jr_noClassDef("BasicTouchButtonCellPositionFactory"); }
+    if BasicTouchButtonCellPositionFactory__sinit != 0 { return 0; }
     BasicTouchButtonCellPositionFactory__sinit = 1;
+    BasicTouchButtonCellPositionFactory__clinitBody();
+    if jexc != 0 { BasicTouchButtonCellPositionFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicTouchButtonCellPositionFactory__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

@@ -19,8 +19,15 @@
 // jfield CategoryHelperFactory logUtil
 var CategoryHelperFactory__sinit: i64 = 0;
 recursive fn CategoryHelperFactory__clinit() -> i64 {
-    if jexc != 0 || CategoryHelperFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CategoryHelperFactory__sinit == 2 { return jr_noClassDef("CategoryHelperFactory"); }
+    if CategoryHelperFactory__sinit != 0 { return 0; }
     CategoryHelperFactory__sinit = 1;
+    CategoryHelperFactory__clinitBody();
+    if jexc != 0 { CategoryHelperFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CategoryHelperFactory__clinitBody() -> i64 {
     TagHelperFactory__clinit();
     if jexc != 0 { return 0; }
     return 0;

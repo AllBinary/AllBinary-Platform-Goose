@@ -21,8 +21,15 @@ var BaseSecretComposite__sv_NULL_SECRET_COMPOSITE: i64 = 0;
 recursive fn BaseSecretComposite__sget_NULL_SECRET_COMPOSITE() -> i64 { BaseSecretComposite__clinit(); return BaseSecretComposite__sv_NULL_SECRET_COMPOSITE; }
 recursive fn BaseSecretComposite__sset_NULL_SECRET_COMPOSITE(v: i64) -> i64 { BaseSecretComposite__clinit(); if jexc != 0 { return 0; } BaseSecretComposite__sv_NULL_SECRET_COMPOSITE = v; return v; }
 recursive fn BaseSecretComposite__clinit() -> i64 {
-    if jexc != 0 || BaseSecretComposite__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BaseSecretComposite__sinit == 2 { return jr_noClassDef("BaseSecretComposite"); }
+    if BaseSecretComposite__sinit != 0 { return 0; }
     BaseSecretComposite__sinit = 1;
+    BaseSecretComposite__clinitBody();
+    if jexc != 0 { BaseSecretComposite__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BaseSecretComposite__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BaseSecretComposite__new_0(); if jexc != 0 { return 0; } BaseSecretComposite__sv_NULL_SECRET_COMPOSITE = jv; }

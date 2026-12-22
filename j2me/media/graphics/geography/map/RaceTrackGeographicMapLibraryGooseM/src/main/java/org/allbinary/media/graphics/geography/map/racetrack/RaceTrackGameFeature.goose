@@ -24,8 +24,15 @@ var RaceTrackGameFeature__sv_AUTO_FINISH_AI: i64 = 0;
 recursive fn RaceTrackGameFeature__sget_AUTO_FINISH_AI() -> i64 { RaceTrackGameFeature__clinit(); return RaceTrackGameFeature__sv_AUTO_FINISH_AI; }
 recursive fn RaceTrackGameFeature__sset_AUTO_FINISH_AI(v: i64) -> i64 { RaceTrackGameFeature__clinit(); if jexc != 0 { return 0; } RaceTrackGameFeature__sv_AUTO_FINISH_AI = v; return v; }
 recursive fn RaceTrackGameFeature__clinit() -> i64 {
-    if jexc != 0 || RaceTrackGameFeature__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RaceTrackGameFeature__sinit == 2 { return jr_noClassDef("RaceTrackGameFeature"); }
+    if RaceTrackGameFeature__sinit != 0 { return 0; }
     RaceTrackGameFeature__sinit = 1;
+    RaceTrackGameFeature__clinitBody();
+    if jexc != 0 { RaceTrackGameFeature__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RaceTrackGameFeature__clinitBody() -> i64 {
     GameFeature__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = RaceTrackGameFeature__new_1(jr_str("Mini Map")); if jexc != 0 { return 0; } RaceTrackGameFeature__sv_MINI_MAP = jv; }

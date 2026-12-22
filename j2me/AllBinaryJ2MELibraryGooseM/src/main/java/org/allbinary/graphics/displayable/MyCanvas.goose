@@ -19,8 +19,15 @@
 // jfield MyCanvas logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener paused touchME
 var MyCanvas__sinit: i64 = 0;
 recursive fn MyCanvas__clinit() -> i64 {
-    if jexc != 0 || MyCanvas__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if MyCanvas__sinit == 2 { return jr_noClassDef("MyCanvas"); }
+    if MyCanvas__sinit != 0 { return 0; }
     MyCanvas__sinit = 1;
+    MyCanvas__clinitBody();
+    if jexc != 0 { MyCanvas__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn MyCanvas__clinitBody() -> i64 {
     Canvas__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -109,9 +116,9 @@ recursive fn MyCanvas__m_isCommand_1__pO(this: i64, p_command: i64) -> i64 {
 recursive fn MyCanvas__m_addCommand_1__pO(this: i64, p_command: i64) -> i64 {
     if jexc != 0 { return 0; }
     var l_command: i64 = p_command;
-        let jcond_N80477: i64 = jnot(jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command));
+        let jcond_N80499: i64 = jnot(jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command));
         if jexc != 0 { return 0; }
-        if jt(jcond_N80477) {
+        if jt(jcond_N80499) {
             jm_push_1__hO(MyCanvas__uget_commandStack(this), l_command);
             if jexc != 0 { return 0; }
             Canvas__m_addCommand_1__hO(this, l_command);
@@ -134,12 +141,12 @@ recursive fn MyCanvas__m_removeAllCommands_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         if true {
             var l_index: i64 = 0;
-            var jfirst_N80842 = true;
+            var jfirst_N80864 = true;
             loop {
-                if !jfirst_N80842 {
+                if !jfirst_N80864 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N80842 = false;
+                jfirst_N80864 = false;
                 if !jt(jb(l_index < l_size)) { break; }
             Canvas__m_removeCommand_1__hO(this, jm_pop_0(MyCanvas__uget_commandStack(this)));
             if jexc != 0 { break; }

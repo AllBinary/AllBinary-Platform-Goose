@@ -22,8 +22,15 @@ var RemoteHighScores__sv_hashTable: i64 = 0;
 recursive fn RemoteHighScores__sget_hashTable() -> i64 { RemoteHighScores__clinit(); return RemoteHighScores__sv_hashTable; }
 recursive fn RemoteHighScores__sset_hashTable(v: i64) -> i64 { RemoteHighScores__clinit(); if jexc != 0 { return 0; } RemoteHighScores__sv_hashTable = v; return v; }
 recursive fn RemoteHighScores__clinit() -> i64 {
-    if jexc != 0 || RemoteHighScores__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if RemoteHighScores__sinit == 2 { return jr_noClassDef("RemoteHighScores"); }
+    if RemoteHighScores__sinit != 0 { return 0; }
     RemoteHighScores__sinit = 1;
+    RemoteHighScores__clinitBody();
+    if jexc != 0 { RemoteHighScores__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn RemoteHighScores__clinitBody() -> i64 {
     HighScores__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0()); if jexc != 0 { return 0; } RemoteHighScores__sv_hashTable = jv; }
@@ -135,12 +142,12 @@ recursive fn RemoteHighScores__m_update_1__pO(this: i64, p_hashtable: i64) -> i6
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N73069 = true;
+                var jfirst_N73091 = true;
                 loop {
-                    if !jfirst_N73069 {
+                    if !jfirst_N73091 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N73069 = false;
+                    jfirst_N73091 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 var l_highScoreVector: i64 = jm_get_1__hI(l_vector, l_index);
                 if jexc != 0 { break; }
@@ -166,7 +173,7 @@ recursive fn RemoteHighScores__m_update_1__pO(this: i64, p_hashtable: i64) -> i6
             if jexc != 0 { return 0; }
             var l_nextElement: i64 = 0;
             loop {
-                let jcond_N72973: i64 = jm_hasMoreElements_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration); if jexc != 0 || !jt(jcond_N72973) { break; }
+                let jcond_N72995: i64 = jm_hasMoreElements_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration); if jexc != 0 || !jt(jcond_N72995) { break; }
                 jasg(l_nextElement, jm_nextElement_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration));
                 if jexc != 0 { break; }
                 jm_putF_3__hSOS(RemoteHighScores__uget_logUtil(this), jr_concat(l_NEXT_ELEMENT, jr_strOf(l_nextElement)), this, jgetf_PROCESS(l_commonStrings));

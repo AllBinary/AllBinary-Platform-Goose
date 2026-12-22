@@ -19,8 +19,15 @@
 // jfield TouchButtonInput logUtil gameKeyEventFactory TOUCH_BUTTON_SOURCE_ID gameKeyEvent
 var TouchButtonInput__sinit: i64 = 0;
 recursive fn TouchButtonInput__clinit() -> i64 {
-    if jexc != 0 || TouchButtonInput__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if TouchButtonInput__sinit == 2 { return jr_noClassDef("TouchButtonInput"); }
+    if TouchButtonInput__sinit != 0 { return 0; }
     TouchButtonInput__sinit = 1;
+    TouchButtonInput__clinitBody();
+    if jexc != 0 { TouchButtonInput__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn TouchButtonInput__clinitBody() -> i64 {
     Input__clinit();
     if jexc != 0 { return 0; }
     return 0;

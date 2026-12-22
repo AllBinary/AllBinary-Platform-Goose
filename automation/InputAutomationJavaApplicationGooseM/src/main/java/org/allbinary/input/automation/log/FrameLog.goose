@@ -28,8 +28,15 @@ var FrameLog__sv_actions: i64 = 0;
 recursive fn FrameLog__sget_actions() -> i64 { FrameLog__clinit(); return FrameLog__sv_actions; }
 recursive fn FrameLog__sset_actions(v: i64) -> i64 { FrameLog__clinit(); if jexc != 0 { return 0; } FrameLog__sv_actions = v; return v; }
 recursive fn FrameLog__clinit() -> i64 {
-    if jexc != 0 || FrameLog__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if FrameLog__sinit == 2 { return jr_noClassDef("FrameLog"); }
+    if FrameLog__sinit != 0 { return 0; }
     FrameLog__sinit = 1;
+    FrameLog__clinitBody();
+    if jexc != 0 { FrameLog__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn FrameLog__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = jm_getBytes_0(jr_newString1(jr_str("Frame: "))); if jexc != 0 { return 0; } FrameLog__sv_frameBytes = jv; }
@@ -113,21 +120,21 @@ recursive fn FrameLog__m_write_0(this: i64) -> i64 {
         if jexc != 0 { return 0; }
         var l_fileOutputStream: i64 = FileOutputStream__new_1(File__new_1(l_filePath));
         if jexc != 0 { return 0; }
-        jm_write_1__hA(l_fileOutputStream, FrameLog__sget_frameBytes());
+        jm_write_1__hA__xbyteA(l_fileOutputStream, FrameLog__sget_frameBytes());
         if jexc != 0 { return 0; }
-        jm_write_1__hA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__u_getFrame_0(this))));
+        jm_write_1__hA__xbyteA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__u_getFrame_0(this))));
         if jexc != 0 { return 0; }
-        jm_write_1__hC(l_fileOutputStream, 10);
+        jm_write_1__hC__xint(l_fileOutputStream, 10);
         if jexc != 0 { return 0; }
-        jm_write_1__hA(l_fileOutputStream, FrameLog__sget_info());
+        jm_write_1__hA__xbyteA(l_fileOutputStream, FrameLog__sget_info());
         if jexc != 0 { return 0; }
-        jm_write_1__hA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_infoStringBuffer(this))));
+        jm_write_1__hA__xbyteA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_infoStringBuffer(this))));
         if jexc != 0 { return 0; }
-        jm_write_1__hC(l_fileOutputStream, 10);
+        jm_write_1__hC__xint(l_fileOutputStream, 10);
         if jexc != 0 { return 0; }
-        jm_write_1__hA(l_fileOutputStream, FrameLog__sget_actions());
+        jm_write_1__hA__xbyteA(l_fileOutputStream, FrameLog__sget_actions());
         if jexc != 0 { return 0; }
-        jm_write_1__hA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_actionsStringBuffer(this))));
+        jm_write_1__hA__xbyteA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_actionsStringBuffer(this))));
         if jexc != 0 { return 0; }
         jm_close_0(l_fileOutputStream);
         if jexc != 0 { return 0; }

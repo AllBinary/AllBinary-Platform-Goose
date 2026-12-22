@@ -19,8 +19,15 @@
 // jfield HighScore id name gameInfo score scoreString
 var HighScore__sinit: i64 = 0;
 recursive fn HighScore__clinit() -> i64 {
-    if jexc != 0 || HighScore__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if HighScore__sinit == 2 { return jr_noClassDef("HighScore"); }
+    if HighScore__sinit != 0 { return 0; }
     HighScore__sinit = 1;
+    HighScore__clinitBody();
+    if jexc != 0 { HighScore__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn HighScore__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

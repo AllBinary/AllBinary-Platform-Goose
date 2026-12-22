@@ -19,8 +19,15 @@
 // jfield DiveAndDirectionalTrackingAI mathUtil directionFactory gameTickTimeDelayHelper timeDelayHelper list directionalInterface velocityInterface directionToKeyMap initialDropped diveP directionOfTarget MIN_DISTANCE lastTrackingLayerInterface artificialIntelligenceInterface aiVistor lastDirection
 var DiveAndDirectionalTrackingAI__sinit: i64 = 0;
 recursive fn DiveAndDirectionalTrackingAI__clinit() -> i64 {
-    if jexc != 0 || DiveAndDirectionalTrackingAI__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if DiveAndDirectionalTrackingAI__sinit == 2 { return jr_noClassDef("DiveAndDirectionalTrackingAI"); }
+    if DiveAndDirectionalTrackingAI__sinit != 0 { return 0; }
     DiveAndDirectionalTrackingAI__sinit = 1;
+    DiveAndDirectionalTrackingAI__clinitBody();
+    if jexc != 0 { DiveAndDirectionalTrackingAI__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn DiveAndDirectionalTrackingAI__clinitBody() -> i64 {
     BasicAI__clinit();
     if jexc != 0 { return 0; }
     return 0;

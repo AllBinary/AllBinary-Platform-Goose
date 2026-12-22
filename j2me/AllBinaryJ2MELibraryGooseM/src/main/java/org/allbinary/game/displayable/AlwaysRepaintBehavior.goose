@@ -22,8 +22,15 @@ var AlwaysRepaintBehavior__sv_instanceC: i64 = 0;
 recursive fn AlwaysRepaintBehavior__sget_instanceC() -> i64 { AlwaysRepaintBehavior__clinit(); return AlwaysRepaintBehavior__sv_instanceC; }
 recursive fn AlwaysRepaintBehavior__sset_instanceC(v: i64) -> i64 { AlwaysRepaintBehavior__clinit(); if jexc != 0 { return 0; } AlwaysRepaintBehavior__sv_instanceC = v; return v; }
 recursive fn AlwaysRepaintBehavior__clinit() -> i64 {
-    if jexc != 0 || AlwaysRepaintBehavior__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if AlwaysRepaintBehavior__sinit == 2 { return jr_noClassDef("AlwaysRepaintBehavior"); }
+    if AlwaysRepaintBehavior__sinit != 0 { return 0; }
     AlwaysRepaintBehavior__sinit = 1;
+    AlwaysRepaintBehavior__clinitBody();
+    if jexc != 0 { AlwaysRepaintBehavior__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn AlwaysRepaintBehavior__clinitBody() -> i64 {
     RepaintBehavior__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = AlwaysRepaintBehavior__new_0(); if jexc != 0 { return 0; } AlwaysRepaintBehavior__sv_instanceC = jv; }

@@ -18,8 +18,15 @@
 // jclass PathFinderGraphVisitorBase extends Object
 var PathFinderGraphVisitorBase__sinit: i64 = 0;
 recursive fn PathFinderGraphVisitorBase__clinit() -> i64 {
-    if jexc != 0 || PathFinderGraphVisitorBase__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if PathFinderGraphVisitorBase__sinit == 2 { return jr_noClassDef("PathFinderGraphVisitorBase"); }
+    if PathFinderGraphVisitorBase__sinit != 0 { return 0; }
     PathFinderGraphVisitorBase__sinit = 1;
+    PathFinderGraphVisitorBase__clinitBody();
+    if jexc != 0 { PathFinderGraphVisitorBase__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn PathFinderGraphVisitorBase__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

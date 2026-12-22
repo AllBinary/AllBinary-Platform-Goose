@@ -8,8 +8,15 @@ var OpenGLUtil__sv_instance: i64 = 0;
 recursive fn OpenGLUtil__sget_instance() -> i64 { OpenGLUtil__clinit(); return OpenGLUtil__sv_instance; }
 recursive fn OpenGLUtil__sset_instance(v: i64) -> i64 { OpenGLUtil__clinit(); if jexc != 0 { return 0; } OpenGLUtil__sv_instance = v; return v; }
 recursive fn OpenGLUtil__clinit() -> i64 {
-    if jexc != 0 || OpenGLUtil__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if OpenGLUtil__sinit == 2 { return jr_noClassDef("OpenGLUtil"); }
+    if OpenGLUtil__sinit != 0 { return 0; }
     OpenGLUtil__sinit = 1;
+    OpenGLUtil__clinitBody();
+    if jexc != 0 { OpenGLUtil__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn OpenGLUtil__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = OpenGLUtil__new_0(); if jexc != 0 { return 0; } OpenGLUtil__sv_instance = jv; }
@@ -150,9 +157,9 @@ recursive fn OpenGLUtil__m_addRunnable_1__pO(this: i64, p_runnable: i64) -> i64 
     if jexc != 0 { return 0; }
     var l_runnable: i64 = p_runnable;
         if true {
-            let jcond_N88867: i64 = jnot(jm_contains_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable));
+            let jcond_N88865: i64 = jnot(jm_contains_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable));
             if jexc != 0 { return 0; }
-            if jt(jcond_N88867) {
+            if jt(jcond_N88865) {
                 jm_add_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable);
                 if jexc != 0 { return 0; }
                 jm_add_1__hS(OpenGLUtil__uget_displayInfoSingleton(this), jgetf_SCALED_IMAGES(OpenGLUtil__uget_canvasStrings(this)));
@@ -169,12 +176,12 @@ recursive fn OpenGLUtil__m_processRunnables_0(this: i64) -> i64 {
             if jexc != 0 { return 0; }
             if true {
                 var l_index: i64 = 0;
-                var jfirst_N89182 = true;
+                var jfirst_N89180 = true;
                 loop {
-                    if !jfirst_N89182 {
+                    if !jfirst_N89180 {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N89182 = false;
+                    jfirst_N89180 = false;
                     if !jt(jb(l_index < l_size)) { break; }
                 jasg(l_runnable, jm_get_1__hI(OpenGLUtil__uget_runnableList(this), l_index));
                 if jexc != 0 { break; }
@@ -196,12 +203,12 @@ recursive fn OpenGLUtil__m_set_1__pO(this: i64, p_gl: i64) -> i64 {
         var l_image: i64 = 0;
         if true {
             var l_index2: i64 = 0;
-            var jfirst_N89516 = true;
+            var jfirst_N89514 = true;
             loop {
-                if !jfirst_N89516 {
+                if !jfirst_N89514 {
                     l_index2 = ji(l_index2 + 1);
                 }
-                jfirst_N89516 = false;
+                jfirst_N89514 = false;
                 if !jt(jb(l_index2 < l_size)) { break; }
             jasg(l_image, jm_get_1__hI(OpenGLUtil__uget_list(this), l_index2));
             if jexc != 0 { break; }

@@ -19,8 +19,15 @@
 // jfield InitInfoEntity NAME NOTHING tableName tableData NOT_IN_DB METHOD_GET METHOD_IS METHOD_ADD CREATED_SUCCESS FAILED_TO_CREATE
 var InitInfoEntity__sinit: i64 = 0;
 recursive fn InitInfoEntity__clinit() -> i64 {
-    if jexc != 0 || InitInfoEntity__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if InitInfoEntity__sinit == 2 { return jr_noClassDef("InitInfoEntity"); }
+    if InitInfoEntity__sinit != 0 { return 0; }
     InitInfoEntity__sinit = 1;
+    InitInfoEntity__clinitBody();
+    if jexc != 0 { InitInfoEntity__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn InitInfoEntity__clinitBody() -> i64 {
     InitSql__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -101,9 +108,9 @@ recursive fn InitInfoEntity__m_get_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 return 1;
             } else {
-                let jcond_N73268: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N73290: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N73268) {
+                if jt(jcond_N73290) {
                     PreLogUtil__s_put_3__hSSS(InitInfoEntity__uget_NOT_IN_DB(this), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_GET(this));
                     if jexc != 0 { break; }
                 }
@@ -114,9 +121,9 @@ recursive fn InitInfoEntity__m_get_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N73483: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N73505: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N73483) {
+            if jt(jcond_N73505) {
                 PreLogUtil__s_putOE_4__hSSSO(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_GET(this), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -137,9 +144,9 @@ recursive fn InitInfoEntity__m_is_0(this: i64) -> i64 {
             if jt(jb(l_hashMap != 0)) {
                 return 1;
             } else {
-                let jcond_N73894: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()));
+                let jcond_N73916: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()));
                 if jexc != 0 { break; }
-                if jt(jcond_N73894) {
+                if jt(jcond_N73916) {
                     PreLogUtil__s_put_3__hSSS(InitInfoEntity__uget_NOT_IN_DB(this), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_IS(this));
                     if jexc != 0 { break; }
                 }
@@ -150,9 +157,9 @@ recursive fn InitInfoEntity__m_is_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74069: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74091: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74069) {
+            if jt(jcond_N74091) {
                 PreLogUtil__s_putOE_4__hSSSO(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_IS(this), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -187,9 +194,9 @@ recursive fn InitInfoEntity__m_add_0(this: i64) -> i64 {
         if jexc != 0 && (jr_catch(jcid_Exception)) {
             var l_e: i64 = jexc;
             jexc = 0;
-            let jcond_N74665: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
+            let jcond_N74687: i64 = jm_contains_1__hO(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()));
             if jexc != 0 { return 0; }
-            if jt(jcond_N74665) {
+            if jt(jcond_N74687) {
                 PreLogUtil__s_putOE_4__hSSSO(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_ADD(this), l_e);
                 if jexc != 0 { return 0; }
             }
@@ -199,9 +206,9 @@ recursive fn InitInfoEntity__m_add_0(this: i64) -> i64 {
 }
 recursive fn InitInfoEntity__m_createTable_0(this: i64) -> i64 {
     if jexc != 0 { return 0; }
-        let jcond_N74867: i64 = InitSql__m_createTable_1__hS(this, InitInfoEntity__uget_tableData(this));
+        let jcond_N74889: i64 = InitSql__m_createTable_1__hS(this, InitInfoEntity__uget_tableData(this));
         if jexc != 0 { return 0; }
-        if jt(jcond_N74867) {
+        if jt(jcond_N74889) {
             return jr_concat(InitInfoEntity__uget_tableName(this), InitInfoEntity__uget_CREATED_SUCCESS(this));
         } else {
             var l_stringBuffer: i64 = StringMaker__new_0();

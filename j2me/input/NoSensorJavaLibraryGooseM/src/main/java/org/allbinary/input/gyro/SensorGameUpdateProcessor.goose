@@ -19,8 +19,15 @@
 // jfield SensorGameUpdateProcessor inputSensor
 var SensorGameUpdateProcessor__sinit: i64 = 0;
 recursive fn SensorGameUpdateProcessor__clinit() -> i64 {
-    if jexc != 0 || SensorGameUpdateProcessor__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if SensorGameUpdateProcessor__sinit == 2 { return jr_noClassDef("SensorGameUpdateProcessor"); }
+    if SensorGameUpdateProcessor__sinit != 0 { return 0; }
     SensorGameUpdateProcessor__sinit = 1;
+    SensorGameUpdateProcessor__clinitBody();
+    if jexc != 0 { SensorGameUpdateProcessor__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn SensorGameUpdateProcessor__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     return 0;

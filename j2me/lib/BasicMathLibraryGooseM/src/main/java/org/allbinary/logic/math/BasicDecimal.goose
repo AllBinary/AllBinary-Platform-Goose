@@ -22,8 +22,15 @@ var BasicDecimal__sv_ZERO_BIGDECIMAL: i64 = 0;
 recursive fn BasicDecimal__sget_ZERO_BIGDECIMAL() -> i64 { BasicDecimal__clinit(); return BasicDecimal__sv_ZERO_BIGDECIMAL; }
 recursive fn BasicDecimal__sset_ZERO_BIGDECIMAL(v: i64) -> i64 { BasicDecimal__clinit(); if jexc != 0 { return 0; } BasicDecimal__sv_ZERO_BIGDECIMAL = v; return v; }
 recursive fn BasicDecimal__clinit() -> i64 {
-    if jexc != 0 || BasicDecimal__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicDecimal__sinit == 2 { return jr_noClassDef("BasicDecimal"); }
+    if BasicDecimal__sinit != 0 { return 0; }
     BasicDecimal__sinit = 1;
+    BasicDecimal__clinitBody();
+    if jexc != 0 { BasicDecimal__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicDecimal__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = BasicDecimal__new_1(0); if jexc != 0 { return 0; } BasicDecimal__sv_ZERO_BIGDECIMAL = jv; }

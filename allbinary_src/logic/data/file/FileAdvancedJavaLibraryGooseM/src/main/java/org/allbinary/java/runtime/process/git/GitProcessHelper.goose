@@ -22,8 +22,15 @@ var GitProcessHelper__sv_instance: i64 = 0;
 recursive fn GitProcessHelper__sget_instance() -> i64 { GitProcessHelper__clinit(); return GitProcessHelper__sv_instance; }
 recursive fn GitProcessHelper__sset_instance(v: i64) -> i64 { GitProcessHelper__clinit(); if jexc != 0 { return 0; } GitProcessHelper__sv_instance = v; return v; }
 recursive fn GitProcessHelper__clinit() -> i64 {
-    if jexc != 0 || GitProcessHelper__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if GitProcessHelper__sinit == 2 { return jr_noClassDef("GitProcessHelper"); }
+    if GitProcessHelper__sinit != 0 { return 0; }
     GitProcessHelper__sinit = 1;
+    GitProcessHelper__clinitBody();
+    if jexc != 0 { GitProcessHelper__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn GitProcessHelper__clinitBody() -> i64 {
     Object__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = GitProcessHelper__new_0(); if jexc != 0 { return 0; } GitProcessHelper__sv_instance = jv; }
@@ -75,7 +82,7 @@ recursive fn GitProcessHelper__m_trackedFiles_3__pSSS(this: i64, p_rootAsString:
     var l_rootAsString: i64 = p_rootAsString;
     var l_pathspec: i64 = p_pathspec;
     var l_suffix: i64 = p_suffix;
-        var l_process: i64 = jm_start_0(jm_redirectError_1__hO(ProcessBuilder__new_7(jgetf_GIT_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_CHANGE_DIRECTORY_OPTION(GitProcessHelper__uget_trackedStrings(this)), l_rootAsString, jgetf_LIST_FILES_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_SEP_BY_NULL_CHAR_INSTEAD_OF_NEW_LINE(GitProcessHelper__uget_trackedStrings(this)), jgetf_PATHSPEC_SEPARATOR(GitProcessHelper__uget_trackedStrings(this)), l_pathspec), jgetf_INHERIT(ProcessBuilder__sget_Redirect())));
+        var l_process: i64 = jm_start_0(jm_redirectError_1__hO__xRedirect(ProcessBuilder__new_7(jgetf_GIT_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_CHANGE_DIRECTORY_OPTION(GitProcessHelper__uget_trackedStrings(this)), l_rootAsString, jgetf_LIST_FILES_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_SEP_BY_NULL_CHAR_INSTEAD_OF_NEW_LINE(GitProcessHelper__uget_trackedStrings(this)), jgetf_PATHSPEC_SEPARATOR(GitProcessHelper__uget_trackedStrings(this)), l_pathspec), jgetf_INHERIT(ProcessBuilder__sget_Redirect())));
         if jexc != 0 { return 0; }
         var l_output: i64 = jm_readAllBytes_0(jm_getInputStream_0(l_process));
         if jexc != 0 { return 0; }
@@ -91,21 +98,21 @@ recursive fn GitProcessHelper__m_trackedFiles_3__pSSS(this: i64, p_rootAsString:
         var l_relativePath: i64 = 0;
         if true {
             var l_index: i64 = 0;
-            var jfirst_N78557 = true;
+            var jfirst_N78558 = true;
             loop {
-                if !jfirst_N78557 {
+                if !jfirst_N78558 {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78557 = false;
-                let jcond_N78828: i64 = jb(l_index < jr_alen(l_output)); if jexc != 0 || !jt(jcond_N78828) { break; }
-            let jcond_N78565: i64 = jb(jr_aget(l_output, l_index) == 0);
+                jfirst_N78558 = false;
+                let jcond_N78829: i64 = jb(l_index < jr_alen(l_output)); if jexc != 0 || !jt(jcond_N78829) { break; }
+            let jcond_N78566: i64 = jb(jr_aget(l_output, l_index) == 0);
             if jexc != 0 { break; }
-            if jt(jcond_N78565) {
+            if jt(jcond_N78566) {
                 jasg(l_relativePath, jr_newString1(l_output));
                 if jexc != 0 { break; }
-                let jcond_N78707: i64 = jm_endsWith_1__hS(l_relativePath, l_suffix);
+                let jcond_N78708: i64 = jm_endsWith_1__hS(l_relativePath, l_suffix);
                 if jexc != 0 { break; }
-                if jt(jcond_N78707) {
+                if jt(jcond_N78708) {
                     jm_add_1__hS(l_files, l_relativePath);
                     if jexc != 0 { break; }
                 }

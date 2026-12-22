@@ -19,8 +19,15 @@
 // jabstract CostLayerInterfaceFactoryInterface getCost_0
 var CostLayerInterfaceFactoryInterface__sinit: i64 = 0;
 recursive fn CostLayerInterfaceFactoryInterface__clinit() -> i64 {
-    if jexc != 0 || CostLayerInterfaceFactoryInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if CostLayerInterfaceFactoryInterface__sinit == 2 { return jr_noClassDef("CostLayerInterfaceFactoryInterface"); }
+    if CostLayerInterfaceFactoryInterface__sinit != 0 { return 0; }
     CostLayerInterfaceFactoryInterface__sinit = 1;
+    CostLayerInterfaceFactoryInterface__clinitBody();
+    if jexc != 0 { CostLayerInterfaceFactoryInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn CostLayerInterfaceFactoryInterface__clinitBody() -> i64 {
     return 0;
 }
 

@@ -18,8 +18,15 @@
 // jclass ShippingMethodsTag extends StoreValidationTransformTag
 var ShippingMethodsTag__sinit: i64 = 0;
 recursive fn ShippingMethodsTag__clinit() -> i64 {
-    if jexc != 0 || ShippingMethodsTag__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if ShippingMethodsTag__sinit == 2 { return jr_noClassDef("ShippingMethodsTag"); }
+    if ShippingMethodsTag__sinit != 0 { return 0; }
     ShippingMethodsTag__sinit = 1;
+    ShippingMethodsTag__clinitBody();
+    if jexc != 0 { ShippingMethodsTag__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn ShippingMethodsTag__clinitBody() -> i64 {
     StoreValidationTransformTag__clinit();
     if jexc != 0 { return 0; }
     return 0;
@@ -53,7 +60,7 @@ recursive fn ShippingMethodsTag__m_doStartTag_0(this: i64) -> i64 {
                 if jexc != 0 { break; }
                 jm_setObjectFile_1__hS(this, jr_str("views.generic.shipping.ValidationView"));
                 if jexc != 0 { break; }
-                let jcond_N67533: i64 = jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
+                let jcond_N67533: i64 = jb(jm_compareTo_1__hS__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0);
                 if jexc != 0 { break; }
                 if jt(jcond_N67533) {
                 } else {

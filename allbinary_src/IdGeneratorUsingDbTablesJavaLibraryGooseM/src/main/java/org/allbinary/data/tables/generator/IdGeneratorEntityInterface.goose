@@ -22,8 +22,15 @@
 // jabstract IdGeneratorEntityInterface update_1
 var IdGeneratorEntityInterface__sinit: i64 = 0;
 recursive fn IdGeneratorEntityInterface__clinit() -> i64 {
-    if jexc != 0 || IdGeneratorEntityInterface__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if IdGeneratorEntityInterface__sinit == 2 { return jr_noClassDef("IdGeneratorEntityInterface"); }
+    if IdGeneratorEntityInterface__sinit != 0 { return 0; }
     IdGeneratorEntityInterface__sinit = 1;
+    IdGeneratorEntityInterface__clinitBody();
+    if jexc != 0 { IdGeneratorEntityInterface__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn IdGeneratorEntityInterface__clinitBody() -> i64 {
     return 0;
 }
 

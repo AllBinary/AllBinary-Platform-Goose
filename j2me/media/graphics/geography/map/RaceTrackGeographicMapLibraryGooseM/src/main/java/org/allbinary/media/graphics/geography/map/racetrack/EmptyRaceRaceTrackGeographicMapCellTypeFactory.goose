@@ -21,8 +21,15 @@ var EmptyRaceRaceTrackGeographicMapCellTypeFactory__sv_instanceC: i64 = 0;
 recursive fn EmptyRaceRaceTrackGeographicMapCellTypeFactory__sget_instanceC() -> i64 { EmptyRaceRaceTrackGeographicMapCellTypeFactory__clinit(); return EmptyRaceRaceTrackGeographicMapCellTypeFactory__sv_instanceC; }
 recursive fn EmptyRaceRaceTrackGeographicMapCellTypeFactory__sset_instanceC(v: i64) -> i64 { EmptyRaceRaceTrackGeographicMapCellTypeFactory__clinit(); if jexc != 0 { return 0; } EmptyRaceRaceTrackGeographicMapCellTypeFactory__sv_instanceC = v; return v; }
 recursive fn EmptyRaceRaceTrackGeographicMapCellTypeFactory__clinit() -> i64 {
-    if jexc != 0 || EmptyRaceRaceTrackGeographicMapCellTypeFactory__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if EmptyRaceRaceTrackGeographicMapCellTypeFactory__sinit == 2 { return jr_noClassDef("EmptyRaceRaceTrackGeographicMapCellTypeFactory"); }
+    if EmptyRaceRaceTrackGeographicMapCellTypeFactory__sinit != 0 { return 0; }
     EmptyRaceRaceTrackGeographicMapCellTypeFactory__sinit = 1;
+    EmptyRaceRaceTrackGeographicMapCellTypeFactory__clinitBody();
+    if jexc != 0 { EmptyRaceRaceTrackGeographicMapCellTypeFactory__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn EmptyRaceRaceTrackGeographicMapCellTypeFactory__clinitBody() -> i64 {
     RaceTrackGeographicMapCellTypeFactory__clinit();
     if jexc != 0 { return 0; }
     if true { let jv: i64 = EmptyRaceRaceTrackGeographicMapCellTypeFactory__new_0(); if jexc != 0 { return 0; } EmptyRaceRaceTrackGeographicMapCellTypeFactory__sv_instanceC = jv; }

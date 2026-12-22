@@ -22,8 +22,15 @@ var BasicPopupMenuPaintable__sv_NAME: i64 = 0;
 recursive fn BasicPopupMenuPaintable__sget_NAME() -> i64 { BasicPopupMenuPaintable__clinit(); return BasicPopupMenuPaintable__sv_NAME; }
 recursive fn BasicPopupMenuPaintable__sset_NAME(v: i64) -> i64 { BasicPopupMenuPaintable__clinit(); if jexc != 0 { return 0; } BasicPopupMenuPaintable__sv_NAME = v; return v; }
 recursive fn BasicPopupMenuPaintable__clinit() -> i64 {
-    if jexc != 0 || BasicPopupMenuPaintable__sinit != 0 { return 0; }
+    if jexc != 0 { return 0; }
+    if BasicPopupMenuPaintable__sinit == 2 { return jr_noClassDef("BasicPopupMenuPaintable"); }
+    if BasicPopupMenuPaintable__sinit != 0 { return 0; }
     BasicPopupMenuPaintable__sinit = 1;
+    BasicPopupMenuPaintable__clinitBody();
+    if jexc != 0 { BasicPopupMenuPaintable__sinit = 2; jr_initFailed(); }
+    return 0;
+}
+recursive fn BasicPopupMenuPaintable__clinitBody() -> i64 {
     Paintable__clinit();
     if jexc != 0 { return 0; }
     BasicPopupMenuPaintable__sv_NAME = jr_str("MENU");
